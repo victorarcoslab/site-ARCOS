@@ -17,7 +17,26 @@ small{display:block;color:#7a6a62;font-size:13px;line-height:1.5;margin-top:22px
 <h1>Ofertas de casa e cozinha todo dia no seu WhatsApp</h1>
 <p>A Vizinha garimpa promoções das lojas que você já conhece e manda direto no grupo.</p>
 <ul><li>🍳 Panelas, potes e utensílios</li><li>🧺 Organização e limpeza</li><li>🎟️ Cupons e descontos do dia</li></ul>
-<a class="btn" href="https://chat.whatsapp.com/CV75loy7STrJbLTHHRJZtu">ENTRAR NO GRUPO GRÁTIS</a>
+<a class="btn" id="entrar" href="https://chat.whatsapp.com/CV75loy7STrJbLTHHRJZtu">ENTRAR NO GRUPO GRÁTIS</a>
+<p id="dica" style="display:none;font-size:14px;color:#7a6a62">Se o WhatsApp não abrir, toque nos 3 pontinhos lá em cima e escolha <b>Abrir no navegador</b>.</p>
 <p>Grátis · sem spam · sai quando quiser</p>
 <small>Dica da Vizinha · Instagram @dica.da.vizinha<br>Os links das ofertas podem ser de afiliado: a gente pode ganhar uma pequena comissão, sem custo extra para você. Não pedimos nenhum dado seu.</small>
-</main></body></html>
+</main><script>
+(function(){
+  var C="CV75loy7STrJbLTHHRJZtu", web="https://chat.whatsapp.com/"+C;
+  var ua=navigator.userAgent||"", b=document.getElementById("entrar");
+  var inApp=/Instagram|FBAN|FBAV|FB_IAB|FBIOS/i.test(ua);
+  if(/Android/i.test(ua)){
+    b.href="intent://chat.whatsapp.com/"+C+"#Intent;scheme=https;package=com.whatsapp;S.browser_fallback_url="+encodeURIComponent(web)+";end";
+  } else if(/iPhone|iPad|iPod/i.test(ua)){
+    b.addEventListener("click",function(e){
+      e.preventDefault();
+      var t=Date.now();
+      window.location.href="whatsapp://chat?code="+C;
+      setTimeout(function(){ if(Date.now()-t<2500){ window.location.href=web; } },1500);
+    });
+  }
+  if(inApp){ b.addEventListener("click",function(){ setTimeout(function(){document.getElementById("dica").style.display="block";},2500); }); }
+})();
+</script>
+</body></html>
