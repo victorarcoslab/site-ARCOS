@@ -32,6 +32,12 @@ small{display:block;color:#7a6a62;font-size:13px;line-height:1.5;margin-top:22px
 </main><script>
 (function(){
   var b=document.getElementById("entrar"), ua=navigator.userAgent||"";
+  var C="https://abacus.jasoncameron.dev/hit/dicadavizinha-arcos/";
+  function conta(k){ try{ fetch(C+k,{keepalive:true,mode:"cors"}); }catch(e){} }
+  if(!/teste=1/.test(location.search)){
+    conta("visita");
+    b.addEventListener("click",function(){ conta("clique"); });
+  }
   if(/Instagram|FBAN|FBAV|FB_IAB|FBIOS/i.test(ua)){
     b.addEventListener("click",function(){ setTimeout(function(){document.getElementById("dica").style.display="block";},2500); });
   }
