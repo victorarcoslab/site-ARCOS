@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naokius | Video editing for YouTube creators</title>
+<meta name="description" content="Naokius edits commentary, internet culture and long-form YouTube videos. Fast turnaround, retention-first pacing, captions, memes and motion graphics.">
+<meta property="og:title" content="Naokius | Video editing for YouTube creators">
+<meta property="og:description" content="Retention-first editing for commentary and internet culture channels.">
+<meta property="og:image" content="https://arcoslab.com/naokius/reel.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0b0d;--card:#151518;--line:#26262b;--ink:#f4f4f1;--mute:#a1a1aa;--acc:#ffd400;--acc-ink:#111}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(5vw,18px)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{font:900 22px Archivo,Inter,sans-serif;letter-spacing:-.02em;text-decoration:none}
+.logo span{color:var(--acc)}
+.navcta{font-weight:600;text-decoration:none;border:1.5px solid var(--line);padding:10px 18px;border-radius:999px}
+.navcta:hover{border-color:var(--acc)}
+.hero{padding:clamp(48px,9vw,110px) 0 clamp(40px,7vw,80px)}
+.tag{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin-bottom:18px}
+h1{font:900 clamp(40px,7.5vw,84px)/1 Archivo,Inter,sans-serif;letter-spacing:-.03em;margin:0 0 24px;max-width:14ch}
+h1 em{font-style:normal;background:var(--acc);color:var(--acc-ink);padding:0 .12em;border-radius:6px}
+.lead{font-size:clamp(18px,2.2vw,21px);color:var(--mute);max-width:46ch;margin:0 0 34px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;border-radius:999px;background:var(--acc);color:var(--acc-ink);font-weight:700;text-decoration:none;border:0}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line);margin-left:10px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+section{padding:clamp(56px,8vw,96px) 0;border-top:1px solid var(--line)}
+h2{font:900 clamp(30px,4.5vw,48px)/1.05 Archivo,Inter,sans-serif;letter-spacing:-.02em;margin:0 0 12px}
+.sub{color:var(--mute);margin:0 0 36px;max-width:56ch}
+.work{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.work .wide{grid-column:1/-1}
+.clip{margin:0;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.player{position:relative;aspect-ratio:16/9;background:#000}
+.player iframe,.player video,.player img{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.play{position:absolute;inset:0;display:grid;place-items:center;background:none;border:0;cursor:pointer;padding:0}
+.play::after{content:"";width:72px;height:72px;border-radius:50%;background:var(--acc) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='%23111'/%3E%3C/svg%3E") center/34px no-repeat;box-shadow:0 10px 30px rgba(0,0,0,.5);transition:transform .15s}
+.play:hover::after{transform:scale(1.08)}
+figcaption{padding:16px 20px 18px}
+figcaption b{display:block;font-size:17px}
+figcaption span{color:var(--mute);font-size:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.card h3{font:800 20px/1.2 Archivo,Inter,sans-serif;margin:0 0 8px}
+.card p{margin:0;color:var(--mute);font-size:15.5px}
+.num{font:900 15px Archivo,Inter,sans-serif;color:var(--acc);margin-bottom:12px;display:block}
+.contact{text-align:center}
+.contact h2{margin-left:auto;margin-right:auto;max-width:18ch}
+.contact .sub{margin-left:auto;margin-right:auto}
+.mail{font:800 clamp(20px,3vw,28px) Archivo,Inter,sans-serif;margin:0 0 22px;word-break:break-all}
+footer{color:var(--mute);font-size:14px;padding:28px 0 40px;border-top:1px solid var(--line);text-align:center}
+@media(max-width:820px){.grid3{grid-template-columns:1fr}.work{grid-template-columns:1fr}.btn.ghost{margin:12px 0 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="logo" href="#top">naokius<span>.</span></a>
+    <a class="navcta" href="#contact">Get a quote</a>
+  </nav>
+
+  <header class="hero" id="top">
+    <span class="tag">Video editing for YouTube creators</span>
+    <h1>Edits that keep people <em>watching</em>.</h1>
+    <p class="lead">We edit commentary, internet culture and long-form YouTube videos. You hit record, send the raw footage, and get back a fast-paced, upload-ready video.</p>
+    <a class="btn" href="#contact">Get a quote</a><a class="btn ghost" href="#work">See our work</a>
+  </header>
+</div>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Recent work</h2>
+    <p class="sub">A few videos we edited. Hit play.</p>
+    <div class="work">
+      <figure class="clip">
+        <div class="player" data-yt="q7fglu14UxI">
+          <img src="https://i.ytimg.com/vi/q7fglu14UxI/hqdefault.jpg" alt="" loading="lazy">
+          <button class="play" type="button" aria-label="Play: Ranking Every Eurovision Asia 2026 Song"></button>
+        </div>
+        <figcaption><b>Ranking Every Eurovision Asia 2026 Song</b><span>Long-form ranking video</span></figcaption>
+      </figure>
+      <figure class="clip">
+        <div class="player" data-yt="468zekmYcgY">
+          <img src="https://i.ytimg.com/vi/468zekmYcgY/hqdefault.jpg" alt="" loading="lazy">
+          <button class="play" type="button" aria-label="Play: Who Will WIN Eurovision Asia 2026?!"></button>
+        </div>
+        <figcaption><b>Who Will WIN Eurovision Asia 2026?!</b><span>Prediction and commentary video</span></figcaption>
+      </figure>
+      <figure class="clip wide">
+        <div class="player">
+          <video src="reel.mp4" poster="reel.jpg" controls playsinline preload="none"></video>
+        </div>
+        <figcaption><b>Cinematic story edit</b><span>Color, pacing and animated captions</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2>What we do</h2>
+    <p class="sub">Everything between your raw footage and the upload button.</p>
+    <div class="grid3">
+      <div class="card"><h3>Long-form editing</h3><p>Tight cuts, jump cuts and pacing built for retention, so the video never drags.</p></div>
+      <div class="card"><h3>Memes, zooms and SFX</h3><p>The internet-culture layer: meme inserts, punch-ins, sound design and on-screen jokes that land.</p></div>
+      <div class="card"><h3>Captions and graphics</h3><p>Animated captions, text pop-ups, lower thirds and simple motion graphics.</p></div>
+      <div class="card"><h3>Color and audio</h3><p>Clean, consistent color and leveled audio so every video looks and sounds the same.</p></div>
+      <div class="card"><h3>Shorts from your videos</h3><p>Vertical clips cut from your long-form uploads, ready for Shorts, TikTok and Reels.</p></div>
+      <div class="card"><h3>Your style, kept</h3><p>We learn your format and references, then stay consistent video after video.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="sub">Simple and predictable.</p>
+    <div class="grid3">
+      <div class="card"><span class="num">01</span><h3>Send footage</h3><p>Share your raw files and any references through Google Drive, Dropbox or a link you already use.</p></div>
+      <div class="card"><span class="num">02</span><h3>We edit</h3><p>You get a first cut with a clear delivery date agreed up front.</p></div>
+      <div class="card"><span class="num">03</span><h3>Revise and upload</h3><p>Leave notes, we apply the revisions, and you get the final file ready to publish.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Ready to stop editing?</h2>
+    <p class="sub">Send us a link to your channel and tell us what you need. We will reply with a quote and a turnaround time.</p>
+    <p class="mail">victor@arcoslab.com</p>
+    <a class="btn" href="mailto:victor@arcoslab.com?subject=Video%20editing">Email us</a>
+  </div>
+</section>
+
+<footer>&copy; <span id="y">2026</span> Naokius. Video editing for YouTube creators.</footer>
+
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+document.querySelectorAll('[data-yt]').forEach(p=>{
+  p.querySelector('.play').addEventListener('click',()=>{
+    const f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+p.dataset.yt+'?autoplay=1&rel=0';
+    f.title=p.querySelector('.play').getAttribute('aria-label').replace('Play: ','');
+    f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    f.allowFullscreen=true;
+    p.replaceChildren(f);
+  });
+});
+</script>
+</body>
+</html>
