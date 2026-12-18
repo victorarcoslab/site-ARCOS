@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARCOS LAB | Architectural Visualization</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LYLXTXR5RM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-LYLXTXR5RM');
+    </script>
+
+    <!-- Favicon Minimalista -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231a1a1a'/><text x='50%' y='55%' font-family='Montserrat, sans-serif' font-weight='600' font-size='58' fill='%23ffffff' dominant-baseline='middle' text-anchor='middle'>A</text></svg>">
+    
+    <!-- Cartão de Pré-visualização para Redes Sociais e Mensagens -->
+    <meta property="og:title" content="ARCOS LAB | Architectural Visualization">
+    <meta property="og:description" content="Arcos Lab is a boutique architectural visualization studio dedicated to crafting evocative, light-driven imagery for architects and developers.">
+    <meta property="og:image" content="https://arcoslab.com/renders/white-house-apartment/capa.jpg">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * { box-sizing: border-box; }
+        
+        body { 
+            margin: 0; 
+            background-color: #ffffff; 
+            color: #1a1a1a; 
+            font-family: 'Montserrat', sans-serif; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            min-height: 100vh; 
+            -webkit-font-smoothing: antialiased;
+            animation: pageFadeIn 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+        }
+
+        @keyframes pageFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .content-wrapper { 
+            width: 100%; 
+            max-width: 1200px; 
+            padding: 0 20px; 
+            display: flex; 
+            flex-direction: column; 
+            flex-grow: 1; 
+        }
+        
+        header { 
+            width: 100%; 
+            padding: 80px 0 25px; 
+            text-align: center; 
+        }
+
+        h1 { 
+            font-size: clamp(2rem, 5vw, 3rem); 
+            font-weight: 600; 
+            margin: 0; 
+            letter-spacing: 2px; 
+        }
+
+        h2 { 
+            font-size: clamp(0.9rem, 2vw, 1rem); 
+            font-weight: 300; 
+            letter-spacing: 4px; 
+            margin-top: 15px; 
+            color: #666666; 
+            text-transform: uppercase; 
+        }
+
+        /* Secção About no topo */
+        .about-section {
+            max-width: 720px;
+            margin: 20px auto 60px auto;
+            text-align: center;
+        }
+
+        .about-section p {
+            font-size: clamp(0.95rem, 1.8vw, 1.05rem);
+            font-weight: 300;
+            line-height: 1.7;
+            color: #555555;
+            margin: 0;
+        }
+
+        .portfolio-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); 
+            gap: 40px; 
+            width: 100%; 
+            margin-bottom: 80px; 
+        }
+        
+        .project-link { 
+            text-decoration: none; 
+            color: #1a1a1a; 
+            display: block; 
+            transition: opacity 0.3s ease; 
+        }
+
+        .project-link:active {
+            transform: scale(0.98);
+        }
+        
+        .image-box { 
+            width: 100%; 
+            overflow: hidden; 
+            background: #f4f4f4; 
+            aspect-ratio: 4 / 3; 
+        }
+
+        .image-box img { 
+            width: 100%; 
+            height: 100%; 
+            object-fit: cover; 
+            display: block; 
+            transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.3s ease; 
+        }
+
+        .project-link:hover .image-box img { 
+            transform: scale(1.04); 
+            filter: brightness(0.95);
+        }
+        
+        .project-title { 
+            margin-top: 15px; 
+            font-weight: 600; 
+            font-size: 1.1rem; 
+            text-align: center; 
+            text-transform: uppercase; 
+            letter-spacing: 1px; 
+            transition: color 0.3s ease; 
+        }
+
+        .project-link:hover .project-title {
+            color: #666666;
+        }
+
+        footer { 
+            padding: 30px 0 60px; 
+            text-align: center; 
+            font-size: 0.9rem; 
+            margin-top: auto; 
+            width: 100%; 
+        }
+
+        footer a { 
+            color: #1a1a1a; 
+            font-weight: 400; 
+            text-decoration: none; 
+            transition: color 0.3s; 
+            border-bottom: 1px solid transparent; 
+            padding-bottom: 3px; 
+        }
+
+        footer a:hover { 
+            color: #666666; 
+            border-bottom: 1px solid #666666; 
+        }
+    </style>
+</head>
+<body>
+
+    <div class="content-wrapper">
+        <header>
+            <h1>ARCOS LAB</h1>
+            <h2>Architectural Visualization</h2>
+        </header>
+
+        <!-- Secção About reposicionada no topo -->
+        <div class="about-section">
+            <p>Arcos Lab is a boutique architectural visualization studio dedicated to crafting evocative, light-driven imagery for architects, interior designers, and real estate developers worldwide.</p>
+        </div>
+
+        <div class="portfolio-grid">
+            
+            <a href="white-house-apartment/index.html" class="project-link">
+                <div class="image-box">
+                    <img src="white-house-apartment/capa.jpg" alt="White House Apartment Rendering">
+                </div>
+                <div class="project-title">White House Apartment</div>
+            </a>
+
+            <a href="paraguay-house/index.html" class="project-link">
+                <div class="image-box">
+                    <img src="paraguay-house/capa.jpg" alt="Paraguay House Archviz">
+                </div>
+                <div class="project-title">Paraguay House</div>
+            </a>
+            
+            <a href="presidente-prudente-house/index.html" class="project-link">
+                <div class="image-box">
+                    <img src="presidente-prudente-house/capa.jpg" alt="Presidente Prudente House Archviz">
+                </div>
+                <div class="project-title">Presidente Prudente House</div>
+            </a>
+
+            <a href="cc-arq-office/index.html" class="project-link">
+                <div class="image-box">
+                    <img src="cc-arq-office/capa.jpg" alt="CC Arq Office Rendering">
+                </div>
+                <div class="project-title">CC Arq Office</div>
+            </a>
+
+        </div>
+
+        <footer>
+            <p><a href="https://instagram.com/arq.arcoslab" target="_blank" rel="noopener">@arq.arcoslab</a></p>
+        </footer>
+    </div>
+
+</body>
+</html>
