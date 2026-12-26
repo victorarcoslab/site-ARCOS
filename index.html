@@ -217,7 +217,7 @@ footer nav{flex-wrap:wrap;gap:4px 28px}
     <div class="lado">
       <h2>Conte o que você quer transformar.</h2>
       <p>Com estas informações já conseguimos começar a conversa. Se tiver planta ou fotos do espaço, envie junto com a mensagem.</p>
-      <p>Prefere escrever direto?<br><a href="mailto:victor@arcoslab.com">victor@arcoslab.com</a></p>
+      <p>Prefere falar direto?<br><a href="https://wa.me/5511976347250" target="_blank" rel="noopener">WhatsApp (11) 97634-7250</a><br><a href="mailto:victor@arcoslab.com">victor@arcoslab.com</a></p>
     </div>
     <form id="pedido">
       <label for="nome">Seu nome<input id="nome" name="nome" autocomplete="name" required></label>
@@ -238,14 +238,14 @@ footer nav{flex-wrap:wrap;gap:4px 28px}
     <a class="marca" href="#inicio"><svg aria-hidden="true"><use href="#arco"/></svg>Arcos</a>
     <p>Mobiliário sob medida<br>São Paulo, SP</p>
     <p>Imagens: projetos 3D do estúdio Arcos Lab.</p>
-    <nav aria-label="Rodapé"><a href="mailto:victor@arcoslab.com">victor@arcoslab.com</a><a href="studio/" lang="en">Architectural visualization</a></nav>
+    <nav aria-label="Rodapé"><a href="https://wa.me/5511976347250" target="_blank" rel="noopener">(11) 97634-7250</a><a href="mailto:victor@arcoslab.com">victor@arcoslab.com</a><a href="studio/" lang="en">Architectural visualization</a></nav>
   </div>
 </footer>
 
 <script>
 {
-  // Número com DDI e DDD, só dígitos (ex.: 55119XXXXXXXX). Vazio: o pedido vai por e-mail.
-  const WHATSAPP = '';
+  // Número com DDI e DDD, só dígitos. Vazio: o pedido vai por e-mail.
+  const WHATSAPP = '5511976347250';
   const EMAIL = 'victor@arcoslab.com';
   const $ = id => document.getElementById(id);
 
@@ -271,11 +271,16 @@ footer nav{flex-wrap:wrap;gap:4px 28px}
       d.get('ideia') && `Ideia: ${d.get('ideia')}`
     ].filter(Boolean).join('\n');
     if (window.gtag) gtag('event', 'generate_lead');
-    location.href = WHATSAPP
+    const link = document.createElement('a');
+    link.href = WHATSAPP
       ? `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto)}`
       : `mailto:${EMAIL}?subject=${encodeURIComponent('Projeto de mobiliário sob medida')}&body=${encodeURIComponent(texto)}`;
+    if (WHATSAPP) { link.target = '_blank'; link.rel = 'noopener'; }
+    document.body.append(link);
+    link.click();
+    link.remove();
     $('aviso').textContent = WHATSAPP
-      ? 'Abrimos o WhatsApp com a sua mensagem. Falta só tocar em enviar.'
+      ? 'Abrimos o WhatsApp com a sua mensagem. Falta só tocar em enviar. Se nada aparecer, chame no (11) 97634-7250.'
       : `Abrimos o seu e-mail com a mensagem pronta. Se nada aparecer, escreva para ${EMAIL}.`;
   });
 }
