@@ -1,231 +1,284 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ARCOS LAB | Architectural Visualization</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arcos | Mobiliário sob medida</title>
+<meta name="description" content="Móveis planejados e mobiliário sob medida em São Paulo. Projeto personalizado, design contemporâneo e atendimento próximo, do primeiro desenho à montagem.">
+<link rel="canonical" href="https://arcoslab.com/">
+<meta property="og:title" content="Arcos | Mobiliário sob medida">
+<meta property="og:description" content="Sofisticação que transforma espaços. Mobiliário sob medida em São Paulo.">
+<meta property="og:image" content="https://arcoslab.com/img/estante.jpg">
+<meta property="og:url" content="https://arcoslab.com/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/icone.svg">
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LYLXTXR5RM"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LYLXTXR5RM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LYLXTXR5RM');
+</script>
 
-      gtag('config', 'G-LYLXTXR5RM');
-    </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--creme:#ede6da;--claro:#f6f2ea;--tinta:#161613;--texto:#4b463e;--moldura:#9d8875;--oliva:#3b4029}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--creme);color:var(--tinta);font:400 17px/1.6 "Albert Sans",system-ui,sans-serif;overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3,p,ol,ul,figure,fieldset{margin:0;padding:0}
+h1,h2{font-weight:300;letter-spacing:-.025em;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(40px,4.1vw,60px)}
+h2{font-size:clamp(32px,3.9vw,52px)}
+h3{font-size:20px;font-weight:500;line-height:1.3}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--tinta);outline-offset:3px}
+.faixa{padding:clamp(64px,8vw,120px) max(5vw,20px)}
+.dentro{max-width:1320px;margin:auto}
+.botao{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border:1px solid var(--tinta);background:var(--tinta);color:var(--claro);font:500 16px/1.2 "Albert Sans",system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.botao:hover{background:transparent;color:var(--tinta)}
 
-    <!-- Favicon Minimalista -->
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231a1a1a'/><text x='50%' y='55%' font-family='Montserrat, sans-serif' font-weight='600' font-size='58' fill='%23ffffff' dominant-baseline='middle' text-anchor='middle'>A</text></svg>">
-    
-    <!-- Cartão de Pré-visualização para Redes Sociais e Mensagens -->
-    <meta property="og:title" content="ARCOS LAB | Architectural Visualization">
-    <meta property="og:description" content="Arcos Lab is a boutique architectural visualization studio dedicated to crafting evocative, light-driven imagery for architects and developers.">
-    <meta property="og:image" content="https://arcoslab.com/white-house-apartment/capa.jpg">
-    <meta property="og:type" content="website">
+.topo{position:sticky;top:0;z-index:5;background:var(--creme);display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px max(5vw,20px)}
+.marca{display:flex;align-items:center;gap:14px;text-decoration:none;font-size:23px;font-weight:500;letter-spacing:-.01em}
+.marca svg{width:44px;height:44px;border:1.5px solid var(--moldura);padding:7px}
+nav{display:flex;align-items:center;gap:32px;font-size:16px}
+nav a:not(.botao){text-decoration:none;padding:12px 0}
+nav a:not(.botao):hover{text-decoration:underline;text-underline-offset:6px}
+nav .botao{min-height:46px;padding:0 22px}
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+.abertura{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);min-height:min(760px,calc(100svh - 74px))}
+.abertura div{padding:48px clamp(24px,4vw,64px) clamp(40px,5vw,72px) max(5vw,20px);display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:26px}
+.abertura p{color:var(--texto);font-size:18px;max-width:38ch}
+.abertura img{object-position:30% 50%}
 
-    <style>
-        * { box-sizing: border-box; }
-        
-        body { 
-            margin: 0; 
-            background-color: #ffffff; 
-            color: #1a1a1a; 
-            font-family: 'Montserrat', sans-serif; 
-            display: flex; 
-            flex-direction: column; 
-            align-items: center; 
-            min-height: 100vh; 
-            -webkit-font-smoothing: antialiased;
-            animation: pageFadeIn 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
-        }
+.cab{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px 60px;align-items:end;margin-bottom:clamp(32px,4vw,56px)}
+.cab p{color:var(--texto);max-width:46ch}
 
-        @keyframes pageFadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(12px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
+.grade{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(28px,3vw,44px) clamp(14px,1.6vw,24px)}
+.grade figure{grid-column:span 4}
+.grade .g7{grid-column:span 7}.grade .g5{grid-column:span 5}.grade .g12{grid-column:span 12}
+.grade .foto{height:clamp(240px,34vw,470px);overflow:hidden}
+.grade .g12 .foto{height:clamp(240px,42vw,620px)}
+figcaption{padding-top:14px;color:var(--texto);font-size:16px;line-height:1.5}
+figcaption b{display:block;color:var(--tinta);font-size:20px;font-weight:500}
 
-        .content-wrapper { 
-            width: 100%; 
-            max-width: 1200px; 
-            padding: 0 20px; 
-            display: flex; 
-            flex-direction: column; 
-            flex-grow: 1; 
-        }
-        
-        header { 
-            width: 100%; 
-            padding: 80px 0 25px; 
-            text-align: center; 
-        }
+.detalhe{background:var(--claro)}
+.detalhe .dentro{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:clamp(28px,4vw,64px);align-items:center}
+.movel{position:relative;aspect-ratio:1280/688;overflow:hidden}
+.movel img{position:absolute;inset:0}
+.movel img+img{opacity:0;transition:opacity .7s}
+.movel.aberta img+img{opacity:1}
+.detalhe p{color:var(--texto);margin:20px 0 30px}
 
-        h1 { 
-            font-size: clamp(2rem, 5vw, 3rem); 
-            font-weight: 600; 
-            margin: 0; 
-            letter-spacing: 2px; 
-        }
+.promessa{background:var(--oliva);color:#f3eee2}
+.promessa ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(20px,3vw,48px);margin-top:clamp(40px,5vw,72px)}
+.promessa li{border-top:1px solid #8b8f72;padding-top:20px}
+.promessa li p{margin-top:8px;color:#d9d6c3;font-size:16px}
 
-        h2 { 
-            font-size: clamp(0.9rem, 2vw, 1rem); 
-            font-weight: 300; 
-            letter-spacing: 4px; 
-            margin-top: 15px; 
-            color: #666666; 
-            text-transform: uppercase; 
-        }
+.passos{list-style:none;border-bottom:1px solid var(--moldura)}
+.passos li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px 60px;border-top:1px solid var(--moldura);padding:24px 0}
+.passos h3{font-size:clamp(22px,2.2vw,28px);font-weight:400}
+.passos p{color:var(--texto);max-width:60ch}
 
-        /* Secção About no topo */
-        .about-section {
-            max-width: 720px;
-            margin: 20px auto 60px auto;
-            text-align: center;
-        }
+.contato{background:var(--claro)}
+.contato .dentro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px clamp(32px,6vw,96px)}
+.contato .lado p{color:var(--texto);margin:20px 0;max-width:40ch}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+label,legend{font-weight:500;font-size:16px}
+input:not([type=checkbox]),select,textarea{display:block;width:100%;margin-top:8px;min-height:52px;padding:12px 14px;border:1px solid var(--moldura);border-radius:0;background:#fff;color:var(--tinta);font:400 16px/1.4 "Albert Sans",system-ui,sans-serif}
+textarea{min-height:112px;resize:vertical}
+fieldset{border:0}
+.todo{grid-column:1/-1}
+.opcoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.opcoes label{position:relative;display:flex;align-items:center;min-height:46px;padding:0 18px;border:1px solid var(--moldura);background:#fff;font-weight:400;cursor:pointer}
+.opcoes input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.opcoes label:has(:checked){background:var(--tinta);border-color:var(--tinta);color:var(--claro)}
+.opcoes label:has(:focus-visible){outline:2px solid var(--tinta);outline-offset:3px}
+#aviso{color:var(--texto);font-size:15px}
+#aviso:empty{display:none}
 
-        .about-section p {
-            font-size: clamp(0.95rem, 1.8vw, 1.05rem);
-            font-weight: 300;
-            line-height: 1.7;
-            color: #555555;
-            margin: 0;
-        }
+footer{background:var(--tinta);color:#e9e2d5;padding:56px max(5vw,20px)}
+footer .dentro{display:flex;flex-wrap:wrap;gap:28px 64px;justify-content:space-between;align-items:center}
+footer .marca svg{border-color:var(--moldura)}
+footer p,footer nav{font-size:15px;color:#c9c0b1}
+footer nav{flex-wrap:wrap;gap:4px 28px}
 
-        .portfolio-grid { 
-            display: grid; 
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); 
-            gap: 40px; 
-            width: 100%; 
-            margin-bottom: 80px; 
-        }
-        
-        .project-link { 
-            text-decoration: none; 
-            color: #1a1a1a; 
-            display: block; 
-            transition: opacity 0.3s ease; 
-        }
-
-        .project-link:active {
-            transform: scale(0.98);
-        }
-        
-        .image-box { 
-            width: 100%; 
-            overflow: hidden; 
-            background: #f4f4f4; 
-            aspect-ratio: 4 / 3; 
-        }
-
-        .image-box img { 
-            width: 100%; 
-            height: 100%; 
-            object-fit: cover; 
-            display: block; 
-            transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.3s ease; 
-        }
-
-        .project-link:hover .image-box img { 
-            transform: scale(1.04); 
-            filter: brightness(0.95);
-        }
-        
-        .project-title { 
-            margin-top: 15px; 
-            font-weight: 600; 
-            font-size: 1.1rem; 
-            text-align: center; 
-            text-transform: uppercase; 
-            letter-spacing: 1px; 
-            transition: color 0.3s ease; 
-        }
-
-        .project-link:hover .project-title {
-            color: #666666;
-        }
-
-        footer { 
-            padding: 30px 0 60px; 
-            text-align: center; 
-            font-size: 0.9rem; 
-            margin-top: auto; 
-            width: 100%; 
-        }
-
-        footer a { 
-            color: #1a1a1a; 
-            font-weight: 400; 
-            text-decoration: none; 
-            transition: color 0.3s; 
-            border-bottom: 1px solid transparent; 
-            padding-bottom: 3px; 
-        }
-
-        footer a:hover { 
-            color: #666666; 
-            border-bottom: 1px solid #666666; 
-        }
-    </style>
+@media(max-width:860px){
+  .topo nav a:not(.botao){display:none}
+  .abertura{grid-template-columns:minmax(0,1fr);min-height:0}
+  .abertura img{order:-1;height:min(52svh,460px)}
+  .abertura div{padding:32px max(5vw,20px) 56px}
+  .cab,.detalhe .dentro,.contato .dentro{grid-template-columns:minmax(0,1fr)}
+  .promessa ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grade .g5,.grade .g7,.grade figure{grid-column:span 6}
+  .grade .g12{grid-column:1/-1}
+  .grade figure:last-child{grid-column:1/-1}
+  .passos li{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:560px){
+  .grade .g5,.grade .g7,.grade figure,.grade .g12{grid-column:1/-1}
+  .grade .foto,.grade .g12 .foto{height:68vw}
+  .promessa ul,form{grid-template-columns:minmax(0,1fr)}
+  .movel{aspect-ratio:1/1}.movel img{object-position:72% 50%}
+  form .botao{width:100%}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arco" viewBox="0 0 340 340"><path fill="currentColor" fill-rule="evenodd" d="M331 8L244 32L272 54L88 236L65 233L45 54L162 72L199 108L220 86L175 41L50 33L26 10L14 23L32 45L54 237L9 283L50 287L55 328L103 284L291 313L312 331L324 318L301 296L300 166L253 118L231 140L268 179L280 300L105 273L102 250L286 68L308 96Z"/></symbol></svg>
 
-    <div class="content-wrapper">
-        <header>
-            <h1>ARCOS LAB</h1>
-            <h2>Architectural Visualization</h2>
-        </header>
+<header class="topo">
+  <a class="marca" href="#inicio"><svg aria-hidden="true"><use href="#arco"/></svg>Arcos</a>
+  <nav aria-label="Principal">
+    <a href="#ambientes">Ambientes</a>
+    <a href="#processo">Como trabalhamos</a>
+    <a class="botao" href="#contato">Solicitar projeto</a>
+  </nav>
+</header>
 
-        <!-- Secção About reposicionada no topo -->
-        <div class="about-section">
-            <p>Arcos Lab is a boutique architectural visualization studio dedicated to crafting evocative, light-driven imagery for architects, interior designers, and real estate developers worldwide.</p>
-        </div>
+<main id="inicio">
+<section class="abertura">
+  <div>
+    <h1>Sofisticação que transforma espaços.</h1>
+    <p>Mobiliário sob medida para casas, apartamentos e escritórios em São Paulo, do primeiro desenho à montagem.</p>
+    <a class="botao" href="#contato">Solicitar projeto</a>
+  </div>
+  <img src="img/estante.jpg" width="1280" height="754" fetchpriority="high" alt="Sala com estante de madeira clara do piso ao teto, com nichos, painel de TV e portas ripadas">
+</section>
 
-        <div class="portfolio-grid">
-            
-            <a href="white-house-apartment/index.html" class="project-link">
-                <div class="image-box">
-                    <img src="white-house-apartment/capa.jpg" alt="White House Apartment Rendering">
-                </div>
-                <div class="project-title">White House Apartment</div>
-            </a>
-
-            <a href="paraguay-house/index.html" class="project-link">
-                <div class="image-box">
-                    <img src="paraguay-house/capa.jpg" alt="Paraguay House Archviz">
-                </div>
-                <div class="project-title">Paraguay House</div>
-            </a>
-            
-            <a href="presidente-prudente-house/index.html" class="project-link">
-                <div class="image-box">
-                    <img src="presidente-prudente-house/capa.jpg" alt="Presidente Prudente House Archviz">
-                </div>
-                <div class="project-title">Presidente Prudente House</div>
-            </a>
-
-            <a href="cc-arq-office/index.html" class="project-link">
-                <div class="image-box">
-                    <img src="cc-arq-office/capa.jpg" alt="CC Arq Office Rendering">
-                </div>
-                <div class="project-title">CC Arq Office</div>
-            </a>
-
-        </div>
-
-        <footer>
-            <p><a href="mailto:victor@arcoslab.com">victor@arcoslab.com</a></p>
-        </footer>
+<section class="faixa" id="ambientes">
+  <div class="dentro">
+    <div class="cab">
+      <h2>Cada ambiente pede um desenho próprio.</h2>
+      <p>Partimos das medidas da sua casa e do jeito como você vive nela. Pode ser um único móvel ou o apartamento inteiro.</p>
     </div>
+    <div class="grade">
+      <figure class="g7"><div class="foto"><img loading="lazy" src="img/cozinha.jpg" alt="Cozinha em L com armários de madeira clara até o teto"></div><figcaption><b>Cozinhas</b>Armários até o teto, torre para eletrodomésticos e bancada na altura certa para você.</figcaption></figure>
+      <figure class="g5"><div class="foto"><img loading="lazy" src="img/closet.jpg" alt="Closet de madeira com prateleiras e cabideiros dos dois lados"></div><figcaption><b>Closets e armários</b>Cabideiros, prateleiras e gavetas divididos conforme o que você guarda.</figcaption></figure>
+      <figure class="g12"><div class="foto"><img loading="lazy" src="img/painel.jpg" alt="Parede inteira de painel ripado de madeira com TV, nichos e passagem integrada"></div><figcaption><b>Salas e painéis</b>Estantes, painéis e móveis de TV que organizam a parede toda, com fiação escondida.</figcaption></figure>
+      <figure><div class="foto"><img loading="lazy" src="img/quarto.jpg" alt="Quarto com armários e nicho de madeira emoldurando um sofá-cama"></div><figcaption><b>Quartos</b>Cabeceiras, armários e nichos que aproveitam cada parede.</figcaption></figure>
+      <figure><div class="foto"><img loading="lazy" src="img/banheiro.jpg" alt="Banheiro com painel vazado de madeira e bancada suspensa"></div><figcaption><b>Banheiros</b>Gabinetes, espelheiras e painéis para áreas úmidas.</figcaption></figure>
+      <figure><div class="foto"><img loading="lazy" src="img/varanda.jpg" alt="Varanda gourmet com armários de madeira, churrasqueira e mesa de jantar"></div><figcaption><b>Varandas gourmet</b>Armários e bancadas para receber bem.</figcaption></figure>
+    </div>
+  </div>
+</section>
 
+<section class="faixa detalhe">
+  <div class="dentro">
+    <div class="movel" id="movel">
+      <img loading="lazy" src="img/cristaleira-fechada.jpg" alt="Cristaleira de madeira com portas de vidro canelado e oito gavetas, fechada">
+      <img loading="lazy" src="img/cristaleira-aberta.jpg" alt="" id="aberta">
+    </div>
+    <div>
+      <h2>Bonito fechado. Pensado por dentro.</h2>
+      <p>Nesta cristaleira, o vidro canelado suaviza o que está guardado e as portas se recolhem nas laterais para deixar as prateleiras livres.</p>
+      <button class="botao" id="abrir" type="button" aria-pressed="false">Abrir as portas</button>
+    </div>
+  </div>
+</section>
+
+<section class="faixa promessa">
+  <div class="dentro">
+    <h2>O cuidado de um móvel de autor, com um processo claro.</h2>
+    <ul>
+      <li><h3>Projeto personalizado</h3><p>Desenhado para o seu espaço e a sua rotina, sem módulos de catálogo.</p></li>
+      <li><h3>Design contemporâneo</h3><p>Linhas limpas, madeira em evidência e proporções que envelhecem bem.</p></li>
+      <li><h3>Atendimento próximo</h3><p>Você fala com quem desenha o seu projeto, do começo ao fim.</p></li>
+      <li><h3>Fabricação especializada</h3><p>Cada peça é produzida sob medida, a partir do projeto aprovado por você.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="faixa" id="processo">
+  <div class="dentro">
+    <div class="cab">
+      <h2>Você vê o ambiente pronto antes de fabricar.</h2>
+      <p>O projeto é apresentado em imagens 3D realistas, como as deste site. Assim, as decisões acontecem antes da produção.</p>
+    </div>
+    <ol class="passos">
+      <li><h3>Conversa inicial</h3><p>Entendemos o que você precisa, o estilo que procura e quanto pretende investir.</p></li>
+      <li><h3>Projeto em 3D</h3><p>Você recebe o desenho dos móveis e as imagens do ambiente, com acabamentos e ferragens propostos.</p></li>
+      <li><h3>Medição técnica</h3><p>Conferimos no local paredes, pontos elétricos e hidráulicos. Com as medidas confirmadas, fechamos o valor final.</p></li>
+      <li><h3>Fabricação</h3><p>Os móveis são produzidos a partir do projeto executivo aprovado.</p></li>
+      <li><h3>Montagem</h3><p>Instalamos, regulamos portas e gavetas e revisamos tudo com você.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="faixa contato" id="contato">
+  <div class="dentro">
+    <div class="lado">
+      <h2>Conte o que você quer transformar.</h2>
+      <p>Com estas informações já conseguimos começar a conversa. Se tiver planta ou fotos do espaço, envie junto com a mensagem.</p>
+      <p>Prefere escrever direto?<br><a href="mailto:victor@arcoslab.com">victor@arcoslab.com</a></p>
+    </div>
+    <form id="pedido">
+      <label for="nome">Seu nome<input id="nome" name="nome" autocomplete="name" required></label>
+      <label for="bairro">Bairro ou cidade<input id="bairro" name="bairro" autocomplete="address-level2" required></label>
+      <fieldset class="todo"><legend>Quais ambientes?</legend><div class="opcoes" id="opcoes"></div></fieldset>
+      <label class="todo" for="fase">Em que fase está o imóvel?
+        <select id="fase" name="fase"><option>Já moro no imóvel</option><option>Em obra ou reforma</option><option>Vou receber as chaves</option><option>Ainda estou pesquisando</option></select></label>
+      <label class="todo" for="ideia">O que você imagina?<textarea id="ideia" name="ideia"></textarea></label>
+      <div class="todo"><button class="botao" id="enviar">Enviar</button></div>
+      <p class="todo" id="aviso" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="dentro">
+    <a class="marca" href="#inicio"><svg aria-hidden="true"><use href="#arco"/></svg>Arcos</a>
+    <p>Mobiliário sob medida<br>São Paulo, SP</p>
+    <p>Imagens: projetos 3D do estúdio Arcos Lab.</p>
+    <nav aria-label="Rodapé"><a href="mailto:victor@arcoslab.com">victor@arcoslab.com</a><a href="studio/" lang="en">Architectural visualization</a></nav>
+  </div>
+</footer>
+
+<script>
+{
+  // Número com DDI e DDD, só dígitos (ex.: 55119XXXXXXXX). Vazio: o pedido vai por e-mail.
+  const WHATSAPP = '';
+  const EMAIL = 'victor@arcoslab.com';
+  const $ = id => document.getElementById(id);
+
+  $('opcoes').innerHTML = ['Cozinha','Sala','Quarto','Closet','Banheiro','Varanda','Escritório','Imóvel completo']
+    .map((a, i) => `<label for="amb${i}"><input type="checkbox" id="amb${i}" name="ambiente" value="${a}">${a}</label>`).join('');
+
+  $('abrir').addEventListener('click', e => {
+    const aberta = $('movel').classList.toggle('aberta');
+    e.currentTarget.textContent = aberta ? 'Fechar as portas' : 'Abrir as portas';
+    e.currentTarget.setAttribute('aria-pressed', aberta);
+    $('aberta').alt = aberta ? 'A mesma cristaleira com as portas abertas e as prateleiras à mostra' : '';
+  });
+
+  $('enviar').textContent = WHATSAPP ? 'Enviar pelo WhatsApp' : 'Enviar por e-mail';
+  $('pedido').addEventListener('submit', e => {
+    e.preventDefault();
+    const d = new FormData(e.target);
+    const texto = [
+      `Olá, sou ${d.get('nome')} e quero um projeto da Arcos.`,
+      `Local: ${d.get('bairro')}`,
+      `Ambientes: ${d.getAll('ambiente').join(', ') || 'a definir'}`,
+      `Fase: ${d.get('fase')}`,
+      d.get('ideia') && `Ideia: ${d.get('ideia')}`
+    ].filter(Boolean).join('\n');
+    if (window.gtag) gtag('event', 'generate_lead');
+    location.href = WHATSAPP
+      ? `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto)}`
+      : `mailto:${EMAIL}?subject=${encodeURIComponent('Projeto de mobiliário sob medida')}&body=${encodeURIComponent(texto)}`;
+    $('aviso').textContent = WHATSAPP
+      ? 'Abrimos o WhatsApp com a sua mensagem. Falta só tocar em enviar.'
+      : `Abrimos o seu e-mail com a mensagem pronta. Se nada aparecer, escreva para ${EMAIL}.`;
+  });
+}
+</script>
 </body>
 </html>
