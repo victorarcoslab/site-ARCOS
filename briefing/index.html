@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Briefing · arcos lab</title>
+<meta name="description" content="Briefing da consultoria de interiores arcos lab.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FAF8F4">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/estilo.css">
+<link rel="stylesheet" href="/assets/briefing.css">
+</head>
+<body>
+
+<header class="topo" id="topo">
+  <div class="wrap">
+    <a class="marca" href="/" aria-label="arcos lab, início">
+      <span class="moldura"><svg viewBox="14 14 332 332" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M321.5 341.0L320.5 340.9L311.0 332.1L301.5 323.3L277.5 319.6L253.5 315.9L182.7 304.9L111.9 294.0L110.2 295.0L108.5 295.9L87.0 317.4L65.6 338.9L65.3 338.7L65.1 338.4L63.0 318.5L60.8 298.5L60.2 297.8L59.5 297.2L41.5 295.5L23.5 293.8L21.2 293.1L18.8 292.4L41.4 270.3L64.0 248.1L64.0 245.0L64.0 241.8L58.5 195.2L53.1 148.5L51.0 129.0L48.9 109.5L45.9 83.5L43.0 57.5L42.4 55.2L41.9 52.9L33.0 42.9L24.0 32.9L24.0 32.1L24.0 31.3L29.4 26.1L34.9 21.0L36.2 21.0L37.5 21.0L48.0 32.2L58.6 43.3L87.0 45.1L115.5 46.9L147.1 49.0L178.7 51.0L182.1 51.0L185.4 51.0L208.1 73.7L230.9 96.3L229.7 98.0L228.5 99.6L218.7 109.0L208.9 118.4L190.7 100.3L172.5 82.2L156.0 79.5L139.5 76.9L99.0 70.4L58.5 64.0L56.6 64.0L54.7 64.0L55.4 69.8L56.1 75.5L61.0 119.5L66.0 163.5L70.6 203.5L75.2 243.5L75.9 244.2L76.5 244.9L87.6 245.6L98.6 246.3L176.1 169.4L253.5 92.5L267.8 78.5L282.0 64.6L282.0 63.5L281.9 62.5L267.7 52.6L253.6 42.7L267.5 38.7L281.5 34.8L311.2 26.6L341.0 18.3L341.0 19.2L341.0 20.2L330.5 60.3L320.0 100.5L319.2 103.5L318.4 106.5L309.8 95.0L301.3 83.5L299.5 80.8L297.8 78.0L296.6 78.0L295.5 78.1L203.7 169.3L111.9 260.5L112.9 271.3L113.8 282.2L114.4 282.7L115.0 283.3L152.7 289.1L190.5 295.0L238.7 302.5L286.9 310.0L288.6 310.0L290.3 310.0L289.7 303.8L289.0 297.5L287.0 276.0L285.0 254.5L282.0 222.5L278.9 190.5L278.2 188.8L277.5 187.0L259.1 168.4L240.7 149.8L251.3 139.4L262.0 129.0L262.7 129.0L263.5 129.0L287.0 152.5L310.4 175.9L310.8 240.7L311.2 305.5L322.8 317.2L334.5 329.0L328.5 335.0L322.6 341.0L321.5 341.0Z"/></svg></span>
+      <span class="nome"><b>arcos</b><i>lab</i></span>
+    </a>
+    <span class="salvo" id="salvo"></span>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="bf-topo">
+    <p class="rotulo">Briefing · consultoria de interiores</p>
+    <h1>Vamos conhecer<br><b>você e o seu espaço.</b></h1>
+    <p class="sub">São seis etapas. As respostas de texto ficam salvas neste aparelho enquanto você preenche, então dá para parar e voltar depois. Fotos e vídeo precisam ser enviados na mesma visita. O pagamento é liberado quando tudo estiver completo.</p>
+  </div>
+
+  <form class="bf" id="form" novalidate>
+    <aside>
+      <div class="barra"><i id="barra" style="width:0"></i></div>
+      <ol class="etapas" id="etapas">
+        <li data-i="0"><span class="n">01</span>Você e o ambiente</li>
+        <li data-i="1"><span class="n">02</span>O espaço</li>
+        <li data-i="2"><span class="n">03</span>Rotina</li>
+        <li data-i="3"><span class="n">04</span>Estilo e orçamento</li>
+        <li data-i="4"><span class="n">05</span>Medidas e fotos</li>
+        <li data-i="5"><span class="n">06</span>Revisão e pagamento</li>
+      </ol>
+    </aside>
+
+    <div>
+    <!-- 01 -->
+    <section class="passo" data-passo="0">
+      <p class="rotulo">Etapa 01 de 06</p>
+      <h2 style="margin-top:12px">Você e <b>o ambiente</b></h2>
+      <p class="intro">Para falarmos com você e saber qual cômodo vamos projetar.</p>
+
+      <div class="campo"><label for="nome">Nome completo</label><input type="text" id="nome" name="nome" autocomplete="name" required><p class="erro-msg">Informe seu nome.</p></div>
+      <div class="campo linha2">
+        <div><label class="sub-label" for="email">E-mail</label><input type="email" id="email" name="email" autocomplete="email" required></div>
+        <div><label class="sub-label" for="whats">WhatsApp com DDD</label><input type="tel" id="whats" name="whatsapp" autocomplete="tel" placeholder="(11) 90000-0000" required data-tel></div>
+        <p class="erro-msg" style="grid-column:1/-1">Confira o e-mail e o WhatsApp.</p>
+      </div>
+      <div class="campo linha2">
+        <div><label class="sub-label" for="cidade">Cidade do imóvel</label><input type="text" id="cidade" name="cidade" required></div>
+        <div><label class="sub-label" for="uf">Estado</label>
+          <select id="uf" name="uf" required><option value="">Selecione</option>
+            <option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option><option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option><option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option><option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option><option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option><option>SE</option><option>TO</option>
+          </select></div>
+        <p class="erro-msg" style="grid-column:1/-1">Informe cidade e estado.</p>
+      </div>
+      <div class="campo">
+        <span class="q">Qual ambiente vamos projetar?</span>
+        <div class="opcoes">
+          <label><input type="radio" name="comodo" value="Quarto" required><span>Quarto</span></label>
+          <label><input type="radio" name="comodo" value="Quarto de casal"><span>Quarto de casal</span></label>
+          <label><input type="radio" name="comodo" value="Quarto infantil"><span>Quarto infantil</span></label>
+          <label><input type="radio" name="comodo" value="Sala de estar"><span>Sala de estar</span></label>
+          <label><input type="radio" name="comodo" value="Sala de jantar"><span>Sala de jantar</span></label>
+          <label><input type="radio" name="comodo" value="Home office"><span>Home office</span></label>
+          <label><input type="radio" name="comodo" value="Cozinha"><span>Cozinha</span></label>
+          <label><input type="radio" name="comodo" value="Varanda"><span>Varanda</span></label>
+          <label><input type="radio" name="comodo" value="Ambientes integrados"><span>Ambientes integrados</span></label>
+          <label><input type="radio" name="comodo" value="Outro"><span>Outro</span></label>
+        </div>
+        <div class="cond" data-se="comodo=Outro|Ambientes integrados" hidden><input type="text" name="comodo_detalhe" placeholder="Qual? Ex.: sala de estar + cozinha" required></div>
+        <p class="erro-msg">Escolha o ambiente.</p>
+      </div>
+      <div class="campo">
+        <label for="area">Área aproximada do ambiente</label>
+        <span class="ajuda">Em ambientes integrados, some as áreas. Se não souber, multiplique largura por comprimento.</span>
+        <div class="unid" data-u="m²" style="max-width:220px"><input type="number" id="area" name="area_m2" min="2" max="300" step="0.1" inputmode="decimal" required></div>
+        <p class="preco-vivo" id="preco-vivo"></p>
+        <p class="erro-msg">Informe a área em m².</p>
+      </div>
+    </section>
+
+    <!-- 02 -->
+    <section class="passo" data-passo="1">
+      <p class="rotulo">Etapa 02 de 06</p>
+      <h2 style="margin-top:12px">O <b>espaço</b></h2>
+      <p class="intro">O que é possível fazer no imóvel e até onde você quer ir.</p>
+
+      <div class="campo"><span class="q">O imóvel é</span>
+        <div class="opcoes">
+          <label><input type="radio" name="posse" value="Próprio" required><span>Próprio</span></label>
+          <label><input type="radio" name="posse" value="Alugado"><span>Alugado</span></label>
+        </div><p class="erro-msg">Escolha uma opção.</p></div>
+
+      <div class="campo"><span class="q">Situação do imóvel</span>
+        <div class="opcoes">
+          <label><input type="radio" name="tipo_imovel" value="Novo, na planta ou recém-entregue" required><span>Novo, na planta ou recém-entregue</span></label>
+          <label><input type="radio" name="tipo_imovel" value="Usado"><span>Usado</span></label>
+          <label><input type="radio" name="tipo_imovel" value="Em reforma"><span>Em reforma</span></label>
+        </div><p class="erro-msg">Escolha uma opção.</p></div>
+
+      <div class="campo"><span class="q">Como os móveis grandes sobem?</span>
+        <div class="opcoes">
+          <label><input type="radio" name="acesso" value="Elevador que cabe móvel grande" required><span>Elevador que cabe móvel grande</span></label>
+          <label><input type="radio" name="acesso" value="Elevador pequeno"><span>Elevador pequeno</span></label>
+          <label><input type="radio" name="acesso" value="Só escada"><span>Só escada</span></label>
+        </div>
+        <input type="text" name="acesso_obs" placeholder="Observação (opcional): escada estreita, porta de entrada pequena…" style="margin-top:12px">
+        <p class="erro-msg">Escolha uma opção.</p></div>
+
+      <div class="campo"><span class="q">Quando você quer executar ou montar?</span>
+        <div class="opcoes">
+          <label><input type="radio" name="prazo" value="Logo depois da entrega do projeto" required><span>Logo depois do projeto</span></label>
+          <label><input type="radio" name="prazo" value="Em até 6 meses"><span>Em até 6 meses</span></label>
+          <label><input type="radio" name="prazo" value="Entre 6 e 12 meses"><span>Entre 6 e 12 meses</span></label>
+          <label><input type="radio" name="prazo" value="Sem data definida"><span>Sem data definida</span></label>
+        </div><p class="erro-msg">Escolha uma opção.</p></div>
+
+      <div class="campo" data-min-check="intervencao"><span class="q">O que você aceita mudar?</span><span class="ajuda">Marque tudo o que vale para você.</span>
+        <div class="opcoes">
+          <label><input type="checkbox" name="intervencao" value="Móveis e decoração"><span>Móveis e decoração</span></label>
+          <label><input type="checkbox" name="intervencao" value="Pintura"><span>Pintura</span></label>
+          <label><input type="checkbox" name="intervencao" value="Iluminação de sobrepor"><span>Iluminação de sobrepor</span></label>
+          <label><input type="checkbox" name="intervencao" value="Troca de piso ou revestimento"><span>Troca de piso ou revestimento</span></label>
+          <label><input type="checkbox" name="intervencao" value="Mudança de pontos de luz e tomada"><span>Mudança de pontos de luz e tomada</span></label>
+          <label><input type="checkbox" name="intervencao" value="Marcenaria planejada"><span>Marcenaria planejada</span></label>
+        </div><p class="erro-msg">Marque pelo menos uma opção.</p></div>
+    </section>
+
+    <!-- 03 -->
+    <section class="passo" data-passo="2">
+      <p class="rotulo">Etapa 03 de 06</p>
+      <h2 style="margin-top:12px">A sua <b>rotina</b></h2>
+      <p class="intro">Quanto mais concreto, melhor. Não existe resposta certa.</p>
+
+      <div class="campo"><label for="dia">O que acontece nesse ambiente no dia a dia?</label><span class="ajuda">Ex.: durmo, trabalho de casa duas vezes por semana, leio à noite.</span><textarea id="dia" name="dia_a_dia" required></textarea><p class="erro-msg">Conte um pouco da rotina.</p></div>
+      <div class="campo"><label for="quem">Quem usa o ambiente?</label><span class="ajuda">Idades, rotina de cada um e pets.</span><textarea id="quem" name="quem_usa" required></textarea><p class="erro-msg">Conte quem usa o ambiente.</p></div>
+      <div class="campo"><span class="q">Alguém precisa de cuidado especial ou ergonômico?</span>
+        <div class="opcoes">
+          <label><input type="radio" name="especial" value="Não" required><span>Não</span></label>
+          <label><input type="radio" name="especial" value="Sim"><span>Sim</span></label>
+        </div>
+        <div class="cond" data-se="especial=Sim" hidden><textarea name="especial_detalhe" placeholder="Conte qual" required></textarea></div>
+        <p class="erro-msg">Responda e, se for sim, conte qual.</p></div>
+      <div class="campo"><label for="guardar">O que hoje não tem onde guardar?</label><textarea id="guardar" name="sem_lugar" required></textarea><p class="erro-msg">Responda esta pergunta.</p></div>
+      <div class="campo" data-min-check="eletronicos"><span class="q">Eletrônicos previstos no ambiente</span>
+        <div class="opcoes">
+          <label><input type="checkbox" name="eletronicos" value="TV"><span>TV</span></label>
+          <label><input type="checkbox" name="eletronicos" value="Computador"><span>Computador</span></label>
+          <label><input type="checkbox" name="eletronicos" value="Som"><span>Som</span></label>
+          <label><input type="checkbox" name="eletronicos" value="Videogame"><span>Videogame</span></label>
+          <label><input type="checkbox" name="eletronicos" value="Nenhum"><span>Nenhum</span></label>
+        </div>
+        <div class="cond" data-se="eletronicos=TV" hidden><div class="unid" data-u="pol." style="max-width:220px"><input type="number" name="tv_polegadas" placeholder="Tamanho da TV" min="20" max="120" required></div></div>
+        <p class="erro-msg">Marque pelo menos uma opção e, se tiver TV, o tamanho.</p></div>
+      <div class="campo"><span class="q">Algum móvel atual vai ficar?</span>
+        <div class="opcoes">
+          <label><input type="radio" name="moveis_ficam" value="Não" required><span>Não</span></label>
+          <label><input type="radio" name="moveis_ficam" value="Sim"><span>Sim</span></label>
+        </div>
+        <div class="cond" data-se="moveis_ficam=Sim" hidden>
+          <div class="repetivel" data-rep="movel" data-min="1"></div>
+          <button type="button" class="mais" data-add="movel">+ Adicionar móvel</button>
+        </div>
+        <p class="erro-msg">Para cada móvel que fica, informe nome, medidas e uma foto.</p></div>
+      <div class="campo"><span class="q">Quanto tempo pretende ficar no imóvel?</span>
+        <div class="opcoes">
+          <label><input type="radio" name="tempo_imovel" value="Até 2 anos" required><span>Até 2 anos</span></label>
+          <label><input type="radio" name="tempo_imovel" value="De 2 a 5 anos"><span>De 2 a 5 anos</span></label>
+          <label><input type="radio" name="tempo_imovel" value="Mais de 5 anos"><span>Mais de 5 anos</span></label>
+          <label><input type="radio" name="tempo_imovel" value="Não sei"><span>Não sei</span></label>
+        </div><p class="erro-msg">Escolha uma opção.</p></div>
+      <div class="campo"><label for="incomoda">O que mais incomoda nesse ambiente hoje?</label><textarea id="incomoda" name="incomoda" required></textarea><p class="erro-msg">Responda esta pergunta.</p></div>
+      <div class="campo"><label for="decide">Quem decide o projeto junto com você?</label><span class="ajuda">Se for só você, escreva “só eu”.</span><input type="text" id="decide" name="decide_junto" required><p class="erro-msg">Responda esta pergunta.</p></div>
+    </section>
+
+    <!-- 04 -->
+    <section class="passo" data-passo="3">
+      <p class="rotulo">Etapa 04 de 06</p>
+      <h2 style="margin-top:12px">Estilo e <b>orçamento</b></h2>
+      <p class="intro">O que você ama, o que você não quer e quanto quer investir.</p>
+
+      <div class="campo"><label for="gosta">Cores e materiais que você gosta</label><textarea id="gosta" name="gosta" required></textarea><p class="erro-msg">Responda esta pergunta.</p></div>
+      <div class="campo"><label for="naoquer">Cores e materiais que você não quer</label><textarea id="naoquer" name="nao_quer" required></textarea><p class="erro-msg">Responda esta pergunta.</p></div>
+      <div class="campo upload" data-upload="inspiracao" data-min="3" data-max="5" data-legenda="Por que você escolheu esta imagem?" data-accept="image/*">
+        <span class="q">Imagens de inspiração</span><span class="ajuda">De 3 a 5 imagens. Em cada uma, escreva uma frase dizendo o que chamou sua atenção.</span>
+        <p class="erro-msg">Envie de 3 a 5 imagens, cada uma com a sua frase.</p></div>
+      <div class="campo upload" data-upload="nao_gosta" data-min="1" data-max="2" data-accept="image/*">
+        <span class="q">Imagens do que você não gosta</span><span class="ajuda">1 ou 2 imagens de ambientes que não têm a ver com você.</span>
+        <p class="erro-msg">Envie 1 ou 2 imagens.</p></div>
+      <div class="campo">
+        <span class="q">Orçamento para o ambiente</span>
+        <span class="ajuda">Quanto você pretende gastar em móveis, objetos, iluminação e acabamentos. Não inclui o valor da consultoria.</span>
+        <div class="linha2">
+          <div><label class="sub-label" for="orc1">Valor ideal</label><div class="unid" data-u="R$"><input type="text" id="orc1" name="orcamento_ideal" inputmode="numeric" data-moeda required></div></div>
+          <div><label class="sub-label" for="orc2">Teto máximo</label><div class="unid" data-u="R$"><input type="text" id="orc2" name="orcamento_teto" inputmode="numeric" data-moeda required></div></div>
+        </div>
+        <p class="erro-msg">Informe os dois valores. O teto precisa ser igual ou maior que o ideal.</p>
+      </div>
+      <div class="campo"><span class="q">Esse orçamento inclui marcenaria?</span>
+        <div class="opcoes"><label><input type="radio" name="orc_marcenaria" value="Sim" required><span>Sim</span></label><label><input type="radio" name="orc_marcenaria" value="Não"><span>Não</span></label></div><p class="erro-msg">Escolha uma opção.</p></div>
+      <div class="campo"><span class="q">Esse orçamento inclui mão de obra?</span>
+        <div class="opcoes"><label><input type="radio" name="orc_mao_obra" value="Sim" required><span>Sim</span></label><label><input type="radio" name="orc_mao_obra" value="Não"><span>Não</span></label></div><p class="erro-msg">Escolha uma opção.</p></div>
+    </section>
+
+    <!-- 05 -->
+    <section class="passo" data-passo="4">
+      <p class="rotulo">Etapa 05 de 06</p>
+      <h2 style="margin-top:12px">Medidas <b>e fotos</b></h2>
+      <p class="intro">É daqui que o projeto nasce, então vale fazer com calma. Use uma trena e anote tudo em centímetros.</p>
+
+      <div class="guia">
+        <svg viewBox="0 0 260 200" aria-label="Exemplo de planta com paredes A, B, C e D" role="img" style="width:100%">
+          <rect x="40" y="30" width="180" height="130" fill="#FAF8F4" stroke="#1F1D1B" stroke-width="3"/>
+          <rect x="38" y="122" width="5" height="30" fill="#FAF8F4"/><path d="M40 122 A30 30 0 0 1 70 152" fill="none" stroke="#9C8C79" stroke-width="1"/><line x1="40" y1="122" x2="70" y2="122" stroke="#9C8C79"/>
+          <rect x="100" y="27" width="60" height="6" fill="#FAF8F4" stroke="#1F1D1B" stroke-width="1"/>
+          <g font-family="Manrope,sans-serif" font-size="13" fill="#9C8C79" font-weight="500" text-anchor="middle">
+            <text x="22" y="100">A</text><text x="130" y="20">B</text><text x="238" y="100">C</text><text x="130" y="184">D</text>
+          </g>
+          <g font-family="Manrope,sans-serif" font-size="9" fill="#6E655B" text-anchor="middle"><text x="62" y="112">porta</text><text x="130" y="48">janela</text></g>
+        </svg>
+        <ol>
+          <li>Fique de costas para a porta de entrada. A parede da porta é a <b>A</b>; siga no sentido do relógio: <b>B</b>, <b>C</b>, <b>D</b>.</li>
+          <li>Meça cada parede de canto a canto, rente ao rodapé.</li>
+          <li>Meça o pé-direito, do piso ao teto.</li>
+          <li>Em portas e janelas: largura, altura, peitoril (do piso até a janela) e distância até o canto mais próximo.</li>
+          <li>Meça duas vezes. As medidas enviadas são de sua responsabilidade.</li>
+        </ol>
+      </div>
+
+      <div class="campo">
+        <span class="q">Largura de cada parede</span><span class="ajuda">Mínimo de 3 paredes. Ambientes com recortes podem ter mais.</span>
+        <div class="repetivel" data-rep="parede" data-min="3"></div>
+        <button type="button" class="mais" data-add="parede">+ Adicionar parede</button>
+        <p class="erro-msg">Preencha a largura de pelo menos 3 paredes, em cm.</p>
+      </div>
+      <div class="campo"><label for="pd">Pé-direito</label><div class="unid" data-u="cm" style="max-width:220px"><input type="number" id="pd" name="pe_direito_cm" min="180" max="800" inputmode="numeric" required></div><p class="erro-msg">Informe o pé-direito em cm.</p></div>
+      <div class="campo">
+        <span class="q">Portas e janelas</span><span class="ajuda">Uma ficha para cada porta ou janela, incluindo a porta de entrada do ambiente.</span>
+        <div class="repetivel" data-rep="abertura" data-min="1"></div>
+        <button type="button" class="mais" data-add="abertura">+ Adicionar porta ou janela</button>
+        <p class="erro-msg">Preencha todos os campos de cada porta ou janela.</p>
+      </div>
+      <div class="campo upload" data-upload="pontos" data-min="1" data-max="6" data-accept="image/*,application/pdf">
+        <span class="q">Tomadas, interruptores e pontos</span><span class="ajuda">Tomadas, interruptores, internet e TV, quadro de luz, água e gás, se houver. Envie um desenho à mão ou fotos marcadas e descreva abaixo.</span>
+        <textarea name="pontos_texto" placeholder="Ex.: parede A, 2 tomadas a 30 cm do piso perto da porta…" required style="margin-top:14px"></textarea>
+        <p class="erro-msg">Envie pelo menos uma imagem e descreva os pontos.</p></div>
+      <div class="campo"><label for="estrutura">Ar-condicionado, vigas, pilares, rodapé e sancas</label><span class="ajuda">Conte o que existe e onde. Se não houver nada, escreva “não tem”.</span><textarea id="estrutura" name="estrutura" required></textarea>
+        <div class="upload" data-upload="estrutura_fotos" data-min="0" data-max="4" data-accept="image/*" style="margin-top:14px"></div>
+        <p class="erro-msg">Responda esta pergunta.</p></div>
+      <div class="campo upload" data-upload="acabamentos" data-min="1" data-max="6" data-accept="image/*">
+        <span class="q">Piso, paredes e teto</span><span class="ajuda">Qual o material e o estado de cada um. Envie fotos de perto.</span>
+        <textarea name="acabamentos_texto" placeholder="Ex.: piso laminado em bom estado, paredes pintadas de branco com marcas…" required style="margin-top:14px"></textarea>
+        <p class="erro-msg">Descreva e envie pelo menos uma foto de perto.</p></div>
+      <div class="campo"><span class="q">Quando bate sol no ambiente?</span>
+        <div class="opcoes">
+          <label><input type="radio" name="sol" value="Manhã" required><span>Manhã</span></label>
+          <label><input type="radio" name="sol" value="Tarde"><span>Tarde</span></label>
+          <label><input type="radio" name="sol" value="O dia todo"><span>O dia todo</span></label>
+          <label><input type="radio" name="sol" value="Pouco sol"><span>Pouco sol</span></label>
+        </div>
+        <input type="text" name="sol_obs" placeholder="Por qual janela entra o sol? (opcional)" style="margin-top:12px">
+        <p class="erro-msg">Escolha uma opção.</p></div>
+      <div class="campo upload" data-upload="planta" data-min="0" data-max="3" data-accept="image/*,application/pdf">
+        <span class="q">Planta do imóvel <span class="opc">se tiver</span></span><span class="ajuda">Imagem ou PDF da planta da construtora ou do condomínio.</span></div>
+      <div class="campo upload" data-upload="fotos_cantos" data-min="4" data-max="12" data-accept="image/*">
+        <span class="q">Fotos de todos os cantos</span><span class="ajuda">No mínimo 4 fotos, uma de cada canto, com a luz acesa e o ambiente o mais livre possível.</span>
+        <p class="erro-msg">Envie pelo menos 4 fotos.</p></div>
+      <div class="campo upload" data-upload="video" data-min="1" data-max="1" data-accept="video/*">
+        <span class="q">Vídeo do ambiente</span><span class="ajuda">Um vídeo curto, de 30 segundos a 1 minuto, girando devagar do centro do ambiente.</span>
+        <p class="erro-msg">Envie o vídeo.</p></div>
+      <div class="campo"><label class="check"><input type="checkbox" name="medidas_conferidas" value="sim" required><span>Conferi todas as medidas duas vezes e sei que o projeto será feito com base nelas.</span></label><p class="erro-msg">Confirme que conferiu as medidas.</p></div>
+    </section>
+
+    <!-- 06 -->
+    <section class="passo" data-passo="5">
+      <p class="rotulo">Etapa 06 de 06</p>
+      <h2 style="margin-top:12px">Revisão e <b>pagamento</b></h2>
+      <p class="intro">Confira as respostas. Para corrigir algo, clique na etapa ao lado.</p>
+
+      <div class="resumo-preco" id="resumo-preco"></div>
+      <div class="revisao" id="revisao"></div>
+
+      <div class="campo" style="margin-top:28px"><label class="check"><input type="checkbox" name="aceite_contrato" value="sim" required><span>Li e aceito o <a href="/contrato/" target="_blank" rel="noopener" data-contrato>contrato de prestação de serviços</a>, incluindo prazos, rodadas de ajuste e o que não está incluído.</span></label><p class="erro-msg">É preciso aceitar o contrato.</p></div>
+      <div class="campo"><label class="check"><input type="checkbox" name="aceite_dados" value="sim" required><span>Autorizo o uso das informações, fotos e vídeo enviados para a elaboração do meu projeto, conforme a política de privacidade.</span></label><p class="erro-msg">É preciso autorizar o uso das informações.</p></div>
+      <div class="campo" style="border:0"><label class="check"><input type="checkbox" name="aceite_portfolio" value="sim"><span>Autorizo a arcos lab a publicar as imagens do projeto (sem dados pessoais) no portfólio e no Instagram. <span class="opc">opcional</span></span></label></div>
+    </section>
+
+    <div class="aviso-erros" id="aviso" role="alert"></div>
+    <div class="nav-passos">
+      <button type="button" class="voltar" id="voltar">← Voltar</button>
+      <button type="button" class="btn" id="avancar">Continuar <span class="seta">→</span></button>
+    </div>
+    </div>
+  </form>
+</main>
+
+<template id="tpl-parede">
+  <div class="rep"><span class="rep-tit">Parede <span data-letra></span></span><button type="button" class="remover">remover</button>
+    <div class="unid" data-u="cm" style="max-width:260px"><input type="number" name="parede_cm[]" min="30" max="3000" inputmode="numeric" required placeholder="Largura"></div></div>
+</template>
+<template id="tpl-abertura">
+  <div class="rep"><span class="rep-tit">Abertura <span data-num></span></span><button type="button" class="remover">remover</button>
+    <div class="linha3">
+      <div><label class="sub-label">Tipo</label><select name="ab_tipo[]" required><option value="">Selecione</option><option>Porta</option><option>Janela</option><option>Porta de varanda</option></select></div>
+      <div><label class="sub-label">Em qual parede</label><select name="ab_parede[]" required><option value="">Selecione</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option><option>G</option><option>H</option></select></div>
+      <div><label class="sub-label">Abre para</label><select name="ab_abertura[]" required><option value="">Selecione</option><option>Dentro, à esquerda</option><option>Dentro, à direita</option><option>Fora do ambiente</option><option>Correr</option><option>Basculante ou maxim-ar</option><option>Não abre</option></select></div>
+    </div>
+    <div class="linha3" style="margin-bottom:0">
+      <div><label class="sub-label">Largura</label><div class="unid" data-u="cm"><input type="number" name="ab_largura[]" min="20" max="800" inputmode="numeric" required></div></div>
+      <div><label class="sub-label">Altura</label><div class="unid" data-u="cm"><input type="number" name="ab_altura[]" min="20" max="400" inputmode="numeric" required></div></div>
+      <div><label class="sub-label">Peitoril (porta = 0)</label><div class="unid" data-u="cm"><input type="number" name="ab_peitoril[]" min="0" max="300" inputmode="numeric" required></div></div>
+    </div>
+    <div class="linha3" style="margin:14px 0 0">
+      <div><label class="sub-label">Distância até o canto</label><div class="unid" data-u="cm"><input type="number" name="ab_canto[]" min="0" max="3000" inputmode="numeric" required></div></div>
+    </div></div>
+</template>
+<template id="tpl-movel">
+  <div class="rep"><span class="rep-tit">Móvel <span data-num></span></span><button type="button" class="remover">remover</button>
+    <div class="linha2"><div><label class="sub-label">Qual móvel</label><input type="text" name="movel_nome[]" required placeholder="Ex.: cama box queen"></div><div></div></div>
+    <div class="linha3">
+      <div><label class="sub-label">Largura</label><div class="unid" data-u="cm"><input type="number" name="movel_l[]" min="1" inputmode="numeric" required></div></div>
+      <div><label class="sub-label">Profundidade</label><div class="unid" data-u="cm"><input type="number" name="movel_p[]" min="1" inputmode="numeric" required></div></div>
+      <div><label class="sub-label">Altura</label><div class="unid" data-u="cm"><input type="number" name="movel_a[]" min="1" inputmode="numeric" required></div></div>
+    </div>
+    <div class="upload" data-upload="movel_foto" data-min="1" data-max="1" data-accept="image/*"></div></div>
+</template>
+
+<div class="janela" id="janela"><div>
+  <p class="rotulo">Briefing completo</p>
+  <h3 id="janela-tit">Tudo certo.</h3>
+  <p id="janela-txt"></p>
+  <button type="button" class="btn" id="janela-ok">Entendi</button>
+</div></div>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="marca" href="/" aria-label="arcos lab, início">
+          <span class="moldura"><svg viewBox="14 14 332 332" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M321.5 341.0L320.5 340.9L311.0 332.1L301.5 323.3L277.5 319.6L253.5 315.9L182.7 304.9L111.9 294.0L110.2 295.0L108.5 295.9L87.0 317.4L65.6 338.9L65.3 338.7L65.1 338.4L63.0 318.5L60.8 298.5L60.2 297.8L59.5 297.2L41.5 295.5L23.5 293.8L21.2 293.1L18.8 292.4L41.4 270.3L64.0 248.1L64.0 245.0L64.0 241.8L58.5 195.2L53.1 148.5L51.0 129.0L48.9 109.5L45.9 83.5L43.0 57.5L42.4 55.2L41.9 52.9L33.0 42.9L24.0 32.9L24.0 32.1L24.0 31.3L29.4 26.1L34.9 21.0L36.2 21.0L37.5 21.0L48.0 32.2L58.6 43.3L87.0 45.1L115.5 46.9L147.1 49.0L178.7 51.0L182.1 51.0L185.4 51.0L208.1 73.7L230.9 96.3L229.7 98.0L228.5 99.6L218.7 109.0L208.9 118.4L190.7 100.3L172.5 82.2L156.0 79.5L139.5 76.9L99.0 70.4L58.5 64.0L56.6 64.0L54.7 64.0L55.4 69.8L56.1 75.5L61.0 119.5L66.0 163.5L70.6 203.5L75.2 243.5L75.9 244.2L76.5 244.9L87.6 245.6L98.6 246.3L176.1 169.4L253.5 92.5L267.8 78.5L282.0 64.6L282.0 63.5L281.9 62.5L267.7 52.6L253.6 42.7L267.5 38.7L281.5 34.8L311.2 26.6L341.0 18.3L341.0 19.2L341.0 20.2L330.5 60.3L320.0 100.5L319.2 103.5L318.4 106.5L309.8 95.0L301.3 83.5L299.5 80.8L297.8 78.0L296.6 78.0L295.5 78.1L203.7 169.3L111.9 260.5L112.9 271.3L113.8 282.2L114.4 282.7L115.0 283.3L152.7 289.1L190.5 295.0L238.7 302.5L286.9 310.0L288.6 310.0L290.3 310.0L289.7 303.8L289.0 297.5L287.0 276.0L285.0 254.5L282.0 222.5L278.9 190.5L278.2 188.8L277.5 187.0L259.1 168.4L240.7 149.8L251.3 139.4L262.0 129.0L262.7 129.0L263.5 129.0L287.0 152.5L310.4 175.9L310.8 240.7L311.2 305.5L322.8 317.2L334.5 329.0L328.5 335.0L322.6 341.0L321.5 341.0Z"/></svg></span>
+          <span class="nome"><b>arcos</b><i>lab</i></span>
+        </a>
+        <p style="margin-top:22px;max-width:280px">Consultoria de interiores online para apartamentos, em todo o Brasil.</p>
+      </div>
+      <div>
+        <h4>Consultoria</h4>
+        <a href="/#metodo">Método</a>
+        <a href="/#entregas">Entregas</a>
+        <a href="/#investimento">Investimento</a>
+        <a href="/#perguntas">Perguntas</a>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <a href="https://instagram.com/arq.arcoslab" target="_blank" rel="noopener">Instagram @arq.arcoslab</a>
+        <a data-whatsapp href="#" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+      <div>
+        <h4>Contratar</h4>
+        <a href="/briefing/">Briefing</a>
+        <a href="/renders/">Renders</a>
+      </div>
+    </div>
+    <div class="base">
+      <span>© <span data-ano>2026</span> arcos lab · consultoria de interiores</span>
+      <span>Atendimento online · todo o Brasil</span>
+    </div>
+  </div>
+</footer>
+
+
+<script src="/assets/config.js"></script>
+<script src="/assets/site.js"></script>
+<script src="/assets/briefing.js"></script>
+</body>
+</html>
