@@ -193,20 +193,21 @@ async function sendMail(db,email,ip){
    id=existing.id
   }else{
    const pending=await signup(mail,token()+'aA3!',{arcos:nonce})
-   if(!pending?.id||pending.confirmedAt)return send(503,'Não foi possível validar a solicitação de confirmação. Confira sua caixa de entrada antes de repetir.')
+   if(!pending?.id||pending.confirmedAt||(pending.email&&cleanMail(pending.email)!==mail))return send(503,'Não foi possível validar a solicitação de confirmação. Confira sua caixa de entrada antes de repetir.')
    id=pending.id
   }
   // Only remember the provider ID returned by this server after the CAPTCHA passed.
-  await db.query('UPDATE arcos_pedidos_email SET identidade=$1 WHERE tentativa=$2 AND usado=true',[id,hash(nonce)])
+  const linked=await db.query("UPDATE arcos_pedidos_email SET identidade=$1,usado=true WHERE tentativa=$2 AND email_hash=$3 AND NOT usado AND identidade IS NULL AND criado>now()-interval '3 minutes' RETURNING tentativa",[id,hash(nonce),key])
+  if(linked.rowCount!==1)return send(503,unavailable)
   return send(200,{sent:true})
  }catch(e){
   if(e?.status===429||/rate limit|too many/i.test(e?.message||''))return send(429,'Aguarde 15 minutos para pedir outro link. O limite é de três e-mails por dia.')
   if(/already registered|already been registered|already exists/i.test(e?.message||''))return send(200,{sent:true})
   if(/webhook|validation hook/i.test(e?.message||''))return send(503,'O serviço não conseguiu concluir a validação do cadastro. Tente novamente mais tarde.')
   if(/invalid.*email|email.*invalid/i.test(e?.message||''))return send(400,'Não foi possível enviar o link. Confira se o endereço digitado está correto.')
-  const cause=['webhook','email','password','validat','signup','blocked','captcha','send','confirm'].find(k=>e?.message?.toLowerCase()?.includes(k))||'outra'
+  const cause=['email','password','validat','signup','blocked','captcha','send','confirm'].find(k=>e?.message?.toLowerCase()?.includes(k))||'outra'
   console.error('Falha de envio',Number(e?.status)||'indisponível',cause)
-  if(e?.status===422)return send(503,'O provedor recusou o cadastro. Tente novamente mais tarde. Referência 422-'+cause+'.')
+  if(e?.status===422)return send(503,'O provedor recusou o cadastro. Confira o endereço e tente novamente mais tarde.')
   return send(503,unavailable)
  }
 }
