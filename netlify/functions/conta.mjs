@@ -58,10 +58,31 @@ async function access(db,input,ip,previous){
  await db.query('INSERT INTO arcos_sessoes(chave,aluno) VALUES($1,$2)',[hash(session),row.id])
  return send(200,{...profile(row),recovery:action==='login'?undefined:recovery},session)
 }
+const fronts=new Set(['https://arcoslab.com','https://www.arcoslab.com'])
 export default async function handler(req,ctx){
+ const origin=req.headers.get('Origin'),host=new URL(req.url).origin
+ const cross=host==='https://arcoslab.netlify.app'&&fronts.has(origin)
+ if(!origin||(!cross&&origin!==host))return send(403,'Requisição inválida.')
+ const preflight=cross&&req.method==='OPTIONS'
+ const response=preflight?new Response(null,{status:204}):await handle(req,ctx)
+ if(cross){
+  const h=response.headers
+  h.set('Access-Control-Allow-Origin',origin)
+  h.set('Access-Control-Allow-Credentials','true')
+  h.set('Vary','Origin, Cookie')
+  if(preflight){
+   h.set('Access-Control-Allow-Methods','POST')
+   h.set('Access-Control-Allow-Headers','Content-Type, X-Arcos')
+   h.set('Access-Control-Max-Age','600')
+  }
+  const issued=h.get('Set-Cookie')
+  if(issued)h.set('Set-Cookie',issued.replace('SameSite=Lax','SameSite=None; Partitioned'))
+ }
+ return response
+}
+async function handle(req,ctx){
  try{
-  const origin=req.headers.get('Origin')
-  if(req.method!=='POST'||!origin||origin!==new URL(req.url).origin||req.headers.get('X-Arcos')!=='1'||req.headers.get('Content-Type')?.split(';')[0]!=='application/json')return send(403,'Requisição inválida.')
+  if(req.method!=='POST'||req.headers.get('X-Arcos')!=='1'||req.headers.get('Content-Type')?.split(';')[0]!=='application/json')return send(403,'Requisição inválida.')
   const text=await req.text()
   if(Buffer.byteLength(text)>4000000)return send(413,'Histórico muito grande para uma única sincronização.')
   let input

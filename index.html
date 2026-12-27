@@ -339,6 +339,7 @@ header .actions #accountBtn{font-weight:650;border-color:#175946;background:#e9f
 <button onclick="logoutAccount()" id=exitAccount>Sair da conta</button>
 </div></div>
 <p role=status id=authStatus></p>
+<a id=directLogin hidden href="https://arcoslab.netlify.app/#entrar" rel="noopener noreferrer">Acesso direto ao Arcos Lab ↗</a>
 <div id=authLinks><button class=textlink type=button id=toggleAuth onclick="accountDialog(authMode==='login'?'register':'login')">Criar conta</button>
 <button class=textlink type=button id=forgotPass onclick="accountDialog('reset')">Esqueci a senha</button></div>
 <small id=authPrivacy>Com sua conta, as respostas, as revisões e as metas do catálogo ficam salvas na nuvem. PDFs e planos importados ficam neste navegador.</small>
@@ -480,6 +481,7 @@ header .actions #accountBtn{font-weight:650;border-color:#175946;background:#e9f
 <div id=paper tabindex=0 role="region" aria-label="Página da prova"></div><small id=docHint></small></div>
 <div id=answers></div><div id=feedback aria-live=polite></div><div id=explain></div><div id=forward></div><div id=quickNav></div></article></div><div><article id=total></article><article id=miniPlan></article></div></main>
 <main id=report hidden><div><article><h2>Evolução de acertos</h2><div id=chart></div><p id=trend></p><small>Últimos 8 blocos de 5 respostas. A comparação usa blocos completos, incluindo repetições.</small></article><article><h2>Questões com mais erros</h2><div id=miss></div></article></div><div><article><h2>Por tema</h2><div id=stats></div><p id=focus></p><div id=train></div></article><article><h2>Histórico</h2><div id=history></div></article></div></main></div><aside id=status>Progresso salvo neste navegador.</aside><script src="/acervo-c243e795e52f.js"></script><script src="/resolucoes-07a247a69bbf.js"></script><script>
+const appService=['https://arcoslab.com','https://www.arcoslab.com'].includes(location.origin)?'https://arcoslab.netlify.app':''
 let account=null,authMode='login',authWorking=false,authReload=false,activeSync=null,syncTimer=null,booting=true
 const changes=new Set(),cloudKey=k=>/^(?:arcosProvas1-(?:livre|[0-5])|arcosDailyPlan|arcosLastTrack|arcosRetomar)$/.test(k)
 const profileStore={
@@ -544,7 +546,7 @@ function mergeCloud(remote){
 }
 async function accountCall(action,data={},keepalive=false){
  const body=JSON.stringify({action,...data})
- const result=await fetch('/api/conta',{method:'POST',headers:{'Content-Type':'application/json','X-Arcos':'1'},credentials:'same-origin',cache:'no-store',signal:AbortSignal.timeout(20000),keepalive:keepalive&&body.length<30000,body})
+ const result=await fetch(appService+'/api/conta',{method:'POST',redirect:'error',headers:{'Content-Type':'application/json','X-Arcos':'1'},credentials:appService?'include':'same-origin',cache:'no-store',signal:AbortSignal.timeout(20000),keepalive:keepalive&&body.length<30000,body})
  const parsed=await result.json().catch(()=>({error:result.status===429?'Aguarde um minuto e tente de novo.':'Serviço indisponível no momento.'}))
  if(!result.ok||parsed.error){const e=Error(parsed.error||'Tente novamente.');e.data=parsed;e.status=result.status;throw e}
  return parsed
@@ -621,6 +623,7 @@ function accountDialog(mode='login'){
  if(!signed)el('username').focus()
 }
 function finishAccess(){
+ if(appService&&!account)try{sessionStorage.setItem('arcosConfirmarEntrada','1')}catch{}
  authReload=false
  try{localStorage.setItem('arcosSessionChange',String(Date.now()))}catch{}
  location.reload()
@@ -650,7 +653,7 @@ async function submitAccess(ev){
    el('authStatus').textContent=''
    el('finishSignup').focus()
   }else finishAccess()
- }catch(e){el('authStatus').textContent=e.status?e.message:'Não consegui conectar. Confira sua internet e tente de novo.'}
+ }catch(e){if(appService&&!e.status)el('directLogin').hidden=false;el('authStatus').textContent=e.status?e.message:'Não consegui conectar. Confira sua internet e tente de novo.'}
  finally{authWorking=false;el('authSubmit').disabled=false}
 }
 async function refreshAccount(){
@@ -723,7 +726,13 @@ async function loadAccount(){
  goals=readGoals()
  startApp()
  document.body.inert=false
- if(loginRoute)accountDialog()
+ let checkLogin=false
+ try{checkLogin=sessionStorage.getItem('arcosConfirmarEntrada')==='1';sessionStorage.removeItem('arcosConfirmarEntrada')}catch{}
+ if(loginRoute||checkLogin&&!account)accountDialog()
+ if(checkLogin&&!account){
+  el('authStatus').textContent='A conta foi validada, mas este navegador não manteve a sessão. Use o acesso direto abaixo e entre com o mesmo usuário.'
+ }
+ if(appService)el('directLogin').hidden=!!account||!(warning||checkLogin)
  if(account)window.addEventListener('pagehide',()=>syncNow(true))
  window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()})
  window.addEventListener('online',()=>syncNow())
@@ -1199,12 +1208,37 @@ function practice(t,id){regular();el('topic').value=t;view(false,true);next(id)}
 function save(){try{profileStore.setItem(key,JSON.stringify(db))}catch{el('status').textContent='Armazenamento indisponível. O progresso fica apenas nesta sessão.'}}
 const pdfBase='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/'
 let pdfLib,activePaper,drawToken=0,zoomMode='focus',activeView=null
+function getCatalogPaper(id){
+ return new Promise((resolve,reject)=>{
+  const frame=document.createElement('iframe'),channel=new MessageChannel()
+  frame.hidden=true
+  frame.title='Leitor de prova'
+  frame.referrerPolicy='no-referrer'
+  const timeout=setTimeout(()=>finish(null),22000)
+  function finish(result){
+   clearTimeout(timeout);channel.port1.close();frame.remove()
+   if(result instanceof ArrayBuffer)resolve(new Uint8Array(result))
+   else reject(Error('Caderno indisponível'))
+  }
+  channel.port1.onmessage=e=>finish(e.data)
+  frame.onerror=()=>finish(null)
+  frame.onload=()=>frame.contentWindow?.postMessage(id,appService,[channel.port2])
+  frame.src=appService+'/leitor.html'
+  document.body.append(frame)
+ })
+}
 async function fetchBook(b){
  const lib=await (pdfLib??=import(pdfBase+'pdf.min.mjs'))
  lib.GlobalWorkerOptions.workerSrc=pdfBase+'pdf.worker.min.mjs'
  if(b.local)return await lib.getDocument({data:new Uint8Array(await b.file.arrayBuffer()),isEvalSupported:false}).promise
  let lastError
- for(const url of ['/cadernos/'+b.id+'.pdf',b.url]){
+ if(appService){
+  try{
+   const data=await getCatalogPaper(b.id)
+   return await lib.getDocument({data,isEvalSupported:false,disableAutoFetch:true}).promise
+  }catch(e){lastError=e}
+ }
+ for(const url of (appService?[b.url]:['/cadernos/'+b.id+'.pdf',b.url])){
    try{
      const res=await fetch(url,{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(17000)})
      if(!res.ok)throw Error('PDF indisponível')

@@ -1,0 +1,16 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Arcos Lab · Leitor de provas</title>
+<meta name="referrer" content="no-referrer">
+<script>
+addEventListener('message',async event=>{
+ if(event.source!==parent||!['https://arcoslab.com','https://www.arcoslab.com'].includes(event.origin))return
+ const port=event.ports[0],id=event.data
+ if(!port||typeof id!=='string'||!/^[0-9a-f]{12}$/.test(id))return
+ try{
+  const res=await fetch('/cadernos/'+id+'.pdf',{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(17000)})
+  if(!res.ok)throw Error()
+  const bytes=await res.arrayBuffer()
+  if(!new TextDecoder().decode(bytes.slice(0,1024)).includes('%PDF-'))throw Error()
+  port.postMessage(bytes,[bytes])
+ }catch{port.postMessage(null)}finally{port.close()}
+})
+</script></html>
