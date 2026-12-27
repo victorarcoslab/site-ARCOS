@@ -6,14 +6,107 @@
 <style>
 [hidden]{display:none!important}nav button,header button{display:inline-block;width:auto;padding:8px 15px}nav{margin-bottom:10px}nav .primary{display:inline-block}#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(315px,100%),1fr));gap:18px}#cards article{display:flex;flex-direction:column}#cards p{flex:1}#cards h2{font:30px Georgia;margin-top:18px}small{color:#546863}section small{color:#efffee}button:disabled{opacity:1;color:#193934}button small{display:block;margin-top:6px;color:inherit}#feedback{margin:10px 0}#subject{color:#3f715c}h3{margin:12px 0}#history{max-height:420px;overflow:auto}#chart{display:flex;gap:6px;align-items:end;min-height:145px}#chart div{text-align:center;flex:1;font-size:12px}i{display:block;background:#438268;min-height:2px;border-radius:5px;margin:4px auto}details{padding:10px 0;border-bottom:1px solid #eee}summary{display:list-item}#cards b{color:#46745a;font-size:12px;letter-spacing:1px}a{display:inline-block;margin-top:8px}body{padding-bottom:50px}#chart div{min-width:0}button{overflow-wrap:anywhere}
 </style>
-<header><strong>◩ Arcos Lab</strong><button onclick="home()">Concursos</button></header><div id="welcome"><section><svg viewBox="0 0 340 200" fill="none" stroke="#badaaa" aria-hidden="true"><defs><pattern id="p" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" opacity=".25"/></pattern></defs><rect width="100%" height="100%" fill="url(#p)"/><path d="M20 148L172 67 326 145 170 226Z M58 128V65L175 9 287 64V128M58 65L168 121 287 64M168 121V185L58 128M168 185L287 128M175 9V69M100 88V149M118 96V158M136 105V167M203 105V168M248 84V146M169 153L287 96M16 44L314 193M26 186L330 39"/></svg>
-<b class=tag>ARQUITETURA E URBANISMO</b><h1>Escolha seu concurso</h1>São Paulo · Capital</section>
-<p>Treine com questões autorais inspiradas em seleções anteriores. Inscrições encerradas.</p><div id=cards></div></div>
-<div id=study hidden><small id=where></small><nav><button id=tab1 onclick="view(false)">Questões</button> <button id=tab2 onclick="view(true)">Desempenho</button></nav>
+<style>
+:root{--ink:#153e36;--line:#d6ded6;--mute:#516962;--cash:#12664e;--acid:#d6f49a}
+body{max-width:1250px;padding:0 clamp(15px,4vw,58px) 36px;font-family:system-ui,-apple-system,sans-serif;background:#f6f7f2}
+header{padding:19px 0}header strong{display:flex;align-items:center;gap:10px;font-weight:700;font-size:23px}header button{font-size:14px;border-radius:24px;padding:8px 18px;background:transparent;margin:0}
+.mark{position:static;height:34px;width:34px;opacity:1}
+button,a,select{touch-action:manipulation}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #b67314;outline-offset:3px}
+#intro{padding:32px 36px;background:linear-gradient(108deg,#103b32,#174e42);isolation:isolate}
+#intro svg{z-index:-1;opacity:.88;height:115%;top:-6%;right:0}
+#intro h1{letter-spacing:-1.4px;line-height:1.15;font-size:clamp(34px,4.4vw,54px)}
+#intro p{margin:10px 0 0;color:#dae9e2;font-size:15px}
+.tools,.tabs,.filters,.spread{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tools,.spread{justify-content:space-between}
+.tools{margin:26px 0 21px}
+.tabs{background:#e6ebe3;border-radius:13px;padding:4px;gap:0}
+.tabs button,.filters select{border:0;background:transparent;font-size:14px;font-weight:600;padding:11px 14px;margin:0;width:auto}
+.tabs button[aria-pressed=true]{background:white;box-shadow:0 1px 5px #20392f1c}
+.tabs span{font-variant-numeric:tabular-nums;color:var(--mute);padding-left:4px}
+.filters select{border:1px solid var(--line);padding:10px 9px;font-weight:500;max-width:100%}
+#cards{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:17px}
+.listing{margin:0;padding:22px;border:1px solid var(--line);border-radius:17px;display:flex;flex-direction:column;align-items:stretch;box-shadow:0 3px 10px #19393405;transition:box-shadow .16s,border-color .16s}
+.listing:hover{background:white;border-color:#7d9988;box-shadow:0 6px 16px #1939340c}
+.pill{display:inline-block;padding:5px 10px;background:#ddf2e4;color:#155639;border-radius:36px;font-size:12px;font-weight:650;align-self:flex-start}
+.pill.future{background:#f9edce;color:#805208}.pill.past{background:#ebeeec;color:#4c615b}
+.ref{font-size:12px;letter-spacing:.65px;color:var(--mute);margin:21px 0 6px;text-transform:uppercase}
+.org{font-weight:650;font-size:25px;letter-spacing:-.65px;line-height:1.15;margin-bottom:6px}
+.titleline{font-size:15px;line-height:1.45;min-height:3em}
+.pay{margin-top:16px;border-top:1px solid #e3e9e2;padding-top:16px;display:block;font-weight:670;font-size:clamp(21px,2.1vw,27px);color:var(--cash);letter-spacing:-.65px}
+.pay span{font-size:14px;font-weight:500;letter-spacing:0}
+.listing .reason{font-size:13px;color:var(--mute);line-height:1.45;margin:4px 0 18px;flex:1}
+.keyinfo{font-size:13px;margin-top:auto;line-height:1.5}
+.keyinfo span{display:block;margin:3px 0}
+.keyinfo .risk{color:#88560b;font-weight:600}
+.cta{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 15px;border-radius:10px;border:1px solid #ccdbd2;margin-top:16px;font-size:14px;font-weight:600;background:#f5f9f5;color:var(--ink)}
+.listing:hover .cta,.listing:first-child .cta{background:var(--ink);color:white;border-color:var(--ink)}
+#footnote{margin:19px 0;display:flex;gap:14px;align-items:baseline;justify-content:space-between;flex-wrap:wrap;color:var(--mute);font-size:13px}
+#footnote span{max-width:760px}
+#empty{grid-column:1/-1;padding:25px;border:1px dashed #b1c7b9;border-radius:16px}
+#empty button{width:auto}
+dialog{width:min(690px,95vw);padding:0;background:#fff;color:var(--ink);border:0;border-radius:20px;max-height:92dvh;box-shadow:0 20px 75px #06171240;overscroll-behavior:contain}
+dialog::backdrop{background:#092a24a1}body:has(dialog[open]){overflow:hidden}
+.dhead{position:sticky;top:0;background:white;z-index:2;padding:14px 25px;border-bottom:1px solid #e6ebe4;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.dhead button{width:36px;height:36px;border-radius:50%;display:grid;place-content:center;font-size:23px;margin:0;flex-shrink:0}
+.dbody{padding:20px 25px 25px}
+.dbody h2{font:normal 32px/1.13 Georgia;margin-bottom:10px;letter-spacing:-.4px}
+.dbody p{font-size:15px;margin:7px 0 12px}
+.dbody h3{font-size:18px;line-height:1.3;margin:18px 0 8px}
+.moneybox{padding:15px 18px;background:#f0f6ef;border-radius:14px;margin:14px 0}
+.moneybox .spread{font-size:15px;gap:4px;margin:5px 0}
+.moneybox strong{font-size:19px;letter-spacing:-.45px;color:var(--cash);font-variant-numeric:tabular-nums}
+.moneybox p{font-size:14px;color:#365449;margin:8px 0 2px}
+.dbody dl{font-size:14px;margin:0 0 12px}
+.dbody dl div{display:grid;grid-template-columns:125px 1fr;padding:11px 0;border-bottom:1px solid #e5ece5;gap:9px}
+dt{font-weight:650}dd{margin:0}
+.sources{display:flex;gap:10px 20px;flex-wrap:wrap;font-size:14px}
+.sources a{margin:2px 0}
+.dbody .alert{padding:12px 14px;background:#fff3dc;color:#714714;font-size:14px;border-radius:10px}
+.trainbar{border-top:1px solid var(--line);margin-top:18px;padding-top:14px}
+.trainbar button{font-size:15px;font-weight:600}
+#study .backlink{border:0;background:transparent;padding:4px 0;width:auto;text-decoration:underline;font-size:14px;margin:6px 0 10px}
+#where{display:block}#study main>*{min-width:0}
+#study #topic{max-width:62%}#answers button{line-height:1.45}
+#status{color:var(--mute)}
+@media (max-width:970px){#cards{grid-template-columns:repeat(2,minmax(0,1fr))}#intro svg{right:-8%;opacity:.5}.listing{padding:20px}.pay{font-size:23px}}
+@media (max-width:720px){#cards{grid-template-columns:1fr}#intro{padding:21px 19px}#intro svg{opacity:.15}#intro h1{font-size:33px}#intro p{font-size:14px}.tools{gap:12px;margin:18px 0 15px}.filters,.tabs{width:100%}.tabs button{font-size:13px;padding:10px 4px;flex:1;text-align:center}.filters{display:grid;grid-template-columns:1fr 1fr}.filters select{font-size:13px;padding:9px;width:100%;min-width:0}.titleline{min-height:0}.ref{margin-top:14px}.pay{margin-top:12px;padding-top:12px}.listing .reason{margin-bottom:10px}.cta{margin-top:10px}.dbody,.dhead{padding:14px 16px}.dbody dl div{grid-template-columns:1fr;gap:3px}.dbody h2{font-size:27px}dialog{max-height:94dvh;width:96vw}.dbody .spread{display:grid;grid-template-columns:1fr}#footnote{gap:6px}header strong{font-size:20px}.mark{width:28px;height:28px}header button{font-size:13px;padding:7px 12px}.tag{letter-spacing:1px!important}}
+</style><header><strong><svg class=mark viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#143e36"/><path d="M7 27V17a11 11 0 0 1 22 0v10M12 27V17a6 6 0 0 1 12 0v10M18 27V17" stroke="#d7f8a2" stroke-width="2.3" fill="none"/></svg>Arcos Lab</strong><button onclick="home()">Concursos</button></header>
+<div id="welcome">
+<section id="intro">
+<svg viewBox="0 0 440 220" fill="none" stroke="#a4cbb6" aria-hidden="true">
+<defs>
+<pattern id="grid" width="44" height="22" patternUnits="userSpaceOnUse"><path d="M0 11L22 0 44 11 22 22Z" stroke-opacity=".28" stroke-width=".65"/></pattern>
+<linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".5" stop-color="white"/></linearGradient>
+<mask id="edge"><rect width="440" height="220" fill="url(#fade)" stroke="none"/></mask>
+<g id="floor"><path d="M175 94L280 42 400 101 295 154Z" fill="#24594e"/><path d="M175 94V103L295 163 400 110V101L295 154Z" fill="#163f36"/><path d="M295 154V163M309 148V157M321 142V151M333 136V145M345 130V139M357 124V133M369 118V127M381 112V121M393 106V115"/></g>
+</defs>
+<g mask="url(#edge)"><rect width="440" height="220" fill="url(#grid)" stroke="none"/>
+<path d="M90 98L401 254M100 80L417 239M130 198L440 43M295 0V220M175 25V212M400 18V221" stroke-width=".7" stroke-dasharray="3 4"/>
+<use href="#floor" y="49"/><use href="#floor" y="17"/><use href="#floor" y="-15"/><use href="#floor" y="-47"/>
+<path d="M188 43L294 96 386 50M207 40L295 84 364 50 278 7Z" stroke="#dcfa9c"/><path d="M189 63V85M212 75V97M235 86V108M258 98V120M281 109V131M189 95V117M212 107V129M235 118V140M258 130V152M281 141V163M189 127V149M212 139V161M235 150V172M258 162V184M281 173V195"/>
+<path d="M158 135V90M151 142V98M105 116L295 211 428 145" stroke="#dcfa9c"/>
+</g></svg>
+<b class="tag">ARQUITETURA E URBANISMO</b>
+<h1>Concursos em São Paulo</h1><p>Compare salários, confira os requisitos e escolha seu treino.</p>
+</section>
+<div class="tools">
+<div class="tabs" role="group" aria-label="Período das inscrições">
+<button id=liveTab onclick="switchPage(false)">Atuais <span id=liveCount></span></button>
+<button id=oldTab onclick="switchPage(true)">Anteriores <span id=oldCount></span></button>
+</div>
+<div class=filters><select id=region aria-label="Lotação" onchange="listJobs()"><option value="all">Capital e possíveis</option><option value="city">Só capital garantida</option></select>
+<select id=salary aria-label="Salário de entrada" onchange="listJobs()"><option value="0">Todos os salários</option><option value="10000">Inicial ≥ R$ 10 mil</option><option value="15000">Inicial ≥ R$ 15 mil</option></select>
+</div></div>
+<div id=cards aria-live="polite"></div>
+<div id=footnote><span id=payNote></span><span>Consulta em 27/12/2026</span></div>
+</div>
+<dialog id=sheet aria-labelledby="detailTitle"><div class=dhead><div id=sheetLabel></div><button aria-label="Fechar detalhes" onclick="el('sheet').close()">×</button></div><div id=bodyInfo class=dbody></div></dialog>
+<div id=study hidden><small id=where></small><button class="backlink" onclick="detailsFor(selected)">Ver salário e edital</button><nav><button id=tab1 onclick="view(false)">Questões</button> <button id=tab2 onclick="view(true)">Desempenho</button></nav>
 <main id=quiz><div><article><div class=row><small id=count></small><select id=topic aria-label="Filtrar questões"></select></div><p id=subject></p><h2 id=question></h2><div id=feedback aria-live=polite></div><div id=answers></div><div id=forward></div></article></div>
 <div><article id=total></article><article><div class=row><h2>Roteiro</h2><small id=hours></small></div><progress id=bar max=240></progress><div id=plan></div></article></div></main>
 <main id=report hidden><div><article><h2>Evolução de acertos</h2><div id=chart></div><p id=trend></p><small>Últimos 8 blocos de 5 respostas. A comparação usa blocos completos, incluindo repetições.</small></article><article><h2>Questões com mais erros</h2><div id=miss></div></article></div><div><article><h2>Por tema</h2><div id=stats></div><p id=focus></p><div id=train></div></article><article><h2>Histórico</h2><div id=history></div></article></div></main></div>
-<aside id=status>Treino livre · As questões se repetem ao terminar o banco. Histórico por concurso salvo neste navegador.</aside><script>
+<aside id=status>Questões autorais para treino. Seu histórico fica salvo neste navegador, separado por cargo.</aside><script>
 
 const topics=['Projeto','Urbanismo','Obras','Português'], bank=[
 [0,'Uma parede de 4,20 m ocupa quantos centímetros numa planta em escala 1:50?','8,4|4,2|21|84','Converta 4,20 m em 420 cm e divida por 50.'],
@@ -51,19 +144,409 @@ add(0,'Qual desenho permite conferir o sentido de abertura das portas de um pavi
 add(2,'Uma equipe assenta 18 m² por dia. Mantida a produtividade, quantos dias inteiros são necessários para 153 m²?','9|8|10|7','153 ÷ 18 = 8,5. A conclusão ocorre no nono dia.','Em oito dias há apenas 144 m² prontos.','A equipe já termina no nono dia.','Em sete dias são 126 m².')
 const exams=[['Câmara Municipal de São Paulo','Consultor Técnico Legislativo · Arquitetura','FGV · 2023','https://conhecimento.fgv.br/concursos/cmsp23/1',[0,1,2,3,4,5,6,7,8,9,10,11,12,14]],['SP Obras','Arquiteto · Projetos, Obras e Serviços','Processo seletivo · 2022','https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/infraestrutura/sp_obras/Edital%20-%20Processo%20Seletivo.pdf',[13,15,2,6,10,8,4,0,1,5,12,14,3,7]]]
 let db,exam,key,current
-function home(){el('study').hidden=true;el('welcome').hidden=false;el('cards').innerHTML=exams.map(([name,role,year,url,ids],i)=>'<article><b>'+year.toUpperCase()+'</b><h2>'+name+'</h2><p>'+role+'</p><small>'+ids.length+' questões autorais · 4 temas</small><button class=primary onclick="start('+i+')">Começar treino →</button><a target=_blank rel=noopener href="'+url+'">Consultar seleção oficial ↗</a></article>').join('');window.scrollTo(0,0)}
-function start(i){exam=exams[i];key='arcosTreino2-'+i;db={q:{},days:{},log:[]};try{db=JSON.parse(localStorage.getItem(key))||db}catch{}
-el('welcome').hidden=true;el('study').hidden=false;el('where').textContent=exam[0]+' / '+exam[1];practice(-1)}
+const jobs=[
+  {
+    "org": "CDHU",
+    "title": "Arquiteto I e Analista de Planejamento de Operações",
+    "ref": "Vunesp · Edital 01/2026",
+    "from": "2027-01-11T10:00:00-03:00",
+    "to": "2027-02-18T23:59:59-03:00",
+    "date": "11/01 a 18/02/2027",
+    "possible": true,
+    "location": "Capital possível, sem garantia",
+    "slots": "24 + 3 vagas · 40 h semanais",
+    "reason": "Valor do cargo de analista. Arquiteto I recebe R$ 9.809,18.",
+    "money": [
+      [
+        "Arquiteto I",
+        9809.18
+      ],
+      [
+        "Analista de Planejamento de Operações",
+        16388.66
+      ]
+    ],
+    "base": 16388.66,
+    "how": "São dois salários distintos no edital, com referência em novembro de 2026. Vale-alimentação, refeição, transporte e demais benefícios ficam à parte.",
+    "alert": "A CDHU pode lotar o contratado na capital, na Grande São Paulo ou no interior. A escolha depende da classificação e das unidades disponíveis na admissão.",
+    "rows": [
+      [
+        "Arquiteto I",
+        "24 vagas, sendo 23 de ampla concorrência e 1 reservada a PcD. Exige bacharelado em Arquitetura e Urbanismo e registro no CAU."
+      ],
+      [
+        "Analista",
+        "3 vagas de ampla concorrência. Aceita bacharelado em Arquitetura, Administração de Empresas, Engenharia Civil ou Engenharia de Produção."
+      ],
+      [
+        "Contratação",
+        "Regime CLT, 40 horas por semana. Os requisitos precisam ser atendidos na admissão."
+      ],
+      [
+        "Inscrições",
+        "De 11/01/2027 às 10h a 18/02/2027 às 23h59. Taxa de R$ 105,00 por cargo."
+      ],
+      [
+        "Prova",
+        "Prevista para 11/04/2027 à tarde. Só é possível fazer uma prova, mesmo com inscrição nos dois cargos."
+      ],
+      [
+        "Conteúdo",
+        "Em 4 horas, são 30 questões específicas, 15 de Português, 10 de Matemática, 10 de Administração Pública e 5 de Raciocínio Lógico."
+      ]
+    ],
+    "links": [
+      [
+        "Inscrição na Vunesp",
+        "https://www.vunesp.com.br/CDHU2601"
+      ],
+      [
+        "Edital da CDHU (PDF)",
+        "https://stor.cdhu.sp.gov.br/sites-portais/publico/DOCUMENTOS/transparencia/licitacoes/concurso/CDHU2601_Edital%20de%20Abertura%20de%20Inscri%C3%A7%C3%B5es_Concurso%20P%C3%BAblico%20CDHU.pdf"
+      ]
+    ],
+    "practice": [
+      [
+        2,
+        "Treinar para Arquiteto I"
+      ],
+      [
+        3,
+        "Treinar para Analista"
+      ]
+    ],
+    "note": "Exercícios autorais de fundamentos. A prova oficial tem cinco alternativas por questão. Aqui, o treino tem quatro."
+  },
+  {
+    "org": "IFSP",
+    "title": "Engenheiro de Segurança do Trabalho",
+    "ref": "Reitoria · Edital 214/2026",
+    "from": "2026-11-17T00:00:00-03:00",
+    "to": "2027-01-04T23:59:59-03:00",
+    "date": "Até 04/01/2027",
+    "location": "São Paulo · Canindé",
+    "slots": "1 vaga PcD · 40 h semanais",
+    "reason": "Com doutorado. Base de R$ 5.215,39. Exige pós-graduação.",
+    "money": [
+      [
+        "Vencimento básico",
+        5215.39
+      ],
+      [
+        "Total com mestrado",
+        7927.39
+      ],
+      [
+        "Total com doutorado",
+        9126.93
+      ]
+    ],
+    "base": 5215.39,
+    "how": "O incentivo à qualificação é solicitado após o início do exercício. A especialização obrigatória não gera adicional. O doutorado acrescenta R$ 3.911,54 à base. O auxílio-alimentação de R$ 1.192,00 é separado.",
+    "alert": "A única vaga imediata deste cargo é reservada a pessoa com deficiência (PcD). A graduação em Arquitetura, sozinha, não atende aos requisitos.",
+    "rows": [
+      [
+        "Formação",
+        "Arquitetura ou Engenharia com pós-graduação em Engenharia de Segurança do Trabalho e registro ativo no conselho competente."
+      ],
+      [
+        "Lotação",
+        "Reitoria do IFSP, no Canindé, em São Paulo. Jornada de 40 horas semanais."
+      ],
+      [
+        "Inscrições",
+        "De 17/11/2026 a 04/01/2027. Taxa de R$ 150,00, com pagamento até 05/01/2027."
+      ],
+      [
+        "Prova",
+        "Prevista para 31/01/2027 à tarde. Em 4 horas, são 25 questões básicas de peso 1 e 25 específicas de peso 2."
+      ]
+    ],
+    "links": [
+      [
+        "Portal do IFSP",
+        "https://concursopublico.ifsp.edu.br/"
+      ],
+      [
+        "Cópia do edital (PDF)",
+        "https://fdr.com.br/wp-content/uploads/2026/11/edital-ifsp-2027.pdf"
+      ],
+      [
+        "Retificação 223/2026",
+        "https://dailyjournal.news/dou/2026-11-17/4300875"
+      ]
+    ],
+    "practice": [
+      [
+        4,
+        "Treinar Português e interpretação de dados"
+      ]
+    ],
+    "note": "Exercícios autorais de revisão geral. O treino não cobre o conteúdo específico de Segurança do Trabalho."
+  },
+  {
+    "org": "FAU-USP",
+    "title": "Professor titular em Planejamento Urbano e Regional",
+    "ref": "Docência · Edital 043/2026",
+    "from": "2026-09-16T12:00:00-03:00",
+    "to": "2027-03-15T12:00:00-03:00",
+    "date": "Até 15/03/2027 às 12h",
+    "location": "São Paulo · Cidade Universitária",
+    "slots": "1 vaga · Dedicação integral",
+    "reason": "Salário fixo de professor titular. Exige livre-docência ou equivalente, com exceção prevista no edital.",
+    "money": [
+      [
+        "Professor titular · MS-6",
+        25261.98
+      ]
+    ],
+    "base": 25261.98,
+    "how": "O edital oferece um único salário para o regime de dedicação integral à docência e à pesquisa (RDIDP). É uma vaga acadêmica.",
+    "alert": "Em regra, exige livre-docência da USP ou título equivalente. Especialista de reconhecido valor que não seja docente da USP pode solicitar a exceção prevista no § 8º do item 1, sujeita à aprovação de dois terços da Congregação.",
+    "rows": [
+      [
+        "Lotação",
+        "Departamento de Projeto da FAU-USP, na cidade de São Paulo. Uma vaga."
+      ],
+      [
+        "Inscrições",
+        "De 16/09/2026 às 12h até 15/03/2027 às 12h, no horário de Brasília. Taxa de R$ 345,78."
+      ],
+      [
+        "Seleção",
+        "Avaliação do memorial (peso 4), prova pública oral de erudição (peso 2) e arguição pública (peso 4). Não há prova objetiva."
+      ],
+      [
+        "Para praticar",
+        "Escolha um caso de reabilitação do patrimônio em São Paulo. Explique os conflitos de uso do espaço, defenda uma intervenção e responda a uma objeção sobre seus efeitos na moradia."
+      ]
+    ],
+    "links": [
+      [
+        "Inscrição na USP",
+        "https://uspdigital.usp.br/gr/admissao"
+      ],
+      [
+        "Edital da FAU (PDF)",
+        "https://www.fau.usp.br/wp-content/uploads/2026/09/EDITAL-DVACAD-FAU-043-2026_PROFESSOR-TITULAR.pdf"
+      ],
+      [
+        "Comunicados da FAU",
+        "https://www.fau.usp.br/administracao/assistencia-tecnica-academica/concursos/"
+      ]
+    ],
+    "practice": [
+      [
+        5,
+        "Revisar fundamentos de urbanismo"
+      ]
+    ],
+    "note": "Questões autorais para revisão de conceitos. A seleção exige preparação oral e acadêmica."
+  },
+  {
+    "org": "Câmara Municipal de São Paulo",
+    "title": "Consultor Técnico Legislativo em Arquitetura",
+    "ref": "FGV · Edital 01/2023",
+    "date": "Edital de 2023",
+    "location": "São Paulo · Capital",
+    "slots": "1 vaga + cadastro reserva · 40 h",
+    "reason": "Remuneração inicial no edital de 2023.",
+    "money": [
+      [
+        "Consultor · Arquitetura",
+        14113.59
+      ]
+    ],
+    "base": 14113.59,
+    "how": "Valor inicial divulgado no edital de 2023 para jornada de 40 horas semanais. Serve como referência histórica.",
+    "rows": [
+      [
+        "Vagas",
+        "Uma vaga e cadastro reserva."
+      ],
+      [
+        "Formação",
+        "Diploma de nível superior em Arquitetura e registro profissional."
+      ],
+      [
+        "Seleção",
+        "Prova objetiva com 100 questões, sendo 50 de Arquitetura, e etapa discursiva. Inscrições encerradas."
+      ]
+    ],
+    "links": [
+      [
+        "Edital da FGV (PDF)",
+        "https://conhecimento.fgv.br/sites/default/files/concursos/cmsp-edital-consultor-tecnico-legislativo-e-tecnico-legislativo-24.10.23_retificado_0.pdf"
+      ],
+      [
+        "Prova de Arquitetura (PDF)",
+        "https://conhecimento.fgv.br/sites/default/files/concursos/cns214-consultor-tecnico-legislativo-arquiteturacns214-tipo-1.pdf"
+      ],
+      [
+        "Gabaritos e comunicados",
+        "https://conhecimento.fgv.br/concursos/cmsp23/1"
+      ]
+    ],
+    "practice": [
+      [
+        0,
+        "Começar treino"
+      ]
+    ],
+    "note": "Questões autorais. A prova original está no link da FGV."
+  },
+  {
+    "org": "SP Obras",
+    "title": "Arquiteto em Projetos, Obras e Serviços",
+    "ref": "Seleção temporária · 001/2022",
+    "date": "Edital de 2022",
+    "location": "São Paulo · Capital",
+    "slots": "8 vagas + cadastro reserva · 40 h",
+    "reason": "Salário-base de 2022, antes dos benefícios.",
+    "money": [
+      [
+        "Arquiteto · 06ANPOS",
+        8851
+      ]
+    ],
+    "base": 8851,
+    "how": "O edital de 2022 também previa R$ 724,46 em vale-refeição e R$ 441,29 em vale-alimentação. Os vales não entram no salário exibido.",
+    "rows": [
+      [
+        "Vagas",
+        "8 vagas e cadastro reserva. Jornada de 40 horas semanais."
+      ],
+      [
+        "Formação",
+        "Graduação em Arquitetura e Urbanismo com registro profissional."
+      ],
+      [
+        "Seleção",
+        "Processo temporário com análise de títulos e experiência e entrevista. Inscrições encerradas."
+      ]
+    ],
+    "links": [
+      [
+        "Edital da SP Obras (PDF)",
+        "https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/infraestrutura/sp_obras/Edital%20-%20Processo%20Seletivo.pdf"
+      ],
+      [
+        "Página da Prefeitura",
+        "https://prefeitura.sp.gov.br/web/obras/w/sp_obras/noticias/331590"
+      ]
+    ],
+    "practice": [
+      [
+        1,
+        "Começar treino temático"
+      ]
+    ],
+    "note": "As questões são autorais para prática dos temas. Esta seleção não teve prova objetiva."
+  }
+]
+
+add(1,'Em um conjunto de 300 moradias, 90 ficam a até 500 metros de uma estação. Após uma nova ligação de pedestres, o número passa a 150. Qual foi o ganho em pontos percentuais?','20 p.p.|60 p.p.|50 p.p.|66,7 p.p.','A cobertura mudou de 30% para 50%. A diferença é 20 pontos percentuais.','60 é a quantidade adicional de moradias atendidas.','50% é a nova cobertura total.','66,7% é a variação relativa sobre as 90 moradias iniciais.')
+add(2,'Um programa tem orçamento de R$ 2 milhões. A obra A usa 45% do total. A obra B usa 20% do saldo. Quanto sobra?','R$ 880 mil|R$ 700 mil|R$ 1,1 milhão|R$ 220 mil','Sobram 55% após A e 80% desse saldo após B. Multiplique 2 milhões por 0,55 e por 0,80.','Subtrai ambos os percentuais do orçamento inicial. O segundo incide no saldo.','É o saldo antes de executar B.','É o gasto em B, que corresponde a 20% de 1,1 milhão.')
+add(3,'Em “O setor analisou o laudo e o arquivou”, o segundo “o” exerce qual função?','Objeto direto|Sujeito|Artigo definido|Objeto indireto','O pronome retoma o laudo, complemento sem preposição do verbo arquivar.','O setor executa as duas ações.','Artigos acompanham substantivos. Neste caso, “o” substitui um nome.','O verbo recebe o complemento diretamente, sem preposição.')
+add(3,'Em “A área foi vistoriada, portanto o relatório pode ser concluído”, que relação a palavra “portanto” estabelece?','Conclusão|Contraste|Alternância|Concessão','A segunda oração apresenta uma conclusão derivada da vistoria.','Um contraste poderia ser introduzido por “porém”.','Uma alternância apresentaria opções, por exemplo, com “ou”.','Uma concessão introduziria uma ressalva, como em “embora tenha chovido”.')
+add(2,'Uma equipe inspecionou 80 setores e registrou pendências em 12. Após a revisão, 4 desses setores foram regularizados. Que percentual dos 80 setores ainda tem pendências?','10%|15%|5%|33,3%','Restam 8 setores com pendências. A divisão de 8 por 80 resulta em 10%.','15% era o percentual antes da revisão.','5% do total é a parcela regularizada.','É a fração dos 12 casos originais que foi regularizada.')
+add(1,'Qual indicador mede diretamente o acesso a um parque a pé, considerando barreiras como ferrovias e muros?','Tempo de percurso pela rede de pedestres até uma entrada|Distância em linha reta ao centro do parque|Área total do parque|Comprimento do perímetro do parque','A rede permite considerar travessias, desvios e acessos reais.','A linha reta ignora barreiras e nem sempre chega a uma entrada.','A área mede a dimensão do parque, sem descrever o caminho.','O perímetro mede o contorno, sem calcular o percurso de quem chega.')
+add(1,'Em uma pesquisa sobre permanência dos moradores após a reabilitação de um bairro, qual dado é mais útil para medir a saída das famílias originais?','Parcela das famílias do levantamento inicial que deixou a área|Variação do número de lojas|Altura média dos edifícios|Total de moradores após a obra','Acompanhar o grupo inicial mede a saída. Para saber a causa, é preciso investigar os motivos da mudança.','As lojas indicam atividade comercial, sem identificar as famílias.','A altura descreve a forma urbana.','O total final pode permanecer igual quando novos moradores substituem os anteriores.')
+exams.push(
+ ['CDHU','Arquiteto I','01/2026',jobs[0].links[0][1],[5,0,16,2,7,1,8,9,3,12,14,21,10,13,11,6]],
+ ['CDHU','Analista de Planejamento de Operações','01/2026',jobs[0].links[0][1],[17,10,16,3,9,13,7,18,20,11,19,15,21]],
+ ['IFSP','Revisão geral para Segurança do Trabalho','214/2026',jobs[1].links[0][1],[20,18,19,3,7,11]],
+ ['FAU-USP','Fundamentos de urbanismo','043/2026',jobs[2].links[0][1],[22,21,16,9,1,5,12]]
+)
+const studyPlan=[
+['Resolver questões específicas da FGV','Refazer cálculos e desenhar soluções','Estudar Português e legislação','Corrigir a prova e registrar os erros'],
+['Rever projetos e orçamentos','Refazer cálculos de obras','Organizar exemplos de experiência profissional','Ensaiar respostas para a entrevista'],
+['Revisar projeto e índices urbanísticos','Estudar Matemática e Lógica','Alternar Português e Administração Pública','Resolver questões e revisar erros'],
+['Revisar indicadores habitacionais e urbanos','Praticar orçamento e cronograma','Alternar Português, Matemática e Lógica','Estudar Administração Pública e revisar erros'],
+['Estudar os temas específicos do edital','Revisar conhecimentos básicos','Aprofundar os temas de Segurança do Trabalho','Resolver exercícios e corrigir erros'],
+['Selecionar evidências para o memorial','Estudar um tema de planejamento urbano','Ensaiar a prova oral de erudição','Treinar a arguição e revisar a apresentação']
+]
+let track=0
+
+let previous=false, selected=0
+const fmt=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'})
+function phase(j,now=Date.now()){
+  if(!j.to||now>Date.parse(j.to))return 'past'
+  return now<Date.parse(j.from)?'future':'live'
+}
+function badge(j){
+  const p=phase(j)
+  return `<span class="pill ${p}">${{past:'Inscrições encerradas',live:'Inscrições abertas',future:'Inscrições em breve'}[p]}</span>`
+}
+function home(){
+  if(el('sheet').open)el('sheet').close()
+  el('study').hidden=true;el('welcome').hidden=false;listJobs();window.scrollTo(0,0)
+}
+function switchPage(past){previous=past;listJobs()}
+function clearChoices(){el('region').value='all';el('salary').value='0';listJobs()}
+function listJobs(){
+  const visible=jobs.filter(j=>!(el('region').value==='city'&&j.possible)&&j.base>=Number(el('salary').value))
+  const past=visible.filter(j=>phase(j)==='past'),active=visible.filter(j=>phase(j)!=='past')
+  el('liveCount').textContent=active.length;el('oldCount').textContent=past.length
+  el('liveTab').setAttribute('aria-pressed',String(!previous));el('oldTab').setAttribute('aria-pressed',String(previous))
+  el('payNote').textContent=previous?'Inscrições encerradas. Os valores são os da época de cada edital, sem incluir benefícios.':'“Até” indica o maior valor bruto mensal entre os cargos ou titulações exibidos, sem benefícios. O filtro usa o salário inicial. Confira eventuais retificações no site da instituição.'
+  el('cards').innerHTML=(previous?past:active).map(j=>{
+    const price=fmt.format(Math.max(...j.money.map(m=>m[1])))
+    return `<button class="listing" aria-haspopup="dialog" onclick="detailsFor(${jobs.indexOf(j)})">
+    <span class="spread">${badge(j)}<small>${j.date}</small></span>
+    <span class="ref">${j.ref}</span><span class="org">${j.org}</span>
+    <span class="titleline">${j.title}</span>
+    <span class="pay">Até ${price} <span>/ mês</span></span><span class="reason">${j.reason}</span>
+    <span class="keyinfo"><span>${j.slots}</span><span class="${j.possible?'risk':''}">${j.location}</span></span>
+    <span class="cta">Ver salário e detalhes <span aria-hidden="true">→</span></span></button>`
+  }).join('')||`<div id="empty">Nenhum edital ${previous?'anterior':'atual'} encontrado com estes filtros.<button onclick="clearChoices()">Limpar filtros</button><button onclick="switchPage(${!previous})">${previous?'Ver atuais':'Ver anteriores'}</button></div>`
+}
+function detailsFor(i){
+  selected=i
+  const j=jobs[i],s=el('sheet')
+  el('sheetLabel').innerHTML=badge(j)+' <small>'+j.ref+'</small>'
+  el('bodyInfo').innerHTML=`<h2 id="detailTitle">${j.org}</h2><p>${j.title}</p>
+  <div class="moneybox"><small>REMUNERAÇÃO BRUTA MENSAL</small>
+    ${j.money.map(([role,value])=>`<div class="spread"><span>${role}</span><strong>${fmt.format(value)}</strong></div>`).join('')}
+    <p>${j.how}</p></div>
+  ${j.alert?`<p class="alert">${j.alert}</p>`:''}
+  <dl>${j.rows.map(([name,descr])=>`<div><dt>${name}</dt><dd>${descr}</dd></div>`).join('')}</dl>
+  <div class="sources">${j.links.map(([name,url])=>`<a target="_blank" rel="noopener noreferrer" href="${url}">${name} ↗</a>`).join('')}</div>
+  <div class="trainbar"><small>${j.note}</small>
+    ${j.practice.map(([k,label])=>`<button class="primary" onclick="start(${k})">${label} · ${exams[k][4].length} questões →</button>`).join('')}
+  </div>`
+  s.showModal();s.scrollTop=0
+}
+el('sheet').addEventListener('click',e=>{
+  if(e.target!==el('sheet'))return
+  const rect=e.target.getBoundingClientRect()
+  if(e.clientX<rect.left||e.clientX>rect.right||e.clientY<rect.top||e.clientY>rect.bottom)e.target.close()
+})
+function refreshDates(){
+  if(el('welcome').hidden||el('sheet').open||document.hidden)return
+  const now=Date.now()
+  if(jobs.map(x=>phase(x,now)).join()!==lastPhases){lastPhases=jobs.map(x=>phase(x,now)).join();listJobs()}
+}
+let lastPhases=jobs.map(x=>phase(x)).join()
+document.addEventListener('visibilitychange',refreshDates)
+setInterval(refreshDates,30000)
+
+function start(i){
+if(el('sheet').open)el('sheet').close();
+track=i;selected=jobs.findIndex(j=>j.practice.some(([index])=>index===i));
+Array.from(el('topic').options).forEach(o=>{let t=Number(o.value);o.hidden=t>=0&&t<topics.length&&!exams[i][4].some(id=>bank[id][0]===t)})
+exam=exams[i];key='arcosTreino2-'+i;db={q:{},days:{},log:[]};try{db=JSON.parse(localStorage.getItem(key))||db}catch{}
+el('welcome').hidden=true;el('study').hidden=false;el('where').textContent=exam[0]+' / '+exam[1]+' · Treino autoral';practice(-1)}
 function view(r){el('quiz').hidden=r;el('report').hidden=!r;el('tab1').className=r?'':'primary';el('tab2').className=r?'primary':'';dashboard();window.scrollTo(0,0)}
 function practice(t,id){el('topic').value=t;view(false);next(id)}
 function save(){try{localStorage.setItem(key,JSON.stringify(db))}catch{el('status').textContent='Armazenamento indisponível. O progresso fica apenas nesta sessão.'}}
 ;['Automático',...topics,'Erros'].forEach((x,i)=>el('topic').add(new Option(x,i-1)))
 function dashboard(){
 let done=db.days[day()]??=[],minutes=0
-el('plan').innerHTML=['Resolver questões específicas da FGV','Refazer cálculos e desenhar soluções','Estudar Português e demais matérias gerais','Corrigir a prova e registrar os erros'].map((x,i)=>{if(done[i])minutes+=60;return '<label><input type=checkbox '+(done[i]?'checked':'')+' onchange="check('+i+',this.checked)"><span>'+x+' · 1 h</span></label>'}).join('')
+el('plan').innerHTML=studyPlan[track].map((x,i)=>{if(done[i])minutes+=60;return '<label><input type=checkbox '+(done[i]?'checked':'')+' onchange="check('+i+',this.checked)"><span>'+x+' · 1 h</span></label>'}).join('')
 el('bar').value=minutes;el('hours').textContent=minutes/60+' de 4 h'
 let target=-1,worst=2,focus='Responda para descobrir seu ponto de atenção.'
-el('stats').innerHTML=topics.map((x,i)=>{let a=0,n=0;bank.forEach(([t],j)=>{if(i===t&&db.q[j]){a+=db.q[j].a;n+=db.q[j].n}})
+el('stats').innerHTML=topics.map((x,i)=>{if(!exam[4].some(k=>bank[k][0]===i))return '';let a=0,n=0;bank.forEach(([t],j)=>{if(i===t&&db.q[j]){a+=db.q[j].a;n+=db.q[j].n}})
 if(n&&a/n<worst){target=i;worst=a/n;focus=worst===1?'Continue com novos temas.':'Priorize '+x+' na revisão.'}
 return '<div class=row>'+x+'<small>'+(n?a+'/'+n+' acertos':'Sem tentativas')+'</small></div><progress max="1" value="'+(a/n||0)+'"></progress>'}).join('')
 el('focus').textContent=focus;report(target)}
