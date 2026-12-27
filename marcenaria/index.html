@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arcos | Mobiliário sob medida</title>
+<meta name="description" content="Móveis planejados e mobiliário sob medida em São Paulo. Projeto personalizado, design contemporâneo e atendimento próximo, do primeiro desenho à montagem.">
+<link rel="canonical" href="https://arcoslab.com/marcenaria/">
+<meta property="og:title" content="Arcos | Mobiliário sob medida">
+<meta property="og:description" content="Sofisticação que transforma espaços. Mobiliário sob medida em São Paulo.">
+<meta property="og:image" content="https://arcoslab.com/marcenaria/img/compartilhar.jpg">
+<meta property="og:url" content="https://arcoslab.com/marcenaria/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/icone.svg">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LYLXTXR5RM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LYLXTXR5RM');
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--creme:#ede6da;--claro:#f6f2ea;--tinta:#161613;--texto:#4b463e;--moldura:#9d8875;--oliva:#3b4029}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--creme);color:var(--tinta);font:400 17px/1.6 "Albert Sans",system-ui,sans-serif;overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3,p,ol,ul,figure{margin:0;padding:0}
+h1,h2{font-weight:300;letter-spacing:-.025em;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(40px,4.1vw,60px)}
+h2{font-size:clamp(32px,3.9vw,52px)}
+h3{font-size:20px;font-weight:500;line-height:1.3}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--tinta);outline-offset:3px}
+.faixa{padding:clamp(64px,8vw,120px) max(5vw,20px)}
+.dentro{max-width:1320px;margin:auto}
+.botao{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border:1px solid var(--tinta);background:var(--tinta);color:var(--claro);font:500 16px/1.2 "Albert Sans",system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.botao:hover{background:transparent;color:var(--tinta)}
+
+.topo{position:sticky;top:0;z-index:5;background:var(--creme);display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px max(5vw,20px)}
+.marca{display:flex;align-items:center;gap:14px;text-decoration:none;font-size:23px;font-weight:500;letter-spacing:-.01em}
+.marca svg{width:44px;height:44px;border:1.5px solid var(--moldura);padding:7px}
+nav{display:flex;align-items:center;gap:32px;font-size:16px}
+nav a:not(.botao){text-decoration:none;padding:12px 0}
+nav a:not(.botao):hover{text-decoration:underline;text-underline-offset:6px}
+nav .botao{min-height:46px;padding:0 22px}
+
+.abertura{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);min-height:min(760px,calc(100svh - 74px))}
+.abertura div{padding:48px clamp(24px,4vw,64px) clamp(40px,5vw,72px) max(5vw,20px);display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:26px}
+.abertura p{color:var(--texto);font-size:18px;max-width:38ch}
+.abertura img{object-position:30% 50%}
+
+.cab{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px 60px;align-items:end;margin-bottom:clamp(32px,4vw,56px)}
+.cab p{color:var(--texto);max-width:46ch}
+
+.grade{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(28px,3vw,44px) clamp(14px,1.6vw,24px)}
+.grade figure{grid-column:span 4}
+.grade .g7{grid-column:span 7}.grade .g5{grid-column:span 5}.grade .g12{grid-column:span 12}
+.grade .foto{height:clamp(240px,34vw,470px);overflow:hidden}
+.grade .g12 .foto{height:clamp(240px,42vw,620px)}
+figcaption{padding-top:14px;color:var(--texto);font-size:16px;line-height:1.5}
+figcaption b{display:block;color:var(--tinta);font-size:20px;font-weight:500}
+
+.detalhe{background:var(--claro)}
+.detalhe .dentro{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:clamp(28px,4vw,64px);align-items:center}
+#movel{display:block;width:100%;height:auto}
+#movel g.esq,#movel g.dir{transform-box:fill-box;transition:transform .8s cubic-bezier(.6,0,.2,1)}
+#movel g.esq{transform-origin:left}#movel g.dir{transform-origin:right}
+#movel.aberta g.esq,#movel.aberta g.dir{transform:scaleX(.14)}
+.detalhe p{color:var(--texto);margin:20px 0 30px}
+
+.promessa{background:var(--oliva);color:#f3eee2}
+.promessa ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(20px,3vw,48px);margin-top:clamp(40px,5vw,72px)}
+.promessa li{border-top:1px solid #8b8f72;padding-top:20px}
+.promessa li p{margin-top:8px;color:#d9d6c3;font-size:16px}
+
+.passos{list-style:none;border-bottom:1px solid var(--moldura)}
+.passos li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px 60px;border-top:1px solid var(--moldura);padding:24px 0}
+.passos h3{font-size:clamp(22px,2.2vw,28px);font-weight:400}
+.passos p{color:var(--texto);max-width:60ch}
+
+.contato{background:var(--claro)}
+.contato .dentro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px clamp(32px,6vw,96px)}
+.contato .lado p{color:var(--texto);margin:20px 0;max-width:40ch}
+form{align-content:start;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+label{font-weight:500;font-size:16px}
+input{display:block;width:100%;margin-top:8px;min-height:52px;padding:12px 14px;border:1px solid var(--moldura);border-radius:0;background:#fff;color:var(--tinta);font:400 16px/1.4 "Albert Sans",system-ui,sans-serif}
+.todo{grid-column:1/-1}
+form .isca{position:absolute;left:-9999px}
+.nota{color:var(--texto);font-size:14px;max-width:62ch}
+[aria-invalid=true]{border-color:#8c3f2b!important;outline:1px solid #8c3f2b}
+#aviso{font-size:17px}
+#aviso:empty{display:none}
+
+footer{background:var(--tinta);color:#e9e2d5;padding:56px max(5vw,20px)}
+footer .dentro{display:flex;flex-wrap:wrap;gap:28px 64px;justify-content:space-between;align-items:center}
+footer .marca svg{border-color:var(--moldura)}
+footer p,footer nav{font-size:15px;color:#c9c0b1}
+footer nav{flex-wrap:wrap;gap:4px 28px}
+
+@media(max-width:860px){
+  .topo nav a:not(.botao){display:none}
+  .abertura{grid-template-columns:minmax(0,1fr);min-height:0}
+  .abertura img{order:-1;height:min(52svh,460px)}
+  .abertura div{padding:32px max(5vw,20px) 56px}
+  .cab,.detalhe .dentro,.contato .dentro{grid-template-columns:minmax(0,1fr)}
+  .promessa ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grade .g5,.grade .g7,.grade figure{grid-column:span 6}
+  .grade .g12{grid-column:1/-1}
+  .grade .alta{height:48vw}.grade figure:last-child .alta{height:72vw}
+  .grade figure:last-child{grid-column:1/-1}
+  .passos li{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:560px){
+  .grade .g5,.grade .g7,.grade figure,.grade .g12{grid-column:1/-1}
+  .grade .foto,.grade .g12 .foto{height:68vw}
+  .promessa ul,form{grid-template-columns:minmax(0,1fr)}
+  .grade .alta,.grade figure:last-child .alta{height:100vw}
+  #movel{height:86vw}
+  form .botao{width:100%}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arco" viewBox="0 0 340 340"><path fill="currentColor" fill-rule="evenodd" d="M331 8L244 32L272 54L88 236L65 233L45 54L162 72L199 108L220 86L175 41L50 33L26 10L14 23L32 45L54 237L9 283L50 287L55 328L103 284L291 313L312 331L324 318L301 296L300 166L253 118L231 140L268 179L280 300L105 273L102 250L286 68L308 96Z"/></symbol></svg>
+
+<header class="topo">
+  <a class="marca" href="#inicio"><svg aria-hidden="true"><use href="#arco"/></svg>Arcos</a>
+  <nav aria-label="Principal">
+    <a href="#ambientes">Ambientes</a>
+    <a href="#processo">Como trabalhamos</a>
+    <a class="botao" href="#contato">Solicitar projeto</a>
+  </nav>
+</header>
+
+<main id="inicio">
+<section class="abertura">
+  <div>
+    <h1>Sofisticação que transforma espaços.</h1>
+    <p>Mobiliário sob medida para casas, apartamentos e escritórios em São Paulo, do primeiro desenho à montagem.</p>
+    <a class="botao" href="#contato">Solicitar projeto</a>
+  </div>
+  <img src="img/abertura.svg" width="1100" height="940" fetchpriority="high" alt="Ilustração de uma sala com estante de madeira sob medida, painel ripado para TV e poltrona">
+</section>
+
+<section class="faixa" id="ambientes">
+  <div class="dentro">
+    <div class="cab">
+      <h2>Cada ambiente pede um desenho próprio.</h2>
+      <p>Partimos das medidas da sua casa e do jeito como você vive nela. Pode ser um único móvel ou o apartamento inteiro.</p>
+    </div>
+    <div class="grade">
+      <figure class="g7"><div class="foto"><img loading="lazy" src="img/cozinha.svg" alt="Ilustração de cozinha com armários de madeira até o teto, torre de fornos e bancada"></div><figcaption><b>Cozinhas</b>Armários até o teto, torre para eletrodomésticos e bancada na altura certa para você.</figcaption></figure>
+      <figure class="g5"><div class="foto"><img loading="lazy" src="img/closet.svg" alt="Ilustração de closet com cabideiros, prateleiras, sapateira e gavetas"></div><figcaption><b>Closets e armários</b>Cabideiros, prateleiras e gavetas divididos conforme o que você guarda.</figcaption></figure>
+      <figure class="g12"><div class="foto"><img loading="lazy" src="img/sala.svg" alt="Ilustração de sala com painel ripado na parede inteira, TV, nichos e móvel suspenso"></div><figcaption><b>Salas e painéis</b>Estantes, painéis e móveis de TV que organizam a parede toda, com fiação escondida.</figcaption></figure>
+      <figure><div class="foto alta"><img loading="lazy" src="img/quarto.svg" alt="Ilustração de quarto com armários e nichos em volta da cama e cabeceira ripada"></div><figcaption><b>Quartos</b>Cabeceiras, armários e nichos que aproveitam cada parede.</figcaption></figure>
+      <figure><div class="foto alta"><img loading="lazy" src="img/banheiro.svg" alt="Ilustração de banheiro com gabinete suspenso e espelheira com nichos"></div><figcaption><b>Banheiros</b>Gabinetes, espelheiras e painéis para áreas úmidas.</figcaption></figure>
+      <figure><div class="foto alta"><img loading="lazy" src="img/varanda.svg" alt="Ilustração de varanda gourmet com churrasqueira, bancada e armários"></div><figcaption><b>Varandas gourmet</b>Armários e bancadas para receber bem.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="faixa detalhe">
+  <div class="dentro">
+    <svg id="movel" viewBox="0 0 1200 760" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Desenho de uma cristaleira de madeira com portas de vidro canelado e gavetas"><rect x="0" y="0" width="1200" height="760" fill="#d8c6aa" /><rect x="0" y="680" width="1200" height="80" fill="#8d5f3b" /><rect x="0" y="694" width="1200" height="2" fill="#000" opacity=".13"/><rect x="0" y="714" width="1200" height="2" fill="#000" opacity=".13"/><rect x="0" y="738" width="1200" height="2" fill="#000" opacity=".13"/><rect x="0" y="668" width="1200" height="12" fill="#000" opacity=".10"/><rect x="404" y="54" width="440" height="640" fill="#000" opacity=".16"/><rect x="390" y="40" width="440" height="640" fill="#5d3c22" /><rect x="390" y="40" width="440" height="14" fill="#d9ae7c" /><path d="M397 43q2 7 0 8M422 43q1 7 0 8M445 43q-1 7 0 8M469 43q-2 7 0 8M484 43q1 7 0 8M511 43q3 7 0 8M533 43q-0 7 0 8M560 43q-0 7 0 8M581 43q-1 7 0 8M600 43q-1 7 0 8M623 43q-1 7 0 8M645 43q2 7 0 8M667 43q-2 7 0 8M687 43q-2 7 0 8M714 43q-2 7 0 8M734 43q1 7 0 8M749 43q-2 7 0 8M778 43q0 7 0 8M792 43q1 7 0 8M822 43q-3 7 0 8" stroke="#a97a49" stroke-opacity=".38" stroke-width="1.3" fill="none"/><rect x="400" y="60" width="420" height="86" fill="#8a5d35" /><rect x="400" y="60" width="420" height="17" fill="#6b4526" /><path d="M400 60h20v86h-20z" fill="#75502c" /><rect x="400" y="141" width="420" height="5" fill="#dcb383" /><rect x="400" y="152" width="420" height="86" fill="#8a5d35" /><rect x="400" y="152" width="420" height="17" fill="#6b4526" /><path d="M400 152h20v86h-20z" fill="#75502c" /><rect x="400" y="233" width="420" height="5" fill="#dcb383" /><rect x="400" y="244" width="420" height="86" fill="#8a5d35" /><rect x="400" y="244" width="420" height="17" fill="#6b4526" /><path d="M400 244h20v86h-20z" fill="#75502c" /><rect x="400" y="325" width="420" height="5" fill="#dcb383" /><rect x="400" y="336" width="420" height="86" fill="#8a5d35" /><rect x="400" y="336" width="420" height="17" fill="#6b4526" /><path d="M400 336h20v86h-20z" fill="#75502c" /><rect x="400" y="417" width="420" height="5" fill="#dcb383" /><path d="M420 141V91H442V141Z" fill="#e6eadd" /><path d="M454 141V91H476V141Z" fill="#cfd6c6" /><path d="M488 141V91H510V141Z" fill="#e6eadd" /><path d="M522 141V91H544V141Z" fill="#cfd6c6" /><path d="M556 141V91H578V141Z" fill="#e6eadd" /><path d="M590 141V91H612V141Z" fill="#cfd6c6" /><g transform="translate(770 141) scale(0.62)"><path d="M-26 0C-44-26-40-66-14-80L-14-100H14L14-80C40-66 44-26 26 0Z" fill="#ede6da" /><path d="M6-100H14L14-80C40-66 44-26 26 0H4C26-30 22-66 4-80Z" fill="#cbbda3" /></g><g transform="translate(480 233) scale(0.9)"><path d="M-46-34H46C44-10 24 0 14 0H-14C-24 0-44-10-46-34Z" fill="#ede6da" /><path d="M20-34H46C44-10 24 0 14 0H2C16-8 22-20 20-34Z" fill="#000" opacity=".18"/></g><g transform="translate(600 233) scale(0.9)"><path d="M-46-34H46C44-10 24 0 14 0H-14C-24 0-44-10-46-34Z" fill="#8c3f2b" /><path d="M20-34H46C44-10 24 0 14 0H2C16-8 22-20 20-34Z" fill="#000" opacity=".18"/></g><g transform="translate(740 233) scale(0.66)"><path d="M-26 0C-44-26-40-66-14-80L-14-100H14L14-80C40-66 44-26 26 0Z" fill="#3b4029" /><path d="M6-100H14L14-80C40-66 44-26 26 0H4C26-30 22-66 4-80Z" fill="#2a2e1c" /></g><rect x="430" y="316" width="110" height="7" fill="#ede6da" rx="3"/><rect x="430" y="307" width="110" height="7" fill="#ede6da" rx="3"/><rect x="430" y="298" width="110" height="7" fill="#ede6da" rx="3"/><rect x="430" y="289" width="110" height="7" fill="#ede6da" rx="3"/><rect x="430" y="280" width="110" height="7" fill="#ede6da" rx="3"/><g transform="translate(640 325) scale(0.8)"><path d="M-46-34H46C44-10 24 0 14 0H-14C-24 0-44-10-46-34Z" fill="#a9a37f" /><path d="M20-34H46C44-10 24 0 14 0H2C16-8 22-20 20-34Z" fill="#000" opacity=".18"/></g><g transform="translate(764 325) scale(0.64)"><path d="M-26 0C-44-26-40-66-14-80L-14-100H14L14-80C40-66 44-26 26 0Z" fill="#8c3f2b" /><path d="M6-100H14L14-80C40-66 44-26 26 0H4C26-30 22-66 4-80Z" fill="#6f2f20" /></g><rect x="430" y="362" width="18" height="55" fill="#ede6da" /><rect x="449" y="360" width="20" height="57" fill="#8c3f2b" /><rect x="470" y="354" width="14" height="63" fill="#c7b08c" /><rect x="485" y="368" width="12" height="49" fill="#8c3f2b" /><rect x="499" y="363" width="18" height="54" fill="#22211c" /><rect x="519" y="371" width="14" height="46" fill="#d8c7a8" /><rect x="534" y="359" width="14" height="58" fill="#3b4029" /><g transform="translate(640 417) scale(1)"><path d="M-46-34H46C44-10 24 0 14 0H-14C-24 0-44-10-46-34Z" fill="#ede6da" /><path d="M20-34H46C44-10 24 0 14 0H2C16-8 22-20 20-34Z" fill="#000" opacity=".18"/></g><g transform="translate(764 417) scale(0.64)"><path d="M-26 0C-44-26-40-66-14-80L-14-100H14L14-80C40-66 44-26 26 0Z" fill="#ede6da" /><path d="M6-100H14L14-80C40-66 44-26 26 0H4C26-30 22-66 4-80Z" fill="#cbbda3" /></g><rect x="396" y="434" width="212" height="76" fill="#cfa170" /><path d="M408 437q2 38 0 70M429 437q1 38 0 70M451 437q3 38 0 70M484 437q-2 38 0 70M505 437q-1 38 0 70M520 437q-2 38 0 70M552 437q-0 38 0 70M573 437q-2 38 0 70M592 437q-1 38 0 70" stroke="#a97a49" stroke-opacity=".38" stroke-width="1.3" fill="none"/><rect x="396" y="434" width="212" height="2" fill="#e3bd8f" /><rect x="468" y="444" width="68" height="5" fill="#5d3c22" /><rect x="612" y="434" width="212" height="76" fill="#cfa170" /><path d="M623 437q1 38 0 70M646 437q3 38 0 70M677 437q2 38 0 70M689 437q-0 38 0 70M715 437q-2 38 0 70M744 437q-1 38 0 70M764 437q3 38 0 70M790 437q1 38 0 70M815 437q-0 38 0 70" stroke="#a97a49" stroke-opacity=".38" stroke-width="1.3" fill="none"/><rect x="612" y="434" width="212" height="2" fill="#e3bd8f" /><rect x="684" y="444" width="68" height="5" fill="#5d3c22" /><rect x="396" y="514" width="212" height="76" fill="#c29260" /><path d="M406 517q0 38 0 70M433 517q1 38 0 70M451 517q0 38 0 70M475 517q-1 38 0 70M498 517q-1 38 0 70M527 517q-1 38 0 70M545 517q-0 38 0 70M575 517q-1 38 0 70M594 517q-0 38 0 70" stroke="#a97a49" stroke-opacity=".38" stroke-width="1.3" fill="none"/><rect x="396" y="514" width="212" height="2" fill="#e3bd8f" /><rect x="468" y="524" width="68" height="5" fill="#5d3c22" /><rect x="612" y="514" width="212" height="76" fill="#cfa170" /><path d="M626 517q1 38 0 70M648 517q2 38 0 70M671 517q1 38 0 70M698 517q0 38 0 70M716 517q2 38 0 70M747 517q-3 38 0 70M764 517q1 38 0 70M788 517q2 38 0 70M809 517q-0 38 0 70" stroke="#a97a49" stroke-opacity=".38" stroke-width="1.3" fill="none"/><rect x="612" y="514" width="212" height="2" fill="#e3bd8f" /><rect x="684" y="524" width="68" height="5" fill="#5d3c22" /><rect x="396" y="594" width="212" height="76" fill="#c29260" /><path d="M409 597q-1 38 0 70M427 597q-0 38 0 70M461 597q2 38 0 70M481 597q3 38 0 70M501 597q-1 38 0 70M529 597q-2 38 0 70M552 597q-2 38 0 70M574 597q0 38 0 70M599 597q-3 38 0 70" stroke="#a97a49" stroke-opacity=".38" stroke-width="1.3" fill="none"/><rect x="396" y="594" width="212" height="2" fill="#e3bd8f" /><rect x="468" y="604" width="68" height="5" fill="#5d3c22" /><rect x="612" y="594" width="212" height="76" fill="#cfa170" /><path d="M626 597q0 38 0 70M652 597q1 38 0 70M672 597q-2 38 0 70M698 597q-0 38 0 70M715 597q-2 38 0 70M745 597q3 38 0 70M761 597q3 38 0 70M794 597q2 38 0 70M810 597q-0 38 0 70" stroke="#a97a49" stroke-opacity=".38" stroke-width="1.3" fill="none"/><rect x="612" y="594" width="212" height="2" fill="#e3bd8f" /><rect x="684" y="604" width="68" height="5" fill="#5d3c22" /><g class="esq"><rect x="398" y="58" width="106" height="370" fill="#c99a66" /><path d="M417 61q2 185 0 364M432 61q-1 185 0 364M465 61q2 185 0 364M496 61q-0 185 0 364" stroke="#a97a49" stroke-opacity=".38" stroke-width="1.3" fill="none"/><rect x="412" y="72" width="78" height="342" fill="#b99c74" opacity=".86"/><rect x="412" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="422" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="432" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="441" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="451" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="461" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="470" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="480" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="504" y="58" width="106" height="370" fill="#c99a66" /><path d="M522 61q2 185 0 364M540 61q-1 185 0 364M568 61q0 185 0 364M592 61q2 185 0 364" stroke="#a97a49" stroke-opacity=".38" stroke-width="1.3" fill="none"/><rect x="518" y="72" width="78" height="342" fill="#b99c74" opacity=".86"/><rect x="518" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="528" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="538" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="547" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="557" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="567" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="576" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="586" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/></g><g class="dir"><rect x="610" y="58" width="106" height="370" fill="#c99a66" /><path d="M624 61q-2 185 0 364M644 61q-0 185 0 364M678 61q-1 185 0 364M706 61q3 185 0 364" stroke="#a97a49" stroke-opacity=".38" stroke-width="1.3" fill="none"/><rect x="624" y="72" width="78" height="342" fill="#b99c74" opacity=".86"/><rect x="624" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="634" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="644" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="653" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="663" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="673" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="682" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="692" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="716" y="58" width="106" height="370" fill="#c99a66" /><path d="M728 61q-0 185 0 364M757 61q0 185 0 364M788 61q1 185 0 364M808 61q-2 185 0 364" stroke="#a97a49" stroke-opacity=".38" stroke-width="1.3" fill="none"/><rect x="730" y="72" width="78" height="342" fill="#b99c74" opacity=".86"/><rect x="730" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="740" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="750" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="759" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="769" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="779" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="788" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/><rect x="798" y="72" width="3" height="342" fill="#f1e2c4" opacity=".42"/></g><g transform="translate(960 716) scale(0.86)"><ellipse cx="130" cy="2" rx="180" ry="12" fill="#000" opacity=".22"/><path d="M18-150L-6 0H10L40-150ZM222-150L262 0H246L204-150Z" fill="#5d3c22" /><path d="M22-262C22-286 40-296 62-296H196C220-296 236-284 236-260L230-112H30Z" fill="#59633f" /><path d="M190-296H196C220-296 236-284 236-260L230-112H196C204-180 206-250 190-296Z" fill="#454d30" /><path d="M20-142C20-154 28-160 40-160H222C234-160 242-152 240-140L236-96C235-86 228-80 218-80H40C30-80 22-86 22-96Z" fill="#59633f" /><path d="M22-104H238L236-94C235-86 228-80 218-80H40C30-80 22-86 22-94Z" fill="#454d30" /><path d="M-22-176C-22-184-16-188-8-188H52V-170H4L14-60H-4ZM282-176C282-184 276-188 268-188H208V-170H256L246-60H264Z" fill="#7a4e2b" /></g><g transform="translate(200 716) scale(1.3)"><path d="M-26 0C-44-26-40-66-14-80L-14-100H14L14-80C40-66 44-26 26 0Z" fill="#ede6da" /><path d="M6-100H14L14-80C40-66 44-26 26 0H4C26-30 22-66 4-80Z" fill="#cbbda3" /></g><g transform="translate(200 604) scale(1.35)"><path d="M0 0C-4-60-30-110-54-150M0 0C4-70 20-130 34-190M0 0C10-50 44-90 74-112" stroke="#5d3c22" stroke-width="3" fill="none"/><ellipse cx="-20" cy="-78" rx="9" ry="21" fill="#59633f" transform="rotate(-50 -20 -78)"/><ellipse cx="-38" cy="-118" rx="9" ry="21" fill="#59633f" transform="rotate(20 -38 -118)"/><ellipse cx="-54" cy="-150" rx="9" ry="21" fill="#59633f" transform="rotate(-40 -54 -150)"/><ellipse cx="14" cy="-92" rx="9" ry="21" fill="#59633f" transform="rotate(40 14 -92)"/><ellipse cx="24" cy="-138" rx="9" ry="21" fill="#59633f" transform="rotate(-30 24 -138)"/><ellipse cx="34" cy="-190" rx="9" ry="21" fill="#59633f" transform="rotate(10 34 -190)"/><ellipse cx="30" cy="-160" rx="9" ry="21" fill="#59633f" transform="rotate(60 30 -160)"/><ellipse cx="36" cy="-76" rx="9" ry="21" fill="#59633f" transform="rotate(70 36 -76)"/><ellipse cx="58" cy="-100" rx="9" ry="21" fill="#59633f" transform="rotate(20 58 -100)"/><ellipse cx="74" cy="-112" rx="9" ry="21" fill="#59633f" transform="rotate(60 74 -112)"/><ellipse cx="-8" cy="-60" rx="9" ry="21" fill="#59633f" transform="rotate(40 -8 -60)"/></g><path d="M0 60L520 760H300L0 380ZM60 0H200L700 760H600Z" fill="#fff0cf" opacity="0.18"/></svg>
+    <div>
+      <h2>Bonito fechado. Pensado por dentro.</h2>
+      <p>Uma cristaleira pode suavizar o que guarda com vidro canelado e recolher as portas nas laterais, para deixar as prateleiras livres. São detalhes assim que definimos com você no projeto.</p>
+      <button class="botao" id="abrir" type="button" aria-pressed="false">Abrir as portas</button>
+    </div>
+  </div>
+</section>
+
+<section class="faixa promessa">
+  <div class="dentro">
+    <h2>O cuidado de um móvel de autor, com um processo claro.</h2>
+    <ul>
+      <li><h3>Projeto personalizado</h3><p>Desenhado para o seu espaço e a sua rotina, sem módulos de catálogo.</p></li>
+      <li><h3>Design contemporâneo</h3><p>Linhas limpas, madeira em evidência e proporções que envelhecem bem.</p></li>
+      <li><h3>Atendimento próximo</h3><p>Você fala com quem desenha o seu projeto, do começo ao fim.</p></li>
+      <li><h3>Fabricação especializada</h3><p>Cada peça é produzida sob medida, a partir do projeto aprovado por você.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="faixa" id="processo">
+  <div class="dentro">
+    <div class="cab">
+      <h2>Você vê o ambiente pronto antes de fabricar.</h2>
+      <p>O projeto é apresentado em 3D. Assim, as decisões acontecem antes da produção.</p>
+    </div>
+    <ol class="passos">
+      <li><h3>Conversa inicial</h3><p>Entendemos o que você precisa, o estilo que procura e quanto pretende investir.</p></li>
+      <li><h3>Projeto em 3D</h3><p>Você recebe o desenho dos móveis e as imagens do ambiente, com acabamentos e ferragens propostos.</p></li>
+      <li><h3>Medição técnica</h3><p>Conferimos no local paredes, pontos elétricos e hidráulicos. Com as medidas confirmadas, fechamos o valor final.</p></li>
+      <li><h3>Fabricação</h3><p>Os móveis são produzidos a partir do projeto executivo aprovado.</p></li>
+      <li><h3>Montagem</h3><p>Instalamos, regulamos portas e gavetas e revisamos tudo com você.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="faixa contato" id="contato">
+  <div class="dentro">
+    <div class="lado">
+      <h2>Conte o que você quer transformar.</h2>
+      <p>Deixe seu nome e telefone. Nossa equipe liga para entender o que você precisa e explicar os próximos passos.</p>
+      <p>Prefere falar direto?<br><a href="https://wa.me/5511976347250" target="_blank" rel="noopener">WhatsApp (11) 97634-7250</a><br><a href="mailto:victor@arcoslab.com">victor@arcoslab.com</a></p>
+    </div>
+    <form id="pedido" novalidate>
+      <label for="nome">Nome<input id="nome" name="nome" autocomplete="name" maxlength="80" required></label>
+      <label for="telefone">Telefone com DDD<input id="telefone" name="telefone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(11) 90000-0000" maxlength="20" required></label>
+      <input class="isca" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="todo"><button class="botao" id="enviar">Quero receber contato</button></div>
+      <p class="todo" id="aviso" role="status"></p>
+      <p class="todo nota">Ao enviar, você concorda que a Arcos use seu nome e telefone para entrar em contato sobre o seu projeto.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="dentro">
+    <a class="marca" href="#inicio"><svg aria-hidden="true"><use href="#arco"/></svg>Arcos</a>
+    <p>Mobiliário sob medida<br>São Paulo, SP</p>
+    <nav aria-label="Rodapé"><a href="https://wa.me/5511976347250" target="_blank" rel="noopener">(11) 97634-7250</a><a href="mailto:victor@arcoslab.com">victor@arcoslab.com</a><a href="studio/" lang="en">Architectural visualization</a></nav>
+  </div>
+</footer>
+
+<script>
+{
+  // Endereço que recebe os contatos (nome, telefone, data). Precisa estar preenchido antes de publicar.
+  const DESTINO = '';
+  const $ = id => document.getElementById(id);
+
+  $('abrir').addEventListener('click', e => {
+    const aberta = $('movel').classList.toggle('aberta');
+    e.currentTarget.textContent = aberta ? 'Fechar as portas' : 'Abrir as portas';
+    e.currentTarget.setAttribute('aria-pressed', aberta);
+  });
+
+  const digitos = () => $('telefone').value.replace(/\D/g, '').replace(/^55(?=\d{10,11}$)/, '');
+  $('telefone').addEventListener('blur', () => {
+    const d = digitos();
+    if (/^\d{10,11}$/.test(d)) $('telefone').value = `(${d.slice(0, 2)}) ${d.slice(2, -4)}-${d.slice(-4)}`;
+  });
+
+  const avisar = (texto, whats) => {
+    $('aviso').textContent = texto;
+    if (!whats) return;
+    const a = document.createElement('a');
+    a.href = 'https://wa.me/5511976347250';
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.textContent = 'WhatsApp (11) 97634-7250';
+    $('aviso').append(' ', a);
+  };
+
+  $('pedido').addEventListener('submit', async e => {
+    e.preventDefault();
+    const f = e.target, nome = $('nome').value.trim(), tel = digitos();
+    const erros = { nome: nome.length < 2, telefone: !/^[1-9]\d{9,10}$/.test(tel) };
+    for (const id in erros) $(id).setAttribute('aria-invalid', erros[id]);
+    if (erros.nome || erros.telefone) {
+      avisar(erros.nome ? 'Escreva seu nome.' : 'Confira o telefone: precisa do DDD e do número completo.');
+      $(erros.nome ? 'nome' : 'telefone').focus();
+      return;
+    }
+    if (f.site.value) return;
+    if (!DESTINO) { avisar('Esta é uma prévia: o contato ainda não é enviado para a equipe.'); return; }
+    $('enviar').disabled = true;
+    avisar('Enviando...');
+    try {
+      const resp = await fetch(DESTINO, { method: 'POST', body: new URLSearchParams({ nome, telefone: tel, enviado_em: new Date().toISOString() }) });
+      if (!resp.ok || (await resp.text()).trim() !== 'ok') throw new Error(resp.status);
+      f.reset();
+      avisar(`Recebemos seu contato, ${nome.split(' ')[0]}. Nossa equipe vai ligar para você.`);
+      if (window.gtag) gtag('event', 'generate_lead');
+    } catch {
+      avisar('Não conseguimos registrar seu contato agora. Fale com a gente pelo', true);
+    }
+    $('enviar').disabled = false;
+  });
+}
+</script>
+</body>
+</html>
