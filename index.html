@@ -288,7 +288,7 @@ header{gap:5px}header .actions button{font-size:12px;padding:8px}header .actions
 <button onclick="changeZoom('page')">Inteira</button><button onclick="changeZoom('focus')">Foco</button><button onclick="changeZoom('large')" aria-label="Ampliar">＋</button>
 </div>
 <div id=paper tabindex=0 role="region" aria-label="Página da prova"></div><small id=docHint></small></div>
-<div id=answers></div><div id=feedback aria-live=polite></div><div id=forward></div><div id=quickNav></div></article><div><article id=total></article><article id=miniPlan></article></div></main>
+<div id=answers></div><div id=feedback aria-live=polite></div><div id=forward></div><div id=quickNav></div></article></div><div><article id=total></article><article id=miniPlan></article></div></main>
 <main id=report hidden><div><article><h2>Evolução de acertos</h2><div id=chart></div><p id=trend></p><small>Últimos 8 blocos de 5 respostas. A comparação usa blocos completos, incluindo repetições.</small></article><article><h2>Questões com mais erros</h2><div id=miss></div></article></div><div><article><h2>Por tema</h2><div id=stats></div><p id=focus></p><div id=train></div></article><article><h2>Histórico</h2><div id=history></div></article></div></main></div><aside id=status>Progresso salvo neste navegador.</aside><script src="/acervo-962caa13a49e.js"></script><script>
 const el=id=>document.getElementById(id),day=()=>Math.floor((Date.now()-10800000)/86400000)
 let db,exam,key,current
@@ -387,7 +387,7 @@ for(const b of books){
  b.ids=[]
  b.rows.forEach(([n,answer,page,t,mask,support,programPage])=>{
   const id=b.id+'-'+n,topic=topics[t]
-  bank[id]={id,n,answer,page,topic,area:areaOf(topic),support,programPage,book:b,search:clean(b.board+' '+b.year+' '+b.title+' '+topic)}
+  bank[id]={id,n,answer,page,topic,area:areaOf(topic),support,programPage,book:b,search:clean(b.board+' '+b.year+' '+b.title+' '+topic+' '+(b.board==='Cebraspe'?'Cespe':b.board==='FGV'?'Fundação Getulio Vargas':''))}
   b.ids.push(id);all.push(id)
   trackIds.forEach((ids,k)=>{if(mask&(1<<k))ids.push(id)})
  })
@@ -504,6 +504,11 @@ function scope(){
    '<a target="_blank" rel="noopener" href="'+esc(cdhu.editalUrl)+'#page=52">Parte comum, p. 52 ↗</a> · <a target="_blank" rel="noopener" href="'+esc(cdhu.editalUrl)+'#page='+s.page+'">Parte específica, p. '+s.page+' ↗</a></p>'+
    subjects.map(x=>'<b>'+esc(x.name)+' · '+x.count+' questões</b><ul>'+x.topics.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul>').join('')+'</details>'
  }
+ if(track===4){
+  const ifspGuide=[{"name":"Língua Portuguesa","pages":[30,31],"topics":["Compreensão, gêneros, argumentação e coesão textual","Semântica, pragmática e adequação de linguagem","Ortografia, acentuação, morfologia, sintaxe e pontuação","Revisão e reescrita, comunicação oficial, escrita acadêmica e ABNT"]},{"name":"Raciocínio Lógico","pages":[32,33],"topics":["Proposições, conectivos, tabelas, equivalência, quantificadores e argumentos","Diagramas, associações e sequências, orientação espacial e temporal, princípio das gavetas","Conjuntos e operações, proporções, porcentagem e equações lineares","Contagem, combinatória, probabilidade e problemas aritméticos, geométricos e matriciais"]},{"name":"Legislação","pages":[33,34],"topics":["Constituição Federal, União, Administração Pública, Poder Executivo e ordem social","Lei 8.112/1990, títulos I a V e parte do VI","Improbidade administrativa, processo administrativo e ética","Carreira técnica e Institutos Federais","Inclusão, licitações e prevenção de assédio e discriminação no IFSP"]},{"name":"Informática","pages":[34,35],"topics":["Hardware, aplicativos, Windows e Linux","Mala direta, documentos acessíveis, apresentações, planilhas e recursos avançados","Redes, navegadores, e-mail, nuvem e colaboração","Segurança, LGPD, serviços públicos digitais e uso administrativo de IA"]},{"name":"Segurança do Trabalho","pages":[37,38],"topics":["Riscos em equipamentos e instalações, eletricidade e trabalho em altura","Saúde e segurança na Constituição e na CLT","NR 1, 4, 5, 6, 7, 9, 10, 12, 15, 16, 17, 23, 24, 26, 33 e 35","Cores de segurança, insalubridade e periculosidade","Emergência, abandono, incêndios, alarmes, brigadas e instruções dos Bombeiros de SP","Acidentes e investigação","Ruído, calor, radiação, radioproteção e higiene ocupacional","Ergonomia e AET, riscos psicossociais e gerenciamento de riscos ocupacionais"]}]
+  html='<details><summary>Comunicado 2/2026 · Programa do IFSP</summary><p>25 questões gerais de peso 1 e 25 específicas de peso 2. Selecione a matéria para conferir a página do programa.</p>'+
+   ifspGuide.map(s=>'<b><a href="'+esc(jobs[1].links.at(-1)[1])+'#page='+s.pages[0]+'" target="_blank" rel="noopener">'+esc(s.name)+' · p. '+s.pages.join('–')+' ↗</a></b><ul>'+s.topics.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul>').join('')+'</details>'
+ }
  el('readScope').innerHTML=html
  let old
  try{old=JSON.parse(localStorage.getItem('arcosTreino2-'+track))}catch{}
@@ -576,7 +581,7 @@ function choosePlan(){
  popup('Escolha seu plano',`<p>Escolha um cargo para começar. Você pode trocar depois sem perder o histórico.</p><div id="choosePlan">${[2,3,4,5,0,1].map(i=>`<button type="button" onclick="openPlan(${i})">${titles[i]}<small>${i<2?'Edital anterior · ':''}${exams[i][4].length} questões vinculadas</small></button>`).join('')}</div>`)
 }
 function view(mode){
- let p=mode==='plan',r=mode===true;if(!p&&!r&&!current)next()
+ let p=mode==='plan',r=mode===true;if(!p&&!r&&!current&&arguments.length===1)next()
  el('planner').hidden=!p;el('quiz').hidden=p||r;el('report').hidden=!r
  ;[!p&&!r,r,p].forEach((yes,i)=>{const b=el('tab'+(i+1));b.className=yes?'primary':'';b.setAttribute('aria-pressed',String(yes))})
  dashboard();if(!p&&!r)placePaper();window.scrollTo(0,0)
@@ -712,7 +717,7 @@ function beginUnit(id){
  ids.sort((a,b)=>(db.q[a]?.due??day()+.5)-(db.q[b]?.due??day()+.5))
  block={unit:id,ids,pos:0,hits:0,done:false}
  el('topic').value=-1
- view(false);next(ids[0]);displayBlock()
+ view(false,true);next(ids[0]);displayBlock()
 }
 function displayBlock(){
  if(!block){el('blockNotice').innerHTML='';return}
@@ -738,7 +743,7 @@ function turnDay(){
 }
 document.addEventListener('visibilitychange',turnDay);setInterval(turnDay,30000)
 
-function practice(t,id){regular();el('topic').value=t;view(false);next(id)}
+function practice(t,id){regular();el('topic').value=t;view(false,true);next(id)}
 function save(){try{localStorage.setItem(key,JSON.stringify(db))}catch{el('status').textContent='Armazenamento indisponível. O progresso fica apenas nesta sessão.'}}
 const pdfBase='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/'
 let pdfLib,activePaper,drawToken=0,zoomMode='focus',activeView=null
@@ -769,11 +774,11 @@ function pageLink(url,page){return url.split('#')[0]+'#page='+page+'&view=FitH'}
 function placePaper(){
  const v=activeView;if(!v)return
  const box=el('paper'),w=box.clientWidth||640
- const width=zoomMode==='page'?w:zoomMode==='large'?Math.max(1040,w*2.4):v.anchor?Math.max(840,w*1.78):Math.max(710,w)
+ const width=zoomMode==='page'?w:zoomMode==='large'?Math.max(950,w*2.6):v.columns?Math.min(1350,w*2):w
  v.canvas.style.width=Math.round(width)+'px'
  v.canvas.style.height='auto'
- box.scrollTop=zoomMode==='page'?0:Math.max(0,v.y*width-30)
- box.scrollLeft=zoomMode==='page'?0:Math.max(0,v.x*width-26)
+ box.scrollTop=zoomMode==='page'||zoomMode==='top'?0:Math.max(0,v.y*width-32)
+ box.scrollLeft=zoomMode==='page'||zoomMode==='top'?0:Math.max(0,v.x*width-(w<550?10:24))
 }
 function changeZoom(mode){zoomMode=mode;placePaper()}
 function clearPaper(){
@@ -790,7 +795,7 @@ async function drawPage(p){
  el('linkPDF').href=pageLink(b.url,p)
  el('returnPage').hidden=p===q.page
  box.innerHTML='<div class="loading">Abrindo a página '+p+' da prova…</div>'
- el('docHint').textContent='Deslize pela página para conferir o contexto. Use as setas para consultar as páginas vizinhas.'
+ el('docHint').textContent='Use Foco para voltar à questão e as setas para consultar as páginas vizinhas.'
  try{
   const pdf=await paperFor(b)
   if(drawToken!==token)return
@@ -819,7 +824,9 @@ async function drawPage(p){
   await page.render({canvasContext:canvas.getContext('2d',{alpha:false}),viewport}).promise
   if(drawToken!==token)return
   box.replaceChildren(canvas)
-  activeView={canvas,anchor,x:anchor?.x||0,y:anchor?.y||0}
+  const hasColumns=list.items.filter(it=>it.str?.trim().length>10&&it.transform[4]/base.width>=.49&&it.transform[4]/base.width<.65).length>=3
+  activeView={canvas,anchor,columns:hasColumns,x:anchor?.x||0,y:anchor?.y||0}
+  if(zoomMode==='top')zoomMode='focus'
   placePaper()
  }catch(e){
   if(drawToken!==token)return
@@ -894,7 +901,7 @@ function next(id){
  el('question').textContent='Questão '+q.n+' · '+q.topic
  el('sourceTools').innerHTML='<a id="linkPDF" target="_blank" rel="noopener noreferrer" href="'+esc(pageLink(b.url,q.page))+'">Abrir prova em PDF ↗</a>'+
  (track===4&&q.programPage?'<a target="_blank" rel="noopener" href="'+esc(jobs[1].links.at(-1)[1])+'#page='+q.programPage+'">Programa · p. '+q.programPage+' ↗</a>':track===0?'<a target="_blank" rel="noopener" href="'+esc(camEdital)+'">Programa FGV ↗</a>':track===2||track===3?'<a target="_blank" rel="noopener" href="'+esc(cdhu.editalUrl)+'#page='+(['Português','Lógica','Matemática','Estatuto da Cidade'].includes(q.area)?52:track===2?56:54)+'">Anexo II ↗</a>':'')+
- (q.support?'<button onclick="drawPage('+q.support+')">Texto de apoio · p. '+q.support+'</button>':'')+
+ (q.support?'<button onclick="changeZoom(\'top\');drawPage('+q.support+')">Texto de apoio · p. '+q.support+'</button>':'<button onclick="changeZoom(\'top\')">Início da página</button>')+
  '<span class="subtle">'+(!old?'Nova questão':old.due<=day()?'Revisão do dia':'Já respondida')+' · p. '+q.page+'</span>'
  if(!block){
   el('quickNav').innerHTML='<select id="jump" aria-label="Ir para questão deste caderno" onchange="next(this.value)">'+ids.filter(i=>bank[i].book===b).map(i=>'<option value="'+i+'" '+(i===current?'selected':'')+'>Questão '+bank[i].n+(db.q[i]?' · feita':'')+'</option>').join('')+'</select>'+
