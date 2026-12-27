@@ -290,7 +290,16 @@ header .actions #accountBtn{font-weight:650;border-color:#175946;background:#e9f
 #learningDoors svg{flex-shrink:0;color:#1b5a47}
 #learningDoors button span:last-child{margin-left:auto}
 #learningDoors small{display:block;color:var(--mute);font-weight:400;padding-top:2px;font-size:14px;line-height:1.4}
-#revision,#transit{padding:0;background:none;max-width:1030px;margin:auto}
+#revision,#transit{padding:0;background:none;max-width:1030px;margin:auto;color:var(--ink);overflow:visible}
+#revision .lessonArticle small,#transit small{color:#45605b}
+#revision .lessonLink,#transit h2{color:var(--ink)}
+#revision .lessonLink:focus-visible,#transit button:focus-visible{outline:3px solid #246e56;outline-offset:2px}
+#revision .lessonLink:hover{color:#103d2e}
+#transit .transItem{min-height:0}
+#revision .lessonLink b{font-weight:650}
+#revision .lessonArticle>small{display:block}
+#transit .transItem h2{flex-grow:0}
+.transItem .refs+small{margin:6px 0 0}
 #revision h1,#transit h1{font:normal clamp(34px,5vw,54px)/1.07 Georgia;letter-spacing:-.03em;margin:19px 0 10px}
 #revision h2,#transit h2{font-size:22px;line-height:1.22;margin:9px 0 12px;letter-spacing:-.4px}
 .readIntro{font-size:16px;max-width:760px;color:#45605b;margin:6px 0 19px}
