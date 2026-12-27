@@ -192,16 +192,21 @@ async function sendMail(db,email,ip){
    await requestPasswordRecovery(mail)
    id=existing.id
   }else{
-   const pending=await signup(mail,token()+'aA3!',{arcos_nonce:nonce})
-   if(!pending?.id||pending.confirmedAt)return send(503,unavailable)
+   const pending=await signup(mail,token()+'aA3!',{arcos:nonce})
+   if(!pending?.id||pending.confirmedAt)return send(503,'Não foi possível validar a solicitação de confirmação. Confira sua caixa de entrada antes de repetir.')
    id=pending.id
   }
-  await db.query('UPDATE arcos_pedidos_email SET identidade=$1 WHERE tentativa=$2',[id,hash(nonce)])
+  // Only remember the provider ID returned by this server after the CAPTCHA passed.
+  await db.query('UPDATE arcos_pedidos_email SET identidade=$1 WHERE tentativa=$2 AND usado=true',[id,hash(nonce)])
   return send(200,{sent:true})
  }catch(e){
   if(e?.status===429||/rate limit|too many/i.test(e?.message||''))return send(429,'Aguarde 15 minutos para pedir outro link. O limite é de três e-mails por dia.')
   if(/already registered|already been registered|already exists/i.test(e?.message||''))return send(200,{sent:true})
-  console.error('Falha de envio',Number(e?.status)||'indisponível')
+  if(/webhook|validation hook/i.test(e?.message||''))return send(503,'O serviço não conseguiu concluir a validação do cadastro. Tente novamente mais tarde.')
+  if(/invalid.*email|email.*invalid/i.test(e?.message||''))return send(400,'Não foi possível enviar o link. Confira se o endereço digitado está correto.')
+  const cause=['webhook','email','password','validat','signup','blocked','captcha','send','confirm'].find(k=>e?.message?.toLowerCase()?.includes(k))||'outra'
+  console.error('Falha de envio',Number(e?.status)||'indisponível',cause)
+  if(e?.status===422)return send(503,'O provedor recusou o cadastro. Tente novamente mais tarde. Referência 422-'+cause+'.')
   return send(503,unavailable)
  }
 }
@@ -216,7 +221,7 @@ async function proof(db,ip){
  if((await db.query('SELECT 1 FROM arcos_alunos WHERE email_hash=$1 OR identidade=$2',[key,identity.id])).rowCount)return send(409,boundEmail)
  const ticket=token()
  await db.query('DELETE FROM arcos_ativacoes WHERE expira<=now()')
- const issued=await db.query("INSERT INTO arcos_ativacoes(chave,email_hash,identidade) SELECT $1,$2::text,$3::text WHERE EXISTS(SELECT 1 FROM arcos_pedidos_email WHERE email_hash=$2 AND identidade=$3 AND criado>now()-interval '7 days') ON CONFLICT(email_hash) DO UPDATE SET chave=excluded.chave,identidade=excluded.identidade,expira=excluded.expira RETURNING chave",[hash(ticket),key,identity.id])
+ const issued=await db.query("INSERT INTO arcos_ativacoes(chave,email_hash,identidade) SELECT $1,$2::text,$3::text WHERE EXISTS(SELECT 1 FROM arcos_pedidos_email WHERE email_hash=$2 AND identidade=$3 AND usado AND criado>now()-interval '7 days') ON CONFLICT(email_hash) DO UPDATE SET chave=excluded.chave,identidade=excluded.identidade,expira=excluded.expira RETURNING chave",[hash(ticket),key,identity.id])
  return issued.rowCount?send(200,{ticket}):send(403,badProof)
 }
 async function access(db,input,ip,previous){
