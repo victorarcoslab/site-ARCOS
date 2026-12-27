@@ -1,231 +1,104 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ARCOS LAB | Architectural Visualization</title>
+<!doctype html><html lang="pt-BR"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Arcos Lab · Concursos</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1080px;padding:0 5%;background:#f5f4ee;color:#193934;font:16px/1.5 system-ui}header,summary,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:24px 0}strong{font-size:24px;letter-spacing:-1px}small,aside{font-size:13px}section,article{border-radius:20px;padding:26px;background:white;margin-bottom:18px}section{position:relative;overflow:hidden;background:#143e36;color:white}svg{position:absolute;right:1%;top:0;height:100%;opacity:.7}h1{font:normal clamp(34px,5vw,54px) Georgia;margin:10px 0}h2{margin:0 0 14px;font-size:21px}main{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}button,select{font:inherit;color:inherit;border-radius:10px;border:1px solid #cedbd4;background:white;padding:12px;cursor:pointer}button{display:block;width:100%;text-align:left;margin:8px 0}button:hover,.good{background:#e3f5dc}.bad{background:#ffe2d6}button:disabled{cursor:default}button.primary{background:#16463d;color:white;text-align:center}label{display:flex;gap:10px;border-bottom:1px solid #eee;padding:14px 0;cursor:pointer}input{accent-color:#16584c;width:19px}input:checked+span{text-decoration:line-through;opacity:.55}progress{width:100%;accent-color:#779850;height:10px}a{color:#156451}aside{padding-bottom:22px}#feedback{margin-top:16px}b.tag{color:#c6ef92;font-size:12px;letter-spacing:2px}summary{cursor:pointer} @media(max-width:730px){main{display:block}svg{opacity:.14}article,section{padding:20px}header small{max-width:160px;text-align:right}}
+</style>
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LYLXTXR5RM"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+<style>
+[hidden]{display:none!important}nav button,header button{display:inline-block;width:auto;padding:8px 15px}nav{margin-bottom:10px}nav .primary{display:inline-block}#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(315px,100%),1fr));gap:18px}#cards article{display:flex;flex-direction:column}#cards p{flex:1}#cards h2{font:30px Georgia;margin-top:18px}small{color:#546863}section small{color:#efffee}button:disabled{opacity:1;color:#193934}button small{display:block;margin-top:6px;color:inherit}#feedback{margin:10px 0}#subject{color:#3f715c}h3{margin:12px 0}#history{max-height:420px;overflow:auto}#chart{display:flex;gap:6px;align-items:end;min-height:145px}#chart div{text-align:center;flex:1;font-size:12px}i{display:block;background:#438268;min-height:2px;border-radius:5px;margin:4px auto}details{padding:10px 0;border-bottom:1px solid #eee}summary{display:list-item}#cards b{color:#46745a;font-size:12px;letter-spacing:1px}a{display:inline-block;margin-top:8px}body{padding-bottom:50px}#chart div{min-width:0}button{overflow-wrap:anywhere}
+</style>
+<header><strong>◩ Arcos Lab</strong><button onclick="home()">Concursos</button></header><div id="welcome"><section><svg viewBox="0 0 340 200" fill="none" stroke="#badaaa" aria-hidden="true"><defs><pattern id="p" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" opacity=".25"/></pattern></defs><rect width="100%" height="100%" fill="url(#p)"/><path d="M20 148L172 67 326 145 170 226Z M58 128V65L175 9 287 64V128M58 65L168 121 287 64M168 121V185L58 128M168 185L287 128M175 9V69M100 88V149M118 96V158M136 105V167M203 105V168M248 84V146M169 153L287 96M16 44L314 193M26 186L330 39"/></svg>
+<b class=tag>ARQUITETURA E URBANISMO</b><h1>Escolha seu concurso</h1>São Paulo · Capital</section>
+<p>Treine com questões autorais inspiradas em seleções anteriores. Inscrições encerradas.</p><div id=cards></div></div>
+<div id=study hidden><small id=where></small><nav><button id=tab1 onclick="view(false)">Questões</button> <button id=tab2 onclick="view(true)">Desempenho</button></nav>
+<main id=quiz><div><article><div class=row><small id=count></small><select id=topic aria-label="Filtrar questões"></select></div><p id=subject></p><h2 id=question></h2><div id=feedback aria-live=polite></div><div id=answers></div><div id=forward></div></article></div>
+<div><article id=total></article><article><div class=row><h2>Roteiro</h2><small id=hours></small></div><progress id=bar max=240></progress><div id=plan></div></article></div></main>
+<main id=report hidden><div><article><h2>Evolução de acertos</h2><div id=chart></div><p id=trend></p><small>Últimos 8 blocos de 5 respostas. A comparação usa blocos completos, incluindo repetições.</small></article><article><h2>Questões com mais erros</h2><div id=miss></div></article></div><div><article><h2>Por tema</h2><div id=stats></div><p id=focus></p><div id=train></div></article><article><h2>Histórico</h2><div id=history></div></article></div></main></div>
+<aside id=status>Treino livre · As questões se repetem ao terminar o banco. Histórico por concurso salvo neste navegador.</aside><script>
 
-      gtag('config', 'G-LYLXTXR5RM');
-    </script>
+const topics=['Projeto','Urbanismo','Obras','Português'], bank=[
+[0,'Uma parede de 4,20 m ocupa quantos centímetros numa planta em escala 1:50?','8,4|4,2|21|84','Converta 4,20 m em 420 cm e divida por 50.'],
+[1,'Em lote de 600 m², a projeção considerada é de 240 m². Qual a taxa de ocupação?','40%|25%|60%|2,5%','A taxa relaciona projeção e lote. Divida 240 por 600 e multiplique por 100.'],
+[2,'Um piso tem 48 m². Com 10% adicionais e caixas de 2 m², quantas caixas inteiras comprar?','27|24|26|28','São 52,8 m², ou 26,4 caixas. Arredonde para cima para cobrir toda a área.'],
+[3,'“Embora o terreno seja estreito, a planta é funcional.” Qual relação a primeira oração expressa?','Concessão|Causa|Condição|Finalidade','A largura poderia dificultar o projeto, mas a planta funciona. “Embora” introduz uma concessão.'],
+[0,'Qual desenho mostra diretamente o pé-direito e os níveis internos de dois pavimentos?','Corte vertical|Planta de cobertura|Implantação|Fachada lateral','O corte atravessa a edificação e permite cotar as alturas internas.'],
+[1,'Um lote de 500 m² tem três pavimentos de 300 m² cada, todos computáveis. Qual o coeficiente de aproveitamento utilizado?','1,8|0,6|1,5|3,0','Some os pavimentos computáveis e divida pela área do terreno. 900 ÷ 500 = 1,8.'],
+[2,'Qual o volume geométrico de concreto de uma laje maciça de 5 × 8 m com espessura de 12 cm?','4,8 m³|48 m³|0,48 m³|3,2 m³','A espessura é de 0,12 m. Multiplique 40 m² por 0,12 m.'],
+[3,'Qual frase segue a norma-padrão?','Havia dois projetos.|Haviam dois projetos.|Existia dois projetos.|Fazem dois anos.','Haver com sentido de existir é impessoal. Existir concorda com o sujeito. Fazer indicando tempo permanece no singular.'],
+[0,'Uma rampa vence 45 cm em 9 m de projeção horizontal. Qual é a inclinação percentual?','5%|4,5%|9%|20%','Divida 0,45 por 9 e multiplique por 100. O cálculo isolado não demonstra conformidade com normas.'],
+[1,'Em um bairro com 12 mil habitantes e área bruta de 60 hectares, qual é a densidade demográfica bruta?','200 hab/ha|20 hab/ha|720 hab/ha|2.000 hab/ha','Divida a população pela área total em hectares, incluindo espaços públicos.'],
+[2,'Duas etapas independentes duram 4 e 7 dias. Iniciam juntas e ambas precedem uma vistoria de 2 dias. Qual é o prazo mínimo total?','9 dias|13 dias|7 dias|6 dias','A vistoria espera a etapa mais longa. Some 7 e 2 dias.'],
+[3,'Em “O fiscal referiu-se à planta”, por que há crase?','Preposição a e artigo a|Verbo transitivo direto|Substantivo sempre plural|Presença do pronome se','Referir-se exige a preposição a. A planta admite artigo feminino. Compare com “referiu-se ao corte”.']
+];
+const el=id=>document.getElementById(id),day=()=>Math.floor((Date.now()-10800000)/86400000)
 
-    <!-- Favicon Minimalista -->
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231a1a1a'/><text x='50%' y='55%' font-family='Montserrat, sans-serif' font-weight='600' font-size='58' fill='%23ffffff' dominant-baseline='middle' text-anchor='middle'>A</text></svg>">
-    
-    <!-- Cartão de Pré-visualização para Redes Sociais e Mensagens -->
-    <meta property="og:title" content="ARCOS LAB | Architectural Visualization">
-    <meta property="og:description" content="Arcos Lab is a boutique architectural visualization studio dedicated to crafting evocative, light-driven imagery for architects and developers.">
-    <meta property="og:image" content="https://arcoslab.com/white-house-apartment/capa.jpg">
-    <meta property="og:type" content="website">
+const notes=[
+['Seria a medida em 1:100.','Equivale a dividir 420 cm por 20.','Representa uma escala 1:5.'],
+['25% do lote seriam 150 m².','60% corresponde à área livre de 360 m².','600 ÷ 240 inverte a razão e ainda falta converter para porcentagem.'],
+['Cobre apenas os 48 m² iniciais.','52 m² deixam faltar 0,8 m².','56 m² excedem o mínimo necessário em uma caixa inteira.'],
+['O terreno estreito não é a razão da funcionalidade.','A largura é um fato, não uma hipótese introduzida por “se”.','Não há objetivo expresso por “para que”.'],
+['Mostra a disposição superior das águas do telhado.','Localiza a construção no lote.','Exibe a face externa, sem seccionar os ambientes.'],
+['Considera apenas um pavimento.','Exigiria área computável de 750 m².','É o número de pavimentos e ignora a fração ocupada.'],
+['Corresponde a uma espessura de 1,2 m.','Resultaria de 1,2 cm de espessura.','Seria o volume com 8 cm de espessura.'],
+['Haver existencial fica no singular mesmo com complemento plural.','O sujeito plural exige “existiam”.','Indicando tempo decorrido, use “faz”.'],
+['4,5% venceriam 40,5 cm em 9 m.','9% equivalem a 81 cm de desnível.','20% venceriam 1,8 m. A razão invertida 9 ÷ 0,45 não é a porcentagem.'],
+['Em 60 ha, isso daria 1.200 habitantes.','Multiplicar habitantes pela área não fornece habitantes por hectare.','Essa densidade exigiria 120 mil moradores.'],
+['Soma etapas que ocorrem em paralelo.','Ignora a duração da vistoria.','Considera somente a etapa curta e a vistoria.'],
+['Um objeto direto dispensaria a preposição exigida por referir-se.','Planta está no singular. O número não origina a crase.','O pronome sozinho não determina a presença de artigo e preposição.']]
+function add(t,q,o,a,b,c,d){bank.push([t,q,o,a]);notes.push([b,c,d])}
+add(1,'Em um lote de 800 m², a regra hipotética exige 25% de área permeável. Já há 140 m². Quanto falta?','60 m²|200 m²|35 m²|660 m²','A exigência é 200 m². Desconte os 140 existentes.','É o total exigido antes do desconto.','Aplica a taxa à área existente em vez do lote.','É toda a área restante do lote.')
+add(2,'Um serviço de 75 m² custa R$ 80 por m². Qual o total com acréscimo de 15% sobre o custo direto?','R$ 6.900|R$ 6.000|R$ 900|R$ 5.100','75 × 80 × 1,15 = 6.900.','Falta incluir o acréscimo.','É apenas o adicional de 15%.','Aplica desconto em vez de acréscimo.')
+add(0,'Qual desenho permite conferir o sentido de abertura das portas de um pavimento em relação ao mobiliário?','Planta baixa mobiliada|Corte de fundação|Elevação externa|Mapa de localização','A vista em planta permite sobrepor o arco de abertura à posição dos móveis.','Examina elementos de infraestrutura abaixo do edifício.','A fachada não mostra a relação espacial com os móveis internos.','Mostra o entorno em escala urbana.')
+add(2,'Uma equipe assenta 18 m² por dia. Mantida a produtividade, quantos dias inteiros são necessários para 153 m²?','9|8|10|7','153 ÷ 18 = 8,5. A conclusão ocorre no nono dia.','Em oito dias há apenas 144 m² prontos.','A equipe já termina no nono dia.','Em sete dias são 126 m².')
+const exams=[['Câmara Municipal de São Paulo','Consultor Técnico Legislativo · Arquitetura','FGV · 2023','https://conhecimento.fgv.br/concursos/cmsp23/1',[0,1,2,3,4,5,6,7,8,9,10,11,12,14]],['SP Obras','Arquiteto · Projetos, Obras e Serviços','Processo seletivo · 2022','https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/infraestrutura/sp_obras/Edital%20-%20Processo%20Seletivo.pdf',[13,15,2,6,10,8,4,0,1,5,12,14,3,7]]]
+let db,exam,key,current
+function home(){el('study').hidden=true;el('welcome').hidden=false;el('cards').innerHTML=exams.map(([name,role,year,url,ids],i)=>'<article><b>'+year.toUpperCase()+'</b><h2>'+name+'</h2><p>'+role+'</p><small>'+ids.length+' questões autorais · 4 temas</small><button class=primary onclick="start('+i+')">Começar treino →</button><a target=_blank rel=noopener href="'+url+'">Consultar seleção oficial ↗</a></article>').join('');window.scrollTo(0,0)}
+function start(i){exam=exams[i];key='arcosTreino2-'+i;db={q:{},days:{},log:[]};try{db=JSON.parse(localStorage.getItem(key))||db}catch{}
+el('welcome').hidden=true;el('study').hidden=false;el('where').textContent=exam[0]+' / '+exam[1];practice(-1)}
+function view(r){el('quiz').hidden=r;el('report').hidden=!r;el('tab1').className=r?'':'primary';el('tab2').className=r?'primary':'';dashboard();window.scrollTo(0,0)}
+function practice(t,id){el('topic').value=t;view(false);next(id)}
+function save(){try{localStorage.setItem(key,JSON.stringify(db))}catch{el('status').textContent='Armazenamento indisponível. O progresso fica apenas nesta sessão.'}}
+;['Automático',...topics,'Erros'].forEach((x,i)=>el('topic').add(new Option(x,i-1)))
+function dashboard(){
+let done=db.days[day()]??=[],minutes=0
+el('plan').innerHTML=['Resolver questões específicas da FGV','Refazer cálculos e desenhar soluções','Estudar Português e demais matérias gerais','Corrigir a prova e registrar os erros'].map((x,i)=>{if(done[i])minutes+=60;return '<label><input type=checkbox '+(done[i]?'checked':'')+' onchange="check('+i+',this.checked)"><span>'+x+' · 1 h</span></label>'}).join('')
+el('bar').value=minutes;el('hours').textContent=minutes/60+' de 4 h'
+let target=-1,worst=2,focus='Responda para descobrir seu ponto de atenção.'
+el('stats').innerHTML=topics.map((x,i)=>{let a=0,n=0;bank.forEach(([t],j)=>{if(i===t&&db.q[j]){a+=db.q[j].a;n+=db.q[j].n}})
+if(n&&a/n<worst){target=i;worst=a/n;focus=worst===1?'Continue com novos temas.':'Priorize '+x+' na revisão.'}
+return '<div class=row>'+x+'<small>'+(n?a+'/'+n+' acertos':'Sem tentativas')+'</small></div><progress max="1" value="'+(a/n||0)+'"></progress>'}).join('')
+el('focus').textContent=focus;report(target)}
+function check(i,v){(db.days[day()]??=[])[i]=v;save();dashboard()}
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+function report(t){
+const log=db.log,n=log.length,rate=l=>Math.round(100*l.filter(x=>!x.v).length/l.length),hits=log.filter(x=>!x.v).length
+el('total').innerHTML='<small>ACERTOS NO CONCURSO</small><h2>'+hits+' de '+n+' · '+(n?rate(log)+'%':'—')+'</h2><progress max="100" value="'+(n?rate(log):0)+'"></progress><p>'+el('focus').textContent+'</p><button onclick="view(true)">Ver desempenho →</button>'
+el('train').innerHTML=t<0?'':'<button onclick="practice('+t+')">Treinar '+topics[t]+' →</button>'
+let blocks=[]
+for(let i=0;i+5<=n;i+=5)blocks.push(rate(log.slice(i,i+5)))
+let len=blocks.length,diff=blocks[len-1]-blocks[len-2]
+el('chart').innerHTML=blocks.slice(-8).map((x,i)=>'<div>'+x+'%<i style="height:'+x+'px"></i>#'+(Math.max(0,len-8)+i+1)+'</div>').join('')||'Complete 5 respostas para ver seu primeiro bloco.'
+el('trend').textContent=len<2?'Faltam '+(10-n)+' respostas para comparar dois blocos.':diff===0?'Mesmo percentual nos dois últimos blocos.':(diff>0?'Subiu ':'Caiu ')+Math.abs(diff)+' pontos percentuais no último bloco.'
+el('miss').innerHTML=exam[4].map(i=>[i,(db.q[i]?.n||0)-(db.q[i]?.a||0)]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]).map(([i,e])=>'<button onclick="practice(-1,'+i+')"><b>'+e+' erro(s) · '+topics[bank[i][0]]+'</b><br>'+bank[i][1]+' ↗</button>').join('')||'Nenhum erro registrado.'
+el('history').innerHTML=log.slice().reverse().map(({i,v,time})=>'<details><summary>'+new Date(time).toLocaleString('pt-BR')+' · '+(v?'Erro':'Acerto')+'</summary>'+bank[i][1]+'<p>Sua resposta — '+bank[i][2].split('|')[v]+'</p>'+[bank[i][3],...notes[i]][v]+'<button onclick="practice(-1,'+i+')">Refazer questão</button></details>').join('')||'Suas respostas aparecerão aqui.'
+}
+function next(id){window.scrollTo(0,0);el("forward").replaceChildren();
+let mode=+el('topic').value, ids=exam[4].filter(i=>mode<0||bank[i][0]===mode||mode===4&&db.q[i]?.streak===0)
+let score=i=>db.q[i]?.due??day()+.5
+ids.sort((a,b)=>score(a)-score(b)||(db.q[a]?.last||0)-(db.q[b]?.last||0))
+current=id??ids[0];el('answers').replaceChildren();el('feedback').replaceChildren()
+el('count').textContent=Object.keys(db.q).length+' / '+exam[4].length+' vistas'
+if(!ids.length){el('subject').textContent='Caderno de erros';el('question').textContent='Nenhum erro pendente. Selecione Automático para continuar.';return}
+let [t,q,opts,why]=bank[current],old=db.q[current]
+el('subject').textContent=topics[t]+' · '+(!old?'Nova questão':old.due<=day()?'Revisão do dia':'Treino extra')
+el('question').textContent=q
+let answers=opts.split('|'),order=[0,1,2,3]
+for(let i=3;i;i--){let j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}
+order.forEach((v,i)=>{let b=document.createElement('button');b.textContent='ABCD'[i]+'   '+answers[v];el('answers').append(b)
+b.onclick=()=>{db.log.push({i:current,v,time:Date.now()});let s=db.q[current]??={n:0,a:0,streak:0};s.n++;s.last=Date.now();if(!v){s.a++;s.streak++}else s.streak=0
+s.due=day()+[1,3,7,14][Math.min(3,s.streak)]
+Array.from(el('answers').children).forEach((c,k)=>{c.disabled=true;let detail=document.createElement('small');detail.textContent=(order[k]?'Incorreta · ':'Correta · ')+[why,...notes[current]][order[k]];c.append(detail);if(!order[k])c.className='good';else if(c===b)c.className='bad'})
+el('feedback').innerHTML='<b>'+(!v?'Acertou!':'Você errou. Correta — '+answers[0])+'</b>';el('forward').innerHTML='<button class=primary onclick="next()">Próxima questão →</button>';save();dashboard()}})
+}
 
-    <style>
-        * { box-sizing: border-box; }
-        
-        body { 
-            margin: 0; 
-            background-color: #ffffff; 
-            color: #1a1a1a; 
-            font-family: 'Montserrat', sans-serif; 
-            display: flex; 
-            flex-direction: column; 
-            align-items: center; 
-            min-height: 100vh; 
-            -webkit-font-smoothing: antialiased;
-            animation: pageFadeIn 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
-        }
-
-        @keyframes pageFadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(12px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .content-wrapper { 
-            width: 100%; 
-            max-width: 1200px; 
-            padding: 0 20px; 
-            display: flex; 
-            flex-direction: column; 
-            flex-grow: 1; 
-        }
-        
-        header { 
-            width: 100%; 
-            padding: 80px 0 25px; 
-            text-align: center; 
-        }
-
-        h1 { 
-            font-size: clamp(2rem, 5vw, 3rem); 
-            font-weight: 600; 
-            margin: 0; 
-            letter-spacing: 2px; 
-        }
-
-        h2 { 
-            font-size: clamp(0.9rem, 2vw, 1rem); 
-            font-weight: 300; 
-            letter-spacing: 4px; 
-            margin-top: 15px; 
-            color: #666666; 
-            text-transform: uppercase; 
-        }
-
-        /* Secção About no topo */
-        .about-section {
-            max-width: 720px;
-            margin: 20px auto 60px auto;
-            text-align: center;
-        }
-
-        .about-section p {
-            font-size: clamp(0.95rem, 1.8vw, 1.05rem);
-            font-weight: 300;
-            line-height: 1.7;
-            color: #555555;
-            margin: 0;
-        }
-
-        .portfolio-grid { 
-            display: grid; 
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); 
-            gap: 40px; 
-            width: 100%; 
-            margin-bottom: 80px; 
-        }
-        
-        .project-link { 
-            text-decoration: none; 
-            color: #1a1a1a; 
-            display: block; 
-            transition: opacity 0.3s ease; 
-        }
-
-        .project-link:active {
-            transform: scale(0.98);
-        }
-        
-        .image-box { 
-            width: 100%; 
-            overflow: hidden; 
-            background: #f4f4f4; 
-            aspect-ratio: 4 / 3; 
-        }
-
-        .image-box img { 
-            width: 100%; 
-            height: 100%; 
-            object-fit: cover; 
-            display: block; 
-            transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.3s ease; 
-        }
-
-        .project-link:hover .image-box img { 
-            transform: scale(1.04); 
-            filter: brightness(0.95);
-        }
-        
-        .project-title { 
-            margin-top: 15px; 
-            font-weight: 600; 
-            font-size: 1.1rem; 
-            text-align: center; 
-            text-transform: uppercase; 
-            letter-spacing: 1px; 
-            transition: color 0.3s ease; 
-        }
-
-        .project-link:hover .project-title {
-            color: #666666;
-        }
-
-        footer { 
-            padding: 30px 0 60px; 
-            text-align: center; 
-            font-size: 0.9rem; 
-            margin-top: auto; 
-            width: 100%; 
-        }
-
-        footer a { 
-            color: #1a1a1a; 
-            font-weight: 400; 
-            text-decoration: none; 
-            transition: color 0.3s; 
-            border-bottom: 1px solid transparent; 
-            padding-bottom: 3px; 
-        }
-
-        footer a:hover { 
-            color: #666666; 
-            border-bottom: 1px solid #666666; 
-        }
-    </style>
-</head>
-<body>
-
-    <div class="content-wrapper">
-        <header>
-            <h1>ARCOS LAB</h1>
-            <h2>Architectural Visualization</h2>
-        </header>
-
-        <!-- Secção About reposicionada no topo -->
-        <div class="about-section">
-            <p>Arcos Lab is a boutique architectural visualization studio dedicated to crafting evocative, light-driven imagery for architects, interior designers, and real estate developers worldwide.</p>
-        </div>
-
-        <div class="portfolio-grid">
-            
-            <a href="white-house-apartment/index.html" class="project-link">
-                <div class="image-box">
-                    <img src="white-house-apartment/capa.jpg" alt="White House Apartment Rendering">
-                </div>
-                <div class="project-title">White House Apartment</div>
-            </a>
-
-            <a href="paraguay-house/index.html" class="project-link">
-                <div class="image-box">
-                    <img src="paraguay-house/capa.jpg" alt="Paraguay House Archviz">
-                </div>
-                <div class="project-title">Paraguay House</div>
-            </a>
-            
-            <a href="presidente-prudente-house/index.html" class="project-link">
-                <div class="image-box">
-                    <img src="presidente-prudente-house/capa.jpg" alt="Presidente Prudente House Archviz">
-                </div>
-                <div class="project-title">Presidente Prudente House</div>
-            </a>
-
-            <a href="cc-arq-office/index.html" class="project-link">
-                <div class="image-box">
-                    <img src="cc-arq-office/capa.jpg" alt="CC Arq Office Rendering">
-                </div>
-                <div class="project-title">CC Arq Office</div>
-            </a>
-
-        </div>
-
-        <footer>
-            <p><a href="mailto:victor@arcoslab.com">victor@arcoslab.com</a></p>
-        </footer>
-    </div>
-
-</body>
-</html>
+el('topic').onchange=()=>next();home()
+</script></html>
