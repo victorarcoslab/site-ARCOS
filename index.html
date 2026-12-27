@@ -71,7 +71,100 @@ dt{font-weight:650}dd{margin:0}
 #status{color:var(--mute)}
 @media (max-width:970px){#cards{grid-template-columns:repeat(2,minmax(0,1fr))}#intro svg{right:-8%;opacity:.5}.listing{padding:20px}.pay{font-size:23px}}
 @media (max-width:720px){#cards{grid-template-columns:1fr}#intro{padding:21px 19px}#intro svg{opacity:.15}#intro h1{font-size:33px}#intro p{font-size:14px}.tools{gap:12px;margin:18px 0 15px}.filters,.tabs{width:100%}.tabs button{font-size:13px;padding:10px 4px;flex:1;text-align:center}.filters{display:grid;grid-template-columns:1fr 1fr}.filters select{font-size:13px;padding:9px;width:100%;min-width:0}.titleline{min-height:0}.ref{margin-top:14px}.pay{margin-top:12px;padding-top:12px}.listing .reason{margin-bottom:10px}.cta{margin-top:10px}.dbody,.dhead{padding:14px 16px}.dbody dl div{grid-template-columns:1fr;gap:3px}.dbody h2{font-size:27px}dialog{max-height:94dvh;width:96vw}.dbody .spread{display:grid;grid-template-columns:1fr}#footnote{gap:6px}header strong{font-size:20px}.mark{width:28px;height:28px}header button{font-size:13px;padding:7px 12px}.tag{letter-spacing:1px!important}}
-</style><header><strong><svg class=mark viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#143e36"/><path d="M7 27V17a11 11 0 0 1 22 0v10M12 27V17a6 6 0 0 1 12 0v10M18 27V17" stroke="#d7f8a2" stroke-width="2.3" fill="none"/></svg>Arcos Lab</strong><button onclick="home()">Concursos</button></header>
+</style><style>
+#study nav{display:flex;gap:6px;flex-wrap:wrap}
+#study nav button{margin:0;font-size:14px}
+#study .backlink{display:inline-block;margin:0 0 12px}
+#planner{padding:4px 0}
+#planner article,#quiz article,#report article{border:1px solid #dde4dc;border-radius:17px}
+#planner h2{margin:0 0 8px}
+#planner p,#miniPlan p{font-size:15px;margin:7px 0 14px}
+#planner .subtle,.subtle{color:#526a61;font-size:13px}
+#planner button,#miniPlan button,#planner select,#blockNotice button{font-size:14px;font-weight:600;margin:0}
+.half{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;align-items:start}
+.half>*{min-width:0}
+#planner .nowCard{background:linear-gradient(125deg,#133e35,#205744);color:white;position:relative;overflow:hidden;border:0}
+.nowCard h2{font:normal 30px/1.2 Georgia;letter-spacing:-.5px}
+.nowCard .subtle{color:#d8e6dc!important}
+#planner .nowCard button{border-color:#ffffff66;background:transparent;color:white;width:auto}
+#planner .nowCard .bright{background:#d6f49a;border-color:#d6f49a;color:#143e36}
+#planner .nowCard button:hover{box-shadow:0 0 0 2px #9ac582}
+.nowCard .tag{display:block;margin-bottom:15px}
+.miniTitle{font-size:12px;letter-spacing:1.2px;color:#486a5e;font-weight:bold;text-transform:uppercase}
+#planner .actions,#blockNotice .actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#planner .actions button,#blockNotice .actions button,.shortbtn{width:auto}
+#planner .queueItem{display:flex;align-items:center;gap:12px;border-top:1px solid #e4ebe2;padding:12px 0}
+.queueItem .label{flex:1;font-size:14px}
+.queueItem .num{font-size:13px;text-align:center;min-width:31px;padding:5px 8px;border-radius:10px;background:#eff3e9}
+.queueItem small{display:block}
+#planner .low{color:#964310}
+#planner .hint{font-size:14px;border-radius:12px;background:#ecf4e5;padding:12px;margin:10px 0}
+#planner .warn{background:#fff2df;color:#804718}
+#planner .smallBtn,#miniPlan .smallBtn,#blockNotice .smallBtn{font-size:13px;padding:8px 11px;width:auto;border-radius:9px}
+.bigTime{font-size:26px;font-weight:670;letter-spacing:-1px}.bigTime span{color:var(--mute);font-size:16px;letter-spacing:0;font-weight:400}
+.weekChart{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;font-size:12px;margin-top:14px}
+.weekChart div{display:flex;flex-direction:column;align-items:center;justify-content:end;color:#486158;text-align:center;gap:3px}
+.weekChart i{margin:0;width:72%;max-width:35px;min-height:4px;background:#96b8a1}
+.weekChart div:last-child i{background:#14563e}
+.weekChart div:last-child{font-weight:bold;color:var(--ink)}
+#planner table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;font-variant-numeric:tabular-nums}
+#planner td,#planner th{padding:10px 7px;border-bottom:1px solid #e2ebe3}
+#planner th{font-size:12px;font-weight:600;color:var(--mute)}
+#planner td:not(:first-child),#planner th:not(:first-child){text-align:center}
+#planner td:first-child{width:42%;overflow-wrap:anywhere}
+#planner td small{display:block}
+#planner .trow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+#planner td button{padding:7px 10px;font-size:13px;width:auto}
+#planner .topicHead{margin-bottom:14px}
+#planner .topicHead h2{margin:0}
+#planner a,#workForm a{margin:0}
+#planner label,#studySheet label,#planner details{font-size:14px}
+#planner label,#studySheet label{display:block;border:0;padding:5px 0;cursor:default}
+#planner input,#studySheet input,#studySheet select,#studySheet textarea{display:block;border:1px solid #bfcfc5;border-radius:9px;width:100%;padding:10px;font:inherit;font-size:16px;color:var(--ink);background:#fff;margin-top:4px}
+#studySheet textarea{resize:vertical}
+#studySheet h2{font:normal 26px/1.25 Georgia;margin:0}
+#studySheet{width:min(560px,96vw)}
+#studySheet form{padding:20px 25px 22px}#studySheet p{font-size:14px;margin:0 0 14px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#studySheet .pair>*{min-width:0}
+#studySheet .error{color:#953a19;margin:6px 0;font-size:14px}
+#studySheet small{display:block}
+#planner .journal{padding:12px 0;border-bottom:1px solid var(--line);font-size:14px;overflow-wrap:anywhere}
+.journal p{white-space:pre-wrap}
+#blockNotice:not(:empty){margin:5px 0 12px;padding:13px;background:#e9f2e2;border-radius:12px;font-size:14px}
+#blockNotice .actions{margin-top:9px}
+#miniPlan p{margin:10px 0}
+#miniPlan button{margin-top:10px}
+#planner .tag{letter-spacing:1px}
+#planner .methods{padding-left:20px;font-size:14px}#planner .methods li{margin:7px 0}
+#planner .methods a{display:inline}
+#planner details summary{font-weight:600}
+#study nav button[aria-pressed=true]{background:var(--ink);color:white}
+#planner .split{margin-bottom:13px;gap:8px}
+#planner .split select{padding:8px;max-width:100%}
+#choosePlan button{line-height:1.4}
+#choosePlan button small{color:#4f6b60}
+header .actions{display:flex;gap:6px}
+header .actions button{font-size:14px;padding:9px 13px}
+header .actions .primary{background:var(--ink);color:white}
+@media(max-width:790px){.half{grid-template-columns:1fr;gap:0}
+#planner article{padding:17px}
+#planner thead{display:none}#planner tr{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);padding:12px 0;gap:8px}
+#planner td{border:0;padding:0;font-size:14px;min-width:0}
+#planner td:first-child,#planner td:last-child{grid-column:1/-1;width:auto}
+#planner td[data-label]:before{display:block;content:attr(data-label);font-size:11px;color:var(--mute)}
+#planner td:last-child .trow{justify-content:flex-start}
+#planner .nowCard h2{font-size:26px}
+#study nav button{font-size:13px;padding:10px 9px;flex:1;border-radius:9px;text-align:center}
+#study nav{gap:4px}
+#studySheet form{padding:14px 16px}
+}
+@media(max-width:510px){header .actions button{font-size:12px;padding:8px 10px}header strong{font-size:17px;gap:6px}
+#planner .actions button{flex:1;text-align:center;padding:10px 8px;min-width:110px}
+#planner .spread select{font-size:13px;padding:8px}
+#study nav button{padding:9px 5px;font-size:12px}
+#planner .tag{font-size:11px}}
+</style><dialog id="studySheet" aria-labelledby="formTitle"><div class=dhead><h2 id=formTitle>Meu plano</h2><button aria-label="Fechar" onclick="el('studySheet').close()">×</button></div><form id=workForm></form></dialog><header><strong><svg class=mark viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#143e36"/><path d="M7 27V17a11 11 0 0 1 22 0v10M12 27V17a6 6 0 0 1 12 0v10M18 27V17" stroke="#d7f8a2" stroke-width="2.3" fill="none"/></svg>Arcos Lab</strong><div class=actions><button onclick="home()">Concursos</button><button class=primary onclick="choosePlan()">Meu plano</button></div></header>
 <div id="welcome">
 <section id="intro">
 <svg viewBox="0 0 440 220" fill="none" stroke="#a4cbb6" aria-hidden="true">
@@ -102,9 +195,33 @@ dt{font-weight:650}dd{margin:0}
 <div id=footnote><span id=payNote></span><span>Consulta em 27/12/2026</span></div>
 </div>
 <dialog id=sheet aria-labelledby="detailTitle"><div class=dhead><div id=sheetLabel></div><button aria-label="Fechar detalhes" onclick="el('sheet').close()">×</button></div><div id=bodyInfo class=dbody></div></dialog>
-<div id=study hidden><small id=where></small><button class="backlink" onclick="detailsFor(selected)">Ver salário e edital</button><nav><button id=tab1 onclick="view(false)">Questões</button> <button id=tab2 onclick="view(true)">Desempenho</button></nav>
-<main id=quiz><div><article><div class=row><small id=count></small><select id=topic aria-label="Filtrar questões"></select></div><p id=subject></p><h2 id=question></h2><div id=feedback aria-live=polite></div><div id=answers></div><div id=forward></div></article></div>
-<div><article id=total></article><article><div class=row><h2>Roteiro</h2><small id=hours></small></div><progress id=bar max=240></progress><div id=plan></div></article></div></main>
+<div id=study hidden><small id=where></small><button class="backlink" onclick="detailsFor(selected)">Ver salário e edital</button><nav><button id=tab3 onclick="view('plan')">Meu plano</button><button id=tab1 onclick="view(false)">Questões</button> <button id=tab2 onclick="view(true)">Desempenho</button></nav>
+<div id=planner hidden>
+<div class="spread split"><select id=coursePick aria-label="Trocar cargo" onchange="openPlan(+this.value)"></select><button class="smallBtn" onclick="planSettings()">Ajustar meta</button></div>
+<div class=half><div>
+<article class=nowCard id=nowCard></article>
+<article><div class="spread"><h2>Na sequência</h2><small id=cycleSize></small></div>
+<div id=upcoming></div><p class=subtle>A fila só avança quando você conclui um bloco. Se perder um dia, retome do mesmo ponto.</p></article>
+</div><div>
+<article><div class=spread><h2>Hoje</h2><small id=todayDate></small></div><div id=dailySummary></div><h3>Últimos 7 dias</h3><div id=weekly></div></article>
+<article id=priority></article>
+</div></div>
+<article>
+<div class="spread topicHead"><h2>Edital por assunto</h2><div class=actions><button class=smallBtn onclick="addUnit()">+ Assunto</button><a class=subtle id=readEdital href="#" target=_blank rel="noopener noreferrer">Abrir edital ↗</a></div></div>
+<p class=subtle id=scopeNote></p>
+<div class="spread split"><select id=orderPick aria-label="Ordem dos assuntos" onchange="showRows()"><option value="queue">Ordem do ciclo</option><option value="accuracy">Menor acerto primeiro</option><option value="unseen">Sem questões feitas</option></select><button class=smallBtn onclick="logWork(null,false)">+ Registrar estudo externo</button></div>
+<table><thead><tr><th>Assunto</th><th>Feitas</th><th>Acertos</th><th>Erros</th><th>Acerto</th><th>Estudar</th></tr></thead><tbody id=subjectRows></tbody></table>
+</article>
+<article><div class="spread"><h2>Diário de estudo</h2><small>Por cargo</small></div><div id=journal></div></article>
+<article><details><summary>Como estudar com este plano</summary>
+<ol class=methods>
+<li><a href="https://www.youtube.com/watch?v=UwZz-HRAa9M&amp;t=305s" target="_blank" rel=noopener>Comece pelas questões.</a> Tente responder sem consulta, leia cada justificativa e só então estude a teoria que faltou.</li>
+<li><a href="https://www.youtube.com/watch?v=UwZz-HRAa9M&amp;t=333s" target="_blank" rel=noopener>Use o edital como lista de tarefas.</a> Compare o desempenho por assunto. Registre também questões feitas em outros materiais.</li>
+<li><a href="https://www.youtube.com/watch?v=UwZz-HRAa9M&amp;t=367s" target="_blank" rel=noopener>Estude em ciclos.</a> Conclua um assunto por vez. Ao virar o ciclo, os assuntos com menor acerto vêm antes dos dominados.</li>
+<li><a href="https://www.youtube.com/watch?v=UwZz-HRAa9M&amp;t=416s" target="_blank" rel=noopener>Comece antes do próximo edital.</a> Use a aba Anteriores e confira o programa quando sair o novo edital. Reserve uma margem para imprevistos.</li>
+</ol><small>Adaptado do vídeo do canal Bem fácil, na real. As durações, a margem e as sugestões de prioridade são ajustes do Arcos Lab.</small></details></article>
+</div><main id=quiz><div><article><div class=row><small id=count></small><select id=topic aria-label="Filtrar questões"></select></div><div id=blockNotice></div><p id=subject></p><h2 id=question></h2><div id=feedback aria-live=polite></div><div id=answers></div><div id=forward></div></article></div>
+<div><article id=total></article><article id=miniPlan></article></div></main>
 <main id=report hidden><div><article><h2>Evolução de acertos</h2><div id=chart></div><p id=trend></p><small>Últimos 8 blocos de 5 respostas. A comparação usa blocos completos, incluindo repetições.</small></article><article><h2>Questões com mais erros</h2><div id=miss></div></article></div><div><article><h2>Por tema</h2><div id=stats></div><p id=focus></p><div id=train></div></article><article><h2>Histórico</h2><div id=history></div></article></div></main></div>
 <aside id=status>Questões autorais para treino. Seu histórico fica salvo neste navegador, separado por cargo.</aside><script>
 
@@ -458,14 +575,6 @@ exams.push(
  ['IFSP','Revisão geral para Segurança do Trabalho','214/2026',jobs[1].links[0][1],[20,18,19,3,7,11]],
  ['FAU-USP','Fundamentos de urbanismo','043/2026',jobs[2].links[0][1],[22,21,16,9,1,5,12]]
 )
-const studyPlan=[
-['Resolver questões específicas da FGV','Refazer cálculos e desenhar soluções','Estudar Português e legislação','Corrigir a prova e registrar os erros'],
-['Rever projetos e orçamentos','Refazer cálculos de obras','Organizar exemplos de experiência profissional','Ensaiar respostas para a entrevista'],
-['Revisar projeto e índices urbanísticos','Estudar Matemática e Lógica','Alternar Português e Administração Pública','Resolver questões e revisar erros'],
-['Revisar indicadores habitacionais e urbanos','Praticar orçamento e cronograma','Alternar Português, Matemática e Lógica','Estudar Administração Pública e revisar erros'],
-['Estudar os temas específicos do edital','Revisar conhecimentos básicos','Aprofundar os temas de Segurança do Trabalho','Resolver exercícios e corrigir erros'],
-['Selecionar evidências para o memorial','Estudar um tema de planejamento urbano','Ensaiar a prova oral de erudição','Treinar a arguição e revisar a apresentação']
-]
 let track=0
 
 let previous=false, selected=0
@@ -536,22 +645,278 @@ if(el('sheet').open)el('sheet').close();
 track=i;selected=jobs.findIndex(j=>j.practice.some(([index])=>index===i));
 Array.from(el('topic').options).forEach(o=>{let t=Number(o.value);o.hidden=t>=0&&t<topics.length&&!exams[i][4].some(id=>bank[id][0]===t)})
 exam=exams[i];key='arcosTreino2-'+i;db={q:{},days:{},log:[]};try{db=JSON.parse(localStorage.getItem(key))||db}catch{}
-el('welcome').hidden=true;el('study').hidden=false;el('where').textContent=exam[0]+' / '+exam[1]+' · Treino autoral';practice(-1)}
-function view(r){el('quiz').hidden=r;el('report').hidden=!r;el('tab1').className=r?'':'primary';el('tab2').className=r?'primary':'';dashboard();window.scrollTo(0,0)}
-function practice(t,id){el('topic').value=t;view(false);next(id)}
+el('welcome').hidden=true;el('study').hidden=false;el('where').textContent=exam[0]+' / '+exam[1]+' · Treino autoral';setupStudy();practice(-1)}
+
+const plannedUnits=[
+ ['Projeto','Escalas e representação',[0,4,14]],
+ ['Urbanismo','Ocupação, aproveitamento e permeabilidade',[1,5,12]],
+ ['Obras','Quantitativos e orçamento',[2,6,13]],
+ ['Português','Interpretação e conectivos',[3,19]],
+ ['Projeto','Inclinação e circulação',[8]],
+ ['Urbanismo','Densidade e acesso a serviços',[9,16,21]],
+ ['Obras','Cronograma e produtividade',[10,15]],
+ ['Português','Concordância verbal',[7]],
+ ['Português','Crase',[11]],
+ ['Obras','Orçamento de programas',[17]],
+ ['Português','Funções sintáticas',[18]],
+ ['Matemática','Porcentagem e análise de dados',[20]],
+ ['Urbanismo','Reabilitação e permanência de moradores',[22]]
+]
+const publicBase=[['Matemática','Razão, proporção e porcentagem'],['Raciocínio lógico','Proposições e sequências'],['Administração pública','Princípios e organização administrativa']]
+const program=[
+ [['Raciocínio lógico e matemático','Lógica e resolução de problemas'],['Arquitetura','História e patrimônio'],['Legislação','Lei Orgânica do Município e Regimento Interno'],['Discursiva','Treino de redação técnica']],
+ [['Seleção','Organização dos comprovantes de experiência'],['Preparação','Entrevista e apresentação de projetos']],
+ [...publicBase,['Projeto','Paisagismo e conforto ambiental'],['Urbanismo','Legislação urbana'],['Obras','Topografia e drenagem']],
+ [...publicBase,['Planejamento','Políticas habitacionais'],['Gestão','Licitações e contratos'],['Planejamento','Orçamento CDHU e SINAPI'],['Gestão','PERT e caminho crítico'],['Administração pública','Finanças públicas'],['Dados','Excel e SQL']],
+ [['Segurança','Riscos ocupacionais'],['Normas','Normas regulamentadoras'],['Segurança','Prevenção de incêndios'],['Segurança','Investigação de acidentes'],['Saúde ocupacional','Higiene e ergonomia']],
+ [['Prova oral','Políticas urbanas e patrimônio'],['Memorial','Selecionar evidências da trajetória acadêmica'],['Prova oral','Habitação e financeirização'],['Arguição','Defender uma escolha metodológica'],['Prova oral','Desigualdades e produção do espaço urbano']]
+]
+const titles=['Câmara de SP · Arquitetura','SP Obras · Arquitetura','CDHU · Arquiteto I','CDHU · Analista de Planejamento','IFSP · Segurança do Trabalho','FAU-USP · Planejamento Urbano']
+const field=(id)=>el(id).value
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+const duration=n=>n>=60?Math.floor(n/60)+'h'+(n%60?' '+(n%60)+'min':''):n+' min'
+const prettyDate=d=>new Date(d*86400000).toLocaleDateString('pt-BR',{timeZone:'UTC',day:'2-digit',month:'2-digit'})
+const dateOf=a=>Math.floor((a.time-10800000)/86400000)
+let study,units,block=null,lastPlanDay=0
+const archived=k=>{try{return JSON.parse(localStorage.getItem('arcosTreino2-'+k))}catch{return null}}
+function compute(u){
+ let total=0,right=0,due=0
+ for(let i of u.ids){let q=db.q[i];if(q){total+=q.n;right+=q.a;if(q.due<=day())due++}}
+ for(let l of study.sessions)if(l.unit===u.id){total+=l.n;right+=l.a}
+ return {...u,total,right,due,errors:total-right,rate:total?right/total:null}
+}
+const percent=u=>u.rate==null?'—':Math.round(u.rate*100)+'%'
+function ordered(all){
+ const pool=all.slice().sort((a,b)=>(a.rate??.7)-(b.rate??.7)||b.due-a.due||b.errors-a.errors)
+ let out=[]
+ while(pool.length){
+   const j=pool.findIndex(u=>!out.length||u.area!==out[out.length-1].area)
+   out.push(pool.splice(Math.max(0,j),1)[0])
+ }
+ return out.map(u=>u.id)
+}
+function setupStudy(){
+ study=db.study??={extra:[],sessions:[],todo:[],round:1}
+ units=plannedUnits.map(([area,name,items],i)=>({area,name,id:i,ids:items.filter(j=>exam[4].includes(j))})).filter(u=>u.ids.length)
+ program[track].forEach(([area,name],i)=>units.push({area,name,id:100+i,ids:[]}))
+ study.extra.forEach((name,i)=>units.push({area:'Meus assuntos',name,id:1000+i,ids:[]}))
+ if(!study.todo.length)study.todo=ordered(units.map(compute))
+ if(!study.queueSeed)study.queueSeed=units.map(u=>u.id)
+ for(const u of units)if(!study.queueSeed.includes(u.id)){study.todo.push(u.id);study.queueSeed.push(u.id)}
+ block=null
+ el('orderPick').value='queue'
+ el('coursePick').innerHTML=titles.map((name,i)=>`<option value="${i}">${name}</option>`).join('')
+ el('coursePick').value=track
+ el('readEdital').href=jobs[selected].links.find(l=>l[0].toLowerCase().includes('edital'))[1]
+ el('scopeNote').textContent=(track===1?'Treino temático, pois a seleção avaliou experiência e entrevista. ':track===5?'A seleção é oral e acadêmica. Os exercícios de urbanismo dão apoio à revisão. ':'')+'Lista resumida para organizar seus estudos. Confira o edital completo e acrescente o que faltar. Os totais somam treino no site e registros externos.'
+ try{localStorage.setItem('arcosLastTrack',String(track))}catch{}
+ save()
+}
+function getUnit(id){return compute(units.find(u=>u.id===id))}
+function readGoals(){
+ let goals
+ try{goals=JSON.parse(localStorage.getItem('arcosDailyPlan'))}catch{}
+ return goals||{goal:240,reserve:30,minutes:60}
+}
+let goals=readGoals()
+function timeStats(){
+ const history=Array.from({length:7},(_,i)=>({d:day()-6+i,minutes:0,n:0,correct:0}))
+ titles.forEach((_,k)=>{
+   const data=k===track?db:archived(k)
+   if(!data)return
+   for(const h of history)h.minutes+=(data.days?.[h.d]||[]).filter(Boolean).length*60
+   for(const l of data.study?.sessions||[]){const h=history[l.day-history[0].d];if(h){h.minutes+=l.minutes;h.n+=l.n;h.correct+=l.a}}
+   for(const a of data.log||[]){const h=history[dateOf(a)-history[0].d];if(h){h.n++;if(!a.v)h.correct++}}
+ })
+ return history
+}
+function openPlan(k){
+ if(el('studySheet').open)el('studySheet').close()
+ if(el('sheet').open)el('sheet').close()
+ if(!study||k!==track)start(k)
+ el('study').hidden=false;el('welcome').hidden=true;view('plan')
+}
+function choosePlan(){
+ let last=-1
+ try{last=Number(localStorage.getItem('arcosLastTrack')??-1)}catch{}
+ if(titles[last])return openPlan(last)
+ popup('Escolha seu plano',`<p>Escolha um cargo para começar. Você pode trocar depois sem perder o histórico.</p><div id="choosePlan">${[2,3,4,5,0,1].map(i=>`<button type="button" onclick="openPlan(${i})">${titles[i]}<small>${i<2?'Edital anterior · ':''}${exams[i][4].length} questões autorais</small></button>`).join('')}</div>`)
+}
+function view(mode){
+ let p=mode==='plan',r=mode===true
+ el('planner').hidden=!p;el('quiz').hidden=p||r;el('report').hidden=!r
+ ;[!p&&!r,r,p].forEach((yes,i)=>{const b=el('tab'+(i+1));b.className=yes?'primary':'';b.setAttribute('aria-pressed',String(yes))})
+ dashboard();window.scrollTo(0,0)
+}
+
+
+function showRows(){
+ const index=field('orderPick')
+ let items=units.map(compute)
+ if(index==='accuracy')items.sort((a,b)=>(a.rate??2)-(b.rate??2)||b.errors-a.errors)
+ else if(index==='unseen')items=items.filter(u=>!u.total)
+ else items.sort((a,b)=>(study.todo.includes(a.id)?study.todo.indexOf(a.id):9999)-(study.todo.includes(b.id)?study.todo.indexOf(b.id):9999))
+ el('subjectRows').innerHTML=items.map(u=>`<tr>
+ <td><small>${esc(u.area)} · ${u.id===study.todo[0]?'Agora':!study.todo.includes(u.id)?'Bloco feito':u.ids.length?u.ids.length+' no banco':'Material externo'}</small>${esc(u.name)}</td>
+ <td data-label="Feitas">${u.total}</td><td data-label="Acertos">${u.right}</td>
+ <td data-label="Erros">${u.errors}</td><td data-label="Acerto" class="${u.rate!==null&&u.rate<.7?'low':''}"><b>${percent(u)}</b></td>
+ <td><div class=trow>${u.ids.length?`<button onclick="beginUnit(${u.id})">Treinar</button>`:''}<button onclick="logWork(${u.id},${u.id===study.todo[0]})">${u.id===study.todo[0]?'Concluir':'Registrar'}</button></div></td></tr>`).join('')||'<tr><td colspan="6">Todos os assuntos já têm respostas registradas.</td></tr>'
+}
+function mini(){
+ const now=getUnit(study.todo[0]),daily=timeStats()[6]
+ el('miniPlan').innerHTML=`<div class="spread"><span class=miniTitle>Meu plano · Hoje</span><small>${duration(daily.minutes)} de ${duration(goals.goal)}</small></div><progress max="${goals.goal}" value="${daily.minutes}"></progress><p>Na fila · <b>${esc(now.name)}</b></p><button class=primary onclick="view('plan')">Abrir ciclo de estudos →</button><button onclick="logWork(null,false)">Registrar estudo externo</button>`
+}
+function renderPlan(){
+ const list=study.todo.map(getUnit),u=list[0],history=timeStats(),today=history[6], available=Math.max(0,goals.goal-goals.reserve-today.minutes)
+ const week=history.reduce((s,d)=>s+d.minutes,0),peak=Math.max(goals.goal,...history.map(d=>d.minutes))
+ lastPlanDay=day()
+ el('todayDate').textContent=prettyDate(day())
+ el('dailySummary').innerHTML=`<div class="bigTime">${duration(today.minutes)} <span>de ${duration(goals.goal)} disponíveis</span></div>
+ <progress max="${goals.goal}" value="${today.minutes}"></progress>
+ <p class="subtle">${today.n} questões · ${today.correct} acertos · Todos os cargos</p>
+ <div class="hint">${available?duration(available)+' para planejar hoje.':'Carga planejada concluída.'} ${goals.reserve?'Margem para imprevistos de '+duration(goals.reserve)+'.':''}</div>`
+ el('weekly').innerHTML=`<div class="weekChart">${history.map(d=>`<div title="${prettyDate(d.d)} · ${d.n} questões">${duration(d.minutes).replace(' min','m').replace(' ','')}<i style="height:${Math.max(4,d.minutes*74/peak)}px"></i>${prettyDate(d.d).slice(0,2)}</div>`).join('')}</div>
+ <p class=subtle>${duration(week)} registrados · ${history.filter(d=>d.minutes||d.n).length} dias com atividade</p>`
+ const hint=u.ids.length?'Responda sem consultar. Confira os comentários e estude a teoria dos erros.':'Use seu material externo. Tente explicar o assunto de memória antes de conferir e registrar o que faltou.'
+ const cont=block?.unit===u.id&&!block.done
+ el('nowCard').innerHTML=`<b class="tag">CICLO ${study.round} · ${esc(u.area.toUpperCase())}</b>
+ <h2>${esc(u.name)}</h2><p>${hint}</p>
+ <p class=subtle>Bloco sugerido de ${duration(Math.min(available||goals.minutes,goals.minutes))} · ${u.ids.length?u.ids.length+' questões no banco':'Sem questões no banco'}</p>
+ <div class=actions>${u.ids.length?`<button class=bright onclick="beginUnit(${u.id})">${cont?'Continuar':'Começar'} questões →</button>`:''}<button class="${u.ids.length?'':'bright'}" onclick="logWork(${u.id},true)">Concluir bloco</button>${list.length>1?'<button onclick="later()">Adiar</button>':''}</div>`
+ el('cycleSize').textContent=(units.length-list.length)+' de '+units.length+' blocos concluídos'
+ el('upcoming').innerHTML=list.slice(1,4).map((v,i)=>`<div class=queueItem><span class=num>${i+2}</span><div class=label><small>${esc(v.area)}</small>${esc(v.name)}</div><button class=smallBtn onclick="promote(${v.id})">Priorizar</button></div>`).join('')||'<p>Último assunto desta volta. A próxima começa pelos pontos de maior dificuldade.</p>'
+ let weak=units.map(compute).filter(v=>v.errors).sort((a,b)=>a.rate-b.rate||b.errors-a.errors)[0]
+ const due=exam[4].filter(i=>db.q[i]?.due<=day()).length
+ el('priority').innerHTML=`<h2>Onde focar</h2>${weak?`<p><b>${esc(weak.name)}</b></p><p class="hint warn">${weak.right} de ${weak.total} acertos · ${percent(weak)}. ${weak.total<5?'Poucas tentativas. Faça mais questões para confirmar.':'Revise o motivo dos erros antes de repetir.'}</p>`:'<p>Faça uma primeira tentativa em cada assunto. Seus erros vão indicar o que revisar.</p>'}
+ <div class=actions>${weak?.ids.length?`<button class=smallBtn onclick="beginUnit(${weak.id})">Reforçar</button>`:''}${due?`<button class="smallBtn primary" onclick="beginUnit(-1)">Revisar pendentes (${due})</button>`:''}</div>
+ <p class=subtle>${due?'':'Nenhuma questão vencida. '}Erros voltam em 1 dia. Acertos voltam em 3, 7 e depois 14 dias.</p>`
+ showRows()
+ let records=study.sessions.slice().reverse()
+ let rows=records.map((l,i)=>`<div class="journal"><div class=spread><b>${esc(getUnit(l.unit).name)}</b><small>${prettyDate(l.day)} · ${duration(l.minutes)}${l.n?' · '+l.a+'/'+l.n+' externas':''}</small></div>${l.memo?`<p>${esc(l.memo)}</p>`:''}${!i?'<button class=smallBtn onclick="undoWork()">Desfazer último registro</button>':''}</div>`)
+ el('journal').innerHTML=rows.length?rows.slice(0,4).join('')+(rows.length>4?`<details><summary>Ver ${rows.length-4} registros anteriores</summary>${rows.slice(4).join('')}</details>`:''):'<p class=subtle>Ao concluir um bloco, registre o tempo real e o que precisa rever. As respostas do site já entram na tabela automaticamente.</p>'
+}
+function later(){study.todo.push(study.todo.shift());save();dashboard()}
+function promote(id){study.todo=[id,...study.todo.filter(k=>k!==id)];save();dashboard()}
+
+
+function popup(title,fields,submit,action){
+ el('formTitle').textContent=title
+ const form=el('workForm'),s=el('studySheet')
+ form.innerHTML=fields+'<div role="alert" class=error id=formMessage></div>'+(submit?`<button class=primary type=submit>${submit}</button>`:'')
+ form.onsubmit=e=>{
+   e.preventDefault()
+   if(!action)return
+   const error=action()
+   if(error){el('formMessage').textContent=error;return}
+   s.close();save();dashboard()
+ }
+ s.showModal();s.scrollTop=0
+}
+function numeric(label,id,v,max,min=0){
+ return `<label>${label}<input type=number id="${id}" inputmode=numeric value="${v}" required min="${min}" max="${max}" step="1"></label>`
+}
+function planSettings(){
+ popup('Ajustar meta',`<p>Defina a rotina para todos os cargos. Os blocos não ficam presos a dias da semana.</p>
+ ${numeric('Tempo disponível por dia (min)','dailyGoal',goals.goal,1440,1)}
+ ${numeric('Margem para imprevistos (min)','cushion',goals.reserve,1439)}
+ ${numeric('Duração sugerida do bloco (min)','sliceTime',goals.minutes,1440,1)}
+ <small>Por exemplo, 240 minutos com 30 de margem deixam 3h30 para planejar.</small>`,'Salvar meta',()=>{
+  const goal=+field('dailyGoal'),reserve=+field('cushion'),minutes=+field('sliceTime')
+  if(reserve>=goal)return 'Reserve menos tempo do que o disponível no dia.'
+  goals={goal,reserve,minutes}
+  try{localStorage.setItem('arcosDailyPlan',JSON.stringify(goals))}catch{el('status').textContent='Meta disponível somente nesta sessão.'}
+ })
+}
+function addUnit(){
+ popup('Novo assunto','<label>Assunto do edital<input id="customUnit" maxlength=100 placeholder="Ex. Desenho universal" required></label><p>Entra no final da fila deste cargo. Use material próprio e registre seus resultados.</p>','Adicionar ao ciclo',()=>{
+  const name=field('customUnit').trim()
+  if(!name||units.some(u=>u.name.toLowerCase()===name.toLowerCase()))return 'Digite um nome novo para o assunto.'
+  const id=1000+study.extra.length
+  study.extra.push(name);units.push({area:'Meus assuntos',name,id,ids:[]});study.queueSeed.push(id);study.todo.push(id);el('orderPick').value='queue'
+ })
+}
+function logWork(unit,advance){
+ const chosen=unit??study.todo[0]
+ advance=advance&&chosen===study.todo[0]
+ const select=advance?`<p><b>${esc(getUnit(chosen).name)}</b></p>`:`<label>Assunto<select id=sessionSubject>${units.map(u=>`<option value="${u.id}" ${u.id===chosen?'selected':''}>${esc(u.name)}</option>`).join('')}</select></label>`
+ popup(advance?'Concluir bloco':'Registrar estudo',`${select}
+ ${numeric('Tempo estudado agora (min)','spent','',1440)}
+ <small>As respostas do site já foram contadas. Abaixo, informe apenas questões externas.</small>
+ <div class=pair>${numeric('Feitas fora do site','outside',0,9999)}${numeric('Acertos externos','hits',0,9999)}</div>
+ <label>O que você quer lembrar?<textarea id="memo" maxlength="800" rows="3" placeholder="Explique de memória o que errou e como resolver."></textarea></label>
+ <p class="subtle">${advance?'Ao salvar, você avança para o próximo assunto.':'Este registro mantém a posição atual na fila.'}</p>`,advance?'Salvar e avançar':'Salvar registro',()=>{
+  const u=advance?chosen:+field('sessionSubject'),minutes=+field('spent'),n=+field('outside'),a=+field('hits'),memo=field('memo').trim()
+  if(a>n)return 'Os acertos não podem superar as questões feitas.'
+  if(!n&&!minutes&&!memo)return 'Registre o tempo, uma questão externa ou uma anotação.'
+  if(timeStats()[6].minutes+minutes>1440)return 'Revise o tempo anotado. O total excede um dia.'
+  const entry={day:day(),unit:u,minutes,n,a,memo}
+  if(advance){entry.extraLimit=1000+study.extra.length;entry.before=study.todo.slice();entry.round=study.round}
+  study.sessions.push(entry)
+  if(advance){
+   study.todo.shift()
+   if(!study.todo.length){study.round++;study.todo=ordered(units.map(compute))}
+  }
+  if(block?.unit===u&&(advance||block.done)){regular();el('forward').innerHTML='<button class=primary onclick="next()">Próxima questão →</button>'}
+  view('plan')
+ })
+}
+function undoWork(){
+ const last=study.sessions.at(-1)
+ if(!last)return
+ popup('Desfazer registro',`<p>Remover ${duration(last.minutes)} e ${last.n} questões externas de ${esc(getUnit(last.unit).name)}? ${last.before?'A fila volta à posição anterior. ':''}As respostas do treino são preservadas.</p>`,'Confirmar e desfazer',()=>{
+  study.sessions.pop()
+  if(last.before){
+    study.todo=last.before.slice()
+    for(const u of units)if(u.id>=1000&&u.id>=last.extraLimit&&!study.todo.includes(u.id))study.todo.push(u.id)
+    study.round=last.round
+  }
+ })
+}
+function beginUnit(id){
+ if(block?.unit===id&&!block.done){view(false);return}
+ const ids=(id===-1?exam[4].filter(i=>db.q[i]?.due<=day()):getUnit(id).ids.slice())
+ if(!ids.length){view('plan');return}
+ ids.sort((a,b)=>(db.q[a]?.due??day()+.5)-(db.q[b]?.due??day()+.5))
+ block={unit:id,ids,pos:0,hits:0,done:false}
+ el('topic').value=-1
+ view(false);next(ids[0]);displayBlock()
+}
+function displayBlock(){
+ if(!block){el('blockNotice').innerHTML='';return}
+ const b=block,name=b.unit===-1?'Revisões de hoje':getUnit(b.unit).name
+ const total=b.ids.length
+ el('blockNotice').innerHTML=`<b>${esc(name)}</b> · ${b.done?b.hits+' de '+total+' acertos':(b.pos+1)+' de '+total}
+ <div>${b.done?'Confira as justificativas e revise a teoria dos erros.':'Tente de memória antes de consultar a teoria.'}</div>
+ <div class=actions><button class=smallBtn onclick="view('plan')">Meu plano</button>${b.unit>=0?`<button class=smallBtn onclick="logWork(${b.unit},${study.todo[0]===b.unit})">${study.todo[0]===b.unit?'Concluir bloco':'Registrar tempo'}</button>`:''}</div>`
+}
+function afterQuestion(v){
+ if(!block)return
+ if(v===0)block.hits++
+ if(block.pos+1>=block.ids.length){
+   block.done=true
+   el('forward').innerHTML=block.unit===-1?`<button class=primary onclick="view('plan')">Revisão concluída · Meu plano</button>`:`<button class=primary onclick="logWork(${block.unit},${study.todo[0]===block.unit})">Registrar tempo e voltar ao plano →</button>`
+ }else el('forward').innerHTML='<button class=primary onclick="advanceQuestion()">Próxima do bloco →</button>'
+ displayBlock()
+}
+function advanceQuestion(){if(block&&!block.done){next(block.ids[++block.pos]);displayBlock()}}
+function regular(){block=null;displayBlock()}
+function turnDay(){
+ if(study&&!document.hidden&&!el('study').hidden&&!el('studySheet').open&&day()!==lastPlanDay){dashboard()}
+}
+document.addEventListener('visibilitychange',turnDay);setInterval(turnDay,30000)
+
+function practice(t,id){regular();el('topic').value=t;view(false);next(id)}
 function save(){try{localStorage.setItem(key,JSON.stringify(db))}catch{el('status').textContent='Armazenamento indisponível. O progresso fica apenas nesta sessão.'}}
 ;['Automático',...topics,'Erros'].forEach((x,i)=>el('topic').add(new Option(x,i-1)))
 function dashboard(){
-let done=db.days[day()]??=[],minutes=0
-el('plan').innerHTML=studyPlan[track].map((x,i)=>{if(done[i])minutes+=60;return '<label><input type=checkbox '+(done[i]?'checked':'')+' onchange="check('+i+',this.checked)"><span>'+x+' · 1 h</span></label>'}).join('')
-el('bar').value=minutes;el('hours').textContent=minutes/60+' de 4 h'
+lastPlanDay=day()
+mini()
+if(!el('planner').hidden)renderPlan()
 let target=-1,worst=2,focus='Responda para descobrir seu ponto de atenção.'
 el('stats').innerHTML=topics.map((x,i)=>{if(!exam[4].some(k=>bank[k][0]===i))return '';let a=0,n=0;bank.forEach(([t],j)=>{if(i===t&&db.q[j]){a+=db.q[j].a;n+=db.q[j].n}})
 if(n&&a/n<worst){target=i;worst=a/n;focus=worst===1?'Continue com novos temas.':'Priorize '+x+' na revisão.'}
 return '<div class=row>'+x+'<small>'+(n?a+'/'+n+' acertos':'Sem tentativas')+'</small></div><progress max="1" value="'+(a/n||0)+'"></progress>'}).join('')
 el('focus').textContent=focus;report(target)}
-function check(i,v){(db.days[day()]??=[])[i]=v;save();dashboard()}
-
 function report(t){
 const log=db.log,n=log.length,rate=l=>Math.round(100*l.filter(x=>!x.v).length/l.length),hits=log.filter(x=>!x.v).length
 el('total').innerHTML='<small>ACERTOS NO CONCURSO</small><h2>'+hits+' de '+n+' · '+(n?rate(log)+'%':'—')+'</h2><progress max="100" value="'+(n?rate(log):0)+'"></progress><p>'+el('focus').textContent+'</p><button onclick="view(true)">Ver desempenho →</button>'
@@ -580,8 +945,8 @@ order.forEach((v,i)=>{let b=document.createElement('button');b.textContent='ABCD
 b.onclick=()=>{db.log.push({i:current,v,time:Date.now()});let s=db.q[current]??={n:0,a:0,streak:0};s.n++;s.last=Date.now();if(!v){s.a++;s.streak++}else s.streak=0
 s.due=day()+[1,3,7,14][Math.min(3,s.streak)]
 Array.from(el('answers').children).forEach((c,k)=>{c.disabled=true;let detail=document.createElement('small');detail.textContent=(order[k]?'Incorreta · ':'Correta · ')+[why,...notes[current]][order[k]];c.append(detail);if(!order[k])c.className='good';else if(c===b)c.className='bad'})
-el('feedback').innerHTML='<b>'+(!v?'Acertou!':'Você errou. Correta — '+answers[0])+'</b>';el('forward').innerHTML='<button class=primary onclick="next()">Próxima questão →</button>';save();dashboard()}})
+el('feedback').innerHTML='<b>'+(!v?'Acertou!':'Você errou. Correta — '+answers[0])+'</b>';el('forward').innerHTML='<button class=primary onclick="next()">Próxima questão →</button>';afterQuestion(v);save();dashboard()}})
 }
 
-el('topic').onchange=()=>next();home()
+el('topic').onchange=()=>{regular();next()};home()
 </script></html>
