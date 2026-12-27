@@ -226,6 +226,7 @@ header{gap:5px}header .actions button{font-size:12px;padding:8px}header .actions
 #imports .tabs{width:max-content;max-width:100%;margin-top:20px}
 #imports .tabs button{margin:0;width:auto}
 #imports .fields{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;margin-bottom:15px}
+#imports label[hidden]{display:none!important}
 #imports label{display:block;padding:6px 0;font-size:14px;font-weight:600;border:0;min-width:0}
 #imports :is(input,select,textarea):not([type=checkbox]),#explain textarea{
  display:block;width:100%;padding:11px 10px;font:normal 15px/1.4 system-ui;border:1px solid #b9cac2;background:#fff;color:var(--ink);border-radius:9px;min-width:0;margin-top:5px;overflow-wrap:anywhere
@@ -336,7 +337,7 @@ header{gap:5px}header .actions button{font-size:12px;padding:8px}header .actions
 <h2>Adicionar uma prova anterior</h2>
 <p>Você pode incluir qualquer banca com uma prova objetiva e o gabarito definitivo do mesmo caderno. A prova fica identificada como importação pessoal.</p>
 <div class=fields>
-<label>Caderno em PDF<input type=file accept="application/pdf,.pdf" id=examFile onchange="clearImportReview()"></label>
+<label>Caderno em PDF<input type=file accept="application/pdf,.pdf" id=examFile onchange="resetPairFiles()"></label>
 <label>Gabarito definitivo em PDF<input type=file accept="application/pdf,.pdf" id=keyFile onchange="clearImportReview()"></label>
 <label>Banca<input id=paperBoard list=boardList maxlength=64 placeholder="Nome da organizadora"><datalist id=boardList></datalist></label>
 <label>Concurso, cargo e versão<input id=paperTitle maxlength=120 placeholder="Ex. Prefeitura · Arquiteto · Tipo 1"></label>
@@ -347,9 +348,12 @@ header{gap:5px}header .actions button{font-size:12px;padding:8px}header .actions
 <p id=paperInfo aria-live=polite class=subtle></p>
 <div id=pairReview hidden>
 <div id=pairLinks class=spread></div>
+<label id=chooseSection hidden>Cargo e versão do gabarito<select id=keySection onchange="refreshKey()"></select></label>
+<label id=chooseRange hidden>Páginas do gabarito do seu cargo<input id=keyRange onchange="refreshKey()"></label>
+<small>Ao mudar a seleção, a tabela será preenchida de novo. Faça os ajustes manuais depois de escolher.</small>
 <p>Confira os números e as letras com o gabarito definitivo. Use X nas anuladas. Organize uma questão por linha, na ordem indicada abaixo. Para vincular ao edital, informe o assunto específico de cada questão.</p>
 <label>Número | Gabarito | Página da prova | Matéria · Assunto | Página de apoio (opcional)
-<textarea id=paperRows rows=10 spellcheck=false placeholder="1 | B | 3 | Português · Crase"></textarea></label>
+<textarea id=paperRows oninput="document.getElementById('pairCorrect').checked=false" rows=10 spellcheck=false placeholder="1 | B | 3 | Português · Crase"></textarea></label>
 <label class=accept><input type=checkbox id=pairCorrect>Conferi a versão da prova, a numeração, as páginas e o gabarito definitivo.</label>
 <button id=keepPair class="primary shortbtn" onclick="savePair()">Salvar prova neste dispositivo</button><p id=pairStatus role=status></p>
 </div>
@@ -385,7 +389,7 @@ header{gap:5px}header .actions button{font-size:12px;padding:8px}header .actions
 </div>
 <div id=paper tabindex=0 role="region" aria-label="Página da prova"></div><small id=docHint></small></div>
 <div id=answers></div><div id=feedback aria-live=polite></div><div id=explain></div><div id=forward></div><div id=quickNav></div></article></div><div><article id=total></article><article id=miniPlan></article></div></main>
-<main id=report hidden><div><article><h2>Evolução de acertos</h2><div id=chart></div><p id=trend></p><small>Últimos 8 blocos de 5 respostas. A comparação usa blocos completos, incluindo repetições.</small></article><article><h2>Questões com mais erros</h2><div id=miss></div></article></div><div><article><h2>Por tema</h2><div id=stats></div><p id=focus></p><div id=train></div></article><article><h2>Histórico</h2><div id=history></div></article></div></main></div><aside id=status>Progresso salvo neste navegador.</aside><script src="/acervo-0de6f09bb6ca.js"></script><script src="/resolucoes-0cf122ad7f2f.js"></script><script>
+<main id=report hidden><div><article><h2>Evolução de acertos</h2><div id=chart></div><p id=trend></p><small>Últimos 8 blocos de 5 respostas. A comparação usa blocos completos, incluindo repetições.</small></article><article><h2>Questões com mais erros</h2><div id=miss></div></article></div><div><article><h2>Por tema</h2><div id=stats></div><p id=focus></p><div id=train></div></article><article><h2>Histórico</h2><div id=history></div></article></div></main></div><aside id=status>Progresso salvo neste navegador.</aside><script src="/acervo-0de6f09bb6ca.js"></script><script src="/resolucoes-41fa7bc9a675.js"></script><script>
 const el=id=>document.getElementById(id),day=()=>Math.floor((Date.now()-10800000)/86400000)
 let db,exam,key,current
 const jobs=[{"org":"CDHU","title":"Arquiteto I e Analista de Planejamento de Operações","ref":"Vunesp · Edital 01/2026","from":"2027-01-11T10:00:00-03:00","to":"2027-02-18T23:59:59-03:00","date":"11/01 a 18/02/2027","possible":true,"location":"Capital possível, sem garantia","slots":"24 + 3 vagas · 40 h semanais","reason":"Valor do cargo de analista. Arquiteto I recebe R$ 9.809,18.","money":[["Arquiteto I",9809.18],["Analista de Planejamento de Operações",16388.66]],"base":16388.66,"how":"São dois salários distintos no edital, com referência em novembro de 2026. Vale-alimentação, refeição, transporte e demais benefícios ficam à parte.","alert":"A CDHU pode lotar o contratado na capital, na Grande São Paulo ou no interior. A escolha depende da classificação e das unidades disponíveis na admissão.","rows":[["Arquiteto I","24 vagas, sendo 23 de ampla concorrência e 1 reservada a PcD. Exige bacharelado em Arquitetura e Urbanismo e registro no CAU."],["Analista","3 vagas de ampla concorrência. Aceita bacharelado em Arquitetura, Administração de Empresas, Engenharia Civil ou Engenharia de Produção."],["Contratação","Regime CLT, 40 horas por semana. Os requisitos precisam ser atendidos na admissão."],["Inscrições","De 11/01/2027 às 10h a 18/02/2027 às 23h59. Taxa de R$ 105,00 por cargo."],["Prova","Prevista para 11/04/2027 à tarde. Só é possível fazer uma prova, mesmo com inscrição nos dois cargos."],["Conteúdo","Em 4 horas, são 30 questões específicas, 15 de Português, 10 de Matemática, 10 de Administração Pública e 5 de Raciocínio Lógico."]],"links":[["Inscrição na Vunesp","https://www.vunesp.com.br/CDHU2601"],["Edital da CDHU (PDF)","https://stor.cdhu.sp.gov.br/sites-portais/publico/DOCUMENTOS/transparencia/licitacoes/concurso/CDHU2601_Edital%20de%20Abertura%20de%20Inscri%C3%A7%C3%B5es_Concurso%20P%C3%BAblico%20CDHU.pdf"]],"practice":[[2,"Treinar para Arquiteto I"],[3,"Treinar para Analista"]],"note":"Vunesp · Questões anteriores por assunto do Anexo II. A cobertura é parcial. Leis municipais e normas técnicas seguem a data e a localidade de cada prova."},{"org":"IFSP","title":"Engenheiro de Segurança do Trabalho","ref":"Reitoria · Edital 214/2026","from":"2026-11-17T00:00:00-03:00","to":"2027-01-04T23:59:59-03:00","date":"Até 04/01/2027","location":"São Paulo · Canindé","slots":"1 vaga PcD · 40 h semanais","reason":"Com doutorado. Base de R$ 5.215,39. Exige pós-graduação.","money":[["Vencimento básico",5215.39],["Total com mestrado",7927.39],["Total com doutorado",9126.93]],"base":5215.39,"how":"O incentivo à qualificação é solicitado após o início do exercício. A especialização obrigatória não gera adicional. O doutorado acrescenta R$ 3.911,54 à base. O auxílio-alimentação de R$ 1.192,00 é separado.","alert":"A única vaga imediata deste cargo é reservada a pessoa com deficiência (PcD). A graduação em Arquitetura, sozinha, não atende aos requisitos.","rows":[["Formação","Arquitetura ou Engenharia com pós-graduação em Engenharia de Segurança do Trabalho e registro ativo no conselho competente."],["Lotação","Reitoria do IFSP, no Canindé, em São Paulo. Jornada de 40 horas semanais."],["Inscrições","De 17/11/2026 a 04/01/2027. Taxa de R$ 150,00, com pagamento até 05/01/2027."],["Prova","Prevista para 31/01/2027 à tarde. Em 4 horas, são 25 questões básicas de peso 1 e 25 específicas de peso 2."]],"links":[["Portal do IFSP","https://concursopublico.ifsp.edu.br/"],["Cópia do edital (PDF)","https://fdr.com.br/wp-content/uploads/2026/11/edital-ifsp-2027.pdf"],["Retificação 223/2026","https://dailyjournal.news/dou/2026-11-17/4300875"],["Programa do IFSP (PDF)","https://concursopublico.ifsp.edu.br/sites/default/files/arquivos/comunicado-2_2026-edital_214_2026-conteudo_programatico_e_referencias.pdf"]],"practice":[[4,"Treinar para Segurança do Trabalho"]],"note":"IFSP · Questões da mesma organizadora sobre temas do Comunicado 2/2026. Cobertura parcial."},{"org":"FAU-USP","title":"Professor titular em Planejamento Urbano e Regional","ref":"Docência · Edital 043/2026","from":"2026-09-16T12:00:00-03:00","to":"2027-03-15T12:00:00-03:00","date":"Até 15/03/2027 às 12h","location":"São Paulo · Cidade Universitária","slots":"1 vaga · Dedicação integral","reason":"Salário fixo de professor titular. Exige livre-docência ou equivalente, com exceção prevista no edital.","money":[["Professor titular · MS-6",25261.98]],"base":25261.98,"how":"O edital oferece um único salário para o regime de dedicação integral à docência e à pesquisa (RDIDP). É uma vaga acadêmica.","alert":"Em regra, exige livre-docência da USP ou título equivalente. Especialista de reconhecido valor que não seja docente da USP pode solicitar a exceção prevista no § 8º do item 1, sujeita à aprovação de dois terços da Congregação.","rows":[["Lotação","Departamento de Projeto da FAU-USP, na cidade de São Paulo. Uma vaga."],["Inscrições","De 16/09/2026 às 12h até 15/03/2027 às 12h, no horário de Brasília. Taxa de R$ 345,78."],["Seleção","Avaliação do memorial (peso 4), prova pública oral de erudição (peso 2) e arguição pública (peso 4). Não há prova objetiva."],["Para praticar","Escolha um caso de reabilitação do patrimônio em São Paulo. Explique os conflitos de uso do espaço, defenda uma intervenção e responda a uma objeção sobre seus efeitos na moradia."]],"links":[["Inscrição na USP","https://uspdigital.usp.br/gr/admissao"],["Edital da FAU (PDF)","https://www.fau.usp.br/wp-content/uploads/2026/09/EDITAL-DVACAD-FAU-043-2026_PROFESSOR-TITULAR.pdf"],["Comunicados da FAU","https://www.fau.usp.br/administracao/assistencia-tecnica-academica/concursos/"]],"practice":[[5,"Revisar fundamentos de urbanismo"]],"note":"A seleção tem memorial, prova oral e arguição. O plano está disponível para organizar sua preparação."},{"org":"Câmara Municipal de São Paulo","title":"Consultor Técnico Legislativo em Arquitetura","ref":"FGV · Edital 01/2023","date":"Edital de 2023","location":"São Paulo · Capital","slots":"1 vaga + cadastro reserva · 40 h","reason":"Remuneração inicial no edital de 2023.","money":[["Consultor · Arquitetura",14113.59]],"base":14113.59,"how":"Valor inicial divulgado no edital de 2023 para jornada de 40 horas semanais. Serve como referência histórica.","rows":[["Vagas","Uma vaga e cadastro reserva."],["Formação","Diploma de nível superior em Arquitetura e registro profissional."],["Seleção","Prova objetiva com 100 questões, sendo 50 de Arquitetura, e etapa discursiva. Inscrições encerradas."]],"links":[["Edital da FGV (PDF)","https://conhecimento.fgv.br/sites/default/files/concursos/cmsp-edital-01-consultor-tecnico-legislativo-e-tecnico-legislativo-07.05-retificadoo.pdf#page=59"],["Prova de Arquitetura (PDF)","https://conhecimento.fgv.br/sites/default/files/concursos/cns214-consultor-tecnico-legislativo-arquiteturacns214-tipo-1.pdf"],["Gabaritos e comunicados","https://conhecimento.fgv.br/concursos/cmsp23/1"]],"practice":[[0,"Começar treino"]],"note":"FGV · 98 itens válidos da prova de Arquitetura e 155 de outros cargos com assuntos em comum. As questões 55 e 63 de Arquitetura foram anuladas."},{"org":"SP Obras","title":"Arquiteto em Projetos, Obras e Serviços","ref":"Seleção temporária · 001/2022","date":"Edital de 2022","location":"São Paulo · Capital","slots":"8 vagas + cadastro reserva · 40 h","reason":"Salário-base de 2022, antes dos benefícios.","money":[["Arquiteto · 06ANPOS",8851]],"base":8851,"how":"O edital de 2022 também previa R$ 724,46 em vale-refeição e R$ 441,29 em vale-alimentação. Os vales não entram no salário exibido.","rows":[["Vagas","8 vagas e cadastro reserva. Jornada de 40 horas semanais."],["Formação","Graduação em Arquitetura e Urbanismo com registro profissional."],["Seleção","Processo temporário com análise de títulos e experiência e entrevista. Inscrições encerradas."]],"links":[["Edital da SP Obras (PDF)","https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/infraestrutura/sp_obras/Edital%20-%20Processo%20Seletivo.pdf"],["Página da Prefeitura","https://prefeitura.sp.gov.br/web/obras/w/sp_obras/noticias/331590"]],"practice":[[1,"Começar treino temático"]],"note":"Nesta seleção houve avaliação de experiência e entrevista, sem prova objetiva. Use o plano para organizar seus materiais."}]
@@ -517,7 +521,8 @@ function setupLibrary(){
 function route(where){
  for(let name of ['welcome','study','collection','imports'])el(name).hidden=name!==where
  if(where!=='study')clearPaper()
- if(location.protocol!=='file:')history.replaceState(null,'',location.pathname+location.search+(where==='collection'?'#banco':where==='imports'?'#editais':''))
+ if(where!=='imports')crossToken++
+ if(location.protocol!=='file:')history.replaceState(null,'',location.pathname+location.search+(where==='collection'?(el('commentFilter').checked?'#comentadas':'#banco'):where==='imports'?'#editais':''))
  window.scrollTo(0,0)
 }
 function library(){
@@ -534,11 +539,17 @@ function clearFilters(){
 function searchBooks(){
  const terms=clean(field('term')).split(' '),board=field('board'),year=field('year'),area=field('discipline')
  results=[]
+ let annotated=0
  for(const b of books){
   if(board&&board!==b.board||year&&+year!==b.year)continue
-  const ids=b.ids.filter(i=>(!el('commentFilter').checked||hasNote(i))&&(!area||bank[i].area===area)&&terms.every(t=>bank[i].search.includes(t)))
+  const group=b.ids.filter(i=>(!area||bank[i].area===area)&&terms.every(t=>bank[i].search.includes(t)))
+  const notes=group.filter(hasNote)
+  annotated+=notes.length
+  const ids=el('commentFilter').checked?notes:group
   if(ids.length)results.push({b,ids})
  }
+ el('noteCount').textContent=num(annotated)
+ if(location.protocol!=='file:'&&!el('collection').hidden)history.replaceState(null,'',location.pathname+location.search+(el('commentFilter').checked?'#comentadas':'#banco'))
  const n=results.reduce((s,r)=>s+r.ids.length,0)
  el('found').textContent=num(n)+(n===1?' questão em ':' questões em ')+results.length+(results.length===1?' caderno':' cadernos')
  el('practiceSet').hidden=!n
@@ -875,11 +886,11 @@ function pageLink(url,page){return url.split('#')[0]+'#page='+page+'&view=FitH'}
 function placePaper(){
  const v=activeView;if(!v)return
  const box=el('paper'),w=box.clientWidth||640
- const width=zoomMode==='page'?w:zoomMode==='large'?Math.max(950,w*2.6):v.columns?Math.min(1350,w*2):w
+ const width=zoomMode==='page'?w:zoomMode==='large'?Math.max(950,w*2.6):v.columns?w*2:w
  v.canvas.style.width=Math.round(width)+'px'
  v.canvas.style.height='auto'
  box.scrollTop=zoomMode==='page'||zoomMode==='top'?0:Math.max(0,v.y*width-32)
- box.scrollLeft=zoomMode==='page'||zoomMode==='top'?0:Math.max(0,v.x*width-(w<550?10:24))
+ box.scrollLeft=zoomMode==='page'||zoomMode==='top'?0:zoomMode==='focus'&&v.columns?(v.x>=.47?w:0):Math.max(0,v.x*width-(w<550?10:24))
 }
 function changeZoom(mode){zoomMode=mode;placePaper()}
 function clearPaper(){
@@ -953,7 +964,9 @@ function canonicalBoard(t){
  ['FCC',/\b(fcc|fundacao carlos chagas)\b/],['Instituto AOCP',/\baocp\b/],['Instituto Verbena/UFG',/\binstituto verbena\b/],
  ['IFSP',/\b(ifsp|instituto federal de educacao ciencia e tecnologia de sao paulo)\b/],
  ['IBFC',/\b(ibfc|instituto brasileiro de formacao e capacitacao)\b/],['Fundação CEFETMINAS',/\bcefetminas\b/],
- ['Quadrix',/\bquadrix\b/],['Instituto ACCESS',/\binstituto access\b/],['IBADE',/\bibade\b/],['Selecon',/\bselecon\b/]
+ ['Quadrix',/\bquadrix\b/],['Instituto ACCESS',/\binstituto access\b/],['IBADE',/\bibade\b/],['Selecon',/\bselecon\b/],
+ ['Instituto Consulplan',/\bconsulplan\b/],['Instituto UniFil',/\bunifil\b/],['COPEVE/UFAL',/\bcopeve\b.*\bufal\b/],
+ ['COPERVE/UFSC',/\bcoperve\b.*\bufsc\b/],['FUNRIO',/\bfunrio\b/],['Fundep',/\bfundep\b/]
  ]
  const key=clean(original)
  return boards.find(b=>clean(b)===key)||aliases.find(([,r])=>r.test(key))?.[0]||original
@@ -1036,7 +1049,7 @@ async function restorePersonal(){
   const saved=await localDocs()
   saved.filter(r=>r.kind==='book').forEach(registerBook)
   saved.filter(r=>r.kind==='plan').sort((a,b)=>a.slot-b.slot).forEach(registerPlan)
-  if(saved.length){setupLibrary();showPersonal();if(!el('collection').hidden)searchBooks()}
+  if(saved.length){setupLibrary();boardOptions();showPersonal();if(!el('collection').hidden)searchBooks()}
  }catch{errorLine('noticeInfo','O armazenamento local está bloqueado. Para salvar o plano, permita dados deste site no navegador.')}
 }
 function textLines(list){
@@ -1268,7 +1281,7 @@ function phraseHit(input,terms){
 }
 function crossRow(h,i){
  const q=h.extra&&bank[h.ids[0]]
- return '<div class=crossRow><label class=matchRow><input type=checkbox '+(h.selected?'checked':'')+' onchange="noticePreview['+i+'].selected=this.checked;countMatches()"><span>'+esc(h.topic)+' · '+h.ids.length+(q?'<small>'+esc(label(q))+'</small>':'')+'<small>'+(h.p?'Pág. '+h.p:'Texto colado')+' · …'+esc(h.snippet)+'…</small></span></label>'+(q?'<a target=_blank rel="noopener noreferrer" href="'+esc(pageLink(q.book.url,q.page))+'">Conferir questão '+q.n+' na prova ↗</a>':'')+'</div>'
+ return '<div class=crossRow><label class=matchRow><input type=checkbox '+(h.selected?'checked':'')+' onchange="noticePreview['+i+'].selected=this.checked;countMatches()"><span>'+esc(h.topic)+' · '+h.ids.length+(q?'<small>'+esc(label(q))+'</small>':'')+'<small>'+(h.p?'Pág. '+h.p:'Texto colado')+' · '+(h.reference?esc(h.snippet):'…'+esc(h.snippet)+'…')+'</small></span></label>'+(q?'<a target=_blank rel="noopener noreferrer" href="'+esc(pageLink(q.book.url,q.page))+'">Conferir questão '+q.n+' na prova ↗</a>':'')+'</div>'
 }
 function crossSetup(board){
  const candidates=books.filter(b=>b.board===board&&b.ids.some(id=>!noticePreview.some(h=>h.ids.includes(id))))
@@ -1298,7 +1311,10 @@ async function crossRead(){
     const q=bank[id],body=extractItem(list,q.n,b.letters)
     if(body.length<24||body.length>3600)continue
     const hit=phraseHit(body,phrases)
-    if(hit)suggestions.push({...hit,topic:q.area+' · '+hit.caption,ids:[id],extra:true,selected:false})
+    if(!hit)continue
+    const manual=q.topic.includes(' · ')&&!/eixo \d+$/i.test(q.topic)
+    if(manual&&!clean(q.topic.split(' · ').at(-1)).split(' ').some(w=>w.length>=4&&hit.word.split(' ').includes(w)))continue
+    suggestions.push({...hit,topic:manual?q.topic:q.area+' · '+hit.caption,ids:[id],extra:true,selected:false})
    }
   }
   if(token!==crossToken)return
@@ -1323,7 +1339,21 @@ function topicForPlan(q){
  return personalPlans.get(track)?.links.find(l=>l.extra&&l.ids.includes(q.id))?.topic||q.topic
 }
 
+function keySections(pages){
+ const text=pages.join('\n')
+ const rows=[...text.matchAll(/(?:^|\s)((?:cargo\s+ou\s+op[cç][ãa]o|cargo|fun[cç][ãa]o|especialidade|caderno(?:\s+de\s+prova)?)\s*[:–-]\s*[^\n]{2,135})/gi)]
+ const segments=rows.map((r,i)=>{
+  let value=text.slice(r.index,rows[i+1]?.index)
+  if(/T\s*=\s*Quest[aã]o\s+atribu[ií]da\s+a\s+todos/i.test(text))value=value.replace(/(\d{1,3}\s*[-–:]\s*)T\b/gi,'$1X')
+  const type=value.match(/tipo\s+(?:de\s+)?gabarito\s*:\s*\w+/i)?.[0]
+  return {name:r[1].trim().replace(/\s+/g,' ')+(type?' · '+type:''),value}
+ })
+ if(segments.length>1&&segments.filter(s=>keyNumbers(s.value,'ABCDE').size>1).length>=2)return segments
+ return []
+}
 function keyNumbers(text,letters){
+ if(/T\s*=\s*Quest[aã]o\s+atribu[ií]da\s+a\s+todos/i.test(text))text=text.replace(/(\d{1,3}\s*[-–:]\s*)T\b/gi,'$1X')
+ text=text.replace(/([A-EX*])(?=\d{2,3}\s*[-–:])/gi,'$1 ')
  const map=new Map(),conflicts=new Set(),allowed=letters+'X'
  const storeKey=(n,v)=>{
   n=+n;v=v.toUpperCase().replace(/^(?:ANULAD[AO]|\*)$/,'X')
@@ -1331,6 +1361,7 @@ function keyNumbers(text,letters){
   if(map.has(n)&&map.get(n)!==v)conflicts.add(n)
   map.set(n,v)
  }
+ for(const m of text.toUpperCase().matchAll(/(?:^|\s)(\d{1,3})\s*[-–:]\s*(ANULAD[AO]|[A-EX*])(?=\s|$)/g))storeKey(m[1],m[2])
  const lines=text.toUpperCase().split('\n').map(l=>l.trim()).filter(Boolean)
  for(let i=0;i<lines.length;i++){
   const line=lines[i].replace(/^(QUESTÃO|QUESTÕES|ITEM|ITENS)\s*/,'')
@@ -1358,6 +1389,31 @@ function proofPositions(pages){
  })
  return map
 }
+function refreshKey(){
+ const pair=localPair
+ if(!pair)return
+ const {letters,pos,sections,keys}=pair
+ el('pairCorrect').checked=false
+ el('pairStatus').textContent=''
+ let text=keys.join('\n')
+ if(sections.length){
+  const chosen=field('keySection')
+  el('paperRows').value=''
+  if(chosen===''){infoLine('paperInfo','O gabarito tem vários cargos ou cadernos. Selecione a versão da prova antes de conferir as respostas.');return}
+  text=sections[+chosen].value
+ }else if(field('keyRange').trim()){
+  try{text=parsePages(field('keyRange'),keys.length).map(n=>keys[n-1]).join('\n')}
+  catch(e){el('paperRows').value='';errorLine('paperInfo',e.message);return}
+ }
+ const ans=keyNumbers(text,letters)
+ const nums=unique([...ans.keys(),...Array.from(pos).filter(([,r])=>r.score>=3).map(([n])=>n)]).sort((a,b)=>a-b)
+ el('paperRows').value=nums.map(n=>[n,ans.get(n)||'',pos.get(n)?.page||'',''].join(' | ')).join('\n')
+ infoLine('paperInfo',ans.size+(ans.size===1?' resposta sugerida.':' respostas sugeridas.')+' Confira as letras e páginas e exclua linhas extras. Respostas divergentes ficam em branco. Você pode digitar os dados que faltam.')
+}
+function resetPairFiles(){
+ clearImportReview()
+ for(const key of ['paperYear','paperBoard','paperTitle'])if(el(key).dataset.guess===field(key))el(key).value=''
+}
 function clearImportReview(){
  pairTask++
  if(localPair){URL.revokeObjectURL(localPair.url);URL.revokeObjectURL(localPair.keyUrl)}
@@ -1377,16 +1433,18 @@ async function loadPair(){
   const keyText=keys.join('\n')
   if(/preliminar|provis[oó]ri[oa]/i.test(keyText)&&!/definitiv[oa]|ap[oó]s (?:os )?recursos|gabarito final/i.test(keyText))throw Error('O gabarito parece provisório. Use a publicação definitiva da banca.')
   const first=pages.slice(0,3).join('\n')
-  if(!field('paperBoard'))el('paperBoard').value=detectBoard(first+' '+file.name)||field('noticeBoard')
-  if(!field('paperTitle'))el('paperTitle').value=file.name.replace(/\.pdf$/i,'').slice(0,120)
-  if(!field('paperYear'))el('paperYear').value=(file.name+' '+first).match(/\b(?:19|20)\d\d\b/)?.[0]||''
-  const letters=field('paperChoices'),ans=keyNumbers(keyText,letters),pos=proofPositions(pages)
-  const nums=unique([...ans.keys(),...Array.from(pos).filter(([,r])=>r.score>=3).map(([n])=>n)]).sort((a,b)=>a-b)
-  el('paperRows').value=nums.map(n=>[n,ans.get(n)||'',pos.get(n)?.page||'',''].join(' | ')).join('\n')
-  localPair={file,keyFile,letters,url:URL.createObjectURL(file),keyUrl:URL.createObjectURL(keyFile),pages:pages.length}
+  const suggest=(key,s)=>{if(!field(key)){el(key).value=s;el(key).dataset.guess=s}}
+  suggest('paperBoard',detectBoard(first+' '+file.name))
+  if(!/^[\da-f-]{32,}\.pdf$/i.test(file.name))suggest('paperTitle',file.name.replace(/\.pdf$/i,'').slice(0,120))
+  suggest('paperYear',(file.name+' '+first).match(/\b(?:19|20)\d\d\b/)?.[0]||'')
+  const letters=field('paperChoices'),pos=proofPositions(pages),sections=keySections(keys)
+  el('chooseSection').hidden=!sections.length;el('chooseRange').hidden=!!sections.length
+  el('keyRange').value='';el('keyRange').placeholder='Todas as páginas ('+keys.length+')'
+  el('keySection').innerHTML='<option value="">Escolha o cargo e a versão</option>'+sections.map((s,i)=>'<option value="'+i+'">'+esc(s.name)+'</option>').join('')
+  localPair={file,keyFile,letters,keys,sections,pos,url:URL.createObjectURL(file),keyUrl:URL.createObjectURL(keyFile),pages:pages.length}
   el('pairLinks').innerHTML='<a href="'+localPair.url+'" target=_blank rel=noopener>Conferir prova ↗</a><a href="'+localPair.keyUrl+'" rel=noopener target=_blank>Conferir gabarito ↗</a>'
   el('pairReview').hidden=false;el('pairStatus').textContent=''
-  infoLine('paperInfo',ans.size+' respostas sugeridas. Verifique as correspondências e exclua linhas extras. Quando houver vários cargos ou versões, considere apenas a coluna certa. Você pode digitar os dados caso a tabela não seja legível.')
+  refreshKey()
  }catch(e){if(task===pairTask)errorLine('paperInfo',/^(O gabarito|Use um PDF)/.test(e.message)?e.message:'Não consegui abrir o par de PDFs. Confira se os dois arquivos são legíveis e sem senha.')}
  finally{if(task===pairTask)el('readPair').disabled=false}
 }
@@ -1410,6 +1468,7 @@ async function savePair(){
  if(!localPair)return
  const {file,keyFile,letters,pages}=localPair,title=field('paperTitle').trim(),board=canonicalBoard(field('paperBoard')),year=Number(field('paperYear'))
  if(!board||!title||!Number.isInteger(year)||year<1900||year>new Date().getFullYear())return errorLine('pairStatus','Preencha a banca, o caderno e o ano da prova.')
+ if(localPair.sections.length&&!field('keySection'))return errorLine('pairStatus','Selecione o cargo e a versão do gabarito.')
  if(!el('pairCorrect').checked)return errorLine('pairStatus','Confirme a revisão dos dados acima.')
  el('keepPair').disabled=true
  try{
@@ -1597,7 +1656,7 @@ function next(id){
  (q.support?'<button onclick="changeZoom(\'top\');drawPage('+q.support+')">Texto de apoio · p. '+q.support+'</button>':'<button onclick="changeZoom(\'top\')">Início da página</button>')+
  '<span class="subtle">'+(!old?'Nova questão':old.due<=day()?'Revisão do dia':'Já respondida')+' · p. '+q.page+'</span>'
  if(!block){
-  el('quickNav').innerHTML='<select id="jump" aria-label="Ir para questão deste caderno" onchange="next(this.value)">'+ids.filter(i=>bank[i].book===b).map(i=>'<option value="'+i+'" '+(i===current?'selected':'')+'>Questão '+bank[i].n+(db.q[i]?' · feita':'')+'</option>').join('')+'</select>'+
+  el('quickNav').innerHTML='<select id="jump" aria-label="Ir para questão deste caderno" onchange="next(this.value)">'+ids.filter(i=>bank[i].book===b).sort((u,v)=>bank[u].n-bank[v].n).map(i=>'<option value="'+i+'" '+(i===current?'selected':'')+'>Questão '+bank[i].n+(db.q[i]?' · feita':'')+'</option>').join('')+'</select>'+
     (total>1?'<button class="textlink" onclick="skipCurrent()">Pular questão →</button>':'')
  }
  drawPage(q.page)
@@ -1624,7 +1683,7 @@ function next(id){
 }
 el('topic').onchange=()=>{regular();next()}
 setupLibrary()
-if(location.hash==='#banco')library();else if(location.hash==='#editais')personalHome();else home()
+if(location.hash==='#comentadas'){el('commentFilter').checked=true;library()}else if(location.hash==='#banco')library();else if(location.hash==='#editais')personalHome();else home()
 restorePersonal()
 
 
