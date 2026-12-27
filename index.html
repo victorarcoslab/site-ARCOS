@@ -854,7 +854,7 @@ function setupLibrary(){
  el('noteCount').textContent=num(Object.keys(notesById).length)
  const total=num(all.length)+' questões '+(personalBooks.size?'incluindo suas provas':'reais')+' · '+books.length+' cadernos · '+boards.length+' bancas'
  el('bankIntro').textContent=total
- el('librarySize').textContent=total+'. Filtre por banca, ano, prova ou assunto.'
+ el('librarySize').textContent=total+'. As questões do catálogo vêm de concursos anteriores. Você pode abrir a prova original e conferir o gabarito. Os comentários feitos com IA são identificados.'
  for(const [id,title,list] of [['board','Todas as bancas',boards],['year','Todos',[...new Set(books.map(b=>b.year))].sort((a,b)=>b-a)],['discipline','Todas as áreas',areaNames]]){
   el(id).innerHTML='<option value="">'+title+'</option>'+list.map(v=>'<option value="'+esc(v)+'">'+esc(v)+'</option>').join('')
  }
@@ -1936,7 +1936,7 @@ const transBooks=books.filter(b=>b.title.startsWith('SPTrans · ')&&b.year===202
 const appealsLink='https://www.sptrans.com.br/media/14061/16_edital_divulg_analise_rec_result_prova_objetiva.pdf#page=15'
 const spCode=b=>b.title.slice(-3)
 const essayPages={'013':18,'017':16,'009':12,'005':12,'010':14}
-const excluded={'013':'A 47 saiu do treino por precaução. A mesma questão foi anulada em outros cargos. A 25 mudou para D após recurso.','009':'Questões 45 e 47 anuladas.','010':'Questões 25 e 47 anuladas.','017':'A 20 mudou para D após recurso.'}
+const excluded={'013':'A questão 25 mudou para D após recurso. A 47 fica só para leitura por precaução. A mesma questão foi anulada em outros cargos.','009':'Questões 45 e 47 anuladas.','010':'Questões 25 e 47 anuladas.','017':'A 20 mudou para D após recurso.'}
 const outLink=(title,url)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(title)+' ↗</a>'
 function spHome(){
  if(el('sheet').open)el('sheet').close()
@@ -1946,7 +1946,7 @@ function spHome(){
  '<div class=refs>'+outLink('Edital da seleção','https://www.sptrans.com.br/media/13770/sei_090156527_edital_de_selecao_publica.pdf')+outLink('Gabarito publicado','https://www.sptrans.com.br/media/14001/sei_pmsp-097146150-edital.pdf')+outLink('Decisões dos recursos',appealsLink.split('#')[0])+outLink('Outros cargos na Vunesp','https://www.vunesp.com.br/SPTR2301')+'</div>'+
  '<div class=lessonGrid>'+transBooks.map((b,i)=>{
  const code=spCode(b),seen=b.ids.filter(id=>history.q[id]).length
- return '<article class=transItem><span class=pill>Caderno '+code+'</span><h2>'+esc(b.title.split(' · ')[1])+'</h2><small>'+seen+' de '+b.ids.length+' questões vistas</small><progress value="'+seen+'" max="'+b.ids.length+'"></progress><button class=primary onclick="trainTrans('+i+')">'+(seen?'Continuar':'Treinar')+' · '+b.ids.length+' questões →</button><div class=refs>'+outLink('Prova',b.url)+outLink('Redação',pageLink(b.url,essayPages[code]))+outLink('Gabarito',b.keyUrl)+'</div><small>'+(excluded[code]||'O texto da redação fica disponível para consulta.')+'</small></article>'
+ return '<article class=transItem><span class=pill>Caderno '+code+'</span><h2>'+esc(b.title.split(' · ')[1])+'</h2><small>'+seen+' de '+b.ids.length+' questões vistas</small><progress value="'+seen+'" max="'+b.ids.length+'"></progress><button class=primary onclick="trainTrans('+i+')">'+(seen?'Continuar':'Treinar')+' · '+b.ids.length+' questões →</button><div class=refs>'+outLink('Prova',b.url)+outLink('Redação',pageLink(b.url,essayPages[code]))+outLink('Gabarito',b.keyUrl)+(code==='013'?outLink('Ler questão 47',pageLink(b.url,16)):'')+'</div><small>'+(excluded[code]||'O texto da redação fica disponível para consulta.')+'</small></article>'
  }).join('')+'</div><details><summary>Prova anterior de Arquiteto Pleno · 2012</summary><p>Caderno 036, com 60 questões. Disponível para leitura. Não foi possível confirmar o resultado dos recursos desta edição.</p><div class=refs>'+outLink('Caderno de 2012',transArchive.url)+outLink('Gabarito de 13/11/2012',transArchive.keyUrl)+'</div></details><p class=subtle>A legislação e as normas seguem a data da prova. A redação é para estudo e não entra na pontuação. O histórico é compartilhado com o treino livre.</p>'
 }
 function trainTrans(i){
@@ -2039,7 +2039,8 @@ function skipCurrent(){
 function next(id){
  window.scrollTo(0,0);clearQuestion()
  const ids=pool(),total=ids.length
- el('count').textContent=num(ids.filter(x=>db.q[x]).length)+' / '+num(total)+' vistas'
+ const showCount=()=>{el('count').textContent=num(ids.filter(x=>db.q[x]).length)+' / '+num(total)+' vistas'}
+ showCount()
  if(!total){
   el('question').textContent=exam[4].length?'Nenhum erro pendente.':'Ainda não há questões compatíveis para este cargo.'
   el('subject').textContent=exam[4].length?'Caderno de erros':jobs[selected]?.note||'Reveja os assuntos do edital salvo.'
@@ -2073,6 +2074,11 @@ function next(id){
    let s=db.q[q.id]??={n:0,a:0,streak:0};s.n++;s.last=time
    if(!v){s.a++;s.streak++}else s.streak=0
    s.due=day()+[1,3,7,14][Math.min(3,s.streak)]
+   showCount()
+   const marked=el('jump')?.selectedOptions?.[0]
+   if(marked&&marked.value===q.id)marked.textContent='Questão '+q.n+' · feita'
+   const flag=el('sourceTools').querySelector?.('.subtle')
+   if(flag)flag.textContent='Respondida · p. '+q.page
    Array.from(el('answers').children).forEach((c,k)=>{c.disabled=true;if(b.letters[k]===q.answer)c.className='good';else if(c===btn)c.className='bad'})
    el('feedback').innerHTML='<b>'+(!v?'Acertou!':'Sua resposta foi '+answerName(q,a)+'.')+' Gabarito — '+answerName(q,q.answer)+'.</b> <a href="'+esc(b.keyUrl)+'" rel="noopener noreferrer" target="_blank">Conferir gabarito ↗</a><small>Questão '+q.n+' · '+esc(q.topic)+'. Considere as normas vigentes no ano da prova.</small>'
    el('forward').innerHTML='<button class=primary onclick="next()">Próxima questão →</button>'
