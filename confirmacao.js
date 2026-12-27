@@ -1,0 +1,48 @@
+import {handleAuthCallback,recoverPassword,logout} from '@netlify/identity'
+const el=id=>document.getElementById(id), button=el('verify')
+const hash=new URLSearchParams(location.hash.slice(1))
+const confirm=hash.get('confirmation_token'), recovery=hash.get('recovery_token')
+function stale(){
+ history.replaceState(null,'',location.pathname)
+ el('headline').textContent='Confira o link de acesso'
+ el('hint').textContent='O link já foi usado, venceu ou está incompleto. Se você concluiu o cadastro, entre com seu usuário. Caso contrário, solicite outro e-mail.'
+ el('again').hidden=false;button.hidden=true
+}
+if(!confirm&&!recovery||[...hash.keys()].some(k=>!['confirmation_token','recovery_token','type'].includes(k))||!!confirm===!!recovery)stale()
+else button.disabled=false
+let authorized=false
+button.onclick=async()=>{
+ button.disabled=true
+ try{
+  if(!authorized){
+   if(recovery){
+    history.replaceState(null,'',location.pathname)
+    const opaque=Array.from(crypto.getRandomValues(new Uint8Array(24)),n=>n.toString(16).padStart(2,'0')).join('')
+    await recoverPassword(recovery,opaque+'Ab2!')
+   }else{
+    const result=await handleAuthCallback()
+    if(!result?.user)throw Error()
+    history.replaceState(null,'',location.pathname)
+   }
+   authorized=true
+  }
+  el('headline').textContent='E-mail confirmado'
+  el('hint').textContent='Preparando o acesso ao Arcos Lab…'
+  const r=await fetch('/api/conta',{method:'POST',credentials:'same-origin',cache:'no-store',redirect:'error',headers:{'Content-Type':'application/json','X-Arcos':'1'},body:JSON.stringify({action:'proof'}),signal:AbortSignal.timeout(20000)})
+  const data=await r.json()
+  if(!r.ok||!data.ticket||!/^[A-Za-z0-9_-]{43}$/.test(data.ticket)){
+   if(r.status===409){
+    el('hint').textContent='Este e-mail já tem uma conta. Acesse com seu usuário e senha.'
+    el('again').href='https://arcoslab.com/?acesso=1#entrar';el('again').textContent='Entrar';el('again').hidden=false;button.hidden=true
+    await logout().catch(()=>{});return
+   }
+   throw Error()
+  }
+  await Promise.race([logout().catch(()=>{}),new Promise(r=>setTimeout(r,3000))])
+  location.replace('https://arcoslab.com/?acesso=1#ativar='+data.ticket)
+ }catch{
+  if(!authorized)return stale()
+  el('hint').textContent='Não foi possível concluir a comunicação. Tente novamente ou solicite outro e-mail.'
+  el('again').hidden=false;button.disabled=false;button.textContent='Tentar novamente'
+ }
+}

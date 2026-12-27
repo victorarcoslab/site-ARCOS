@@ -1,8 +1,11 @@
 {
   "name": "arcos-lab-estudos",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "dependencies": {
-    "@netlify/database": "latest"
+    "@netlify/database": "latest",
+    "@netlify/functions": "latest",
+    "@netlify/identity": "latest",
+    "esbuild": "^0.25.12"
   }
 }
