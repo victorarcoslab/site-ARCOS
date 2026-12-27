@@ -265,7 +265,93 @@ header{gap:5px}header .actions button{font-size:12px;padding:8px}header .actions
 #onlyComments input{width:17px;height:17px}#onlyComments input:checked+span{text-decoration:none;opacity:1}
 @media(max-width:680px){#imports .fields{grid-template-columns:1fr;gap:2px}#imports article{padding:15px}#imports .shortbtn{width:100%}#imports :is(input,select,textarea):not([type=checkbox]){font-size:16px}#importCta{padding:12px 13px}#explain .annot{padding:10px}#imports .tabs button{font-size:13px;padding:9px}}
 
-</style><dialog id="studySheet" aria-labelledby="formTitle"><div class=dhead><h2 id=formTitle>Meu plano</h2><button aria-label="Fechar" onclick="el('studySheet').close()">×</button></div><form id=workForm></form></dialog><header><strong><svg class=mark viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#143e36"/><path d="M7 27V17a11 11 0 0 1 22 0v10M12 27V17a6 6 0 0 1 12 0v10M18 27V17" stroke="#d7f8a2" stroke-width="2.3" fill="none"/></svg>Arcos Lab</strong><div class=actions><button onclick="home()">Concursos</button><button onclick="library()">Questões</button><button class=primary onclick="choosePlan()">Meu plano</button></div></header>
+header .actions #accountBtn{font-weight:650;border-color:#175946;background:#e9f5df;color:#133e34;max-width:165px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#accountBar{display:flex;align-items:center;justify-content:flex-end;gap:18px;flex-wrap:wrap;margin:-8px 0 14px;min-height:20px}
+#accountBar .textlink{font-size:13px;margin:0;padding:0;max-width:100%;overflow-wrap:anywhere}
+#accountBar #syncLabel{color:var(--mute);text-decoration:none;font-size:12px}
+#accountBar #syncLabel.warn,#authStatus{color:#9e391a}
+#authDialog{width:min(445px,94vw)}
+#authDialog h2{font:normal 30px Georgia;letter-spacing:-.7px;margin:0;overflow-wrap:anywhere}
+#authDialog label{display:block;border:0;padding:0;margin:12px 0 4px;font-size:14px;font-weight:600}
+#authDialog input{padding:12px;width:100%;border-radius:10px;border:1px solid #adbfba;background:white;color:var(--ink);font:16px system-ui;margin:5px 0}
+#authDialog #rescueResult{font:14px monospace}
+#authDialog p{margin:6px 0 12px;font-size:15px;overflow-wrap:anywhere}
+#authDialog #authStatus:empty{display:none}
+#authDialog small{display:block;color:#456158;font-size:13px;margin:3px 0 8px}
+#authDialog #authLinks{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin:5px 0 16px}
+#authLinks button{font-size:14px;margin:0}
+#authDialog button:disabled{opacity:.6;cursor:wait}
+#guestPanel{background:#f5f6f1;border-radius:12px;padding:12px;margin:10px 0}
+@media(max-width:640px){header{flex-wrap:wrap;padding:14px 0 15px}header .actions{width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}header .actions button{padding:8px 3px;font-size:12px;text-align:center;width:100%;white-space:nowrap}header .mark{display:block}header strong{font-size:20px;margin-bottom:6px}#accountBar{gap:6px 13px;justify-content:space-between}}
+
+#learningDoors{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:15px 0}
+#learningDoors button{display:flex;align-items:center;gap:14px;margin:0;border:1px solid #c4d4c9;padding:17px;border-radius:16px;background:#fff;color:#173e34}
+#learningDoors button:hover,.lessonLink:hover{border-color:#236152;background:#edf5ec}
+#learningDoors svg{flex-shrink:0;color:#1b5a47}
+#learningDoors button span:last-child{margin-left:auto}
+#learningDoors small{display:block;color:var(--mute);font-weight:400;padding-top:2px;font-size:14px;line-height:1.4}
+#revision,#transit{padding:0;background:none;max-width:1030px;margin:auto}
+#revision h1,#transit h1{font:normal clamp(34px,5vw,54px)/1.07 Georgia;letter-spacing:-.03em;margin:19px 0 10px}
+#revision h2,#transit h2{font-size:22px;line-height:1.22;margin:9px 0 12px;letter-spacing:-.4px}
+.readIntro{font-size:16px;max-width:760px;color:#45605b;margin:6px 0 19px}
+.lessonGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.lessonLink,.transItem{margin:0;display:flex;flex-direction:column;align-items:stretch;min-width:0;border:1px solid var(--line);background:#fff;border-radius:17px;padding:20px;white-space:normal}
+.lessonLink b{display:block;font-size:18px;margin:9px 0 auto;line-height:1.25}
+.lessonLink small,.transItem small{display:block;font-weight:400;color:#51635c;margin:8px 0}
+.lessonLink .spread {font-size:13px;color:#316651}
+.transItem h2{flex-grow:1}
+.transItem p,.transItem small{font-size:14px}
+.transItem button{text-align:center;margin:9px 0 10px}
+.lessonLink progress,.transItem progress{height:6px;margin:6px 0;width:100%;accent-color:#31734e}
+.refs{display:flex;align-items:center;flex-wrap:wrap;gap:9px 17px;font-size:14px;margin:9px 0}
+.refs a{overflow-wrap:anywhere}
+.lessonArticle{max-width:805px;margin:10px auto}
+.lessonArticle>p{line-height:1.67;margin:0 0 22px}
+.lessonArticle h3{font-size:20px;color:#114b3a;margin:23px 0 6px}
+.lessonArticle .exemplo,.lessonArticle .alerta{border-radius:13px;padding:15px 18px;background:#edf6e8;margin:12px 0}
+.lessonArticle .alerta{background:#fbf4df}
+.lessonArticle .primary{text-align:center;margin:18px 0 8px}
+#transit details{margin-top:16px}
+#transit summary{font-weight:650}
+#transit .subtle{font-size:14px}
+#transit .pill{align-self:flex-start}
+#transit .refs{margin-top:5px}
+@media(max-width:700px){#learningDoors,.lessonGrid{grid-template-columns:minmax(0,1fr);gap:9px}#learningDoors button{padding:13px;gap:11px}.lessonLink,.lessonArticle,.transItem{padding:16px}#revision .spread .textlink,#transit .spread .textlink{font-size:13px}.lessonArticle>p{font-size:16px}#learningDoors small{font-size:13px}}
+
+</style><dialog id="studySheet" aria-labelledby="formTitle"><div class=dhead><h2 id=formTitle>Meu plano</h2><button aria-label="Fechar" onclick="el('studySheet').close()">×</button></div><form id=workForm></form></dialog><header><strong><svg class=mark viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#143e36"/><path d="M7 27V17a11 11 0 0 1 22 0v10M12 27V17a6 6 0 0 1 12 0v10M18 27V17" stroke="#d7f8a2" stroke-width="2.3" fill="none"/></svg>Arcos Lab</strong><div class=actions><button onclick="home()">Concursos</button><button onclick="library()">Questões</button><button class=primary onclick="choosePlan()">Meu plano</button><button id=accountBtn onclick="accountDialog()">Entrar</button></div></header><div id=accountBar><button id=resumeBtn class=textlink hidden onclick="resumeStudy()">Continuar de onde parei →</button><button id=syncLabel class=textlink onclick="accountDialog()">Verificando sessão…</button></div>
+<dialog id=authDialog aria-labelledby=authTitle>
+<div class=dhead><h2 id=authTitle>Entrar</h2><button aria-label="Fechar conta" onclick="closeAccount()">×</button></div>
+<div class=dbody>
+<p id=authLead></p>
+<form id=accessForm method=post action="/api/conta" autocomplete=on>
+<label>Usuário<input name=username id=username required maxlength=32 minlength=3 pattern="[a-zA-Z0-9][a-zA-Z0-9._\-]{2,31}" autocapitalize=none spellcheck=false autocomplete=username placeholder="Seu nome de usuário"></label>
+<small id=userTip hidden>De 3 a 32 caracteres. Use letras sem acento, números, ponto, hífen ou sublinhado.</small>
+<label id=rescueLabel hidden>Código de recuperação<input id=accessCode autocomplete=off autocapitalize=none spellcheck=false placeholder="Código recebido no cadastro" maxlength=50></label>
+<label><span id=passTitle>Senha</span><input name=password id=accessPass type=password autocomplete=current-password required minlength=12 maxlength=128 placeholder="Pelo menos 12 caracteres"></label>
+<label id=repeatLabel hidden>Repita a senha<input id=repeatPass type=password autocomplete=new-password minlength=12 maxlength=128></label>
+<button id=authSubmit class=primary>Entrar</button>
+</form>
+<div id=accountPanel hidden>
+<div id=rescuePanel hidden><small>Guarde este código em um gerenciador de senhas. Ele aparece uma única vez e permite redefinir a senha.</small><input id=rescueResult aria-label="Seu código de recuperação" readonly onclick="this.select()"><button class=primary id=finishSignup onclick="finishAccess()">Guardei meu código · Continuar</button></div>
+<div id=regularPanel hidden>
+<button id=backupNow class=primary onclick="refreshAccount()">Sincronizar agora</button>
+<div id=guestPanel hidden><p id=guestText></p><button onclick="importGuest()" id=importGuest>Copiar meu progresso de visitante</button></div>
+<button onclick="logoutAccount()" id=exitAccount>Sair da conta</button>
+</div></div>
+<p role=status id=authStatus></p>
+<div id=authLinks><button class=textlink type=button id=toggleAuth onclick="accountDialog(authMode==='login'?'register':'login')">Criar conta</button>
+<button class=textlink type=button id=forgotPass onclick="accountDialog('reset')">Esqueci a senha</button></div>
+<small id=authPrivacy>Com sua conta, as respostas, as revisões e as metas do catálogo ficam salvas na nuvem. PDFs e planos importados ficam neste navegador.</small>
+</div></dialog>
+<section id=revision hidden>
+<div class=spread><button class=textlink onclick="home()">← Concursos</button><button class=textlink onclick="library()">Banco de questões →</button></div>
+<div id=reviewBody></div>
+</section>
+<section id=transit hidden>
+<div class=spread><button class=textlink onclick="home()">← Concursos</button><button class=textlink onclick="revisionHome()">Revisar Arquitetura →</button></div>
+<div id=transitBody></div>
+</section>
+
 <div id="welcome">
 <section id="intro">
 <svg viewBox="0 0 440 220" fill="none" stroke="#a4cbb6" aria-hidden="true">
@@ -283,7 +369,11 @@ header{gap:5px}header .actions button{font-size:12px;padding:8px}header .actions
 </g></svg>
 <b class="tag">ARQUITETURA E URBANISMO</b>
 <h1>Concursos em São Paulo</h1><p>Compare salários, confira os requisitos e escolha seu treino.</p>
-</section>
+</section><div id=learningDoors>
+<button onclick="spHome()"><svg aria-hidden=true width=33 height=33 viewBox="0 0 32 32" fill=none stroke=currentColor stroke-width=1.7 stroke-linecap=round><rect x=5 y=3 width=22 height=23 rx=4 /><path d="M5 8h22M5 18h22M9 26v3m14-3v3M10 22h1m10 0h1M16 8v10"/></svg><span><b>Provas da SPTrans</b><small>Escolha o cargo e treine com a Vunesp.</small></span><span>→</span></button>
+<button onclick="revisionHome()"><svg aria-hidden=true width=33 height=33 viewBox="0 0 32 32" fill=none stroke=currentColor stroke-width=1.6 stroke-linejoin=round><path d="M3 28L28 3v25H3ZM14 24l10-10v10H14ZM8 23l2 2m2-6 2 2m2-6 2 2m2-6 2 2M4 4h12L4 16Z"/></svg><span><b>Arquitetura básica</b><small>NBR 9050, Plano Diretor e mais temas.</small></span><span>→</span></button>
+</div>
+
 <button id="openCollection" onclick="library()"><svg width="32" height="32" viewBox="0 0 32 32" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linejoin="round"><path d="M8 3h18v23H8zM4 7v23h18M12 9h10m-10 5h10m-10 5h6"/></svg><span><strong>Banco de questões</strong><small id="bankIntro"></small></span><span class="go" aria-hidden="true">→</span></button>
 <button id=importCta onclick="personalHome()"><span><b>Meus editais</b><small>Importe um PDF e encontre questões da mesma banca por assunto.</small></span><span aria-hidden=true>＋</span></button>
 <div class="tools">
@@ -389,7 +479,258 @@ header{gap:5px}header .actions button{font-size:12px;padding:8px}header .actions
 </div>
 <div id=paper tabindex=0 role="region" aria-label="Página da prova"></div><small id=docHint></small></div>
 <div id=answers></div><div id=feedback aria-live=polite></div><div id=explain></div><div id=forward></div><div id=quickNav></div></article></div><div><article id=total></article><article id=miniPlan></article></div></main>
-<main id=report hidden><div><article><h2>Evolução de acertos</h2><div id=chart></div><p id=trend></p><small>Últimos 8 blocos de 5 respostas. A comparação usa blocos completos, incluindo repetições.</small></article><article><h2>Questões com mais erros</h2><div id=miss></div></article></div><div><article><h2>Por tema</h2><div id=stats></div><p id=focus></p><div id=train></div></article><article><h2>Histórico</h2><div id=history></div></article></div></main></div><aside id=status>Progresso salvo neste navegador.</aside><script src="/acervo-0de6f09bb6ca.js"></script><script src="/resolucoes-41fa7bc9a675.js"></script><script>
+<main id=report hidden><div><article><h2>Evolução de acertos</h2><div id=chart></div><p id=trend></p><small>Últimos 8 blocos de 5 respostas. A comparação usa blocos completos, incluindo repetições.</small></article><article><h2>Questões com mais erros</h2><div id=miss></div></article></div><div><article><h2>Por tema</h2><div id=stats></div><p id=focus></p><div id=train></div></article><article><h2>Histórico</h2><div id=history></div></article></div></main></div><aside id=status>Progresso salvo neste navegador.</aside><script src="/acervo-c243e795e52f.js"></script><script src="/resolucoes-07a247a69bbf.js"></script><script>
+let account=null,authMode='login',authWorking=false,authReload=false,activeSync=null,syncTimer=null,booting=true
+const changes=new Set(),cloudKey=k=>/^(?:arcosProvas1-(?:livre|[0-5])|arcosDailyPlan|arcosLastTrack|arcosRetomar)$/.test(k)
+const profileStore={
+ getItem(k){if(!account)return localStorage.getItem(k);if(cloudKey(k))return account.values[k]??null;return localStorage.getItem('perfil@'+account.id+':'+k)},
+ setItem(k,v){
+  if(!account)return localStorage.setItem(k,v)
+  if(!cloudKey(k))return localStorage.setItem('perfil@'+account.id+':'+k,v)
+  if(k==='arcosLastTrack'&&Number(v)>5)return
+  if(account.values[k]===v)return
+  account.values[k]=v;changes.add(k);keepPending()
+  syncLabel('Salvando…')
+  clearTimeout(syncTimer);syncTimer=setTimeout(syncNow,320)
+ }
+}
+function keepPending(){
+ if(!account)return
+ try{
+  const key='arcos-fila-'+account.id
+  if(!changes.size)sessionStorage.removeItem(key)
+  else sessionStorage.setItem(key,JSON.stringify(Object.fromEntries(Array.from(changes,k=>[k,account.values[k]]))))
+ }catch{}
+}
+function syncLabel(text,warn=false){
+ const item=el('syncLabel')
+ item.className='textlink'+(warn?' warn':'')
+ item.textContent=text
+ el('status').textContent=account?text+' · Seus arquivos pessoais ficam neste navegador.':'Visitante · Progresso salvo neste navegador. Entre para sincronizar seus estudos do catálogo.'
+}
+function mergeHistory(base,local){
+ const a=JSON.parse(base),b=JSON.parse(local)
+ const rows=new Map()
+ for(const v of [...a.log,...b.log])rows.set([v.i,v.time,v.choice].join('/'),v)
+ const log=[...rows.values()].sort((x,y)=>x.time-y.time),q=Object.create(null)
+ for(const r of log){
+  const entry=q[r.i]??={n:0,a:0,streak:0}
+  entry.n++;entry.last=r.time
+  if(!r.v){entry.a++;entry.streak++}else entry.streak=0
+  entry.due=Math.floor((r.time-10800000)/86400000)+[1,3,7,14][Math.min(3,entry.streak)]
+ }
+ const study=b.study||a.study
+ if(study&&a.study&&b.study){
+  const sessions=new Map()
+  for(const row of [...a.study.sessions,...b.study.sessions])sessions.set(JSON.stringify(row),row)
+  study.sessions=[...sessions.values()].sort((x,y)=>x.day-y.day)
+ }
+ return JSON.stringify({...a,...b,q,log,days:{...a.days,...b.days},study})
+}
+function mergeCloud(remote){
+ if(!remote||remote.id!==account.id)throw Error('A sessão mudou. Recarregue a página.')
+ const both={...remote.values}
+ for(const k of changes){
+  const mine=account.values[k]
+  both[k]=k.startsWith('arcosProvas1-')&&both[k]?mergeHistory(both[k],mine):mine
+ }
+ account.values=both;account.version=remote.version
+ if(key&&cloudKey(key)&&both[key]&&db){
+  const state=JSON.parse(both[key])
+  Object.assign(db,state)
+  if(study&&db.study)study=db.study
+ }
+ keepPending()
+}
+async function accountCall(action,data={},keepalive=false){
+ const body=JSON.stringify({action,...data})
+ const result=await fetch('/api/conta',{method:'POST',headers:{'Content-Type':'application/json','X-Arcos':'1'},credentials:'same-origin',cache:'no-store',signal:AbortSignal.timeout(20000),keepalive:keepalive&&body.length<30000,body})
+ const parsed=await result.json().catch(()=>({error:result.status===429?'Aguarde um minuto e tente de novo.':'Serviço indisponível no momento.'}))
+ if(!result.ok||parsed.error){const e=Error(parsed.error||'Tente novamente.');e.data=parsed;e.status=result.status;throw e}
+ return parsed
+}
+async function syncNow(keepalive=false){
+ if(!account)return true
+ if(activeSync)return activeSync
+ if(!changes.size)return true
+ clearTimeout(syncTimer)
+ activeSync=(async()=>{
+  try{
+   let conflicts=0
+   while(changes.size){
+    const values=Object.fromEntries(Array.from(changes,k=>[k,account.values[k]]))
+    let r
+    try{r=await accountCall('save',{id:account.id,version:account.version,values},keepalive===true)}
+    catch(e){if(e.status===409&&conflicts++<3){mergeCloud(e.data);continue}throw e}
+    account.version=r.version
+    for(const [k,v] of Object.entries(values))if(account.values[k]===v)changes.delete(k)
+    keepPending()
+   }
+   syncLabel('Progresso sincronizado');return true
+  }catch(e){
+   syncLabel(e.status===401?'Sessão expirada · Entrar novamente':'Pendente · Tentar sincronizar',true)
+   if(e.status===401)sessionExpired=true
+   return false
+  }finally{activeSync=null}
+ })()
+ return activeSync
+}
+let sessionExpired=false
+function guestRecords(){
+ const out={}
+ try{
+  for(const i of ['livre',0,1,2,3,4,5]){
+   const k='arcosProvas1-'+i,s=localStorage.getItem(k)
+   if(!s)continue
+   const row=JSON.parse(s)
+   if(row?.log?.length||row?.study?.sessions?.length)out[k]=s
+  }
+  const goals=localStorage.getItem('arcosDailyPlan')
+  if(goals)out.arcosDailyPlan=goals
+ }catch{}
+ return out
+}
+function accountDialog(mode='login'){
+ if(authWorking||booting)return
+ const dlg=el('authDialog')
+ if(authReload){if(!dlg.open)dlg.showModal();return}
+ const signed=!!account&&!sessionExpired
+ authMode=mode;const login=mode==='login',reset=mode==='reset'
+ el('accessForm').reset()
+ el('authTitle').textContent=signed?'Minha conta':login?'Entrar':reset?'Recuperar conta':'Criar conta'
+ el('authLead').textContent=signed?'Você entrou como '+account.user+'.':login?'Acesse seu histórico de questões e continue seus estudos.':reset?'Use seu usuário e o código que recebeu ao criar a conta.':'Escolha um usuário e uma senha única. Você receberá um código de recuperação.'
+ el('accessForm').hidden=el('authLinks').hidden=signed
+ el('userTip').hidden=login
+ el('rescueLabel').hidden=!reset;el('accessCode').required=reset
+ el('repeatLabel').hidden=login;el('repeatPass').required=!login
+ el('passTitle').textContent=reset?'Nova senha':'Senha'
+ el('accessPass').autocomplete=login?'current-password':'new-password'
+ el('authSubmit').textContent=login?'Entrar':reset?'Redefinir senha':'Criar minha conta'
+ el('toggleAuth').textContent=login?'Criar conta':'Já tenho conta'
+ el('forgotPass').hidden=!login
+ el('authStatus').textContent=''
+ el('accountPanel').hidden=el('regularPanel').hidden=!signed
+ el('rescuePanel').hidden=true
+ if(signed){
+  const local=guestRecords(),count=Object.keys(local).length
+  el('guestPanel').hidden=!count
+  el('guestText').textContent='Há dados de visitante neste navegador. Copie apenas se forem seus. As tentativas são combinadas com as da conta e o original é preservado.'
+  el('authStatus').textContent=changes.size?'Alguns resultados ainda não foram enviados.':''
+ }
+ if(!dlg.open)dlg.showModal()
+ if(!signed)el('username').focus()
+}
+function finishAccess(){
+ authReload=false
+ try{localStorage.setItem('arcosSessionChange',String(Date.now()))}catch{}
+ location.reload()
+}
+function closeAccount(){
+ if(authWorking)return
+ if(authReload){if(confirm('Já guardou seu código? Ele não será exibido novamente.'))finishAccess();return}
+ el('accessForm').reset();el('authDialog').close()
+}
+async function submitAccess(ev){
+ ev.preventDefault()
+ if(authWorking)return
+ const user=field('username').trim(),password=field('accessPass'),code=field('accessCode').replace(/\s+/g,'')
+ if(authMode!=='login'&&password!==field('repeatPass')){el('authStatus').textContent='As senhas precisam ser iguais.';return}
+ authWorking=true;el('authSubmit').disabled=true;el('authStatus').textContent='Aguarde…'
+ try{
+  const result=await accountCall(authMode,{user,password,code})
+  if(!result.user||!result.id)throw Error('Sessão indisponível')
+  el('accessForm').reset()
+  if(result.recovery){
+   authReload=true
+   el('authTitle').textContent='Código de recuperação'
+   el('authLead').textContent='Acesso criado para '+result.user+'.'
+   el('authLinks').hidden=el('accessForm').hidden=el('regularPanel').hidden=true
+   el('accountPanel').hidden=el('rescuePanel').hidden=false
+   el('rescueResult').value=result.recovery
+   el('authStatus').textContent=''
+   el('finishSignup').focus()
+  }else finishAccess()
+ }catch(e){el('authStatus').textContent=e.status?e.message:'Não consegui conectar. Confira sua internet e tente de novo.'}
+ finally{authWorking=false;el('authSubmit').disabled=false}
+}
+async function refreshAccount(){
+ if(!await syncNow()){el('authStatus').textContent='Não foi possível sincronizar. Verifique a conexão e tente novamente.';return}
+ location.reload()
+}
+async function importGuest(){
+ if(!account||authWorking)return
+ const input=guestRecords()
+ if(!confirm('Confirmo que o histórico de visitante deste navegador é meu e quero copiá-lo para '+account.user+'.'))return
+ for(const [k,s] of Object.entries(input)){
+  const saved=account.values[k]
+  if(k==='arcosDailyPlan'&&saved)continue
+  profileStore.setItem(k,saved?mergeHistory(saved,s):s)
+ }
+ await refreshAccount()
+}
+async function logoutAccount(){
+ if(authWorking)return
+ authWorking=true;el('exitAccount').disabled=true
+ try{
+  if(!await syncNow()&&!confirm('Há dados pendentes. Sair mesmo assim? As alterações ficarão pendentes nesta aba.'))return
+  await accountCall('logout')
+  finishAccess()
+ }catch{el('authStatus').textContent='Não foi possível sair. Reconecte e tente novamente.'}
+ finally{authWorking=false;el('exitAccount').disabled=false}
+}
+function rememberAttempt(q){
+ if(track>6||q.book.local)return
+ profileStore.setItem('arcosRetomar',JSON.stringify({track,id:q.id,at:Date.now(),lesson:lessons.find(l=>l.ids===exam[4])?.id}))
+ el('resumeBtn').hidden=false
+}
+function resumeStudy(){
+ try{
+  const r=JSON.parse(profileStore.getItem('arcosRetomar')),q=bank[r.id]
+  if(q&&r.track===6){
+   const l=lessons.find(l=>l.id===r.lesson&&l.ids.includes(r.id))
+   if(l)return trainLesson(l.id)
+   const s=transBooks.indexOf(q.book)
+   if(s!==-1)return trainTrans(s)
+   return start(6,q.book.ids)
+  }
+  if(q&&r.track>=0&&r.track<6)return start(r.track)
+ }catch{}
+ library()
+}
+async function loadAccount(){
+ el('accessForm').onsubmit=submitAccess
+ el('authDialog').addEventListener('cancel',ev=>{ev.preventDefault();closeAccount()})
+ if(location.protocol==='file:'){booting=false;startApp();return}
+ document.body.inert=true
+ let warning=false
+ try{
+  const result=await accountCall('load')
+  if(result.user){
+   account=result
+   const pending=JSON.parse(sessionStorage.getItem('arcos-fila-'+result.id)||'{}')
+   for(const [k,v] of Object.entries(pending))if(cloudKey(k)){
+    const old=account.values[k]
+    profileStore.setItem(k,old&&k.startsWith('arcosProvas1-')?mergeHistory(old,v):v)
+   }
+  }
+ }catch{warning=true}
+ booting=false
+ el('accountBtn').textContent=account?account.user:'Entrar'
+ el('accountBtn').title=account?'Minha conta':'Entrar ou criar conta'
+ syncLabel(warning?'Sem conexão com a conta · Visitante':account?(changes.size?'Salvando…':'Progresso sincronizado'):'Visitante · Entrar para salvar na nuvem',warning)
+ try{el('resumeBtn').hidden=!profileStore.getItem('arcosRetomar')}catch{}
+ const loginRoute=location.hash==='#entrar'
+ goals=readGoals()
+ startApp()
+ document.body.inert=false
+ if(loginRoute)accountDialog()
+ if(account)window.addEventListener('pagehide',()=>syncNow(true))
+ window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()})
+ window.addEventListener('online',()=>syncNow())
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)syncNow(true)})
+ window.addEventListener('storage',e=>{if(e.key==='arcosSessionChange'){keepPending();location.reload()}})
+}
+
 const el=id=>document.getElementById(id),day=()=>Math.floor((Date.now()-10800000)/86400000)
 let db,exam,key,current
 const jobs=[{"org":"CDHU","title":"Arquiteto I e Analista de Planejamento de Operações","ref":"Vunesp · Edital 01/2026","from":"2027-01-11T10:00:00-03:00","to":"2027-02-18T23:59:59-03:00","date":"11/01 a 18/02/2027","possible":true,"location":"Capital possível, sem garantia","slots":"24 + 3 vagas · 40 h semanais","reason":"Valor do cargo de analista. Arquiteto I recebe R$ 9.809,18.","money":[["Arquiteto I",9809.18],["Analista de Planejamento de Operações",16388.66]],"base":16388.66,"how":"São dois salários distintos no edital, com referência em novembro de 2026. Vale-alimentação, refeição, transporte e demais benefícios ficam à parte.","alert":"A CDHU pode lotar o contratado na capital, na Grande São Paulo ou no interior. A escolha depende da classificação e das unidades disponíveis na admissão.","rows":[["Arquiteto I","24 vagas, sendo 23 de ampla concorrência e 1 reservada a PcD. Exige bacharelado em Arquitetura e Urbanismo e registro no CAU."],["Analista","3 vagas de ampla concorrência. Aceita bacharelado em Arquitetura, Administração de Empresas, Engenharia Civil ou Engenharia de Produção."],["Contratação","Regime CLT, 40 horas por semana. Os requisitos precisam ser atendidos na admissão."],["Inscrições","De 11/01/2027 às 10h a 18/02/2027 às 23h59. Taxa de R$ 105,00 por cargo."],["Prova","Prevista para 11/04/2027 à tarde. Só é possível fazer uma prova, mesmo com inscrição nos dois cargos."],["Conteúdo","Em 4 horas, são 30 questões específicas, 15 de Português, 10 de Matemática, 10 de Administração Pública e 5 de Raciocínio Lógico."]],"links":[["Inscrição na Vunesp","https://www.vunesp.com.br/CDHU2601"],["Edital da CDHU (PDF)","https://stor.cdhu.sp.gov.br/sites-portais/publico/DOCUMENTOS/transparencia/licitacoes/concurso/CDHU2601_Edital%20de%20Abertura%20de%20Inscri%C3%A7%C3%B5es_Concurso%20P%C3%BAblico%20CDHU.pdf"]],"practice":[[2,"Treinar para Arquiteto I"],[3,"Treinar para Analista"]],"note":"Vunesp · Questões anteriores por assunto do Anexo II. A cobertura é parcial. Leis municipais e normas técnicas seguem a data e a localidade de cada prova."},{"org":"IFSP","title":"Engenheiro de Segurança do Trabalho","ref":"Reitoria · Edital 214/2026","from":"2026-11-17T00:00:00-03:00","to":"2027-01-04T23:59:59-03:00","date":"Até 04/01/2027","location":"São Paulo · Canindé","slots":"1 vaga PcD · 40 h semanais","reason":"Com doutorado. Base de R$ 5.215,39. Exige pós-graduação.","money":[["Vencimento básico",5215.39],["Total com mestrado",7927.39],["Total com doutorado",9126.93]],"base":5215.39,"how":"O incentivo à qualificação é solicitado após o início do exercício. A especialização obrigatória não gera adicional. O doutorado acrescenta R$ 3.911,54 à base. O auxílio-alimentação de R$ 1.192,00 é separado.","alert":"A única vaga imediata deste cargo é reservada a pessoa com deficiência (PcD). A graduação em Arquitetura, sozinha, não atende aos requisitos.","rows":[["Formação","Arquitetura ou Engenharia com pós-graduação em Engenharia de Segurança do Trabalho e registro ativo no conselho competente."],["Lotação","Reitoria do IFSP, no Canindé, em São Paulo. Jornada de 40 horas semanais."],["Inscrições","De 17/11/2026 a 04/01/2027. Taxa de R$ 150,00, com pagamento até 05/01/2027."],["Prova","Prevista para 31/01/2027 à tarde. Em 4 horas, são 25 questões básicas de peso 1 e 25 específicas de peso 2."]],"links":[["Portal do IFSP","https://concursopublico.ifsp.edu.br/"],["Cópia do edital (PDF)","https://fdr.com.br/wp-content/uploads/2026/11/edital-ifsp-2027.pdf"],["Retificação 223/2026","https://dailyjournal.news/dou/2026-11-17/4300875"],["Programa do IFSP (PDF)","https://concursopublico.ifsp.edu.br/sites/default/files/arquivos/comunicado-2_2026-edital_214_2026-conteudo_programatico_e_referencias.pdf"]],"practice":[[4,"Treinar para Segurança do Trabalho"]],"note":"IFSP · Questões da mesma organizadora sobre temas do Comunicado 2/2026. Cobertura parcial."},{"org":"FAU-USP","title":"Professor titular em Planejamento Urbano e Regional","ref":"Docência · Edital 043/2026","from":"2026-09-16T12:00:00-03:00","to":"2027-03-15T12:00:00-03:00","date":"Até 15/03/2027 às 12h","location":"São Paulo · Cidade Universitária","slots":"1 vaga · Dedicação integral","reason":"Salário fixo de professor titular. Exige livre-docência ou equivalente, com exceção prevista no edital.","money":[["Professor titular · MS-6",25261.98]],"base":25261.98,"how":"O edital oferece um único salário para o regime de dedicação integral à docência e à pesquisa (RDIDP). É uma vaga acadêmica.","alert":"Em regra, exige livre-docência da USP ou título equivalente. Especialista de reconhecido valor que não seja docente da USP pode solicitar a exceção prevista no § 8º do item 1, sujeita à aprovação de dois terços da Congregação.","rows":[["Lotação","Departamento de Projeto da FAU-USP, na cidade de São Paulo. Uma vaga."],["Inscrições","De 16/09/2026 às 12h até 15/03/2027 às 12h, no horário de Brasília. Taxa de R$ 345,78."],["Seleção","Avaliação do memorial (peso 4), prova pública oral de erudição (peso 2) e arguição pública (peso 4). Não há prova objetiva."],["Para praticar","Escolha um caso de reabilitação do patrimônio em São Paulo. Explique os conflitos de uso do espaço, defenda uma intervenção e responda a uma objeção sobre seus efeitos na moradia."]],"links":[["Inscrição na USP","https://uspdigital.usp.br/gr/admissao"],["Edital da FAU (PDF)","https://www.fau.usp.br/wp-content/uploads/2026/09/EDITAL-DVACAD-FAU-043-2026_PROFESSOR-TITULAR.pdf"],["Comunicados da FAU","https://www.fau.usp.br/administracao/assistencia-tecnica-academica/concursos/"]],"practice":[[5,"Revisar fundamentos de urbanismo"]],"note":"A seleção tem memorial, prova oral e arguição. O plano está disponível para organizar sua preparação."},{"org":"Câmara Municipal de São Paulo","title":"Consultor Técnico Legislativo em Arquitetura","ref":"FGV · Edital 01/2023","date":"Edital de 2023","location":"São Paulo · Capital","slots":"1 vaga + cadastro reserva · 40 h","reason":"Remuneração inicial no edital de 2023.","money":[["Consultor · Arquitetura",14113.59]],"base":14113.59,"how":"Valor inicial divulgado no edital de 2023 para jornada de 40 horas semanais. Serve como referência histórica.","rows":[["Vagas","Uma vaga e cadastro reserva."],["Formação","Diploma de nível superior em Arquitetura e registro profissional."],["Seleção","Prova objetiva com 100 questões, sendo 50 de Arquitetura, e etapa discursiva. Inscrições encerradas."]],"links":[["Edital da FGV (PDF)","https://conhecimento.fgv.br/sites/default/files/concursos/cmsp-edital-01-consultor-tecnico-legislativo-e-tecnico-legislativo-07.05-retificadoo.pdf#page=59"],["Prova de Arquitetura (PDF)","https://conhecimento.fgv.br/sites/default/files/concursos/cns214-consultor-tecnico-legislativo-arquiteturacns214-tipo-1.pdf"],["Gabaritos e comunicados","https://conhecimento.fgv.br/concursos/cmsp23/1"]],"practice":[[0,"Começar treino"]],"note":"FGV · 98 itens válidos da prova de Arquitetura e 155 de outros cargos com assuntos em comum. As questões 55 e 63 de Arquitetura foram anuladas."},{"org":"SP Obras","title":"Arquiteto em Projetos, Obras e Serviços","ref":"Seleção temporária · 001/2022","date":"Edital de 2022","location":"São Paulo · Capital","slots":"8 vagas + cadastro reserva · 40 h","reason":"Salário-base de 2022, antes dos benefícios.","money":[["Arquiteto · 06ANPOS",8851]],"base":8851,"how":"O edital de 2022 também previa R$ 724,46 em vale-refeição e R$ 441,29 em vale-alimentação. Os vales não entram no salário exibido.","rows":[["Vagas","8 vagas e cadastro reserva. Jornada de 40 horas semanais."],["Formação","Graduação em Arquitetura e Urbanismo com registro profissional."],["Seleção","Processo temporário com análise de títulos e experiência e entrevista. Inscrições encerradas."]],"links":[["Edital da SP Obras (PDF)","https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/infraestrutura/sp_obras/Edital%20-%20Processo%20Seletivo.pdf"],["Página da Prefeitura","https://prefeitura.sp.gov.br/web/obras/w/sp_obras/noticias/331590"]],"practice":[[1,"Começar treino temático"]],"note":"Nesta seleção houve avaliação de experiência e entrevista, sem prova objetiva. Use o plano para organizar seus materiais."}]
@@ -506,7 +847,7 @@ const exams=[
 jobs[3].links[0][1]=camEdital
 let results=[],shown=0,freeDb,activeIds=new Set()
 function readSaved(k){
- try{return JSON.parse(localStorage.getItem('arcosProvas1-'+k))||{q:{},log:[],days:{}}}
+ try{return JSON.parse(profileStore.getItem('arcosProvas1-'+k))||{q:{},log:[],days:{}}}
  catch{return {q:{},log:[],days:{}}}
 }
 function setupLibrary(){
@@ -519,10 +860,10 @@ function setupLibrary(){
  }
 }
 function route(where){
- for(let name of ['welcome','study','collection','imports'])el(name).hidden=name!==where
+ for(let name of ['welcome','study','collection','imports','transit','revision'])el(name).hidden=name!==where
  if(where!=='study')clearPaper()
  if(where!=='imports')crossToken++
- if(location.protocol!=='file:')history.replaceState(null,'',location.pathname+location.search+(where==='collection'?(el('commentFilter').checked?'#comentadas':'#banco'):where==='imports'?'#editais':''))
+ if(location.protocol!=='file:')history.replaceState(null,'',location.pathname+location.search+(where==='collection'?(el('commentFilter').checked?'#comentadas':'#banco'):where==='imports'?'#editais':where==='transit'?'#sptrans':where==='revision'?'#arquitetura':''))
  window.scrollTo(0,0)
 }
 function library(){
@@ -585,7 +926,7 @@ function start(i,ids,plan=false){
  el('goBack').onclick=()=>free?library():detailsFor(selected)
  if(i>=7){el('goBack').textContent='← Meus editais';el('goBack').onclick=personalHome}
  el('tab3').hidden=free
- el('status').textContent='Progresso salvo neste navegador. O treino livre e cada cargo têm históricos separados.'
+ el('status').textContent=account?'O progresso do catálogo é sincronizado com a sua conta. Planos importados ficam no navegador.':'Visitante · As respostas ficam neste navegador. Entre para salvar o progresso na nuvem.'
  if(!free)setupStudy()
  else{study=null;units=[]}
  el('quiz').hidden=false;el('report').hidden=el('planner').hidden=true
@@ -622,7 +963,7 @@ function scope(){
  }
  el('readScope').innerHTML=html
  let old
- try{old=JSON.parse(localStorage.getItem('arcosTreino2-'+track))}catch{}
+ try{old=JSON.parse(profileStore.getItem('arcosTreino2-'+track))}catch{}
  el('legacy').innerHTML=old?'<details><summary>Histórico anterior à troca do banco</summary><p>As '+(old.log?.length||0)+' respostas aos exercícios antigos estão arquivadas e ficam fora do desempenho atual.</p>'+
  (old.study?.sessions||[]).map(s=>'<p>'+prettyDate(s.day)+' · '+duration(s.minutes)+' · '+(+s.a||0)+' acertos em '+(+s.n||0)+' externas<br>'+esc(s.memo||'')+'</p>').join('')+'</details>':''
 }
@@ -658,13 +999,13 @@ function setupStudy(){
  el('coursePick').value=track
  if(track<7){el('readEdital').hidden=false;el('readEdital').href=jobs[selected].links.find(l=>l[0].toLowerCase().includes('edital'))[1]
  scope()}else personalScope(personalPlans.get(track))
- try{localStorage.setItem('arcosLastTrack',String(track))}catch{}
+ try{profileStore.setItem('arcosLastTrack',String(track))}catch{}
  save()
 }
 function getUnit(id){return compute(units.find(u=>u.id===id))}
 function readGoals(){
  let goals
- try{goals=JSON.parse(localStorage.getItem('arcosDailyPlan'))}catch{}
+ try{goals=JSON.parse(profileStore.getItem('arcosDailyPlan'))}catch{}
  return goals||{goal:240,reserve:30,minutes:60}
 }
 let goals=readGoals()
@@ -687,7 +1028,7 @@ function openPlan(k){
 }
 function choosePlan(){
  let last=-1
- try{last=Number(localStorage.getItem('arcosLastTrack')??-1)}catch{}
+ try{last=Number(profileStore.getItem('arcosLastTrack')??-1)}catch{}
  if(titles[last])return openPlan(last)
  popup('Escolha seu plano',`<p>Escolha um cargo para começar. Você pode trocar depois sem perder o histórico.</p><div id="choosePlan">${[2,3,4,5,0,1,...personalPlans.keys()].map(i=>`<button type="button" onclick="openPlan(${i})">${esc(titles[i])}<small>${i<2?'Edital anterior · ':''}${exams[i][4].length} questões vinculadas</small></button>`).join('')}</div>`)
 }
@@ -773,7 +1114,7 @@ function planSettings(){
   const goal=+field('dailyGoal'),reserve=+field('cushion'),minutes=+field('sliceTime')
   if(reserve>=goal)return 'Reserve menos tempo do que o disponível no dia.'
   goals={goal,reserve,minutes}
-  try{localStorage.setItem('arcosDailyPlan',JSON.stringify(goals))}catch{el('status').textContent='Meta disponível somente nesta sessão.'}
+  try{profileStore.setItem('arcosDailyPlan',JSON.stringify(goals))}catch{el('status').textContent='Meta disponível somente nesta sessão.'}
  })
 }
 function addUnit(){
@@ -855,7 +1196,7 @@ function turnDay(){
 document.addEventListener('visibilitychange',turnDay);setInterval(turnDay,30000)
 
 function practice(t,id){regular();el('topic').value=t;view(false,true);next(id)}
-function save(){try{localStorage.setItem(key,JSON.stringify(db))}catch{el('status').textContent='Armazenamento indisponível. O progresso fica apenas nesta sessão.'}}
+function save(){try{profileStore.setItem(key,JSON.stringify(db))}catch{el('status').textContent='Armazenamento indisponível. O progresso fica apenas nesta sessão.'}}
 const pdfBase='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/'
 let pdfLib,activePaper,drawToken=0,zoomMode='focus',activeView=null
 async function fetchBook(b){
@@ -980,7 +1321,7 @@ function detectBoard(text){
 }
 function dbLocal(){
  if(!dbHandle)dbHandle=new Promise((ok,fail)=>{
-   const req=indexedDB.open('arcos-fichas',1)
+   const req=indexedDB.open(account?'arcos-fichas-'+account.id:'arcos-fichas',1)
    req.onupgradeneeded=()=>req.result.createObjectStore('docs',{keyPath:'id'})
    req.onerror=()=>fail(req.error);req.onsuccess=()=>ok(req.result)
  })
@@ -1209,11 +1550,11 @@ async function saveNotice(){
  if(!title)return errorLine('noticeStatus','Dê um nome ao concurso e cargo.')
  const links=noticePreview.filter(h=>h.selected),ids=unique(links.flatMap(h=>h.ids))
  if(!ids.length||ids.some(id=>bank[id].book.board!==field('noticeBoard')))return
- const slot=Math.max(7,titles.length,+(localStorage.getItem('arcosNextSlot')||7))
+ const slot=Math.max(7,titles.length,+(profileStore.getItem('arcosNextSlot')||7))
  const r={id:'plan-'+slot,slot,kind:'plan',title,board:field('noticeBoard'),links,ids,file:noticeOverride?null:el('noticeFile').files[0]}
  el('keepNotice').disabled=true
  try{
-  await localDocs(r);localStorage.setItem('arcosNextSlot',String(slot+1))
+  await localDocs(r);profileStore.setItem('arcosNextSlot',String(slot+1))
   registerPlan(r);crossToken++;el('noticeResults').replaceChildren();start(slot)
  }catch{errorLine('noticeStatus','Não foi possível salvar neste navegador. Verifique o espaço disponível.');el('keepNotice').disabled=false}
 }
@@ -1498,7 +1839,7 @@ function displayNotes(q,choice,comments,target,local=false){
  }).join('')+'<small>A letra do gabarito vem da banca. As justificativas são material de apoio e podem conter erros.</small></div>'
 }
 function readNote(id){
- try{const note=JSON.parse(localStorage.getItem('arcosComentario1-'+id));if(Array.isArray(note)&&note.length===bank[id]?.book.letters.length&&note.every(t=>typeof t==='string'))return note}catch{}
+ try{const note=JSON.parse(profileStore.getItem('arcosComentario1-'+id));if(Array.isArray(note)&&note.length===bank[id]?.book.letters.length&&note.every(t=>typeof t==='string'))return note}catch{}
  return null
 }
 function afterAnswer(q,choice){
@@ -1584,10 +1925,69 @@ async function createLocalNote(q,choice,panel){
   const parts=output.split('\n').map(x=>x.trim()).filter(x=>/^[ABCDE]\s*[:.)-]/.test(x))
   if(parts.length!==tag.length||parts.some((t,i)=>t[0]!==tag[i]||t.length<18)||/INSUFICIENTE/.test(output))throw Error('structure')
   const lines=parts.map(t=>t.replace(/^[ABCDE]\s*[:.)-]\s*/,''))
-  try{localStorage.setItem('arcosComentario1-'+q.id,JSON.stringify(lines))}catch{}
+  try{profileStore.setItem('arcosComentario1-'+q.id,JSON.stringify(lines))}catch{}
   displayNotes(q,choice,lines,el('explain'),true)
  }catch(e){status.textContent=e.message==='structure'?'Não foi possível justificar todas as opções. Confira se faltou texto de apoio.':'A análise local não pôde ser concluída. Verifique memória, WebGPU e conexão ou copie o pedido para usar no ChatGPT.'}
  finally{btn.disabled=false;engineBusy=false;stop.hidden=true}
+}
+
+const {lessons,transArchive}=window.ArcosData
+const transBooks=books.filter(b=>b.title.startsWith('SPTrans · ')&&b.year===2024)
+const appealsLink='https://www.sptrans.com.br/media/14061/16_edital_divulg_analise_rec_result_prova_objetiva.pdf#page=15'
+const spCode=b=>b.title.slice(-3)
+const essayPages={'013':18,'017':16,'009':12,'005':12,'010':14}
+const excluded={'013':'A 47 saiu do treino por precaução. A mesma questão foi anulada em outros cargos. A 25 mudou para D após recurso.','009':'Questões 45 e 47 anuladas.','010':'Questões 25 e 47 anuladas.','017':'A 20 mudou para D após recurso.'}
+const outLink=(title,url)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(title)+' ↗</a>'
+function spHome(){
+ if(el('sheet').open)el('sheet').close()
+ route('transit')
+ const history=readSaved('livre'),total=transBooks.reduce((s,b)=>s+b.ids.length,0)
+ el('transitBody').innerHTML='<h1>Provas da SPTrans</h1><p class=readIntro>Vunesp · 21 de janeiro de 2024 · Edital 001/2023. Escolha seu cargo e resolva as questões diretamente no caderno da prova. São '+total+' questões com correção e comentários por alternativa.</p>'+
+ '<div class=refs>'+outLink('Edital da seleção','https://www.sptrans.com.br/media/13770/sei_090156527_edital_de_selecao_publica.pdf')+outLink('Gabarito publicado','https://www.sptrans.com.br/media/14001/sei_pmsp-097146150-edital.pdf')+outLink('Decisões dos recursos',appealsLink.split('#')[0])+outLink('Outros cargos na Vunesp','https://www.vunesp.com.br/SPTR2301')+'</div>'+
+ '<div class=lessonGrid>'+transBooks.map((b,i)=>{
+ const code=spCode(b),seen=b.ids.filter(id=>history.q[id]).length
+ return '<article class=transItem><span class=pill>Caderno '+code+'</span><h2>'+esc(b.title.split(' · ')[1])+'</h2><small>'+seen+' de '+b.ids.length+' questões vistas</small><progress value="'+seen+'" max="'+b.ids.length+'"></progress><button class=primary onclick="trainTrans('+i+')">'+(seen?'Continuar':'Treinar')+' · '+b.ids.length+' questões →</button><div class=refs>'+outLink('Prova',b.url)+outLink('Redação',pageLink(b.url,essayPages[code]))+outLink('Gabarito',b.keyUrl)+'</div><small>'+(excluded[code]||'O texto da redação fica disponível para consulta.')+'</small></article>'
+ }).join('')+'</div><details><summary>Prova anterior de Arquiteto Pleno · 2012</summary><p>Caderno 036, com 60 questões. Disponível para leitura. Não foi possível confirmar o resultado dos recursos desta edição.</p><div class=refs>'+outLink('Caderno de 2012',transArchive.url)+outLink('Gabarito de 13/11/2012',transArchive.keyUrl)+'</div></details><p class=subtle>A legislação e as normas seguem a data da prova. A redação é para estudo e não entra na pontuação. O histórico é compartilhado com o treino livre.</p>'
+}
+function trainTrans(i){
+ const b=transBooks[i]
+ start(6,b.ids)
+ el('goBack').textContent='← Provas da SPTrans';el('goBack').onclick=spHome
+ el('where').textContent='SPTrans / '+b.title.split(' · ')[1]
+}
+function revisionHome(){
+ if(el('sheet').open)el('sheet').close()
+ route('revision')
+ const history=readSaved('livre')
+ const ranked=lessons.slice().sort((a,b)=>b.count-a.count||b.ids.length-a.ids.length)
+ const total=new Set(lessons.flatMap(x=>x.ids)),booksTotal=new Set([...total].map(id=>bank[id].book.id)).size
+ el('reviewBody').innerHTML='<h1>Arquitetura básica</h1><p class=readIntro>Escolha um tema, revise os conceitos e pratique com questões de concursos anteriores. Os temas estão ordenados pelo número de cadernos em que os identificamos.</p><p class=subtle>'+total.size+' questões em '+booksTotal+' cadernos analisados. Uma questão pode aparecer em mais de um tema. A frequência vale para esta seleção de provas.</p><div class=lessonGrid>'+
+ ranked.map(l=>{
+  const seen=l.ids.filter(i=>history.q[i]).length
+  return '<button class=lessonLink onclick="openLesson(\''+l.id+'\')"><span class=spread><span>'+l.count+' cadernos · '+l.ids.length+' questões</span><span aria-hidden=true>→</span></span><b>'+esc(l.title)+'</b><small>'+seen+' de '+l.ids.length+' vistas</small><progress value="'+seen+'" max="'+l.ids.length+'"></progress></button>'
+ }).join('')+'</div>'
+}
+function openLesson(k){
+ const item=lessons.find(l=>l.id===k)
+ if(!item)return revisionHome()
+ route('revision')
+ if(location.protocol!=='file:')history.replaceState(null,'',location.pathname+location.search+'#arquitetura-'+item.id)
+ const catalog=readSaved('livre')
+ const seen=item.ids.filter(i=>catalog.q[i]).length
+ const go='<button class=primary onclick="trainLesson(\''+item.id+'\')">Praticar '+item.ids.length+' questões →</button>'
+ el('reviewBody').innerHTML='<article class=lessonArticle><button class=textlink onclick="revisionHome()">← Todos os temas</button><h1>'+esc(item.title)+'</h1><p>'+esc(item.lead)+'</p><small>'+seen+' de '+item.ids.length+' vistas · '+item.count+' cadernos</small>'+go+item.points.map(x=>'<h3>'+esc(x.title)+'</h3><p>'+esc(x.text)+'</p>').join('')+'<div class=exemplo><b>Exemplo</b><br>'+esc(item.example)+'</div><div class=alerta><b>Atenção na prova</b><br>'+esc(item.trap)+'</div><h3>Fontes para revisar</h3><div class=refs>'+item.sources.map(s=>outLink(s.title,s.url)).join('')+'</div><small>Confira o município e a edição da norma citados no enunciado. Questões anteriores usam o gabarito da época. A seleção inclui outros municípios e bancas.</small>'+go+'</article>'
+}
+function trainLesson(k){
+ const item=lessons.find(l=>l.id===k)
+ start(6,item.ids)
+ el('goBack').textContent='← Voltar à revisão';el('goBack').onclick=()=>openLesson(k)
+ el('where').textContent='Arquitetura / '+item.title
+}
+function showCorrection(q){
+ const b=q.book
+ if(!transBooks.includes(b))return ''
+ const cd=spCode(b)
+ return (cd==='013'&&q.n===25||cd==='017'&&q.n===20)?'<p>Após os recursos, a resposta mudou de B para D. '+outLink('Decisão da banca',appealsLink)+'</p>':''
 }
 
 function answerName(q,a){return q.book.letters==='CE'?(a==='C'?'Certo':'Errado'):a}
@@ -1676,15 +2076,23 @@ function next(id){
    Array.from(el('answers').children).forEach((c,k)=>{c.disabled=true;if(b.letters[k]===q.answer)c.className='good';else if(c===btn)c.className='bad'})
    el('feedback').innerHTML='<b>'+(!v?'Acertou!':'Sua resposta foi '+answerName(q,a)+'.')+' Gabarito — '+answerName(q,q.answer)+'.</b> <a href="'+esc(b.keyUrl)+'" rel="noopener noreferrer" target="_blank">Conferir gabarito ↗</a><small>Questão '+q.n+' · '+esc(q.topic)+'. Considere as normas vigentes no ano da prova.</small>'
    el('forward').innerHTML='<button class=primary onclick="next()">Próxima questão →</button>'
-   afterQuestion(v);save();dashboard();afterAnswer(q,a)
+   el('feedback').innerHTML+=showCorrection(q)
+   afterQuestion(v);save();try{rememberAttempt(q)}catch{}dashboard();afterAnswer(q,a)
    if(el('feedback').getBoundingClientRect().bottom>window.innerHeight-75||hasNote(q.id))el('feedback').scrollIntoView?.({block:'start'})
   }
  }
 }
 el('topic').onchange=()=>{regular();next()}
-setupLibrary()
-if(location.hash==='#comentadas'){el('commentFilter').checked=true;library()}else if(location.hash==='#banco')library();else if(location.hash==='#editais')personalHome();else home()
+function startApp(){
+ setupLibrary()
+ const hash=location.hash
+ if(hash==='#sptrans')spHome()
+ else if(hash==='#arquitetura')revisionHome()
+ else if(hash.startsWith('#arquitetura-'))openLesson(hash.slice(13))
+ else if(location.hash==='#comentadas'){el('commentFilter').checked=true;library()}else if(location.hash==='#banco')library();else if(location.hash==='#editais')personalHome();else home()
 restorePersonal()
+}
+loadAccount()
 
 
 </script></html>
