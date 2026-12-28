@@ -1,4 +1,48 @@
 {
+ "v113-136": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Entre 5 e 15 itens o custo supera a receita, e o lucro é negativo. Em 15 as curvas se cruzam: lucro zero. Depois a receita supera o custo: 50 − 10 = 40 em 25 e 45 − 35 = 10 em 30.",
+   "B": "Esse é o gráfico de Custo − Receita, com os sinais trocados.",
+   "C": "Entre 5 e 15 itens o lucro é negativo, porque o custo está acima da receita. O gráfico mostra valores positivos.",
+   "D": "Essa é a própria curva do custo.",
+   "E": "Essa é a própria curva da receita."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-137": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Na parede direita, a sombra está uma linha acima da altura do sólido e não combina com a da parede esquerda.",
+   "B": "A sombra da parede esquerda está uma coluna afastada demais. Ela não corresponde à posição marcada no piso.",
+   "C": "Na parede esquerda, o quadrado de baixo está do lado errado. Os dois cubos de baixo ficam alinhados sob o quadrado mais externo.",
+   "D": "A sombra do piso está virada. O cubo do meio do sólido fica à esquerda, e não à direita.",
+   "E": "As três sombras combinam: no piso, um L com o quadrado do meio à esquerda. Nas paredes, dois quadrados numa linha e um na outra, na mesma altura e nas colunas certas."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-138": {
+  "resposta": "B",
+  "motivos": {
+   "A": "12 cm é a altura da miniatura. Faltam os 2 cm até a tampa.",
+   "B": "O lado de 8 cm, com 1 cm livre de cada lado, permite uma base de 6 cm. A escala é 6/50. A altura vira 100 · 6/50 = 12 cm, e com os 2 cm livres a caixa mede 14 cm.",
+   "C": "16 soma 4 cm à altura da miniatura. A folga de 2 cm é só no topo.",
+   "D": "18 usaria o lado de 10 cm (base de 8 cm, altura 16). A base quadrada não caberia no lado de 8 cm com a folga pedida.",
+   "E": "20 vem de uma base de 9 cm. Ela não cabe no lado de 8 cm."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-139": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Falta o limite de cima. O módulo prende b entre dois valores.",
+   "B": "31,5 é o centro do intervalo, e não o limite de cima.",
+   "C": "Com h = 16, |b − 31,5| ≤ 1,5. Então b vai de 31,5 − 1,5 = 30 até 31,5 + 1,5 = 33.",
+   "D": "31,5 é o centro do intervalo, e não o limite de baixo.",
+   "E": "Falta o limite de baixo. Uma pisada de 10 cm, por exemplo, não atende à regra."
+  },
+  "em": "2026-12-28"
+ },
  "v113-140": {
   "resposta": "C",
   "motivos": {
@@ -7,6 +51,435 @@
    "C": "O Tipo B informa quilômetros por litro. Se foram 100 km com X litros, o valor é 100 ÷ X. Com X = 10, seriam 10 km por litro.",
    "D": "1/X esquece que a distância percorrida foi de 100 km, não de 1 km. O resultado sairia cem vezes menor.",
    "E": "1 · X repete o número do Tipo A, que é o gasto em litros por 100 km, sem converter a unidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-142": {
+  "resposta": "C",
+  "motivos": {
+   "A": "4 é bem menos que o total. Só de A até C já são 6 caminhos.",
+   "B": "14 não corresponde à conta 35 − 18.",
+   "C": "De A a B são 4 passos à direita e 3 para cima: C(7,3) = 35 caminhos. Passando por C são 6 · 3 = 18. Sem passar por C, 35 − 18 = 17.",
+   "D": "35 é o total de caminhos. Falta tirar os 18 que passam por C.",
+   "E": "48 passa do total de caminhos possíveis, que é 35."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-143": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Em A são 15 · 23 + 10 · 1 = R$ 355,00.",
+   "B": "Em B são 15 · 21,50 + 12 · 3 = R$ 358,50.",
+   "C": "Em C são 15 · 22 + 14 · 1,50 = 330 + 21 = R$ 351,00, o menor total.",
+   "D": "Em D são 15 · 21 + 18 · 3,50 = R$ 378,00. O saco é o mais barato, mas o frete é caro.",
+   "E": "Em E são 15 · 24 + 2 · 2,50 = R$ 365,00."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-144": {
+  "resposta": "C",
+  "motivos": {
+   "A": "13 litros, com o que resta no tanque, só dão para 280 km. São precisos 360.",
+   "B": "14 litros, com o que resta no tanque, só dão para 300 km. São precisos 360.",
+   "C": "Até o posto são 420 km, que gastam 21 L: resta 1 L. Depois são 80 + 200 + 80 = 360 km, que gastam 18 L. Basta pôr 17 L.",
+   "D": "18 é o consumo do trecho. O tanque ainda tem 1 L.",
+   "E": "21 é o consumo da casa até o posto."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-145": {
+  "resposta": "A",
+  "motivos": {
+   "A": "As bases têm a mesma área: (c/2) · 2L = cL. Então as alturas crescem como o volume: 1,15 · 1,10 = 1,265.",
+   "B": "1,25 soma os aumentos. O segundo, de 10%, incide sobre o volume já aumentado: 1,15 · 1,10.",
+   "C": "1,15 considera só o primeiro aerador.",
+   "D": "1,125 não corresponde aos dois aumentos. O fator é 1,15 · 1,10.",
+   "E": "As bases têm a mesma área, mas o volume aumenta nos aeradores."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-146": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Na quinta o ônibus leva 2/12 h = 10 min, e a bicicleta, 3/15 h = 12 min.",
+   "B": "Na terça, na quinta e no sábado o ônibus é mais rápido.",
+   "C": "A bicicleta ganha quando 3/v é menor que 2/v do ônibus. Segunda: 12 min contra 13,3. Quarta: 7,5 contra 8. Sexta: 10 contra 12.",
+   "D": "Na terça o ônibus leva 6 min, e a bicicleta, mais de 8.",
+   "E": "Na terça e no sábado o ônibus é mais rápido. No sábado leva 4 min."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-147": {
+  "resposta": "C",
+  "motivos": {
+   "A": "10⁻¹ m são 10 cm, o tamanho de um objeto visível, e não de uma miniatura microscópica.",
+   "B": "10⁻³ m é 1 milímetro, ou 1.000 micrômetros.",
+   "C": "Um micrômetro é 10⁻⁶ m. 100 micrômetros são 10² · 10⁻⁶ = 10⁻⁴ m.",
+   "D": "10⁻⁶ m é um só micrômetro. A miniatura tem 100.",
+   "E": "10⁻⁷ m é a décima parte de um micrômetro."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-148": {
+  "resposta": "D",
+  "motivos": {
+   "A": "27 é três vezes o módulo de 9 cm. O diâmetro tem 7 módulos.",
+   "B": "32 é próximo do raio (31,5 cm). O quadrado precisa ter o diâmetro.",
+   "C": "53 não corresponde a 7 módulos de 9 cm.",
+   "D": "A bandeira tem 20 M por 14 M. Com 180 cm, M = 9, e a largura fica em 126 cm, que cabe nos 150. O diâmetro do círculo é 7 M = 63 cm.",
+   "E": "90 é metade do comprimento da bandeira. O diâmetro do círculo é 7 M."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-149": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Na imagem há 16 assentos escuros, os já vendidos, num total de 42. A razão é 16/42.",
+   "B": "26 é o número de assentos disponíveis. A comparação é com o total.",
+   "C": "26 são os disponíveis, e não os vendidos.",
+   "D": "Isso compara o total com os disponíveis.",
+   "E": "A ordem está invertida: a razão é dos vendidos para o total."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-150": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com 1 : 10 a caixa teria 28,08 litros.",
+   "B": "A maquete tem 2 · 3,51 · 4 = 28,08 cm³. A caixa real tem 28.080 L = 28.080.000 cm³, 10⁶ vezes mais. A escala dos comprimentos é a raiz cúbica: 1 : 100.",
+   "C": "Com 1 : 1.000 a caixa teria 28.080.000 litros, mil vezes mais que o real.",
+   "D": "Com 1 : 10.000 o volume seria um milhão de vezes maior que o real.",
+   "E": "Com 1 : 100.000 o volume seria um bilhão de vezes maior que o real."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-151": {
+  "resposta": "C",
+  "motivos": {
+   "A": "No dia 1 foram 800 ÷ 4 = 200 peças por hora.",
+   "B": "No dia 2 foram 1.000 ÷ 8 = 125 peças por hora.",
+   "C": "No dia 3 foram 1.100 ÷ 5 = 220 peças por hora, a maior razão.",
+   "D": "No dia 4 foram 1.800 ÷ 9 = 200 peças por hora. Foi a maior produção, mas em mais horas.",
+   "E": "No dia 5 foram 1.400 ÷ 10 = 140 peças por hora."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-152": {
+  "resposta": "C",
+  "motivos": {
+   "A": "5 caixas A têm 20 peças, com sobra de 2, e custam R$ 175.",
+   "B": "1 caixa A e 4 caixas B têm 16 peças. Faltam 2.",
+   "C": "A sala tem 11,52 m² e cada peça, 0,64 m²: são 18 peças. 3 · 4 + 2 · 3 = 18, sem sobra, por 105 + 54 = R$ 159.",
+   "D": "5 caixas A e 1 B têm 23 peças, com sobra de 5.",
+   "E": "6 caixas B têm 18 peças, sem sobra, mas custam R$ 162."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-153": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O 2 aparece 30 vezes nas unidades (10 por andar), 30 nas dezenas (10 por andar) e 100 nas centenas (200 a 299). O total é 160.",
+   "B": "157 desconta números com mais de um 2, mas cada peça conta. O 222 usa três.",
+   "C": "130 conta só as centenas e mais uma posição. Falta a outra.",
+   "D": "120 conta 20 nas unidades e dezenas de um só andar. São 20 em cada um dos três.",
+   "E": "60 conta só as unidades e as dezenas. Faltam as 100 centenas do segundo andar."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-154": {
+  "resposta": "B",
+  "motivos": {
+   "A": "110.000 passa até do total sem o desconto, 108.000.",
+   "B": "MN: 3.000 m² · 4 = 12.000. NO: 9.000 · 6 = 54.000. OP: 6.000 · 5 = 30.000. QR: 3.000 · 4 = 12.000. São 108.000, menos 4.000 dos quatro carros de som: 104.000.",
+   "C": "93.000 não corresponde à soma dos quatro trechos.",
+   "D": "92.000 é o que resta sem a rua afluente, que soma 12.000.",
+   "E": "87.000 não corresponde à soma dos quatro trechos."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-155": {
+  "resposta": "C",
+  "motivos": {
+   "A": "114.708 é 31,6% do total. Quem trabalha soma 58,8%.",
+   "B": "164.076 são só os 45,2% que somente trabalham. Faltam os que trabalham e estudam.",
+   "C": "Trabalham os 13,6% que também estudam e os 45,2% que só trabalham: 58,8% de 363.000 = 213.444.",
+   "D": "284.592 é 78,4% do total, que é a soma de todos menos os que só estudam. Inclui quem não trabalha nem estuda.",
+   "E": "291.582 passa dos 58,8% do total."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-156": {
+  "resposta": "A",
+  "motivos": {
+   "A": "log(f) = log(A) − log(rᴮ) = log(A) − B · log(r). Isso é Y = log(A) − B · X.",
+   "B": "O log de um quociente é uma diferença de logs, e não um quociente.",
+   "C": "B multiplica X, e não divide log(A).",
+   "D": "Aqui log(A) aparece dividido por B · X. Pela regra do quociente, B · X é subtraído de log(A).",
+   "E": "O expoente B sai do log multiplicando. Ele não fica como expoente de X."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-157": {
+  "resposta": "B",
+  "motivos": {
+   "A": "No fóssil 1, 128 ÷ 32 = 4 = 2²: duas meias-vidas.",
+   "B": "No fóssil 2, 256 ÷ 8 = 32 = 2⁵: cinco meias-vidas, cerca de 28.650 anos. É o mais antigo.",
+   "C": "No fóssil 3, 512 ÷ 64 = 8 = 2³: três meias-vidas.",
+   "D": "No fóssil 4, 1.024 ÷ 512 = 2: uma meia-vida.",
+   "E": "No fóssil 5, 2.048 ÷ 128 = 16 = 2⁴: quatro meias-vidas."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-158": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As faces laterais de um tronco de pirâmide se estreitam para cima. São trapézios, e não retângulos.",
+   "B": "Triângulos são as faces laterais de uma pirâmide inteira. No tronco, o topo foi cortado.",
+   "C": "O tronco tem duas bases quadradas, de tamanhos diferentes, e quatro faces laterais que são trapézios isósceles.",
+   "D": "As quatro faces laterais são iguais, e há duas bases.",
+   "E": "O tronco tem seis faces iguais aos pares só nas bases. As laterais são quatro trapézios isósceles."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-159": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Falta a terceira seta. A água também desce pela face triangular.",
+   "B": "O telhado visto de cima é um retângulo. A face triangular ocupa uma ponta, e cada uma das três caídas tem a sua seta, em direção à borda.",
+   "C": "A planta é um retângulo só. A face triangular fica dentro dele, e não encostada por fora.",
+   "D": "Essa planta tem quatro faces, uma em cada lado. O telhado tem três caídas.",
+   "E": "O contorno do telhado é um retângulo, e a planta não tem dois triângulos."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-160": {
+  "resposta": "A",
+  "motivos": {
+   "A": "0,7 · 6 + 0,3 · 3 = 5,1, o maior coeficiente.",
+   "B": "0,7 · 7 − 0,3 · 4 = 3,7. É o melhor na chuva, mas perde muito sem ela.",
+   "C": "−0,7 · 2 + 0,3 · 10 = 1,6.",
+   "D": "0,7 · 2 + 0,3 · 8 = 3,8.",
+   "E": "−0,7 · 6 + 0,3 · 7 = −2,1."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-161": {
+  "resposta": "E",
+  "motivos": {
+   "A": "4.301 não corresponde a 20.000 · 0,062 · 75 gramas.",
+   "B": "1.500 é 20.000 · 75 em quilogramas. Falta multiplicar pela área da folha.",
+   "C": "930 é dez vezes o resultado certo.",
+   "D": "267 vem de 20.000 ÷ 75. A massa se obtém multiplicando.",
+   "E": "Cada folha pesa 0,062 · 75 = 4,65 g. São 20.000 · 4,65 = 93.000 g = 93 kg."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-162": {
+  "resposta": "C",
+  "motivos": {
+   "A": "X soma 5 · 3 + 1 · 5 + 2 · 2 = 24.",
+   "B": "Y soma 1 · 3 + 4 · 5 + 2 · 2 = 27.",
+   "C": "Z soma 4 · 3 + 3 · 5 + 2 · 2 = 31, a maior. A média é 3,1.",
+   "D": "W soma 3 · 3 + 3 · 5 + 3 · 2 = 30.",
+   "E": "T soma 4 · 3 + 2 · 5 + 4 · 2 = 30."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-163": {
+  "resposta": "E",
+  "motivos": {
+   "A": "João não concorre com os 12. A ordem segue a idade, e o sorteio é só entre os de 75 anos.",
+   "B": "7 é a posição na fila, e não o número de casos favoráveis.",
+   "C": "São 4 pessoas com 75 anos, e não 8.",
+   "D": "A chance é igual para os quatro de 75 anos, e não quase certa para João.",
+   "E": "Seis pessoas são mais velhas. A sétima posição sai do sorteio entre Heloisa, Marisa, Pedro e João. A chance de João é 1/4."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-164": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Em 2018 o tempo seria cerca de 8,65 anos.",
+   "B": "Em 2023 o tempo seria 9,4 anos.",
+   "C": "Em 2031 o tempo seria 10,6 anos.",
+   "D": "A meta é 0,7 · 16 = 11,2 anos. O tempo sobe 0,6 a cada 4 anos. De 7,0 a 11,2 faltam 4,2, ou 7 períodos: 2007 + 28 = 2035.",
+   "E": "Em 2043 o tempo seria 12,4 anos, acima da meta."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-165": {
+  "resposta": "B",
+  "motivos": {
+   "A": "20 horas seria o tempo para encher o balde vazio. Ele já está pela metade.",
+   "B": "Faltam 9 L = 9.000 mL. Caem 5 · 0,05 = 0,25 mL por segundo. São 9.000 ÷ 0,25 = 36.000 s = 10 h.",
+   "C": "0,02 hora é pouco mais de um minuto. Cairiam só cerca de 18 mL.",
+   "D": "0,01 hora são 36 segundos. O erro é de um fator mil.",
+   "E": "0,001 hora são 3,6 segundos."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-166": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O primeiro quadrado tem lado 1 = (1/2)⁰. O expoente fica uma unidade atrás da posição.",
+   "B": "Os lados são 1, 1/2, 1/4 e assim por diante. O de posição n mede (1/2)ⁿ⁻¹, e o centésimo, (1/2)⁹⁹.",
+   "C": "(1/2)⁹⁷ é o lado do 98º quadrado.",
+   "D": "O expoente negativo daria um número enorme, e os quadrados diminuem.",
+   "E": "O expoente negativo daria 2⁹⁹, e os quadrados diminuem."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-167": {
+  "resposta": "D",
+  "motivos": {
+   "A": "I arrecadou o proporcional a 200 · 13 = 2.600.",
+   "B": "II arrecadou o proporcional a 170 · 10 = 1.700.",
+   "C": "III arrecadou o proporcional a 150 · 16 = 2.400.",
+   "D": "IV arrecadou o proporcional a 100 · 29 = 2.900, a maior arrecadação.",
+   "E": "V arrecadou o proporcional a 80 · 32 = 2.560. Vendeu mais, mas é o mais barato."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-168": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com altura menor, o raio precisa ser maior, e não menor.",
+   "B": "πR²h = πr² · 0,25h, então r² = 4R² e r = 2R.",
+   "C": "4 é o fator da área da base. O raio cresce pela raiz: 2.",
+   "D": "Com 5R o volume seria 6,25 vezes maior.",
+   "E": "Com 16R o volume seria 64 vezes maior."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-169": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A casa 1 tem 5 m · 15 m = 75 m², ou 37,5% do lote, abaixo de 40%.",
+   "B": "A casa 2 tem 8 m · 15 m = 120 m², ou 60% do lote, acima de 50%.",
+   "C": "A casa 3 tem 5 m · 12 m = 60 m², ou 30% do lote, abaixo de 40%.",
+   "D": "A casa 4 tem 6 m · 16 m = 96 m², ou 48%, mas fica a 2 m da rua. O mínimo é 4 m.",
+   "E": "A casa 5 tem 5 m · 18 m = 90 m², ou 45% do lote. Fica a 4 m da rua e a 1 m das divisas."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-170": {
+  "resposta": "E",
+  "motivos": {
+   "A": "9! conta todas as ordens, sem intercalar e sem tratar o T repetido.",
+   "B": "Falta dividir por 2, porque a letra T aparece duas vezes.",
+   "C": "Só há um jeito de intercalar: com 5 consoantes e 4 vogais, começa-se por consoante. E o T se repete.",
+   "D": "Isso conta todos os anagramas, sem exigir vogais e consoantes intercaladas.",
+   "E": "São 5 consoantes (M, P, T, T, R) e 4 vogais (I, A, O, E). As consoantes ocupam as posições ímpares: 5!/2 modos, pelo T repetido. As vogais, 4!. O total é 4!5!/2."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-171": {
+  "resposta": "E",
+  "motivos": {
+   "A": "5 é o número de trechos acima da linha, e não o de horas.",
+   "B": "8 deixa de fora parte dos trechos acima da linha.",
+   "C": "10 deixa de fora 3 horas acima da linha.",
+   "D": "11 é o total de horas abaixo da linha: 24 − 13.",
+   "E": "A curva fica acima de 55 das 2 às 5, das 6 às 9, das 11 às 14, das 16 às 17 e das 19 às 22 h. São 3 + 3 + 3 + 1 + 3 = 13 horas."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-172": {
+  "resposta": "D",
+  "motivos": {
+   "A": "1,96 deixaria a média da equipe em 1,97 m.",
+   "B": "1,98 deixaria a média da equipe em cerca de 1,974 m.",
+   "C": "2,05 deixaria a média um pouco abaixo de 1,99 m.",
+   "D": "A soma atual é 15 · 1,93 = 28,95. Saem 7,30 e entra 2,02: 23,67. A meta é 15 · 1,99 = 29,85. Faltam 6,18 para três jogadores, ou 2,06 cada.",
+   "E": "2,08 atende à meta, mas não é a média mínima."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-173": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A altura só subiria sempre no mesmo ritmo se a garrafa tivesse a mesma largura até em cima.",
+   "B": "Na parte larga e reta, a altura sobe em ritmo constante: uma reta. Quando a garrafa se estreita, o mesmo volume enche mais altura, e a curva fica cada vez mais inclinada.",
+   "C": "Na parte que se estreita, a altura sobe cada vez mais depressa, e não mais devagar.",
+   "D": "O corpo da garrafa tem lados retos. O início do gráfico é uma reta.",
+   "E": "O corpo dá uma reta no início, e o estreitamento acelera a subida."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-174": {
+  "resposta": "B",
+  "motivos": {
+   "A": "15 é metade da soma dos percentuais. A conta é feita em reais.",
+   "B": "A internet sobe R$ 24 e a escola, R$ 70: são R$ 94. Tirados dos R$ 400 da mesada, 94 ÷ 400 = 23,5%.",
+   "C": "30 é a soma dos dois percentuais, que têm bases diferentes.",
+   "D": "70 é o aumento em reais da mensalidade escolar.",
+   "E": "76,5% é a parte da mesada que fica, e não a redução."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-175": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A base tem 4 · 3 = 12 cm². Subir de 8 para 15 cm pede 12 · 7 = 84 cm³. São 84 ÷ 6 = 14 bolinhas.",
+   "B": "16 é o número para encher os 8 cm que já têm água.",
+   "C": "18 enche o recipiente até o topo, 17 cm. Bastam 15 cm.",
+   "D": "30 é o número para 15 cm a partir do recipiente vazio. Já há 8 cm.",
+   "E": "34 é o número para o recipiente todo, de 17 cm, vazio."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-176": {
+  "resposta": "C",
+  "motivos": {
+   "A": "30 é o número de pessoas do tipo AB.",
+   "B": "60 não corresponde à conta 100 − 30.",
+   "C": "Com algum antígeno são 200 − 20 = 180. Com os dois, 100 + 110 − 180 = 30. Só com o A, 100 − 30 = 70.",
+   "D": "90 é o número de pessoas sem o antígeno B: soma o tipo A e o tipo O.",
+   "E": "100 inclui as 30 pessoas do tipo AB."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-177": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Comprando metade de cada sócio, Antônio ficaria com 10 das 16 partes.",
+   "B": "Comprando 1/3 de cada sócio, Antônio ficaria com 8 partes, e os outros, com 4.",
+   "C": "São 16 partes, e cada um deve ficar com 16/3. Cada sócio cede 6 − 16/3 = 2/3 de parte. Isso é (2/3)/6 = 1/9 do que tem.",
+   "D": "2/3 é a quantidade de partes cedida por sócio, e não a fração do capital dele.",
+   "E": "4/3 é o total de partes que Antônio recebe. A fração não pode passar de 1."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-178": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Entre quatro octógonos o espaço é um quadrado. Os triângulos servem só na borda.",
+   "B": "Os quadrados servem só no interior. Na borda, os espaços são triângulos.",
+   "C": "O triângulo equilátero tem ângulos de 60°. Os espaços da borda têm um ângulo reto.",
+   "D": "No interior há 3 quadrados. Na borda há 12 triângulos com um ângulo reto e dois lados iguais: nos cantos, com os lados iguais na moldura, e nos demais, metade de um quadrado.",
+   "E": "O triângulo equilátero tem ângulos de 60° e não preenche os espaços da borda."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-179": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Cada uma das 20 mangueiras mede 100 ÷ 20 = 5 m. Ela é a hipotenusa do triângulo de altura 3: o raio é √(25 − 9) = 4 m.",
+   "B": "4,87 é a raiz de 23,7 e não vem do triângulo de lados 3 e 5.",
+   "C": "5 m é o comprimento de cada mangueira, e não o raio.",
+   "D": "5,83 é √(25 + 9). A mangueira é a hipotenusa: os quadrados se subtraem.",
+   "E": "6,26 não corresponde ao triângulo de hipotenusa 5 e altura 3."
+  },
+  "em": "2026-12-28"
+ },
+ "v113-180": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com 9 cm a sombra seria de cerca de 5 cm. Precisa ser de 15.",
+   "B": "15 é a largura da sombra, e não a altura da viga.",
+   "C": "A sombra deve cobrir metade do vão: 15 cm. Com raios a 30° da vertical, h · tan 30° = 15, então h = 15√3 ≈ 26 cm.",
+   "D": "52 cm daria uma sombra de 30 cm, que cobre o vão inteiro.",
+   "E": "60 cm daria uma sombra maior que o vão."
   },
   "em": "2026-12-28"
  }

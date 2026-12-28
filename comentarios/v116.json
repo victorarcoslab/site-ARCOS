@@ -1,0 +1,497 @@
+{
+ "v116-136": {
+  "resposta": "A",
+  "motivos": {
+   "A": "10.800 ÷ 2.650 ≈ 4,1 médicos por mil habitantes, a maior densidade.",
+   "B": "40.400 ÷ 19.900 ≈ 2,0 médicos por mil habitantes.",
+   "C": "110.450 ÷ 41.900 ≈ 2,6 médicos por mil habitantes. Tem o maior número de médicos, mas também a maior população.",
+   "D": "3.000 ÷ 2.120 ≈ 1,4 médico por mil habitantes.",
+   "E": "3.300 ÷ 3.140 ≈ 1,1 médico por mil habitantes, a menor densidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-137": {
+  "resposta": "D",
+  "motivos": {
+   "A": "78/10.000 é 7,8 · 10⁻³.",
+   "B": "78/100.000 é 7,8 · 10⁻⁴.",
+   "C": "78/1.000.000 é 7,8 · 10⁻⁵. Trocar 7,8 por 78 pede mais um zero.",
+   "D": "7,8 · 10⁻⁶ = 78 · 10⁻⁷ = 78/10.000.000.",
+   "E": "78/100.000.000 é 7,8 · 10⁻⁷."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-138": {
+  "resposta": "C",
+  "motivos": {
+   "A": "5 está muito abaixo: usaria só 170 g de chocolate.",
+   "B": "8 está muito abaixo: usaria só 272 g de chocolate.",
+   "C": "O chocolate dá para 2.000 ÷ 34 ≈ 58,8, ou 58 bombons. O creme dá para 1.000 ÷ 12 ≈ 83. O chocolate acaba antes: são 58.",
+   "D": "71 é próximo da média entre 58 e 83. O limite é o ingrediente que acaba primeiro.",
+   "E": "83 é o limite do creme de leite. O chocolate acaba antes."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-139": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com 6% a menos, a conta ainda subiria cerca de 7%.",
+   "B": "A tarifa passa de 0,42 para 0,48. Para pagar o mesmo, o consumo vira 0,42/0,48 = 87,5% do anterior: uma redução de 12,5%.",
+   "C": "14,3% é o aumento da tarifa (0,06 ÷ 0,42), e não a redução do consumo.",
+   "D": "16,6% passa do mínimo. Bastam 12,5%.",
+   "E": "87,5% é o consumo que fica, e não a redução."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-140": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A quantidade dobra a cada etapa. Ela não vira potência de N₀.",
+   "B": "Quem cresce em potências é o 2, e não N₀.",
+   "C": "Isso soma N₀ a cada etapa. Cada bactéria se divide, e o total dobra.",
+   "D": "A cada 20 minutos o total dobra: N₀, 2N₀, 4N₀, 8N₀, 16N₀ e 32N₀.",
+   "E": "Aqui se somam as gerações anteriores. A bactéria que se divide deixa de existir, e o total só dobra."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-141": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O valor mais frequente é 3 interrupções, em 10 dias. A média é (0 + 6 + 12 + 30 + 12) ÷ 30 = 60 ÷ 30 = 2,0.",
+   "B": "2,4 vem de dividir 60 por 25, sem contar os 5 dias sem interrupção.",
+   "C": "6,0 é a média do número de dias por linha (30 ÷ 5), e não a de interrupções.",
+   "D": "10 é o número de dias em que a moda ocorreu. A moda é 3.",
+   "E": "10 é a frequência da moda, e a média precisa contar os 5 dias sem interrupção."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-142": {
+  "resposta": "C",
+  "motivos": {
+   "A": "√2 é a razão entre os raios. A das áreas é o quadrado dela.",
+   "B": "1/2 é a razão do menor para o maior. A pergunta é o contrário.",
+   "C": "Com lado l, o círculo menor tem raio l/2, e o maior, l√2/2. A razão das áreas é (√2)² = 2.",
+   "D": "8 não corresponde ao quadrado de √2.",
+   "E": "16 não corresponde ao quadrado de √2."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-143": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com x = a, o volume cresceria só 4/3, pela altura.",
+   "B": "Com x = 3a, o volume cresceria 9 · 4/3 = 12 vezes.",
+   "C": "Com x = 9a, o volume cresceria 108 vezes.",
+   "D": "x² · (4/3)h = 3a²h, então x² = 9a²/4 e x = 3a/2.",
+   "E": "x = a√3 triplicaria o volume se a altura não mudasse. Ela também cresceu."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-144": {
+  "resposta": "E",
+  "motivos": {
+   "A": "R$ 16,00 é o total de 160 reais dividido pelos 10 garçons, com os dois de folga.",
+   "B": "R$ 17,00 é o valor que mais se repete na tabela.",
+   "C": "R$ 18,00 foi só o que o garçom I arrecadou.",
+   "D": "R$ 19,00 é a mediana dos valores. A divisão é pela média.",
+   "E": "A soma é 160. Oito garçons trabalharam: 160 ÷ 8 = R$ 20,00."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-145": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Isso é só o valor do desconto, e não o valor a pagar.",
+   "B": "Esse é o preço de um bombom com desconto. Falta multiplicar por x.",
+   "C": "Sem desconto, x bombons custam 2x. O desconto é x% disso: 2x · x/100 = x²/50. Então V = 2x − x²/50.",
+   "D": "Isso usa o preço de R$ 1,00 por bombom. Ele custa R$ 2,00.",
+   "E": "O desconto incide sobre 2x e dá um termo em x². Aqui falta um x."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-146": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Isso dá X + Y e 2X + 3Y. Os pesos dos dois cursos estão em colunas, e não em linhas.",
+   "B": "A primeira linha dá X + 2Y, a nota do curso I. A segunda dá X + 3Y, a do curso II.",
+   "C": "Isso dá 2X + Y e 3X + Y. Os pesos da redação caíram nas questões objetivas.",
+   "D": "Isso dá 2Y + 3X na primeira linha. Cada linha deve ter os pesos de um só curso.",
+   "E": "Isso dá Y + X na primeira linha. A redação tem peso 2 no curso I."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-147": {
+  "resposta": "D",
+  "motivos": {
+   "A": "21,16 tira 8% de 23. A balança marca a mais, e o valor indicado pode passar de 23.",
+   "B": "22,08 tira 4% de 23. A balança marca a mais.",
+   "C": "23,92 soma só 4%. O erro máximo é de 8%.",
+   "D": "A balança pode marcar até 8% a mais que a massa real. Com 23 kg reais, ela marca até 23 · 1,08 = 24,84.",
+   "E": "25,00 passa do que a balança marcaria com 23 kg."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-148": {
+  "resposta": "C",
+  "motivos": {
+   "A": "110 é o sexto valor em ordem. São 13, e o do meio é o sétimo.",
+   "B": "119 é a média entre o sexto e o sétimo. Com 13 valores, a mediana é um deles.",
+   "C": "Em ordem: 36, 39, 45, 47, 86, 110, 128, 153, 186, 255, 448, 460, 714. O sétimo dos 13 valores é 128.",
+   "D": "182,5 não corresponde ao valor central da lista em ordem.",
+   "E": "208,23 é a média (2.707 ÷ 13), e não a mediana."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-149": {
+  "resposta": "C",
+  "motivos": {
+   "A": "186 não corresponde a nenhuma das canecas: o cilindro tem 279 cm³.",
+   "B": "279 é a capacidade da caneca B, a menor.",
+   "C": "A base hexagonal tem 6 · 16 · 1,7/4 = 40,8 cm². Com 10 cm de altura, a caneca A tem 408 cm³. A B tem 3,1 · 9 · 10 = 279 cm³.",
+   "D": "816 é o dobro da capacidade da caneca A.",
+   "E": "1.116 usa o diâmetro no lugar do raio na caneca B."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-150": {
+  "resposta": "B",
+  "motivos": {
+   "A": "4,55 não corresponde à diferença 37,70 − 32,50.",
+   "B": "A venda foi por (20 + 45)/2 = 32,50. A média das cinco semanas é 145 ÷ 5 = 29. O novo valor é 29 · 1,3 = 37,70. A diferença é R$ 5,20.",
+   "C": "9,75 é 30% de 32,50. O aumento é sobre a média das semanas, 29.",
+   "D": "16,25 é metade de 32,50.",
+   "E": "26,00 passa muito da diferença entre 37,70 e 32,50."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-151": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O PVC soldável de 20 mm serve, mas custa R$ 1,25 por metro.",
+   "B": "O PEX de 20 mm tem vazão de 1,10 L/s, abaixo de 1,2.",
+   "C": "O polipropileno de 15 mm é o mais barato, mas a vazão é de só 0,60 L/s.",
+   "D": "Entre os tubos com vazão de pelo menos 1,2 L/s, o PVC roscável de 25 mm é o mais barato: R$ 1,15 por metro.",
+   "E": "O polietileno de 20 mm serve, mas custa R$ 1,20 por metro."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-152": {
+  "resposta": "E",
+  "motivos": {
+   "A": "12 é o dobro do raio. O raio cresce por √2, e não por 2.",
+   "B": "8,5 é o raio da nova região, e não o cabo extensor.",
+   "C": "6,0 é o raio atual.",
+   "D": "3,0 levaria o raio a 9 m, e a área passaria do dobro.",
+   "E": "O dobro da área pede raio 6√2 ≈ 8,5 m. O raio já tem 6 m, com o cabo e a lâmina. Faltam cerca de 2,5 m."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-153": {
+  "resposta": "D",
+  "motivos": {
+   "A": "22 passa do mínimo. Bastam 16.",
+   "B": "19 é o número para empatar em prata com a Austrália e passar no bronze: 4 + 11 + 4. Há um jeito com menos.",
+   "C": "17 passa do mínimo. Bastam 16.",
+   "D": "Com 7 ouros, o Brasil empata com a Austrália e precisa de 17 pratas: 4 + 12 = 16. Com 8 ouros, passaria também da Hungria, porque já tem 5 pratas.",
+   "E": "Com 14, chegaria a 7 ouros e 15 pratas, atrás da Austrália, que tem 16."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-154": {
+  "resposta": "B",
+  "motivos": {
+   "A": "15,24% divide os R$ 48 de queda pelo preço de 315. A base é o preço anterior ao aumento.",
+   "B": "O preço final é 315 · 0,8 = R$ 252. Em relação aos 300 iniciais, a queda é 48 ÷ 300 = 16%.",
+   "C": "19,04% divide 48 por 252, o preço final.",
+   "D": "21% divide por 300 o desconto de R$ 63. A queda em relação aos 300 foi de 48.",
+   "E": "25% soma o desconto ao aumento. O aumento diminui o desconto real."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-155": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Falta a raiz quadrada, e o volume é 0,4.",
+   "B": "0,4/π é o quadrado do raio. Falta a raiz.",
+   "C": "0,2 é metade do volume. A fórmula do cilindro não tem o fator 2.",
+   "D": "πr² · 1 = 0,4, então r² = 0,4/π e r = √(0,4/π).",
+   "E": "1,2 usa a fórmula do cone, que divide por 3. A caixa é um cilindro."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-156": {
+  "resposta": "E",
+  "motivos": {
+   "A": "1/182 não corresponde a (4/7) · (4/7).",
+   "B": "1/49 é a chance de sortear os dois se houvesse uma só vaga em cada grupo. São quatro.",
+   "C": "1/4 usaria a chance de 1/2 em cada grupo. Ela é 4/7.",
+   "D": "1/13 não corresponde a (4/7) · (4/7).",
+   "E": "O Brasil ocupa uma das 4 vagas entre 7 países americanos: 4/7. A França, também 4/7. As escolhas são independentes: 16/49."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-157": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A tinta I é a melhor para as paredes. No teto, X exige 4 embalagens: R$ 280.",
+   "B": "Paredes: 3 embalagens do tipo I, R$ 540, contra 700 do II e 1.300 do III. Teto: 3 do tipo Y, R$ 255, contra 280 do X.",
+   "C": "O tipo II exige 2 embalagens, R$ 700, e o X, 4, R$ 280. Os dois custam mais.",
+   "D": "O tipo II exige 2 embalagens, R$ 700. O I sai por R$ 540.",
+   "E": "O tipo III exige 2 embalagens, R$ 1.300, o mais caro."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-158": {
+  "resposta": "E",
+  "motivos": {
+   "A": "10 lâmpadas dão 16.000 lúmens, menos que os 24.000 atuais.",
+   "B": "14 lâmpadas dão 22.400 lúmens, menos que os 24.000 atuais.",
+   "C": "15 lâmpadas só repetem os 24.000 atuais. Falta o aumento de 50%.",
+   "D": "16 lâmpadas dão 25.600 lúmens. São precisos 36.000.",
+   "E": "São 40 · 600 = 24.000 lúmens, e com 50% a mais, 36.000. 36.000 ÷ 1.600 = 22,5: são precisas 23."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-159": {
+  "resposta": "D",
+  "motivos": {
+   "A": "0,3 é a fração em decimal. Em porcentagem, são 30%.",
+   "B": "0,33% não corresponde a 3 em cada 10.",
+   "C": "3% são 3 em cada 100.",
+   "D": "3 em cada 10 são 30 em cada 100, ou 30%.",
+   "E": "33% é cerca de 1 em cada 3."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-160": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O domínio é todo o caminho, e não só o ponto em que a pessoa chega ao chão.",
+   "B": "O pulo começa em x = 0, na plataforma, e termina na raiz positiva, quando y = 0.",
+   "C": "A raiz negativa fica antes da plataforma. A pessoa ainda não pulou ali.",
+   "D": "Depois da raiz positiva a função é negativa: a pessoa estaria abaixo do chão.",
+   "E": "Fora do trecho do pulo a função não representa a pessoa."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-161": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Menos de 10% não é possível: as duas turmas têm aprovação de 25% ou mais.",
+   "B": "Menos de 20% não é possível: as duas turmas têm aprovação de 25% ou mais.",
+   "C": "0,54 · 25% + 0,46 · 40% = 13,5% + 18,4% = 31,9%, entre 20% e 35%.",
+   "D": "A média fica em 31,9%, abaixo de 35%.",
+   "E": "A maior aprovação é de 40%. A média não chega a 50%."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-162": {
+  "resposta": "B",
+  "motivos": {
+   "A": "756 ÷ 0,45 = 1.680, mas esse preço só vale para menos de 1.000 CDs.",
+   "B": "Sobram 1.008 − 252 = R$ 756 para os CDs. A R$ 0,40, são 1.890, dentro da faixa de 1.000 a 2.500.",
+   "C": "756 ÷ 0,35 = 2.160, mas esse preço só vale a partir de 2.500 CDs.",
+   "D": "2.520 vem de dividir 1.008 por 0,40, sem descontar o equipamento.",
+   "E": "2.880 vem de dividir 1.008 por 0,35, sem descontar o equipamento."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-163": {
+  "resposta": "D",
+  "motivos": {
+   "A": "600 é o custo do projeto A sem os 25% a mais.",
+   "B": "660 não corresponde a um número certo de caixas para os 125 porcelanatos.",
+   "C": "720 são 12 caixas do A, com 120 peças. São precisas 125.",
+   "D": "A: 36 ÷ 0,36 = 100 peças, mais 25% são 125: 13 caixas, R$ 780. B: 225 peças, mais 10% são 248: 21 caixas, R$ 840. O menor custo é 780.",
+   "E": "840 é o custo do projeto B."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-164": {
+  "resposta": "A",
+  "motivos": {
+   "A": "36 m são 3.600 cm. 3.600 ÷ 24 = 150. Na largura também: 900 ÷ 6 = 150.",
+   "B": "Com 225, os 24 cm representariam 54 m.",
+   "C": "Com 600, os 24 cm representariam 144 m.",
+   "D": "Com 2,25, os 24 cm representariam só 54 cm.",
+   "E": "1,5 divide 36 por 24 sem passar metros para centímetros."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-165": {
+  "resposta": "C",
+  "motivos": {
+   "A": "8,10 não corresponde a 36,00 − 24,60.",
+   "B": "10,00 não corresponde a 36,00 − 24,60.",
+   "C": "A pagou 36,00 por 3 de arroz, 2 de feijão e 4 de macarrão. C pagou 24,60 por 2 de cada. A diferença é justamente 1 de arroz e 2 de macarrão: R$ 11,40.",
+   "D": "12,00 é um terço do que A pagou.",
+   "E": "13,20 não corresponde a 36,00 − 24,60."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-166": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O setor I soma 4.980: média de R$ 1.245.",
+   "B": "O setor II soma 4.920: média de R$ 1.230, a menor.",
+   "C": "O setor III soma 5.700: média de R$ 1.425. Tem os menores salários nos cargos 1 e 2, mas os maiores nos outros.",
+   "D": "O setor IV soma 5.020: média de R$ 1.255.",
+   "E": "O setor V soma 5.000: média de R$ 1.250."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-167": {
+  "resposta": "D",
+  "motivos": {
+   "A": "286 kWh custariam R$ 178,75.",
+   "B": "280 vem de subtrair a bandeira do preço (0,535). Ela é somada.",
+   "C": "259 é 150 ÷ 0,58, sem a bandeira.",
+   "D": "Cada kWh custa 0,58 + 0,045 = R$ 0,625. 150 ÷ 0,625 = 240 kWh.",
+   "E": "146 kWh custariam R$ 91,25."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-168": {
+  "resposta": "B",
+  "motivos": {
+   "A": "4 também atende ao plano, mas não é o máximo.",
+   "B": "A primeira semana soma 42 horas: média 6. Para a média ser 5, a soma deve ser 35, com 7 horas a menos. No sábado: 12 − 7 = 5.",
+   "C": "6 daria uma soma de 36, e a média passaria de 5.",
+   "D": "10 reduz só 2 horas na semana.",
+   "E": "11 tira uma hora só do sábado. A redução é de uma hora na média, ou 7 na semana."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-169": {
+  "resposta": "A",
+  "motivos": {
+   "A": "São 2 minutos a cada 15 dias. Em 90 dias são 6 períodos: 12 minutos de atraso. O relógio marca 6 h 48 min.",
+   "B": "6 minutos é o número de períodos. Cada um atrasa 2 minutos.",
+   "C": "2 minutos é o atraso de só 15 dias.",
+   "D": "O relógio atrasa. Ele marca menos que 7 horas.",
+   "E": "Os 12 minutos estão certos, mas o relógio atrasa, e não adianta."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-170": {
+  "resposta": "B",
+  "motivos": {
+   "A": "21 a mais daria 210 m² e 2.100 camarões.",
+   "B": "A área atual é 600 m², e a base menor, 15 m. São precisos mais 240 m²: a base cresce 240 · 2 ÷ 20 = 24 m.",
+   "C": "36 a mais daria 360 m² e 3.600 camarões.",
+   "D": "39 é a nova medida da base menor, e não o aumento.",
+   "E": "54 soma medidas que não correspondem ao aumento de área."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-171": {
+  "resposta": "A",
+  "motivos": {
+   "A": "3% de 400 são 12 equipamentos. Até o terceiro mês falharam 5 + 7 = 12. No quinto mês já seriam 50.",
+   "B": "Até 6 meses falharam 62 equipamentos, 15,5%.",
+   "C": "Até 12 meses falharam 188 equipamentos, 47%.",
+   "D": "Até 20 meses falharam 390 equipamentos.",
+   "E": "Até 24 meses falharam todos os 400."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-172": {
+  "resposta": "D",
+  "motivos": {
+   "A": "2 e 6 são lidos nos eixos trocados ou no meio dos trechos. A primeira parada é aos 4 km.",
+   "B": "2, 8 e 16 são os tempos em que os carros pararam, em minutos.",
+   "C": "4, 4 e 2 são as distâncias entre uma parada e outra, e não a partir do início.",
+   "D": "As paradas são os trechos horizontais do gráfico: em 4, 8 e 10 km.",
+   "E": "4, 10 e 18 são os tempos em que os carros voltaram a andar, em minutos."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-173": {
+  "resposta": "C",
+  "motivos": {
+   "A": "I encurta 100 m e V alonga 200 m. A pista fica 100 m maior.",
+   "B": "II encurta 200 m e III alonga 240 m. A pista fica 40 m maior.",
+   "C": "II troca 700 m por 500 m: 200 a menos. V troca 200 m por dois lados de 200 m: 200 a mais. A extensão não muda.",
+   "D": "III alonga 240 m e IV encurta 180 m. A pista fica 60 m maior.",
+   "E": "IV encurta 180 m e V alonga 200 m. A pista fica 20 m maior."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-174": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Com 3 m de altura o caminhão bateria. O limite é cerca de 2,6 m.",
+   "B": "3√2 ≈ 4,2 m passa do limite, cerca de 2,6 m.",
+   "C": "3√3 é a altura do túnel no centro. O caminhão tem 3 m de largura.",
+   "D": "(3√2)/2 ≈ 2,1 m é menos que a altura que tangencia a entrada.",
+   "E": "De cada lado sobram 1,5 m no chão. A altura ali é 1,5 · tan 60° = (3√3)/2 m."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-175": {
+  "resposta": "D",
+  "motivos": {
+   "A": "10.000 não entra em N2, que é aberto nesse valor. E 6.500 está em N4.",
+   "B": "10.000 não entra em N2, que só vale acima desse valor.",
+   "C": "10.000 não entra em N2, e 6.500 está em N4.",
+   "D": "10.000 pertence a N3, que inclui esse valor. Bianca vendeu 10.000 · 0,65 = 6.500, em N4.",
+   "E": "Bianca vendeu 6.500, acima dos 4.000 de N5."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-176": {
+  "resposta": "C",
+  "motivos": {
+   "A": "8 é dez vezes menor que o valor certo.",
+   "B": "31 divide 50 por 1,61. De milhas para quilômetros, multiplica-se.",
+   "C": "50 · 1.610 m = 80.500 m = 80,5 km. Sem as casas decimais, 80.",
+   "D": "310 vem de dividir em vez de multiplicar, com erro na vírgula.",
+   "E": "805 é dez vezes maior que o valor certo."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-177": {
+  "resposta": "B",
+  "motivos": {
+   "A": "900 é a distância que cada um dirigiu.",
+   "B": "Se cada um dirigiu d, d/75 + d/90 + d/100 = 31. Somando, (12 + 10 + 9)d/900 = 31, e d = 900. O total é 3 · 900 = 2.700 km.",
+   "C": "2.738 usa a média simples das velocidades. Cada um dirigiu a mesma distância, e não o mesmo tempo.",
+   "D": "2.790 multiplica 31 por 90, como se todos fossem à velocidade do segundo.",
+   "E": "8.215 é cerca de 31 vezes a soma das velocidades."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-178": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Faltam 104 − 18 = 86 carros em 20 dias. Com desconto mínimo todos os dias, seriam 80. Cada dia de desconto máximo soma 1: são precisos 6.",
+   "B": "10 atende à meta, mas não é o mínimo.",
+   "C": "11 atende à meta, mas não é o mínimo.",
+   "D": "13 seria o número se nos outros dias não houvesse desconto. Eles podem ter o mínimo.",
+   "E": "18 é o número de carros já vendidos."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-179": {
+  "resposta": "D",
+  "motivos": {
+   "A": "7 é próximo do número de segmentos com subida. São precisos dois seguidos.",
+   "B": "4 conta pares que não têm a inclinação de 45° no segundo trecho.",
+   "C": "3 inclui um par em que o segundo trecho sobe pouco, como o das 17 às 19 h.",
+   "D": "O segundo trecho precisa subir pelo menos R$ 1 por hora. Isso ocorre das 8 às 11 h (3,48 em 3 h) e das 15 às 17 h (3,31 em 2 h), ambos depois de outra subida.",
+   "E": "Há dois momentos: às 11 h e às 17 h."
+  },
+  "em": "2026-12-28"
+ },
+ "v116-180": {
+  "resposta": "C",
+  "motivos": {
+   "A": "R₁ tem 6 m de largura e não cabe no espaço de 5 m.",
+   "B": "R₂ cabe, mas tem só 4 · 5 · 2,5 = 50 m³.",
+   "C": "São precisos 6 · 10 = 60 mil litros, ou 60 m³. R₃ tem 5 · 6 · 2 = 60 m³ e cabe exatamente no espaço.",
+   "D": "R₄ tem 12 m de diâmetro e não cabe no espaço.",
+   "E": "R₅ tem 8 m de diâmetro e não cabe no espaço."
+  },
+  "em": "2026-12-28"
+ }
+}
