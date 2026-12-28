@@ -1,0 +1,13 @@
+{
+ "ed80d4bfbbc7-25": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O formulário é verdadeiro, mas nele se insere uma declaração falsa sobre fato relevante: quem dirigia. Isso é falsidade ideológica (art. 299 do Código Penal).",
+   "B": "A falsificação de documento particular (art. 298) exige criar ou alterar o próprio documento. Aqui a forma é autêntica e a mentira está no conteúdo declarado.",
+   "C": "Também não houve alteração material de documento público (art. 297). O proprietário não adulterou a notificação, só declarou nela um condutor que não era o real.",
+   "D": "O uso de documento falso (art. 304) pressupõe apresentar um documento já falsificado. A conduta descrita é a de inserir a informação falsa.",
+   "E": "Falsa identidade (art. 307) é atribuir a si ou a terceiro identidade falsa. O proprietário não muda a identidade de ninguém: aponta uma pessoa real como autora de um fato que ela não praticou."
+  },
+  "em": "2026-12-28"
+ }
+}

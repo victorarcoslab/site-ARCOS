@@ -1,0 +1,13 @@
+{
+ "9e4461a475bf-20": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O item I é falso. As barras do gráfico são verticais, e o Excel chama esse tipo de “Colunas agrupadas”. “Barras agrupadas” são horizontais.",
+   "B": "Além do erro do item I, o III usa =TOTAL, que não é a função de soma do Excel. O correto seria =SOMA(D3:D13).",
+   "C": "Os dois itens são falsos: o gráfico é de colunas agrupadas, e a soma se faz com =SOMA, não com =TOTAL.",
+   "D": "=MÁXIMO(D3:D13) devolve o maior valor de 2018, e =MÉDIA(B3:D13) calcula a média de todos os cursos nos três anos. Só II e IV estão certos.",
+   "E": "O item IV está certo, mas o III não, porque =TOTAL(D3:D13) não soma o intervalo no Excel."
+  },
+  "em": "2026-12-28"
+ }
+}

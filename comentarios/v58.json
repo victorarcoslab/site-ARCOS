@@ -1,0 +1,12 @@
+{
+ "v58-52": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As condições dão x entre 0 e 4 e y entre 2 e 4. Como y é no mínimo 2, x² + y² é no mínimo 4 e nunca chega a 1.",
+   "B": "O maior valor possível de x + y é 4 + 4 = 8. A soma nunca alcança 10.",
+   "C": "|x − 2| ≤ 2 dá 0 ≤ x ≤ 4, e |y − 3| ≤ 1 dá 2 ≤ y ≤ 4. Somando os máximos, x + y ≤ 8.",
+   "D": "O maior valor de x² + y² é 16 + 16 = 32, menor que 36. A desigualdade nunca ocorre."
+  },
+  "em": "2026-12-28"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "v133-7": {
+  "resposta": "C",
+  "motivos": {
+   "A": "13.170 fica abaixo do montante correto. A sequência com 10% ao ano é 11.000, 12.100 e 13.310.",
+   "B": "13.220 não resulta de três aumentos de 10%. No terceiro ano os juros são 1.210, somados a 12.100.",
+   "C": "O montante é 10.000 × 1,1³ = 10.000 × 1,331 = 13.310 reais.",
+   "D": "13.450 daria um fator de 1,345 em três anos. O fator correto é 1,1 × 1,1 × 1,1 = 1,331.",
+   "E": "13.530 soma juros a mais. O ganho total em três anos é de 3.310 reais."
+  },
+  "em": "2026-12-28"
+ }
+}

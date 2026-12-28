@@ -1,0 +1,12 @@
+{
+ "ecb93cf26afe-44": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A cota de equilíbrio é a média ponderada. Cantos têm peso 1 (soma 50,6), pontos de borda peso 2 (50,5 × 2 = 101) e o centro peso 4 (12,1 × 4 = 48,4). Assim, 200 ÷ 16 = 12,5 m.",
+   "B": "Com 11,5 m a plataforma ficaria 1 m abaixo da média ponderada do terreno. Sobraria corte e seria preciso descartar solo.",
+   "C": "Com 13,0 m a plataforma ficaria 0,5 m acima da média de 12,5 m. O aterro superaria o corte e faltaria solo.",
+   "D": "Com 13,5 m a diferença sobe para 1 m acima da média, o que exigiria trazer ainda mais solo de fora."
+  },
+  "em": "2026-12-28"
+ }
+}

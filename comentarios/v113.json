@@ -1,0 +1,13 @@
+{
+ "v113-140": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Multiplicar X por 100 não dá quilômetros por litro. Se o carro gasta 10 litros em 100 km, daria 1 000 km por litro.",
+   "B": "X/100 é o consumo em litros por quilômetro, o inverso do que o Tipo B mostra.",
+   "C": "O Tipo B informa quilômetros por litro. Se foram 100 km com X litros, o valor é 100 ÷ X. Com X = 10, seriam 10 km por litro.",
+   "D": "1/X esquece que a distância percorrida foi de 100 km, não de 1 km. O resultado sairia cem vezes menor.",
+   "E": "1 · X repete o número do Tipo A, que é o gasto em litros por 100 km, sem converter a unidade."
+  },
+  "em": "2026-12-28"
+ }
+}
