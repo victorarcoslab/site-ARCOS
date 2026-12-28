@@ -22,7 +22,8 @@ for(const [,attrs,code] of home.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/
 }
 for(const area of ['#medicina','#adm','#concursos'])assert(home.includes(area),area)
 assert(home.includes('Arcos Lab · Cloudflare Pages'))
-assert(!home.includes('https://preparacao.arcoslab.pages.dev/api/conta'))
+assert(home.includes("const appService=['https://arcoslab.com','https://www.arcoslab.com'].includes(location.origin)?'https://arcoslab.netlify.app':''"),'Confira os domínios autorizados antes de trocar a API')
+assert(home.includes('Prévia · Progresso apenas neste navegador'))
 assert.equal(readFileSync('public/_redirects','utf8').trim(),'https://www.arcoslab.com/* https://arcoslab.com/:splat 301')
 assert(JSON.parse(readFileSync('public/versao.json')).questoes>0)
 console.log('Scripts, áreas de estudo, versão e redirecionamento OK')

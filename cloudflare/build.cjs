@@ -67,6 +67,7 @@ const start = html.indexOf(' if(appService){',html.indexOf('async function fetch
 const end = html.indexOf(' for(const url of (appService?',start)
 assert(start>0 && end>start)
 const page = (html.slice(0,start)+html.slice(end)).replace("appService?[b.url]:['/cadernos/'+b.id+'.pdf',b.url]", "['/cadernos/'+b.id+'.pdf',b.url]")
+.replace("warning?'Sem conexão com a conta · Visitante'", "location.hostname.endsWith('.pages.dev')?'Prévia · Progresso apenas neste navegador':warning?'Sem conexão com a conta · Visitante'")
 assert(page.includes("for(const url of (['/cadernos/"))
 const rev=process.env.CF_PAGES_COMMIT_SHA || 'local'
 assert(/^(?:local|[a-f0-9]{40})$/.test(rev))
