@@ -1,0 +1,442 @@
+{
+ "v48-92": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A tensão em cada aparelho até cai um pouco, porque o adaptador fica com uma parte maior.",
+   "B": "A corrente em cada aparelho não aumenta. O que aumenta é a soma delas.",
+   "C": "A tensão da tomada é fixa.",
+   "D": "Três aparelhos em paralelo diminuem a resistência total. A corrente que passa pelo adaptador cresce, e ele esquenta mais.",
+   "E": "A resistência equivalente diminui com mais aparelhos em paralelo."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-93": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A sequência da loja 1 aparece em A1, onde o extrativismo é permitido, e em B2. Não dá para dizer que é só ilegal.",
+   "B": "A sequência da loja 2 só aparece em A1. A madeira é legal.",
+   "C": "A sequência da loja 3 aparece em A2 e em B1. Pode ser legal.",
+   "D": "A sequência da loja 4 só aparece em A2, área permitida.",
+   "E": "TCC AAA TTT CAC só existe em B1 e B2, áreas de conservação. A madeira é ilegal."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-94": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O vírus não entra na vacina. Só um gene dele é usado na produção.",
+   "B": "A bactéria só fornece o plasmídeo que leva o gene.",
+   "C": "A proteína HB é purificada e vira a vacina. O corpo a reconhece e produz defesas contra o vírus.",
+   "D": "A levedura é a fábrica da proteína. Ela é retirada na purificação.",
+   "E": "O DNA fica dentro da levedura. O que se injeta é a proteína."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-95": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Eliminação retira átomos e forma uma dupla na mesma molécula. O essencial aqui é a troca de elétrons com o ferro.",
+   "B": "Nenhum grupo entra no lugar de outro na vitamina.",
+   "C": "O ferro passa de +3 a +2 e ganha elétrons. A vitamina C os cede e se oxida. É oxirredução.",
+   "D": "Neutralização é ácido com base formando sal e água.",
+   "E": "A vitamina perde hidrogênio na reação. Não ganha."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-96": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O som emitido bate no objeto e volta. Pelo tempo do eco, o animal sabe a distância.",
+   "B": "Difração é contornar obstáculos. Assim a onda não voltaria.",
+   "C": "Refração é mudar de meio. O que localiza a presa é a volta do som.",
+   "D": "Dispersão separa ondas de frequências diferentes.",
+   "E": "O som no ar e na água é onda longitudinal e não se polariza."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-97": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Energia interna depende também da massa. Corpo e termômetro não precisam ter a mesma.",
+   "B": "Temperatura não passa de um corpo a outro. O que passa é calor.",
+   "C": "O calor vai do corpo para o termômetro até os dois ficarem com a mesma temperatura. Isso leva alguns minutos.",
+   "D": "Os corpos não têm quantidade de calor. Calor é energia em trânsito.",
+   "E": "O calor vai do mais quente para o mais frio, do corpo para o termômetro."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-98": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Para fora da curva não há aceleração. Essa é só a sensação de quem está no carro.",
+   "B": "A direção da velocidade muda na curva. A aceleração responsável por isso é a centrípeta, que aponta para o centro.",
+   "C": "O valor da velocidade é constante, mas a direção muda. Há aceleração.",
+   "D": "Aceleração no sentido da velocidade faria o carro ir mais rápido.",
+   "E": "Aceleração contra a velocidade faria o carro frear."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-99": {
+  "resposta": "E",
+  "motivos": {
+   "A": "As bolhas misturam o leite, mas não são elas que levam o calor embora.",
+   "B": "A perda por radiação é pequena e lenta. Não explica uma queda súbita.",
+   "C": "O vapor se expande, mas o que esfria o leite é a energia gasta para formar o vapor.",
+   "D": "As moléculas do leite não guardam esse calor em ligações químicas.",
+   "E": "Para virar vapor, a água precisa de muita energia. Ela a retira do próprio leite, que esfria depressa."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-100": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A ionosfera é uma camada de partículas carregadas. Não desvia o vento solar.",
+   "B": "As partículas têm carga. O campo magnético da Terra as desvia, e só uma parte chega aos polos.",
+   "C": "O ozônio filtra raios ultravioleta, e não partículas.",
+   "D": "A gravidade é fraca demais para desviar partículas tão rápidas.",
+   "E": "A atmosfera recebe as partículas que passaram. O desvio principal ocorre antes."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-101": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O arquegônio fica fixo na planta e abriga o gameta feminino.",
+   "B": "O broto forma plantas iguais à original, sem misturar genes.",
+   "C": "O fruto ajuda a espalhar sementes, e não é levado até a flor.",
+   "D": "O pólen leva o gameta masculino de uma flor a outra. Isso permite o cruzamento entre plantas diferentes.",
+   "E": "A semente alada é levada pelo vento, e não por insetos."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-102": {
+  "resposta": "E",
+  "motivos": {
+   "A": "80% menor seriam só 26 g por km. A emissão real passa do limite.",
+   "B": "60% menor seriam 52 g por km, muito abaixo do real.",
+   "C": "46% menor não é possível, pois os carros emitem mais que 130 g por km.",
+   "D": "108% maior seriam cerca de 270 g por km, acima do valor calculado.",
+   "E": "1 L tem 700 g de octano, que geram 700 · 352/114 ≈ 2 160 g de CO2. Em 10 km, são 216 g por km: 66% acima de 130."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-103": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O DNA mais enrolado ou mais solto deixa os genes acessíveis ou não. Isso regula quais são usados.",
+   "B": "A ordem das bases não muda. Mudam marcas químicas no DNA e nas histonas.",
+   "C": "Não se corrige mutação. O gene só fica ligado ou desligado.",
+   "D": "Os ribossomos agem depois, na tradução. O texto trata da transcrição.",
+   "E": "As histonas recebem grupos químicos, mas os aminoácidos seguem na mesma ordem."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-104": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A seleção natural não é aleatória. Ela favoreceu olhos que formam imagens.",
+   "B": "Órgãos homólogos vêm do mesmo ancestral. Aqui a origem é distante.",
+   "C": "Na divergente, parentes próximos ficam diferentes. Aqui parentes distantes ficaram parecidos.",
+   "D": "A evolução não tem meta nem caminha para o \"melhor\".",
+   "E": "Lulas e humanos são parentes distantes e chegaram a olhos parecidos por caminhos separados. Isso é convergência."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-106": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Bactérias fixadoras retiram o N2 do ar e formam NH3, que as plantas aproveitam.",
+   "B": "Nitrato virar N2 é desnitrificação. O nitrogênio sai do solo.",
+   "C": "Amônia virar amônio é só a reação com a água do solo.",
+   "D": "Nitrito virar nitrato é a segunda etapa da nitrificação.",
+   "E": "Amônio virar nitrito é a primeira etapa da nitrificação."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-107": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O diagnóstico só descobre a doença. A técnica muda o DNA.",
+   "B": "Ela corta DNA e não identifica proteínas.",
+   "C": "Ela troca pequenos trechos de um gene, e não reorganiza cromossomos inteiros.",
+   "D": "O código genético é a regra de leitura do DNA, igual em quase todos os seres. O que muda é o gene.",
+   "E": "O trecho com defeito pode ser cortado e trocado por um correto. Assim se corrige uma doença genética."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-108": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O núcleo vem de célula do corpo, que é diploide. O clone também é.",
+   "B": "A clonagem não tem por objetivo nem por regra gerar mutantes.",
+   "C": "Os clones têm os mesmos genes do animal copiado. A população fica pouco variada e mais frágil a doenças e mudanças.",
+   "D": "O ambiente ainda causa diferenças entre os clones. A perda não é completa.",
+   "E": "As células do embrião se diferenciam. Do contrário não nasceria um animal."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-109": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A água é o meio das reações, mas não fornece energia.",
+   "B": "As vitaminas ajudam as enzimas. Não são combustível.",
+   "C": "A fonte de carbono, como a glicose, é quebrada na respiração e libera energia.",
+   "D": "Os indicadores só mostram a acidez pela cor.",
+   "E": "Os sais ajudam no funcionamento da célula, mas não dão energia."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-110": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Catar à mão partículas moídas seria lento e inseguro.",
+   "B": "O aço tem ferro e é atraído por ímã. Zinco, grafita e pasta não são. O eletroímã separa o aço.",
+   "C": "O forno queimaria e oxidaria o material, sem separar o aço.",
+   "D": "A mistura moída tem vários componentes. O ímã separa o aço de forma bem mais simples.",
+   "E": "A água só leva o eletrólito. O aço continuaria com o zinco e a grafita."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-111": {
+  "resposta": "A",
+  "motivos": {
+   "A": "BTU é uma quantidade de calor, ou seja, energia. Potência é energia por tempo: BTU por hora.",
+   "B": "Multiplicar por área não dá potência.",
+   "C": "Isso seria potência vezes área.",
+   "D": "Multiplicar energia por tempo não dá potência. É preciso dividir.",
+   "E": "Isso é energia por área, sem o tempo."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-112": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Os produtores estão na base e acumulam pouco. O ponto da questão é a subida pela cadeia.",
+   "B": "O mercúrio não se distribui por igual. Ele se acumula a cada nível.",
+   "C": "É o contrário: consumidores de ordem mais alta têm mais mercúrio que os produtores.",
+   "D": "Os consumidores primários estão no começo da cadeia e têm menos.",
+   "E": "O mercúrio não é eliminado. Quem come acumula o de todas as presas, então o topo da cadeia tem mais."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-113": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O óleo boia e barra a luz. O fitoplâncton faz menos fotossíntese, e é ele que responde pela produtividade primária.",
+   "B": "Animais filtradores são consumidores. Produtividade primária é dos produtores.",
+   "C": "O zooplâncton também é consumidor.",
+   "D": "Os peixes sofrem, mas não fazem parte da produtividade primária.",
+   "E": "O soterramento vem da perfuração do poço, e não do vazamento do óleo."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-115": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A pasteurização aquece o leite para matar micróbios. Ele continua líquido.",
+   "B": "O resfriamento só leva o leite à temperatura certa para o fermento.",
+   "C": "As bactérias transformam a lactose em ácido lático. O pH cai, as proteínas coagulam e o leite vira gel.",
+   "D": "A polpa entra depois de o iogurte já estar formado.",
+   "E": "Envasar é só colocar na embalagem."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-116": {
+  "resposta": "C",
+  "motivos": {
+   "A": "11,01 não é possível no paquímetro A, que só marca de 0,02 em 0,02 mm.",
+   "B": "12,51 não é possível no paquímetro B, que marca de 0,05 em 0,05 mm.",
+   "C": "11,04 é múltiplo de 0,02 e 12,55 é múltiplo de 0,05. As duas leituras são possíveis.",
+   "D": "11,05 não é múltiplo de 0,02.",
+   "E": "11,06 serve, mas 12,54 não é múltiplo de 0,05."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-118": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A luz chega em fótons. O metal os absorve e elétrons são arrancados da superfície.",
+   "B": "Está invertido. O que entra é luz e o que sai são elétrons.",
+   "C": "Emitir luz é o que faz uma lâmpada. Aqui a luz é absorvida.",
+   "D": "Os elétrons são emitidos, mas o que é absorvido é a luz.",
+   "E": "Só os fótons são absorvidos. O que sai são elétrons."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-119": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A prata do Ag2S recebe elétrons. Ela é reduzida, e não redutora.",
+   "B": "O sulfeto é −2 antes e depois da reação. Não se oxida.",
+   "C": "O hidróxido não muda de número de oxidação.",
+   "D": "O alumínio vai de 0 a +3 e cede elétrons à prata, que volta a ser metal. Quem cede elétrons é o agente redutor.",
+   "E": "A reação consome NaOH, então o pH diminui."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-120": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Para igualar a FEM, o motor teria de girar muito rápido. E o circuito não armazena essa energia.",
+   "B": "A FCEM depende da rotação. Parado, o motor não pode aumentá-la.",
+   "C": "A polaridade não se inverte, e a pilha não recebe energia de volta.",
+   "D": "A FCEM só existe com o motor girando. Travado, ela é zero, a corrente sobe e toda a energia vira calor na resistência, o que queima o motor.",
+   "E": "Com o eixo parado não há energia mecânica."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-122": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Falta de sais dificultaria o processo, que depende da entrada de sais na raiz.",
+   "B": "Com muita água no solo e ar úmido, a planta absorve mais do que transpira. O excesso sai em gotas na borda das folhas: é a gutação.",
+   "C": "Com ar muito úmido a planta quase não transpira.",
+   "D": "As gotas saem por outras aberturas, os hidatódios, e não pelos estômatos.",
+   "E": "A folha tem sua camada impermeável. A água sai só em pontos da borda."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-123": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Azul indica meio neutro. A soda deixa o leite básico.",
+   "B": "Verde indica substâncias redutoras, próprias do leite.",
+   "C": "Soda cáustica é uma base forte. O pH sobe e o indicador fica violeta.",
+   "D": "Branco indica agentes oxidantes. A soda não é um deles.",
+   "E": "Amarelo aparece quando o pH diminui. A soda faz o contrário."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-124": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A hidrólise quebra o polímero com água, e a pirólise, com calor sem oxigênio. As duas formam substâncias novas.",
+   "B": "Secar só retira água. É um processo físico.",
+   "C": "Moer e lavar mudam o tamanho e a limpeza, e não a substância.",
+   "D": "A hidrólise é química, mas separar o resíduo não é.",
+   "E": "Secar e fundir são mudanças físicas."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-125": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A substância I tem OH ligado ao anel, um ácido muito fraco. Ela dá aroma.",
+   "B": "A substância II tem nitrogênios e age mais como base. É do tipo da cafeína.",
+   "C": "A substância III é um açúcar. Adoça e não deixa ácido.",
+   "D": "O H3PO4 é o ácido fosfórico. É o mais ácido da lista e dá o caráter ácido à bebida.",
+   "E": "A substância V é um álcool, praticamente neutro."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-126": {
+  "resposta": "C",
+  "motivos": {
+   "A": "0,015 C com 2 500 V corresponderia a um capacitor de 6 microfarads, e não de 70.",
+   "B": "0,088 é a energia dividida pela tensão, 220/2 500. Falta o fator 2 da fórmula da energia.",
+   "C": "Q = C · U = 70 · 10⁻⁶ · 2 500 = 0,175 C.",
+   "D": "3,15 é perto de 220/70, conta que não usa a tensão.",
+   "E": "11,4 é 2 500/220, uma conta invertida."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-127": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O acetato de sódio deixa o meio mais básico.",
+   "B": "O NH4Cl libera H+ pela reação do amônio com a água. Esse ácido neutraliza o solo básico.",
+   "C": "O NaBr é um sal neutro.",
+   "D": "O NaOH é uma base forte e pioraria o problema.",
+   "E": "O KCl é neutro e não muda o pH."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-128": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Esse sal se forma no preparo da solução e não muda a cor do indicador.",
+   "B": "A água já está na solução e não oxida o indicador.",
+   "C": "A hemoglobina só acelera a quebra da água oxigenada.",
+   "D": "A hemoglobina faz a água oxigenada liberar O2. Ele oxida o indicador, que passa de incolor a vermelho.",
+   "E": "O hidrogênio faz o contrário: mantém o indicador na forma reduzida, incolor."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-129": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Nenhum gene novo foi colocado. Os alelos já existiam nas plantas.",
+   "B": "A mutação segue no mesmo ritmo. O que agiu foi a escolha das pessoas.",
+   "C": "Escolher sempre os mesmos frutos tende a deixar as plantas mais parecidas, e não menos.",
+   "D": "As pessoas levavam os frutos maiores e jogavam as sementes por perto. Os alelos de fruto grande ficaram mais comuns.",
+   "E": "O tamanho do fruto não tem relação com resistência a doenças."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-130": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O cavalo se separou primeiro. A linha dele é longa e acumulou mais trocas.",
+   "B": "A linha da ovelha é mais comprida que a da vaca, contada a partir do ancestral das duas.",
+   "C": "O veado se separou antes de vaca e ovelha. Teve mais tempo para mudar.",
+   "D": "O porco se separou logo depois do cavalo. A linha dele também é longa.",
+   "E": "A vaca tem a menor linha horizontal. Passou menos tempo desde o ancestral, com menos trocas no DNA."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-131": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Multiplicar rápido ajuda, mas é o antibiótico que seleciona as resistentes.",
+   "B": "O uso sem necessidade mata as sensíveis e deixa as resistentes, que se multiplicam. Com o tempo elas predominam.",
+   "C": "Genes de virulência tornam a bactéria mais agressiva, e não resistente ao remédio.",
+   "D": "A transmissão espalha a bactéria, mas não cria a resistência.",
+   "E": "Serviços ruins facilitam o contágio. A resistência vem da seleção pelo antibiótico."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-132": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Ânions têm massa que varia com o gás. A razão medida é sempre a mesma.",
+   "B": "Cátions são positivos e iriam para a placa negativa.",
+   "C": "Prótons são positivos. O feixe se desvia para a placa positiva.",
+   "D": "O feixe vai para a placa positiva, então a carga é negativa. E é igual com qualquer material: são elétrons.",
+   "E": "Partículas alfa são positivas e pesadas."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-133": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Primeira ordem é quem come algas. As aves não comem algas nessa teia.",
+   "B": "Algas, moluscos, aves: é o caminho mais curto. As aves comem o consumidor primário, então são de segunda ordem.",
+   "C": "Terceira ordem ocorre quando comem peixes que comeram insetos ou moluscos. Não é o menor nível.",
+   "D": "Quarta ordem ocorre no caminho mais longo: algas, insetos, copépodes, peixes, aves.",
+   "E": "Nenhum caminho dessa teia leva as aves à quinta ordem."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-134": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A pepsina digere proteínas. O leite em pó tem 26,5%, a maior quantidade da tabela.",
+   "B": "A manteiga é quase só gordura, com 0,6% de proteína.",
+   "C": "A aveia tem 12,7% de proteína, menos da metade do leite em pó.",
+   "D": "A alface é quase só água, com 0,9% de proteína.",
+   "E": "O fubá tem 2,0% de proteína. O carboidrato dele não é digerido pela pepsina."
+  },
+  "em": "2026-12-28"
+ },
+ "v48-135": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O anel com C=O tem menos hidrogênios que o feromônio. Não é isômero dele.",
+   "B": "Aqui o C=O está no meio da cadeia. É uma cetona, isômero de função, e não o enol esperado.",
+   "C": "O aldeído troca com o enol: um H muda de lugar, e surgem a ligação dupla e o OH no mesmo carbono. É o tautômero.",
+   "D": "O OH está fora da ligação dupla, então não é enol. E há um carbono a mais.",
+   "E": "É outro aldeído, com um carbono a mais. A fórmula é diferente."
+  },
+  "em": "2026-12-28"
+ }
+}

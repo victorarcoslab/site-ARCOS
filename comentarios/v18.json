@@ -1,4 +1,147 @@
 {
+ "v18-91": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Menos vírus no corpo não faria a vacina falhar. O problema é o vírus ter mudado.",
+   "B": "Nada indica defesa enfraquecida. As cobaias eram outras a cada teste.",
+   "C": "O vírus sofre mutações e muda com o tempo. As defesas criadas pela vacina deixam de reconhecê-lo.",
+   "D": "Os testes usaram novas cobaias. A mesma cobaia não perdeu a memória.",
+   "E": "Janela imunológica é o tempo até os anticorpos aparecerem. Isso não explica a queda ao longo dos meses."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-92": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Pétalas vistosas atraem animais. O vento não precisa ser atraído.",
+   "B": "Néctar é recompensa para insetos e aves, que não fazem essa polinização.",
+   "C": "Cheiro ruim atrai moscas. Não ajuda na polinização pelo vento.",
+   "D": "As flores das gramíneas são pequenas. Tamanho grande não ajuda o vento.",
+   "E": "O encontro é ao acaso. Quanto mais grãos de pólen no ar, maior a chance de um chegar ao estigma."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-93": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Salinização está ligada à irrigação e à evaporação, e não à mata da margem.",
+   "B": "As raízes seguram a terra da margem. Sem a mata, ela é levada para o rio e o deixa raso: é o assoreamento.",
+   "C": "A compactação vem do pisoteio e das máquinas. Não é o que liga a mata ao esgotamento do rio.",
+   "D": "A mata filtra parte da sujeira, mas o efeito mais direto é conter a terra das margens.",
+   "E": "A eutrofização vem do excesso de nutrientes. A mata ajuda, mas o alvo da ação é a erosão das margens."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-94": {
+  "resposta": "E",
+  "motivos": {
+   "A": "\"Forças Armadas\" é o nome de uma instituição militar.",
+   "B": "\"Força maior\" quer dizer um motivo que não se pode evitar.",
+   "C": "\"Força do pensamento\" é linguagem figurada.",
+   "D": "A bola não carrega força. O que ela tem ao voltar é velocidade.",
+   "E": "Na física, força é uma interação entre corpos. A gravidade atrai os corpos para o centro da Terra."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-95": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O vírus leva um gene normal até as células do embrião. Usar genes para corrigir uma doença é terapia gênica.",
+   "B": "Marcadores moleculares identificam trechos de DNA. Não corrigem nada.",
+   "C": "Clonagem terapêutica produz células iguais às do paciente. Não usa vírus com gene.",
+   "D": "Hibridização compara ou une moléculas de DNA. Não trata a surdez.",
+   "E": "Sequenciar é ler a ordem das bases. Isso não muda o gene."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-96": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A presença deles mostra que há esgoto, metais e pouco oxigênio. Eles indicam a qualidade da água.",
+   "B": "Eles não limpam a água. Só vivem nela.",
+   "C": "O cágado vive naturalmente na região. Não foi trazido de fora.",
+   "D": "O cágado respira ar por pulmões. Não vive sem oxigênio.",
+   "E": "Quem decompõe matéria orgânica são fungos e bactérias."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-97": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A queima libera gases poluentes, até tóxicos. A justificativa está errada.",
+   "B": "Reciclar transforma o plástico usado em produto novo. Diminui o lixo e a necessidade de fabricar mais plástico.",
+   "C": "A produção desses plásticos ainda é cara e complexa.",
+   "D": "Aterros enchem, e o plástico ali leva séculos para se decompor.",
+   "E": "Os oxibiodegradáveis se quebram em pedaços pequenos, que continuam no ambiente por muito tempo."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-98": {
+  "resposta": "A",
+  "motivos": {
+   "A": "No ar rarefeito há pouco oxigênio. Uma hemoglobina que o segura com mais facilidade capta mais dele nos pulmões.",
+   "B": "Regular o pH é outra função do sangue. Não resolve a falta de oxigênio.",
+   "C": "O problema da altitude é captar O2, e não eliminar CO2.",
+   "D": "A velocidade do sangue depende do coração, e não do tipo de hemoglobina.",
+   "E": "Quase todo o oxigênio vai na hemoglobina, e não dissolvido no plasma."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-99": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A máscara não inativa o vírus. Ela segura as gotículas.",
+   "B": "O tecido barra gotículas e aerossóis. Na figura, com máscara na pessoa infectada, poucas partículas chegam às outras.",
+   "C": "A quantidade de vírus em cada gotícula não muda. O que muda é quantas passam.",
+   "D": "O objetivo é o vírus não chegar ao ar e aos outros. A pessoa infectada segue respirando normalmente.",
+   "E": "A máscara não afasta ninguém. Quem faz isso é o distanciamento."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-100": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A mulher 1 recebeu o DNA mitocondrial da mãe dela, que entrou na família por casamento.",
+   "B": "O homem 2 é marido da avó de W. Homem não passa mitocôndrias aos filhos.",
+   "C": "W herdou da mãe, que herdou da avó, que herdou da bisavó. O homem 3 é filho da irmã dessa avó e recebeu o mesmo DNA mitocondrial.",
+   "D": "A mulher 4 é filha de um homem da família. O DNA mitocondrial dela é o da mãe.",
+   "E": "O homem 5 também descende da família pelo pai. Recebeu as mitocôndrias da mãe."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-101": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Em paralelo, a resistência total cairia e a corrente aumentaria.",
+   "B": "Para manter 4 A com 250 V, a resistência total deve ser 250/4 = 62,5 Ω. Já há 40 Ω, então faltam 22,5 Ω em série.",
+   "C": "O valor não bate, e em paralelo a corrente aumentaria.",
+   "D": "Com 71,1 Ω em série o total seria 111,1 Ω, e a corrente cairia para cerca de 2,3 A.",
+   "E": "Paralelo diminui a resistência, e é preciso aumentá-la."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-102": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A alga também não tem órgãos separados. Isso não é só do cogumelo.",
+   "B": "Musgos, samambaias e algas também não têm flores. O traço não separa o cogumelo.",
+   "C": "O cogumelo é um fungo e se alimenta de matéria orgânica pronta. Os outros fazem fotossíntese.",
+   "D": "Fungos podem ter reprodução sexuada. O próprio cogumelo faz parte dela.",
+   "E": "O musgo e a alga também não têm vasos condutores."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-105": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O infarto é comum também em países ricos e tem muito investimento.",
+   "B": "O câncer atrai grandes pesquisas dos laboratórios.",
+   "C": "Alzheimer ocorre no mundo todo e recebe muito investimento.",
+   "D": "A influenza A tem vacina e remédio, com interesse comercial.",
+   "E": "A leishmaniose é tropical, atinge áreas pobres e dá pouco lucro aos laboratórios. É uma doença negligenciada."
+  },
+  "em": "2026-12-28"
+ },
  "v18-106": {
   "resposta": "D",
   "motivos": {
@@ -7,6 +150,248 @@
    "C": "Em 30 dB a curva de 0 fon está por volta de 150 Hz. Em 90 Hz esse som ainda ficaria abaixo do limiar.",
    "D": "O menor som audível está na curva de 0 fon. Em 90 Hz, um pouco à esquerda de 100 Hz, ela marca cerca de 40 dB.",
    "E": "4 000 é um valor do eixo da frequência, em Hz, perto de onde o ouvido é mais sensível. Não é um nível em dB."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-107": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A estrela-do-mar não divide o hábitat. Ela abre espaço ao comer moluscos.",
+   "B": "Ela é a predadora, e não a presa.",
+   "C": "Nada no texto fala em separar populações.",
+   "D": "Ela come o molusco dominante. Com menos moluscos, sobra espaço para outras espécies. Sem ela, o gráfico cai de 18 para 2 espécies.",
+   "E": "Ela reduz os moluscos, e não os favorece com substâncias."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-108": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O amônio tende a acidificar a água quando vira nitrato, e não a deixá-la mais alcalina.",
+   "B": "Os íons levados pela chuva aumentam os nutrientes da água.",
+   "C": "Nitrato e amônio nos rios funcionam como adubo. As algas crescem demais: é a eutrofização.",
+   "D": "O texto diz que esses íons são lavados até os rios, e não que ficam presos no solo.",
+   "E": "O excesso de nutrientes quebra o equilíbrio. Poucas espécies dominam."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-109": {
+  "resposta": "D",
+  "motivos": {
+   "A": "As superfícies são diferentes. A preta emite mais calor que a espelhada.",
+   "B": "O copo espelhado também perde calor, só que mais devagar.",
+   "C": "O copo preto é o que mais perde calor. Ele não ficaria na mesma temperatura.",
+   "D": "O preto absorve bem e, por isso, também emite bem. A água do copo 1 perde calor mais rápido.",
+   "E": "A superfície espelhada emite pouca radiação. O copo 2 esfria mais devagar."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-110": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Deriva genética é mudança ao acaso. Aqui houve escolha.",
+   "B": "As pessoas escolheram quais cães cruzar, conforme a característica desejada. Isso é seleção artificial.",
+   "C": "Híbridos vêm do cruzamento de espécies diferentes. As raças são da mesma espécie.",
+   "D": "Não se formaram espécies novas. Todos os cães podem cruzar entre si.",
+   "E": "Na divergência adaptativa é o ambiente que seleciona. Aqui foi o ser humano."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-111": {
+  "resposta": "E",
+  "motivos": {
+   "A": "As condições de umidade eram ideais nos dois lotes.",
+   "B": "O cálcio é mineral e não some com o calor.",
+   "C": "O fosfato também é mineral e continua no solo.",
+   "D": "O potássio não é destruído pela esterilização.",
+   "E": "O calor matou as bactérias que fixam nitrogênio nas raízes da ervilha e as que transformam o nitrogênio orgânico. Faltou nitrogênio para a planta."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-112": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Cada impulso no sentido do movimento dá energia ao satélite. Um leva de R1 à elipse, outro leva da elipse a R2.",
+   "B": "É a ordem inversa. O satélite ganha energia a cada etapa.",
+   "C": "Para sair de R1 e entrar na elipse foi preciso um impulso. As energias não são iguais.",
+   "D": "No ponto B há outro impulso. R2 tem mais energia que a elipse.",
+   "E": "A órbita mais baixa tem a menor energia, e não a maior."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-113": {
+  "resposta": "B",
+  "motivos": {
+   "A": "230 m² é metade do necessário. Só compensaria uns 1 500 kg de CO2.",
+   "B": "3 000 kg de CO2 têm 3 000 · 12/44 ≈ 818 kg de carbono. São 1 636 kg de árvore, e 1 636/3,52 ≈ 465 m².",
+   "C": "850 m² aparece ao tratar os 3 000 kg de CO2 como se fossem massa de árvore: 3 000/3,52.",
+   "D": "1 700 m² aparece ao tratar os 3 000 kg de CO2 como se fossem só carbono.",
+   "E": "2 000 m² é mais de quatro vezes a área necessária."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-115": {
+  "resposta": "D",
+  "motivos": {
+   "A": "10 é a diferença entre as frequências, 60 − 50. Não é um tempo.",
+   "B": "50 seria o resultado com a rede mais lenta que a prevista. Aqui ela é mais rápida.",
+   "C": "60 só apareceria se a rede fosse de 50 Hz.",
+   "D": "Em 60 s passam 60 · 60 = 3 600 ciclos. O aparelho conta 1 segundo a cada 50 ciclos: 3 600/50 = 72 s.",
+   "E": "132 é 60 · 2,2 e não vem da troca de frequência. A tensão não muda a contagem."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-117": {
+  "resposta": "D",
+  "motivos": {
+   "A": "10 é quantas vezes a pressão diminui, de 100 para cerca de 10 kPa.",
+   "B": "8 é quantas vezes o volume aumenta, e não o raio.",
+   "C": "2,83 é a raiz quadrada de 8. O volume depende do cubo do raio.",
+   "D": "A pressão cai 10 vezes e a temperatura vai de 300 K a 240 K. O volume aumenta 10 · 0,8 = 8 vezes, e o raio, 2 vezes.",
+   "E": "1,25 é só a razão entre as temperaturas, 300/240."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-118": {
+  "resposta": "A",
+  "motivos": {
+   "A": "12 g de sal light têm 6 g de NaCl, com 6 · 23/58,5 ≈ 2,36 g de sódio. O limite de 5 g de NaCl tem 1,97 g. O excesso é 0,39 g.",
+   "B": "1,0 g é o excesso de NaCl, 6 − 5. A pergunta é sobre a massa de sódio.",
+   "C": "1,4 g não corresponde: o consumo todo de sódio já é só 2,36 g, e quase 2 g são permitidos.",
+   "D": "2,8 g é o excesso com sal comum: 7 g de NaCl a mais.",
+   "E": "3,5 g é mais do que todo o sódio ingerido com o sal light."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-119": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Sem resistência do ar, todos os corpos caem com a mesma aceleração. A altura é igual, então o tempo também é.",
+   "B": "A massa maior não faz a melancia demorar mais.",
+   "C": "A massa maior também não a faz cair mais rápido.",
+   "D": "O melão não tem motivo para cair antes dos outros.",
+   "E": "O melão não tem motivo para demorar mais que os outros."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-122": {
+  "resposta": "A",
+  "motivos": {
+   "A": "1 000 A elevam a temperatura em 1 000/4 = 250 °C. O estanho funde a 232 °C, um pouco antes, e corta a corrente a tempo.",
+   "B": "O frâncio funde a 27 °C. O fusível abriria com o equipamento em uso normal.",
+   "C": "A prata funde a 960 °C. A corrente passaria muito de 1 000 A sem o fusível abrir.",
+   "D": "O silício funde a 1 400 °C e não protegeria o equipamento.",
+   "E": "O zinco funde a 420 °C, o que exigiria uma corrente bem acima de 1 000 A."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-123": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Nenhuma das abelhas come a outra.",
+   "B": "No mutualismo as duas ganham. Aqui uma tira o pólen que a outra usaria.",
+   "C": "As duas buscam o mesmo recurso, o pólen do maracujazeiro.",
+   "D": "Uma não mora na outra nem a usa de abrigo.",
+   "E": "No comensalismo uma ganha e a outra não perde. Aqui a mamangava perde alimento."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-124": {
+  "resposta": "E",
+  "motivos": {
+   "A": "As cápsulas chegam à derme, e não à hipoderme. E a ideia é melhorar a ação do remédio.",
+   "B": "O óleo fica dentro da cápsula, atrás da parede de polímero. Ele não age na superfície da pele.",
+   "C": "O remédio é liberado na derme. É o produto normal que fica na epiderme.",
+   "D": "Com melhor entrega, é preciso menos creme, e não mais.",
+   "E": "A cápsula atravessa a epiderme e se degrada no caminho. O remédio é liberado na derme, onde age."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-125": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A água quebra o grupo éster e forma um COOH e um OH. Quebra pela água é hidrólise.",
+   "B": "Eterificação forma um éter. Aqui um éster é quebrado.",
+   "C": "Esterificação é o caminho contrário: ácido com álcool forma éster e água.",
+   "D": "Neutralização é ácido com base. O reagente aqui é a água.",
+   "E": "Na transesterificação o éster reage com um álcool, e não com água."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-126": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Barbalha: 26,0 °C e 58% de umidade dão uma redução de 5,7 °C.",
+   "B": "Belém: 27,5 °C e 75% dão só 2,6 °C. O ar úmido evapora pouca água.",
+   "C": "Cáceres: 28,5 °C e 51% dão 6,2 °C.",
+   "D": "Corumbá: 27,0 °C e 52% dão 5,9 °C.",
+   "E": "Janaúba: 25,5 °C e 40% dão 7,1 °C, a maior redução. É a cidade com o ar mais seco."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-127": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Se só refletisse o azul, a luz amarela não aumentaria. No gráfico B ela aumenta.",
+   "B": "Difração espalha a luz, mas não muda a cor dela.",
+   "C": "O pico azul some e surge um pico maior no amarelo e laranja. O material absorve o azul e devolve a energia nessas cores.",
+   "D": "O gráfico B tem o pico perto de 600 nm. Não há ultravioleta.",
+   "E": "Polarizar não elimina o azul nem cria outra cor."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-128": {
+  "resposta": "A",
+  "motivos": {
+   "A": "No eletrodo positivo, o Bi perde elétrons e recebe o Cl−, formando BiOCl. Perder elétrons é oxidação, que ocorre no ânodo.",
+   "B": "No cátodo o sódio entra no eletrodo. A figura não mostra gás hidrogênio.",
+   "C": "O Bi é o ponto de partida. Durante a dessalinização ele é consumido.",
+   "D": "No polo negativo ocorre redução, com entrada de Na+. Não se forma O2.",
+   "E": "Esse composto se forma no eletrodo negativo, que é o cátodo."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-129": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Na etapa 1 o enxofre vai de 0 a +4, no SO2. Ainda não é o máximo.",
+   "B": "De SO2 para SO3 o enxofre passa de +4 a +6, o maior número que ele pode ter.",
+   "C": "Na etapa 3 ele já está em +6 e continua em +6 no H2SO4.",
+   "D": "No H2S2O7 o enxofre também é +6. Nada muda.",
+   "E": "A diluição só separa as moléculas. O enxofre continua +6."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-131": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O vento move as pás. É um processo mecânico.",
+   "B": "Na usina nuclear o calor vem da divisão de núcleos, e não de reação química.",
+   "C": "A biomassa é queimada ou fermentada. A energia sai de reações químicas.",
+   "D": "A maré move turbinas. É energia mecânica.",
+   "E": "O calor já vem pronto do interior da Terra."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-134": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Reciclar diminui o lixo, mas a água da chuva continuaria sem entrar no solo.",
+   "B": "Fossas tratam esgoto de casas. Não tratam a água que corre pela rua.",
+   "C": "Vasos têm terra isolada do chão. Quase não absorvem chuva.",
+   "D": "Parques têm solo exposto. A água entra na terra, é filtrada e leva menos sujeira aos rios.",
+   "E": "Canalizar leva a água suja mais rápido até o rio."
+  },
+  "em": "2026-12-28"
+ },
+ "v18-135": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O calor matou as bactérias. O experimento não procurava mutações.",
+   "B": "Que o calor mata já se via no terceiro grupo. Faltaria explicar a morte no quarto.",
+   "C": "As virulentas são mortas pelo calor. Sozinhas, não matam mais o camundongo.",
+   "D": "No quarto grupo, as não virulentas vivas se tornaram mortais ao serem misturadas com restos das virulentas. Algo passou de uma para outra.",
+   "E": "O experimento variou o tipo de bactéria, e não a quantidade."
   },
   "em": "2026-12-28"
  }
