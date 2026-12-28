@@ -1,0 +1,420 @@
+{
+ "820f8af041c9-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O artigo 216 diz que Estados e Distrito Federal podem criar esse vínculo com um fundo de cultura. É uma faculdade, não um dever.",
+   "B": "Certa. O inciso V do artigo 216 inclui no patrimônio cultural os conjuntos urbanos e os sítios de valor histórico, paisagístico, artístico, arqueológico, paleontológico, ecológico e científico. Só a II está correta.",
+   "C": "Errada. A Constituição manda o poder público agir com a colaboração da comunidade, então a proteção não é exclusiva dele.",
+   "D": "Errada. A I troca \"é facultado\" por \"devem\", e a III exclui a comunidade, que a Constituição chama a colaborar.",
+   "E": "Errada. A II está certa, mas a III falha ao dizer que a proteção cabe só ao poder público."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-42": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A primeira frase é falsa: sítios e monumentos arqueológicos são estudados no meio socioeconômico, não no meio físico.",
+   "B": "Errada. Além de aceitar a primeira frase, que é falsa, recusa a terceira, que é verdadeira.",
+   "C": "Certa. Os sítios arqueológicos entram no meio socioeconômico (F). O potencial de uso futuro dos recursos também faz parte desse meio (V). E o programa de monitoramento dos impactos positivos e negativos é atividade mínima do estudo (V).",
+   "D": "Errada. A primeira é falsa e a segunda é verdadeira, o contrário do que a opção marca.",
+   "E": "Errada. A segunda frase é verdadeira: o meio socioeconômico inclui a potencial utilização futura dos recursos ambientais."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-43": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O zoneamento ambiental está na lei como instrumento da política (artigo 9º), não como objetivo.",
+   "B": "Errada. O sistema nacional de informações sobre o meio ambiente também é um instrumento do artigo 9º.",
+   "C": "Errada. Licenciar e revisar atividades poluidoras é um meio de executar a política, ou seja, um instrumento.",
+   "D": "Errada. O Cadastro Técnico Federal aparece na lista de instrumentos, e não na de objetivos.",
+   "E": "Certa. O artigo 4º, inciso I, traz como objetivo compatibilizar o desenvolvimento econômico-social com a preservação da qualidade do meio ambiente."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O SAIP não emite o termo direto para todos: a Portaria Iphan 25/2021 lista casos que vão para análise manual.",
+   "B": "Errada. A dispensa pode ser pedida quando a área é significativamente alterada. A afirmativa II diz o contrário.",
+   "C": "Certa. O artigo 6º da Portaria Iphan 25/2021 manda para análise manual a ficha de empreendimento com previsão de impacto em meio aquático. Só a III está correta.",
+   "D": "Errada. A III está certa, mas a I erra ao falar em emissão direta para todos os empreendimentos.",
+   "E": "Errada. A II inverte a regra: o que permite pedir dispensa é a área já estar significativamente alterada."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-45": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. \"Rio\" serve para qualquer rio, então é o termo genérico, não o específico.",
+   "B": "Errada. Os papéis estão trocados: \"Solimões\" identifica um rio em particular e não pode ser o genérico.",
+   "C": "Errada. Acerta em \"Rio\" como genérico, mas \"Solimões\" é quem determina, e não o termo determinado.",
+   "D": "Errada. \"Rio\" não determina nada sozinho: ele só diz o tipo de acidente geográfico.",
+   "E": "Certa. Num topônimo, o termo genérico diz o que é o acidente (\"Rio\") e o determinante, ou específico, diz qual é ele (\"Solimões\")."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-46": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O mapa de localização pode ser feito só com geoprocessamento, mas a sobreposição de dados da III também.",
+   "B": "Errada. O modelo de dispersão de poluentes depende de cálculos de física da atmosfera, com vento, emissão e estabilidade do ar. Só geoprocessamento não basta.",
+   "C": "Certa. Localizar empreendimentos e sobrepor camadas temáticas são tarefas típicas do geoprocessamento. A dispersão de poluentes (II) exige um modelo atmosférico à parte.",
+   "D": "Errada. A II precisa de modelagem atmosférica, e a opção ainda deixa de fora os mapas de localização.",
+   "E": "Errada. Inclui a II, que não sai apenas com técnicas de geoprocessamento."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-47": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A escolha do local para os resíduos é só um dos usos. Os itens II e III também são análises espaciais.",
+   "B": "Errada. Falta o III: cruzar mapas ajuda a achar as áreas com maior potencial para compensação.",
+   "C": "Errada. Falta o II: o traçado de corredores entre fragmentos de mata é feito com mapas de vegetação, relevo e uso do solo.",
+   "D": "Errada. Falta o I: a escolha do local para resíduos combina distância de rios, tipo de solo, declividade e acesso.",
+   "E": "Certa. As três tarefas dependem de cruzar informações sobre lugares: onde pôr resíduos, por onde ligar matas e onde compensar. O geoprocessamento ajuda em todas."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-48": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O buffer é a faixa em volta de uma feição até uma distância fixada. No caso da nascente, é o círculo de 50 metros de raio.",
+   "B": "Errada. A triangulação de Delaunay liga pontos em triângulos, muito usada em modelos de terreno. Não mede faixa de distância.",
+   "C": "Errada. O polígono de Voronoi reúne os lugares mais próximos de um ponto do que dos outros, sem distância máxima fixa.",
+   "D": "Errada. Overlay é a sobreposição de camadas de mapas diferentes.",
+   "E": "Errada. Tesselação é cobrir uma superfície com formas que se encaixam, sem relação com distância a uma feição."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-49": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Compostos orgânicos voláteis no entorno de uma obra são medidos com equipamentos de análise do ar, e não com imagens comuns de satélite.",
+   "B": "Errada. Contar animais de uma espécie pede observação em campo, armadilhas fotográficas ou rastreadores.",
+   "C": "Errada. Recalque costuma ser acompanhado por medições de topografia no local. Entre as opções, não é o uso típico das imagens orbitais.",
+   "D": "Certa. A perda de vegetação aparece com clareza quando se comparam imagens de satélite de datas diferentes. É o uso clássico no monitoramento ambiental.",
+   "E": "Errada. O tráfego muda a cada minuto, e o satélite passa só de tempos em tempos. Usam-se contagens e câmeras."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-50": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A fila só organiza itens por ordem de chegada. Não mostra que trecho de rio deságua em qual.",
+   "B": "Certa. No grafo direcionado, cada trecho é ligado ao seguinte com sentido definido, como a água, que corre da nascente para a foz.",
+   "C": "Errada. Sem direção, o grafo mostraria que os trechos se ligam, mas não para que lado a água corre.",
+   "D": "Errada. A matriz representa bem o relevo em células, mas não guarda de forma direta a ligação entre os trechos do rio.",
+   "E": "Errada. Na pilha, o último item que entra é o primeiro que sai. Isso não descreve uma rede de drenagem."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-51": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Calcular áreas é útil, mas trabalha com uma camada só e não integra dados diferentes.",
+   "B": "Errada. Geocodificar é transformar endereços em coordenadas. É um passo de preparo, não a integração em si.",
+   "C": "Errada. Normalizar histogramas é tratamento de imagem, para ajustar brilho e contraste.",
+   "D": "Errada. A simbolização muda a aparência do mapa conforme o valor do dado, sem juntar fontes diferentes.",
+   "E": "Certa. Ao sobrepor mapas, o SIG cruza dados ambientais e sociais do mesmo lugar e gera informação nova. É a função que faz a integração."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-52": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Classificar a cobertura do solo é tarefa de classificadores de imagem, não da krigagem.",
+   "B": "Certa. A krigagem estima o valor nos pontos sem medição a partir dos vizinhos medidos, dando peso a cada um conforme a semelhança entre pontos próximos.",
+   "C": "Errada. A krigagem mostra como a variável se espalha, mas não aponta o local exato da fonte de poluição.",
+   "D": "Errada. A dispersão na atmosfera é calculada por modelos com vento e emissão, não por interpolação estatística.",
+   "E": "Errada. Simular efeitos do clima sobre a biodiversidade pede modelos ecológicos e climáticos."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-53": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A I está certa, mas a II também: o limite da área depende do meio estudado e do tipo de empreendimento.",
+   "B": "Certa. A AID é a área sujeita aos impactos diretos (I), e seu limite segue as características do ambiente e do empreendimento (II). A III é falsa, porque a natureza raramente desenha formas regulares.",
+   "C": "Errada. A III erra: a área costuma acompanhar bacias, estradas e relevo, com contorno irregular.",
+   "D": "Errada. Inclui a III, que é falsa, e deixa de fora a I, que é a própria definição de AID.",
+   "E": "Errada. As duas primeiras estão certas, mas a III fala em formas regulares, o que não é a regra."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-54": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Muitas áreas do Google Earth têm imagens de boa resolução, suficientes para mapas temáticos municipais.",
+   "B": "Errada. A plataforma permite criar marcadores, polígonos e camadas próprias.",
+   "C": "Errada. O programa mostra a data das imagens e permite ver imagens antigas.",
+   "D": "Errada. É viável, mas não apenas com a base da plataforma: ela não traz os dados próprios do município.",
+   "E": "Certa. O usuário pode juntar suas camadas, como limites, rios e zoneamento, às imagens do globo virtual e montar os mapas."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-55": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Nenhuma técnica elimina a incerteza dos dados. Sempre há erro de medição e de interpretação.",
+   "B": "Certa. O geoprocessamento transforma muitos dados complexos, de áreas extensas, em mapas precisos que podem ser refeitos e comparados ao longo do tempo.",
+   "C": "Errada. Dados gratuitos ajudam, mas são uma fonte possível, e não a principal vantagem da técnica.",
+   "D": "Errada. O trabalho de campo continua necessário para confirmar o que os mapas mostram.",
+   "E": "Errada. Produzir e interpretar esses mapas exige conhecimento técnico."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-57": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O receptor precisa captar o sinal dos satélites. Túneis, cavernas, água ou mata muito fechada podem bloquear o sinal, e a posição não é registrada.",
+   "B": "Errada. O sistema usa um horário próprio e funciona em qualquer fuso.",
+   "C": "Errada. O sinal é de rádio e chega de dia ou de noite.",
+   "D": "Errada. Os satélites cobrem a Terra toda, e cruzar o Equador não atrapalha.",
+   "E": "Errada. A cobertura é mundial e não depende do país do dono do equipamento."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-58": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Buffer zone é a faixa de distância em torno de uma feição, e não o lugar onde os pontos se juntam.",
+   "B": "Errada. Centroide é o ponto central de um polígono ou de um conjunto de pontos.",
+   "C": "Certa. Hotspot, ou \"ponto quente\", é a região com alta concentração de ocorrências, como as áreas em que os lobos mais apareceram.",
+   "D": "Errada. Kernel é o método que calcula a densidade dos pontos. A região de alta densidade que ele revela é o hotspot.",
+   "E": "Errada. Outlier é o ponto isolado, fora do padrão, o oposto de concentração."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-59": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Pares de pontos isolados não mostram o traçado nem a ligação entre os trechos.",
+   "B": "Errada. A matriz de adjacências só diz quem se liga a quem, sem guardar a forma e a posição de cada trecho no terreno.",
+   "C": "Errada. Nuvem de pontos serve para representar superfícies medidas, como o relevo captado por laser.",
+   "D": "Errada. Sem topologia, o sistema vê linhas soltas e não sabe que um trecho deságua no outro.",
+   "E": "Certa. O vetor desenha a linha de cada trecho, e a topologia guarda como eles se ligam. Assim dá para seguir o caminho de um poluente rio abaixo."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-60": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A matriz serve para hidrelétricas, mas não só para elas.",
+   "B": "Errada. Ela é usada para avaliar projetos e atividades, e não para criar novos métodos de avaliação.",
+   "C": "Errada. Pode ser usada numa pequena indústria, mas não se limita a impactos pequenos e localizados.",
+   "D": "Errada. Também se aplica à agricultura, mas a densidade populacional não define seu uso.",
+   "E": "Certa. A matriz cruza as ações do projeto com os fatores ambientais. Como linhas e colunas podem ser adaptadas, ela serve a projetos de qualquer porte."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-61": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A foto comum de drone mostra detalhes, mas não mede deslocamentos de milímetros com segurança.",
+   "B": "Certa. A interferometria compara a fase do sinal de radar em passagens diferentes e percebe movimentos de milímetros em áreas extensas.",
+   "C": "Errada. O Lidar mede bem o relevo, mas sua precisão costuma ser de centímetros.",
+   "D": "Errada. O nivelamento é muito preciso, mas é feito ponto a ponto, o que não é prático numa barragem de grande extensão.",
+   "E": "Errada. O receptor de satélite mede apenas os pontos em que é instalado, sem cobrir a estrutura inteira."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-62": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O EIA é o estudo completo, que analisa o projeto, suas alternativas e a área de influência. É nele que se vê se a mineração é compatível com áreas protegidas e terras indígenas.",
+   "B": "Errada. O PCA detalha as medidas de controle de um projeto já avaliado, e não sua compatibilidade com o local.",
+   "C": "Errada. O PEA trata de ações educativas com trabalhadores e comunidades.",
+   "D": "Errada. O RCA é um estudo mais simples, pedido quando o EIA não é exigido.",
+   "E": "Errada. O RIMA apresenta as conclusões do EIA em linguagem acessível. A análise em si é feita no EIA."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-63": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O drone ajuda, mas não substitui por completo a visita ao local.",
+   "B": "Errada. A burocracia depende das normas e dos órgãos, e não da forma de captar imagens.",
+   "C": "Errada. Vídeo promocional é divulgação e não tem função no licenciamento.",
+   "D": "Certa. O drone voa quando se precisa e registra o terreno com detalhe e imagens recentes, o que serve ao monitoramento ambiental.",
+   "E": "Errada. Pode haver economia, mas esse é um efeito possível. A função principal é obter imagens detalhadas e atuais."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-64": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A anamorfose deforma o tamanho das áreas conforme o valor do dado, o que atrapalha ver a distribuição real no terreno.",
+   "B": "Errada. Pontos soltos e irregulares mostram valores em alguns locais, sem dar visão contínua da irradiação.",
+   "C": "Errada. A grade regular guarda valores para cálculo, mas é menos direta para quem lê o mapa.",
+   "D": "Certa. A irradiação varia de forma contínua. As isolinhas unem os pontos de mesmo valor e mostram com clareza onde ela é maior ou menor.",
+   "E": "Errada. A rede triangular é usada para modelar superfícies como o relevo, e não para apresentar o resultado ao público."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-65": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Tirar nuvens é só um preparo da imagem. Não mostra se alguma atividade descumpre a lei.",
+   "B": "Certa. Monitorar é acompanhar no tempo. Comparar imagens de várias datas revela mudanças na área, como desmate ou construção em local proibido.",
+   "C": "Errada. Adquirir e catalogar imagens forma um acervo, mas sem análise não há controle.",
+   "D": "Errada. Sobrepor arquivos já existentes gera um retrato da situação, sem acompanhar a mudança.",
+   "E": "Errada. Integrar imagens e dados socioambientais é útil para conhecer a área, mas a opção não fala em acompanhamento ao longo do tempo, que é o que o monitoramento pede."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-66": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Voar abaixo das nuvens é uma vantagem do drone. O satélite óptico é que sofre com elas.",
+   "B": "Certa. O drone é leve e balança com o vento, o que pode prejudicar as imagens. O satélite segue uma órbita estável.",
+   "C": "Errada. Escolher o dia, a altura e a rota do voo é um ponto forte do drone.",
+   "D": "Errada. O drone gera modelos 3D detalhados do terreno, o que ajuda muito depois de um deslizamento.",
+   "E": "Errada. Por voar baixo, o drone mostra detalhes menores que os das imagens de satélite. É vantagem."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-67": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Azul e verde não bastam: falta o infravermelho, faixa em que a planta saudável mais reflete.",
+   "B": "Errada. O vermelho ajuda, mas o azul não substitui o infravermelho próximo.",
+   "C": "Errada. Essas são as três cores da luz visível. Sem o infravermelho, perde-se o melhor sinal do vigor da planta.",
+   "D": "Errada. O vermelho está certo, mas o par ideal para ele é o infravermelho, e não o verde.",
+   "E": "Certa. A planta sadia absorve o vermelho na fotossíntese e reflete muito o infravermelho próximo. Índices como o NDVI comparam essas duas faixas para medir a vegetação."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-68": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A IoT funciona de forma automática e reduz a necessidade de pessoas operando.",
+   "B": "Certa. Comprar e instalar sensores, rede e sistemas pode custar caro, e isso pode impedir o projeto logo no início.",
+   "C": "Errada. A precisão na coleta é um benefício da IoT.",
+   "D": "Errada. Medir várias variáveis ao mesmo tempo é um ponto forte, não uma limitação.",
+   "E": "Errada. Reunir dados de várias fontes num só lugar é um ganho da integração com o SIG."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-69": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O OpenLS trata de serviços de localização, como rotas e endereços. Não faz parte da SWE.",
+   "B": "Errada. O OpenSearch serve para buscar dados em catálogos, como os de observação da Terra.",
+   "C": "Errada. O WFS entrega feições vetoriais pela internet e é outro padrão do OGC, fora da SWE.",
+   "D": "Errada. O WMS entrega mapas prontos em forma de imagem e também está fora da SWE.",
+   "E": "Certa. O WNS é o serviço de notificação ligado à SWE. Ele troca avisos entre usuários e serviços de sensores, o que combina com a IoT."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-70": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O desvio-padrão mostra a distância em relação à média e funciona melhor com dados de distribuição normal, o que não é comum na declividade.",
+   "B": "Errada. Intervalos fixos são definidos sem olhar os dados e podem separar valores parecidos.",
+   "C": "Errada. Intervalos iguais podem deixar classes quase vazias e outras cheias demais.",
+   "D": "Errada. Os quantis põem a mesma quantidade de dados em cada classe e podem juntar valores bem diferentes.",
+   "E": "Certa. As quebras naturais procuram os saltos nos próprios dados: juntam valores parecidos e separam os diferentes. Assim os valores observados ficam mais bem representados."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-71": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. As algas têm clorofila e outros pigmentos que refletem e absorvem faixas próprias da luz. As imagens multiespectrais separam essas faixas e permitem detectar a floração.",
+   "B": "Errada. O termo é genérico demais: uma imagem óptica comum pode não ter as bandas necessárias para separar os pigmentos.",
+   "C": "Errada. A imagem térmica mostra a temperatura da água, e não a presença de algas.",
+   "D": "Errada. O Lidar mede distâncias e relevo com laser.",
+   "E": "Errada. O radar responde à rugosidade da superfície e não identifica pigmentos."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-73": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O RTK corrige a posição em tempo real, com precisão de centímetros. Cada foto já é gravada com a coordenada precisa durante o voo.",
+   "B": "Errada. O NTRIP é um protocolo para enviar correções pela internet. Ele pode apoiar o RTK, mas não é método de posicionamento.",
+   "C": "Errada. O PPP costuma ser aplicado depois da coleta ou exige tempo para atingir boa precisão.",
+   "D": "Errada. RINEX é um formato de arquivo para trocar dados de receptores.",
+   "E": "Errada. O DGPS corrige a posição, mas com precisão menor, em geral de decímetros a metros."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-74": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Navegação no trânsito urbano não monitora área protegida.",
+   "B": "Errada. Delimitar lotes de habitação é uso urbano, sem ligação com o monitoramento ambiental.",
+   "C": "Errada. A visita presencial, sozinha, não usa geoprocessamento.",
+   "D": "Errada. O alerta fala da expansão agrícola perto das APPs, e não da vigilância direta das áreas protegidas. A banca preferiu a aplicação mais consolidada.",
+   "E": "Certa. Comparar imagens de satélite de datas diferentes e detectar mudanças mostra onde houve desmatamento nas áreas protegidas."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-75": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A temperatura do solo só apareceria num mapa feito para esse tema. Não é a vantagem geral.",
+   "B": "Certa. O mapa temático destaca uma variável escolhida, como o teor de um contaminante, e mostra em detalhe como ela se distribui.",
+   "C": "Errada. Quem mede no local são sensores e amostras. O mapa apresenta o resultado.",
+   "D": "Errada. Pode haver ganho de tempo, mas o que distingue o mapa temático é mostrar a variável no espaço.",
+   "E": "Errada. O mapa indica áreas de risco, mas não prevê quando um desastre vai ocorrer."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-76": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O pluviômetro mede a chuva em um ponto e não mostra a extensão da área atingida.",
+   "B": "Certa. Imagens de satélite e sensoriamento remoto cobrem grandes áreas e mostram onde houve alagamento ou deslizamento, o que ajuda na decisão rápida.",
+   "C": "Errada. A temperatura do solo não revela a área afetada por enchente ou deslizamento.",
+   "D": "Errada. O sensor de umidade ajuda a alertar sobre o risco, mas mede só o local onde está.",
+   "E": "Errada. A meteorologia prevê a chuva, e não mapeia o estrago no terreno."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-77": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O padrão do vento, sozinho, não identifica as encostas sujeitas à erosão.",
+   "B": "Errada. Barreira é obra de contenção, uma resposta ao problema, e não método de identificação.",
+   "C": "Errada. A qualidade do ar não tem relação com a erosão do solo.",
+   "D": "Errada. As entrevistas podem complementar, mas não são o método técnico mais usado.",
+   "E": "Certa. O modelo digital de elevação permite calcular declividade e comprimento das encostas, fatores que indicam onde a água arrasta mais solo."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-78": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Medir a qualidade do ar é trabalho de sensores, sem análise espacial na descrição.",
+   "B": "Errada. Coletar solo para laboratório é trabalho de campo.",
+   "C": "Certa. O geoprocessamento cruza relevo, uso do solo e chuva e gera mapas das áreas mais sujeitas a deslizamento.",
+   "D": "Errada. Entrevista com moradores é método social de pesquisa.",
+   "E": "Errada. Construir barreiras é obra de engenharia."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-79": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A média móvel suaviza os valores e apaga justamente as mudanças bruscas.",
+   "B": "Errada. A grade regular tem células de tamanho fixo e interpola entre os pontos, o que arredonda as quebras do terreno.",
+   "C": "Certa. A malha de triângulos usa os próprios pontos medidos como vértices. Como eles foram escolhidos nas quebras do relevo, elas ficam bem representadas.",
+   "D": "Errada. Uma equação polinomial ajusta uma superfície lisa e perde as descontinuidades.",
+   "E": "Errada. As splines criam superfícies suaves, boas para relevo contínuo, não para mudanças abruptas."
+  },
+  "em": "2026-12-28"
+ },
+ "820f8af041c9-80": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O valor 2.000 m³ equivale a uma lâmina de só 20 metros numa única célula de 100 m². Faltam as demais.",
+   "B": "Certa. A banca toma a cota 60 m como nível do reservatório cheio. A espessura em cada célula é 60 menos a altitude: 20, 20, 30 e 20, que somam 90 m. Cada célula tem 100 m², e 90 x 100 = 9.000 m³.",
+   "C": "Errada. O valor 15.000 m³ resulta de somar as altitudes do fundo (40 + 40 + 30 + 40 = 150) e multiplicar por 100, em vez de usar a diferença até 60 m.",
+   "D": "Errada. O valor 17.000 m³ passa dos 9.000 m³ que cabem acima do fundo, até a cota 60 m, nas quatro células do reservatório.",
+   "E": "Errada. O volume de 22.000 m³ exigiria 220 m somados nas quatro células. A soma das espessuras é de 90 m."
+  },
+  "em": "2026-12-28"
+ }
+}
