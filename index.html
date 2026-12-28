@@ -2536,7 +2536,7 @@ function vStart(id){
 function vestLines(items,w,h,page,index){
  const words=items.filter(x=>x.str?.trim()).map(x=>({x:x.transform[4],y:h-x.transform[5],s:x.str.trim().replace(/\u00ad/g,''),size:x.height||10,end:x.transform[4]+x.width})).filter(x=>x.y>h*.029&&x.y<h*.961&&x.x>=0&&x.x<w)
  const wide=words.filter(x=>x.x<w*.42&&x.end>w*.56&&x.s.length>10).length
- const columns=index<=3||(!wide&&index<6&&words.some(x=>x.x>=w*.49&&x.x<w*.62&&/^(?:quest|[a-e]\)|\([a-e]\))/i.test(x.s)))
+ const columns=index<=3||index===13||(!wide&&index<6&&words.some(x=>x.x>=w*.49&&x.x<w*.62&&/^(?:quest|[a-e]\)|\([a-e]\))/i.test(x.s)))
  const out=[]
  for(let c=0;c<(columns?2:1);c++){
   const col=words.filter(x=>!columns||Number(x.x>=w*.496)===c).sort((a,b)=>a.y-b.y)
@@ -2551,7 +2551,7 @@ function vestLines(items,w,h,page,index){
    r.x=r.words[0].x;r.size=Math.max(...r.words.map(x=>x.size))
    r.s=r.words.map((x,i)=>((i&&x.x-r.words[i-1].end>1.1)?' ':'')+x.s).join('').replace(/\s+/g,' ').trim()
    if(/Concurso Vestibular FUVEST|^Vestibular de Medicina|^LC\s*[\-–]|^CH\s*[\-–]|^CN\s*[\-–]|^MT\s*[\-–]|^CADERNO \d+|^Página \d+ de /i.test(r.s))continue
-   const label=r.s.normalize('NFKC').replace(/[\s_–—•|\u200b-\u200f]+/g,'').match(/^(?:quest[aã]o(?:n[º°.]?)?)?0*(\d{1,3})[.):-]?$/i)
+   const label=r.s.normalize('NFKC').replace(/[{}\s_–—•|\u200b-\u200f]+/g,'').match(/^(?:quest[aã]o(?:n[º°.]?)?)?0*(\d{1,3})[.):-]?$/i)
    if(label&&(r.x-r.left<w*.18||/quest/i.test(r.s))&&(/quest/i.test(r.s)||index<=3&&r.size>=6))r.n=Number(label[1])
    out.push(r)
   }
@@ -2707,7 +2707,7 @@ async function vFill(host,q,pg,doc){
   if(data.intro.length)body.innerHTML='<aside>'+vTextLines(data.intro)+'</aside>'
   if(data.scan)await vPictures(body,data.scan,doc,'Enunciado e alternativas da questão '+q.n)
   else{
-   const visual=vVisual(data.parts)||!data.prompt.length
+   const visual=vVisual(data.parts)||!data.prompt.length||data.prompt.some(r=>/na figura|no esquema|no gráfico|na imagem|na tabela|na tirinha|na charge|mapa a seguir|gráfico a seguir/i.test(r.s))
    if(visual)await vPictures(body,data.parts,doc,'Enunciado original com elementos gráficos da questão '+q.n)
    else body.insertAdjacentHTML('beforeend',vTextLines(data.prompt))
   }
@@ -2734,18 +2734,7 @@ async function vFill(host,q,pg,doc){
   if(!host.isConnected)return
   body.setAttribute('aria-busy','false')
   body.innerHTML='<p>Não foi possível separar esta questão com segurança. Tente novamente ou selecione o caderno original no seu dispositivo.</p><button type="button" class="shortbtn">Tentar novamente</button> <label class="vFile">Selecionar PDF<input type="file" accept="application/pdf" hidden></label>'
-  const note=document.createElement('small')
-  note.style.cssText='display:block;margin-top:18px;font-size:13px;color:#49655b'
-  const sample=doc?.pages?.get(pg||(q.n<7?2:4))||[]
-  note.textContent=!doc?'O caderno não foi recebido da instituição.':('Caderno com '+doc.pdf.numPages+' páginas · '+sample.length+' linhas na página de referência · Questões reconhecidas: '+(sample.filter(r=>r.n).map(r=>r.n).join(', ')||'nenhuma'))
-  body.append(note)
-  if(sample.length){
-   const info=document.createElement('details')
-   const label=document.createElement('summary');label.textContent='Conferir a leitura do texto'
-   const text=document.createElement('p')
-   text.textContent=sample.slice(0,110).map(r=>r.s).join('\n')
-   info.append(label,text);body.append(info)
-  }
+  if(!doc)body.querySelector('p').textContent='O caderno oficial não respondeu. Tente novamente ou selecione a prova original para ler as questões aqui.'
   body.querySelector('button').onclick=()=>vQuestion()
   body.querySelector('input').onchange=async ev=>{
    const file=ev.target.files[0];if(!file)return

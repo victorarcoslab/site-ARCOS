@@ -5,8 +5,8 @@ const html=fs.readFileSync('public/index.html','utf8')
 const engine=html.slice(html.indexOf('function vestLines('),html.indexOf('const vDocs='))
 const {vestLines,vestSplit}=Function(engine+';return {vestLines,vestSplit}')()
 const w=(str,x,y)=>({str,width:str.length*4,height:10,transform:[10,0,0,10,x,840-y]})
-const left=['08','Comando de teste','(A) uma','continuação','(B) duas','(C) três']
-const right=['(D) quatro','(E) cinco','09','Outra questão']
+const left=['{08}','Comando de teste','(A) uma','continuação','(B) duas','(C) três']
+const right=['(D) quatro','(E) cinco','{09}','Outra questão']
 const lines=vestLines([...left.map((s,i)=>w(s,35,70+i*15)),...right.map((s,i)=>w(s,315,70+i*15))],600,840,4,0)
 const q=vestSplit(lines,8,5,4)
 assert.deepEqual(q.blocks.map(b=>b.text),['uma continuação','duas','três','quatro','cinco'])
