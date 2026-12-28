@@ -1,0 +1,33 @@
+[
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-27",
+    "id": "inep-enem-2024-regular-d2-azul7-137",
+    "area": "administracao",
+    "numero": 137,
+    "pagina": 16,
+    "disciplina": "Matemática",
+    "assunto": "Estatística",
+    "subassunto": "Média aritmética",
+    "correta": "B",
+    "comentarios": {
+      "A": "Se a média correta fosse 4, a soma seria 16. Dividir por 5 daria 3,2 e a diferença seria 0,8.",
+      "B": "Com soma S, a diferença entre as médias é S/4 − S/5 = S/20. Igualar a diferença a 1 dá S = 20 e a média correta é 20/4 = 5.",
+      "C": "A média 6 exigiria soma 24. A divisão por 5 daria 4,8, com diferença de 1,2.",
+      "D": "Uma média de 19 corresponderia a soma 76. O erro seria de 3,8 unidades.",
+      "E": "Com média 21, a soma seria 84. Dividir por 5 daria 16,8, uma diferença de 4,2."
+    }
+  }
+]

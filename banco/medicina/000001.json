@@ -1,0 +1,33 @@
+[
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-27",
+    "id": "inep-enem-2024-regular-d2-azul7-115",
+    "area": "medicina",
+    "numero": 115,
+    "pagina": 9,
+    "disciplina": "Biologia",
+    "assunto": "Biologia celular",
+    "subassunto": "Citoesqueleto e movimento ameboide",
+    "correta": "C",
+    "comentarios": {
+      "A": "Vacúolos participam da digestão ou do equilíbrio osmótico. A formação de pseudópodes depende de outra estrutura.",
+      "B": "Mitocôndrias fornecem energia para vários processos. O efeito específico da citocalasina B é sobre a organização da actina.",
+      "C": "A actina forma microfilamentos. A droga dificulta seu alongamento, o que compromete tanto a forma da ameba quanto a extensão de pseudópodes.",
+      "D": "O DNA contém instruções para a síntese de proteínas. A droga interfere diretamente na montagem do citoesqueleto.",
+      "E": "A membrana acompanha as mudanças de forma. A força que produz as projeções depende dos filamentos de actina."
+    }
+  }
+]
