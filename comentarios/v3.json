@@ -1,0 +1,508 @@
+{
+ "v3-2": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Gramíneas precisam de um pouco de solo para as raízes. Só chegam depois dos pioneiros.",
+   "B": "Arbustos aparecem mais tarde, quando já existe solo formado.",
+   "C": "Liquens, união de fungo e alga ou cianobactéria, grudam na rocha nua, suportam a seca e liberam ácidos que ajudam a formar solo.",
+   "D": "Pteridófitas têm raízes e precisam de solo úmido. Não vivem direto na rocha seca.",
+   "E": "Briófitas costumam vir logo depois dos liquens, quando já há alguma umidade e matéria orgânica."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-3": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com o acúmulo de matéria orgânica, a lagoa ganha nutrientes. Ela não continua oligotrófica, que é pobre em nutrientes.",
+   "B": "A sucessão continua: a lagoa segue ficando mais rasa, por isso não é um estado definitivo.",
+   "C": "A lagoa vai sendo aterrada, vira brejo ou pântano e, por fim, é ocupada por plantas terrestres.",
+   "D": "As árvores são a última etapa. Antes vêm as plantas aquáticas, as do brejo e as rasteiras.",
+   "E": "O campo é uma fase de passagem. Com o tempo podem chegar arbustos e árvores."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-4": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A fotossíntese tira CO₂ do ar para formar matéria orgânica. Respirar, decompor e queimar devolvem esse CO₂.",
+   "B": "A respiração, de plantas e de animais, libera CO₂. Não retira.",
+   "C": "Queimar combustíveis fósseis lança CO₂ no ar e aumenta a sua quantidade.",
+   "D": "Os decompositores quebram a matéria morta e liberam CO₂. Quem fixa CO₂ são os produtores.",
+   "E": "Ao comer, o animal recebe carbono já em matéria orgânica. Quem retira CO₂ do ar é a fotossíntese."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-5": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A glicose é produzida na fotossíntese. Ela é quebrada na respiração, que consome oxigênio.",
+   "B": "Na fase clara, a luz leva à quebra da água, e dela vem o O₂ liberado.",
+   "C": "O CO₂ é usado para montar açúcar na fase química. O oxigênio liberado não vem dele.",
+   "D": "A respiração consome O₂ e ocorre nas mitocôndrias. Os estômatos só deixam os gases passar.",
+   "E": "Os carotenoides ajudam a captar luz e protegem a clorofila. Não liberam oxigênio."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-6": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O tripomastigota é a forma alongada, com flagelo, que circula no sangue e invade as células.",
+   "B": "Estreptococos são bactérias, não uma forma do protozoário.",
+   "C": "Espiroquetas são bactérias em espiral, como a que causa a sífilis.",
+   "D": "Príon é uma proteína alterada que causa doenças do cérebro.",
+   "E": "Bacilo é uma bactéria em forma de bastão."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-7": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"Plasmiotécnica\" não é o nome de uma técnica. O plasmídeo é só o DNA circular usado para levar o gene.",
+   "B": "\"Genoplastia\" não é o nome da técnica que une DNA de origens diferentes.",
+   "C": "\"Cromoplastia\" não é uma técnica de união de DNA. O prefixo só lembra cor ou cromossomo.",
+   "D": "A técnica junta DNA de fontes diferentes, como o gene humano da insulina em um plasmídeo de bactéria: é o DNA recombinante.",
+   "E": "\"Cariotécnica\" lembra cariótipo, que é o estudo dos cromossomos, não a união de genes."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-8": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O frasco tinha contato com o ar, e o caldo continuava estéril. A falta de gás não era a explicação.",
+   "B": "O pescoço curvo prendia poeira e micróbios. Só quando eles chegavam ao caldo é que ele estragava.",
+   "C": "O caldo fervido ainda podia dar vida: bastava quebrar o pescoço para os micróbios crescerem.",
+   "D": "É a ideia da abiogênese, que Pasteur derrubou. O caldo estéril ficou sem vida.",
+   "E": "O aquecimento matava os micróbios do caldo. Não criava vida."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-9": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Neodarwinismo fala em mutação e recombinação (III), Lamarck em uso e desuso (I) e Darwin em seleção natural (II).",
+   "B": "Acerta o neodarwinismo, mas troca Lamarck e Darwin: uso e desuso é de Lamarck.",
+   "C": "Liga o neodarwinismo ao uso e desuso (I), ideia de Lamarck.",
+   "D": "Coloca mutações e recombinação (III) em Lamarck, que é anterior à genética.",
+   "E": "A luta pela vida sem falar de genes (II) é de Darwin. O neodarwinismo inclui a genética (III)."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-10": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O gametófito é haploide (n). Diploide é o esporófito.",
+   "B": "Pteridófitas, como as samambaias, têm vasos condutores. Avasculares são as briófitas.",
+   "C": "As gimnospermas, como o pinheiro, têm sementes nuas, sem fruto em volta.",
+   "D": "Musgos são briófitas. Angiospermas são as plantas com flor e fruto.",
+   "E": "O anterídio produz os gametas masculinos. Os femininos são feitos no arquegônio."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-11": {
+  "resposta": "A",
+  "motivos": {
+   "A": "n = c/v, então v = c/n = c ÷ (4/3) = (3/4)·c.",
+   "B": "Seria uma velocidade maior do que a da luz no vácuo, o que não ocorre.",
+   "C": "A frequência não muda quando a luz passa de um meio para outro.",
+   "D": "Na água ou em outro meio, o comprimento de onda diminui: λ = λ₀/n, ou 3/4 do valor no vácuo.",
+   "E": "O fator 3/4 está certo, mas ele indica um comprimento menor. A frase diz \"maior\", o que é contraditório."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-12": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A I é falsa: o Sol fica em um dos focos da elipse, não no centro. A II também é falsa.",
+   "B": "A II é falsa: o planeta é mais rápido quando está mais perto do Sol.",
+   "C": "III, IV e V estão certas. Se T²/r³ = 4π²/(G·M), a constante é inversamente proporcional à massa do astro central.",
+   "D": "A IV está certa, mas a III e a V também.",
+   "E": "A V está certa, mas a III e a IV também."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-13": {
+  "resposta": "B",
+  "motivos": {
+   "A": "40% daria 6,4 kW de saída, mas sobram 8 kW depois das perdas.",
+   "B": "Perdas: 0,8 + 7,2 = 8 kW. Saída: 16 − 8 = 8 kW. Rendimento: 8/16 = 50%.",
+   "C": "60% exigiria 9,6 kW de saída, mais do que os 8 kW que restam.",
+   "D": "70% exigiria perdas de só 4,8 kW, e elas somam 8 kW.",
+   "E": "80% exigiria perdas de só 3,2 kW, menos do que as perdas por aquecimento sozinhas."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-14": {
+  "resposta": "D",
+  "motivos": {
+   "A": "É mil vezes maior do que o resultado: a volta completa dura cerca de 10⁻⁸ s, e nesse tempo o próton anda poucos centímetros.",
+   "B": "É cem vezes maior do que o resultado, por erro nas potências de 10.",
+   "C": "É dez vezes maior do que o resultado. Confira T = 2πm/(qB) = π × 10⁻⁸ s.",
+   "D": "Velocidade ao longo do campo: 4 × 10⁶ × cos 60° = 2 × 10⁶ m/s. Período: 2πm/(qB) = π × 10⁻⁸ s. Passo: 0,02π, em metros. A prova imprime \"πs\", mas passo é uma distância.",
+   "E": "É dez vezes menor do que o resultado, também por erro na potência de 10."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-15": {
+  "resposta": "E",
+  "motivos": {
+   "A": "50 cm² seria só dobrar a área. A ampliação muda de um lado para o outro do quadrado.",
+   "B": "A imagem é um trapézio de bases 10 e 5 e altura 10, o que não dá 60.",
+   "C": "65 cm² não corresponde ao trapézio formado, cuja área é (10 + 5) × 10/2.",
+   "D": "70 cm² fica perto, mas as posições exatas das imagens levam a outro valor.",
+   "E": "O lado a 15 cm forma imagem a 30 cm, com 10 cm de altura. O lado a 20 cm forma imagem a 20 cm, com 5 cm. O trapézio tem área (10 + 5) × 10/2 = 75 cm²."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-16": {
+  "resposta": "D",
+  "motivos": {
+   "A": "2,5 mol é mais do que a soma dos reagentes permite formar.",
+   "B": "1,5 mol exigiria 2,25 mol de Cl₂, e só há 0,6 mol.",
+   "C": "0,6 mol seria o resultado se o alumínio fosse o limitante, mas o cloro acaba antes.",
+   "D": "2 Al + 3 Cl₂ → 2 AlCl₃. O Cl₂ limita: 0,6 × 2/3 = 0,4 mol de AlCl₃.",
+   "E": "2 mol é só o coeficiente da equação, não a quantidade formada aqui."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-17": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A maioria das partículas alfa passou direto. E os elétrons são leves demais para repeli-las.",
+   "B": "É o modelo de Thomson, que o experimento derrubou.",
+   "C": "Poucas partículas desviaram muito, sinal de um núcleo pequeno, denso e positivo no centro do átomo.",
+   "D": "O modelo tinha limites: não explicava por que os elétrons não caem no núcleo.",
+   "E": "O núcleo foi descrito como positivo, por isso repele as partículas alfa."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-18": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A I é falsa: o titânio é [Ar] 4s² 3d², com só 2 elétrons no quarto nível.",
+   "B": "A I é falsa, pois o titânio tem 2 elétrons no nível 4, e a II, que é verdadeira, ficou de fora.",
+   "C": "Os representativos terminam em s ou p (II), e os halogênios têm valência ns² np⁵ (III). As duas estão certas.",
+   "D": "A II está certa, mas a III também: flúor, cloro, bromo e iodo têm 7 elétrons na última camada.",
+   "E": "A I é falsa: 5 elétrons no nível 4 não correspondem ao titânio, que tem 2."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-19": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Não se mede direto a energia de dois átomos isolados se ligando: ela é obtida por meios indiretos (F). Os núcleos não se fundem (F). Dupla e tripla sempre têm ligação π (V).",
+   "B": "Aceita a primeira. Não dá para juntar dois átomos isolados de hidrogênio e medir direto a energia: o valor vem de forma indireta.",
+   "C": "Aceita a segunda, mas núcleos que se fundem são fusão nuclear, não ligação química.",
+   "D": "Nega a terceira, que é verdadeira: toda ligação dupla ou tripla tem uma ligação σ e o resto π.",
+   "E": "Aceita as duas primeiras, que são falsas. A ligação se estabiliza a certa distância entre os núcleos, sem fusão."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-20": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A água é angular: o oxigênio tem dois pares de elétrons livres que empurram as ligações.",
+   "B": "Na amônia (NH₃), o nitrogênio faz três ligações e tem um par livre, o que dá a forma de pirâmide de base triangular.",
+   "C": "O CO₂ é linear, com o carbono no meio e um oxigênio de cada lado.",
+   "D": "O O₂ tem só dois átomos, então só pode ser linear.",
+   "E": "O metano (CH₄) é tetraédrico, com quatro ligações iguais."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-21": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Foi o contrário: os indígenas morriam muito com doenças trazidas da Europa, como a varíola.",
+   "B": "Portugal já comprava pessoas escravizadas na costa africana. O tráfico tinha rotas e dava grande lucro.",
+   "C": "A escravização indígena foi restringida aos poucos, com brechas como a \"guerra justa\". Não foi proibida desde o início.",
+   "D": "Havia custo de compra e de transporte, e o tráfico era um grande negócio.",
+   "E": "Os africanos vinham de muitos povos, com línguas e culturas diferentes da portuguesa."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-22": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Está correta, por isso não é a resposta: maias, astecas e incas tiveram Estados e grandes construções.",
+   "B": "Está correta: os primeiros grupos viviam de caça, pesca e coleta e mudavam de lugar.",
+   "C": "Está correta: o excedente de alimentos permitiu o surgimento de cidades, como Tenochtitlán.",
+   "D": "É a incorreta: o próprio enunciado fala em povos que \"viviam de maneiras distintas\". Havia muitas línguas, religiões e modos de vida.",
+   "E": "Está correta: houve cultivo intenso de milho, terraços, templos e pirâmides nessas regiões."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-23": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A ditadura não fez ampla reforma agrária. A concentração de terras continuou.",
+   "B": "A repressão atingiu estudantes, operários, artistas, professores, religiosos e políticos civis.",
+   "C": "O \"milagre econômico\" deu lucro a grandes empresas e atraiu capital de fora, enquanto a renda se concentrava e o povo ficava sem voz.",
+   "D": "Os presidentes eram escolhidos sem voto direto, e de 1965 a 1979 só dois partidos eram permitidos.",
+   "E": "Censura, prisões e tortura foram práticas constantes, com o AI-5 como auge."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-24": {
+  "resposta": "E",
+  "motivos": {
+   "A": "D. Pedro I enfrentou a Confederação do Equador e forte oposição, e renunciou em 1831.",
+   "B": "A Regência teve muitas revoltas, como a Cabanagem e a Farroupilha.",
+   "C": "A escravidão só acabou em 1888, e a passagem para a imigração foi lenta.",
+   "D": "A maior parte das elites agrárias se beneficiou do Império até o fim. O movimento republicano cresceu com cafeicultores paulistas, militares e setores urbanos, e muitos fazendeiros só romperam com a monarquia após a abolição.",
+   "E": "São Paulo e Minas Gerais dominaram a política da Primeira República, na chamada \"política do café com leite\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-25": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Vargas centralizou o poder, criou leis trabalhistas, incentivou a indústria e, em 1937, instaurou a ditadura do Estado Novo.",
+   "B": "Na Primeira República o voto era aberto, havia fraude, e mulheres e analfabetos não votavam.",
+   "C": "O período teve o suicídio de Vargas, a renúncia de Jânio e o golpe de 1964. Não foi estável.",
+   "D": "A República foi proclamada por militares, com pouca participação popular.",
+   "E": "O Estado Novo nasceu de um golpe, com o falso Plano Cohen, e cancelou as eleições de 1938."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-26": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Pouca indústria, muito analfabetismo e baixa renda por pessoa são os sinais clássicos do subdesenvolvimento.",
+   "B": "Os emergentes se destacam pelo crescimento econômico, não pela estagnação, e nem todos têm IDH alto.",
+   "C": "O critério é econômico e social. A Austrália é desenvolvida e fica no Hemisfério Sul.",
+   "D": "O próprio enunciado diz que a classificação \"não é estática\".",
+   "E": "\"Terceiro Mundo\" é da Guerra Fria e caiu em desuso. Hoje se fala em países em desenvolvimento ou Sul Global."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-27": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A Revolução Verde favoreceu quem podia pagar por sementes, máquinas e adubos: os grandes produtores.",
+   "B": "Os conflitos por terra continuaram e, em muitos lugares, cresceram.",
+   "C": "Quem não pôde comprar a tecnologia perdeu espaço, vendeu a terra ou saiu do campo, e as propriedades se concentraram.",
+   "D": "Foi o contrário: aumentou o uso de agrotóxicos e fertilizantes.",
+   "E": "A mecanização aumentou a produção por área, inclusive em emergentes como o Brasil."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-28": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A metrópole reúne comando político, serviços e cultura e influencia as cidades ao seu redor.",
+   "B": "Nos países centrais a urbanização começou cedo, com a Revolução Industrial.",
+   "C": "Megalópole é a união de grandes metrópoles, como entre Boston e Washington.",
+   "D": "O êxodo rural foi um dos motores dessa urbanização acelerada.",
+   "E": "Países ricos e pobres se urbanizaram em épocas, ritmos e condições diferentes."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-29": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A defesa das fronteiras e da soberania sempre foi um tema central, como na Amazônia.",
+   "B": "A partir do século XX houve várias políticas para ocupar o interior, e não só o litoral.",
+   "C": "A Amazônia recebeu estradas, a Zona Franca de Manaus e projetos militares.",
+   "D": "Polos regionais foram usados, sim, com órgãos como a Sudene e a Sudam.",
+   "E": "Levar a capital para o Centro-Oeste, em 1960, foi o maior símbolo da ocupação do interior."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-30": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A população urbana já era maioria no Censo de 1970.",
+   "B": "Entre 1950 e 1980 muita gente deixou o campo, por causa das máquinas na lavoura e dos empregos na indústria.",
+   "C": "O crescimento foi rápido e sem planejamento, com favelas, falta de saneamento e trânsito.",
+   "D": "O país tem dezenas de regiões metropolitanas, como São Paulo e Rio de Janeiro.",
+   "E": "A indústria nas cidades foi um dos principais motivos da migração."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-31": {
+  "resposta": "B",
+  "motivos": {
+   "A": "É uma ordem dura (\"e bico!\" quer dizer \"cale-se\"), não um convite para conversar.",
+   "B": "\"Bubônica\" é o nome de uma peste. Negrinha não sabia disso e gostou apenas da palavra.",
+   "C": "\"Boa senhora\" é ironia do narrador. D. Inácia maltratava a menina.",
+   "D": "Ela sabia andar, mas não deixavam. O motivo era a proibição, com a desculpa das plantas.",
+   "E": "As horas eram longas e paradas. O cuco era a sua única diversão, e não a companhia de D. Inácia."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-32": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"Assim\" não retoma \"Negrinha\". O apelido dado foi \"bubônica\".",
+   "B": "\"Perceberam-no\" se refere a ela ter achado linda a palavra, e não ao fato de ter um apelido.",
+   "C": "Quem foi tirada da lista de apelidos foi a palavra, não a menina.",
+   "D": "Foi apelidada de \"bubônica\", perceberam que ela achou linda a palavra e tiraram a palavra da lista.",
+   "E": "Nem o primeiro nem o último termo podem ser \"Negrinha\", e o segundo trata do gosto dela pela palavra."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-33": {
+  "resposta": "A",
+  "motivos": {
+   "A": "\"Gauche\" é \"esquerdo\" em francês: alguém deslocado, sem jeito, que não se encaixa.",
+   "B": "O que há é o contrário: as casas ganham ação humana, \"espiam\". É personificação, e não homens virando objetos.",
+   "C": "\"Anjo torto\" causa estranheza, sim, porque anjos costumam ser vistos como perfeitos.",
+   "D": "\"Vai, Carlos\" é uma ordem ao próprio poeta, que se chama Carlos. É imperativo, não terceira pessoa que fala de outro.",
+   "E": "O sentido é de condição: a tarde talvez fosse azul se não houvesse tantos desejos."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-34": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Incondicionalmente\" diz como os termos foram firmados. Refere-se ao verbo.",
+   "B": "\"Realmente\" reforça \"danificados\", palavra da própria frase.",
+   "C": "\"Felizmente\" mostra a opinião de quem fala sobre o fato inteiro. Não modifica uma palavra da frase.",
+   "D": "\"Apressadamente\" diz como os colaboradores foram. Refere-se ao verbo.",
+   "E": "\"Atenciosamente\" diz como devemos responder. Refere-se ao verbo."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-35": {
+  "resposta": "E",
+  "motivos": {
+   "A": "\"Mãe de todos\" quer dizer \"o maior de todos\". Não se fala da figura materna.",
+   "B": "O sentido de \"mãe\" aqui é de exagero, sem relação com carinho ou cuidado.",
+   "C": "Parte pelo todo é metonímia. A graça da tirinha está na contradição, não nisso.",
+   "D": "As palavras que se chocam são \"feliz\" e \"segunda-feira\". \"Mãe\" está só na expressão de exagero.",
+   "E": "Para Garfield, \"feliz\" não combina com \"segunda-feira\". Juntar ideias opostas em uma expressão é o oximoro."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-36": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Drummond escolheu os poemas e os dividiu em nove partes por tema, como a poesia sobre poesia e o \"estar-no-mundo\".",
+   "B": "Não segue a ordem dos livros. O poeta reagrupou os textos por assunto.",
+   "C": "Há poemas sobre a própria poesia e poemas sociais, não só de amor.",
+   "D": "Os poemas já tinham saído em livros: \"José\" é de 1942, e \"A máquina do mundo\", de 1951.",
+   "E": "A divisão é por tema, e não pela forma ou métrica dos poemas."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-37": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O Naturalismo mostra pessoas levadas pelo meio e pelo instinto, sem liberdade de escolha.",
+   "B": "O livro mostra o ambiente e a biologia moldando as pessoas, como Jerônimo, que muda ao viver no cortiço.",
+   "C": "É o contrário: o romance se apoia na ciência da época, não no misticismo.",
+   "D": "Os moradores não são heróis. O livro mostra vícios, brigas e degradação.",
+   "E": "O cortiço é tratado quase como um ser vivo, um personagem coletivo."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-38": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Está correta, por isso não é a resposta: a montagem do Teatro Oficina, em 1967, é a mais famosa.",
+   "B": "Está correta: Abelardo I é um agiota que explora os devedores e depende do capital estrangeiro.",
+   "C": "Está correta: a peça usa paródia, exagero e as ideias da Antropofagia.",
+   "D": "É a incorreta: a peça ficou cerca de trinta anos sem ser encenada. Só foi montada em 1967.",
+   "E": "Está correta: Abelardo II toma o lugar de Abelardo I, e a peça lembra o público de que é teatro."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-40": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Está correta, por isso não é a resposta: o conto mostra que a violência da escravidão continuou depois de 1888.",
+   "B": "Está correta: a ironia atinge a patroa, vista pelo padre como mulher virtuosa.",
+   "C": "É a incorreta: Lobato é do Pré-Modernismo e não foi precursor direto da Semana. Ele até criticou a arte moderna de Anita Malfatti, em 1917.",
+   "D": "Está correta: a menina é tratada como coisa, e bater nela é visto como normal.",
+   "E": "Está correta: a obra denuncia a crueldade, embora o autor tenha defendido ideias racistas e eugenistas."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Dr. Wei Zheng é quem conduziu o estudo, então não poderia ser quem \"was not involved\".",
+   "B": "A frase anterior apresenta o Dr. Andrew Freeman. \"He\" retoma esse nome.",
+   "C": "Os participantes são muitos e pediriam \"they\". E eles fizeram parte do estudo.",
+   "D": "Um centro de pesquisa pediria \"it\", não \"he\".",
+   "E": "Uma revista também pediria \"it\". Ela só publicou o estudo."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-42": {
+  "resposta": "A",
+  "motivos": {
+   "A": "\"But\" opõe a meta de 150 minutos por semana à opção mais fácil de 15 minutos por dia.",
+   "B": "\"But\" marca oposição, não harmonia. E as duas rotinas são apresentadas como diferentes.",
+   "C": "Há uma condição na frase: \"if 150 minutes is too difficult to manage\".",
+   "D": "Depois do \"but\" vem uma alternativa à recomendação, não uma concordância com ela.",
+   "E": "A frase não compara caminhada lenta e rápida. Só fala da rápida."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-43": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Quem andou devagar por mais de três horas teve redução de só 4%.",
+   "B": "O texto diz que qualquer caminhada, lenta ou rápida, traz algum benefício.",
+   "C": "O texto não exige musculação junto com a caminhada.",
+   "D": "Os participantes responderam de novo cerca de 16 anos depois, e não cinco.",
+   "E": "O texto diz: \"at least 15 minutes every day saw a nearly 20% reduction in premature death\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-44": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Esfregar os olhos é \"rubbing your eyes\".",
+   "B": "Ir ao banheiro à noite não tem relação com a palavra.",
+   "C": "Mexer as pernas sem parar lembra \"restless leg syndrome\", citada no texto como outro problema.",
+   "D": "\"Yawning\" é bocejar: abrir a boca, em geral por sono ou cansaço.",
+   "E": "Virar na cama é \"turning over\". Não é bocejar."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-45": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Essas pessoas dormem pouco. De sete a oito horas é o que os médicos recomendam.",
+   "B": "O texto diz: \"we think we’re OK when we’re really not\". Nos testes, elas cometem muitos erros.",
+   "C": "É o contrário: a sonolência está ligada a cerca de 100 mil acidentes de carro por ano.",
+   "D": "O álcool é só uma das causas citadas. Há também distúrbios do sono e remédios.",
+   "E": "Os microssonos acontecem sem a pessoa perceber, e o texto não diz que cochilos os evitam."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-47": {
+  "resposta": "D",
+  "motivos": {
+   "A": "R$ 250 seria metade do valor comum de 500, que é o gasto de Angélica.",
+   "B": "Com Bruna em 300, o valor comum seria 250, e a soma das três daria 875, e não 1.500.",
+   "C": "R$ 450 é 500 − 50. O certo é somar os 50, pois eles foram subtraídos do gasto de Bruna.",
+   "D": "Seja x o valor comum: Angélica x/2, Bruna x + 50, Cristina x + 200. A soma 2,5x + 250 = 1.500 dá x = 500. Bruna gastou R$ 550.",
+   "E": "R$ 700 é o gasto de Cristina (500 + 200)."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-48": {
+  "resposta": "E",
+  "motivos": {
+   "A": "121,35 × 12 = 1.456,2, menos do que o total de 1.539 mm.",
+   "B": "122,95 × 12 = 1.475,4, que não é a soma da tabela.",
+   "C": "124,45 × 12 = 1.493,4, abaixo da soma da tabela.",
+   "D": "126,75 × 12 = 1.521, faltando 18 mm para o total.",
+   "E": "A soma dos doze meses é 1.539 mm. Dividindo por 12, a média é 128,25 mm."
+  },
+  "em": "2026-12-28"
+ },
+ "v3-50": {
+  "resposta": "C",
+  "motivos": {
+   "A": "11 não divide 39, nem 52, nem 65 sem deixar resto.",
+   "B": "12 não divide 39 (sobram 3), nem 65 (sobram 5).",
+   "C": "39 = 3 × 13, 52 = 4 × 13 e 65 = 5 × 13. O 13 é o único divisor comum entre 10 e 20.",
+   "D": "14 não divide nenhum dos três números sem resto.",
+   "E": "15 não divide 39, nem 52, nem 65."
+  },
+  "em": "2026-12-28"
+ }
+}
