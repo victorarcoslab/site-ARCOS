@@ -34,6 +34,22 @@ Em certo ou errado, as opções são `C` e `E`, com `conteudo` vazio. Blocos: `p
 
 `publicar.cjs` interrompe a publicação se houver questão incompleta, sem conferência, sem permissão ou com gabarito diferente do catálogo.
 
+## Prova nova de vestibular
+
+Provas que não estão em `examLists` entram em `provas-medicina.js` ou `provas-administracao.js`, uma por linha:
+
+```
+{"lote":14,"areas":["medicina"],"instituicao":"ENEM","ano":"2023","etapa":"2º dia · Amarelo 5 · Natureza",
+ "descricao":"...","prova":"URL","gabarito":"URL","fonte":"URL",
+ "inicio":91,"alternativas":5,           opcionais: primeira questão (padrão 1) e quantidade de letras (padrão 5)
+ "respostas":"CAA...",                   uma letra por questão, X nas anuladas
+ "espanhol":"...","inicioEspanhol":11,   opcionais: respostas completas com espanhol e primeira questão de idioma
+ "temas":{"bio":"91-93 98"},            IDs de vNotes. Só entra no treino a questão com tema
+ "paginas":[2,2,3],"paginasEspanhol":[]} página do PDF de cada questão
+```
+
+O arquivo do lote é `questoes/v<lote>.json`. O número do lote nunca muda, porque faz parte do histórico do aluno. De 0 a 13 são do catálogo original, de 14 a 99 da frente de Medicina e de 100 a 199 da frente de Administração. Um PDF pode ter dois lotes, com questões diferentes.
+
 ## Teste
 
 `node publicar.cjs && PDFJS=/caminho/pdfjs-dist node testes/leitor.cjs capturas`. As amostras do teste não são questões de prova e não vão para `public/`.
