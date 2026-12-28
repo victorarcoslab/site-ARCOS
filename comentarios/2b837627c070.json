@@ -1,0 +1,387 @@
+{
+ "2b837627c070-51": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A regularização de edificação existente é documentada pelo Certificado de Regularização.",
+   "B": "O tapume sobre o passeio é temporário e depende de alvará de autorização.",
+   "C": "O uso temporário também depende de alvará de autorização.",
+   "D": "A reconstrução é obra, e obra depende de alvará.",
+   "E": "A reforma também é obra e depende de alvará."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-52": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A I está certa, mas a II também.",
+   "B": "A II está certa, mas a I também: o certificado vale para o imóvel como ele era quando foi aceito.",
+   "C": "A III é falsa: a autorização é dada a título precário e pode ser cancelada.",
+   "D": "Certa. O certificado perde o efeito se o imóvel muda, e o pedido de regularização admite notificação para complementar exigências.",
+   "E": "A II está certa, mas a III não. Autorização para situação temporária não é definitiva."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-53": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Dois dias é menos que o prazo dado pelo Código de Obras.",
+   "B": "Certa. Constatado o risco, o Código de Obras dá cinco dias para começar as medidas. O prazo é curto porque há perigo.",
+   "C": "Dez dias é o dobro do prazo previsto.",
+   "D": "Quinze dias não é o prazo dessa intimação.",
+   "E": "Trinta dias seria tempo demais para uma situação de risco."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-54": {
+  "resposta": "B",
+  "motivos": {
+   "A": "6 m² são 20% da área, abaixo do máximo permitido.",
+   "B": "Certa. O jirau pode ocupar até 30% da área do compartimento: 30% de 30 m² = 9 m².",
+   "C": "10 m² são um terço da área e passam do limite de 30%.",
+   "D": "12 m² são 40% da área.",
+   "E": "15 m² são metade da área."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-55": {
+  "resposta": "D",
+  "motivos": {
+   "A": "14 dados não atendem ao grau III com seis variáveis, que pede 42.",
+   "B": "21 é o resultado de 3 × 7, que corresponde ao grau I.",
+   "C": "28 é o resultado de 4 × 7, que corresponde ao grau II.",
+   "D": "Certa. No grau III, o mínimo é 6 × (k + 1), sendo k o número de variáveis independentes. Com k = 6: 6 × 7 = 42.",
+   "E": "56 seria 8 × 7, mais do que a norma exige."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-56": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Na contratação integrada, a empresa faz tudo, inclusive o projeto básico e o executivo (art. 6º, XXXII).",
+   "B": "Na semi-integrada, a Administração já entrega o projeto básico, e a empresa faz o executivo.",
+   "C": "Tarefa é a mão de obra para pequenos trabalhos, por preço certo.",
+   "D": "Na empreitada integral, a empresa entrega o empreendimento pronto para operar, mas não elabora o projeto básico.",
+   "E": "No preço global, a empresa executa a obra por preço certo e total, com projeto já definido."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-57": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. X leva a água bombeada da cisterna para cima: é o recalque. Y reúne as saídas das caixas e distribui para as colunas: é o barrilete.",
+   "B": "O ramal predial liga a rede pública ao hidrômetro. Y está no alto, junto das caixas.",
+   "C": "O alimentador predial leva a água do hidrômetro até o primeiro reservatório, e não distribui às colunas.",
+   "D": "Se a água vem bombeada da cisterna, o tubo X não é o alimentador predial.",
+   "E": "Nenhum dos dois: os trechos mostrados ficam entre a bomba, as caixas e as colunas."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-58": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Assim a lâmpada ficaria sem o retorno e o interruptor não a acenderia.",
+   "B": "A tomada ligada depois do interruptor precisa também do condutor de proteção, o terra.",
+   "C": "Certa. O interruptor precisa de fase e retorno, e a tomada do circuito 10, de fase, neutro e terra. A mesma fase serve aos dois: são quatro condutores.",
+   "D": "Só uma fase é necessária, já que tudo está no circuito 10. E falta o terra.",
+   "E": "A segunda fase sobra. A pergunta pede o que é suficiente."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-59": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Fator 1,0 indicaria tensão igual à admissível, de 120 MPa, mas a atuante é de 50 MPa.",
+   "B": "Fator 1,2 corresponderia a uma tensão de 100 MPa, o dobro da calculada.",
+   "C": "Fator 2,0 corresponderia a 60 MPa.",
+   "D": "Certa. A tensão cisalhante máxima no plano é a raiz de [(200 − 140)/2]² + 40² = √(900 + 1.600) = 50 MPa. O fator é 120 ÷ 50 = 2,4.",
+   "E": "Fator 3,0 corresponderia a 40 MPa, que é só o τxy dado, e não o valor máximo."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-60": {
+  "resposta": "E",
+  "motivos": {
+   "A": "116 kN corresponde a um oitavo do valor correto.",
+   "B": "232 kN corresponde a um quarto do valor, como se houvesse só uma barra.",
+   "C": "464 kN corresponde a duas barras, mas o pilar quadrado precisa de quatro, uma em cada canto.",
+   "D": "696 kN corresponde a três barras, em vez de quatro.",
+   "E": "Certa. O mínimo são 4 barras de 10 mm, com cerca de 3,2 cm². A norma pede área mínima de 0,15·Nd/fyd. Com fyd = 43,5 kN/cm²: Nd = 3,2 × 43,5 ÷ 0,15 ≈ 928 kN."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-62": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. No quadro da NR-4, grau de risco 2 com 501 a 1.000 empregados exige só um técnico de segurança.",
+   "B": "O engenheiro só passa a ser exigido, nesse grau de risco, com mais empregados.",
+   "C": "O enfermeiro do trabalho não é exigido nessa faixa.",
+   "D": "O técnico está certo, mas o engenheiro não é exigido com 600 empregados.",
+   "E": "O técnico está certo, mas o enfermeiro não é exigido nessa faixa."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-63": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A III também está certa: quem é do SESMT já tem essa formação.",
+   "B": "A II é falsa: no grau de risco 1, o treinamento é de 8 horas.",
+   "C": "A III está certa, mas a I também.",
+   "D": "Certa. O treinamento vem antes da posse e alcança titulares, suplentes e o representante nomeado. O integrante do SESMT é dispensado.",
+   "E": "A II é falsa: 12 horas é a carga do grau de risco 2."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-64": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A segunda e a quarta são falsas.",
+   "B": "A quarta é falsa: o dispositivo tem de estar bem visível e ao alcance de todos.",
+   "C": "Certa. O botão de emergência manda em todos os outros e é um reforço das proteções. Não serve para ligar a máquina e não pode ficar escondido.",
+   "D": "Está invertido: a primeira e a terceira é que são verdadeiras.",
+   "E": "A primeira e a terceira são verdadeiras, conforme a NR-12."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-65": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A categoria I exigiria, para o ar comprimido, o grupo 1, de maior risco.",
+   "B": "A categoria II exigiria o grupo 2, com produto P × V de pelo menos 30.",
+   "C": "Certa. Ar comprimido é fluido de classe C. P × V = 1,5 × 10 = 15, que está entre 2,5 e 30: grupo 3. No cruzamento da tabela, categoria III.",
+   "D": "A categoria IV seria a do grupo 4, com P × V abaixo de 2,5.",
+   "E": "A categoria V seria a do grupo 5, com P × V abaixo de 1."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-66": {
+  "resposta": "D",
+  "motivos": {
+   "A": "105 dB(C) está abaixo até do limite de tolerância.",
+   "B": "115 dB(A) é o valor de risco grave para ruído contínuo, e não de impacto.",
+   "C": "120 dB(C) é o limite de tolerância nesse circuito. O risco grave vem acima disso.",
+   "D": "Certa. O Anexo 2 da NR-15 trata como risco grave e iminente os níveis acima de 130 dB(C) no circuito FAST.",
+   "E": "140 dB é o valor para o circuito linear, com resposta para impacto."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-67": {
+  "resposta": "E",
+  "motivos": {
+   "A": "10% é o grau mínimo da insalubridade, calculado de outra forma.",
+   "B": "15% não corresponde a adicional previsto para explosivos.",
+   "C": "20% é o grau médio da insalubridade.",
+   "D": "25% não é percentual de periculosidade.",
+   "E": "Certa. Explosivos geram periculosidade: 30% sobre o salário, sem gratificações, prêmios e participação nos lucros (CLT, art. 193, § 1º)."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-68": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O ruído está certo, mas 16 °C é frio demais para o conforto previsto.",
+   "B": "Certa. A NR-17 traz ruído de fundo de até 65 dB(A) e temperatura entre 18 °C e 25 °C em ambientes climatizados.",
+   "C": "O ruído está certo, mas o mínimo é 18 °C, e não 20 °C.",
+   "D": "80 dB(A) é muito para trabalho intelectual. O valor de conforto é 65 dB(A).",
+   "E": "Os dois valores estão errados: são 65 dB(A) e 18 °C."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-70": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A segunda e a quarta são falsas pelo alinhamento, que se vê na figura.",
+   "B": "A primeira é falsa: o título está em negrito e centralizado, mas a fonte não é Calibri.",
+   "C": "A segunda é falsa: o trecho 2 não está alinhado à direita, pois todas as linhas começam na margem esquerda.",
+   "D": "A quarta é falsa: o trecho 4 está justificado, com as duas margens retas.",
+   "E": "Certa. Só a terceira vale: o trecho 3 é um link azul sublinhado, encostado na margem direita."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-71": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O símbolo de radiação é o trevo de três pás.",
+   "B": "Certa. A caveira com ossos cruzados avisa de substância tóxica, que pode envenenar.",
+   "C": "Explosivos são indicados por uma bomba ou objeto explodindo.",
+   "D": "Corrosivos são indicados por um líquido caindo sobre a mão e um material.",
+   "E": "Inflamáveis são indicados por uma chama."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-72": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Esse valor fica abaixo da cota de O, mas B está mais alto que O.",
+   "B": "Também fica abaixo de O. A leitura menor em B mostra que o terreno ali é mais alto.",
+   "C": "312,10 m é a cota do ponto A: 313,50 − 1,40.",
+   "D": "Certa. A linha de visada está a 312,40 + 1,10 = 313,50 m. Descontando a leitura em B: 313,50 − 0,85 = 312,65 m.",
+   "E": "313,50 m é a altura da linha de visada. Falta descontar a leitura na mira."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-73": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Com 2,36 m de altura, a galeria teria 11,1 m² de seção, e são necessários 38,4 m².",
+   "B": "Com 2,84 m, a seção seria de 16,1 m², menos da metade do necessário.",
+   "C": "Com 3,48 m, a seção seria de 24,2 m².",
+   "D": "Com 3,92 m, a seção seria de 30,7 m², ainda insuficiente.",
+   "E": "Certa. Q = 0,20 × 120 mm/h × 6 km² = 40 m³/s. Com 120%, são 48 m³/s. Área: 48 ÷ 1,25 = 38,4 m². Como a base é 2h, 2h² = 38,4 e h ≈ 4,38 m."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-74": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A estaca é empurrada contra o solo. A base trabalha à compressão, e não à tração.",
+   "B": "Transmitir só pela base é próprio da fundação direta, como a sapata.",
+   "C": "O atrito lateral conta, mas a ponta também recebe parte da carga.",
+   "D": "O atrito está certo, mas a base trabalha por compressão.",
+   "E": "Certa. A estaca ou o tubulão passa a carga pelo atrito ao longo do corpo e pela ponta, que comprime o solo embaixo."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-76": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A II é falsa: a escavação é medida em volume, e não por área multiplicada por custo.",
+   "B": "Certa. A forma cobre a superfície do concreto, por isso é medida em m².",
+   "C": "A I e a II são falsas.",
+   "D": "A I é falsa: alvenaria de pedra em fundação é medida em volume, m³, e não por profundidade.",
+   "E": "A II é falsa: medir é dar a quantidade de serviço. O custo entra depois, no orçamento."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-77": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Nenhum caminho da rede dura 11 dias. E o crítico é o mais longo.",
+   "B": "12 dias é a duração dos caminhos que passam por B.",
+   "C": "13 dias é a duração do caminho por A e D: 2 + 5 + 6. Há um mais longo.",
+   "D": "Certa. O caminho por C e E soma 4 + 6 + 4 = 14 dias. É o mais longo, e por isso define o prazo da obra.",
+   "E": "Nenhum caminho chega a 15 dias."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-78": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. As três seguem a Lei 5.194/1966: o registro temporário de estrangeiros (art. 2º), a denominação de empresas (art. 4º) e a alteração de projeto (art. 18).",
+   "B": "A segunda é verdadeira: o art. 4º exige que a pessoa jurídica seja formada só por profissionais com esses títulos.",
+   "C": "A terceira é verdadeira: o art. 18 reserva a mudança ao autor, salvo impedimento ou recusa.",
+   "D": "A primeira é verdadeira: a alínea c do art. 2º prevê o registro temporário.",
+   "E": "As três são verdadeiras."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-79": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Pega é o início do endurecimento da pasta de cimento.",
+   "B": "Percolação é a passagem de água por dentro de um material poroso.",
+   "C": "Amassamento é a mistura dos componentes do concreto.",
+   "D": "Adensamento é a vibração que tira o ar do concreto fresco.",
+   "E": "Certa. A cura mantém o concreto úmido nos primeiros dias, para que o cimento reaja com a água e atinja a resistência."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-80": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A I inverte a ordem: o estudo de viabilidade vem antes do projeto básico.",
+   "B": "Certa. O art. 5º da resolução admite a dispensa em obra de pequeno porte, isolada e sem complexidade técnica.",
+   "C": "A III é falsa: o projeto básico já precisa definir os elementos com clareza, e não de forma só preliminar.",
+   "D": "A II está certa, mas a I não.",
+   "E": "A I e a III são falsas."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-81": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Esperar a falha é a manutenção corretiva.",
+   "B": "Agir por tempo de uso é a manutenção preventiva.",
+   "C": "Também descreve a preventiva, feita em intervalos marcados.",
+   "D": "O momento está certo, mas a frequência não: ela intervém menos que a preventiva, porque só age quando há sinal de problema.",
+   "E": "Certa. O equipamento é acompanhado por medições, como vibração e temperatura, e só se intervém quando algo muda. Assim, para-se menos."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-82": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Em maio, a diferença era de cerca de 13 pontos: 38 previstos e 25 feitos.",
+   "B": "Em junho, a diferença era de cerca de 24 pontos: 68 e 44.",
+   "C": "Certa. Em julho estavam previstos 80% e só 50% estavam prontos. A diferença de 30 pontos é a maior do gráfico.",
+   "D": "Em agosto, a diferença caiu para cerca de 21 pontos: 86 e 65.",
+   "E": "Em setembro, a diferença era de cerca de 17 pontos: 92 e 75."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-83": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. No comissionamento, verifica-se e testa-se tudo o que foi construído ou instalado, conforme normas e projeto, para o recebimento definitivo.",
+   "B": "Auditoria examina processos e registros, em geral de gestão.",
+   "C": "Vistoria é a constatação de um fato no local, sem o conjunto de testes para aceitação.",
+   "D": "Inspeção é a verificação de um item ou etapa, e não o procedimento completo de aceite.",
+   "E": "Perícia apura a causa de um problema, muitas vezes para um processo judicial."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-84": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A primeira é falsa: o limite da licença prévia é de 5 anos.",
+   "B": "A segunda é verdadeira: a licença de instalação não passa de 6 anos.",
+   "C": "A terceira é falsa: o mínimo da licença de operação é de 4 anos.",
+   "D": "Certa. Pelo art. 18 da resolução: prévia até 5 anos, instalação até 6 anos e operação de 4 a 10 anos. Só a segunda confere.",
+   "E": "A segunda é verdadeira, e a terceira é falsa."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-85": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A Estação Ecológica é de proteção integral (Lei 9.985/2000, art. 8º). Serve à preservação da natureza e à pesquisa.",
+   "B": "A Reserva Extrativista é de uso sustentável, para populações que vivem do extrativismo.",
+   "C": "A APA é de uso sustentável e admite ocupação humana.",
+   "D": "A Floresta Nacional é de uso sustentável, com exploração controlada.",
+   "E": "A Área de Relevante Interesse Ecológico também é de uso sustentável."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-86": {
+  "resposta": "D",
+  "motivos": {
+   "A": "As coisas tombadas públicas podem passar da União para Estados e Municípios, e entre eles (art. 11).",
+   "B": "O bem tombado particular pode ser vendido. O novo dono fica obrigado às mesmas regras.",
+   "C": "Restaurar depende de autorização prévia. Não basta comunicar depois (art. 17).",
+   "D": "Certa. O art. 14 permite a saída por curto prazo, sem transferência de domínio e para intercâmbio cultural.",
+   "E": "A vigilância é do serviço do patrimônio histórico, hoje o IPHAN, e não da Polícia Federal (art. 20)."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-89": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Uma para cada 5 é mais do que a norma exige.",
+   "B": "Uma para cada 10 é a exigência para lavatórios e outros itens em atividades com sujeira ou material tóxico, e não a regra geral.",
+   "C": "Certa. A NR-24 pede uma instalação sanitária para cada grupo de 20 trabalhadores ou fração, separada por sexo.",
+   "D": "Uma para cada 50 deixaria instalações de menos.",
+   "E": "Uma para cada 100 ficaria muito abaixo do mínimo."
+  },
+  "em": "2026-12-28"
+ },
+ "2b837627c070-90": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A rotulagem preventiva traz o nome do produto, os perigos, os cuidados e o que fazer em emergência, direto na embalagem.",
+   "B": "O código de barras serve para identificar o produto na venda e no estoque.",
+   "C": "O símbolo é só um dos elementos do rótulo.",
+   "D": "O mapa de riscos mostra os riscos dos ambientes da empresa.",
+   "E": "Classificação indicativa trata da idade recomendada para filmes e jogos."
+  },
+  "em": "2026-12-28"
+ }
+}

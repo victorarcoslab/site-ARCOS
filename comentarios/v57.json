@@ -1,0 +1,622 @@
+{
+ "v57-1": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O sentido é mesmo o da primeira definição, mas não há sarcasmo. O jornal só registra que o resultado foi inesperado.",
+   "B": "O sentido não é “chateada”. No título, “upset” é um substantivo: um resultado que contraria o que se esperava.",
+   "C": "Certa. “Biggest upset” é a maior surpresa da premiação. A palavra não diminui a atriz, só diz que ela não era a favorita.",
+   "D": "“Upset” não é o adjetivo “aborrecida” nesse título. O texto cita outras estrelas para mostrar a surpresa da vitória."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-2": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O primeiro quadro descrito é o das cortinas sendo fechadas (B), e não o close de Eunice (A).",
+   "B": "Certa. Primeiro vêm as cortinas fechadas (B), depois o casal emoldurado pelos militares (C) e, por fim, o close de Eunice (A).",
+   "C": "O abraço entre os militares (C) é a segunda cena descrita. Antes dele vêm as cortinas.",
+   "D": "O close de Eunice (A) é o último: “Then, we see the first of the only two close-ups”."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-3": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A tira não compara dois pedintes. O segundo homem explica por que o primeiro não recebe nada.",
+   "B": "A crítica é ao modo de usar o dinheiro, e não à diferença de renda entre quem passa.",
+   "C": "Certa. “In this place money is for playing games.” Quando o pedido de ajuda vira um jogo de moeda, o dinheiro aparece.",
+   "D": "Ignorar o pedinte aparece na tira, mas o foco é outro: ali o dinheiro só sai quando vira jogo."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-4": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Quem se prepara são “economists and policymakers”, e não o governo como um todo.",
+   "B": "Certa. O título diz “inflation mild”, moderada, antes de um salto esperado por causa das tarifas. Economistas e legisladores se preparam para isso.",
+   "C": "O texto diz o contrário: a inflação deve voltar a acelerar.",
+   "D": "A aceleração ainda não ocorreu, é esperada. As empresas se adaptam à guerra comercial."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-5": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto 3 liga os borrões à confusão da autora diante da questão racial. Não fala em tornar invisível a identidade negra.",
+   "B": "A confusão é da autora, Hurston, e não do artista: “her confusion about this”.",
+   "C": "O texto 3 não fala de pessoas que se recusam a se ver como negras.",
+   "D": "Certa. A tinta a óleo se espalha e borra. Ligon aproveitou esse efeito, que representa a confusão de Hurston ao se ver diante da questão racial."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-6": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Eles culpam as mulheres pela falta de sexo, e não por questionarem sua masculinidade.",
+   "B": "Faltam estudos sobre intervenções para ajudar esse grupo, e não sobre a definição de abstinência.",
+   "C": "Certa. O resumo diz que eles tentam viver a masculinidade hegemônica, mas ficam aquém dela “because of their lack of sexual activity”.",
+   "D": "A proposta é de terapia on-line específica para incels, e não de integração com outros grupos."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-7": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O presidente considera as exigências do governo uma ameaça aos direitos da universidade. Ele não chama as acusações de inconstitucionais.",
+   "B": "Sem precedentes são as exigências do governo. A carta não fala em comparar ideologias.",
+   "C": "Ele diz que a universidade já tomou muitas medidas contra o antissemitismo.",
+   "D": "Certa. Para Garber, nenhum governo deve ditar o que a universidade ensina. Por isso ela “will not surrender its independence”."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-8": {
+  "resposta": "D",
+  "motivos": {
+   "A": "As duas são falsas: a condução precisa de matéria, e sua taxa depende da diferença de temperatura.",
+   "B": "A 4 é verdadeira, mas a 1 é falsa: não há condução no vácuo.",
+   "C": "A 3 é verdadeira, mas a 2 é falsa: quanto maior a diferença de temperatura, maior a condução.",
+   "D": "Certa. A convecção é o transporte de calor pelo movimento de um fluido. A radiação se propaga até no vácuo, como a luz do Sol."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-9": {
+  "resposta": "C",
+  "motivos": {
+   "A": "4 C é a carga que passa em 1 segundo. O tempo é de 1 hora.",
+   "B": "4 000 é a corrente em mA. Falta passar para ampère e usar o tempo em segundos.",
+   "C": "Certa. Q = i · Δt = 4 A · 3 600 s = 14 400 C.",
+   "D": "14 400 000 surge quando não se passa 4 000 mA para 4 A."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-10": {
+  "resposta": "B",
+  "motivos": {
+   "A": "0,6 V é a queda na resistência interna: 0,5 A · 1,2 Ω.",
+   "B": "Certa. A corrente é 3,6 ÷ (1,2 + 6,0) = 0,5 A. No resistor R, a tensão é 6,0 · 0,5 = 3,0 V.",
+   "C": "3,6 V é a tensão da fonte ideal. Parte dela se perde na resistência interna.",
+   "D": "A tensão em R não pode passar dos 3,6 V da fonte."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-11": {
+  "resposta": "C",
+  "motivos": {
+   "A": "0,03 m vem de 15 ÷ 450, sem passar Wh para joule.",
+   "B": "3 m dariam só 1 350 J. A bateria tem 54 000 J.",
+   "C": "Certa. 15 Wh = 15 · 3 600 = 54 000 J. Então y = 54 000 ÷ (45 · 10) = 120 m.",
+   "D": "1 200 m é o que se obtém ao esquecer de multiplicar a massa por g."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-12": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A lente convergente funciona como lupa. Com o objeto entre a lente e o foco, a imagem é direita e maior.",
+   "B": "A lente divergente dá imagem direita, mas sempre menor que o objeto.",
+   "C": "Com o objeto além do foco, a lente convergente forma imagem invertida.",
+   "D": "A lente divergente nunca aumenta o objeto real, em nenhuma distância."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-14": {
+  "resposta": "B",
+  "motivos": {
+   "A": "36 N não corresponde a esta frenagem. O 36 é a velocidade em km/h.",
+   "B": "Certa. 36 km/h são 10 m/s. A desaceleração é 10 ÷ 20 = 0,5 m/s², e F = 180 · 0,5 = 90 N.",
+   "C": "324 N é o que se obtém com 36 ÷ 20 = 1,8 m/s², sem passar a velocidade para m/s.",
+   "D": "1 800 N é o peso do conjunto, 180 · 10, e não a força de frenagem."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-15": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O alimento viaja longe e perde a ligação com o lugar. Os ultraprocessados substituem os alimentos in natura e a comida regional.",
+   "B": "O texto diz que os ultraprocessados vêm de longe e tornam os hábitos iguais. Eles não fortalecem a agricultura familiar.",
+   "C": "Não há maior conexão com o lugar. A comida perde seus significados culturais.",
+   "D": "Indústria e agropecuária são muito ligadas. E a homogeneização reduz o acesso à culinária local."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-16": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Austrália e Nova Zelândia ficam no hemisfério oriental, e não no ocidental.",
+   "B": "Os países da América do Sul ficam no hemisfério ocidental. E parte deles tem terras também no hemisfério norte.",
+   "C": "Certa. Os dois são do Norte Global, e o território deles fica no hemisfério norte (setentrional) e a oeste de Greenwich.",
+   "D": "China e Índia são do Sul Global."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-17": {
+  "resposta": "D",
+  "motivos": {
+   "A": "É o contrário: as florestas ombrófilas ficam perto da zona I, equatorial, e as savanas perto da zona II.",
+   "B": "A vegetação densa e úmida não ocorre perto do deserto. E a zona III é de desertos, e não de savanas.",
+   "C": "Gramíneas e arbustos não formam vegetação densa e permanente. Na zona V, o típico são florestas quente-temperadas.",
+   "D": "Certa. Perto do deserto (III), as plantas são baixas e adaptadas à seca. Em direção à zona II, chove mais e surge a savana."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-18": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O rio Indo deságua no oceano, no Paquistão. A drenagem é exorreica, e não endorreica.",
+   "B": "Quem está a montante é a Índia. O Paquistão fica rio abaixo e não pode reter a água dela.",
+   "C": "A bacia não drena para o interior do continente: o mapa mostra a foz no Oceano Índico.",
+   "D": "Certa. Os rios correm para o mar e passam pela Índia antes do Paquistão. Se a Índia retiver a água, a agricultura paquistanesa sofre."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-20": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Cada área se especializou: grãos, frutas irrigadas e eucalipto. A técnica chegou só a alguns lugares e afetou a produção tradicional.",
+   "B": "As zonas são especializadas, e não diversificadas. E a modernização não se espalhou por toda a região.",
+   "C": "A especialização não cooperou com a produção tradicional, e aumentou a ligação com os estados vizinhos.",
+   "D": "A seletividade espacial não acabou. A modernização ficou concentrada em algumas áreas."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-21": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O Rio de Janeiro caiu de 594.662 para 486.696 assalariados externos.",
+   "B": "Certa. Barueri cresceu de 163.989 para 197.356. A cidade fica na Grande São Paulo e reforça o comando dessa região.",
+   "C": "O número de Brasília caiu, mas ela segue como centro da gestão pública do país. O indicador mede empresas.",
+   "D": "Itajaí não perdeu força: quase dobrou, de 57.408 para 103.241. E seu destaque vem muito do porto."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-22": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto 2 diz que o gosto depende da classe, e não só da opinião pessoal. E a comida também distingue socialmente.",
+   "B": "A postagem não aproximou as classes. Os comentários mostram a distância entre elas.",
+   "C": "O começo está certo, mas o fim não: o senso estético das classes altas vem do afastamento da necessidade.",
+   "D": "Certa. A feijoada foi servida como peça visual, em esferas. O valor está na forma, e não na função de alimentar."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-23": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto 2 diz que a Terra não está ameaçada. E, no texto 1, a ligação entre nós e a Terra não começou com o avanço da produção.",
+   "B": "A primeira parte está correta, mas o fim não. Segundo o texto 2, quem corre risco são as espécies vivas, e não a Terra.",
+   "C": "O texto 1 fala de povos que percebem essa união. Mas o risco apontado no texto 2 atinge as espécies vivas em geral, e não só a sociedade.",
+   "D": "Certa. “Regime de atividades próprio” está no texto 2. O risco recai sobre os seres que fazem parte dessa rede, como as espécies vivas."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-24": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Os textos não defendem manter os padrões. Mostram que os padrões rígidos de masculinidade é que causam danos.",
+   "B": "As masculinidades são produzidas nas práticas sociais. A biologia não as determina, segundo o texto 1.",
+   "C": "Certa. O corpo muda, mas é a sociedade que dá sentido às mudanças. Por isso a ordem de gênero ajuda a entender masculinidades e feminilidades.",
+   "D": "As masculinidades não são todas iguais: o texto 2 fala em hegemônicas e subordinadas."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-25": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto diz o contrário: o gênero “varia segundo as culturas e épocas”.",
+   "B": "O autor não quer ajustar as pessoas à norma. Quer mudar a norma.",
+   "C": "Certa. O autor critica a divisão binária e sua violência. Ele propõe ampliar a democracia para reconhecer todo corpo vivo.",
+   "D": "O texto não fala em mérito. O reconhecimento não deve depender da designação sexual ou de gênero."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-26": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Ela defende eleições gerais e liberdade ilimitada de imprensa. Sem isso, só resta a burocracia.",
+   "B": "Para ela não são duas etapas: são “duas faces da mesma moeda”.",
+   "C": "Ela propõe os conselhos com participação direta das massas. Não é a mesma coisa que a democracia representativa.",
+   "D": "Certa. O texto 1 diz que uma sociedade socialista tem de ser democrática, “e vice-versa”. As massas exercem o poder nos conselhos."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-27": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Cícero rejeita essa ideia. A lei justa vale “esteja ela escrita em algum lugar ou em nenhum”.",
+   "B": "Certa. O texto 1 põe a utilidade comum entre os fundamentos da justiça. O texto 2 diz que a lei é a reta razão, fundada na natureza.",
+   "C": "A injustiça ocorre quando a utilidade é a medida de tudo, e não quando deixa de ser.",
+   "D": "A utilidade que conta é a comum. Buscar só a própria vantagem destrói a justiça, segundo o texto 2."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-28": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A prata era extraída em Potosí, no Peru, e não em Buenos Aires.",
+   "B": "O texto fala de prata e ouro, e não de pedras preciosas. E os africanos não chegavam a um porto de Copacabana.",
+   "C": "Certa. O nome veio de uma santa cultuada no Baixo Peru. Ele lembra as trocas entre o Rio de Janeiro, Buenos Aires e Potosí.",
+   "D": "O nome da praia vem da capela dedicada à santa, e não do desembarque de escravizados."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-29": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A palestra era espaço de formação dos cidadãos. O esporte não era ligado ao trabalho das camadas pobres.",
+   "B": "Certa. O corpo harmonioso e a frase “Kléomelos é belo” mostram um ideal de beleza próprio do jovem bem-nascido, que tinha tempo para treinar.",
+   "C": "O atleta não tem barba. É um jovem em preparação, e não um cidadão maduro.",
+   "D": "O jovem ainda se prepara para a cidadania plena. Não chegou ao ápice da masculinidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-30": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Rousseau não defende o absolutismo. O texto diz que a obediência vem do pacto social.",
+   "B": "Certa. Moreno elogia as ideias políticas e corta o capítulo sobre religião. Ele molda a obra às suas convicções.",
+   "C": "O texto nega que os chefes sejam “emissários da divindade”. A obediência vem do pacto.",
+   "D": "Ele divulga Rousseau e o chama de “homem imortal”. Isso mostra apoio às ideias iluministas, e não resistência."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Não houve unanimidade: os dois correspondentes discordam.",
+   "B": "O texto não cita sanções econômicas.",
+   "C": "Certa. White chama o regime de “pseudo-fascista”. Garcia diz que ele é mais democrático que fascista e, na verdade, nacionalista.",
+   "D": "Garcia afirma que não teve dificuldade para enviar matérias. O texto não descreve formas de resistir à censura."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-32": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O texto fala em repercussão positiva, cooperação e prosperidade mundial. Era a confiança na globalização daquela época.",
+   "B": "Ocorreu o contrário: a entrada da China na OMC acelerou a ida de indústrias para a Ásia.",
+   "C": "A guerra tarifária reflete a força da economia chinesa, e não seu fracasso.",
+   "D": "Os compromissos com a OMC eram comerciais. Não trataram de direitos humanos."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-36": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O anel retira a casca, onde está o floema. O xilema fica no lenho, mais para dentro.",
+   "B": "O floema leva o açúcar das folhas para o resto da planta. E o câmbio do grupo 2 foi prejudicado.",
+   "C": "O xilema leva água das raízes para as folhas, e não o contrário. Ele também não fica na casca.",
+   "D": "Certa. Sem floema naquele trecho, o açúcar não desce às raízes e engorda os frutos. O câmbio do grupo 1 continuou ativo e refez os vasos."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-37": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Do cruzamento Aa × Aa, a chance de heterozigotos é 50%, e não 66%.",
+   "B": "A chance de heterozigotos é 50%. Os 33% vêm de contar só os três filhotes da figura.",
+   "C": "Certa. De Aa × Aa nascem 25% aa, com os dois alelos ruins. Eles ganham menos peso: é o animal de 150 kg.",
+   "D": "Metade dos filhotes é homozigota, mas só os recessivos (25%) têm menor massa. O outro branco pesa 350 kg."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-39": {
+  "resposta": "B",
+  "motivos": {
+   "A": "No cenário I, a linha que cresce e se mantém é a do predador exótico (pontilhada). Ele não é extinto.",
+   "B": "Certa. O exótico cresce e se estabiliza. A presa nativa cai de 15 para cerca de 10, e o predador nativo chega a zero.",
+   "C": "No cenário II, o exótico (pontilhada) chega a perto de zero. A invasão fracassa.",
+   "D": "O exótico some mesmo, mas a presa nativa aumenta, de 15 para cerca de 20. Ela não diminui."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-40": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Nenhum deles é quilópode ou diplópode. Esses grupos são os das lacraias e dos piolhos-de-cobra.",
+   "B": "Os quatro animais são artrópodes. O que muda é a classe.",
+   "C": "Se carrapatos e escorpiões são aracnídeos, a placa não pode estar correta ao chamá-los de insetos.",
+   "D": "Certa. Os quatro são artrópodes, mas só mosquitos e abelhas são insetos. Carrapatos e escorpiões têm quatro pares de pernas: são aracnídeos."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-41": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O Australopithecus era bípede e tinha cérebro pequeno, mas não há prova de que usasse o fogo.",
+   "B": "O Homo erectus não foi o primeiro bípede: o Australopithecus já andava sobre dois pés. E sua testa era baixa e inclinada.",
+   "C": "Certa. O neandertal tinha cérebro grande, usava fogo e ferramentas e conviveu com outros hominídeos, como o Homo sapiens.",
+   "D": "O fogo e as ferramentas já eram usados antes do Homo sapiens."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-43": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Com salário S, a proposta 1 dá 36 · 1,5S = 54S. A 2 dá 12 · (1,2 + 1,44 + 1,728)S ≈ 52,4S. A razão é cerca de 1,03.",
+   "B": "A diferença é de cerca de 1,6S em 52,4S, ou seja, 3%, e não 1%.",
+   "C": "O valor de 3% está certo, mas a proposta 1 é a maior.",
+   "D": "A proposta 1 paga mais, e não menos: 54S contra 52,4S."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-44": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com a = −2, f(2) = 8 + 8 − 4 − 1 = 11, e o gráfico mostra 5.",
+   "B": "Com a = −3, f(2) = 8 + 8 − 6 − 1 = 9, e não 5.",
+   "C": "Com a = −4, f(2) = 8 + 8 − 8 − 1 = 7, e não 5.",
+   "D": "Certa. O ponto (1, 5) dá f(g(1)) = f(2) = 5. Então 8 + 8 + 2a − 1 = 5, e a = −5."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-45": {
+  "resposta": "B",
+  "motivos": {
+   "A": "5 é a diferença entre 8 e 3. Os graus não se subtraem assim.",
+   "B": "Certa. O produto tem grau 8 e a soma, grau 3. Os dois têm grau 4, com termos x⁴ opostos. Ao subtrair, esses termos dobram, e o grau é 4.",
+   "C": "Grau 3 é o da soma, em que os termos x⁴ se cancelam. Na diferença eles não se cancelam.",
+   "D": "O termo x⁴ não some na diferença. O grau não pode cair para 2."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-46": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com a = √3, ab = −4 daria distância 2/√3 da origem, e não √3.",
+   "B": "Com ab = −5, |b| seria 5/√3 e a distância, 5/(2√3), menor que √3.",
+   "C": "Certa. A reta faz 60° com o eixo x, então a = √3. A distância é |b|/2 = √3, logo b = −2√3. O produto é −6.",
+   "D": "Com ab = −7, |b| seria 7/√3 e a distância, 7/(2√3), maior que √3."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O vértice dessa parábola fica em x = 5, e não em 9.",
+   "B": "O vértice dessa parábola fica em x = 10, e não em 9.",
+   "C": "Certa. O vértice é (9, 3): y = 3 − k(x − 9)². Em x = 0, y = 2 dá k = 1/81. Abrindo a conta, y = −x²/81 + 2x/9 + 2.",
+   "D": "O vértice está em x = 9, mas a altura ali seria 22,25 m, e não 3 m."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-49": {
+  "resposta": "B",
+  "motivos": {
+   "A": "1/5 seriam 24 casos em 120. São apenas 20.",
+   "B": "Certa. Há 10 modos de escolher as duas crianças que acertam. As outras três trocam entre si de 2 modos. São 20 casos em 5! = 120, ou 1/6.",
+   "C": "1/25 trata as retiradas como independentes. Os brinquedos são retirados sem voltar para a caixa.",
+   "D": "1/30 seriam 4 casos em 120. É preciso contar todas as 10 duplas possíveis."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-52": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A astúcia seria 4.500 e a força, 5.500. Não são iguais.",
+   "B": "Certa. Astúcia: 60 · 30 + 40 · 80 = 5.000. Força: 60 · 70 + 40 · 20 = 5.000.",
+   "C": "A astúcia seria 5.500 e a força, 4.500.",
+   "D": "A astúcia seria 6.000 e a força, 4.000."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-53": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Na altura de SQ, o segmento PR está a 7/3 do lado AD. A base do triângulo é 6 − 7/3 = 11/3 e a altura é 2. Área = 11/3.",
+   "B": "13/3 pediria base 13/3, mas PR corta SQ a 7/3 de S, e sobra 11/3.",
+   "C": "15/4 pediria base 15/4. O ponto de encontro fica a 7/3 de S, o que dá 11/3.",
+   "D": "17/4 pediria base 17/4, maior que o trecho entre PR e o ponto Q."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-54": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A autora é professora universitária. Os críticos até citam seu currículo.",
+   "B": "Certa. No Brasil, quase todos colocam uma vogal depois do “d”: “adevogado” ou “adivogado”. Os críticos exigem uma pronúncia que não se usa.",
+   "C": "O texto não diz que “adevogado” é a pronúncia mais comum na norma culta. O marido, por exemplo, diz “adivogado”.",
+   "D": "As duas pronúncias citadas têm vogal depois do “d” e ocorrem no país. Não se trata de um desvio de uma só delas."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-55": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O “Nós” é o da totalidade. O “nóix” é um grupo sem limite exato, unido pela vivência das ruas.",
+   "B": "O texto não trata nóix como substantivo. A diferença está em quem a palavra reúne.",
+   "C": "O texto fala de assumir a ancestralidade, mas não diz que o “Nós” reúne pessoas sem ancestrais.",
+   "D": "O “Nós” não é descrito como apoio à opressão. Ele representa a totalidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-56": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Nóix é uma variação de “nós”, que é palavra portuguesa. Não veio das línguas africanas como “dengo” ou “cafuné”.",
+   "B": "O texto não fala em segregar. Nóix reúne pessoas.",
+   "C": "Certa. O Pretuguês é a marca africana no português do Brasil. Nóix é uma forma ligada a quem herdou essa história.",
+   "D": "O texto 1 liga nóix ao sotaque de um lugar, mas não a palavras africanas. O vínculo é com um grupo e seus ancestrais."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-57": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Os vários “que vão dizer” equivalem a “porque vão dizer”. Eles listam os argumentos usados para tirar da pessoa a sua própria luta.",
+   "B": "A comparação do texto está em “como”. Ela opõe os dois modos de lutar, não os iguala.",
+   "C": "Não há condição: o “que” não equivale a “se”.",
+   "D": "As frases não tratam de causas para desistir. O texto manda lutar, apesar do que vão dizer."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-58": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto 2 tem quatro quadros, e não um único frame.",
+   "B": "O texto 1 diz que imagem e texto se completam sem subordinação. E não há vários image macros completos no meme.",
+   "C": "O meme permite entender depressa a confusão da personagem. Não é isso que o afasta do tipo.",
+   "D": "Certa. O image macro tem quadro único, com texto em caixa alta. O meme tem quatro quadros, com fórmulas diferentes sobre fotos diferentes."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-59": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto não fala em simplificar conteúdo nem em traços irreverentes. A crítica é ao desprezo pelo trabalho artesanal.",
+   "B": "O texto não propõe boicote geral às IAs nem diz que elas querem confundir as pessoas.",
+   "C": "Certa. A autora se posiciona contra: a IA imita o estilo, contraria os princípios do estúdio e “desvaloriza o esforço humano”.",
+   "D": "Não é uma resenha, que avalia uma obra. É um texto de posição, que pede a valorização dos originais."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-60": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O poema critica a atitude do homem. Não culpa a ciência e a tecnologia em si.",
+   "B": "Certa. O homem se cansa da Terra, vai à Lua e a Marte e repete tudo: coloniza, civiliza, humaniza. Ele não reflete sobre o lugar em que vive.",
+   "C": "A Terra não foi superada: a Lua humanizada fica “tão igual à Terra”.",
+   "D": "O trecho não fala de governos nem de aniquilação de sociedades."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-61": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O assunto não é elevado. É um objeto do dia a dia, tratado com ironia.",
+   "B": "O tom é leve e irônico, e não cerimonioso.",
+   "C": "Ele se dirige a um objeto, mas o poema não é uma canção popular.",
+   "D": "Certa. A ode clássica homenageia algo nobre ou alguém ilustre. Aqui, a homenagem vai para os óculos, um objeto simples de que o poeta precisa."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-62": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Nkem, nigeriana que vive nos Estados Unidos, observa as diferenças entre os dois mundos e repensa sua vida ali.",
+   "B": "Obiora é homem de negócios e vive entre os dois países. O conto não trata de uma recolonização da Nigéria.",
+   "C": "Ijemamaka é a amiga que conta sobre a amante do marido. O conto não aponta a falência de uma sororidade africana.",
+   "D": "Nkem sente saudades de casa, mas isso não é nacionalismo. E o centro do conto é o choque entre culturas e o casamento."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-63": {
+  "resposta": "B",
+  "motivos": {
+   "A": "As expressões marcam momentos novos da ação. Não atrasam a narrativa, e a personagem não está apática.",
+   "B": "Certa. Sem pontuação, a fala sai de um só fôlego. O ritmo acelerado mostra a ansiedade de quem conta.",
+   "C": "Essas expressões ajudam a marcar a ordem dos fatos, e não a quebram.",
+   "D": "A ordem das ações é clara: compra as ameixas, caminha, tropeça no caixão e percebe o velório."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-64": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Lalau sente compaixão pelo sineiro. O trecho não trata de uma união por interesses de classe.",
+   "B": "O destaque da cena é o cuidado da moça com o sineiro, e não a caridade de Dona Antônia.",
+   "C": "Certa. A cena revela o afeto entre Lalau e o filho de Dona Antônia: ele observa o gesto da moça, e a mãe percebe o sentimento.",
+   "D": "A “sociedade humana” é o que a moça representa para o sineiro. A frase não descreve a Casa Velha."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-65": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A vida do eu-lírico não é alegre: seus caminhos são “tão sem vida”.",
+   "B": "A canção não destaca a pobreza. No morro, “ninguém chora, não há tristeza”.",
+   "C": "Certa. “Você também me lembra a alvorada”: a pessoa ilumina seus caminhos. Mas ele segue “vagando numa estrada perdida”.",
+   "D": "A canção não fala do futuro. O que lhe resta “é bem pouco, quase nada”."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-66": {
+  "resposta": "D",
+  "motivos": {
+   "A": "F mostra uma estrutura de partículas, que é submicroscópica, e não macroscópica.",
+   "B": "G mostra modelos de moléculas, que são submicroscópicos. O domínio (1) pede algo visível.",
+   "C": "B traz fórmulas, que são simbólicas. E A, com balões que enchem, é macroscópica.",
+   "D": "Certa. O incêndio (D) é visível, os modelos de moléculas (G) são submicroscópicos e a equação (H) é simbólica. C junta gráfico e partículas."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-67": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A espécie que se junta ao H⁺ e forma HCO₃⁻ é CO₃²⁻, e não CO₂. E mais CO₂ diminui o pH.",
+   "B": "Certa. H⁺ + CO₃²⁻ forma HCO₃⁻, e CaCO₃ se separa em Ca²⁺ e CO₃²⁻. Mais CO₂ (X) deixa a água mais ácida e com menos CO₃²⁻ (Y). O coral se desfaz.",
+   "C": "A é CO₃²⁻, e não CO₂. E a acidez aumenta a degradação dos corais, não diminui.",
+   "D": "As espécies estão certas, mas o pH cai com mais CO₂, e os corais se degradam mais."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-68": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Por volume o hidrogênio perde: cerca de 8,5 kJ/cm³, contra 35 kJ/cm³ do querosene.",
+   "B": "O volume de hidrogênio seria cerca de quatro vezes maior, para a mesma energia.",
+   "C": "Certa. O hidrogênio libera 240 ÷ 2 = 120 kJ por grama. O querosene libera 6745 ÷ 153 ≈ 44 kJ por grama.",
+   "D": "A massa de hidrogênio seria menor, e não maior. Essa é a vantagem dele."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-69": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O 3 é a quantidade em mmol por grama, e não por mol do sólido. O percentual de 13% está certo.",
+   "B": "Certa. São 3 mmol de CO₂ por grama. Por mol: 0,003 · 332,3 ≈ 1. Em massa: 0,003 · 44 = 0,13 g por grama, ou 13%.",
+   "C": "A razão molar é cerca de 1, e o ganho de massa é 13%. Nenhum dos dois valores confere.",
+   "D": "A razão molar está certa, mas 0,003 mol de CO₂ pesa 0,13 g, o que dá 13%, e não 30%."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-70": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O NaCl e o CaCO₃ são consumidos: saem como Na₂CO₃ e CaCl₂. A amônia volta inteira ao processo.",
+   "B": "O CO₂ não precisa ser adicionado: vem do calcário e do NaHCO₃. O que falta repor é o calcário.",
+   "C": "A amônia é regenerada e não precisa ser reposta. E o CO₂ só volta em parte.",
+   "D": "A amônia volta ao processo na reação de NH₄Cl com CaO. O CO₂ só é regenerado em parte, pois o carbono sai no Na₂CO₃."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-71": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Água é mais densa que etanol. No anidro, a massa específica tem teto e o teor, piso. O EHC tem mais água que o EHCP, então é mais denso: 805 a 811.",
+   "B": "No anidro, o teor de álcool precisa ter um mínimo, e a massa específica, um máximo. Está invertido.",
+   "C": "O EHC tem mais água que o EHCP. Por isso é ele que tem a maior massa específica.",
+   "D": "Os dois pares estão invertidos: mínimo com máximo e as faixas do EHC e do EHCP."
+  },
+  "em": "2026-12-28"
+ },
+ "v57-72": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A figura não informa tempo nem rendimento. E o carbonato não aumenta.",
+   "B": "O novo método usa 325 °C, e não 1100 °C. Gasta menos energia, e não mais.",
+   "C": "Nada na figura permite dizer que ele é mais lento ou rende menos.",
+   "D": "Certa. A temperatura mais alta cai de 1100 °C para 325 °C. Sem ácido sulfúrico no meio, não se perde carbonato para neutralizar o ácido. A figura não traz rendimento."
+  },
+  "em": "2026-12-28"
+ }
+}

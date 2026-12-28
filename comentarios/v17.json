@@ -1,0 +1,409 @@
+{
+ "v17-91": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O revestimento favorece a chegada ao intestino, onde a absorção acontece. Não a diminui.",
+   "B": "No intestino o pH é próximo do neutro. É justamente ali que o fármaco deve se dissolver.",
+   "C": "O estômago é muito ácido, e o revestimento só libera o fármaco perto do pH neutro. Assim ele passa intacto pelas secreções gástricas.",
+   "D": "A amilase da saliva digere amido, e não celulose. E o fármaco não é liberado na boca.",
+   "E": "O que comanda a liberação, segundo o texto, é o pH, e não a ação dos sais biliares."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-92": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Com a válvula funcionando, o vapor que sai mantém a pressão estável. Abaixar o fogo não é o que evita a explosão.",
+   "B": "A dilatação do metal é muito pequena e não solta a tampa.",
+   "C": "A temperatura da fervura continua a mesma com fogo alto ou baixo. A qualidade nutritiva não muda por isso.",
+   "D": "A borracha é feita para aguentar essa temperatura, que não muda com o fogo mais baixo.",
+   "E": "Depois que ferve, a temperatura não sobe mais. Fogo alto só evapora mais água e gasta gás à toa."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-93": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Trabalhar com nanomateriais não exige pressão alta. O texto não fala nisso.",
+   "B": "O texto diz que se consome menos energia. Temperatura alta seria o contrário.",
+   "C": "O ganho vem do catalisador muito dividido, e não de usar mais reagente.",
+   "D": "Partículas muito pequenas têm área total enorme. Há mais contato entre catalisador e reagentes, e a reação fica mais rápida.",
+   "E": "Catalisador diminui a energia de ativação. Se ela fosse elevada, a reação seria lenta."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-94": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A espuma do fone absorve um pouco do som, mas isso valeria para qualquer barulho, também o irregular.",
+   "B": "O fone cria uma onda oposta à do ruído. As duas se somam e se anulam: é interferência destrutiva. Por isso funciona com ruído constante.",
+   "C": "O som no ar é onda longitudinal e não pode ser polarizado.",
+   "D": "Refletir o som não explica por que só o ruído regular é cancelado.",
+   "E": "Difração é o contorno de obstáculos. Ela faria o som chegar, e não sumir."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-96": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Entre A e C há dois resistores, só 6 V. E 30 mA é a corrente do divisor, e não a do equipamento.",
+   "B": "Os pontos estão certos, mas 30 mA passam pelos resistores. No equipamento a corrente é outra.",
+   "C": "A tensão entre A e D é de 9 V, mas 1,2 mA seria a corrente com 12 V.",
+   "D": "Cada resistor fica com 3 V. De B a E são três: 9 V. A corrente é 9 V dividido por 10 000 Ω: 0,9 mA.",
+   "E": "Entre A e E estão os 12 V inteiros, mais do que o equipamento pede."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-97": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Radioterapia usa radiação ionizante, como raios X. O infravermelho não é ionizante.",
+   "B": "Cromoterapia usa cores visíveis sem mirar em células. Aqui a luz é invisível e tem alvo definido.",
+   "C": "Na quimioterapia o remédio age sozinho pelo corpo. Aqui ele só age com a luz.",
+   "D": "\"Foto\" é a luz infravermelha, e \"imuno\" são os anticorpos que levam a molécula até o tumor.",
+   "E": "Nenhuma etapa usa ímã ou campo magnético."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-98": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Quelíceras e pedipalpos servem para pegar alimento e sentir o ambiente. Quem move o corpo são as pernas.",
+   "B": "Excretar compostos pouco solúveis economiza água. A função citada, de manter o pH, não é a vantagem.",
+   "C": "O exoesqueleto de quitina cobre o corpo e reduz a perda de água. É o que permite viver em lugar seco.",
+   "D": "A circulação aberta não evita que o corpo perca água.",
+   "E": "O sistema nervoso ganglionar existe também em animais aquáticos. Não explica a vida em terra."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-99": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Nêutrons atingem o urânio, que se divide e solta mais nêutrons. É a reação em cadeia da bomba atômica, e os pedaços formados são a poeira radioativa.",
+   "B": "A fusão do hidrogênio é a da bomba H, e não é iniciada por prótons.",
+   "C": "O plutônio também serve para bombas, mas sofre fissão por nêutrons, e não por elétrons.",
+   "D": "O chumbo é estável e não sustenta reação em cadeia.",
+   "E": "O carbono-14 decai devagar e serve para datar fósseis. Não explode."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-100": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com as plantas, o solo recebe sombra. A luz direta sobre ele diminui.",
+   "B": "As raízes e a matéria orgânica ajudam a água a entrar no solo.",
+   "C": "A cobertura das plantas faz sombra e reduz a evaporação. A umidade do solo varia menos, o que ajuda as próximas espécies.",
+   "D": "Com sombra, o solo esquenta menos.",
+   "E": "O oxigênio da fotossíntese sai pelas folhas para o ar, e não para o solo."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-101": {
+  "resposta": "C",
+  "motivos": {
+   "A": "4,0 °C exigiria uma perda de 800 kJ. Em 1 hora se perdem só 180 kJ.",
+   "B": "3,6 °C surge ao esquecer o calor específico: 180 dividido por 50.",
+   "C": "A perda é 50 W · 3 600 s = 180 kJ. Para 50 kg de água: 180/(50 · 4,0) = 0,9 °C.",
+   "D": "0,6 °C corresponderia a 120 kJ, uns 40 minutos sem aquecimento.",
+   "E": "0,3 °C corresponderia a 60 kJ, uns 20 minutos sem aquecimento."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-103": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A trituração é mecânica: rompe tecidos e paredes das células.",
+   "B": "O cozimento usa calor para deixar as membranas mais permeáveis.",
+   "C": "A prensagem usa força para espremer o óleo.",
+   "D": "O hexano é apolar e dissolve o óleo, que também é apolar. A separação depende só da polaridade.",
+   "E": "A destilação separa pela diferença de temperatura de ebulição."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-104": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O CO2 se dissolve na água e forma ácido carbônico. O pH cai, o que prejudica corais e conchas.",
+   "B": "O texto não fala de falta de oxigênio por poluentes. O efeito direto do gás dissolvido é a acidez.",
+   "C": "Com mais CO2, a fotossíntese tende a aumentar até a saturação, e não a diminuir.",
+   "D": "A passagem de energia na cadeia alimentar não é uma das propriedades descritas do gás.",
+   "E": "Os polos não chegam a −78 °C de forma a congelar o gás e reduzir os oceanos."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-105": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O músculo ajuda a nadar, mas o que mantém a ave boiando é a camada de ar entre as penas.",
+   "B": "A ave alimentada recupera peso, e isso não a faz flutuar.",
+   "C": "As penas foram lavadas, e não trocadas. Falta a proteção delas.",
+   "D": "Manter a temperatura é importante, mas não é a causa da flutuação.",
+   "E": "O detergente tira o óleo e também a cera natural. Sem ela, as penas encharcam e a ave afunda."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-109": {
+  "resposta": "C",
+  "motivos": {
+   "A": "137 Hz daria uma diferença de 2 Hz, de um poço de 90 m.",
+   "B": "138 Hz daria uma diferença de 3 Hz, que é a frequência fundamental. O tubo fechado só tem múltiplos ímpares.",
+   "C": "A fundamental é v/4L = 360/120 = 3 Hz. Só valem os múltiplos ímpares, então o passo é de 6 Hz: 135 + 6 = 141 Hz.",
+   "D": "144 Hz é 48 vezes 3 Hz. Múltiplo par não aparece em tubo fechado.",
+   "E": "159 Hz também é múltiplo ímpar, mas vem depois de 141, 147 e 153 Hz. Não é a próxima."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-110": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Hibridismo é cruzar plantas diferentes. Aqui um gene é colocado no laboratório.",
+   "B": "A soja recebe um gene de outra espécie e passa a produzir a cianovirina-N. Isso é transgenia.",
+   "C": "Conjugação é a troca de DNA entre bactérias.",
+   "D": "Terapia gênica corrige genes de um doente. Aqui se modifica uma planta para fabricar uma substância.",
+   "E": "O melhoramento clássico seleciona e cruza plantas, sem inserir gene de fora."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-111": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O que sobra já queimou. O risco descrito não é pegar fogo.",
+   "B": "Depois da queima, os resíduos não explodem mais.",
+   "C": "Sódio e potássio são pouco tóxicos. O perigo maior está em chumbo, antimônio e cromo.",
+   "D": "O texto cita metais como chumbo e cromo, além de dióxidos de nitrogênio e enxofre. São poluentes tóxicos lançados no ar.",
+   "E": "A respiração celular acontece dentro das células. Poeira na folha não a impede."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-112": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Um raio atravessa quilômetros de ar. A borracha dos pneus não o seguraria.",
+   "B": "A antena não protege quem está dentro nem leva o raio ao solo.",
+   "C": "A carcaça de metal conduz a descarga por fora. Dentro, o campo elétrico é praticamente nulo: é a gaiola de Faraday.",
+   "D": "A água na lataria não é o que protege. O carro seco protege do mesmo jeito.",
+   "E": "A bateria do carro não é ligada à terra."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-113": {
+  "resposta": "D",
+  "motivos": {
+   "A": "B é de cobre, mas A não: 26 g/2 mL = 13 g/mL.",
+   "B": "Nenhuma das duas: A tem 13 g/mL e C tem 5 g/mL.",
+   "C": "B está certa, mas C tem 10 g/2 mL = 5 g/mL.",
+   "D": "B: 27 g/3 mL = 9 g/mL. D: 36 g/4 mL = 9 g/mL. É a densidade do cobre.",
+   "E": "D está certa, mas C, com 5 g/mL, não é de cobre."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-115": {
+  "resposta": "A",
+  "motivos": {
+   "A": "No ponto 1 a DBO é a mais alta, perto de 12,5 mg/L. Muita matéria orgânica indica que o esgoto entra ali.",
+   "B": "No ponto 2 a DBO já caiu para cerca de 6,5. Parte da matéria orgânica já foi decomposta.",
+   "C": "O ponto 3 tem o menor oxigênio, mas DBO baixa. É onde a decomposição já consumiu o oxigênio, longe do despejo.",
+   "D": "No ponto 4 o oxigênio volta a subir. O rio já está se recuperando.",
+   "E": "O ponto 5 tem OD perto de 6 e DBO perto de 4. É a água mais limpa."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-116": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A diferença é 2,6 − 0,45 = 2,15 mol por km, ou 2 150 mol em 1 000 km. Cada mol de etanol gera 2 de CO2: 1 075 mol · 46 g ≈ 49,5 kg.",
+   "B": "60 kg é quase a conta sem descontar o carro elétrico: 1 300 mol · 46 g ≈ 59,8 kg.",
+   "C": "95 kg de CO2 é a massa de gás evitada (2 150 · 44 g), e não a de etanol.",
+   "D": "99 kg é o que dá ao esquecer que 1 mol de etanol gera 2 mol de CO2.",
+   "E": "120 kg soma os dois erros: esquece a proporção de 1 para 2 e não desconta o carro elétrico."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-117": {
+  "resposta": "E",
+  "motivos": {
+   "A": "No anil há bactérias, mas bem menos que no vermelho.",
+   "B": "O verde é a cor que a alga mais reflete. Há poucas bactérias ali.",
+   "C": "O violeta atrai uma quantidade menor de bactérias que o vermelho.",
+   "D": "No amarelo a alga absorve pouca luz e aparecem poucas bactérias.",
+   "E": "As bactérias precisam de oxigênio e se juntam onde ele é mais produzido. O maior acúmulo está no vermelho."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-118": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O ovo de S. mansoni tem 1,18, mais denso que a solução. Ele afunda.",
+   "B": "S. mansoni e T. saginata são mais densos que 1,15 e vão para o fundo.",
+   "C": "Os três têm densidade menor que 1,15: 1,06, 1,11 e 1,13. Eles flutuam e são vistos.",
+   "D": "Só o A. lumbricoides flutua. Os outros dois afundam.",
+   "E": "A T. saginata tem 1,30, a maior densidade da tabela. Não flutua."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-119": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O acetato é mais volátil, mas a água também evapora. A separação não seria completa.",
+   "B": "Filtrar separa sólido de líquido. Aqui são dois líquidos.",
+   "C": "Se fosse por destilação, quem sairia primeiro seria o acetato, e não a água. E ela é desnecessária: os líquidos já se separam sozinhos.",
+   "D": "Centrifugar só aceleraria a formação das camadas. Ainda seria preciso separá-las.",
+   "E": "Os dois líquidos quase não se misturam e têm densidades diferentes. Formam camadas, que o funil de separação retira uma a uma."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-120": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O petróleo reage muito pouco com a água do mar.",
+   "B": "O petróleo não é ácido a ponto de mudar o pH do mar. Quem faz isso é o CO2.",
+   "C": "Os hidrocarbonetos são apolares e quase não se dissolvem na água.",
+   "D": "O petróleo não se mistura à água e é menos denso. Ele boia, forma uma camada e bloqueia a troca de gases.",
+   "E": "Só uma parte é volátil. A maioria tem cadeias longas e fica na água."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-121": {
+  "resposta": "D",
+  "motivos": {
+   "A": "11% não corresponde à soma dos grupos B e O.",
+   "B": "19% não inclui todos os doadores. Só o grupo O já tem 25%.",
+   "C": "26% quase só conta o grupo O e deixa de fora o grupo B.",
+   "D": "r² = 0,25, então r = 0,5. p² = 0,16, então p = 0,4. Sobra q = 0,1. O grupo B é 0,01 + 0,10 = 11%, e com os 25% do O dá 36%.",
+   "E": "60% é próximo do total sem o grupo A, mas inclui gente que não pode doar para B."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-122": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Em 20 s o carro só percorreu 200 m. Ainda faltam 300 m para o semáforo A.",
+   "B": "Em 25 s o carro andou 300 m. Ainda está a 200 m do semáforo A.",
+   "C": "A primeira abertura viria cedo, e o intervalo entre semáforos deve ser sempre de 25 s.",
+   "D": "O carro chega a 20 m/s em 20 s e 200 m. Para chegar aos 400 m são mais 10 s: 30 s. Depois são 500 m a cada 25 s: 55 s e 80 s.",
+   "E": "35 s é quando o carro chega ao próprio semáforo A. Ele deve abrir 100 m antes."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-123": {
+  "resposta": "E",
+  "motivos": {
+   "A": "H2 é diatômico, mas os dois átomos são iguais. E não reage com o carbonato.",
+   "B": "Cl2 tem dois átomos do mesmo elemento. Não é heteronuclear.",
+   "C": "CO é heteronuclear, mas é neutro. Não mudaria o indicador nem liberaria CO2.",
+   "D": "CO2 tem três átomos. Não é diatômico.",
+   "E": "HCl tem dois átomos diferentes, neutraliza a base e, por ser ácido forte, libera CO2 do carbonato. O H e o Cl vêm do próprio PVC."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-124": {
+  "resposta": "C",
+  "motivos": {
+   "A": "No momento D a barreira some. Não aparece uma nova.",
+   "B": "Em D1 as cores ficam bem separadas. Um gradiente teria tons intermediários.",
+   "C": "Em D1 as duas populações estão lado a lado e não se misturam. Mesmo sem barreira, não cruzam entre si: são espécies diferentes.",
+   "D": "Em D2 há um só tom. As populações voltaram a cruzar e se misturaram.",
+   "E": "O tom de D2 é cinza-claro, diferente do branco da população A."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-125": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Átomos inteiros não passam de um corpo ao outro ao esfregar. Só elétrons se movem.",
+   "B": "Os prótons estão presos no núcleo e não saem com o atrito.",
+   "C": "Nenhuma partícula é criada. As cargas já existiam e mudam de lugar.",
+   "D": "No atrito, elétrons passam de um material para o outro. O gato e a calça ficam com cargas opostas.",
+   "E": "A repulsão entre os pelos arrepiados é efeito da carga, e não a causa dela."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-126": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Não ser tóxico não é próprio deles. Há polímeros comuns que também não são.",
+   "B": "Eles também podem ser reciclados. Não é isso que os torna melhores.",
+   "C": "Enquanto não se decompõem, eles ainda poluem. O ganho é o tempo menor.",
+   "D": "Microrganismos os decompõem em bem menos tempo. O plástico comum leva séculos.",
+   "E": "Ter propriedades parecidas ajuda no uso, mas não é vantagem para o ambiente."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-127": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Criar pequenos ambientes dentro da ilha não resolve o isolamento da população.",
+   "B": "Mais efeito de borda piora: a mata fica mais exposta a vento, sol e invasores.",
+   "C": "Os corredores ligam as ilhas de mata. Os animais circulam, acham alimento e cruzam com outros grupos.",
+   "D": "A sucessão recupera a vegetação, mas a mata continuaria pequena e isolada.",
+   "E": "Espécies de fora podem competir com as nativas e piorar a situação."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-128": {
+  "resposta": "B",
+  "motivos": {
+   "A": "2,50 × 10⁻³ mol/L exigiria muito mais de quatro meias-vidas.",
+   "B": "171 g são 0,5 mol. Em 0,5 L, dá 1 mol/L. Em 400 min são 4 meias-vidas: 1/16 = 0,0625 mol/L.",
+   "C": "1,25 × 10⁻¹ é a concentração em 300 minutos, com três meias-vidas.",
+   "D": "2,50 × 10⁻¹ é a concentração em 200 minutos, com duas meias-vidas.",
+   "E": "4,27 × 10⁻¹ não é uma fração por metades de 1 mol/L."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-129": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O petróleo é feito de carbono e hidrogênio. A nitrificação é outro ciclo.",
+   "B": "Queimar petróleo pode liberar um pouco de óxidos de nitrogênio, mas o principal elemento é o carbono.",
+   "C": "O ciclo é o do carbono, mas o problema vem do óleo retirado do fundo, e não de carbonatos na água.",
+   "D": "O carbono estava preso há milhões de anos sob os sedimentos. Ao ser usado, vai para o ar como CO2.",
+   "E": "O petróleo não é fonte importante de fosfato."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-130": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Girar mais devagar faria o fluxo variar mais lentamente. A tensão cairia.",
+   "B": "A área das bobinas é fixa. Ela não muda com o gerador funcionando.",
+   "C": "O ímã é o mesmo. O campo não aumenta sozinho durante o funcionamento.",
+   "D": "Pela lei de Faraday, a tensão depende da rapidez com que o fluxo varia. Se o gerador gira mais rápido, ela sobe.",
+   "E": "A resistência interna não cria tensão. E um condutor mais grosso teria resistência menor."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-131": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O recipiente A está junto ao vermelho e recebe também o infravermelho, logo ao lado, que é o que mais aquece no espectro do prisma.",
+   "B": "B recebe cores mais próximas do meio do espectro e fica mais longe do infravermelho.",
+   "C": "C está no meio do espectro visível, com aquecimento menor que na ponta vermelha.",
+   "D": "D está do lado azul do espectro, onde o aquecimento é pequeno.",
+   "E": "E recebe o violeta, a faixa visível que menos aqueceu os termômetros nesse tipo de montagem."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-133": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O calor ainda sai pelo condensador. A questão é o esforço a mais do compressor para conseguir isso.",
+   "B": "Com o ambiente mais quente, o fluido esfria mais devagar, e não mais rápido.",
+   "C": "A porta e as paredes são isoladas. O principal efeito é no condensador, do lado de fora.",
+   "D": "O fluido precisa perder calor para virar líquido. Com o ar em volta mais quente, o compressor tem de trabalhar mais e gasta mais energia.",
+   "E": "O ar quente continua circulando. O problema é ele estar quente demais para receber o calor."
+  },
+  "em": "2026-12-28"
+ },
+ "v17-134": {
+  "resposta": "C",
+  "motivos": {
+   "A": "100 min é o tempo para uma variação de 700 kPa.",
+   "B": "80 min é o tempo para 600 kPa. Esse valor é a pressão total a 50 m, e não a variação.",
+   "C": "A variação é ρgh = 1 000 · 10 · 50 = 500 kPa. Na curva, 500 corresponde a 60 minutos.",
+   "D": "40 min corresponde a 400 kPa, uma profundidade de 40 m.",
+   "E": "20 min é o tempo para cerca de 100 kPa, uns 10 m de profundidade."
+  },
+  "em": "2026-12-28"
+ }
+}

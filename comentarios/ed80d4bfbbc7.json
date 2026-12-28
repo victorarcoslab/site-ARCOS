@@ -1,4 +1,268 @@
 {
+ "ed80d4bfbbc7-1": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto usa palavras de finanças, mas diz o contrário: no amor é preciso gastar, e não economizar.",
+   "B": "Para o autor, o amor \"é um escândalo que não se abafa\", e isso é bom. Etiqueta não é a área comparada.",
+   "C": "O que o texto diz fazer mal à saúde é guardar o \"eu te amo\", e não amar demais. A comparação central é com a economia.",
+   "D": "Certa. \"Economia da vida\", \"poupança\", \"gastar\", \"pagamento à vista\" e \"parcela\" ligam amor e economia. A ideia é gastar o amor sem poupar.",
+   "E": "O autor critica o joguinho dramático, mas elogia a ostentação do amor. E as palavras do texto vêm da economia, não da psicologia."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-2": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O autor diz que \"'eu te amo' é para ser dito\" e que \"amor é hoje, aqui, agora\". Declarar e viver no presente é o que ele defende.",
+   "B": "A placa do fiado aparece para mostrar o que o amor não é. O texto diz que ele não se parcela.",
+   "C": "O texto condena a poupança de amor e fala do presente, e não de lembranças.",
+   "D": "É o contrário: o desperdício, para o autor, é justamente guardar o amor.",
+   "E": "O autor não trata o amor como ilusão. Ele o chama de luxo e de forma saudável de ostentação."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-3": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O sujeito \"sentimentos\" é plural, então seria \"Existem sentimentos\". E \"que não se abafam\", porque se refere a \"escândalos\".",
+   "B": "\"Daqueles que\" pede plural: \"daqueles que sentem e escondem, que sentem e ficam no joguinho dramático\".",
+   "C": "Certa. \"Haver\" com sentido de existir fica no singular: \"há suaves prestações\". E \"o amor está sendo poupado\" concorda com \"o amor\".",
+   "D": "O sujeito \"joguinhos dramáticos\" é plural, então o verbo seria \"expõem\".",
+   "E": "\"Sete chaves\" é o sujeito de \"se usam\": o correto é \"quando se usam sete chaves\"."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-4": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"Todos\" é palavra masculina e não aceita o artigo \"a\". Fica \"prejudicial a todos\".",
+   "B": "Certa. \"Prejudicial\" pede a preposição \"a\", e \"pessoa\", feminino singular, aceita o artigo \"a\": \"prejudicial à pessoa que o esconde\".",
+   "C": "\"Quem\" não aceita artigo antes. Fica \"prejudicial a quem o esconde\".",
+   "D": "\"Pessoas\" está no plural. Seria \"a pessoas\" ou \"às pessoas\", e nunca \"à pessoas\".",
+   "E": "\"Qualquer\" não aceita artigo antes. Fica \"prejudicial a qualquer pessoa\"."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-5": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Em nenhum par uma ideia resulta da outra. Elas são colocadas em contraste.",
+   "B": "Analogia aproxima ideias parecidas. Aqui os termos são opostos.",
+   "C": "Harmonia seria acordo entre as ideias, e o texto mostra o choque entre elas.",
+   "D": "Os termos não se parecem: pagar à vista é diferente de parcelar, e hoje é diferente de amanhã.",
+   "E": "Certa. À vista e parcelar, amanhã e hoje, sonegar e declarar são pares de sentidos contrários. Discrepância é essa diferença."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-6": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Com a falta de chuvas\" indica causa. \"Ameaça de que\" segue a regência do nome. \"Chegaria a novembro\" fica sem crase, porque mês não leva artigo aqui. E o sistema será submetido \"a\" algo: \"demanda a que\".",
+   "B": "\"Ameaça\" pede \"de que\", e \"submetido\" pede a preposição \"a\", que falta na última lacuna.",
+   "C": "\"Devido\" exigiria \"à falta\", com crase. Além disso, ninguém é submetido \"com\" uma demanda.",
+   "D": "\"Sobre a falta\" não indica causa, e \"submetido\" não se usa com \"de\".",
+   "E": "\"À novembro\" está errado, porque \"novembro\" é masculino. E \"submetido\" pede \"a\", e não \"em\"."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-7": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto não prevê normalização. Ele diz que em novembro o país chegaria \"praticamente sem sobra de potência\".",
+   "B": "Mesmo com todas essas medidas, o texto afirma que aumenta a probabilidade de apagões.",
+   "C": "Os 50% eram a projeção. O nível real caiu para 30,7%, e 2022 pode ser ainda mais difícil.",
+   "D": "Certa. O editorial liga a falta de chuvas ao risco de a geração não bastar e pede prudência diante de possíveis apagões.",
+   "E": "A geração térmica já é mais cara por natureza. E ela seria mantida se as chuvas não superassem a média, e não o contrário."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-8": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Caiu\" indica fato terminado, e não repetido. \"Será\" está no futuro.",
+   "B": "\"Será\" não é ordem, e sim previsão. Por isso não tem valor de imperativo.",
+   "C": "Certa. \"Caiu\" é fato já concluído. \"Será\" fala do futuro. \"Seria\" depende de uma condição, que é a chuva não superar a média, e por isso é hipótese.",
+   "D": "\"Caiu\" não indica hábito, e \"seria\" não expressa certeza.",
+   "E": "\"Caiu\" não é anterior a outra ação passada, como seria \"caíra\". E \"seria\" não expressa desejo."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-9": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"Desde que\" com \"não supera\" soa como tempo ou causa de algo que já ocorre. O original traz uma condição futura.",
+   "B": "\"Por mais que\" indica concessão e pede \"supere\". Muda o sentido do trecho.",
+   "C": "\"Enquanto\" indica tempo, e não condição. O original não fala em duração.",
+   "D": "Certa. \"Caso\" indica condição, como \"se\", e pede o verbo em \"supere\". O sentido e a norma são mantidos.",
+   "E": "\"Ainda que\" indica concessão. A falta de chuva passaria a ser um obstáculo sem efeito, e não a condição."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-10": {
+  "resposta": "E",
+  "motivos": {
+   "A": "\"Preterição\" é deixar de lado, e \"habitual\" é o contrário de inédito.",
+   "B": "\"Realização\" é o oposto de postergação, que é deixar para depois.",
+   "C": "\"Adiantamento\" é o contrário de postergação, e \"convencional\" não é inédito.",
+   "D": "\"Procrastinação\" se aproxima, mas \"corrente\" quer dizer comum, o oposto de inédito.",
+   "E": "Certa. Postergar é adiar. Inédito é o que nunca aconteceu. Resiliência é a capacidade de se recuperar de uma dificuldade."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-11": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O casal está junto e vive um momento bom. O que existe é a consciência de que ele passa.",
+   "B": "Certa. O texto diz: \"O que sente nunca dura, o que sente sempre acaba\". Fugaz é aquilo que passa depressa.",
+   "C": "A personagem se envolve com o frio, a chuva e o fogo. Não há desapego.",
+   "D": "Os papéis são os tradicionais: ele cuida do fogo, e ela evita lhe dar ordens.",
+   "E": "O conto não discute a liberdade. A \"mão livre\" é apenas a mão que está desocupada."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-12": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Ele\" poderia ser entendido como o fogo, citado na frase anterior. Por isso a narradora explica logo em seguida: \"o homem\".",
+   "B": "Aqui \"ele\" vem sozinho. O sentido se entende porque o homem já foi identificado antes.",
+   "C": "\"Ele por ele mesmo\" repete o pronome, mas não traz o nome a que ele se refere.",
+   "D": "\"Ela\" não vem seguida de nenhum nome que a identifique.",
+   "E": "\"Ela\" aparece sem o nome ao lado. \"Nas suas\" se refere às mãos, sem explicação depois."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-13": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Não houve rompimento. Ela pega a mão dele porque sabe que o momento vai passar.",
+   "B": "O texto não diz o que o homem sente. \"Mão livre\" é só a que não estava ocupada com o fogo.",
+   "C": "Certa. Sabendo que tudo vai acabar, ela \"se encarniça sobre o momento\" e pega a mão dele. É a escolha de aproveitar o instante.",
+   "D": "A mulher não foi queimada. \"Arde, flameja\" descreve o que ela sente.",
+   "E": "O problema é a suavidade. \"Encarniça-se\", \"come-lhe o fogo\" e \"flameja\" mostram intensidade, apesar do adjetivo \"doce\"."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-14": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Fogo não pisca, porque não tem olhos. A ação humana é atribuída a ele para sugerir as chamas que oscilam.",
+   "B": "\"Atiçar o fogo\" é o uso comum e direto da expressão.",
+   "C": "A frase informa um lugar com lareira, em sentido literal.",
+   "D": "\"Notar a acha\" é perceber o pedaço de lenha, em sentido literal.",
+   "E": "Querer e tomar a mão são ditos em sentido próprio: ela quer segurar a mão dele."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-15": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Não se começa frase com pronome átono. O correto é \"Apercebendo-se de que chovia\".",
+   "B": "Certa. \"O seu homem dedica-se\" está de acordo com a norma: o sujeito vem expresso, e não há palavra que obrigue o pronome a ir para antes do verbo.",
+   "C": "Não se põe pronome depois de particípio. O correto é \"já a tinha notado\".",
+   "D": "\"Não\" puxa o pronome para antes do verbo: \"você não a atiçou\".",
+   "E": "\"Que\" puxa o pronome para antes do verbo: \"Não é ao fogo que se refere\"."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-16": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A vírgula depois de \"sente\" separa o sujeito \"o que sente\" do verbo \"pode\".",
+   "B": "A vírgula depois de \"que\" separa a conjunção da sua oração: \"percebeu que chovia\".",
+   "C": "A vírgula depois de \"Poder ter\" separa o sujeito do verbo \"é\".",
+   "D": "A vírgula depois de \"homem\" separa o sujeito do verbo \"está\". Falta também uma vírgula depois de \"disso\".",
+   "E": "Certa. As vírgulas isolam corretamente a oração \"como não era donzela\" e a palavra \"então\", que estão intercaladas."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-17": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"É\" é verbo de ligação e aparece em duas orações diferentes. Não reforça uma ação.",
+   "B": "\"Acha\" é um substantivo, o pedaço de lenha. Não indica ação.",
+   "C": "\"Fogo\" é substantivo. A repetição retoma o elemento, mas não é ele que expressa a ação.",
+   "D": "Certa. \"Chover\" é verbo, e repeti-lo mostra que a chuva continuava, sem parar. A ação fica reforçada.",
+   "E": "\"Aquela\" é pronome e serve para apontar a lenha. Não expressa ação."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-18": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Fixada\" concorda só com \"a meta\". \"Estimados\" não concorda com \"a alta\", e \"certo\" não concorda com \"previsões\".",
+   "B": "O erro está em \"estimadas\": o que foi estimado foi \"a alta de preços\", no singular.",
+   "C": "Certa. \"Fixados\" concorda com \"a meta\" e \"o limite\", juntos, no masculino plural. \"Estimada\" concorda com \"a alta\". \"Certas\" concorda com \"as previsões\".",
+   "D": "\"Fixadas\" está no feminino, mas o conjunto inclui \"o limite\", que é masculino. \"Estimado\" e \"certo\" também não concordam.",
+   "E": "\"Estimados\" não concorda com \"a alta\", e \"certa\" está no singular, embora \"previsões\" seja plural."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-19": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Cringe\" é o que está fora de moda e dá vergonha. A frase diz aos jovens que fumar é isso, para que eles não virem os novos consumidores que a indústria procura.",
+   "B": "O texto afirma que os pods \"não são opções mais saudáveis\" que o cigarro comum.",
+   "C": "O cigarro eletrônico não é apresentado como saída. Sua venda é até proibida no Brasil.",
+   "D": "A campanha usa \"cringe\" como crítica a quem fuma. Ela não quer tornar os jovens cringes.",
+   "E": "É a indústria que faz dos jovens um alvo. As orientações da OMS buscam protegê-los."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-20": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O parágrafo não fala em autoestima. Fala em proteger a saúde de todos.",
+   "B": "Não se trata de se exibir, e o texto não afirma que as mortes não vão diminuir.",
+   "C": "Certa. O texto diz que parar de fumar é \"uma medida de proteção à saúde de todos os cidadãos\". É pensar também nos outros.",
+   "D": "A determinação de vencer o vício não é citada nesse parágrafo.",
+   "E": "O texto aponta o fumo como fator de risco para a Covid-19, mas apresenta o parar de fumar como proteção, e não como reação de medo."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-21": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A primeira oração não dá a causa, e \"para que\" indica finalidade, e não consequência.",
+   "B": "Não há soma nem comparação entre as ideias. \"Já que\" introduz causa.",
+   "C": "As duas primeiras estão certas, mas \"já que\" não compara: ele apresenta o motivo.",
+   "D": "Certa. \"Que são alvo\", depois de vírgula, explica quem são esses jovens. \"Para que\" indica finalidade. \"Já que\" indica causa: a indústria precisa repor quem morre.",
+   "E": "A primeira oração vem depois de vírgula e vale para todo o grupo. Por isso é explicação, e não restrição."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-22": {
+  "resposta": "E",
+  "motivos": {
+   "A": "\"Tabelião\" faz o plural \"tabeliães\". E \"agente\" muda o artigo conforme o sexo: o agente, a agente.",
+   "B": "\"Atenção\" faz o plural \"atenções\". Só \"pessoa\" cumpre a condição pedida.",
+   "C": "\"Patrão\" faz o plural \"patrões\". E \"assaltante\" aceita os dois artigos: o assaltante, a assaltante.",
+   "D": "\"Confissão\" faz o plural \"confissões\". E \"colega\" aceita os dois artigos: o colega, a colega.",
+   "E": "Certa. \"Sacristão\" faz o plural \"sacristãos\", como \"cidadãos\". \"Vítima\" é sempre feminino e serve para homem ou mulher, como \"criança\"."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-23": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"À agir\" está errado: não há crase antes de verbo.",
+   "B": "Certa. \"Leva a agir\" fica sem crase, porque vem um verbo. \"Relacionados à pandemia\" junta a preposição \"a\" e o artigo \"a\". \"Dia a dia\" não leva crase, por ser expressão com palavra repetida.",
+   "C": "Falta a crase em \"relacionados à pandemia\".",
+   "D": "Há crase indevida antes do verbo \"agir\" e na expressão \"dia a dia\".",
+   "E": "\"Dia à dia\" está errado. Expressões com palavras repetidas não levam crase."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-24": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O sujeito é \"outras pessoas\", então seria \"acham\". E \"encontrar\" pede \"a\", e não \"lhe\".",
+   "B": "\"Encontrar-na\" não existe. Depois de verbo terminado em \"r\", o \"r\" cai e se usa \"-la\": \"encontrá-la\".",
+   "C": "Com \"eu e outras pessoas\", o verbo seria \"achamos\". E \"esta\" não retoma bem \"motivação\".",
+   "D": "Certa. \"Outras pessoas\" concorda com \"acham\", e \"encontrá-la\" retoma \"motivação\" na forma correta.",
+   "E": "\"Encontrar ela\" não segue a norma-padrão. O pronome do objeto deve ser \"la\": \"encontrá-la\"."
+  },
+  "em": "2026-12-28"
+ },
  "ed80d4bfbbc7-25": {
   "resposta": "A",
   "motivos": {
@@ -7,6 +271,732 @@
    "C": "Também não houve alteração material de documento público (art. 297). O proprietário não adulterou a notificação, só declarou nela um condutor que não era o real.",
    "D": "O uso de documento falso (art. 304) pressupõe apresentar um documento já falsificado. A conduta descrita é a de inserir a informação falsa.",
    "E": "Falsa identidade (art. 307) é atribuir a si ou a terceiro identidade falsa. O proprietário não muda a identidade de ninguém: aponta uma pessoa real como autora de um fato que ela não praticou."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-26": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Qualquer pessoa pode cometer o crime. Ser funcionário público e usar o cargo apenas aumenta a pena.",
+   "B": "Só existe a forma dolosa. A lei não prevê esse crime por culpa.",
+   "C": "É crime formal: basta ter ou fabricar o objeto destinado à falsificação. Não é preciso que algo seja falsificado.",
+   "D": "Algumas condutas do artigo, como possuir e guardar, se prolongam no tempo. Nelas o crime é permanente.",
+   "E": "Certa. O artigo 294 lista vários verbos: fabricar, adquirir, fornecer, possuir ou guardar. Praticar um ou mais deles, no mesmo contexto, forma um só crime."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-27": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Esse crime, do art. 301, é do funcionário público que atesta fato falso em razão da função. Mévio não é funcionário.",
+   "B": "O caso é de quem apresentou o documento, e não de quem o fabricou ou alterou. Além disso, o art. 301 trata de vantagens ligadas a cargo ou serviço público.",
+   "C": "Certa. Mévio apresentou à empresa um atestado que sabia ser falso. O art. 304 do Código Penal pune quem faz uso de documento falso.",
+   "D": "Esse crime, do art. 302, só pode ser cometido pelo médico que dá o atestado falso.",
+   "E": "A falsidade ideológica é de quem insere a informação falsa no documento. Mévio adquiriu o atestado e o usou."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-28": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O art. 307 vale quando o fato não é crime mais específico. Usar documento de outra pessoa está no art. 308.",
+   "B": "Certa. O art. 308 pune quem usa como próprio documento de identidade alheio e também quem cede o seu para que outro o use. Caio usou, e Tício cedeu.",
+   "C": "Não é o art. 307, porque houve uso de documento verdadeiro de outra pessoa, situação prevista no art. 308.",
+   "D": "O direito de não se incriminar permite ficar calado, mas não permite usar documento alheio.",
+   "E": "A conduta de Tício é crime: o art. 308 pune também quem cede o documento."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-29": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Esse crime trata de licitação e concorrência pública. Aqui se trata de concurso para seleção de pessoas.",
+   "B": "A violação de sigilo funcional é de funcionário público e só se aplica quando não há crime mais específico. Aqui há.",
+   "C": "O crime não exige vantagem. Basta a intenção de beneficiar alguém ou de comprometer a credibilidade do certame.",
+   "D": "Certa. O art. 311-A do Código Penal pune divulgar indevidamente conteúdo sigiloso de concurso com o fim de comprometer sua credibilidade. Foi o que Tício quis.",
+   "E": "O art. 311-A pode ser cometido por qualquer pessoa. Ser funcionário público só aumenta a pena."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-31": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O art. 274 do CPP estende as regras de suspeição aos serventuários e funcionários da justiça, no que couber.",
+   "B": "Está invertido: o impedimento vem de vínculos objetivos com o processo, e a suspeição, de razões pessoais do juiz.",
+   "C": "Responder a processo por fato análogo é caso de suspeição, previsto no art. 254, e não de impedimento.",
+   "D": "Certa. O art. 255 do CPP diz que, mesmo dissolvido o casamento sem descendentes, o juiz não atua em processo em que for parte o sogro ou o cunhado, entre outros.",
+   "E": "Ter atuado antes como autoridade policial ou Ministério Público é caso de impedimento, pelo art. 252."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-32": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Quando o réu se oculta, a citação é feita por hora certa, e não por edital. É o que diz o art. 362 do CPP.",
+   "B": "Se o réu foi intimado pessoalmente e faltou sem motivo, o processo segue sem ele. Não há suspensão.",
+   "C": "Depois da citação por hora certa, se o réu não aparece, o juiz nomeia defensor dativo e o processo continua. A suspensão vale para a citação por edital.",
+   "D": "O réu preso é citado pessoalmente, e não pelo correio. O militar é citado por intermédio do chefe do serviço.",
+   "E": "Certa. É o texto do art. 368 do CPP: réu no estrangeiro, em lugar sabido, é citado por carta rogatória, e a prescrição fica suspensa até o cumprimento dela."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-33": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Está invertido: a excludente de ilicitude leva à absolvição sumária, e a falta de condição da ação leva à rejeição.",
+   "B": "Certa. A denúncia inepta é rejeitada, pelo art. 395. A prescrição extingue a punibilidade e leva à absolvição sumária, pelo art. 397.",
+   "C": "As duas são causas de rejeição da denúncia. Nenhuma é de absolvição sumária.",
+   "D": "A inimputabilidade não é causa de rejeição da denúncia. O art. 397 até a exclui da absolvição sumária.",
+   "E": "As duas estão no art. 395 e levam à rejeição. Falta a causa de absolvição sumária."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-34": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O art. 574 do CPP prevê casos de recurso de ofício pelo juiz, como o da sentença que concede habeas corpus.",
+   "B": "Qualquer pessoa pode impetrar habeas corpus, em favor próprio ou de outro. Não precisa ser advogado.",
+   "C": "Certa. A revisão pode absolver o condenado ou diminuir a pena. O art. 621, III, inclui provas novas de inocência ou de circunstância que autorize a redução.",
+   "D": "É o contrário: os embargos infringentes cabem de decisão não unânime e desfavorável ao réu. São recurso da defesa.",
+   "E": "Da pronúncia cabe recurso em sentido estrito. A apelação cabe da impronúncia."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-36": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A rejeição do art. 395 vale também no Júri. Se a denúncia for inepta ou faltar justa causa, o juiz pode rejeitá-la logo no início.",
+   "B": "O defensor nomeado tem 10 dias para apresentar a resposta, e não 5.",
+   "C": "Citado por edital, se o réu não comparecer nem constituir advogado, o processo e a prescrição ficam suspensos.",
+   "D": "Se o crime não for do Júri, o juiz remete os autos ao juiz competente. Não condena ali mesmo.",
+   "E": "O desaforamento também pode ser pedido pelo Ministério Público, pelo assistente e pelo querelante, ou por representação do juiz."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-37": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O que conta para os crimes é a pena máxima, de até 2 anos, e não a pena mínima.",
+   "B": "A homologação da transação penal não depende da concordância da vítima. O acordo é entre o Ministério Público e o autor do fato.",
+   "C": "A suspensão condicional do processo exige pena mínima de até 1 ano, e não 2.",
+   "D": "A prisão em flagrante só é afastada se o autor for levado ao juizado ou assumir o compromisso de comparecer.",
+   "E": "Certa. O art. 60, parágrafo único, diz que, na reunião de processos no juízo comum, continuam valendo a transação penal e a composição dos danos civis."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-38": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Amizade íntima é causa de suspeição, e não de impedimento.",
+   "B": "O assistente técnico é de confiança da parte. O CPC diz que ele não está sujeito a impedimento ou suspeição.",
+   "C": "O chefe de secretaria é suspeito, mas o assistente técnico não pode ser recusado por esse motivo.",
+   "D": "Certa. O art. 145 do CPC trata a amizade íntima com a parte como suspeição, e o art. 148 estende a regra aos auxiliares da justiça.",
+   "E": "O art. 466, § 1º, do CPC deixa o assistente técnico fora dessas regras, mesmo que ele tenha conflito com a outra parte."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-39": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O art. 244 do CPC proíbe a citação \"de doente, enquanto grave o seu estado\", salvo para evitar o perecimento do direito.",
+   "B": "Os noivos ficam protegidos nos 3 primeiros dias depois do casamento, e não nos 5.",
+   "C": "A proteção pelo falecimento vai até o segundo grau na linha colateral, e não até o terceiro.",
+   "D": "A proteção de quem está em culto religioso vale em qualquer dia, e não só aos domingos.",
+   "E": "Isso é outra regra, a do art. 245: o oficial descreve o fato, e o juiz pode nomear curador para receber a citação. Não é a lista com a ressalva do perecimento do direito."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-40": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O pedido principal pode ser feito junto com o cautelar, na mesma petição. A separação não é obrigatória.",
+   "B": "Certa. O art. 308, § 2º, do CPC diz que a causa de pedir pode ser aditada no momento em que se formula o pedido principal.",
+   "C": "Não é preciso citar de novo. As partes são intimadas por seus advogados ou pessoalmente.",
+   "D": "O prazo de 30 dias está certo, mas não há novas custas processuais.",
+   "E": "Cessada a eficácia, a parte só pode renovar o pedido com fundamento novo."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-41": {
+  "resposta": "E",
+  "motivos": {
+   "A": "As prestações sucessivas entram no pedido mesmo sem declaração expressa do autor, pelo art. 323 do CPC.",
+   "B": "O texto descreve o pedido subsidiário, e não o cumulativo. E o caso é de escolha entre duas prestações.",
+   "C": "As verbas de sucumbência e os honorários também se consideram incluídos no pedido principal, sem especificação à parte.",
+   "D": "Sem o consentimento do réu, a mudança só pode ser feita até a citação. Depois dela e até o saneamento, é preciso que ele concorde.",
+   "E": "Certa. Pedro podia entregar alimentos ou bebidas. O art. 325 do CPC garante ao devedor a escolha de como cumprir, mesmo que o autor não tenha pedido assim."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-42": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O prazo de 5 dias está certo, mas os embargos de declaração não têm preparo.",
+   "B": "O art. 1.025 do CPC vale mesmo que os embargos sejam inadmitidos ou rejeitados. A alternativa exige que sejam admitidos.",
+   "C": "Certa. É a regra do art. 1.026, § 2º, do CPC: embargos manifestamente protelatórios geram multa de até 2% do valor atualizado da causa, em decisão fundamentada.",
+   "D": "Eles interrompem o prazo do recurso, mas em regra não têm efeito suspensivo.",
+   "E": "Deixar de se manifestar sobre tese de casos repetitivos torna a decisão omissa, e não obscura."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-43": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A Lei nº 9.099/95 não admite citação por edital.",
+   "B": "Ações de alimentos estão fora dos Juizados, qualquer que seja o valor.",
+   "C": "A lei proíbe a assistência e as outras intervenções de terceiros. Só a desconsideração da personalidade jurídica é aceita, pelo CPC.",
+   "D": "O mandato verbal não vale para poderes especiais. Pelo CPC, assinar declaração de hipossuficiência exige cláusula específica.",
+   "E": "Certa. A Lei nº 9.099/95 permite atos em horário noturno, no art. 12, e o pedido de atos em outras comarcas por qualquer meio idôneo de comunicação, no art. 13."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-44": {
+  "resposta": "D",
+  "motivos": {
+   "A": "No Juizado da Fazenda Pública não há prazo diferenciado para os entes públicos. E a citação para a audiência é feita com pelo menos 30 dias de antecedência.",
+   "B": "O limite ali é de 60 salários mínimos. O valor de 50 estaria dentro.",
+   "C": "Empresa de pequeno porte pode ser autora nesse Juizado. E a incompetência não leva à improcedência do pedido.",
+   "D": "Certa. A Lei nº 12.153/2009, no art. 2º, exclui dessa competência as ações de divisão e de demarcação, seja qual for o valor.",
+   "E": "O art. 3º da mesma lei permite ao juiz deferir medidas cautelares e antecipatórias de ofício."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-45": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A Constituição declara inafiançáveis os crimes hediondos, no art. 5º, XLIII.",
+   "B": "Certa. A Constituição entrega ao Júri os crimes dolosos contra a vida, mas não diz que todos são inafiançáveis. O que a lista proíbe são outros crimes.",
+   "C": "O tráfico está no art. 5º, XLIII, entre os crimes inafiançáveis.",
+   "D": "A ação de grupos armados contra a ordem constitucional é inafiançável e imprescritível, pelo art. 5º, XLIV.",
+   "E": "O racismo é inafiançável e imprescritível, pelo art. 5º, XLII."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-46": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O art. 5º, XII, só permite a escuta telefônica por ordem judicial para investigação criminal ou processo penal. Em processo civil, ela viola o sigilo.",
+   "B": "A Constituição permite a prisão civil de quem deixa de pagar pensão alimentícia por vontade própria e sem desculpa.",
+   "C": "O flagrante permite entrar na casa a qualquer hora, mesmo sem mandado.",
+   "D": "Com ordem judicial, a entrada pode ocorrer durante o dia. Às 9 horas isso está cumprido.",
+   "E": "A suspensão exige decisão judicial, e isso ocorreu. Só a dissolução definitiva exige trânsito em julgado."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-47": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A Constituição protege contra a despedida \"arbitrária ou sem justa causa\". A alternativa incluiu também a despedida com justa causa.",
+   "B": "A participação nos lucros é desvinculada da remuneração.",
+   "C": "Certa. É o texto do art. 7º, XXV: assistência gratuita aos filhos e dependentes, do nascimento até 5 anos, em creches e pré-escolas.",
+   "D": "Nos turnos ininterruptos de revezamento, a jornada é de seis horas, salvo negociação coletiva.",
+   "E": "A Constituição garante 120 dias de licença. O prazo de 180 depende de lei ou de programa próprio."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-48": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O art. 12, II, \"a\", exige de quem vem de país de língua portuguesa apenas um ano ininterrupto de residência e idoneidade moral.",
+   "B": "Esse é brasileiro nato. Não precisa de naturalização.",
+   "C": "Quem nasce no Brasil de pais estrangeiros que não estão a serviço de seu país é brasileiro nato.",
+   "D": "O registro em repartição brasileira, ou a opção pela nacionalidade, torna a pessoa brasileira nata.",
+   "E": "Para as demais nacionalidades, a Constituição exige mais de quinze anos de residência, e não dez, além do pedido."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O Procurador-Geral da República não está na lista do art. 12, § 3º. Pode ser naturalizado.",
+   "B": "Só o ministro do Supremo Tribunal Federal precisa ser nato. O do Tribunal de Contas da União, não.",
+   "C": "Certa. O Presidente da Câmara está na linha de sucessão do Presidente da República, e por isso o art. 12, § 3º, exige brasileiro nato.",
+   "D": "A exigência vale para o Supremo Tribunal Federal, e não para o Superior Tribunal de Justiça.",
+   "E": "O senador pode ser naturalizado. Só o Presidente do Senado precisa ser nato."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-50": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Não há redução para 70%. A remuneração do cargo de origem é mantida.",
+   "B": "A readaptação é para outro cargo, compatível com a limitação, e não para o mesmo.",
+   "C": "Não há opção. A Constituição manda manter a remuneração do cargo de origem.",
+   "D": "Certa. O art. 37, § 13, permite a readaptação em cargo compatível, se houver habilitação e escolaridade exigidas, \"mantida a remuneração do cargo de origem\".",
+   "E": "Vale a remuneração do cargo de origem, e não a do novo cargo."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-51": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O tempo de contribuição conta para a aposentadoria, e o tempo de serviço, para a disponibilidade. A alternativa mistura os dois para os dois fins.",
+   "B": "Quem tem só cargo em comissão, cargo temporário ou mandato fica no Regime Geral de Previdência Social.",
+   "C": "É o contrário: a Constituição manda os Poderes publicarem todo ano os valores de subsídios e remunerações.",
+   "D": "O subsídio é parcela única, e é proibido acrescentar gratificação, adicional, abono, prêmio ou verba de representação.",
+   "E": "Certa. É o texto do art. 39, § 9º, incluído pela Emenda nº 103/2019. A gratificação de função não passa a fazer parte do salário do cargo efetivo."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-52": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Ele volta ao cargo que ocupava, e não a um cargo superior. E basta comprovar o trânsito em julgado.",
+   "B": "Certa. O Estatuto manda reintegrar, no cargo que ocupava e com todos os direitos, quem foi absolvido por decisão que nega a autoria ou o fato, com simples prova do trânsito em julgado.",
+   "C": "O nome correto é reintegração, e o retorno é ao cargo que ele ocupava.",
+   "D": "Ele não perde direitos nem vai para cargo diferente. A decisão desfaz o motivo da demissão.",
+   "E": "O caso é de reintegração, e não de readmissão. E a volta é ao mesmo cargo."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-53": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O Estatuto prevê cassar a aposentadoria de quem, em atividade, cometeu falta punida com demissão. A prescrição nesse caso é de 5 anos, e só passaram 3 até a portaria.",
+   "B": "O Estatuto não manda o aposentado voltar a trabalhar como punição.",
+   "C": "A portaria saiu 3 anos depois da falta: 1 até a aposentadoria e 2 depois dela. O prazo é de 5 anos.",
+   "D": "A aposentadoria não apaga a falta. A cassação existe para esses casos.",
+   "E": "A pena prevista é a cassação da aposentadoria, e não apenas multa e devolução de valores."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-54": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O parente do acusado não pode conduzir a apuração nem atuar como secretário.",
+   "B": "Certa. O Estatuto garante defesa técnica: se o acusado não tem recursos ou se nega a constituir advogado, o presidente nomeia um advogado dativo.",
+   "C": "O Estatuto diz que o acusado não assiste à inquirição do denunciante. Ele pode conhecer as declarações antes do seu interrogatório.",
+   "D": "A falta ao interrogatório leva à revelia, e não à condenação. O processo segue com defesa.",
+   "E": "O acusado pode constituir advogado a qualquer tempo, também depois do interrogatório."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-55": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Quem deve guardar segredo por função, ministério, ofício ou profissão não depõe sobre isso, salvo se for liberado e quiser falar.",
+   "B": "Certa. O Estatuto fixa o limite de até 5 testemunhas para o presidente e para cada acusado.",
+   "C": "Os antecedentes do acusado são provados por documentos, e não por testemunhas.",
+   "D": "O Estatuto não prevê segredo de justiça só porque a testemunha é servidora.",
+   "E": "Não existe essa regra de recusar até três testemunhas da defesa."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-56": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Contra decisão do Governador em única instância cabe pedido de reconsideração.",
+   "B": "A autoridade que aplicou a pena é justamente quem examina se o pedido de revisão pode ser admitido.",
+   "C": "Certa. Se a revisão for procedente, a decisão pode alterar a classificação da infração, absolver o acusado, modificar a pena ou anular o processo.",
+   "D": "O erro no nome ou no endereçamento não impede que o recurso seja apreciado.",
+   "E": "O recurso deve trazer as razões do inconformismo, mas não há taxa recursal."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-57": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A multa civil é aplicada na sentença da ação de improbidade. Não é pedida por Narciso ao juiz nessa fase.",
+   "B": "A Lei nº 8.429/92 trata de sanções civis e políticas. A parte criminal segue outro caminho.",
+   "C": "A lei da época não mandava a autoridade representar à polícia, e sim ao Ministério Público.",
+   "D": "A suspensão dos direitos políticos vem da ação de improbidade, na Justiça comum, e não da Justiça Eleitoral.",
+   "E": "Certa. O art. 7º, no texto cobrado na prova, mandava a autoridade representar ao Ministério Público para a indisponibilidade dos bens. A Lei nº 14.230/2021 mudou depois essa redação."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-58": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A responsabilidade tem limite: o sucessor não paga com o próprio patrimônio além do que herdou.",
+   "B": "Se não havia bens, não há herança que responda pela dívida.",
+   "C": "A reparação do dano pode alcançar os sucessores, até o valor da herança. A própria Constituição permite isso.",
+   "D": "Certa. O art. 8º da lei, no texto cobrado na prova, sujeitava o sucessor às cominações \"até o limite do valor da herança\". Hoje o artigo fala em obrigação de reparar o dano, com o mesmo limite.",
+   "E": "O limite é o valor da herança, e não o do dano, que pode ser maior."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-59": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A lei pune ação e omissão. Deixar de praticar ato de ofício estava na lista do art. 11.",
+   "B": "Para violação de princípios, a lei da época não exigia prejuízo aos cofres públicos.",
+   "C": "Não há essa redução na lei, e o enunciado não afirma que a conduta foi sem intenção.",
+   "D": "As penas não se limitavam à perda da função. O art. 12 previa também outras sanções.",
+   "E": "Certa. No texto cobrado na prova, o art. 12 previa para esses atos suspensão dos direitos políticos, multa civil e proibição de contratar. A Lei nº 14.230/2021 mudou depois essa lista."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-60": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A correição extraordinária é feita sem prévio anúncio. É o que permite ver o serviço como ele é.",
+   "B": "A correição ordinária é anual, mas de preferência em dezembro, e não sempre em janeiro.",
+   "C": "Certa. As Normas dão ao juiz que assume a corregedoria permanente em caráter definitivo até 30 dias para a visita correcional às unidades.",
+   "D": "O controle eletrônico não dispensa o cartório. Os relatórios de pendências do sistema continuam sendo apresentados.",
+   "E": "As visitas aos estabelecimentos prisionais são mensais, e não anuais."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-61": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Está invertido: a suspensão se apura em sindicância, e a demissão, em processo administrativo.",
+   "B": "Certa. A pena de suspensão é apurada em sindicância. A de demissão exige processo administrativo, e, como Shênia se aposentou, a pena pode ser a cassação da aposentadoria.",
+   "C": "A apuração preliminar só reúne indícios. Nenhuma pena pode ser aplicada sem procedimento com defesa.",
+   "D": "A aposentadoria não livra Shênia: a falta cometida em atividade pode levar à cassação.",
+   "E": "Para falta punida com demissão, a sindicância não basta. É preciso processo administrativo."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-62": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O prazo é de 1 dia para a conclusão dos autos e de 5 dias para executar os atos processuais, o mesmo do art. 228 do CPC.",
+   "B": "O prazo de conclusão é de 1 dia, e não de 48 horas, e o dos atos é de 5 dias, e não 7.",
+   "C": "A conclusão em 1 dia está certa, mas os atos têm 5 dias, e não 2.",
+   "D": "Os 5 dias para os atos estão certos, mas a conclusão é em 1 dia.",
+   "E": "Os dois prazos estão acima do previsto, que é de 1 dia e de 5 dias."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-63": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O escrivão relaciona os mandados que passaram do prazo e comunica ao Juiz Corregedor Permanente. Não é ele quem suspende as cargas.",
+   "B": "O endereço do trabalho também deve constar, para facilitar encontrar a pessoa.",
+   "C": "Certa. As Normas dizem que os mandados de prisão não são entregues aos oficiais de justiça, mas encaminhados ao Instituto de Identificação, o IIRGD.",
+   "D": "O nome do oficial que recebeu o mandado deve constar nas certidões. Isso permite controlar o cumprimento.",
+   "E": "A distribuição segue as regras da Corregedoria Geral, e não a forma escolhida pelo juiz Diretor do Foro."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-64": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O acesso de quem não está vinculado ao processo não alcança os casos em sigilo ou segredo de justiça.",
+   "B": "Os mandados de prisão registrados no BNMP também são de consulta livre. A alternativa os tratou como exceção.",
+   "C": "O advogado constituído também pode retirar a senha. A proibição não existe.",
+   "D": "Certa. No segredo de justiça, só consultam o processo as partes e os procuradores habilitados a atuar nele.",
+   "E": "O terceiro apresenta um requerimento com sua qualificação e uma declaração de responsabilidade. Não precisa provar com documentos o seu interesse."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-65": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A Arábia Saudita não esteve nessa viagem. Mossul fica em outro país.",
+   "B": "O Paquistão fica no sul da Ásia, longe de Mossul.",
+   "C": "O Afeganistão estava ligado ao Talibã. Mossul foi dominada pelo Estado Islâmico em outro país.",
+   "D": "O Irã é vizinho, mas Mossul não fica nele.",
+   "E": "Certa. Mossul fica no norte do Iraque. Em março de 2021, Francisco foi o primeiro papa a visitar o país, região da antiga Mesopotâmia, chamada de berço da civilização."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-66": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O discurso não trouxe a proibição de carros a combustíveis fósseis em 2035.",
+   "B": "Não havia lei proibindo derrubar qualquer árvore no país. A promessa citada foi a de acabar com o desmatamento ilegal até 2030.",
+   "C": "O Brasil não assumiu a meta de ter toda a frota elétrica em 2040.",
+   "D": "Certa. Na cúpula, o presidente anunciou a neutralidade climática até 2050. A meta anterior era 2060.",
+   "E": "2030 aparecia no discurso para o fim do desmatamento ilegal, e não para a neutralidade."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-67": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A obra de Dalí mostra relógios moles em uma paisagem. A imagem é um rosto.",
+   "B": "Monet era impressionista, com pinceladas de cor e luz. A imagem tem formas geométricas em tons de cinza.",
+   "C": "O quadro de Whistler mostra uma senhora sentada, de perfil, em estilo realista.",
+   "D": "\"Mestiço\", de Portinari, retrata um homem, com volume e cores, sem rosto fragmentado.",
+   "E": "Certa. O rosto feito de formas geométricas e visto de vários ângulos é marca do cubismo. Picasso doou a \"Cabeça de mulher\" à Grécia, e ela foi recuperada em 2021."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-68": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A caatinga não é o alvo principal. A missão é acompanhar o desmatamento na Amazônia e a agricultura em todo o país.",
+   "B": "Certa. Segundo o Inpe, o satélite observa o desmatamento, sobretudo na Amazônia, e monitora a agricultura em todo o território nacional.",
+   "C": "O satélite capta imagens da superfície. Ele não mede índices de poluição.",
+   "D": "O Amazonia 1 não é um satélite meteorológico.",
+   "E": "Vigiar fronteiras não foi o objetivo anunciado para o satélite."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-69": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O art. 4º, § 2º, diz que a pessoa com deficiência não está obrigada a usar benefícios de ação afirmativa. A escolha é dela.",
+   "B": "O atendimento prioritário inclui o recebimento de restituição de imposto de renda.",
+   "C": "A capacidade civil é plena também para guarda, tutela, curatela e adoção. A lei não faz essa exceção.",
+   "D": "A avaliação deve considerar justamente fatores socioambientais, psicológicos e pessoais.",
+   "E": "Comunicar ameaça ou violação de direitos é dever de todos, e não faculdade."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-70": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A lei garante remuneração igual por trabalho de igual valor, e não maior.",
+   "B": "O direito é a participar de promoções e incentivos em igualdade com os demais, sem prioridade.",
+   "C": "Certa. O art. 35, parágrafo único, diz que os programas de trabalho autônomo, com cooperativismo e associativismo, devem prever a participação dela e linhas de crédito, quando necessárias.",
+   "D": "A lei fala em igualdade de oportunidades, e não em oportunidades maiores.",
+   "E": "A proibição vale também no recrutamento e na seleção. Não há essa exceção."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-71": {
+  "resposta": "E",
+  "motivos": {
+   "A": "1 800 bilhões é o mesmo que 1,8 trilhão, ou seja, o valor inteiro.",
+   "B": "180 bilhões são 10% do total.",
+   "C": "18 bilhões são 1% do total.",
+   "D": "0,18 bilhão é 0,01% do total.",
+   "E": "Certa. 1,8 trilhão são 1 800 bilhões. Para achar 0,1%, divida por 1 000: 1,8 bilhão de reais."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-72": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Para a nota ser 2,0, seriam 8 pontos de desconto. O desconto foi de 2.",
+   "B": "Para a nota ser 5,0, seriam 5 pontos de desconto. O desconto foi de 2.",
+   "C": "5,6 não corresponde. Mesmo se todos os 28 erros fossem de formatação, a nota seria 4,4, e aqui só 4 são desse tipo.",
+   "D": "7,4 indica desconto de 2,6. O correto é 1,2 + 0,8 = 2.",
+   "E": "Certa. D + F = 28 e D − F = 20 dão D = 24 e F = 4. A nota é 10 − 24 × 0,05 − 4 × 0,2 = 10 − 1,2 − 0,8 = 8."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-73": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O total é R$ 729,00, acima dessa faixa.",
+   "B": "Certa. Cada atraso custa 900 × 0,0003 × 5 = R$ 1,35. Com 45 moradores são R$ 60,75 por mês, e em 12 meses são R$ 729,00.",
+   "C": "O total anual passa de R$ 650,00: são R$ 60,75 por mês durante 12 meses.",
+   "D": "R$ 729,00 não chega a R$ 750,00.",
+   "E": "R$ 729,00 fica bem abaixo de R$ 800,00."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-76": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Em 2020, o satélite rende cerca de 76/220, perto de US$ 345, e o cabo, 113/530, perto de US$ 213. O streaming dá 58/1.130, perto de US$ 51, e o triplo disso é 154, menos que o cabo.",
+   "B": "O satélite tem anuidade maior que a do cabo: fatura um pouco menos, mas com menos da metade dos assinantes.",
+   "C": "As duas partes estão erradas: a anuidade do satélite é maior, e a do cabo passa do triplo da do streaming.",
+   "D": "A segunda parte está certa, mas a anuidade do satélite é maior que a do cabo em todos os anos.",
+   "E": "A primeira parte está certa. Mas a anuidade do cabo, perto de US$ 213, é superior ao triplo da do streaming, perto de US$ 154."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-77": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A Área de Transferência do Office não chega a 100 itens. O limite é 24.",
+   "B": "O limite de itens é fixo. Não muda com a memória do computador.",
+   "C": "Certa. A Área de Transferência do Office guarda até 24 itens. Ao copiar o 25º, o primeiro é apagado.",
+   "D": "O tamanho do disco não altera a quantidade de itens guardados.",
+   "E": "O limite é 24, muito abaixo de 1 000."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-79": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O menu do botão direito na Área de Trabalho não passa pelo Explorador de Arquivos para criar pasta.",
+   "B": "A ordem está trocada: seria preciso abrir a Área de Trabalho antes de criar a pasta nela.",
+   "C": "A opção do Explorador se chama \"Nova pasta\", e não \"Criar pasta\".",
+   "D": "O botão esquerdo na barra não abre um menu para criar pastas.",
+   "E": "Certa. Clique com o botão direito em um espaço vazio da Área de Trabalho, escolha Novo e depois Pasta."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-80": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Não existe o atributo \"somente escrita\" nessa janela.",
+   "B": "Compactar e criptografar ficam no botão Avançados, e \"protegida\" não é um atributo dali.",
+   "C": "Existe a caixa \"Oculto\", mas não uma caixa \"Visível\". Basta deixar \"Oculto\" desmarcado.",
+   "D": "Certa. A guia Geral das Propriedades mostra os atributos \"Somente leitura (Aplicável apenas a arquivos da pasta)\" e \"Oculto\".",
+   "E": "Compactar aparece só no botão Avançados. Falta aqui o atributo \"Oculto\"."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-81": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Sobrescrito deixa o texto pequeno e acima da linha, como o 2 em m².",
+   "B": "Subscrito também deixa o texto pequeno, mas abaixo da linha, como o 2 em H₂O.",
+   "C": "Tachado passa um risco no meio das letras. Não muda o tamanho nem a posição.",
+   "D": "\"Todas em maiúsculas\" troca as letras por maiúsculas, na mesma linha.",
+   "E": "Versalete mostra as minúsculas como maiúsculas pequenas, na mesma linha do texto."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-82": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A marca d'água é colocada na guia Design, e não na tela de impressão.",
+   "B": "A numeração de páginas é inserida pela guia Inserir.",
+   "C": "Certa. Na Impressão Personalizada se digitam as páginas desejadas no quadro \"Páginas:\", como 1, 3, 5-8.",
+   "D": "A cor de fundo é definida na guia Design, em Cor da Página.",
+   "E": "A data é inserida no documento pela guia Inserir, e não por essa opção."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-84": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O Excel insere tantas colunas quantas foram selecionadas. Eram duas, e não uma.",
+   "B": "Inserir não apaga nada. As colunas C e D são deslocadas para a direita com o seu conteúdo.",
+   "C": "A coluna B não muda. As novas entram depois dela.",
+   "D": "Certa. Com duas colunas selecionadas, entram duas novas à esquerda delas. As antigas C e D passam a ser E e F.",
+   "E": "Nenhuma coluna é eliminada. A coluna C original vira a E."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-85": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O menu do botão direito na guia da planilha tem \"Cor da Guia\", além de inserir, excluir, renomear, mover ou copiar, proteger e ocultar.",
+   "B": "As linhas de grade são controladas na guia Exibir ou em Layout da Página.",
+   "C": "O envio por e-mail é feito pelo menu Arquivo, em Compartilhar.",
+   "D": "A impressão é feita em Arquivo > Imprimir ou com Ctrl+P.",
+   "E": "Para limpar o conteúdo se selecionam as células e se usa Limpar ou a tecla Delete. Esse menu só permite excluir a planilha inteira."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-86": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Uma só mensagem pode levar vários anexos. Não é preciso enviar duas.",
+   "B": "O sistema operacional não aprova o envio de anexos.",
+   "C": "Os arquivos podem ter extensões diferentes na mesma mensagem.",
+   "D": "Os anexos vão juntos na mesma mensagem. Não existe intervalo entre eles.",
+   "E": "Certa. Os dois arquivos podem ir juntos, desde que a soma dos tamanhos respeite o limite do serviço de e-mail."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-88": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Dados digitados em formulários não ficam guardados nesse modo.",
+   "B": "O modo anônimo não limita o tempo em cada página.",
+   "C": "Não há limite de páginas visitadas.",
+   "D": "Certa. Ao fechar as janelas anônimas, o navegador não guarda o histórico, os cookies nem os dados de formulários. O provedor e os sites ainda podem ver a visita.",
+   "E": "As permissões dadas aos sites também são descartadas ao fim da sessão."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-89": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O domínio não vem antes de \"://\". Nessa posição fica o protocolo.",
+   "B": "Certa. Em https://www.tjsp.jus.br/Concursos, \"https\" é o protocolo, \"www.tjsp.jus.br\" é o domínio, e \"Concursos\" é o caminho.",
+   "C": "O protocolo é a primeira parte do endereço, e não a última.",
+   "D": "O caminho vem depois do domínio, porque indica o local dentro do site.",
+   "E": "O caminho é a última parte. Ele não pode iniciar o endereço."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-90": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A equipe pode ser pública ou privada. Quem cria escolhe.",
+   "B": "Existem canais privados, só com parte dos membros da equipe.",
+   "C": "A mesma pessoa pode participar de muitas equipes.",
+   "D": "O limite de canais por equipe é bem maior que cinco.",
+   "E": "Certa. A equipe reúne pessoas que compartilham conversas, arquivos e reuniões, em geral em torno de um projeto ou setor."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-91": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Mecânicos e alguns funileiros gostam de carro, mas podem ser pessoas diferentes.",
+   "B": "Quem gosta de carro pode ter qualquer profissão. As frases não dizem que é funileiro.",
+   "C": "Certa. A primeira frase quer dizer que todo mecânico gosta de carro. Então, quem não gosta de carro não é mecânico.",
+   "D": "Nenhuma frase liga todos os mecânicos à funilaria.",
+   "E": "As frases não falam de todos os que gostam de carro. Pode haver outras profissões."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-92": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Se tivesse corrido, teria ficado bem humorado, pela frase II. Mas a frase III é falsa: ele não estava.",
+   "B": "Ele não correu e praticou meditação. As duas partes da frase são falsas.",
+   "C": "A primeira parte é verdadeira, mas ele meditou, e nesse dia não conversa com ninguém.",
+   "D": "Certa. João não estava bem humorado, logo não correu. Pela frase I, então praticou meditação. Pela frase IV, não conversou com ninguém.",
+   "E": "Não estar bem humorado mostra que ele não correu 10 km. As duas coisas não podem ocorrer juntas."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-94": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A negação de \"se... então\" usa \"e\", e não \"ou\". Além disso, é preciso negar a segunda parte.",
+   "B": "Certa. A negação de \"se P, então Q\" é \"P e não Q\". A questão é fácil, e pelo menos um candidato não acerta.",
+   "C": "Negar uma condicional não resulta em outra condicional.",
+   "D": "Também é uma condicional. Lembra a contrapositiva, que equivaleria à frase original, e não à sua negação.",
+   "E": "Está invertido: nega a primeira parte e mantém a segunda."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-95": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Essa frase nega as duas consequências. A original afirma que as duas ocorrem.",
+   "B": "A inversão correta usaria \"ou\": se fica triste ou não faz boa prova, então não estuda. O \"e\" enfraquece a frase.",
+   "C": "Certa. As duas condicionais têm o mesmo começo. Então podem ser juntadas: se estuda, faz boa prova e não fica triste.",
+   "D": "A original não afirma que Alice estuda. Ela só diz o que ocorre se estudar.",
+   "E": "A original não afirma que Alice não estuda. É uma condição, e não um fato."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-96": {
+  "resposta": "E",
+  "motivos": {
+   "A": "129 é 2 a menos que a soma correta, que é 60 + 71.",
+   "B": "134 passa em 3 da soma correta.",
+   "C": "138 passa em 7 da soma correta.",
+   "D": "143 passa em 12 da soma correta.",
+   "E": "Certa. Nas posições ímpares, os aumentos são −3, −2, −1, 0, 1, 2, 3, 4, 5, 6: a 17ª é 49, a 19ª é 54, e a 21ª é 60. Cada posição par é 4 a menos que a ímpar anterior: a 25ª é 75, e a 26ª é 71. A soma é 131."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-98": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. As vogais se repetem de 5 em 5: após 1 vem A, após 5 vem U. Então 35 pede U, 41 pede A, 59 pede O e 67 pede E. Antes do 70 está a vogal do 69, que é O.",
+   "B": "Depois do 59 vem O, e não I: 59 deixa resto 4 na divisão por 5, como o 4 e o 9.",
+   "C": "Depois do 35 vem U, porque 35 é múltiplo de 5, como o 5 e o 10.",
+   "D": "Depois do 59 vem O, e depois do 67 vem E. Aqui as letras estão erradas.",
+   "E": "Depois do 35 vem U, e não A. O A vem depois de números como 1, 6, 11 e 41."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-99": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Olívia não é oficial de justiça, e Leonardo não é escrevente. As duas partes são falsas.",
+   "B": "Natália é analista, mas Leonardo não é escrevente. Com \"e\", a frase fica falsa.",
+   "C": "Certa. A II é falsa: Natália é analista e Olívia não é oficial. Pela III, Marcela não é técnica. Pela I, Leonardo não é escrevente. Pela IV, Patrícia é juíza. Basta uma parte verdadeira no \"ou\".",
+   "D": "Patrícia é juíza, mas Marcela não é técnica judiciária. Com \"e\", a frase fica falsa.",
+   "E": "Natália é analista, mas Marcela não é técnica judiciária. Com \"e\", a frase fica falsa."
+  },
+  "em": "2026-12-28"
+ },
+ "ed80d4bfbbc7-100": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Com 14 camisetas, ainda é possível ter só vermelhas e azuis, que somam 16.",
+   "B": "18 garante, mas não é o menor número. Com 17 já há certeza.",
+   "C": "Com 16, ainda pode ocorrer de saírem as 7 vermelhas e as 9 azuis, sem nenhuma preta.",
+   "D": "20 garante, mas passa do necessário, que é 17.",
+   "E": "Certa. No pior caso saem primeiro as 7 vermelhas e as 9 azuis: 16 camisetas sem nenhuma preta. A 17ª será preta. No caso da azul, bastariam 13."
   },
   "em": "2026-12-28"
  }

@@ -1,0 +1,398 @@
+{
+ "v20-91": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Queimar um líquido que é quase só água gasta muita energia e pode lançar poluentes no ar.",
+   "B": "Evaporar só leva o fenol da água para o ar. Ele continua poluindo.",
+   "C": "Guardar em piscinas adia o problema, com risco de vazamento.",
+   "D": "O fenol é retirado da água e volta a ser usado na fábrica. Não polui e ainda evita desperdício.",
+   "E": "Diluir baixa a concentração, mas a quantidade total de fenol no rio é a mesma."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-92": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Oxidar nitrito a nitrato é tarefa de bactérias nitrificantes.",
+   "B": "As minhocas não fazem essa redução. As transformações do nitrito são obra de bactérias.",
+   "C": "Oxidar a amônia também é papel de bactérias nitrificantes.",
+   "D": "A minhoca come restos de plantas e animais. Ao digeri-los, excreta amônia, que fica no solo.",
+   "E": "Só algumas bactérias conseguem fixar o N2 do ar."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-94": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Na respiração, o O2 recebe elétrons e H+ no fim da cadeia e forma água. O oxigênio marcado vai parar nela.",
+   "B": "O piruvato vem da glicose, sem usar O2.",
+   "C": "A fermentação não usa O2. O oxigênio do etanol vem da glicose.",
+   "D": "O oxigênio da glicose feita na fotossíntese vem do CO2, e não do O2 fornecido.",
+   "E": "O oxigênio do CO2 no ciclo de Krebs vem da glicose e da água, e não do gás O2."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-95": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com 0,011 m/s, o impulso seria só de 2,2 N·s. O aplicado foi de 25 N·s.",
+   "B": "0,021 é parecido com 25/1 200. Mas o que conta é a massa que mudou, 200 kg.",
+   "C": "0,025 vem de 25/1 000. A conta usa a variação de massa, e não a massa final.",
+   "D": "O impulso é 250 · 0,10 = 25 N·s. Ele é igual à variação da massa vezes a velocidade: 25/200 = 0,125 m/s.",
+   "E": "Com 0,500 m/s, o impulso teria de ser 100 N·s."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-96": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O ozônio não é óxido ácido e não forma sal com o calcário.",
+   "B": "O metano é um hidrocarboneto e não reage com CaCO3 nessas condições.",
+   "C": "O SO2 é um óxido ácido. Reage com o CaCO3 e forma um sal sólido, o sulfito de cálcio.",
+   "D": "O CO é um óxido neutro. Não reage com carbonato.",
+   "E": "O NO também é um óxido neutro."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-98": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Meteoritos são de rocha e metal. Não levam combustível.",
+   "B": "A fusão nuclear do Sol exige temperatura e pressão que não havia ali.",
+   "C": "A 19 km/s, a energia de movimento é enorme. O ar freia o corpo e ela vira calor, luz e onda de choque.",
+   "D": "A comparação com a bomba é só do tamanho da energia. Não houve reação nuclear.",
+   "E": "O TNT aparece como unidade de medida. O meteorito não tem esse explosivo."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-100": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Híbrido mistura o DNA de duas espécies. Aqui o núcleo é só do mamute.",
+   "B": "A reprodução assistida pode ser usada, mas não é o que define um clone.",
+   "C": "A espécie não é nova. O mamute já existiu.",
+   "D": "O núcleo da célula do mamute leva todos os cromossomos dele. O embrião nasce com os mesmos cromossomos do doador.",
+   "E": "Transfere-se um núcleo inteiro, e não alguns genes de uma espécie para outra."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-101": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Nas frequências baixas as curvas estão altas. É preciso som mais forte para ouvir.",
+   "B": "Entre 80 e 100 Hz as curvas ainda estão bem acima do mínimo.",
+   "C": "As curvas têm o ponto mais baixo entre 2 000 e 4 000 Hz. Ali se ouve com a menor intensidade.",
+   "D": "Depois de 4 000 Hz as curvas voltam a subir. A sensibilidade diminui.",
+   "E": "Acima de 10 000 Hz a sensibilidade cai mais, e o gráfico termina ali."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-102": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O suco tem mais polpa e, com ela, mais frutose. O néctar leva açúcar comum, que é sacarose.",
+   "B": "Está invertido. O açúcar é adicionado ao néctar, e não ao suco.",
+   "C": "A sacarose extra está no néctar. E a frutose varia com a quantidade de polpa.",
+   "D": "A parte da frutose está certa, mas a sacarose é maior no néctar.",
+   "E": "O néctar tem menos polpa, então tem menos frutose da fruta."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-103": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A água só retira calor. Ela não gera gases tóxicos.",
+   "B": "A água volta ao ambiente. O problema não é a falta dela.",
+   "C": "Se a água voltar quente, esquenta rios e mares. Isso reduz o oxigênio dissolvido e prejudica os seres aquáticos.",
+   "D": "A água de resfriamento não leva adubo nem matéria orgânica.",
+   "E": "Água quente do reator não é fonte de micróbios."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-104": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O cimento é o mais barato, mas o atrito máximo é 0,20 · 800 = 160 N. A cadeira escorregaria.",
+   "B": "O mármore segura (240 N), mas é o mais caro.",
+   "C": "É preciso coeficiente de pelo menos 200/800 = 0,25. A madeira tem 0,35 e é a mais barata entre as que servem.",
+   "D": "O carpete é seguro, mas custa o dobro da madeira.",
+   "E": "A lona tem o maior atrito, mas custa mais que a madeira."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-106": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O contato com o ar já existe na compoteira aberta. O que muda é o talher usado.",
+   "B": "Da boca vão micróbios para o doce. Eles fermentam o açúcar e produzem ácidos, e o doce azeda.",
+   "C": "As enzimas da saliva vão em quantidade mínima e não produzem o azedo.",
+   "D": "Os conservantes não evaporam por causa do talher.",
+   "E": "O metal do talher não reage com o doce a ponto de azedá-lo."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-107": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O arroz não tem glúten.",
+   "B": "A massa da lasanha é feita de farinha de trigo, que tem glúten.",
+   "C": "O ovo tem outras proteínas, sem glúten.",
+   "D": "Carne e creme de leite não contêm glúten.",
+   "E": "Alface e tomate também não têm glúten."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-108": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Adição é somar uma molécula a uma ligação dupla. O nome que descreve a entrada de oxigênio é outro.",
+   "B": "O composto II ganhou oxigênio: um epóxido e dois grupos OH. Ganhar oxigênio é oxidação.",
+   "C": "Eliminação retira átomos e cria dupla. Aqui entraram átomos de oxigênio.",
+   "D": "Não houve só troca de um hidrogênio por outro grupo. O anel perdeu duplas e ganhou oxigênios.",
+   "E": "Hidrogenação é juntar H2. O composto II ganhou oxigênio."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-110": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O timol é um fenol, que tem caráter ácido. Reage com NaOH e forma um sal orgânico, que se dissolve na água.",
+   "B": "O OH− não ataca o anel. Ele retira o H+ do grupo OH.",
+   "C": "O íon sódio não se prende ao anel. Ele fica junto do ânion formado.",
+   "D": "A ligação de hidrogênio já existe com a água, e nela o timol se dissolve pouco. O que ocorre é uma reação ácido-base.",
+   "E": "A água já é muito polar. O que mudou foi o timol, que virou íon."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-111": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A sobrinha é filha de um irmão. O DNA mitocondrial dela vem da mãe dela, que é de outra família.",
+   "B": "A tia paterna tem o DNA mitocondrial da avó paterna. O cadáver tem o da mãe.",
+   "C": "O primo recebeu o DNA mitocondrial da mãe dele, irmã da mãe do cadáver. As duas têm o mesmo, vindo da avó materna.",
+   "D": "O avô materno tem o DNA mitocondrial da mãe dele. Ele não o passou à filha.",
+   "E": "A prima é filha de um tio. O DNA mitocondrial dela é o da mãe dela."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-112": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Na miopia a imagem se forma antes da retina. Aqui nem se forma imagem.",
+   "B": "Com o índice de refração igual ao do ar, a luz atravessa o olho sem desviar e sem ser absorvida pela retina. Não há visão.",
+   "C": "O daltonismo é a dificuldade com cores. Aqui não se veria nada.",
+   "D": "O astigmatismo deforma a imagem. Para isso, ela precisa existir.",
+   "E": "Na hipermetropia a imagem se forma depois da retina. Sem refração, não há foco algum."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-113": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Tudo em mg: cloreto de potássio 75, cloreto de sódio 70 e glicose 80. A glicose é a maior e, por ser molecular, não conduz corrente.",
+   "B": "O cloreto de sódio forma íons na água e conduz corrente.",
+   "C": "O cloreto de sódio tem 70 mg, a menor massa das três.",
+   "D": "O cloreto de potássio tem 75 mg, menos que os 80 mg da glicose.",
+   "E": "O cloreto de sódio tem a menor massa, e o de potássio conduz corrente."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-114": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O mel é só um dos produtos. O texto fala da produção de alimentos na agricultura.",
+   "B": "As abelhas levam o pólen de flor em flor. Sem elas, formam-se menos frutos e sementes.",
+   "C": "Abelhas mortas se decompõem e não contaminam o solo.",
+   "D": "O texto trata da falta das abelhas, e não de resíduo de veneno na comida.",
+   "E": "A cadeia alimentar pode mudar, mas o efeito direto na lavoura é a falta de polinização."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-115": {
+  "resposta": "D",
+  "motivos": {
+   "A": "0,24 é o consumo da lâmpada de LED em quatro dias, e não a economia do mês.",
+   "B": "1,80 é a conta de 60 W por 30 horas. Faltam as 8 horas por dia.",
+   "C": "1,92 é o consumo da lâmpada de LED no mês, e não a economia.",
+   "D": "A diferença é 52 W. Em 8 · 30 = 240 horas são 12 480 Wh, ou 12,48 kWh.",
+   "E": "14,40 é o consumo da lâmpada incandescente. Falta descontar o da LED."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-116": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Precipitado é um sólido que se forma numa solução. Aqui se misturam metais.",
+   "B": "Mercúrio, prata e estanho são metais. A união de metais forma uma liga metálica.",
+   "C": "Composto iônico une metal e não metal.",
+   "D": "Não há oxigênio nem outro elemento recebendo os elétrons dos metais.",
+   "E": "Compostos covalentes são formados em geral por não metais."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-117": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Eucaliptal não é a mata nativa. Os anuros dali não acham nele o que precisam.",
+   "B": "Mudar os genes não devolve o ambiente e traz riscos.",
+   "C": "Sem mata, os animais soltos também morrem.",
+   "D": "Árvores de fora podem competir com as nativas.",
+   "E": "A causa da queda é a perda da mata. Parar de desmatar protege o lugar onde vivem."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-118": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O metal tem calor específico menor que o da madeira.",
+   "B": "A energia interna depende da massa e da temperatura. Não é o que explica a queimadura.",
+   "C": "Mesmo que estivessem à mesma temperatura, o metal queimaria mais, por passar calor mais rápido.",
+   "D": "O metal conduz bem o calor e o passa depressa para a mão. A madeira conduz mal.",
+   "E": "A dilatação é a mudança de tamanho. Não tem relação com queimar a mão."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-119": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O cultivo da cana usa água e adubos. Não protege rios e lagos diretamente.",
+   "B": "Grandes plantações de uma só espécie diminuem a biodiversidade.",
+   "C": "O buraco na camada de ozônio vem de gases como os CFCs, e não de combustível.",
+   "D": "O uso do álcool não protege espécies ameaçadas.",
+   "E": "O CO2 da queima do álcool foi retirado do ar pela cana ao crescer. O saldo de emissão é menor que o da gasolina."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-120": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Ela não age na mitocôndria. O alvo são os microtúbulos.",
+   "B": "A síntese de proteínas continua. O que falha é a montagem delas em fibras.",
+   "C": "O fuso não condensa a cromatina. Ele puxa os cromossomos.",
+   "D": "O fuso separa os cromossomos. A separação das células-filhas é outra etapa, a citocinese.",
+   "E": "Sem as fibras do fuso, os cromossomos não são puxados para os polos. A célula do tumor não consegue se dividir."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-121": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O carbono libera 394 kJ por mol de CO2. É o pior da lista.",
+   "B": "O etino produz 2 mol de CO2: 1 300/2 = 650 kJ por mol.",
+   "C": "O propano produz 3 mol de CO2: 2 220/3 = 740 kJ por mol, o maior valor.",
+   "D": "O butano produz 4 mol: 2 878/4 ≈ 720 kJ por mol.",
+   "E": "O octano libera mais energia por mol, mas produz 8 de CO2: 5 471/8 ≈ 684 kJ por mol."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-122": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Deriva genética é ao acaso, sem direção.",
+   "B": "As fêmeas também sofrem seleção. Isso não explica os enfeites e armas dos machos.",
+   "C": "Isso só descreve a diferença. Não diz por que ela surgiu.",
+   "D": "Machos mais vistosos ou com armas maiores conseguem mais parceiras e deixam mais filhos. A característica se espalha.",
+   "E": "A chance de mutação não é maior nesses machos."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-123": {
+  "resposta": "C",
+  "motivos": {
+   "A": "1/6 de hora são 10 minutos, tempo curto demais para 4 000 mAh.",
+   "B": "5/6 de hora com 1 000 mA só daria cerca de 830 mAh.",
+   "C": "A bateria guarda 4 000 mAh e o carregador fornece 1 000 mA: 4 000/1 000 = 4 horas.",
+   "D": "6 aparece ao multiplicar também por 1,5 V. O tempo depende da carga e da corrente.",
+   "E": "8 horas forneceriam o dobro da carga da bateria."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-124": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Só restaram aves pequenas, que não engolem frutos grandes. Frutos pequenos são comidos e as sementes, espalhadas.",
+   "B": "A semente do palmito é levada por animais, e não pelo vento.",
+   "C": "Secar pode matar a semente, e o texto não fala nisso.",
+   "D": "O tamanho do fruto não acelera a germinação. O ganho está em ser comido e transportado.",
+   "E": "Guardar reservas na planta não ajudaria a espalhar as sementes."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-125": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O fio carregado polariza as partículas. O lado de carga oposta fica mais perto dele, a atração vence e elas grudam no fio.",
+   "B": "As partículas não são quebradas. Elas são apenas retiradas do gás.",
+   "C": "O texto fala em polarizar, e não em ionizar. E o objetivo é não lançá-las no ar.",
+   "D": "Um corpo neutro e polarizado é sempre atraído pelo corpo carregado, e não repelido.",
+   "E": "Nenhuma ligação química se forma. O processo é elétrico."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-128": {
+  "resposta": "E",
+  "motivos": {
+   "A": "As moléculas têm o mesmo tamanho. O que diminui é o espaço entre elas.",
+   "B": "A massa das moléculas não muda ao misturar.",
+   "C": "Nenhuma ligação covalente nova se forma. Água e etanol continuam os mesmos.",
+   "D": "O processo libera energia e até aquece um pouco. A agitação não diminui.",
+   "E": "Água e etanol fazem fortes ligações de hidrogênio entre si. As moléculas ficam mais próximas e o volume cai."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-130": {
+  "resposta": "B",
+  "motivos": {
+   "A": "D não se apaga, porque já estava apagada: as duas pontas dela estão no mesmo fio.",
+   "B": "A e B estão em série, então B apaga. C está ligada direto à fonte e não muda. D está em curto e nunca acendeu.",
+   "C": "Com fonte ideal, a tensão em C não muda, nem o brilho. E D está apagada.",
+   "D": "D não pode brilhar mais. Ela está em curto.",
+   "E": "B depende da corrente que passa por A. Sem ela, B apaga."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-131": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O multímetro 1 está em série e mede corrente. A lâmpada tem 5,62 V e 40 Ω: 5,62/40 ≈ 0,14 A.",
+   "B": "0,15 usa os 6 V das quatro pilhas. A lâmpada recebe só 5,62 V.",
+   "C": "0,29 é cerca do dobro da corrente real.",
+   "D": "O valor está certo, mas em série o aparelho mede corrente, e não tensão.",
+   "E": "225 é 5,62 vezes 40. A conta é uma divisão, e a grandeza é corrente."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-132": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O KCl é um sal neutro. Não muda o pH.",
+   "B": "O MgO é um óxido básico. Com água forma Mg(OH)2, que libera OH− e neutraliza a acidez.",
+   "C": "O NH4Br deixa o solo mais ácido, por causa do íon amônio.",
+   "D": "O AlCl3 reage com a água e libera H+. Piora a acidez.",
+   "E": "O P2O5 é um óxido ácido e forma ácido fosfórico."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-133": {
+  "resposta": "A",
+  "motivos": {
+   "A": "No vidro o raio se aproxima da normal. Ao sair, volta à direção de entrada: segue paralelo ao caminho original, só deslocado.",
+   "B": "As duas faces do vidro são paralelas. O raio não pode sair com inclinação diferente da de entrada.",
+   "C": "Na saída o raio teria de ficar paralelo ao original, e não ir ao encontro dele.",
+   "D": "O desvio dentro do vidro está para o lado errado. Assim o raio se afastaria da normal, como se o vidro refratasse menos que o ar.",
+   "E": "O desvio no vidro está errado, e a saída também não é paralela."
+  },
+  "em": "2026-12-28"
+ },
+ "v20-135": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Muitas espécies de fora gostam de sol e se dão bem na borda.",
+   "B": "O vento aumenta na borda. Isso não prejudica quem usa o vento para o pólen.",
+   "C": "O alcance das sementes não é o ponto. O problema é a mudança de luz e umidade.",
+   "D": "As plantas do clímax vivem na sombra e na umidade do interior da mata. Com mais luz, calor e vento, são as que mais sofrem.",
+   "E": "\"Área de vida\" é a área que um animal percorre. Não se aplica a plantas."
+  },
+  "em": "2026-12-28"
+ }
+}

@@ -1,0 +1,508 @@
+{
+ "7cf79e260279-1": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Isso é competir: impor o próprio interesse à custa dos outros, muitas vezes usando a autoridade.",
+   "B": "Isso é ceder ou se acomodar: um membro abre mão do que quer para atender os demais.",
+   "C": "Isso é evitar o conflito: ficar neutro e não participar da solução. As secretárias negociaram.",
+   "D": "Isso é colaborar: buscar uma saída em que todos ganham por inteiro. Aqui alguns ficarão com o equipamento velho.",
+   "E": "Certa. Na transigência, cada lado cede um pouco e fica satisfeito em parte. O grupo aceita uma solução razoável em vez de brigar pela ideal."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-3": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O manejo de produtos perigosos pertence ao trabalho em si, não à pessoa.",
+   "B": "Falta de proteção e de sinalização são condições de trabalho oferecidas pela empresa.",
+   "C": "Certa. Impulsividade, agressividade e dificuldade motora ou de percepção são características da própria pessoa.",
+   "D": "Jornada, ruído e iluminação são condições do ambiente e da organização do trabalho.",
+   "E": "Máquinas ruins e equipamentos malconservados são condições materiais do local, não traços do trabalhador."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-4": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O líder transformacional eleva a moral e a motivação, dá atenção individual e leva todos a pôr o bem da organização acima dos próprios interesses.",
+   "B": "O líder transacional trabalha com troca: recompensa por meta cumprida e correção quando há erro.",
+   "C": "O carismático se apoia no encanto pessoal. O caso descreve mais que isso: aconselhamento individual e solução conjunta de problemas.",
+   "D": "O autocrático decide sozinho e manda. Aqui os problemas são resolvidos em conjunto.",
+   "E": "O liberal interfere pouco e deixa o grupo por conta própria. Aqui o líder é muito presente."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-5": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Dinâmica de grupo exige interação entre participantes. Aqui cada um estuda sozinho.",
+   "B": "Certa. A instrução programada apresenta o conteúdo em passos, faz perguntas que a pessoa responde sozinha e mostra o resultado na hora.",
+   "C": "Mentoria depende de alguém experiente que acompanha o colaborador. O caso não tem mentor.",
+   "D": "Oficina de trabalho é um encontro prático em grupo, e não uma trilha de estudo individual.",
+   "E": "Rotação de trabalho é passar por funções diferentes. Ninguém mudou de função."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-6": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Análise de cenário examina o ambiente e os futuros possíveis. O texto diz para que a autarquia existe.",
+   "B": "Indicador de desempenho é uma medida, com número e meta. Não há medida no texto.",
+   "C": "Certa. A missão declara a razão de existir da organização, ou seja, a sua \"finalidade máxima\".",
+   "D": "Objetivos estratégicos são resultados a alcançar em certo prazo, mais específicos que a finalidade geral.",
+   "E": "Visão de futuro diz onde a organização quer chegar. O texto fala do que ela faz e para quem."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-7": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Mobilizar equipe trata do grupo interno. O texto vai além e inclui outras organizações e a sociedade.",
+   "B": "Tomar decisão é parte do trabalho do líder, mas o destaque do texto é lidar com interesses em disputa.",
+   "C": "Inovar é criar soluções novas, assunto que a descrição não traz.",
+   "D": "Certa. Reconhecer a organização como arena de disputas e lidar com muitos atores e interesses legítimos é a competência político-gerencial.",
+   "E": "A competência técnico-funcional é o domínio da tarefa ou da área, não o manejo de interesses."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-8": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A cadeia de valor é desenhada ao mapear os processos. A avaliação de maturidade compara o que já existe com um modelo.",
+   "B": "Manter o alinhamento permanente é objetivo da gestão de processos como um todo, não o da avaliação.",
+   "C": "Escolher ferramenta de mercado não é o alvo: o que se avalia são os processos.",
+   "D": "Certa. Ao se comparar com as melhores práticas, a organização vê o que falta e monta planos para subir de nível.",
+   "E": "Sem conhecer os processos atuais não há o que comparar com o modelo de referência."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-9": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Na estrutura funcional, quem manda nas pessoas e no dinheiro é o gerente de cada área. Por isso o gerente do projeto não consegue nem a equipe nem a compra.",
+   "B": "A estrutura horizontal tem poucos níveis de chefia. O caso mostra o contrário: um gerente de área com poder de barrar.",
+   "C": "Na matricial forte, o gerente de projetos tem autoridade alta sobre recursos e orçamento, o que falta aqui.",
+   "D": "Na organização orientada a projetos, o gerente do projeto controla equipe e orçamento quase por inteiro.",
+   "E": "\"Orientada a cronograma\" não é um dos tipos de estrutura organizacional usados em gestão de projetos."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-10": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Fazer seguro é transferir o risco para outra empresa. Além disso, não protege o prazo.",
+   "B": "Guardar dinheiro para o prejuízo é aceitar o risco com uma reserva, e não diminuir a chance ou o efeito.",
+   "C": "Certa. Mitigar é reduzir a chance ou o impacto. Acompanhar o tempo e ter uma cobertura pronta permite trabalhar mesmo com chuva.",
+   "D": "Mudar a data para fugir da chuva altera o plano, e o prazo de quinze meses não podia atrasar.",
+   "E": "Renegociar o orçamento não diminui a chance de chuva nem o efeito dela no cronograma."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-11": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Gestão de riscos ajuda a atingir objetivos. Não serve para aumentar a burocracia.",
+   "B": "Formar lideranças comunitárias é outra atividade e não depende de monitorar riscos.",
+   "C": "Certa. Identificar e tratar o que ameaça os objetivos faz parte da boa gestão do governo e da governança pública.",
+   "D": "Informatizar prefeituras é um projeto de tecnologia, não a finalidade da gestão de riscos.",
+   "E": "Qualificar eleitores é tema de educação política, sem ligação com o processo descrito."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-12": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Definir e padronizar os procedimentos do sistema é tarefa do órgão central do Siorg.",
+   "B": "Ligar o Siorg aos demais sistemas do governo também cabe ao órgão central, que enxerga o conjunto.",
+   "C": "Administrar o cadastro de órgãos e entidades é função do órgão central.",
+   "D": "Estudar e propor criação, fusão ou extinção de órgãos fica com o órgão central, pois atinge toda a administração.",
+   "E": "Certa. As unidades setoriais e seccionais atuam dentro de cada órgão. Cabe a elas criar padrões para melhorar os trabalhos e serviços dali."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-13": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A gestão financeira cuida de pagamentos, recebimentos e caixa.",
+   "B": "A gestão contábil registra os fatos em contas e demonstrações. Não guarda nem movimenta os bens.",
+   "C": "Certa. Tombar, guardar, controlar, movimentar e dar baixa são etapas da vida dos bens, isto é, do patrimônio.",
+   "D": "O tombamento cultural protege bens históricos. Aqui o termo está ao lado de baixa e movimentação, próprias dos bens do órgão.",
+   "E": "A gestão trabalhista trata de pessoas e contratos de trabalho, não de bens."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-14": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Há ilhas habitadas e até particulares, como partes de ilhas com sede de município.",
+   "B": "Terrenos de marinha podem ser ocupados por particulares, com pagamento à União.",
+   "C": "Margens de rios podem ser habitadas em vários casos e não se limitam ao uso indireto.",
+   "D": "Terras indígenas são habitadas pelos povos indígenas, que usam seus recursos.",
+   "E": "Certa. A descrição é a das unidades de conservação de proteção integral, como os parques: sem moradores, só com uso indireto, como pesquisa e turismo ecológico."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-15": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O blockchain reforça a segurança dos dados, não a torna menos importante.",
+   "B": "A ideia é simplificar as transações, com um registro único para todos.",
+   "C": "Certa. Cada operação fica gravada em blocos ligados entre si, difíceis de alterar e visíveis aos participantes.",
+   "D": "Perder velocidade seria um defeito, e não o aspecto principal buscado na logística.",
+   "E": "Acontece o oposto: a conferência é feita pela rede, com menos intermediários."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-16": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O governo eletrônico amplia a transparência, ao publicar dados e serviços na internet.",
+   "B": "O objetivo é facilitar o acesso aos serviços, não limitar.",
+   "C": "A tecnologia ajuda os setores a trocar informações entre si.",
+   "D": "Busca-se simplificar os processos, e não torná-los mais complexos.",
+   "E": "Certa. O governo eletrônico usa a tecnologia para aproximar o cidadão, incluir mais pessoas e permitir que participem."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-17": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Comprar muito antes da hora aumenta o estoque e o custo, que já é o problema.",
+   "B": "O inventário periódico só conta o que existe de tempos em tempos. Não reduz a quantidade guardada.",
+   "C": "Juntar tudo em um lugar muda o endereço do estoque, mas não ataca o excesso.",
+   "D": "Sem nenhum estoque, a produção pode parar por falta de peça.",
+   "E": "Certa. No Just-In-Time, o material chega na hora e na quantidade necessárias. Assim o estoque e o custo caem."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-18": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Limitar importações é política de comércio exterior, não o modo como a lei trata a logística reversa.",
+   "B": "Bancos e seguros não têm relação com o retorno de produtos usados.",
+   "C": "Certa. A lei obriga empresas de certos setores, como pilhas, pneus e lâmpadas, a recolher o produto depois do uso.",
+   "D": "Currículos e professores são assunto da legislação de educação.",
+   "E": "Embalagem de uso único gera mais lixo, o contrário do que se busca."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-19": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Decisões éticas complexas pedem julgamento e responsabilidade de pessoas.",
+   "B": "Empatia e relações humanas dependem de gente, não de um sistema.",
+   "C": "Mediar conflitos pessoais exige escuta e sensibilidade humanas.",
+   "D": "Certa. A IA analisa muitos dados e encontra padrões. Isso ajuda a prever a procura por serviços e a distribuir melhor os recursos.",
+   "E": "A avaliação subjetiva é humana por natureza. A máquina trabalha com dados e critérios definidos."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-20": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A análise financeira vem depois, quando já se sabe quais riscos e necessidades existem.",
+   "B": "Certa. A gestão de riscos começa por identificar os riscos. Só depois eles são analisados e recebem resposta.",
+   "C": "O seguro é uma forma de resposta, escolhida depois de conhecer o risco.",
+   "D": "O treinamento também é resposta ou preparação, definida a partir dos riscos encontrados.",
+   "E": "Rever casos parecidos pode ajudar na identificação, mas é um meio, e não a etapa inicial do processo."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-22": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Benefício para poucos e custo espalhado entre todos define a política distributiva.",
+   "B": "Benefício para uns e custo concentrado em outros define a política redistributiva.",
+   "C": "Certa. A política regulatória fixa regras de conduta e padrões de serviço ou produto, como as normas de trânsito e de segurança.",
+   "D": "Regras sobre competências e sobre a própria disputa política são próprias da política constitutiva.",
+   "E": "Dividir competências entre poderes e esferas também é política constitutiva."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-24": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Na política simbólica, o governo sabe e pode fazer, mas não quer de verdade. A medida existe mais para mostrar do que para resolver.",
+   "B": "Ter interesse sem ter conhecimento caracteriza a pseudopolítica.",
+   "C": "O que falta na política simbólica é a vontade, não o conhecimento do problema.",
+   "D": "Ter intenção e conhecimento é o que define a política real.",
+   "E": "Gastar pouco não serve de critério: uma política barata pode ser muito real."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-25": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Na racionalidade limitada, a informação é incompleta e se escolhe uma opção satisfatória, não a ótima.",
+   "B": "Certa. Certeza, análise completa, cálculo e escolha da melhor opção são as marcas da racionalidade absoluta.",
+   "C": "O modelo incremental avança por pequenos ajustes e acordos sobre o que já existe.",
+   "D": "Na lata de lixo, problemas e soluções se encontram meio ao acaso, sem cálculo.",
+   "E": "Nos fluxos múltiplos, a decisão surge quando problema, solução e política se juntam em uma oportunidade."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-26": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Usinas de ideias são organizações da sociedade que se unem para estudar e influenciar políticas públicas.",
+   "B": "Legisladores são atores do governo, eleitos para o Parlamento.",
+   "C": "Gestores nomeados fazem parte do governo, não da sociedade organizada.",
+   "D": "Juízes e tribunais são atores do Estado.",
+   "E": "Burocratas são servidores do Estado, e não um grupo social organizado de fora."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-27": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A informação, como as campanhas do governo, é ferramenta pública.",
+   "B": "Incentivos econômicos, como subsídios, são dados pelo Estado.",
+   "C": "Regulamentos são normas impostas pelo poder público.",
+   "D": "Certa. A família resolve necessidades por conta própria, como o cuidado de crianças e idosos, sem ação direta do Estado.",
+   "E": "Desincentivos, como taxas e multas, também partem do Estado."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-28": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Censo é ouvir todos. A equipe só consegue alcançar uma parcela muito pequena.",
+   "B": "Certa. No sorteio simples, qualquer pessoa tem a mesma chance. Isso permite usar inferência sem conhecer as características da população.",
+   "C": "A cota exige saber antes como a população se divide, e isso é desconhecido.",
+   "D": "Na bola de neve, um participante indica outro, sem sorteio. O resultado não vale para o conjunto.",
+   "E": "Escolher quem está mais à mão gera viés e não permite uma boa estimativa estatística."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-29": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Custo-resultado\" não é o nome da análise usada para medir impactos em unidades próprias.",
+   "B": "No custo-benefício, tudo vira dinheiro. É difícil dar preço a motivação e engajamento.",
+   "C": "Certa. O custo-efetividade compara o gasto com o efeito medido em sua própria unidade. Serve bem para motivação e engajamento, que não têm preço.",
+   "D": "Eficiência olha a relação entre recursos e produtos, como salas reformadas por real gasto, e não o impacto nos alunos.",
+   "E": "Eficácia olha se a meta foi cumprida, como o número de salas prontas. O impacto é efetividade."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-30": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O gráfico se concentra nas idades baixas e tem uma cauda longa à direita. Essas idades altas puxam a média para cima da mediana, e então menos da metade vive mais que a média.",
+   "B": "Seria 50% se média e mediana coincidissem, como em um gráfico simétrico. Este é bem assimétrico.",
+   "C": "Passar de 50% exigiria a cauda para o lado das idades baixas. Aqui ela está nas idades altas.",
+   "D": "Mais de 75% acima da média não combina com um gráfico em que as maiores barras ficam no começo.",
+   "E": "Mais de 90% é impossível aqui: só as primeiras barras, abaixo da média, já reúnem boa parte das pessoas."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-31": {
+  "resposta": "D",
+  "motivos": {
+   "A": "370 mil é 120 mil mais 250 mil. Ficaram de fora as inversões financeiras.",
+   "B": "420 mil é 120 mil mais 300 mil. Faltaram os investimentos.",
+   "C": "640 mil não corresponde à soma das três despesas de capital.",
+   "D": "Certa. Despesas de capital são investimentos, inversões financeiras e transferências de capital: 250 mil + 300 mil + 120 mil = 670 mil.",
+   "E": "940 mil soma também o custeio de 270 mil, que é despesa corrente."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-32": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Dinheiro em moeda estrangeira é convertido pela cotação da data do balanço: 50.000 × 4,80 = R$ 240.000,00.",
+   "B": "Esse valor usa uma média de 4,85. O saldo em banco não é medido por média.",
+   "C": "Esse é o valor do dia do recebimento, a 4,90. A cotação mudou até o fim do ano.",
+   "D": "Esse valor corresponde a uma cotação de 4,95, que não aparece na data do balanço.",
+   "E": "Esse é o valor do fim de abril, a 5,10. O que vale é a cotação de 31/12."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-33": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Depender de autorização legislativa para amortização é a marca do passivo permanente.",
+   "B": "O fato de o credor ser ou não parte relacionada não muda essa classificação.",
+   "C": "O prazo do projeto financiado não define se a parcela é financeira ou permanente.",
+   "D": "O passivo não é classificado pela contrapartida no ativo, e sim pela situação orçamentária.",
+   "E": "Certa. Quando a parcela já foi empenhada e falta pagar, ela não depende mais de nova autorização no orçamento. Por isso passa a passivo financeiro."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-34": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Os créditos extraordinários não estão na exceção do art. 44 da LRF.",
+   "B": "A lei não abre exceção para compra de vacinas, mesmo em epidemia.",
+   "C": "O primeiro ano de mandato não autoriza gastar a venda de bens com despesa corrente.",
+   "D": "Folha de pagamento é despesa corrente, justamente o que a regra quer impedir.",
+   "E": "Certa. O art. 44 da LRF só permite esse uso se a lei destinar o dinheiro aos regimes de previdência, geral e próprio dos servidores."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-35": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Os impostos são correntes, mas a venda de bens é receita de capital.",
+   "B": "Certa. Impostos são receita corrente. A venda de bens troca patrimônio por dinheiro e é receita de capital.",
+   "C": "Os impostos não são receita de capital: entram de forma regular e mantêm o Estado.",
+   "D": "Está invertido: imposto é corrente e alienação de bens é de capital.",
+   "E": "Imposto não é de capital, e a receita patrimonial vem do uso do bem, como aluguel, não da venda."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-36": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Isso descreve o orçamento autorizativo, o oposto do impositivo.",
+   "B": "Certa. O orçamento impositivo cria o dever de executar o que foi programado, salvo impedimento técnico ou outro caso previsto.",
+   "C": "As despesas obrigatórias já tinham de ser pagas. A novidade alcança programações como as emendas parlamentares.",
+   "D": "O espaço para o Executivo segurar gastos diminui, não aumenta.",
+   "E": "Com mais execução obrigatória, o orçamento fica mais rígido."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-37": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A política monetária é do Banco Central e se liga à estabilização.",
+   "B": "Cuidar do nível de preços é da função estabilizadora.",
+   "C": "Certa. A função alocativa oferece o que o mercado não fornece bem, como segurança e iluminação pública. Ela corrige falhas de mercado.",
+   "D": "Mexer em alíquotas para tirar de uns e dar a outros é da função distributiva; para esfriar ou aquecer a economia, da estabilizadora.",
+   "E": "Usar obras para gerar emprego é ação da função estabilizadora."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-38": {
+  "resposta": "D",
+  "motivos": {
+   "A": "As estatais dependentes ficam nos orçamentos fiscal e da seguridade, não no de investimento.",
+   "B": "Receitas e despesas operacionais dessas empresas não passam pela votação da LOA. Ali entram só os investimentos.",
+   "C": "É o contrário: quem está por inteiro no orçamento fiscal e da seguridade não aparece de novo no de investimento.",
+   "D": "Certa. Esse orçamento mostra os investimentos das estatais e de onde vem o dinheiro, inclusive os aportes que saem do orçamento fiscal.",
+   "E": "O investimento é em ativo imobilizado, não circulante, e o arrendamento mercantil é excluído dessa conta."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-39": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O Decreto 825/1993 permite que essas empresas recebam créditos descentralizados quando atuam como agente financeiro do governo, para realizar o que a lei orçamentária prevê.",
+   "B": "Receber o crédito serve para viabilizar os objetivos. \"Inviabilizando\" contraria a finalidade.",
+   "C": "A regra é jurídica e não muda com lobby ou com o ano.",
+   "D": "A norma permite o recebimento. O \"não poderão\" está errado.",
+   "E": "Erra na proibição, já que a descentralização é permitida, e também na ideia de inviabilizar."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-40": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A lei fala em desmobilização, a saída da obra, e não em mobilização, que é a entrada.",
+   "B": "O contratado recebe pelo que executou até a extinção, não pelo tempo que faltava.",
+   "C": "A garantia é devolvida, mas no valor simples. A lei não prevê o dobro.",
+   "D": "Certa. O art. 138, § 2º, da Lei 14.133 garante a devolução da garantia, os pagamentos pela execução até ali e o custo da desmobilização.",
+   "E": "Encargos trabalhistas são responsabilidade do contratado e não são devolvidos."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-41": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O art. 25 da LGPD manda manter os dados em formato interoperável e estruturado para o uso compartilhado.",
+   "B": "Segurança é exigida em outros artigos. O formato interoperável serve para trocar dados.",
+   "C": "O direito de acesso do titular está em outra parte da lei e não é o que o art. 25 cita.",
+   "D": "Tratamento é termo amplo, que inclui qualquer operação. A lei foi específica ao falar em compartilhar.",
+   "E": "Banco de dados é onde os dados ficam, não a finalidade do formato."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-43": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O valor fiscal está nos documentos de dinheiro, que comprovam receitas e despesas perante o governo.",
+   "B": "Direitos e deveres entre cidadão e Estado definem o valor legal ou jurídico.",
+   "C": "Política, história e processos do órgão se ligam ao valor administrativo ou histórico.",
+   "D": "Planos, programas e relatórios das atividades correntes têm valor administrativo.",
+   "E": "Direitos pessoais e organização da instituição não tratam de comprovação financeira."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-44": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Catástrofe não é planejada. Ela impõe o assunto sozinha.",
+   "B": "Certa. Mudanças econômicas são decididas antes pelo governo. Por isso dá para planejar como e quando chamar a atenção para elas.",
+   "C": "Escândalos surgem de surpresa, sem planejamento do governo.",
+   "D": "A morte de uma figura pública é inesperada e a comoção é espontânea.",
+   "E": "Tragédias sociais também estouram sem aviso, e o governo apenas reage."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-45": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Quem determina a implementação é o governo. A mídia pode pressionar, mas não decide.",
+   "B": "Julgar e punir cabe ao Judiciário.",
+   "C": "Certa. Ao dar destaque a um tema, a mídia faz a sociedade e o governo prestarem atenção nele. Assim ela influencia a agenda.",
+   "D": "A mídia livre também critica. Defender o governo é papel da comunicação oficial.",
+   "E": "A mídia aproxima e informa grupos diferentes. Impedir relações não é seu papel."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-46": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A comunicação institucional deve justamente ter caráter educativo, informativo ou de orientação social.",
+   "B": "Certa. A norma reconhece o uso crescente das redes para falar com o cidadão e prestar serviço. É um uso estratégico das mídias sociais.",
+   "C": "O texto fala do cidadão em geral, não só de jovens, e não cita linguagem informal.",
+   "D": "Nada no texto diz que a comunicação nas redes dispensa dinheiro.",
+   "E": "O texto não dispensa profissionais. O uso seguro das redes até exige preparo."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-47": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A informação orgânica nasce das funções do órgão. Só faz sentido se forem guardados o conteúdo e o contexto em que foi produzida.",
+   "B": "Restringir o acesso não é o essencial: o arquivo existe para ser consultado, salvo sigilo.",
+   "C": "Treinar equipe é útil, mas não é o que se preserva no documento.",
+   "D": "O suporte pode mudar. O que não pode se perder é o conteúdo e o contexto.",
+   "E": "O documento nato-digital não precisa ser impresso para ser preservado."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-48": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A publicidade legal e a institucional mostram ao cidadão o que os três Poderes fazem.",
+   "B": "Pressões de empresários não são divulgadas pela comunicação oficial.",
+   "C": "Os bastidores da mídia não são assunto da publicidade legal.",
+   "D": "Interesses particulares não podem ser promovidos com comunicação pública.",
+   "E": "A comunicação pública ajuda a formar essa esfera, mas o que ela mostra são as ações dos Poderes."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-49": {
+  "resposta": "B",
+  "motivos": {
+   "A": "No armazenamento o documento já está no sistema. A restrição precisa existir antes disso.",
+   "B": "Certa. A captura é a entrada do documento no sistema, com seus dados. É ali que se registra o grau de sigilo, para que ele nunca fique exposto.",
+   "C": "Localizar é buscar o documento. Se a restrição viesse só aí, ele já poderia ter sido visto.",
+   "D": "A preservação cuida da conservação ao longo do tempo, não do acesso inicial.",
+   "E": "Na tramitação o documento circula. A restrição tem de estar definida antes."
+  },
+  "em": "2026-12-28"
+ },
+ "7cf79e260279-50": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A lei não fala em controle total. O acesso tem limites, como o sigilo.",
+   "B": "Os cidadãos olham obras dos seus municípios, mas a diretriz da lei não se limita ao local.",
+   "C": "Certa. O art. 3º da Lei 12.527 traz como diretriz o desenvolvimento do controle social da administração pública, feito pelos próprios cidadãos.",
+   "D": "A mídia pode usar a lei, mas a diretriz trata da sociedade.",
+   "E": "Controle partidário não está na lei. O direito é de qualquer pessoa."
+  },
+  "em": "2026-12-28"
+ }
+}

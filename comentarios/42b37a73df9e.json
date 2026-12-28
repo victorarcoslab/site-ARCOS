@@ -1,0 +1,640 @@
+{
+ "42b37a73df9e-31": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O projeto trata do atendimento em saúde, e não de finanças. O caráter financeiro não aparece no trecho.",
+   "B": "A decisão do hospital ou da empresa não basta por si só. O tratamento precisa de base legal e de finalidade definida.",
+   "C": "Dado de saúde é sensível, mas a lei permite tratá-lo com proteção. O compartilhamento, sozinho, não viola a privacidade.",
+   "D": "Para ajudar no atendimento, o profissional precisa saber quem é o paciente. Não há anonimato.",
+   "E": "Certa. A LGPD exige finalidade específica e informada, e o consentimento se liga a ela. A lei também admite tratar dados de saúde sem consentimento, para a tutela da saúde, mas a banca cobrou a regra geral."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-32": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O sistema de informação gerencial organiza dados para relatórios e decisões. O trecho trata de cultura e troca de saberes.",
+   "B": "Comunidade de prática é um grupo que troca experiências sobre um tema. Pode ser parte da gestão do conhecimento, mas não é o conjunto todo.",
+   "C": "Certa. Criar, socializar e transformar saberes tácitos e explícitos, para inovar e decidir melhor, é o que define a gestão estratégica do conhecimento.",
+   "D": "Governança sociotécnica trata da relação entre pessoas e tecnologia. O trecho não fala dela.",
+   "E": "A aprendizagem organizacional é o processo de aprender e mudar. O trecho descreve um conjunto estruturado de atividades para gerir saberes."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A lei proíbe exigir os motivos do pedido. A análise subjetiva do solicitante não é permitida.",
+   "B": "A Administração não tem autonomia para negar informação pública. A negativa precisa de base legal.",
+   "C": "Proteger a imagem do órgão não é motivo de sigilo. A lei não prevê esse critério de oportunidade.",
+   "D": "Certa. Transparência passiva é responder aos pedidos. O contrato não era sigiloso, e a regra é a publicidade. Negar foi contra a lei.",
+   "E": "O acesso não depende da vontade do agente. O sigilo só cabe nos casos previstos em lei."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-34": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A ferramenta avalia requisitos de admissibilidade. Dizer que ela padroniza as decisões vai além do que o texto descreve.",
+   "B": "A supervisão humana é uma garantia recomendada, e não o problema ético em si.",
+   "C": "Eliminar a subjetividade não conflita com a segurança jurídica. Além disso, a ferramenta não a elimina.",
+   "D": "O magistrado continua decidindo. A ferramenta apoia a análise, sem tirar sua liberdade.",
+   "E": "Certa. A IA aprende com dados do passado. Se eles têm distorções, ela pode repeti-las, o que ameaça a imparcialidade."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-35": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A II está correta, mas a I também está.",
+   "B": "Certa. A I é verdadeira: os meios digitais mudaram a circulação de informações e as decisões. A II também: a digitalização apoia representar, legislar e fiscalizar. A III é falsa.",
+   "C": "A III é falsa: a digitalização não foi criada para restringir o acesso nem para censurar.",
+   "D": "A III é falsa, e a I, que está correta, ficou de fora.",
+   "E": "A III não pode entrar. As leis de acesso à informação e de governo digital vão no sentido da transparência."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-36": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O Marco Civil protege a liberdade de expressão, mas o mapa mostra acesso desigual, e não censura.",
+   "B": "Certa. O acesso à internet vai de 79% no Norte a 89% no Sul, e o de computador, de 27% a 50%. Reduzir essas diferenças é condição para exercer a cidadania digital.",
+   "C": "A desigualdade não incentiva a diversidade. Ela deixa pessoas de fora.",
+   "D": "O mapa mostra um só ano. Ele não permite dizer que o acesso à internet reduziu o uso de computadores.",
+   "E": "Neutralidade é tratar todos os dados da mesma forma na rede. O índice de acesso não mede isso."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-37": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Na lei, a publicidade é a regra, e o sigilo é a exceção.",
+   "B": "A lei não fala em publicidade moderada. Ela manda dar acesso amplo.",
+   "C": "A transparência ativa é a que o Estado faz sem esperar pedido. Quem depende da iniciativa do cidadão é a passiva.",
+   "D": "Certa. O acesso à informação é um direito humano fundamental, ligado à liberdade de buscar, receber e divulgar informações por qualquer meio.",
+   "E": "A lei obriga a divulgação na internet. Os meios físicos não são os canais obrigatórios."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-38": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A lei quer desburocratizar. Ampliar os trâmites é o contrário do que ela propõe.",
+   "B": "A lei mantém o atendimento presencial quando for preciso. O digital não o elimina.",
+   "C": "A lei busca reunir os serviços em plataforma única, e não em várias separadas.",
+   "D": "Certa. O art. 3º da Lei nº 14.129/2021 prevê eliminar formalidades e exigências cujo custo econômico ou social seja superior ao risco envolvido.",
+   "E": "O autosserviço é um dos objetivos da lei. O cidadão deve poder resolver sozinho, sempre que possível."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-39": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O blockchain guarda registros em várias cópias, difíceis de alterar. Isso permite verificar uma votação sem depender de uma só instituição, embora na prática sempre reste alguma dependência.",
+   "B": "A participação cidadã não dispensa o governo. Ele precisa ouvir e responder.",
+   "C": "Um senso apenas simbólico de influência não é participação efetiva. É até uma crítica a esse uso.",
+   "D": "As tecnologias digitais podem ampliar o controle social. Não há base para chamá-las de ineficientes.",
+   "E": "O engajamento com tecnologias cívicas vai além dos partidos. Ele amplia a participação direta."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-40": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A livre concorrência trata do mercado. O trecho fala do tráfego de dados.",
+   "B": "A liberdade de expressão protege o que se diz. O trecho fala de como a rede trata os dados.",
+   "C": "Certa. Tratar todo o tráfego igualmente, sem distinção por conteúdo, origem, destino ou serviço, é a neutralidade de rede, no art. 9º do Marco Civil.",
+   "D": "A privacidade protege dados e comunicações das pessoas. Não é o tema do trecho.",
+   "E": "O trecho não fala de quem responde por conteúdos publicados."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A I está correta, mas a II também está.",
+   "B": "Certa. A I é verdadeira: a lei vale, mas muda mais devagar que a tecnologia. A II também: é preciso proteger os dados contra usos indevidos. A III é falsa.",
+   "C": "A III é falsa: a IA deve ficar sob supervisão humana, e não ter autonomia em relação a ela.",
+   "D": "A III é falsa, e a I ficou de fora.",
+   "E": "A III não pode entrar, porque dispensa o controle humano, essencial para o uso ético."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-42": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O fim jornalístico exclusivo é caso em que a LGPD não se aplica. E a plataforma não faz jornalismo.",
+   "B": "O fim artístico exclusivo também fica fora da LGPD. Não é o caso.",
+   "C": "A segurança nacional é outra exclusão da LGPD. A plataforma oferece serviços ao cidadão.",
+   "D": "O uso pessoal e particular por pessoa física também fica fora da lei. Aqui quem trata os dados é o município.",
+   "E": "Certa. A finalidade é executar políticas públicas em favor da coletividade. É o único fim da lista que não afasta a LGPD, que vale também para o poder público."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-43": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Desempenho e reprovação nas universidades não são o meio previsto na lei para acompanhar a meta.",
+   "B": "O Tribunal de Contas fiscaliza gastos. Ele não monitora a eficácia pedagógica nem as metas do PNE.",
+   "C": "Certa. O art. 5º da lei do PNE inclui o Fórum Nacional de Educação entre os responsáveis pelo monitoramento, e o Inep publica estudos a cada dois anos, por ente federado e consolidados no país.",
+   "D": "A autoavaliação serve à melhoria de cada instituição. O monitoramento do PNE não depende dela.",
+   "E": "As comissões do Congresso também participam, mas o monitoramento não é subordinado a elas. E a Meta 12 trata do ensino superior, e não da Educação Básica."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-44": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O decreto regula os cursos de graduação, e não traz essa exigência para o certificado de curso de extensão.",
+   "B": "O mediador pedagógico tem função ligada à aprendizagem. A função administrativa não é dele.",
+   "C": "A extensão é atividade da instituição de ensino superior. Não fica desvinculada dela.",
+   "D": "O decreto exige avaliação presencial. Não basta avaliar só a distância.",
+   "E": "Certa. O decreto trata o polo como espaço de apoio acadêmico, com infraestrutura física e tecnológica, e proíbe que instituições diferentes compartilhem o mesmo polo."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-45": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A I é adequada, mas a II também é.",
+   "B": "Certa. A horta usa saberes quilombolas de forma sustentável. O roteiro é feito com a comunidade e valoriza sua cultura e suas práticas. A III adapta a música da comunidade a um padrão de fora.",
+   "C": "A III não respeita a cultura local: muda as canções para caberem na notação ocidental. E não trata de ambiente.",
+   "D": "A I também é adequada, e a III não é.",
+   "E": "A III contraria o respeito à diversidade cultural, que é princípio da política."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-46": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Inclusão é participar da sociedade em igualdade. O texto fala de ganhar poder para agir sobre a própria vida.",
+   "B": "Capacitação é preparar para uma tarefa. O conceito é mais amplo que isso.",
+   "C": "Autonomia é um dos resultados. O texto descreve o processo que leva a ela.",
+   "D": "Certa. Empoderamento é o processo em que grupos vulneráveis tomam consciência de seus direitos, superam a dominação e ampliam sua capacidade de agir.",
+   "E": "Igualdade de oportunidades é ter as mesmas chances de partida. O texto fala do fortalecimento dos próprios grupos."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-47": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A terceira também é verdadeira: a livre nomeação abre espaço para redes de influência.",
+   "B": "A primeira é verdadeira: mulheres negras são 28% da população e 15% dos cargos. As brancas são 23% e 26%.",
+   "C": "A segunda é verdadeira: as mulheres negras caem de 15% no DAS-1 para 8% na natureza especial, e os homens negros, de 25% para 8%.",
+   "D": "As três são verdadeiras, e não só a segunda.",
+   "E": "Certa. Mulheres negras estão muito abaixo do seu peso na população, e homens brancos, muito acima: 21% contra 34%. A diferença cresce nos cargos mais altos, e a livre nomeação ajuda a mantê-la."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-48": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A Meta 19 trata da gestão democrática das escolas. Curso de direitos civis para moradores não a cumpre diretamente.",
+   "B": "A Meta 7 trata da qualidade e do Ideb. O apoio psicológico pode ajudar, mas de forma indireta.",
+   "C": "A Meta 11 trata de matrículas na educação técnica de nível médio. Evento de startups não aumenta essas vagas.",
+   "D": "A Meta 10 trata da educação de jovens e adultos integrada à profissional. Oficina para pais não é isso.",
+   "E": "Certa. A Meta 17 é justamente igualar o rendimento médio dos professores ao dos demais profissionais com escolaridade equivalente."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A aula é ao vivo, mas sem limite de participantes. A mediada exige grupo reduzido.",
+   "B": "A live permite perguntas, mas não limita o número de alunos nem controla a frequência.",
+   "C": "Certa. O decreto define a atividade síncrona mediada como a que tem interação em tempo real, no máximo 70 estudantes por docente ou mediador e controle de frequência.",
+   "D": "O fórum em horários livres é atividade assíncrona, porque não ocorre ao mesmo tempo para todos.",
+   "E": "A mesa-redonda é aberta a convidados e não controla a frequência. É síncrona, mas não mediada."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-50": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Fortalecer grupos de pesquisa é a dimensão da pesquisa, e não da extensão.",
+   "B": "Certa. Extensão é a troca entre a universidade e a sociedade: o saber acadêmico encontra as demandas e os saberes da comunidade.",
+   "C": "Melhorar a transmissão de conteúdos dentro da universidade é ensino.",
+   "D": "Metodologias inclusivas em sala também são ensino.",
+   "E": "Produzir artigos é pesquisa. Não envolve necessariamente a comunidade."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-51": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Ampliar a participação cumpre o princípio da gestão democrática do ensino público.",
+   "B": "O atendimento especializado, de preferência na rede regular, é dever do Estado pelo art. 208.",
+   "C": "A Constituição permite às universidades admitir professores, técnicos e cientistas estrangeiros, na forma da lei.",
+   "D": "Certa. O art. 206 garante igualdade de condições para o acesso e a permanência na escola. Dar prioridade pelo desempenho exclui justamente quem mais precisa.",
+   "E": "O convênio amplia o acesso ao ensino superior e não fere nenhum preceito."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-52": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Para Moore, a maior distância pede mais autonomia do aluno. Não é a autonomia que aumenta a distância.",
+   "B": "Muita estrutura com pouco diálogo aumenta a distância transacional, em vez de reduzi-la.",
+   "C": "É o contrário: mais diálogo diminui a distância.",
+   "D": "Certa. O feedback personalizado e a mediação aumentam o diálogo entre professor e aluno. Com mais diálogo, a distância transacional diminui.",
+   "E": "A autonomia não anula a distância. Mesmo o aluno autônomo se beneficia de mediação."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-53": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A lei diz que a educação ambiental deve estar presente, de forma articulada, em todos os níveis e modalidades do processo educativo, em caráter formal e não formal.",
+   "B": "Ela não se limita às escolas. Empresas, meios de comunicação, órgãos públicos e a sociedade também têm papel.",
+   "C": "Não há prioridade da educação formal. A não formal também é dever previsto na lei.",
+   "D": "O poder público tem papel de incentivo na educação não formal. Não é só tarefa das ONGs.",
+   "E": "A lei diz que ela não deve ser implantada como disciplina específica no ensino. É prática integrada, contínua e permanente."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-54": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O ensino médio cabe com prioridade aos estados. A União atua mais no superior e no apoio aos demais entes.",
+   "B": "Definir diretrizes e bases da educação é competência da União.",
+   "C": "Certa. O art. 9º, III, da LDB dá à União a tarefa de prestar assistência técnica e financeira aos estados, ao Distrito Federal e aos municípios.",
+   "D": "A divisão não é indistinta: a educação infantil cabe aos municípios, e o fundamental, a municípios e estados.",
+   "E": "As instituições federais são organizadas e mantidas pela União, onde quer que estejam."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-55": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Permuta é a troca de peças entre instituições. O texto não fala disso.",
+   "B": "Certa. A obra questiona \"a construção do acervo\" e as identidades que ele representa. Decidir o que entra, o que fica e como é mostrado é trabalho de curadoria.",
+   "C": "Mediação é o contato entre a exposição e o público. O foco do texto é a formação do acervo.",
+   "D": "O texto cita o impacto de manter tantos itens, o que lembra a conservação. Mas o ponto central é o questionamento sobre como o acervo foi construído.",
+   "E": "Documentação é o registro e a catalogação das peças. O texto não trata disso."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-56": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A Convenção defende proteger a diversidade das expressões culturais. Reconhecer terreiros, historicamente discriminados, vai na mesma direção dessas normas.",
+   "B": "O reconhecimento não veio só de critérios técnicos. Ele envolveu memória, tradição oral e disputas da comunidade.",
+   "C": "O tombamento alcançou o espaço, mas também árvores e objetos sagrados, inscritos no livro etnográfico. O valor é também simbólico.",
+   "D": "O primeiro terreiro só foi tombado em 1984, décadas depois da criação do Iphan. Não se pode falar em compromisso precoce.",
+   "E": "O reconhecimento como patrimônio brasileiro valoriza essas religiões. O texto não mostra exotização."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-57": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O trecho fala de trabalho intelectual, criativo e comunicativo, e não de trabalho técnico.",
+   "B": "O trecho diz que o fenômeno não se limita ao \"sucesso de um ou outro grande autor\". O foco não é o indivíduo.",
+   "C": "Não se fala em tornar tudo igual. O trecho trata da presença da cultura em toda a economia.",
+   "D": "Certa. Para os autores, no capitalismo das redes o trabalho em geral se torna criativo e comunicativo. A cultura passa a fazer parte da própria lógica do capital.",
+   "E": "O trecho mostra aproximação entre cultura e economia, e não divergência."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-58": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O apoio às regiões se dá por estímulo, e não por exigir contrapartida financeira delas.",
+   "B": "Os limites de captação continuam diferentes conforme o tipo de proponente. Não foram igualados.",
+   "C": "Certa. A norma pede que o projeto já preveja no orçamento as medidas de acessibilidade e de ampliação do acesso do público.",
+   "D": "Ter patrocinador antes da aprovação não é exigência. A captação de recursos vem depois da autorização.",
+   "E": "Pessoas físicas com atuação cultural continuam podendo apresentar projetos."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-59": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A prioridade não passou a ser de distribuidoras já consolidadas. A política busca ampliar o acesso de novos agentes.",
+   "B": "Os Funcines não foram extintos e trocados por linhas de crédito da Ancine.",
+   "C": "Certa. Os editais do Fundo Setorial do Audiovisual passaram a considerar critérios de diversidade e de regionalização, com vagas ou pontos para grupos e territórios menos atendidos.",
+   "D": "Não foi criada essa contrapartida financeira geral para as produtoras.",
+   "E": "Exigir distribuição comercial prévia impediria os estreantes. Não é regra geral dessas mudanças."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-60": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Transparência é princípio do sistema, mas não por meio de auditorias obrigatórias e consultas para cada decisão.",
+   "B": "Certa. O sistema prevê conselhos de política cultural com representantes da sociedade, que acompanham e fiscalizam a política de cultura.",
+   "C": "Os sistemas setoriais e as comissões não são subordinados ao Legislativo.",
+   "D": "Controle social é a sociedade fiscalizar a política. Não é arrecadar recursos por plataformas.",
+   "E": "O compartilhamento é entre União, estados, Distrito Federal, municípios e sociedade. Não é delegar a política a outros ministérios."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-61": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O trecho cita os conflitos: \"tensões, dominações e discriminações\". A alternativa diz que eles não são considerados.",
+   "B": "O plano não defende a fragmentação das culturas. Ele fala de encontros e trocas.",
+   "C": "O trecho não propõe uma essência única que supere as diferenças. Ele fala em \"múltiplas identidades\".",
+   "D": "Certa. O trecho reconhece a troca entre matrizes culturais e também as dominações que existiram. O plano orienta valorizar e proteger essa diversidade.",
+   "E": "As discriminações citadas mostram que os grupos não tiveram o mesmo peso nem o mesmo espaço."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-62": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A I está correta, mas a II também está.",
+   "B": "Certa. Sem tratamento e documentação, não se encontra o item digital. E, sem interoperabilidade, os sistemas não trocam nem cruzam metadados. A III é falsa.",
+   "C": "A III é falsa: isolar cada acervo e esconder obras raras contraria o objetivo de dar acesso amplo.",
+   "D": "A III é falsa, e a I ficou de fora.",
+   "E": "A III não pode entrar. Divulgar a cópia digital de uma obra rara ajuda até a preservar o original."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-63": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Soberania é o direito de cada Estado adotar suas políticas culturais. Não é o que une as três medidas.",
+   "B": "Certa. O princípio do acesso equitativo quer que todos possam se expressar e conhecer culturas de todo o mundo. As reservas, os pontos e as traduções do Sul Global fazem isso.",
+   "C": "A abertura e o equilíbrio tratam de os Estados promoverem a abertura a outras culturas. Isso explica as traduções, mas não a reserva de vagas nem os pontos.",
+   "D": "O desenvolvimento sustentável liga a cultura às gerações futuras. Não é o foco do edital.",
+   "E": "O respeito aos direitos humanos é a base geral da Convenção. O princípio específico das três medidas é o acesso."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-64": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A primeira é falsa: o patrimônio dessa Convenção é material, como monumentos e áreas naturais, e não imaterial.",
+   "B": "A segunda é verdadeira, mas a terceira também é: o trecho fala em cooperação internacional.",
+   "C": "A primeira é falsa, e a segunda é verdadeira. Aqui estão trocadas.",
+   "D": "Certa. A segunda decorre do dever de proteger e valorizar os bens, e a terceira, do valor universal e da cooperação prevista. A primeira erra ao chamar o patrimônio de imaterial.",
+   "E": "A primeira não é verdadeira. Ser transmitido às gerações futuras não torna um bem imaterial."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-65": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Nem todos são investimento direto ou permanente. A Lei Paulo Gustavo foi temporária, e a Rouanet usa em parte a renúncia fiscal.",
+   "B": "A renúncia fiscal é a base da Rouanet e do Audiovisual, mas a Paulo Gustavo e a Aldir Blanc repassam recursos diretos.",
+   "C": "O repasse direto a estados e municípios é próprio da Paulo Gustavo e da Aldir Blanc, e não de todos.",
+   "D": "A Lei do Audiovisual trata só do audiovisual. Não abrange todas as linguagens.",
+   "E": "Certa. Com mecanismos diferentes, os quatro têm o mesmo fim: apoiar a produção, a circulação e o acesso do público a bens e serviços culturais."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-66": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A segunda descrição fala de valor econômico agregado a bens. É capital cultural, e não autenticidade.",
+   "B": "Certa. Fortalecer os valores da sociedade é identidade, 1. Agregar valor econômico é capital cultural, 3. Ser parte estruturante e diversa da vida social é vitalidade, 4. Valorizar o que é singular é autenticidade, 2.",
+   "C": "A primeira descrição fala dos valores da sociedade, que é identidade. Autenticidade é a última, a dos elementos singulares.",
+   "D": "A segunda descrição trata de potencial econômico e turismo. Isso é capital cultural, e não identidade.",
+   "E": "A terceira descrição fala de cultura inclusiva, ligada a várias áreas, que é vitalidade. Identidade é a primeira."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-67": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O experimento ajudaria no objetivo 1, mas não explica percepções nem colhe sugestões.",
+   "B": "Só os números não mostram o que servidores e cidadãos sentiram nem suas sugestões.",
+   "C": "A pesquisa não é só exploratória: há indicadores já definidos para medir.",
+   "D": "Só as percepções não permitem quantificar a melhora do atendimento.",
+   "E": "Certa. O objetivo 1 pede números, e os objetivos 2 e 3 pedem percepções e sugestões. A abordagem mista junta as duas coisas."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-68": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Entrevistas abertas não se analisam com estatística básica, e a análise visual não serve para relatos em texto.",
+   "B": "Certa. A estatística descritiva resume os questionários. A análise de conteúdo organiza as entrevistas em categorias. A análise temática acha os padrões que se repetem nos relatos.",
+   "C": "A análise descritiva é pouca para entender narrativas e críticas em profundidade.",
+   "D": "A análise estatística não capta o sentido das entrevistas abertas, e a documental trata de documentos, e não de relatos colhidos.",
+   "E": "\"Análise empírica\" não é uma técnica para entrevistas, e quantificar os relatos perde os símbolos e discursos."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-69": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O anonimato é importante, mas não substitui o consentimento, que não é citado.",
+   "B": "Esconder detalhes do estudo impede a pessoa de decidir de forma consciente.",
+   "C": "Compartilhar dados sem autorização dos participantes viola a confidencialidade.",
+   "D": "O uso interno não dispensa o consentimento. A pressa também não.",
+   "E": "Certa. O consentimento esclarecido explica objetivos, riscos e sigilo. A participação é voluntária, e a pessoa pode desistir a qualquer momento."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-70": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O caso trata de práticas pedagógicas e cultura, e não de processos administrativos.",
+   "B": "O estudo de caso não dá dados que valham de imediato para todas as escolas.",
+   "C": "Testar hipóteses gerais com números é tarefa de estudos quantitativos.",
+   "D": "Certa. O estudo de caso olha em profundidade uma situação concreta. Assim mostra como as relações e a cultura local afetam o ensino.",
+   "E": "Nenhum método substitui todos os outros. Um só caso não esgota o fenômeno."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-71": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O levantamento mostra opiniões depois do treinamento. Ele não prova que o treinamento causou a mudança.",
+   "B": "Certa. Para afirmar causa, é preciso comparar quem recebeu o treinamento com um grupo de controle, formado por sorteio. Assim a diferença pode ser atribuída à intervenção.",
+   "C": "A etnografia entende a cultura do órgão, mas não mede o efeito causal.",
+   "D": "Os registros mostram o antes e o depois, mas outras causas podem ter agido no período.",
+   "E": "A pesquisa-ação melhora a prática com os participantes, mas não isola o efeito do treinamento."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-72": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Restringir o debate aos acadêmicos é o contrário da articulação descrita.",
+   "B": "O texto valoriza os saberes acadêmicos e também os da comunidade. Não dá preferência ao método científico.",
+   "C": "A prática busca participação, e não entregar as decisões aos especialistas.",
+   "D": "A articulação aumenta o número de envolvidos. O ganho não é a rapidez.",
+   "E": "Certa. Ao unir saberes diversos, a política responde melhor à realidade local e ganha a confiança de quem participou."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-73": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O problema é uma pergunta. Se já respondesse às causas, não haveria o que pesquisar.",
+   "B": "O problema deve ser delimitado. Um tema amplo com muitas variáveis dificulta a investigação.",
+   "C": "Certa. O problema aponta uma situação específica e o que ainda não se sabe sobre ela. Dele saem perguntas precisas e hipóteses testáveis.",
+   "D": "Reunir opiniões é um tipo de dado, e não a formulação do problema.",
+   "E": "A solução vem depois da pesquisa. O problema não a traz pronta."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-74": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Mudar o método conforme a conveniência é o erro que o texto aponta.",
+   "B": "Certa. A metodologia organiza as etapas e garante que os métodos sirvam aos objetivos e levem a resultados coerentes.",
+   "C": "A metodologia admite dados quantitativos e qualitativos. Evitar números não reduz a parcialidade.",
+   "D": "Ela não é mera formalidade: dá validade ao estudo.",
+   "E": "A análise deve seguir critérios definidos, e não impressões do pesquisador."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-75": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Está invertido: a ficha tem números, e as entrevistas têm textos.",
+   "B": "Pesquisa experimental não é técnica de análise de entrevistas.",
+   "C": "A análise fatorial trabalha com números, e não com entrevistas. E a univariada não relaciona duas coisas.",
+   "D": "A ficha não é documento para análise documental, e estatística inferencial não se aplica ao texto das entrevistas.",
+   "E": "Certa. A correlação trata os números da ficha, e a análise de conteúdo trata as falas dos gestores. Juntas, mostram se as práticas acompanham o desempenho."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-76": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A hipótese é uma suposição que pode ser testada e que liga variáveis, como reflorestamento e número de espécies. Os dados vão confirmá-la ou refutá-la.",
+   "B": "Previsão ampla não orienta a coleta nem pode ser refutada com clareza.",
+   "C": "A hipótese se apoia em teoria e estudos anteriores, e não na opinião do pesquisador.",
+   "D": "Propor soluções é etapa posterior. A hipótese não é um plano de ação.",
+   "E": "Sem propor relação entre variáveis, há descrição, e não hipótese."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-77": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A escala Likert é de questionário. A entrevista episódica usa perguntas e relatos.",
+   "B": "A triangulação pode ser usada, mas não é obrigatória nessa entrevista.",
+   "C": "A entrevista precisa de alguém que a conduza. Não é autoaplicada.",
+   "D": "Certa. A entrevista episódica combina o relato de situações vividas com perguntas sobre conceitos. Assim mostra como um grupo entende e representa um tema.",
+   "E": "Ela gera dados qualitativos, e não índices e indicadores."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-78": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Um estudo de caso não leva a verdades universais.",
+   "B": "A generalização é analítica, mas o estudo usou entrevistas, e não dados quantitativos e indicadores.",
+   "C": "Certa. O estudo de caso generaliza para a teoria: compara os achados com os modelos de governança e gera proposições úteis a outros programas.",
+   "D": "Generalização estatística exige amostra e números. Aqui as evidências são qualitativas.",
+   "E": "Os 59 atores foram escolhidos por seu papel, e não como amostra representativa."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-79": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Está errado no começo: cumprir o cronograma das oficinas é processo, e não resultado.",
+   "B": "Certa. Oficinas realizadas medem a execução: processo. Ingresso em cursos da área é efeito de médio e longo prazo: impacto. Habilidades desenvolvidas são o efeito direto: resultado.",
+   "C": "A II e a III estão trocadas: ingressar em cursos vem depois, como efeito mais distante.",
+   "D": "O cronograma não é impacto. Ele só mostra se as atividades aconteceram.",
+   "E": "A primeira é processo, e a segunda é impacto. As duas estão trocadas."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-80": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O custo por hora mede recurso empregado e eficiência, e não impacto.",
+   "B": "A evasão escolar é efeito sobre os alunos, e não processo do programa.",
+   "C": "A nota do Ideb depois de dois anos é efeito de longo prazo, ou seja, impacto, e não resultado.",
+   "D": "A quantidade de horas-aula é medida do que foi feito, e não de impacto.",
+   "E": "Certa. Aplicar em sala o que se aprendeu é o efeito direto da formação e o objetivo imediato do programa. É indicador de resultado."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-81": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Depender de fontes múltiplas e complexas torna o indicador caro e difícil de usar.",
+   "B": "O indicador precisa ser objetivo e comparável. Não deve se apoiar só em subjetividades.",
+   "C": "Não precisa ser feito por gente de fora. A participação de quem executa ajuda.",
+   "D": "Não basta atender exigências legais, nem é preciso usar um banco nacional.",
+   "E": "Certa. O bom indicador mede o que deve medir, dá o mesmo resultado em medições iguais e é simples de entender e aplicar."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-82": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Definir critérios depois de usar os dados inverte a ordem dos passos.",
+   "B": "O modelo começa pelos objetivos do programa. Aqui os indicadores não têm ligação com eles.",
+   "C": "Certa. O programa segue a ordem: define os objetivos, identifica os interessados e cria critérios antes de escolher os indicadores.",
+   "D": "Começar pelos dados e pelos relatórios exigidos deixa de lado os objetivos e os interessados.",
+   "E": "Copiar indicadores sem ouvir os usuários nem validar pula vários passos do modelo."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-83": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O monitoramento serve para corrigir o rumo. A retroalimentação usa o que ocorreu na execução para rever e ajustar os indicadores.",
+   "B": "Afastar quem executa piora a qualidade e o uso dos dados.",
+   "C": "Indicador sem ligação com as metas do programa não mostra se ele está funcionando.",
+   "D": "Indicador difícil de interpretar atrapalha a gestão. A simplicidade é uma qualidade.",
+   "E": "Sem definir como os dados serão coletados, o indicador não pode ser acompanhado."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-84": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O objetivo é amplo, como deve ser: ampliar o acesso à leitura. A parte específica está na meta.",
+   "B": "O indicador é mensal. Usá-lo só no fim impediria corrigir desvios.",
+   "C": "O número de empréstimos mede o uso do serviço, e não o impacto social. Serve bem ao acompanhamento.",
+   "D": "A meta em números, com prazo, é o que permite o monitoramento.",
+   "E": "Certa. O painel mensal mostra a evolução dos empréstimos e permite agir logo, se a meta de 25% estiver em risco."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-86": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A falta de resposta se concentrou em certos grupos. Então não foi completamente ao acaso.",
+   "B": "Nem toda ausência enviesa do mesmo modo. E excluir todos os respondentes desperdiça dados.",
+   "C": "Não é MCAR, porque a ausência varia com a área de atuação e com o tempo de carreira, que foram observados.",
+   "D": "MNAR ocorre quando a ausência depende do próprio valor que falta. O enunciado a liga a outras variáveis conhecidas.",
+   "E": "Certa. No MAR, a ausência se explica por variáveis observadas, aqui a área e o tempo de atuação. Por isso os valores podem ser estimados por imputação."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-87": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A análise prescritiva recomenda o que fazer. A equipe já conhece os padrões e agora quer sugerir ações para as próximas postagens.",
+   "B": "A descritiva conta o que já aconteceu. Essa etapa a equipe já fez.",
+   "C": "Identificar os motivos do passado é análise diagnóstica, e não preditiva.",
+   "D": "A equipe tem objetivo definido: ampliar o alcance. Não está só explorando.",
+   "E": "A diagnóstica explica por que algo ocorreu. Recomendar horário é prescrever."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-88": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Rejeitar um município bom é erro tipo I, e não tipo II.",
+   "B": "Aceitar indevidamente um município ruim é erro tipo II, e não tipo I.",
+   "C": "Certa. Rejeitar os bons em até 5% dos casos é o erro tipo I, e aceitar os ruins em até 10% é o tipo II. Para manter os dois baixos, a amostra precisa ser grande.",
+   "D": "A equipe também quer decidir sobre cada município. Para isso é preciso controlar os dois erros.",
+   "E": "Sem informação prévia, se usa a proporção 0,5, que dá a maior amostra. O valor 0,25 é o produto 0,5 × 0,5."
+  },
+  "em": "2026-12-28"
+ },
+ "42b37a73df9e-90": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A série temporal mostra evolução no tempo. O primeiro objetivo é formar grupos por comportamento.",
+   "B": "Sem variável-alvo, não se começa com modelo prescritivo complexo. Primeiro é preciso conhecer os grupos.",
+   "C": "Certa. A clusterização acha grupos sem precisar de variável-alvo. Depois se descreve cada grupo e, por fim, a regressão estima o efeito de ações para ampliar o acesso.",
+   "D": "O agrupamento hierárquico forma grupos, mas não serve para reduzir dimensionalidade.",
+   "E": "A regressão logística exige uma variável-alvo, que a pesquisa ainda não tem."
+  },
+  "em": "2026-12-28"
+ }
+}
