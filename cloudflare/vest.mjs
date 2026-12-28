@@ -2,8 +2,8 @@
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 const html=fs.readFileSync('public/index.html','utf8')
-const engine=html.slice(html.indexOf('function vestLines('),html.indexOf('const vDocs='))
-const {vestLines,vestSplit}=Function(engine+';return {vestLines,vestSplit}')()
+const engine=html.slice(html.indexOf('function cleanQuestionText('),html.indexOf('const vDocs='))
+const {vestLines,vestSplit,cleanQuestionText}=Function(engine+';return {vestLines,vestSplit,cleanQuestionText}')()
 const w=(str,x,y)=>({str,width:str.length*4,height:10,transform:[10,0,0,10,x,840-y]})
 const left=['{08}','Comando de teste','(A) uma','continuação','(B) duas','(C) três']
 const right=['(D) quatro','(E) cinco','{09}','Outra questão']
@@ -32,3 +32,17 @@ for(const tail of [' #####','#####',' # # # # #','']){
 }
 assert.equal(vestSplit(four.map(r=>r.s==='d) delta'?{...r,s:'d) delta #####'}:r),1,4,5).blocks[3].text,'delta')
 console.log('Separadores de fim de questão OK')
+
+for(const hash of ['#####','###','＃＃＃','# # # # #','#\u200b#\u200b#']){
+ for(const size of [4,5]){
+  const choices=Array.from('ABCDE'.slice(0,size),letter=>'('+letter+') Opção '+letter+hash)
+  const lines=vestLines(['{08}',hash+' Comando '+hash,hash,...choices,hash,'{09}'].map((s,i)=>w(s,35,70+i*15)),600,840,4,0)
+  const item=vestSplit(lines,8,size,4)
+  assert.equal(item.prompt[0].s,'Comando')
+  assert.deepEqual(item.blocks.map(b=>b.text),Array.from('ABCDE'.slice(0,size),letter=>'Opção '+letter))
+ }
+}
+assert.equal(cleanQuestionText('C# e #tema. #####'),'C# e #tema.')
+console.log('Limpeza de enunciados e de todas as alternativas OK')
+
+assert(html.includes('return cleanQuestionText(text)'))

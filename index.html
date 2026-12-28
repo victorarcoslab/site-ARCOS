@@ -2213,7 +2213,7 @@ function extractItem(list,number,letters){
  let text=ordered.slice(start,end<0?undefined:end).map(w=>w.s).join(' ').replace(/\s+/g,' ').trim()
  if(letters==='CE'&&text.length<12)return ''
  if(text.length>5700)return ''
- return text
+ return cleanQuestionText(text)
 }
 function requestText(q,body){
  const how=q.book.letters==='CE'?'Avalie a afirmativa e explique por que o julgamento contrário está errado.':'Explique cada alternativa, na ordem '+q.book.letters.split('').join(', ')+'. Identifique o motivo do acerto ou do erro, com contas quando necessário.'
@@ -2539,6 +2539,9 @@ function vStart(id){
  vQuestion()
 }
 // Coordinates in PDF points. Keep each column in reading order.
+function cleanQuestionText(value){
+ return value.replace(/[#＃](?:[\s\u200b-\u200f\ufeff]*[#＃]){2,}/gu,' ').replace(/[ \t]{2,}/g,' ').trim()
+}
 function vestLines(items,w,h,page,index){
  const words=items.filter(x=>x.str?.trim()).map(x=>({x:x.transform[4],y:h-x.transform[5],s:x.str.trim().replace(/\u00ad/g,''),size:x.height||10,end:x.transform[4]+x.width})).filter(x=>x.y>h*.029&&x.y<h*.961&&x.x>=0&&x.x<w)
  const wide=words.filter(x=>x.x<w*.42&&x.end>w*.56&&x.s.length>10).length
@@ -2556,6 +2559,9 @@ function vestLines(items,w,h,page,index){
    r.words.sort((a,b)=>a.x-b.x)
    r.x=r.words[0].x;r.size=Math.max(...r.words.map(x=>x.size))
    r.s=r.words.map((x,i)=>((i&&x.x-r.words[i-1].end>1.1)?' ':'')+x.s).join('').replace(/\s+/g,' ').trim()
+   const cleanLine=cleanQuestionText(r.s)
+   if(r.s&&!cleanLine)r.divider=true
+   r.s=cleanLine
    if(/Concurso Vestibular FUVEST|^Vestibular de Medicina|^LC\s*[\-–]|^CH\s*[\-–]|^CN\s*[\-–]|^MT\s*[\-–]|^CADERNO \d+|^Página \d+ de /i.test(r.s))continue
    const label=r.s.normalize('NFKC').replace(/[{}\s_–—•|\u200b-\u200f]+/g,'').match(/^(?:quest[aã]o(?:n[º°.]?)?)?0*(\d{1,3})[.):-]?$/i)
    if(label&&(r.x-r.left<w*.18||/quest/i.test(r.s))&&(/quest/i.test(r.s)||index<=3&&r.size>=6))r.n=Number(label[1])
@@ -2566,10 +2572,15 @@ function vestLines(items,w,h,page,index){
 }
 function vestSplit(rows,n,count,pg){
  const letters='ABCDE'.slice(0,count)
+ rows=rows.map(r=>{
+  if(r.divider||!/[#＃]/.test(r.s))return r
+  const s=cleanQuestionText(r.s)
+  return {...r,s,divider:!s}
+ })
  const start=rows.findIndex(r=>r.n===n&&(!pg||r.page===pg))
  if(start<0)return null
  const first=rows[start]
- let end=rows.findIndex((r,i)=>i>start&&(r.n===n+1||/^(?:#\s*){3,}$/.test(r.s)||/^.{0,35}para (?:responder )?[aà]s quest[oõ]es/i.test(r.s)))
+ let end=rows.findIndex((r,i)=>i>start&&(r.n===n+1||/^.{0,35}para (?:responder )?[aà]s quest[oõ]es/i.test(r.s)))
  if(end<0)end=rows.length
  const section=rows.slice(start+1,end)
  const marks=[]
@@ -2584,13 +2595,17 @@ function vestSplit(rows,n,count,pg){
   marks.push({j,skip:m[0].length,punct:!m[3]})
   if(marks.length===count)break
  }
+ if(marks.length===count){
+  const divider=section.findIndex((row,i)=>i>marks.at(-1).j&&row.divider)
+  if(divider>=0){section.length=divider;end=start+1+divider}
+ }
  const support=rows.findLastIndex((r,i)=>i<start&&/para (?:responder )?[aà]s quest[oõ]es/i.test(r.s))
  let intro=[]
  if(support>=0){
   const nums=rows[support].s.match(/\d+/g)?.map(Number)||[]
   if(n>=nums[0]&&n<=nums.at(-1)){
    const stop=rows.findIndex((r,i)=>i>support&&r.n===nums[0])
-   if(stop>support)intro=rows.slice(support,stop)
+   if(stop>support)intro=rows.slice(support,stop).filter(r=>!r.divider)
   }
  }
  const boundary=rows[end]
@@ -2610,13 +2625,11 @@ function vestSplit(rows,n,count,pg){
   if(!boundary||!section.length)return null
   return {first,intro,scan:fragment(start,end)}
  }
- const prompt=section.slice(0,marks[0].j)
+ const prompt=section.slice(0,marks[0].j).filter(r=>!r.divider)
  for(const [i,m] of marks.entries()){
   const until=marks[i+1]?.j??section.length
   const lines=section.slice(m.j,until)
-  let text=[lines[0].s.slice(m.skip),...lines.slice(1).map(r=>r.s)].join(' ').trim()
-  // Some booklets encode the divider after the last choice as a run of hashes.
-  if(i===count-1)text=text.replace(/(?:#\s*){3,}$/,'').trimEnd()
+  const text=cleanQuestionText([lines[0].s.slice(m.skip),...lines.slice(1).map(r=>r.s)].join(' '))
   blocks.push({text,parts:fragment(start+1+m.j,start+1+until)})
  }
  return {first,intro,prompt,parts:fragment(start,start+1+marks[0].j),blocks}
@@ -2680,7 +2693,7 @@ function vTextLines(lines){
   if(!last||r.y-last.y>r.size*1.63||/^(?:Disponível em|Fonte:|Texto [IVX]+$|Considerando|Com base|De acordo|Assinale|Segundo o texto)/i.test(r.s)||r.size<last.size*.8||r.size>last.size*1.22)paragraphs.push([])
   paragraphs.at(-1).push(r.s)
  }
- return paragraphs.map(p=>'<p>'+esc(p.join(' '))+'</p>').join('')
+ return paragraphs.map(p=>'<p>'+esc(cleanQuestionText(p.join(' ')))+'</p>').join('')
 }
 function vVisual(parts){
  return parts.some(part=>{
@@ -2753,7 +2766,7 @@ async function vFill(host,q,pg,doc){
     const option=data.blocks[i],span=document.createElement('span')
     b.append(span)
     if(!option.text||vVisual(option.parts)&&option.text.length<100)await vPictures(span,option.parts,doc,'Alternativa '+a)
-    else span.textContent=option.text
+    else span.textContent=cleanQuestionText(option.text)
    }
    b.onclick=()=>{if(host.isConnected)vGrade(a)}
   }
