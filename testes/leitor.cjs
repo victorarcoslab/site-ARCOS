@@ -92,7 +92,7 @@ const ok=(v,nome)=>{assert.ok(v,nome);passou++}
   assert.deepEqual(await pg.locator('.qConteudo').allTextContents(),['Certo','Errado']);passou++
   await pg.locator('.qOpcao label').first().click();await pg.locator('.qEnviar').click()
   ok((await pg.locator('#feedback').textContent()).includes('Gabarito — '),'certo ou errado')
-  await pg.reload();await pg.waitForFunction(()=>typeof el==='function'&&!el('welcome').hidden&&!booting)
+  await pg.reload();await pg.waitForFunction(()=>typeof el==='function'&&!el('prova').hidden&&!booting)
   ok(await pg.evaluate(()=>JSON.parse(localStorage.getItem('arcosProvas1-livre')||profileStore.getItem('arcosProvas1-livre')).log.length)===1,'histórico mantido após recarregar')
   ok(await pg.evaluate(()=>{resumeStudy();return bank[current].book.id})===CE,'retomada volta ao mesmo caderno')
   /* Filtro de texto completo e questão pendente */

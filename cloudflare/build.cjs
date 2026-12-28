@@ -56,6 +56,9 @@ for (const dir of routes) {
   }
 }
 const paginas=require('../ferramentas/paginas-questao.cjs').gerar()
+// Questão igual em dois cadernos conta uma vez só nos totais por assunto.
+const indiceQuestoes=JSON.parse(read('public/questoes/indice.json'))
+out('questoes/indice.json',JSON.stringify({...indiceQuestoes,repetidas:[...new Set(paginas.desvios.map(l=>l.split('/')[2].trim()))]}))
 console.log(paginas.paginas+' páginas de questão, '+paginas.comentadas+' com explicação por alternativa')
 let arquivos=0
 for(const name of fs.readdirSync('public',{recursive:true})){
@@ -80,6 +83,10 @@ out('_headers',`/*
   Content-Security-Policy: frame-ancestors 'self'; base-uri 'self'; object-src 'none'
 /versao.json
   Cache-Control: no-store
+/leitor
+  X-Robots-Tag: noindex
+/ativar
+  X-Robots-Tag: noindex
 https://:project.pages.dev/*
   X-Robots-Tag: noindex
 https://:preview.arcoslab.pages.dev/*
@@ -99,3 +106,6 @@ const checked=Object.values(JSON.parse(read('public/questoes/indice.json')).lote
 out('versao.json',JSON.stringify({versao:rev.slice(0,12),questoes:seen.size,emTexto:checked,cadernos:books.length}))
 out('index.html',page.replace('<title>','<meta name="generator" content="Arcos Lab · Cloudflare Pages"><title>'))
 console.log(books.length+' cadernos validados')
+// Páginas de entrada, mapa do site, robots.txt e 404. Ver ferramentas/LEIAME-SEO.md.
+const entrada=require('../ferramentas/paginas.cjs').gerar({enderecoQuestao:paginas.endereco})
+console.log(entrada.paginas.length+' páginas de entrada, '+entrada.publicas.length+' no mapa do site')

@@ -102,7 +102,7 @@ function gerar(publico=path.join(raiz,'public')){
  })
  fs.writeFileSync(path.join(saida,'pagina.css'),fs.readFileSync(path.join(raiz,'pagina-questao.css'),'utf8')+estiloQuestao+'\n')
  fs.writeFileSync(path.join(saida,'logo.svg'),svg(/<img class="labLogo"[^>]*src="data:image\/svg\+xml,([^"]+)"/))
- fs.writeFileSync(path.join(saida,'icone.svg'),svg(/<link rel="icon"[^>]*href="data:image\/svg\+xml,([^"]+)"/))
+ fs.copyFileSync(path.join(raiz,'seo/favicon.svg'),path.join(saida,'icone.svg'))
  fs.copyFileSync(path.join(raiz,'pagina-questao.js'),path.join(saida,'pagina.js'))
  const unicas=itens.filter(i=>i.principal===i)
  if(unicas.length>50000)throw Error('O mapa das questões passou de 50.000 endereços. Divida em mais de um arquivo.')

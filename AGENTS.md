@@ -6,6 +6,7 @@
 - Confirme /versao.json, a navegação e o comportamento afetado no domínio público. Em caso de falha, use Rollback na publicação anterior do Pages e reverta o commit correspondente no Git antes da próxima publicação.
 - Os coletores trabalham em acervo-questoes. Revise fontes, direitos, gabaritos e comentários antes de integrar conteúdo. Não publique a branch inteira.
 - A API de contas e a confirmação de e-mail ainda dependem do Netlify em main. Não troque o banco por tabelas vazias. Mantenha o Google Workspace e os demais caminhos do domínio.
+- A prova que o aluno escolhe ao entrar mora em prova.js. Leia por window.arcosProva e não guarde uma segunda cópia. A constante provaNaEntrada liga ou desliga essa primeira tela.
 - Gere public/ pelo build. Não edite o resultado manualmente. Ao incluir sites, ajuste a lista em publicar.cjs e as rotas testadas em cloudflare/build.cjs.
 
 O redirecionamento HTTPS de www para o domínio principal fica em Rules → Redirect Rules na zona Cloudflare. Preserve os caminhos e os parâmetros. O arquivo _redirects na raiz é a fonte das rotas dos PDFs e não deve ser publicado diretamente no Pages.

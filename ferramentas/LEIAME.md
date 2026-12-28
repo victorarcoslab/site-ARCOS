@@ -100,3 +100,5 @@ O que a revisão decidiu fica em `transcrever/dados/`:
 - `ajustes.json`, por lote: `apoio` confirma (`ok`) ou descarta (`fora`) um texto sem faixa de questões, `pendente` segura uma questão, `libera` aceita um aviso já olhado, `tira_inicio` remove o número de página colado no texto.
 - `vistas.json`: divergências do OCR já olhadas no original. Uma divergência nova deixa a questão pendente.
 - `vocab.json`: palavras dos cadernos, usadas para desfazer hífen de fim de linha.
+
+`node testes/gratis.cjs [capturas]` percorre a prova diagnóstica, as 5 questões do dia e o limite. `node testes/email-diagnostica.mjs` testa o e-mail do resultado com serviços simulados, sem enviar nada.

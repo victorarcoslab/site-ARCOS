@@ -31,3 +31,4 @@ console.log('Scripts, áreas de estudo, versão e rotas OK')
 
 await import('./vest.mjs')
 await import('./paginas.mjs')
+await import('./seo.mjs')
