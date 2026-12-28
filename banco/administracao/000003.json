@@ -1,0 +1,722 @@
+[
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-148",
+    "area": "administracao",
+    "numero": 148,
+    "pagina": 19,
+    "disciplina": "Matemática",
+    "assunto": "Função exponencial",
+    "subassunto": "Determinação de parâmetros a partir do gráfico",
+    "correta": "C",
+    "comentarios": {
+      "A": "O logaritmo decimal de 0,5 é negativo. Uma base negativa não permite calcular a temperatura para todo instante real, como meio minuto.",
+      "B": "No instante inicial, b⁰ = 1. Com a = 100, o modelo começaria em 180 °C, acima dos 100 °C indicados no gráfico.",
+      "C": "No início, a + 80 = 100, logo a = 20. Aos 10 minutos, a curva passa por 60 °C. Assim, b¹⁰ = (60 − 20)/80 = 0,5. A raiz décima positiva de 0,5 também dá 40 °C aos 20 minutos.",
+      "D": "Ao isolar b em 80b¹⁰ = 40, é preciso extrair a raiz décima do quociente inteiro. Deixar 80 fora da raiz equivale a dividir a décima potência por 80¹⁰.",
+      "E": "Os 40 °C lidos no fim do gráfico são uma temperatura. Uma base igual a 40 provocaria crescimento e já daria 820 °C no primeiro minuto."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-mt-caneca-resfriamento",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Matemática e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=19",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-179",
+        "caderno": "5 amarelo",
+        "numero": 179,
+        "pagina": 31,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-165",
+        "caderno": "6 cinza",
+        "numero": 165,
+        "pagina": 27,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-145",
+        "caderno": "8 verde",
+        "numero": 145,
+        "pagina": 18,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-149",
+    "area": "administracao",
+    "numero": 149,
+    "pagina": 19,
+    "disciplina": "Matemática",
+    "assunto": "Geometria espacial",
+    "subassunto": "Volume de um cilindro e aresta de um cubo após redução percentual",
+    "correta": "E",
+    "comentarios": {
+      "A": "Uma aresta de 6 cm daria 6³ = 216 cm³. Faltariam 108 cm³ para atingir a capacidade de 324 cm³.",
+      "B": "O valor 18 é a raiz quadrada de 324. Como o volume varia com o cubo da aresta, 18 cm produziriam 5 832 cm³.",
+      "C": "Ao elevar 6√6 ao cubo, resulta 216 × 6√6 = 1 296√6 cm³. A raiz quadrada deixa um fator irracional, incompatível com o volume pedido.",
+      "D": "Elevar 6∛6 ao cubo dá 216 × 6 = 1 296 cm³, quatro vezes a capacidade desejada. Esse excesso surge, por exemplo, ao usar o diâmetro como raio.",
+      "E": "O cilindro comporta 3 × 3² × 15 = 405 cm³. O cubo deve comportar 0,8 × 405 = 324 cm³. Como 324 = 27 × 12, a aresta mede ∛324 = 3∛12 cm."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-mt-embalagem-cilindro-cubo",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Matemática e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=19",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-180",
+        "caderno": "5 amarelo",
+        "numero": 180,
+        "pagina": 31,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-166",
+        "caderno": "6 cinza",
+        "numero": 166,
+        "pagina": 27,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-146",
+        "caderno": "8 verde",
+        "numero": 146,
+        "pagina": 18,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-150",
+    "area": "administracao",
+    "numero": 150,
+    "pagina": 20,
+    "disciplina": "Matemática",
+    "assunto": "Grandezas e medidas",
+    "subassunto": "Custo mínimo com restrição de espaçamento e quantidade inteira",
+    "correta": "C",
+    "comentarios": {
+      "A": "Com 11 colunas de diâmetro 10 cm e 12 vãos de até 15 cm, o alcance máximo é 290 cm. São necessárias 12 unidades, que custam R$ 720.",
+      "B": "Oito colunas de 20 cm e nove vãos cobrem no máximo 295 cm. A nona coluna eleva a conta a 9 × 70 = R$ 630.",
+      "C": "A divisória mede 300 cm. Para n colunas de raio r há n + 1 vãos, contando as paredes. Logo, 2rn + 15(n + 1) ≥ 300. Para r = 12, n ≥ 285/39. O mínimo é 8, com custo de R$ 600, o menor dos cinco.",
+      "D": "Com diâmetro de 30 cm, o mínimo é o inteiro imediatamente acima de 285/45, ou seja, 7. Mesmo usando uma unidade a menos que a loja III, a compra custa R$ 630.",
+      "E": "Cinco colunas de 40 cm e seis vãos chegam a apenas 290 cm. A sexta é indispensável e leva o custo a R$ 720."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-mt-divisoria-colunas-orcamento",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Matemática e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=20",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-173",
+        "caderno": "5 amarelo",
+        "numero": 173,
+        "pagina": 30,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-170",
+        "caderno": "6 cinza",
+        "numero": 170,
+        "pagina": 29,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-139",
+        "caderno": "8 verde",
+        "numero": 139,
+        "pagina": 17,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-151",
+    "area": "administracao",
+    "numero": 151,
+    "pagina": 20,
+    "disciplina": "Matemática",
+    "assunto": "Geometria plana",
+    "subassunto": "Escala linear e conversão de unidades de área",
+    "correta": "E",
+    "comentarios": {
+      "A": "Após dividir por 200², a área é 0,0418 m². Multiplicá-la por 100 dá 4,18, mas cada metro quadrado contém 100 × 100 centímetros quadrados.",
+      "B": "O valor 8,36 vem de dividir 1 672 por 200 uma única vez. A redução incide nas duas dimensões do vão.",
+      "C": "Chegar a 41,80 cm² a partir de 0,0418 m² usa fator 1 000 na conversão. O fator correto é 100² = 10 000.",
+      "D": "O resultado 83,60 cm² implicaria que cada centímetro quadrado da maquete representasse 20 m² reais. Como 1 cm representa 2 m, a área correspondente é de 4 m².",
+      "E": "Pela escala, 1 cm na maquete representa 200 cm, ou 2 m, no prédio. Um quadrado de 1 cm de lado representa 4 m². Portanto, o vão ocupa 1 672 ÷ 4 = 418 cm²."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-mt-maquete-whitney-escala-area",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Matemática e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=20",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-174",
+        "caderno": "5 amarelo",
+        "numero": 174,
+        "pagina": 30,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-171",
+        "caderno": "6 cinza",
+        "numero": 171,
+        "pagina": 29,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-140",
+        "caderno": "8 verde",
+        "numero": 140,
+        "pagina": 17,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-152",
+    "area": "administracao",
+    "numero": 152,
+    "pagina": 20,
+    "disciplina": "Matemática",
+    "assunto": "Estatística",
+    "subassunto": "Leitura de gráfico de linhas e comparação de diferenças com sinal",
+    "correta": "A",
+    "comentarios": {
+      "A": "Subtraia as importações das exportações na mesma data. Em junho de 2009 a diferença supera 4 bilhões de dólares. Em junho de 2010 é de 17,1 − 14,8 = 2,3 bilhões. Em janeiro de 2010 é negativa. Logo, S₁ > S₃ > S₂.",
+      "B": "A ordem entre os dois meses de junho está certa, mas janeiro aparece em primeiro. Nesse mês a linha de exportações está abaixo da de importações, o que dá o único déficit.",
+      "C": "A sequência corresponde a listar os saldos do menor para o maior. Começa com o déficit e termina com o maior superávit, invertendo o sentido pedido.",
+      "D": "O valor das exportações é maior no último mês destacado, mas a distância entre as duas linhas é maior no primeiro. Por isso S₃ fica abaixo de S₁.",
+      "E": "Colocar S₁ em último exigiria que o saldo de junho de 2009 fosse inferior ao déficit de janeiro. O gráfico mostra em junho de 2009 a maior diferença positiva entre as linhas."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-mt-balanca-comercial-tres-saldos",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Matemática e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=20",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-175",
+        "caderno": "5 amarelo",
+        "numero": 175,
+        "pagina": 30,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-172",
+        "caderno": "6 cinza",
+        "numero": 172,
+        "pagina": 29,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-141",
+        "caderno": "8 verde",
+        "numero": 141,
+        "pagina": 17,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-153",
+    "area": "administracao",
+    "numero": 153,
+    "pagina": 20,
+    "disciplina": "Matemática",
+    "assunto": "Porcentagem",
+    "subassunto": "Conversão de taxa percentual superior a 100% para a forma decimal",
+    "correta": "D",
+    "comentarios": {
+      "A": "O valor 13 525 resulta de multiplicar a taxa por 100. Essa operação faz a conversão no sentido oposto, de decimal para percentual.",
+      "B": "Retirar o símbolo de porcentagem sem ajustar o valor torna a taxa cem vezes maior. O decimal 135,25 corresponderia a 13 525%.",
+      "C": "Deslocar a vírgula uma casa para a esquerda divide por 10. O decimal 13,525 ainda equivale a 1 352,5%.",
+      "D": "Por cento significa por cem. Assim, 135,25 ÷ 100 = 1,3525. O resultado é maior que 1 porque o crescimento superou 100% da população inicial.",
+      "E": "O decimal 0,13525 equivale a 13,525%. A vírgula foi deslocada três casas para a esquerda, uma a mais que o necessário."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-mt-crescimento-populacional-taxa-decimal",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Matemática e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=20",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-176",
+        "caderno": "5 amarelo",
+        "numero": 176,
+        "pagina": 30,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-173",
+        "caderno": "6 cinza",
+        "numero": 173,
+        "pagina": 29,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-142",
+        "caderno": "8 verde",
+        "numero": 142,
+        "pagina": 17,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-154",
+    "area": "administracao",
+    "numero": 154,
+    "pagina": 21,
+    "disciplina": "Matemática",
+    "assunto": "Estatística",
+    "subassunto": "Média aritmética com dados repetidos e arredondamento",
+    "correta": "C",
+    "comentarios": {
+      "A": "Treze minutos é a moda, pois esse tempo aparece três vezes. Os outros três tempos são maiores e elevam a média.",
+      "B": "Na lista ordenada, os termos centrais são 13 e 17. A média desses dois valores dá a mediana de 15 minutos, enquanto a média aritmética usa os seis tempos.",
+      "C": "Cada serviço conta uma vez, inclusive os três que exigem 13 minutos. O total é 36 + 17 + 27 + 3 × 13 = 119 minutos. Dividir por 6 dá 19,833… minutos, ou 19,8 com uma casa decimal.",
+      "D": "Arredondar 19,833… para o minuto inteiro e acrescentar um zero produz 20,0. Para preservar os décimos, observe que o algarismo dos centésimos é 3 e mantenha o 8.",
+      "E": "Considerar só os quatro tempos distintos dá (36 + 17 + 27 + 13)/4 = 23,25. Ao descartar duas ocorrências de 13 minutos, o cálculo reduz indevidamente o peso dos contratos mais curtos."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-mt-contratos-digitais-media-tempos",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Matemática e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=21",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-154",
+        "caderno": "5 amarelo",
+        "numero": 154,
+        "pagina": 24,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-167",
+        "caderno": "6 cinza",
+        "numero": 167,
+        "pagina": 28,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-136",
+        "caderno": "8 verde",
+        "numero": 136,
+        "pagina": 16,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-155",
+    "area": "administracao",
+    "numero": 155,
+    "pagina": 21,
+    "disciplina": "Matemática",
+    "assunto": "Geometria plana",
+    "subassunto": "Área de setor circular e escolha de menor custo sob restrição",
+    "correta": "E",
+    "comentarios": {
+      "A": "O setor de 15° ocupa 1/24 do círculo. Com raio de 20 m, a área é 3 × 20²/24 = 50 m², faltando 20 m².",
+      "B": "O setor cobre 3 × 22² × 30/360 = 121 m². Atende ao limite, mas custa mais que o tipo V, pois o preço cresce com a área.",
+      "C": "Quarenta graus correspondem a 1/9 de volta. A cobertura é 3 × 12²/9 = 48 m², abaixo dos 70 m² necessários.",
+      "D": "O setor de 60° cobre 3 × 16²/6 = 128 m². É a maior cobertura disponível e, pela regra de preço, a mais cara.",
+      "E": "Para um setor de ângulo α em graus, a área é πR² × α/360. O tipo V cobre um quarto do círculo, ou 3 × 10²/4 = 75 m². Entre as coberturas suficientes de 75, 121 e 128 m², a menor é a mais barata."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-mt-sensor-setor-circular-cobertura",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Matemática e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=21",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-155",
+        "caderno": "5 amarelo",
+        "numero": 155,
+        "pagina": 24,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-168",
+        "caderno": "6 cinza",
+        "numero": 168,
+        "pagina": 28,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-137",
+        "caderno": "8 verde",
+        "numero": 137,
+        "pagina": 16,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-156",
+    "area": "administracao",
+    "numero": 156,
+    "pagina": 21,
+    "disciplina": "Matemática",
+    "assunto": "Funções",
+    "subassunto": "Modelagem de tarifa com parcela fixa e duas variáveis",
+    "correta": "B",
+    "comentarios": {
+      "A": "A tarifa F já vale R$ 2,00. Multiplicar F por 2 faria a viagem começar com R$ 4,00, dobrando a parcela fixa.",
+      "B": "Cobra-se a base uma vez. Multiplicar os minutos por R$ 0,26 e os quilômetros por R$ 1,40 converte ambas as parcelas em reais. A soma é V = 2 + 0,26T + 1,40D.",
+      "C": "Somar D sem o fator 1,40 atribui R$ 1,00 a cada quilômetro. A cobrança ficaria R$ 0,40 abaixo da prevista por quilômetro.",
+      "D": "As duas parcelas variáveis estão corretas, mas a expressão dá zero quando T e D são zero. A tarifa de partida de R$ 2,00 foi omitida.",
+      "E": "Somar diretamente reais, minutos e quilômetros mistura unidades. Isso equivale a usar R$ 1,00 por minuto e R$ 1,00 por quilômetro, contrariando as duas tarifas."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-mt-aplicativo-tarifa-tempo-distancia",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Matemática e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=21",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-156",
+        "caderno": "5 amarelo",
+        "numero": 156,
+        "pagina": 24,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "B"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-169",
+        "caderno": "6 cinza",
+        "numero": 169,
+        "pagina": 28,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "B"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-138",
+        "caderno": "8 verde",
+        "numero": 138,
+        "pagina": 16,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "B"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-157",
+    "area": "administracao",
+    "numero": 157,
+    "pagina": 22,
+    "disciplina": "Matemática",
+    "assunto": "Álgebra",
+    "subassunto": "Equação de primeiro grau com taxa única e preço unitário",
+    "correta": "C",
+    "comentarios": {
+      "A": "Reduzir o preço unitário à metade levaria o pedido a 5 × 12,50 + 15 = R$ 77,50. O desconto total de R$ 62,50 ultrapassaria o aumento de R$ 5,00 na entrega.",
+      "B": "Descontar R$ 5,00 de cada porção reduz o subtotal em R$ 25,00. Como a entrega sobe só R$ 5,00 por pedido, a conta cairia de R$ 135,00 para R$ 115,00.",
+      "C": "O pedido original custa 5 × 25 + 10 = R$ 135,00. Com a nova entrega, sobram R$ 120,00 para as cinco porções. Cada uma deve custar 120 ÷ 5 = R$ 24,00.",
+      "D": "Acrescentar R$ 5,00 ao preço de cada porção aumenta também o subtotal. Com a nova entrega, seriam 5 × 30 + 15 = R$ 165,00, ou R$ 30,00 a mais.",
+      "E": "Repassar o aumento percentual de 50% da entrega ao preço unitário elevaria o total a 5 × 37,50 + 15 = R$ 202,50. Para manter a conta, o preço das porções precisa diminuir."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-mt-docinhos-entrega-preco-porcao",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Matemática e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=22",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-160",
+        "caderno": "5 amarelo",
+        "numero": 160,
+        "pagina": 25,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-159",
+        "caderno": "6 cinza",
+        "numero": 159,
+        "pagina": 24,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-158",
+        "caderno": "8 verde",
+        "numero": 158,
+        "pagina": 22,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      }
+    ]
+  }
+]

@@ -1,7 +1,8 @@
 {
   "lotes": [
     "000001.json",
-    "000002.json"
+    "000002.json",
+    "000003.json"
   ],
   "ids": [
     "inep-enem-2024-regular-d2-azul7-137",
@@ -13,7 +14,17 @@
     "inep-enem-2024-regular-d2-azul7-144",
     "inep-enem-2024-regular-d2-azul7-145",
     "inep-enem-2024-regular-d2-azul7-146",
-    "inep-enem-2024-regular-d2-azul7-147"
+    "inep-enem-2024-regular-d2-azul7-147",
+    "inep-enem-2024-regular-d2-azul7-148",
+    "inep-enem-2024-regular-d2-azul7-149",
+    "inep-enem-2024-regular-d2-azul7-150",
+    "inep-enem-2024-regular-d2-azul7-151",
+    "inep-enem-2024-regular-d2-azul7-152",
+    "inep-enem-2024-regular-d2-azul7-153",
+    "inep-enem-2024-regular-d2-azul7-154",
+    "inep-enem-2024-regular-d2-azul7-155",
+    "inep-enem-2024-regular-d2-azul7-156",
+    "inep-enem-2024-regular-d2-azul7-157"
   ],
   "pendencias": [
     {
@@ -100,7 +111,17 @@
     "inep-enem-2024-regular-d2-azul7-144": "inep-enem-2024-regular-d2-mt-trapezio-eixo-ps",
     "inep-enem-2024-regular-d2-azul7-145": "inep-enem-2024-regular-d2-mt-maracana-reducao-area",
     "inep-enem-2024-regular-d2-azul7-146": "inep-enem-2024-regular-d2-mt-galinheiro-telas-area-maxima",
-    "inep-enem-2024-regular-d2-azul7-147": "inep-enem-2024-regular-d2-mt-maquina-representacoes-racionais"
+    "inep-enem-2024-regular-d2-azul7-147": "inep-enem-2024-regular-d2-mt-maquina-representacoes-racionais",
+    "inep-enem-2024-regular-d2-azul7-148": "inep-enem-2024-regular-d2-mt-caneca-resfriamento",
+    "inep-enem-2024-regular-d2-azul7-149": "inep-enem-2024-regular-d2-mt-embalagem-cilindro-cubo",
+    "inep-enem-2024-regular-d2-azul7-150": "inep-enem-2024-regular-d2-mt-divisoria-colunas-orcamento",
+    "inep-enem-2024-regular-d2-azul7-151": "inep-enem-2024-regular-d2-mt-maquete-whitney-escala-area",
+    "inep-enem-2024-regular-d2-azul7-152": "inep-enem-2024-regular-d2-mt-balanca-comercial-tres-saldos",
+    "inep-enem-2024-regular-d2-azul7-153": "inep-enem-2024-regular-d2-mt-crescimento-populacional-taxa-decimal",
+    "inep-enem-2024-regular-d2-azul7-154": "inep-enem-2024-regular-d2-mt-contratos-digitais-media-tempos",
+    "inep-enem-2024-regular-d2-azul7-155": "inep-enem-2024-regular-d2-mt-sensor-setor-circular-cobertura",
+    "inep-enem-2024-regular-d2-azul7-156": "inep-enem-2024-regular-d2-mt-aplicativo-tarifa-tempo-distancia",
+    "inep-enem-2024-regular-d2-azul7-157": "inep-enem-2024-regular-d2-mt-docinhos-entrega-preco-porcao"
   },
   "equivalencias": {
     "inep-enem-2024-regular-d2-amarelo5-164": "inep-enem-2024-regular-d2-azul7-137",
@@ -132,7 +153,37 @@
     "inep-enem-2024-regular-d2-verde8-143": "inep-enem-2024-regular-d2-azul7-146",
     "inep-enem-2024-regular-d2-amarelo5-178": "inep-enem-2024-regular-d2-azul7-147",
     "inep-enem-2024-regular-d2-cinza6-164": "inep-enem-2024-regular-d2-azul7-147",
-    "inep-enem-2024-regular-d2-verde8-144": "inep-enem-2024-regular-d2-azul7-147"
+    "inep-enem-2024-regular-d2-verde8-144": "inep-enem-2024-regular-d2-azul7-147",
+    "inep-enem-2024-regular-d2-amarelo5-179": "inep-enem-2024-regular-d2-azul7-148",
+    "inep-enem-2024-regular-d2-cinza6-165": "inep-enem-2024-regular-d2-azul7-148",
+    "inep-enem-2024-regular-d2-verde8-145": "inep-enem-2024-regular-d2-azul7-148",
+    "inep-enem-2024-regular-d2-amarelo5-180": "inep-enem-2024-regular-d2-azul7-149",
+    "inep-enem-2024-regular-d2-cinza6-166": "inep-enem-2024-regular-d2-azul7-149",
+    "inep-enem-2024-regular-d2-verde8-146": "inep-enem-2024-regular-d2-azul7-149",
+    "inep-enem-2024-regular-d2-amarelo5-173": "inep-enem-2024-regular-d2-azul7-150",
+    "inep-enem-2024-regular-d2-cinza6-170": "inep-enem-2024-regular-d2-azul7-150",
+    "inep-enem-2024-regular-d2-verde8-139": "inep-enem-2024-regular-d2-azul7-150",
+    "inep-enem-2024-regular-d2-amarelo5-174": "inep-enem-2024-regular-d2-azul7-151",
+    "inep-enem-2024-regular-d2-cinza6-171": "inep-enem-2024-regular-d2-azul7-151",
+    "inep-enem-2024-regular-d2-verde8-140": "inep-enem-2024-regular-d2-azul7-151",
+    "inep-enem-2024-regular-d2-amarelo5-175": "inep-enem-2024-regular-d2-azul7-152",
+    "inep-enem-2024-regular-d2-cinza6-172": "inep-enem-2024-regular-d2-azul7-152",
+    "inep-enem-2024-regular-d2-verde8-141": "inep-enem-2024-regular-d2-azul7-152",
+    "inep-enem-2024-regular-d2-amarelo5-176": "inep-enem-2024-regular-d2-azul7-153",
+    "inep-enem-2024-regular-d2-cinza6-173": "inep-enem-2024-regular-d2-azul7-153",
+    "inep-enem-2024-regular-d2-verde8-142": "inep-enem-2024-regular-d2-azul7-153",
+    "inep-enem-2024-regular-d2-amarelo5-154": "inep-enem-2024-regular-d2-azul7-154",
+    "inep-enem-2024-regular-d2-cinza6-167": "inep-enem-2024-regular-d2-azul7-154",
+    "inep-enem-2024-regular-d2-verde8-136": "inep-enem-2024-regular-d2-azul7-154",
+    "inep-enem-2024-regular-d2-amarelo5-155": "inep-enem-2024-regular-d2-azul7-155",
+    "inep-enem-2024-regular-d2-cinza6-168": "inep-enem-2024-regular-d2-azul7-155",
+    "inep-enem-2024-regular-d2-verde8-137": "inep-enem-2024-regular-d2-azul7-155",
+    "inep-enem-2024-regular-d2-amarelo5-156": "inep-enem-2024-regular-d2-azul7-156",
+    "inep-enem-2024-regular-d2-cinza6-169": "inep-enem-2024-regular-d2-azul7-156",
+    "inep-enem-2024-regular-d2-verde8-138": "inep-enem-2024-regular-d2-azul7-156",
+    "inep-enem-2024-regular-d2-amarelo5-160": "inep-enem-2024-regular-d2-azul7-157",
+    "inep-enem-2024-regular-d2-cinza6-159": "inep-enem-2024-regular-d2-azul7-157",
+    "inep-enem-2024-regular-d2-verde8-158": "inep-enem-2024-regular-d2-azul7-157"
   },
   "retomada": {
     "ano": 2024,
@@ -142,8 +193,8 @@
     "caderno": "7 azul",
     "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
     "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
-    "ultimaQuestao": 147,
-    "proximaQuestao": 148,
+    "ultimaQuestao": 157,
+    "proximaQuestao": 158,
     "fimBloco": 180,
     "intervalosAnterioresSemRegistro": [
       [
@@ -151,6 +202,28 @@
         136
       ]
     ],
-    "observacao": "Continuar Matemática pela 148 e recuperar a 136 ao concluir o bloco. Rever a pendência da 143 antes de qualquer inclusão equivalente. Ciências da Natureza fica com Medicina."
-  }
+    "observacao": "Seguir com Matemática da 158 à 180, depois recuperar a 136. Conferir a pendência da 143 antes de importar equivalentes. Reservar Ciências da Natureza para Medicina.",
+    "proximaPagina": 22,
+    "proximoCaderno": {
+      "instituicao": "USP",
+      "banca": "FUVEST",
+      "ano": 2025,
+      "edicao": "2026",
+      "etapa": "1ª fase",
+      "caderno": "V1",
+      "prova": "https://www.fuvest.br/fuvest2026-fase1-prova-V1.pdf",
+      "acervoOficial": "https://www.fuvest.br/acervo-vestibular-2026/",
+      "observacao": "Caderno localizado, sem itens importados. Consultar o gabarito retificado em 26/11/2025 e revisar novas retificações e correspondências entre versões antes da inclusão."
+    }
+  },
+  "revisoes": [
+    {
+      "data": "2026-12-28",
+      "caderno": "7 azul",
+      "etapa": "Aplicação regular · 2º dia",
+      "edicao": "2024",
+      "fonte": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+      "resultado": "Questões 137 a 147 e correspondentes nos cadernos 5, 6 e 8 sem mudança de gabarito. Mantida a 143 em pendências por falta de indicação da base do percentual de lucro."
+    }
+  ]
 }
