@@ -1,0 +1,332 @@
+{
+ "v141-1": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto diz que os ucranianos passaram a preferir festas ocidentais, e não a resgatar festas ucranianas antigas.",
+   "B": "O texto cita a invasão russa de 2014, mas não fala da história das fronteiras desde a Segunda Guerra.",
+   "C": "O texto fala em mudança de festas e de comércio, e não em violência de antigos pró-russos.",
+   "D": "O Dia da Mulher perdeu espaço por ser ligado à era soviética. O texto não diz nada sobre o feminismo.",
+   "E": "O parágrafo 1 diz que, após 2014, muitos ucranianos passaram a preferir festas ocidentais, e que o Papai Noel vem substituindo Ded Moroz, figura natalina da era soviética."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-2": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A mudança em dez anos é expectativa de Epifânio I (\"he expects\"), e não algo certo.",
+   "B": "O texto diz que a Igreja da Ucrânia pode decidir. Não diz que só o seu chefe tem esse poder.",
+   "C": "O texto não fala em guerra de independência após o fim da União Soviética nem afirma que os ucranianos ficariam contentes com o calendário antigo.",
+   "D": "A Igreja ucraniana já se separou de Moscou em 2019. O debate é interno, entre os que querem mudar e os \"Old Calendarists\".",
+   "E": "O Estado soviético adotou o calendário gregoriano em 1918, e a Igreja russa não. Se ela tivesse acompanhado, o Natal ortodoxo ucraniano poderia cair hoje em 25 de dezembro."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-3": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A origem do problema é a Igreja russa ter mantido o calendário juliano. Se o Estado também o mantivesse, o Natal continuaria em janeiro, e a aproximação com o Ocidente ainda traria o debate.",
+   "B": "A invasão intensificou o debate, mas a diferença de datas vem do calendário juliano, mantido pela Igreja.",
+   "C": "O Estado soviético adotou o calendário gregoriano em 1918. A vida civil ucraniana, portanto, o usa há cerca de um século.",
+   "D": "O texto não situa a controvérsia no Império Russo. A autonomia da Igreja ucraniana é de 2019.",
+   "E": "O excesso de anos bissextos explica a diferença de 13 dias, mas não é apontado como causa principal das divergências entre as igrejas."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-4": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A frase anterior diz que em 2019 a Igreja ucraniana selou sua autonomia em relação a Moscou. Por isso ela pode decidir quando cantar suas canções de Natal.",
+   "B": "A passagem para 8 de janeiro em 2100 é efeito do calendário juliano, e não uma decisão da Igreja ucraniana.",
+   "C": "A autonomia foi selada pela Igreja ucraniana. O texto não diz que Moscou concordou em ceder um pouco.",
+   "D": "Em 2100 só o calendário gregoriano omite o ano bissexto. É por isso que a diferença aumenta.",
+   "E": "O texto não diz que a Igreja russa é a única a seguir o calendário juliano: a ucraniana também o seguia."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-5": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Os três países mostram que a mudança é possível, e não que ela é importante.",
+   "B": "Eles são exemplos de mudança bem-sucedida. Os riscos aparecem depois, em outra frase.",
+   "C": "O feriado de 25 de dezembro, de 2017, é atribuído aos católicos do país, e não a esses exemplos.",
+   "D": "Os \"Old Calendarists\" dizem que mudar estragaria o cálculo da Páscoa. O texto responde \"But it can be done\" e cita as igrejas ortodoxas desses três países.",
+   "E": "O trecho trata de calendário religioso, e não de conflitos geopolíticos."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-6": {
+  "resposta": "A",
+  "motivos": {
+   "A": "\"Pushing too fast\" é apressar a troca da data. Fiéis apegados à tradição, sem tempo para se acostumar, poderiam se afastar.",
+   "B": "O risco de que o texto fala é para a sociedade e a Igreja, e não riscos que cada ucraniano teria de assumir.",
+   "C": "Os católicos aparecem como justificativa do feriado. O texto não fala em dar poder a eles.",
+   "D": "A divisão temida é na sociedade e dentro da Igreja Ortodoxa, e não entre católicos e ortodoxos.",
+   "E": "O efeito temido é o oposto: empurrar os fiéis tradicionais de volta para Moscou."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-7": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto apoia isso: desde 2014 a Ucrânia separou sua economia da russa e a uniu à da União Europeia.",
+   "B": "É a exceção: o texto diz que a troca faz sentido econômico, mas nunca afirma que nenhum ucraniano se oporia se fosse só por dinheiro.",
+   "C": "O texto apoia isso: cita a troca do fim de semana saudita em 2013 como exemplo de alinhar o ritmo ao dos parceiros comerciais.",
+   "D": "O texto apoia isso ao dizer que \"Religions do not need to be logical\".",
+   "E": "O texto apoia isso: a mudança mostraria que o divórcio da Rússia é \"truly final\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-8": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A comparação descreve o modo de os Estados Unidos avisarem: boletins repetidos e cada vez mais alarmantes, como um canal de meteorologia que acompanha um furacão.",
+   "B": "O texto fala de avisos sobre tropas, e não de uma campanha para tratar Putin como criminoso.",
+   "C": "A comparação é do autor. O texto não a trata como truque de mídia nem fala em histeria contra os russos.",
+   "D": "O texto diz que os avisos podem servir para evitar a invasão, e não para forçá-la.",
+   "E": "O governo admite não saber se Putin decidiu invadir (parágrafo 6). A frase descreve o tom dos avisos, e não uma certeza."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-9": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto diz o contrário: \"Few things in geopolitical crises are more sensitive than intelligence\".",
+   "B": "O governo divulga o que sabe dos movimentos russos. Não fala em expor os planos americanos.",
+   "C": "Herbst cita Cuba e o Iraque como comparações possíveis e chama a estratégia de \"unprecedented\". O texto não diz que ela deu certo duas vezes.",
+   "D": "A estratégia é chamada de \"unprecedented\", e o texto diz que ela parece acertada e aproximou os aliados (parágrafos 5 e 8).",
+   "E": "O texto não diz que o fracasso da estratégia levaria necessariamente à guerra."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-10": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto diz que é \"more art than science\", com base em suposições analíticas. Não diz que é palpite sem fatos.",
+   "B": "O parágrafo 4 diz que a informação pode ser distorcida (\"spun\") e dá o exemplo do governo Bush no Iraque.",
+   "C": "O texto aponta a distorção como um risco, e não como o maior valor da inteligência.",
+   "D": "O texto cita um caso americano, mas não compara os Estados Unidos com outros governos.",
+   "E": "O texto diz que dar detalhes demais pode comprometer as fontes. Não afirma que divulgar informação falsa seja seguro."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-11": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A expressão apresenta um caso típico de inteligência errada, e não as lições do estudo de crises.",
+   "B": "O exemplo é de informação distorcida e errada, e não de informação revelada em excesso.",
+   "C": "O texto não diz que só especialistas separam verdade e ficção.",
+   "D": "O texto diz que a inteligência pode ser distorcida, mas não que o objetivo dela seja o poder.",
+   "E": "O exemplo é o do Iraque: as armas de destruição em massa de Saddam Hussein não existiam, e a informação foi distorcida e estava errada."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-12": {
+  "resposta": "B",
+  "motivos": {
+   "A": "No Iraque, a inteligência errada serviu para justificar a guerra. O texto não diz que ela tentou evitá-la.",
+   "B": "O parágrafo 8 diz que a divulgação aproximou os Estados Unidos dos aliados europeus e que até os alemães \"are beginning to talk tougher\".",
+   "C": "O texto não discute como a Ucrânia reagiria. A incerteza é sobre a decisão de Putin.",
+   "D": "Herbst cita a crise de 1962 pela quantidade de informação divulgada, e não para dizer que esta é a operação de maior sucesso desde então.",
+   "E": "O texto diz que o mundo está de olho em Putin, mas não que ele seria humilhado se não invadisse."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-13": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto não diz que poucos especialistas acreditam na invasão. Diz que o governo não sabe se Putin já decidiu.",
+   "B": "O texto não fala em segredo sobre o compromisso americano com a defesa da Ucrânia.",
+   "C": "O parágrafo 6 conta que o presidente Zelensky, irritado, reclamou que os avisos causavam \"panic\". Depois disso, a Casa Branca recuou da palavra \"imminent\".",
+   "D": "O texto diz que, até ali, a avaliação era de que o governo acertou. Não fala em informação fabricada contra Putin.",
+   "E": "O texto não condiciona a solução da crise a esclarecer as intenções dos Estados Unidos e da Europa."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-14": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto não diz que o governo tentou encurralar Putin.",
+   "B": "O parágrafo 6 não fala em medo de assumir responsabilidade demais pela Ucrânia.",
+   "C": "\"That finer point\" retoma a frase anterior: o governo admite não saber se Putin tomou a decisão de invadir.",
+   "D": "O receio de repetir fracassos aparece só no parágrafo 7 e se refere ao Afeganistão.",
+   "E": "O texto não fala em apresentar só fatos verificáveis. O ponto é o que o governo diz não saber."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-15": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto não diz que a divulgação acabou com a chance de negociação.",
+   "B": "O texto não fala em nova Guerra Fria.",
+   "C": "O texto diz que os laços se estreitaram, mas que ainda há diferenças entre os aliados. \"Than ever before\" é exagero.",
+   "D": "O parágrafo 8 diz que as sanções combinadas com os aliados poderiam servir como \"a successful deterrent to invasion\" e que Putin perdeu a chance de um ataque furtivo.",
+   "E": "O texto diz só que os alemães, relutantes, começam a falar mais duro. Não fala em política agressiva inédita desde a Segunda Guerra."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-16": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Eugenia é a ideia de \"melhorar\" a população por seleção genética. A tirinha trata de papéis atribuídos à mulher.",
+   "B": "O homem quer uma gestora porque a mulher seria \"doce, maternal, cuidadosa\". É atribuir qualidades e funções pelo sexo, o que define o sexismo.",
+   "C": "Nepotismo é favorecer parentes em cargos. Ninguém na tirinha contrata um parente.",
+   "D": "Pluralismo é a aceitação da diversidade, um valor positivo. A tirinha critica um estereótipo.",
+   "E": "Misoginia é ódio ou aversão às mulheres. O homem não mostra aversão: ele elogia com base em um estereótipo."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-17": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A arapuca é uma armadilha. O trecho ressalta a surpresa, e não a variedade de elementos combinados.",
+   "B": "Xenofobia é aversão a estrangeiros, sem relação com a imagem do caleidoscópio.",
+   "C": "O trecho fala de falta de esperança, e não de variedade.",
+   "D": "O trecho só diz do que trata o livro de Alcântara Machado.",
+   "E": "O caleidoscópio forma muitas imagens variadas com peças diferentes. O \"painel de culturas e comidas imensamente mais variado\" traz essa mesma ideia."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-18": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A II está errada: \"traseiro\" não suaviza nada. É um termo coloquial e irreverente para a parte de trás da catedral.",
+   "B": "A II está errada, porque \"traseiro\" não é eufemismo, e falta a I, que está certa.",
+   "C": "A III também está certa: a portinha \"pedindo para ser explorada\" age como gente.",
+   "D": "O título lembra \"Brás, Bexiga e Barra Funda\" (I), a portinha que pede é personificação (III), e \"odeio amar\" e \"delícia de inferno\" são paradoxos (IV).",
+   "E": "A II está errada: \"traseiro\" é termo coloquial, e não eufemismo. Faltam a I e a IV."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-19": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As duas palavras são de uso comum. O contraste entre elas é de sentido, e não de variedade linguística.",
+   "B": "\"Legal\" e \"miolo\" são ambas de tom informal, sem contraste com a linguagem culta.",
+   "C": "\"Entranhada\" é palavra da linguagem culta, e \"maçaroca\" é coloquial. O contraste está entre as duas.",
+   "D": "As duas pertencem à linguagem comum e neutra.",
+   "E": "\"Frases\" e \"diálogos\" são termos neutros, usados tanto na linguagem culta como na comum."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-20": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"Não obstante\" indica concessão, como \"apesar de\".",
+   "B": "\"Embora\" é conjunção concessiva e mantém o sentido.",
+   "C": "\"Conquanto\" é concessiva, sinônima de \"embora\".",
+   "D": "\"Porquanto\" indica causa ou explicação, como \"porque\". Trocaria a ideia de concessão pela de causa.",
+   "E": "\"Posto que\", na norma culta, é concessiva e equivale a \"ainda que\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-21": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Escobar faz perguntas e sorri \"com simpatia\". Não há sinal de mal-estar nele.",
+   "B": "O contraste não é com a infância: o tratamento seco (\"Bem, vá-se embora\") aparece na juventude do próprio Bentinho.",
+   "C": "A cena mostra a escravidão com naturalidade e, assim, atende à veracidade realista. Não contrasta com ela.",
+   "D": "Os escravizados respondem com obediência (\"Nhonhô!\", \"sim, senhor\"). Não há insubordinação.",
+   "E": "Bento narra com refinamento e ares de civilizado, e isso contrasta com a naturalidade com que exibe pessoas escravizadas como bens, \"todas as letras do alfabeto\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-22": {
+  "resposta": "D",
+  "motivos": {
+   "A": "É mencionado: há escravos na casa da cidade e na roça.",
+   "B": "É mencionado: a cena se passa depois da lei de 1850, e a família ainda tem muitos escravizados.",
+   "C": "É mencionado: alguns servem na casa, outros \"andam ganhando na rua\" e outros \"estão alugados\".",
+   "D": "Não é mencionado: ninguém foge nem desobedece no excerto. Tomás atende logo ao ser chamado.",
+   "E": "É mencionado nos nomes \"Pedro Benguela\" e \"Antônio Moçambique\", que indicam a origem africana."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-23": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A I está errada: o assunto ostensivo do romance é o ciúme de Bento e a suposta traição de Capitu, e não a escravidão.",
+   "B": "A II está errada: Machado representa essas relações com precisão, como mostra a própria cena.",
+   "C": "A escravidão aparece em trechos curtos, como este, mas revela a base da riqueza e do modo de vida dos personagens. Só a III está certa.",
+   "D": "A I está errada, porque a escravidão não ocupa o primeiro plano do romance.",
+   "E": "A I e a II estão erradas: a escravidão não é o tema ostensivo, e Machado a representa bem."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-24": {
+  "resposta": "D",
+  "motivos": {
+   "A": "As perguntas sobre casas e bens podem indicar o desejo de subir na vida por meio dos amigos ricos.",
+   "B": "Escobar levanta informações sobre o patrimônio da família, o que pode indicar cálculo.",
+   "C": "O interesse pelos bens de D. Glória pode ser lido como busca de vantagem.",
+   "D": "Escobar pergunta quantos escravos há e onde estão, sem criticar a escravidão. Nada no romance o mostra como abolicionista.",
+   "E": "O sorriso \"com simpatia\" depois de saber de tantas casas pode ser lido como dissimulação."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-25": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Aqui \"contar com\" significa ter, dispor de 100 funcionários.",
+   "B": "Aqui \"contar\" significa ter completado trinta anos de serviço.",
+   "C": "Aqui \"contar com\" significa confiar na ajuda de alguém.",
+   "D": "Aqui \"contar\" significa ter importância.",
+   "E": "Em \"não contávamos voltar à roça\", contar é ter a intenção, pretender. É o mesmo sentido de \"contava se dedicar\" a um trabalho voluntário."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-26": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"Está socando\" indica ação em andamento.",
+   "B": "\"Há de morrer aqui\" traz o auxiliar \"haver de\", que exprime a decisão firme de D. Glória de ficar na casa até morrer.",
+   "C": "\"Vai passando\" indica ação em andamento, que se desenrola aos poucos.",
+   "D": "\"Se acostumasse a viver\" fala de adaptação, e não de intenção firme.",
+   "E": "\"Andam ganhando\" indica ação repetida ou contínua."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-27": {
+  "resposta": "D",
+  "motivos": {
+   "A": "As frases ficam incompletas e pedem o verso seguinte, como o grito de um galo pede o de outro. É uma das funções.",
+   "B": "O leitor precisa completar o que falta, como \"esse grito que ele\" (lançou). É uma das funções.",
+   "C": "O corte inesperado quebra a leitura automática. É uma das funções.",
+   "D": "É a que não cabe: o poema fala de galos e da construção coletiva da manhã, em linguagem elaborada, e não imita a fala de ninguém do campo.",
+   "E": "O corte chama a atenção para o poema como objeto montado com palavras, marca de João Cabral."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-28": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A II também está certa: a manhã tecida pelos galos espelha o próprio poema sendo tecido.",
+   "B": "A I está certa, porque os galos que tecem juntos sugerem a ação coletiva humana. A II também, porque o tecer da manhã e o do texto se espelham.",
+   "C": "A III está errada: o poema recria um só provérbio, \"uma andorinha só não faz verão\", e a leitura não é fácil.",
+   "D": "A III está errada: não há vários provérbios nem leitura \"fácil e corrente\".",
+   "E": "A III está errada: o poema parte de um provérbio só e tem sintaxe difícil."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-29": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O poema não avança por ideias contraditórias.",
+   "B": "O poema não imita outra obra de forma burlesca.",
+   "C": "O poema não diz o oposto do que quer expressar.",
+   "D": "A manhã cresce passo a passo: grito, fio, \"teia tênue\", tela, tenda, toldo e, por fim, \"luz balão\".",
+   "E": "O poema não atenua nenhuma ideia desagradável."
+  },
+  "em": "2026-12-28"
+ },
+ "v141-30": {
+  "resposta": "A",
+  "motivos": {
+   "A": "João Cabral criou a palavra, que junta sentidos de \"entre\", \"entreter\", \"entender\" e \"tender\", para mostrar o tecido que se faz entre todos.",
+   "B": "Tecnicismo é termo próprio de uma área técnica. Esta palavra foi inventada para o poema.",
+   "C": "Arcaísmo é palavra antiga que caiu em desuso. Esta não existia antes.",
+   "D": "Coloquialismo é palavra da fala do dia a dia. Esta não se usa na conversa comum.",
+   "E": "Regionalismo é palavra típica de uma região. Esta não pertence a nenhuma."
+  },
+  "em": "2026-12-28"
+ }
+}
