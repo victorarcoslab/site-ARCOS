@@ -450,6 +450,10 @@ button.primary:hover:not(:disabled),header .actions .primary:hover{background:va
 #vTopics .vBody .vShort button{width:auto;padding:5px}
 #vTopics .vFile{cursor:pointer;text-decoration:underline;font-size:15px}
 @media(max-width:540px){#vTopics .vBody .vOpts:not(.vShort) button{padding:11px;gap:10px}#vTopics .vBody{font-size:16px}#vTopics .vBody .vShort button{padding:3px}}
+#vTopics .vBody .vSwitch{font:500 13px system-ui;color:#48685b;background:transparent;width:auto;border:0;padding:4px 0;margin:6px 0 0;text-decoration:underline;text-underline-offset:3px}
+#vTopics .vBody [hidden]{display:none!important}
+#vTopics .vNative progress{accent-color:#36795e;height:6px;width:100%}
+#vTopics .vBody p{font-size:clamp(16px,1.4vw,18px);line-height:1.7}
 
 #vTopics .vRunActions{justify-content:space-between;margin-top:14px}
 #vTopics .vRunActions button{margin:0}
@@ -2707,9 +2711,30 @@ async function vFill(host,q,pg,doc){
   if(data.intro.length)body.innerHTML='<aside>'+vTextLines(data.intro)+'</aside>'
   if(data.scan)await vPictures(body,data.scan,doc,'Enunciado e alternativas da questão '+q.n)
   else{
-   const visual=vVisual(data.parts)||!data.prompt.length||data.prompt.some(r=>/na figura|no esquema|no gráfico|na imagem|na tabela|na tirinha|na charge|mapa a seguir|gráfico a seguir/i.test(r.s))
-   if(visual)await vPictures(body,data.parts,doc,'Enunciado original com elementos gráficos da questão '+q.n)
-   else body.insertAdjacentHTML('beforeend',vTextLines(data.prompt))
+   const prose=data.prompt.map(r=>r.s).join(' ')
+   const visual=!data.prompt.length||data.prompt.some(r=>/na figura|no esquema|no gráfico|na imagem|na tabela|na tirinha|na charge|mapa a seguir|gráfico a seguir/i.test(r.s))
+   const preferImage=visual||vVisual(data.parts)&&(!/[a-zà-ú]{4}/i.test(prose)||prose.length<110||/[√∫∑≥≤�]|(?:gráfico|figura|ilustração|diagrama|cartum|esquema|tabela|fotografia|tirinha|quadrinhos|charge|mapa|imagem|pintura|desenho|estrutura molecular)/i.test(prose))
+   const copy=document.createElement('div'),picture=document.createElement('div')
+   copy.innerHTML=vTextLines(data.prompt)
+   body.append(copy,picture)
+   if(prose){
+    const toggle=document.createElement('button')
+    toggle.className='textlink vSwitch';toggle.type='button'
+    const show=async image=>{
+     if(image&&!picture.childElementCount){
+      toggle.disabled=true
+      try{await vPictures(picture,data.parts,doc,'Enunciado original da questão '+q.n)}
+      catch{image=false;picture.replaceChildren()}
+      finally{toggle.disabled=false}
+     }
+     picture.hidden=!image;copy.hidden=image
+     toggle.textContent=image?'Ler como texto':'Conferir recorte original'
+     toggle.setAttribute('aria-pressed',String(image))
+    }
+    toggle.onclick=()=>show(picture.hidden)
+    body.append(toggle)
+    await show(preferImage)
+   }else await vPictures(picture,data.parts,doc,'Enunciado original da questão '+q.n)
   }
   const list=document.createElement('div')
   list.className='vOpts'+(data.scan?' vShort':'')
@@ -2723,7 +2748,7 @@ async function vFill(host,q,pg,doc){
    if(!data.scan){
     const option=data.blocks[i],span=document.createElement('span')
     b.append(span)
-    if(!option.text||vVisual(option.parts))await vPictures(span,option.parts,doc,'Alternativa '+a)
+    if(!option.text||vVisual(option.parts)&&option.text.length<100)await vPictures(span,option.parts,doc,'Alternativa '+a)
     else span.textContent=option.text
    }
    b.onclick=()=>{if(host.isConnected)vGrade(a)}
@@ -2736,6 +2761,14 @@ async function vFill(host,q,pg,doc){
   body.innerHTML='<p>Não foi possível separar esta questão com segurança. Tente novamente ou selecione o caderno original no seu dispositivo.</p><button type="button" class="shortbtn">Tentar novamente</button> <label class="vFile">Selecionar PDF<input type="file" accept="application/pdf" hidden></label>'
   if(!doc)body.querySelector('p').textContent='O caderno oficial não respondeu. Tente novamente ou selecione a prova original para ler as questões aqui.'
   body.querySelector('button').onclick=()=>vQuestion()
+  const available=vSession.items.findIndex((other,i)=>i>vSession.at&&other.index!==q.index)
+  if(available>vSession.at){
+   const skip=document.createElement('button')
+   skip.type='button';skip.className='textlink'
+   skip.textContent='Tentar outra prova deste assunto →'
+   skip.onclick=()=>vJump(available)
+   body.append(skip)
+  }
   body.querySelector('input').onchange=async ev=>{
    const file=ev.target.files[0];if(!file)return
    try{
