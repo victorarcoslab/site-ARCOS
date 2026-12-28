@@ -1,0 +1,30 @@
+/* Lê o catálogo do próprio site (acervo e provas de vestibular) sem duplicar dados. */
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm')
+const raiz=path.join(__dirname,'..')
+function catalogo(){
+ const html=fs.readFileSync(path.join(raiz,'index.html'),'utf8'),janela={}
+ for(const [,src] of html.matchAll(/<script src="\/((?:acervo|resolucoes)-[a-f0-9]+\.js)"/g))vm.runInNewContext(fs.readFileSync(path.join(raiz,src),'utf8'),{window:janela})
+ const ler=nome=>JSON.parse(html.match(new RegExp('^const '+nome+'=(.*)$','m'))[1])
+ const examLists=ler('examLists'),vCatalog=ler('vCatalog'),lotes={}
+ for(const b of janela.ArcosData.books){
+  const questoes={}
+  for(const [n,resposta,pagina,tema,,apoio] of b.rows)questoes[n]={resposta,pagina,tema:janela.ArcosData.topics[tema],apoio:apoio||null}
+  lotes[b.id]={modalidade:'concurso',titulo:b.board+' '+b.year+' · '+b.title,banca:b.board,ano:b.year,prova:b.url,gabarito:b.keyUrl,letras:b.letters,questoes}
+ }
+ for(const [indice,temas,paginas,paginasEs] of vCatalog){
+  const p=examLists.medicina[indice],inicio=p.inicio||1,questoes={},anuladas=[]
+  const areas=Object.keys(examLists).filter(a=>examLists[a].some(x=>x.prova===p.prova)),mapeadas=new Set()
+  for(const lista of Object.values(temas))for(const faixa of lista.split(' ')){const [a,z=a]=faixa.split('-').map(Number);for(let n=a;n<=z;n++)mapeadas.add(n)}
+  for(let j=0;j<p.respostas.length;j++){
+   const n=inicio+j,k=indice<6?n-11:n-1
+   if(p.respostas[j]==='X'){anuladas.push(n);continue}
+   questoes[n]={resposta:p.respostas[j],pagina:paginas[j]||null,noTreino:mapeadas.has(n)}
+   if(paginasEs.length&&k>=0&&k<paginasEs.length&&p.espanhol[j]!=='X')questoes[n+'-es']={resposta:p.espanhol[j],pagina:paginasEs[k],noTreino:mapeadas.has(n)}
+  }
+  lotes['v'+indice]={modalidade:'vestibular',areas,titulo:p.instituicao+' '+p.ano+' · '+p.etapa,banca:p.instituicao,ano:Number(p.ano),prova:p.prova,gabarito:p.gabarito,letras:'ABCDE'.slice(0,p.alternativas||5),questoes,anuladas}
+ }
+ const vistos=new Set(),semMapa=[]
+ for(const [area,lista] of Object.entries(examLists))for(const p of lista)if(!p.respostas&&!vistos.has(p.prova+p.etapa)){vistos.add(p.prova+p.etapa);semMapa.push({area,titulo:p.instituicao+' '+p.ano+' · '+p.etapa,prova:p.prova})}
+ return {lotes,notas:janela.ArcosNotas,semMapa}
+}
+module.exports={catalogo,raiz}

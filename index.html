@@ -378,6 +378,38 @@ button.primary:hover:not(:disabled),header .actions .primary:hover{background:va
 :focus-visible{outline:3px solid #36806a;outline-offset:3px}
 @media(max-width:760px){header{flex-wrap:wrap}.labLogo{width:166px}#intro{padding:24px 20px}#intro h1{font-size:clamp(35px,7vw,46px)}#intro p{max-width:78%;font-size:15px}#intro svg{right:-12%;width:45%;opacity:.35}}
 @media(max-width:480px){#intro svg{width:47%;right:-17%;opacity:.22}#intro p{max-width:95%}header strong{margin:4px auto}#learningDoors small{font-size:13px}}
+
+#nativa:empty{display:none}
+.qNativa{color:var(--ink);font-size:17px;line-height:1.6;overflow-wrap:anywhere}
+.qNativa :is(p,figure){margin:0 0 14px}
+.qAviso{font-size:14px;line-height:1.45;background:#fbf4df;border-radius:10px;padding:10px 13px;margin:8px 0 14px}
+.qNativa .qApoio{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px 4px;margin:0 0 18px}
+.qNativa .qRotulo{font-size:13px;font-weight:700;color:var(--mute);margin-bottom:8px}
+.qNativa .qTitulo{font-weight:700}.qNativa .qFonte{font-size:13px;color:var(--mute);text-align:right}
+.qNativa .qVerso{white-space:pre-line}.qNativa .qFormula{text-align:center;font-size:19px;overflow-x:auto}
+.qNativa .qFigura img{display:block;max-width:100%;height:auto;margin:auto;background:#fff}
+.qNativa figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+.qNativa .qAmpliar{width:auto;display:inline-block;margin:8px 0 0;padding:9px 14px;min-height:44px;font-size:14px}
+.qNativa .qTabela{overflow-x:auto;margin:0 0 16px}.qNativa table{border-collapse:collapse;background:#fff;font-size:15px;min-width:100%}
+.qNativa :is(td,th){border:1px solid var(--line);padding:8px 10px;text-align:left;overflow-wrap:normal}.qNativa caption{text-align:left;font-weight:700;padding-bottom:6px}
+.qNativa fieldset{border:0;padding:0;margin:0;min-width:0}.qNativa legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.qNativa .qOpcao{border:1px solid #b9cac2;border-radius:12px;background:#fff;margin:0 0 10px}
+.qNativa .qOpcao:has(input:checked){border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.qNativa .qOpcao:has(input:focus-visible){outline:3px solid #246e56;outline-offset:2px}
+.qNativa .qOpcao label{display:flex;align-items:flex-start;gap:10px;margin:0;padding:13px 14px;min-height:48px;border:0;font-weight:400;cursor:pointer;user-select:text;-webkit-user-select:text}
+.qNativa .qOpcao input{flex:none;width:19px;height:19px;margin:4px 0 0;accent-color:var(--ink)}
+.qNativa .qOpcao input:checked~span{text-decoration:none;opacity:1}
+.qNativa .qLetra{flex:none;font-weight:700;min-width:15px}.qNativa .qConteudo{flex:1;min-width:0}.qNativa .qConteudo>span{display:block}
+.qNativa fieldset:disabled label{cursor:default}
+.qNativa .qOpcao.certa{border-color:#31734e;background:#eefbe0}.qNativa .qOpcao.errada{border-color:#ba4a24;background:#fff0e9}
+.qNativa .qSelo{font-size:14px;font-weight:700;margin:0;padding:0 14px 10px 43px}.qNativa .errada .qSelo{color:#882b10}
+.qNativa .qMotivo{font-size:15px;line-height:1.5;margin:0;padding:0 14px 13px 43px}
+.qNativa .qEnviar{width:100%;min-height:48px;text-align:center;font-size:16px;margin:6px 0 10px}.qNativa .qEnviar:disabled{opacity:.5;cursor:not-allowed}
+.qNativa .qOrigem{display:block;font-size:13px;color:var(--mute);margin-bottom:12px}
+#onlyTextRow,.qSomente{display:flex;align-items:center;gap:9px;border:0;padding:10px 0;font-size:14px;font-weight:400}
+#onlyTextRow input,.qSomente input{width:18px;height:18px;flex:none}:is(#onlyTextRow,.qSomente) input:checked+span{text-decoration:none;opacity:1}
+#vTopics [hidden]{display:none!important}
+.qZoom{width:96vw;max-width:1200px;padding:12px}.qZoom button{width:auto;margin:0 0 10px;min-height:44px}.qZoomArea{overflow:auto;max-height:80dvh}.qZoomArea img{display:block;width:max(100%,900px);height:auto;background:#fff}
 </style><style>
 #areaMenu{display:flex;gap:clamp(12px,3vw,36px);border-bottom:1px solid #c5d6cd;margin:0 0 20px}
 #areaMenu a{padding:8px 0 12px;color:var(--mute);font-size:clamp(13px,3vw,16px);font-weight:bold;text-decoration:none;border-bottom:3px solid transparent}
@@ -612,7 +644,7 @@ button.primary:hover:not(:disabled),header .actions .primary:hover{background:va
 <li><a href="https://www.youtube.com/watch?v=UwZz-HRAa9M&amp;t=333s" target="_blank" rel=noopener>Use o edital como lista de tarefas.</a> Compare o desempenho por assunto. Registre também questões feitas em outros materiais.</li>
 <li><a href="https://www.youtube.com/watch?v=UwZz-HRAa9M&amp;t=367s" target="_blank" rel=noopener>Estude em ciclos.</a> Conclua um assunto por vez. Ao virar o ciclo, os assuntos com menor acerto vêm antes dos dominados.</li>
 <li><a href="https://www.youtube.com/watch?v=UwZz-HRAa9M&amp;t=416s" target="_blank" rel=noopener>Comece antes do próximo edital.</a> Use a aba Anteriores e confira o programa quando sair o novo edital. Reserve uma margem para imprevistos.</li>
-</ol><small>Adaptado do vídeo do canal Bem fácil, na real. As durações, a margem e as sugestões de prioridade são ajustes do Arcos Lab.</small></details></article></div><main id=quiz><div><article><div class=row><small id=count></small><select id=topic aria-label="Filtrar questões"></select></div><div id=blockNotice></div><p id=subject></p><h2 id=question></h2>
+</ol><small>Adaptado do vídeo do canal Bem fácil, na real. As durações, a margem e as sugestões de prioridade são ajustes do Arcos Lab.</small></details></article></div><main id=quiz><div><article><div class=row><small id=count></small><select id=topic aria-label="Filtrar questões"></select></div><label id=onlyTextRow hidden><input type=checkbox id=onlyText><span>Somente questões com texto completo na tela</span></label><div id=blockNotice></div><p id=subject></p><h2 id=question></h2>
 <div id=sourceTools></div><div id=reader hidden>
 <div class=readerbar>
 <button id=prevPage aria-label="Página anterior">←</button><button id=nextPage aria-label="Página seguinte">→</button><span id=pageLabel></span>
@@ -620,8 +652,8 @@ button.primary:hover:not(:disabled),header .actions .primary:hover{background:va
 <button onclick="changeZoom('page')">Inteira</button><button onclick="changeZoom('focus')">Foco</button><button onclick="changeZoom('large')" aria-label="Ampliar">＋</button>
 </div>
 <div id=paper tabindex=0 role="region" aria-label="Página da prova"></div><small id=docHint></small></div>
-<div id=answers></div><div id=feedback aria-live=polite></div><div id=explain></div><div id=forward></div><div id=quickNav></div></article></div><div><article id=total></article><article id=miniPlan></article></div></main>
-<main id=report hidden><div><article><h2>Evolução de acertos</h2><div id=chart></div><p id=trend></p><small>Últimos 8 blocos de 5 respostas. A comparação usa blocos completos, incluindo repetições.</small></article><article><h2>Questões com mais erros</h2><div id=miss></div></article></div><div><article><h2>Por tema</h2><div id=stats></div><p id=focus></p><div id=train></div></article><article><h2>Histórico</h2><div id=history></div></article></div></main></div><aside id=status>Progresso salvo neste navegador.</aside><script src="/acervo-c243e795e52f.js"></script><script src="/resolucoes-07a247a69bbf.js"></script><script>
+<div id=nativa></div><div id=answers></div><div id=feedback aria-live=polite></div><div id=explain></div><div id=forward></div><div id=quickNav></div></article></div><div><article id=total></article><article id=miniPlan></article></div></main>
+<main id=report hidden><div><article><h2>Evolução de acertos</h2><div id=chart></div><p id=trend></p><small>Últimos 8 blocos de 5 respostas. A comparação usa blocos completos, incluindo repetições.</small></article><article><h2>Questões com mais erros</h2><div id=miss></div></article></div><div><article><h2>Por tema</h2><div id=stats></div><p id=focus></p><div id=train></div></article><article><h2>Histórico</h2><div id=history></div></article></div></main></div><aside id=status>Progresso salvo neste navegador.</aside><script src="/acervo-c243e795e52f.js"></script><script src="/resolucoes-07a247a69bbf.js"></script><script src="/questao.js"></script><script>
 const appService=['https://arcoslab.com','https://www.arcoslab.com'].includes(location.origin)?'https://arcoslab.netlify.app':''
 let account=null,authMode='login',authWorking=false,authReload=false,activeSync=null,syncTimer=null,booting=true
 const changes=new Set(),cloudKey=k=>/^(?:arcosProvas1-(?:livre|[0-5])|arcosDailyPlan|arcosLastTrack|arcosRetomar)$/.test(k)
@@ -1215,6 +1247,8 @@ function start(i,ids,plan=false){
  const areas=[...new Set(exam[4].map(id=>bank[id].area))].sort((a,b)=>a.localeCompare(b,'pt-BR'))
  el('topic').innerHTML='<option value="-1">Todos os assuntos</option><option value="-2">Erros pendentes</option>'+areas.map(a=>'<option value="'+areaNames.indexOf(a)+'">'+esc(a)+'</option>').join('')
  el('topic').value='-1'
+ const withText=exam[4].filter(hasText).length
+ el('onlyText').checked=false;el('onlyTextRow').hidden=!withText||withText===exam[4].length
  route('study');clearPaper();regular()
  el('where').textContent=free?'Treino livre · '+num(ids.length)+' questões selecionadas':exam[0]+' / '+exam[1]
  el('goBack').textContent=free?'← Voltar aos filtros':'Ver salário e edital'
@@ -2196,13 +2230,13 @@ function requestText(q,body){
 async function prepareExplanation(q,choice){
  const panel=el('noteForm')
  el('prepareNote').hidden=true;panel.textContent='Localizando a questão na página…'
- let text=''
- try{
+ let text=nativeQuestion?ArcosQuestao.textoPlano(nativeQuestion):''
+ if(!text)try{
   const pdf=await paperFor(q.book),page=await pdf.getPage(q.page),view=page.getViewport({scale:1}),list=await page.getTextContent()
   text=extractItem({...list,width:view.width,height:view.height},q.n,q.book.letters)
  }catch{}
  if(current!==q.id||!panel.isConnected)return
- panel.innerHTML='<label style="display:block;border:0;padding:0">Texto extraído da questão<textarea id=extracted rows=6 maxlength=6000 placeholder="Cole o enunciado com as alternativas."></textarea></label><p class=subtle>Compare com o PDF. Inclua o texto de apoio, se necessário. Figuras e fórmulas podem não aparecer na extração.</p><div class=helpButtons><button class=shortbtn id=copyRequest>Copiar pedido para o ChatGPT</button></div><small id=copyStatus></small>'+
+ panel.innerHTML='<label style="display:block;border:0;padding:0">Texto extraído da questão<textarea id=extracted rows=6 maxlength=6000 placeholder="Cole o enunciado com as alternativas."></textarea></label><p class=subtle>Compare com o original. Inclua o texto de apoio, se necessário. Figuras e fórmulas podem não aparecer na extração.</p><div class=helpButtons><button class=shortbtn id=copyRequest>Copiar pedido para o ChatGPT</button></div><small id=copyStatus></small>'+
  '<details><summary>Explicar neste dispositivo</summary><p>Opcional para navegadores com WebGPU. O primeiro uso baixa o modelo Qwen3 de vários GB e pode levar alguns minutos. O texto fica neste dispositivo. Evite dados móveis.</p><label class=accept><input type=checkbox id=bodyOK>Conferi o texto e as opções com o PDF. A questão pode ser resolvida sem consultar uma figura.</label><button class="primary shortbtn" id=localNote>Carregar modelo e explicar</button><button class=shortbtn id=stopNote hidden>Interromper geração</button><small id=engineStatus aria-live=polite></small></details>'
  el('extracted').value=text
  el('copyRequest').onclick=async()=>{
@@ -2345,23 +2379,29 @@ function report(t){
 }
 function clearQuestion(){
  el('explain').replaceChildren()
- for(const name of ['answers','feedback','forward','subject','question','count','quickNav'])el(name).replaceChildren()
+ for(const name of ['nativa','answers','feedback','forward','subject','question','count','quickNav'])el(name).replaceChildren()
  clearPaper();current=null
 }
 function pool(){
  const mode=+field('topic')
- return exam[4].filter(i=>mode===-1||mode===-2&&db.q[i]?.streak===0||mode>=0&&bank[i].area===areaNames[mode])
+ return exam[4].filter(i=>(block||!el('onlyText').checked||hasText(i))&&(mode===-1||mode===-2&&db.q[i]?.streak===0||mode>=0&&bank[i].area===areaNames[mode]))
 }
+function hasText(id){const q=bank[id];return !q.book.local&&ArcosQuestao.tem(q.book.id,q.n)}
 function skipCurrent(){
  let ids=pool(),index=ids.indexOf(current)
  if(ids.length)next(ids[(index+1)%ids.length])
 }
+let answered=false,turnIds=[]
 function next(id){
- window.scrollTo(0,0);clearQuestion()
- const ids=pool(),total=ids.length
- const showCount=()=>{el('count').textContent=num(ids.filter(x=>db.q[x]).length)+' / '+num(total)+' vistas'}
- showCount()
+ window.scrollTo(0,0);clearQuestion();answered=false
+ const ids=turnIds=pool(),total=ids.length
+ el('count').textContent=num(ids.filter(x=>db.q[x]).length)+' / '+num(total)+' vistas'
  if(!total){
+  if(el('onlyText').checked){
+   el('question').textContent='Nenhuma questão com texto completo neste filtro.'
+   el('forward').innerHTML='<button class=primary onclick="el(\'onlyText\').checked=false;next()">Mostrar as demais questões</button>'
+   return
+  }
   el('question').textContent=exam[4].length?'Nenhum erro pendente.':'Ainda não há questões compatíveis para este cargo.'
   el('subject').textContent=exam[4].length?'Caderno de erros':jobs[selected]?.note||'Reveja os assuntos do edital salvo.'
   el('forward').innerHTML=exam[4].length?'<button class=primary onclick="practice(-1)">Voltar a todas as questões</button>':'<button class=primary onclick="view(\'plan\')">Abrir meu plano</button><button onclick="library()">Ver banco de questões</button>'
@@ -2380,34 +2420,82 @@ function next(id){
   el('quickNav').innerHTML='<select id="jump" aria-label="Ir para questão deste caderno" onchange="next(this.value)">'+ids.filter(i=>bank[i].book===b).sort((u,v)=>bank[u].n-bank[v].n).map(i=>'<option value="'+i+'" '+(i===current?'selected':'')+'>Questão '+bank[i].n+(db.q[i]?' · feita':'')+'</option>').join('')+'</select>'+
     (total>1?'<button class="textlink" onclick="skipCurrent()">Pular questão →</button>':'')
  }
- drawPage(q.page)
- let locked=false
- for(const a of b.letters){
-  const btn=document.createElement('button')
-  btn.textContent=answerName(q,a);btn.setAttribute('aria-label','Responder '+btn.textContent)
-  el('answers').append(btn)
-  btn.onclick=()=>{
-   if(locked||current!==q.id)return
-   locked=true
-   const v=+(a!==q.answer),time=Date.now()
-   db.log.push({i:q.id,v,time,choice:a})
-   let s=db.q[q.id]??={n:0,a:0,streak:0};s.n++;s.last=time
-   if(!v){s.a++;s.streak++}else s.streak=0
-   s.due=day()+[1,3,7,14][Math.min(3,s.streak)]
-   showCount()
-   const marked=el('jump')?.selectedOptions?.[0]
-   if(marked&&marked.value===q.id)marked.textContent='Questão '+q.n+' · feita'
-   const flag=el('sourceTools').querySelector?.('.subtle')
-   if(flag)flag.textContent='Respondida · p. '+q.page
-   Array.from(el('answers').children).forEach((c,k)=>{c.disabled=true;if(b.letters[k]===q.answer)c.className='good';else if(c===btn)c.className='bad'})
-   el('feedback').innerHTML='<b>'+(!v?'Acertou!':'Sua resposta foi '+answerName(q,a)+'.')+' Gabarito — '+answerName(q,q.answer)+'.</b> <a href="'+esc(b.keyUrl)+'" rel="noopener noreferrer" target="_blank">Conferir gabarito ↗</a><small>Questão '+q.n+' · '+esc(q.topic)+'. Considere as normas vigentes no ano da prova.</small>'
-   el('forward').innerHTML='<button class=primary onclick="next()">Próxima questão →</button>'
-   el('feedback').innerHTML+=showCorrection(q)
-   afterQuestion(v);save();try{rememberAttempt(q)}catch{}dashboard();afterAnswer(q,a)
-   if(el('feedback').getBoundingClientRect().bottom>window.innerHeight-75||hasNote(q.id))el('feedback').scrollIntoView?.({block:'start'})
-  }
+ showQuestion(q)
+}
+/* Questão em texto quando houver conteúdo conferido. Senão, mantém o caderno e as letras. */
+let nativeCard=null,nativeQuestion=null
+function showQuestion(q){
+ nativeCard=nativeQuestion=null
+ const b=q.book,here=()=>current===q.id
+ const mount=(data,note)=>{
+  nativeQuestion=data
+  el('reader').hidden=true
+  el('linkPDF').textContent='Consultar original ↗'
+  el('sourceTools').querySelectorAll('button').forEach(x=>x.remove())
+  nativeCard=ArcosQuestao.montar(el('nativa'),data,{aviso:note,nome:a=>answerName(q,a),responder:a=>answerQuestion(q,a)})
+ }
+ const fallback=()=>{if(here()){el('nativa').replaceChildren();drawPage(q.page);letterButtons(q)}}
+ if(b.local){
+  el('nativa').textContent='Lendo a questão no seu PDF…'
+  localText(q).then(data=>{if(here())data?mount(data,'Texto lido do seu PDF, neste aparelho, sem revisão. Em caso de dúvida, consulte o original.'):fallback()}).catch(fallback)
+ }else if(hasText(q.id)){
+  el('nativa').textContent='Carregando a questão…'
+  ArcosQuestao.buscar(b.id,q.n).then(data=>{if(here())mount(data)}).catch(fallback)
+ }else{
+  el('nativa').innerHTML='<p class="qAviso">O texto desta questão ainda não foi conferido. Por enquanto, leia no caderno original abaixo.</p>'
+  drawPage(q.page);letterButtons(q)
  }
 }
+/* Só aceita a extração local sem nenhum aviso. Figura, tabela ou texto de apoio levam ao original. */
+async function localText(q){
+ if(q.support)return null
+ if(!window.ArcosExtrator)await new Promise((ok,fail)=>{const x=document.createElement('script');x.src='/extrator.js';x.onload=ok;x.onerror=fail;document.head.append(x)})
+ const pdf=await paperFor(q.book),pages=[]
+ for(let p=q.page;p<=Math.min(q.page+1,pdf.numPages);p++)pages.push(await ArcosExtrator.lerPagina(await pdf.getPage(p),pdfLib&&(await pdfLib).OPS))
+ if(pages.some(p=>p.imagens))return null
+ const draft=ArcosExtrator.extrair(pages,{letras:q.book.letters,numeros:[{n:q.n,pagina:1},{n:q.n+1}]})[0]
+ if(!draft?.ok)return null
+ return {n:q.n,enunciado:draft.enunciado.map(texto=>({tipo:'p',texto})),opcoes:draft.opcoes.map(o=>({id:o.id,conteudo:o.texto?[{tipo:'p',texto:o.texto}]:[]}))}
+}
+function letterButtons(q){
+ for(const a of q.book.letters){
+  const btn=document.createElement('button')
+  btn.dataset.letter=a
+  btn.textContent=answerName(q,a);btn.setAttribute('aria-label','Responder '+btn.textContent)
+  btn.onclick=()=>answerQuestion(q,a)
+  el('answers').append(btn)
+ }
+}
+function answerQuestion(q,a){
+ if(answered||current!==q.id)return
+ answered=true
+ const b=q.book,ids=turnIds,v=+(a!==q.answer),time=Date.now()
+ db.log.push({i:q.id,v,time,choice:a})
+ let s=db.q[q.id]??={n:0,a:0,streak:0};s.n++;s.last=time
+ if(!v){s.a++;s.streak++}else s.streak=0
+ s.due=day()+[1,3,7,14][Math.min(3,s.streak)]
+ el('count').textContent=num(ids.filter(x=>db.q[x]).length)+' / '+num(ids.length)+' vistas'
+ const marked=el('jump')?.selectedOptions?.[0]
+ if(marked&&marked.value===q.id)marked.textContent='Questão '+q.n+' · feita'
+ const flag=el('sourceTools').querySelector?.('.subtle')
+ if(flag)flag.textContent='Respondida · p. '+q.page
+ for(const c of el('answers').children){c.disabled=true;if(c.dataset.letter===q.answer)c.className='good';else if(c.dataset.letter===a)c.className='bad'}
+ el('feedback').innerHTML='<b>'+(!v?'Acertou!':'Sua resposta foi '+answerName(q,a)+'.')+' Gabarito — '+answerName(q,q.answer)+'.</b> <a href="'+esc(b.keyUrl)+'" rel="noopener noreferrer" target="_blank">Conferir gabarito ↗</a><small>Questão '+q.n+' · '+esc(q.topic)+'. Considere as normas vigentes no ano da prova.</small>'
+ el('forward').innerHTML='<button class=primary onclick="next()">Próxima questão →</button>'
+ el('feedback').innerHTML+=showCorrection(q)
+ afterQuestion(v);save();try{rememberAttempt(q)}catch{}dashboard()
+ if(nativeCard){
+  const own=nativeQuestion.comentarios,list=hasNote(q.id)?notesById[q.id]:readNote(q.id)
+  const comments=own||(list?Object.fromEntries(Array.from(b.letters,(l,i)=>[l,list[i]])):null)
+  nativeCard.corrigir(a,q.answer,comments,own?nativeQuestion.origemComentarios:hasNote(q.id)?'Comentários de estudo elaborados com IA. A letra do gabarito vem da banca.':'Comentários feitos por IA neste aparelho. A letra do gabarito vem da banca.')
+  if(!comments)afterAnswer(q,a)
+  el('feedback').scrollIntoView?.({block:'nearest'})
+  return
+ }
+ afterAnswer(q,a)
+ if(el('feedback').getBoundingClientRect().bottom>window.innerHeight-75||hasNote(q.id))el('feedback').scrollIntoView?.({block:'start'})
+}
+el('onlyText').onchange=()=>{regular();next()}
 el('topic').onchange=()=>{regular();next()}
 const examAreas={medicina:'Medicina',administracao:'Administração'}
 const examLists={"medicina":[{"instituicao":"FUVEST · USP","ano":"2027","etapa":"1ª fase · V1","descricao":"Conhecimentos gerais para todos os cursos. Use o caderno V1 e o gabarito retificado.","prova":"https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V1.pdf","gabarito":"https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf","fonte":"https://www.fuvest.br/vestibular-da-usp/","respostas":"EADCCEEDEEBCDACBBBACAEXACEACEECCABABABBCCCEAACBDBAACECBBCDAACCABAAABDAADDBCEACDA"},{"instituicao":"UniCesumar","ano":"2027","etapa":"1º semestre · Prova A","descricao":"Vestibular de Medicina com 50 questões objetivas e redação. A correção abrange a parte objetiva.","prova":"https://www.unicesumar.edu.br/vestibular/wp-content/uploads/sites/46/2026/11/prova-vestibular-de-medicina-2027-1M123-tipo-1.pdf","gabarito":"https://www.unicesumar.edu.br/vestibular/wp-content/uploads/sites/46/2026/11/gabaritos-para-publicacao-vestibular.pdf","fonte":"https://www.unicesumar.edu.br/vestibular/download-provas/","respostas":"CDEBDACDBEBCDBAACBEDDABECBCEDAAEDBCBDECABADCAAECDB"},{"instituicao":"UniCesumar","ano":"2026","etapa":"2º semestre · Prova A","descricao":"Vestibular de Medicina com 50 questões objetivas e redação. A correção abrange a parte objetiva.","prova":"https://www.unicesumar.edu.br/vestibular/wp-content/uploads/sites/46/2026/06/vestibular-de-medicina-2026-2M123-tipo-1.pdf","gabarito":"https://www.unicesumar.edu.br/vestibular/wp-content/uploads/sites/46/2026/06/cesu-26-gabaritos-para-publicacao.pdf","fonte":"https://www.unicesumar.edu.br/vestibular/download-provas/","respostas":"BDCADABDCECEBBAADCAEABEDDDCAEBBDAECECABDBCDAEBECDA"},{"instituicao":"UniCesumar","ano":"2026","etapa":"1º semestre · Prova A","descricao":"Vestibular de Medicina com 50 questões objetivas e redação. A correção abrange a parte objetiva.","prova":"https://www.unicesumar.edu.br/vestibular/wp-content/uploads/sites/46/2025/10/Vestibular-de-Medicina-2026-1M123-Tipo-1.pdf","gabarito":"https://www.unicesumar.edu.br/vestibular/wp-content/uploads/sites/46/2025/10/UCMED-Gabaritos-para-publica----o.pdf","fonte":"https://www.unicesumar.edu.br/vestibular/download-provas/","respostas":"ECCABADBACACBDEDCCABBDCEAACAEBBDACEABDDCBAEDBADEBC"},{"instituicao":"UniEVANGÉLICA","ano":"2025","etapa":"2º semestre · Medicina","descricao":"Vestibular de Medicina da Universidade Evangélica de Goiás. As questões 11 a 20 correspondem ao idioma escolhido.","prova":"https://www4.unievangelica.edu.br/storage/15512/VESTIBULAR-2025.2---CURSO-DE-MEDICINA_PROVA.pdf","gabarito":"https://www4.unievangelica.edu.br/storage/15513/PS-2025.2_Medicina_Gabarito-oficial.pdf","fonte":"https://www4.unievangelica.edu.br/pagina/provas-e-gabaritos-medicina","respostas":"BCBDBACDABCDABCBADCABDCADBADABDABBACBABCBDACADCDBADBADCABAXDAABCDDCABCACBADBABDBDCACADCBDA","espanhol":"BCBDBACDABCABDCDDABABDCADBADABDABBACBABCBDACADCDBADBADCABAXDAABCDDCABCACBADBABDBDCACADCBDA","alternativas":4},{"instituicao":"UniEVANGÉLICA","ano":"2025","etapa":"1º semestre · Medicina","descricao":"Vestibular de Medicina da Universidade Evangélica de Goiás. As questões 11 a 20 correspondem ao idioma escolhido.","prova":"https://www4.unievangelica.edu.br/storage/15510/VESTIBULAR-2025.1---CURSO-DE-MEDICINA---Prova.pdf","gabarito":"https://www4.unievangelica.edu.br/storage/15511/Gabarito_oficial_medicina_2025-1.pdf","fonte":"https://www4.unievangelica.edu.br/pagina/provas-e-gabaritos-medicina","respostas":"ACBXCDAXCBDBADCBDABADBCDABABCBBCCADDABAACBCDACDBACBDCDBDCBCACBCDBCDCBABDCDBDADBAXCDADBDBCA","espanhol":"ACBXCDAXCBADCBDCAABBDBCDABABCBBCCADDABAACBCDACDBACBDCDBDCBCACBCDBCDCBABDCDBDADBAXCDADBDBCA","alternativas":4},{"instituicao":"ENEM","ano":"2025","etapa":"1º dia · Azul 1","descricao":"Prova geral de Linguagens e Ciências Humanas. Correção das questões 1 a 90, sem a redação.","prova":"https://download.inep.gov.br/enem/provas_e_gabaritos/2025_PV_impresso_D1_CD1.pdf","gabarito":"https://download.inep.gov.br/enem/provas_e_gabaritos/2025_GB_impresso_D1_CD1.pdf","fonte":"https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2025","respostas":"DDDEAECDCEBCECAECAEBCBCBEBABABDEBCEDABCABADDCEDECADCEEDCADBDEBBACDDECBADABBCABACEEDDBCBCEA","espanhol":"BADDCECDCEBCECAECAEBCBCBEBABABDEBCEDABCABADDCEDECADCEEDCADBDEBBACDDECBADABBCABACEEDDBCBCEA"},{"instituicao":"ENEM","ano":"2025","etapa":"2º dia · Amarelo 5","descricao":"Prova geral de Ciências da Natureza e Matemática. Questões 91 a 180 da aplicação regular.","prova":"https://download.inep.gov.br/enem/provas_e_gabaritos/2025_PV_impresso_D2_CD5.pdf","gabarito":"https://download.inep.gov.br/enem/provas_e_gabaritos/2025_GB_impresso_D2_CD5.pdf","fonte":"https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2025","respostas":"CBDDCDAEAAAECBBCEAEEBDEEXABBBDXCDCBBBDCEADDCDCECCADDBEBCACECBDDDBADEEABBECCDABEADDEBEAAXCC","inicio":91},{"instituicao":"FUVEST · USP","ano":"2026","etapa":"1ª fase · V1","descricao":"Prova geral para todos os cursos. No acervo, consulte o gabarito retificado de 26/11/2025 e use a coluna V1.","prova":"https://www.fuvest.br/fuvest2026-fase1-prova-V1.pdf","gabarito":"https://www.fuvest.br/acervo-vestibular-2026/","fonte":"https://www.fuvest.br/acervo-vestibular-2026/"},{"instituicao":"UERJ","ano":"2026","etapa":"Exame discursivo","descricao":"No PDF comentado da banca, Biologia começa na página 1 e Química na 129. Cada disciplina reúne dez questões.","prova":"https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/55.pdf","gabarito":"https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/55.pdf","fonte":"https://www.revista.vestibular.uerj.br/questao/"},{"instituicao":"UERJ","ano":"2026","etapa":"1º exame de qualificação","descricao":"Prova geral com 60 questões. O PDF traz os gabaritos e comentários da banca junto às questões.","prova":"https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/53.pdf","gabarito":"https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/53.pdf","fonte":"https://www.revista.vestibular.uerj.br/questao/"},{"instituicao":"UERJ","ano":"2026","etapa":"2º exame de qualificação","descricao":"Prova geral com 60 questões e comentários da banca no próprio caderno. Selecione a língua estrangeira da sua inscrição.","prova":"https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/54.pdf","gabarito":"https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/54.pdf","fonte":"https://www.revista.vestibular.uerj.br/questao/"},{"instituicao":"ENEM","ano":"2024","etapa":"1º dia · Azul 1","descricao":"Prova geral de Linguagens e Ciências Humanas. Correção das questões 1 a 90, sem a redação.","prova":"https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D1_CD1.pdf","gabarito":"https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D1_CD1.pdf","fonte":"https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2024","respostas":"CAAAEECBECEDDCBDEDDCECBDCBCEADBBDBDDCBEDADEEBCECEBEBCDBADDEBBABCDCAECEDADBAEABEADCEDADACBC","espanhol":"CDDDAECBECEDDCBDEDDCECBDCBCEADBBDBDDCBEDADEEBCECEBEBCDBADDEBBABCDCAECEDADBAEABEADCEDADACBC"},{"instituicao":"ENEM","ano":"2024","etapa":"2º dia · Azul 7","descricao":"Prova geral de Ciências da Natureza e Matemática. Questões 91 a 180, com a 129 anulada.","prova":"https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf","gabarito":"https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf","fonte":"https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2024","respostas":"BCEAACDEDCAAEDDDEBBDDBECCAEDBBAAACCAEEXCBBCEDABBABBADDDBBCECEADCEBCCCDBADCBEDAECADACDBCECE","inicio":91}],"administracao":[{"instituicao":"FGV EAESP · São Paulo","ano":"2027","etapa":"Vestibular unificado · 1º semestre","descricao":"No acervo, selecione Administração de Empresas em São Paulo e a modalidade Vestibular. Use a prova de 18/10/2026 e confira o tipo do caderno.","prova":"https://vestibular.fgv.br/provas-gabaritos","gabarito":"https://vestibular.fgv.br/sites/default/files/2026-11/materiais/vestibular-fgv-unificado-2027.1_gabarito_definitivo_prova18-10-26_0.pdf","fonte":"https://vestibular.fgv.br/vestibular2027-1-gabarito"},{"instituicao":"FUVEST · USP","ano":"2027","etapa":"1ª fase · V1","descricao":"Conhecimentos gerais para todos os cursos. Use o caderno V1 e o gabarito retificado.","prova":"https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V1.pdf","gabarito":"https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf","fonte":"https://www.fuvest.br/vestibular-da-usp/","respostas":"EADCCEEDEEBCDACBBBACAEXACEACEECCABABABBCCCEAACBDBAACECBBCDAACCABAAABDAADDBCEACDA"},{"instituicao":"FGV EBAPE · Rio de Janeiro","ano":"2025","etapa":"Administração · 2º semestre","descricao":"Selecione Administração no Rio de Janeiro e a modalidade Vestibular. Confira no gabarito de 29/06/2025 a versão da sua prova.","prova":"https://vestibular.fgv.br/provas-gabaritos","gabarito":"https://vestibular.fgv.br/sites/default/files/2025-07/vestibular-ebape-2025.2-gabaritos-para-publicacao.pdf","fonte":"https://vestibular.fgv.br/provas-gabaritos"},{"instituicao":"Insper","ano":"2026","etapa":"Processo seletivo · 2º semestre","descricao":"Abra “Processo Seletivo 2026/2” no acervo geral para consultar o tema de redação e o gabarito da edição.","prova":"https://www.insper.edu.br/pt/cursos/vestibular/provas-e-gabaritos","gabarito":"https://www.insper.edu.br/pt/cursos/vestibular/provas-e-gabaritos","fonte":"https://www.insper.edu.br/pt/cursos/vestibular/provas-e-gabaritos"},{"instituicao":"Insper","ano":"2026","etapa":"Processo seletivo · 1º semestre","descricao":"Abra “Processo Seletivo 2026/1” no acervo geral para consultar o tema de redação e o gabarito da edição.","prova":"https://www.insper.edu.br/pt/cursos/vestibular/provas-e-gabaritos","gabarito":"https://www.insper.edu.br/pt/cursos/vestibular/provas-e-gabaritos","fonte":"https://www.insper.edu.br/pt/cursos/vestibular/provas-e-gabaritos"},{"instituicao":"ENEM","ano":"2025","etapa":"1º dia · Azul 1","descricao":"Prova geral de Linguagens e Ciências Humanas. Correção das questões 1 a 90, sem a redação.","prova":"https://download.inep.gov.br/enem/provas_e_gabaritos/2025_PV_impresso_D1_CD1.pdf","gabarito":"https://download.inep.gov.br/enem/provas_e_gabaritos/2025_GB_impresso_D1_CD1.pdf","fonte":"https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2025","respostas":"DDDEAECDCEBCECAECAEBCBCBEBABABDEBCEDABCABADDCEDECADCEEDCADBDEBBACDDECBADABBCABACEEDDBCBCEA","espanhol":"BADDCECDCEBCECAECAEBCBCBEBABABDEBCEDABCABADDCEDECADCEEDCADBDEBBACDDECBADABBCABACEEDDBCBCEA"},{"instituicao":"ENEM","ano":"2025","etapa":"2º dia · Amarelo 5","descricao":"Prova geral de Ciências da Natureza e Matemática. Questões 91 a 180 da aplicação regular.","prova":"https://download.inep.gov.br/enem/provas_e_gabaritos/2025_PV_impresso_D2_CD5.pdf","gabarito":"https://download.inep.gov.br/enem/provas_e_gabaritos/2025_GB_impresso_D2_CD5.pdf","fonte":"https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2025","respostas":"CBDDCDAEAAAECBBCEAEEBDEEXABBBDXCDCBBBDCEADDCDCECCADDBEBCACECBDDDBADEEABBECCDABEADDEBEAAXCC","inicio":91},{"instituicao":"FUVEST · USP","ano":"2026","etapa":"1ª fase · V1","descricao":"Prova geral para todos os cursos. No acervo, consulte o gabarito retificado de 26/11/2025 e use a coluna V1.","prova":"https://www.fuvest.br/fuvest2026-fase1-prova-V1.pdf","gabarito":"https://www.fuvest.br/acervo-vestibular-2026/","fonte":"https://www.fuvest.br/acervo-vestibular-2026/"},{"instituicao":"ENEM","ano":"2024","etapa":"1º dia · Azul 1","descricao":"Prova geral de Linguagens e Ciências Humanas. Correção das questões 1 a 90, sem a redação.","prova":"https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D1_CD1.pdf","gabarito":"https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D1_CD1.pdf","fonte":"https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2024","respostas":"CAAAEECBECEDDCBDEDDCECBDCBCEADBBDBDDCBEDADEEBCECEBEBCDBADDEBBABCDCAECEDADBAEABEADCEDADACBC","espanhol":"CDDDAECBECEDDCBDEDDCECBDCBCEADBBDBDDCBEDADEEBCECEBEBCDBADDEBBABCDCAECEDADBAEABEADCEDADACBC"},{"instituicao":"ENEM","ano":"2024","etapa":"2º dia · Azul 7","descricao":"Prova geral de Ciências da Natureza e Matemática. Questões 91 a 180, com a 129 anulada.","prova":"https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf","gabarito":"https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf","fonte":"https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2024","respostas":"BCEAACDEDCAAEDDDEBBDDBECCAEDBBAAACCAEEXCBBCEDABBABBADDDBBCECEADCEBCCCDBADCBEDAECADACDBCECE","inicio":91},{"instituicao":"UERJ","ano":"2026","etapa":"1º exame de qualificação","descricao":"Prova geral com 60 questões. O PDF traz os gabaritos e comentários da banca junto às questões.","prova":"https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/53.pdf","gabarito":"https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/53.pdf","fonte":"https://www.revista.vestibular.uerj.br/questao/"},{"instituicao":"UERJ","ano":"2026","etapa":"2º exame de qualificação","descricao":"Prova geral com 60 questões e comentários da banca no próprio caderno. Selecione a língua estrangeira da sua inscrição.","prova":"https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/54.pdf","gabarito":"https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/54.pdf","fonte":"https://www.revista.vestibular.uerj.br/questao/"}]}
@@ -2450,7 +2538,11 @@ function vRead(){
  vSaved=true
  try{vCache=JSON.parse(profileStore.getItem('arcosVestTemas1')||'{}')||{}}catch{vCache={};vSaved=false}
 }
-function vSeen(q){return !!vCache[q.id]}
+/* Inglês e espanhol são questões diferentes. O id antigo continua valendo para o inglês. */
+function vKey(q){return q.id+(q.language&&vLang==='espanhol'?'-es':'')}
+function vSeen(q){return !!vCache[vKey(q)]}
+function vHasText(q){return ArcosQuestao.tem('v'+q.index,q.n,q.language&&vLang==='espanhol'?'es':'')}
+let vOnlyText=false
 function vGo(part){
  const target='#'+examArea+(part==='temas'?'':'-'+part)
  if(location.hash!==target&&location.protocol!=='file:')history.pushState(null,'',target)
@@ -2484,38 +2576,59 @@ function vLesson(l){
  const seen=l.items.filter(vSeen).length
  const go='<button class="primary" data-topic="'+l.id+'" onclick="vStart(this.dataset.topic)">Praticar '+l.items.length+' questões →</button>'
  const sources=[...new Set(l.items.map(q=>q.paper))].map(p=>outLink(p.instituicao+' '+p.ano+' · '+p.etapa,p.prova)).join('')
- el('vTopics').innerHTML='<article class="lessonArticle"><button class="textlink" onclick="vGo(&quot;temas&quot;)">← Todos os assuntos</button><h2>'+esc(l.title)+'</h2><p>'+esc(l.lead)+'</p><small>'+seen+' de '+l.items.length+' respondidas · '+l.count+' cadernos</small>'+go+'<h3>'+esc(l.sub)+'</h3><p>'+esc(l.body)+'</p><div class="exemplo"><b>Exemplo</b><br>'+esc(l.example)+'</div><div class="alerta"><b>Atenção na prova</b><br>'+esc(l.trap)+'</div><h3>Cadernos oficiais</h3><div class="refs">'+sources+'</div>'+go+'</article>'
+ el('vTopics').innerHTML='<article class="lessonArticle"><button class="textlink" onclick="vGo(&quot;temas&quot;)">← Todos os assuntos</button><h2>'+esc(l.title)+'</h2><p>'+esc(l.lead)+'</p><small>'+seen+' de '+l.items.length+' respondidas · '+l.count+' cadernos</small>'+go+vTextOption(l)+'<h3>'+esc(l.sub)+'</h3><p>'+esc(l.body)+'</p><div class="exemplo"><b>Exemplo</b><br>'+esc(l.example)+'</div><div class="alerta"><b>Atenção na prova</b><br>'+esc(l.trap)+'</div><h3>Cadernos oficiais</h3><div class="refs">'+sources+'</div>'+go+'</article>'
+}
+function vTextOption(l){
+ const ready=l.items.filter(vHasText).length
+ return ready&&ready<l.items.length?'<label class="qSomente"><input type="checkbox" '+(vOnlyText?'checked':'')+' onchange="vOnlyText=this.checked"><span>Somente as '+ready+' com texto completo na tela</span></label>':''
 }
 function vStart(id){
- const l=vIndex().find(l=>l.id===id)
- const items=l.items.slice().sort((a,b)=>Number(vSeen(a))-Number(vSeen(b))||(vCache[a.id]?.ok||0)-(vCache[b.id]?.ok||0))
+ const l=vIndex().find(l=>l.id===id),ready=l.items.filter(vHasText)
+ const items=(vOnlyText&&ready.length?ready:l.items).slice().sort((a,b)=>Number(vSeen(a))-Number(vSeen(b))||(vCache[vKey(a)]?.ok||0)-(vCache[vKey(b)]?.ok||0))
  vSession={l,items,at:0,hits:0,graded:false}
+ vQuestion()
+}
+function vStartPaper(url){
+ const items=[...new Map(vIndex().flatMap(l=>l.items).filter(q=>q.paper.prova===url&&vHasText(q)).map(q=>[q.n,q])).values()].sort((a,b)=>a.n-b.n)
+ if(!items.length)return
+ el('vBooks').hidden=true;el('vTopics').hidden=false
+ vSession={l:{id:'provas',title:items[0].paper.instituicao+' '+items[0].paper.ano},items,at:0,hits:0,graded:false}
  vQuestion()
 }
 function vQuestion(){
  const s=vSession,q=s.items[s.at],p=q.paper
- s.graded=false
+ s.graded=false;s.card=null
  const page=q.language&&vLang==='espanhol'?q.altPage:q.page
  const url=p.prova+(page?'#page='+page:'')
  const lang=q.language?'<select aria-label="Língua estrangeira" onchange="vLang=this.value;vQuestion()"><option value="respostas">Inglês</option><option value="espanhol" '+(vLang==='espanhol'?'selected':'')+'>Espanhol</option></select>':''
- el('vTopics').innerHTML='<article class="lessonArticle"><button class="textlink" onclick="vDisplay(vSession.l.id)">← Voltar à revisão</button><small>'+esc(s.l.title)+' · '+(s.at+1)+' de '+s.items.length+'</small><progress max="'+s.items.length+'" value="'+s.at+'"></progress><h2>Questão '+q.n+'</h2><p>'+esc(p.instituicao+' '+p.ano+' · '+p.etapa)+(page?' · Página '+page+' do PDF':'')+'</p>'+lang+'<div><a class="vPdf" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">Abrir questão no caderno ↗</a></div><details><summary>Ver PDF aqui</summary></details><h3>Marque sua resposta</h3><div class="vOpts">'+Array.from('ABCDE'.slice(0,p.alternativas||5),a=>'<button onclick="vGrade(this.textContent)">'+a+'</button>').join('')+'</div><div class="vResult" role="status"></div><div class="vRunActions"><span>Acertos no treino · '+s.hits+'</span><button class="primary" id="vContinue" hidden onclick="vNext()">Próxima →</button></div></article>'
+ el('vTopics').innerHTML='<article class="lessonArticle"><button class="textlink" onclick="vDisplay(vSession.l.id)">← Voltar à revisão</button><small>'+esc(s.l.title)+' · '+(s.at+1)+' de '+s.items.length+'</small><progress max="'+s.items.length+'" value="'+s.at+'"></progress><h2>Questão '+q.n+'</h2><p>'+esc(p.instituicao+' '+p.ano+' · '+p.etapa)+(page?' · Página '+page+' do PDF':'')+'</p>'+lang+'<div><a class="vPdf" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">Abrir questão no caderno ↗</a></div><details><summary>Ver PDF aqui</summary></details><div id="vNative"></div><div id="vLetters"><h3>Marque sua resposta</h3><div class="vOpts">'+Array.from('ABCDE'.slice(0,p.alternativas||5),a=>'<button data-letter="'+a+'" onclick="vGrade(this.dataset.letter)">'+a+'</button>').join('')+'</div></div><div class="vResult" role="status"></div><div class="vRunActions"><span>Acertos no treino · '+s.hits+'</span><button class="primary" id="vContinue" hidden onclick="vNext()">Próxima →</button></div></article>'
  const details=el('vTopics').querySelector('details')
  details.ontoggle=()=>{if(details.open&&!details.querySelector('iframe'))details.insertAdjacentHTML('beforeend','<iframe loading="lazy" title="Caderno oficial" src="'+esc(url)+'"></iframe>')}
  el('vTopics').scrollIntoView({block:'start'})
+ const box=el('vTopics'),letters=el('vLetters'),pdf=[box.querySelector('.vPdf').parentElement,details]
+ if(!vHasText(q)){el('vNative').innerHTML='<p class="qAviso">O texto desta questão ainda não foi conferido. Por enquanto, leia no caderno original.</p>';return}
+ letters.hidden=true;pdf.forEach(x=>x.hidden=true)
+ const place=el('vNative');place.textContent='Carregando a questão…'
+ ArcosQuestao.buscar('v'+q.index,q.n,q.language&&vLang==='espanhol'?'es':'').then(data=>{
+  if(!place.isConnected)return
+  s.card=ArcosQuestao.montar(place,data,{responder:vGrade});s.data=data
+  const original=box.querySelector('.vPdf');original.textContent='Consultar original ↗';original.className='textlink vOriginal';place.after(pdf[0]);pdf[0].hidden=false
+ }).catch(()=>{if(place.isConnected){place.replaceChildren();letters.hidden=false;pdf.forEach(x=>x.hidden=false)}})
 }
 function vGrade(letter){
  const s=vSession
  if(!s||s.graded)return
  const q=s.items[s.at],p=q.paper,answer=p[q.language?vLang:'respostas'][q.j],ok=answer===letter
  s.graded=true;if(ok)s.hits++
- vCache[q.id]={ok:Number(ok)}
+ vCache[vKey(q)]={ok:Number(ok)}
  try{profileStore.setItem('arcosVestTemas1',JSON.stringify(vCache))}catch{vSaved=false}
  const box=el('vTopics')
  for(const b of box.querySelectorAll('.vOpts button')){
   b.disabled=true
-  if(b.textContent===answer)b.className='good'
-  else if(b.textContent===letter)b.className='bad'
+  if(b.dataset.letter===answer)b.className='good'
+  else if(b.dataset.letter===letter)b.className='bad'
  }
+ s.card?.corrigir(letter,answer,s.data.comentarios,s.data.origemComentarios)
  const lang=box.querySelector('select');if(lang)lang.disabled=true
  box.querySelector('.vResult').innerHTML=(ok?'Correta!':'Você marcou '+letter+'. Resposta correta: '+answer+'.')+' '+outLink('Conferir gabarito',p.gabarito)+(vSaved?'':' · Progresso não salvo.')
  box.querySelector('.vRunActions span').textContent='Acertos no treino · '+s.hits
@@ -2554,9 +2667,10 @@ function examLinks(p){
 }
 function renderExams(){
  const school=el('vestSchool').value,year=el('vestYear').value
+ const ready={};for(const q of new Map(vIndex().flatMap(l=>l.items).map(q=>[q.id,q])).values())if(vHasText(q))ready[q.paper.prova]=(ready[q.paper.prova]||0)+1
  const cards=examLists[examArea].map((p,i)=>{
   if(school&&school!==p.instituicao||year&&year!==p.ano)return ''
-  return '<article><small>'+esc(p.ano)+' · '+esc(p.etapa)+'</small><h2>'+esc(p.instituicao)+'</h2><p>'+esc(p.descricao)+'</p><div class="vLinks">'+examLinks(p)+'</div>'+(p.respostas?'<button class="primary" onclick="openExamSheet('+i+')">Responder · '+p.respostas.length+' questões</button>':'')+'</article>'
+  return '<article><small>'+esc(p.ano)+' · '+esc(p.etapa)+'</small><h2>'+esc(p.instituicao)+'</h2><p>'+esc(p.descricao)+'</p><div class="vLinks">'+examLinks(p)+'</div>'+(ready[p.prova]?'<button class="primary" data-url="'+esc(p.prova)+'" onclick="vStartPaper(this.dataset.url)">Resolver na tela · '+ready[p.prova]+' questões</button>':'')+(p.respostas?'<button class="primary" onclick="openExamSheet('+i+')">Responder · '+p.respostas.length+' questões</button>':'')+'</article>'
  }).filter(Boolean)
  el('vestCount').textContent=cards.length+(cards.length===1?' material':' materiais')
  el('vestCards').innerHTML=cards.join('')||'<p>Nenhuma prova nessa combinação. <button class="textlink" onclick="showExams(examArea+&quot;-provas&quot;)">Limpar filtros</button></p>'
@@ -2608,7 +2722,7 @@ function startApp(){
  else if(location.hash==='#comentadas'){el('commentFilter').checked=true;library()}else if(location.hash==='#banco')library();else if(location.hash==='#editais')personalHome();else home()
 restorePersonal()
 }
-loadAccount()
+ArcosQuestao.iniciar().finally(loadAccount)
 
 
 </script></html>
