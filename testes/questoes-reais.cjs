@@ -18,7 +18,7 @@ const lotes=JSON.parse(fs.readFileSync(path.join(publico,'questoes/indice.json')
   const ctx=await nav.newContext({viewport:{width:w,height:w<700?800:900},deviceScaleFactor:capturas?2:1,hasTouch:w<700}),pg=await ctx.newPage(),erros=[]
   pg.on('pageerror',e=>erros.push(w+' '+e.message))
   await ctx.route('**/*',rota=>rota.request().url().startsWith(base)?rota.continue():rota.abort())
-  await pg.goto(base+'/');await pg.waitForFunction(()=>typeof el==='function'&&!el('welcome').hidden&&!booting)
+  await pg.goto(base+'/');await pg.waitForFunction(()=>typeof el==='function'&&!el('prova').hidden&&!booting)
   await pg.evaluate(()=>{const c=document.createElement('main');c.id='teste';c.style.cssText='position:fixed;inset:0;overflow:auto;background:#fff;z-index:99999;padding:16px';document.body.append(c)})
   let vistas=0
   for(const lote of ids.length?[...new Set(ids.map(x=>x.split('-')[0]))]:Object.keys(lotes)){

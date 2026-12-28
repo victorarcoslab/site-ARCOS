@@ -33,7 +33,7 @@ let dg=null,dgPasso=0,dgListas=null,dgCotas=null,dgVez=0
 window.arcosDiagnostico={abrir:()=>diagnostico()}
 
 function dgLer(){
- try{const v=JSON.parse(profileStore.getItem(dgChave));return v?.versao===1&&typeof v==='object'?v:null}catch{return null}
+ try{const v=JSON.parse(profileStore.getItem(dgChave));return v?.versao===1&&typeof v==='object'?provaNoDiagnostico(v):null}catch{return null}
 }
 function dgGravar(){
  try{profileStore.setItem(dgChave,JSON.stringify(dg));return true}catch{return false}
@@ -71,13 +71,25 @@ function dgEscolas(){
  for(const a of dgAreas())for(const p of Object.values(dgVest(a)))for(const q of p){
   const e=dgEscola(q.paper.instituicao);if(!n.has(e))n.set(e,new Set());n.get(e).add(q.id)
  }
- return [...n].sort((a,b)=>b[1].size-a[1].size).map(([e,s])=>[e,s.size])
+ const lista=[...n].sort((a,b)=>b[1].size-a[1].size).map(([e,s])=>[e,s.size])
+ for(const x of dg.alvos)if(x!=='nao_sei'&&!n.has(x)){const p=provaLista().find(p=>p.alvo===x);if(p)lista.unshift([x,p.itens.length])}
+ return lista
 }
-function dgCargos(){return titles.map((t,i)=>[String(i),t]).filter(([i])=>exams[i]?.[4].filter(hasText).length)}
-function dgIdsConcurso(){
- const cargo=dg.alvos.find(x=>/^\d$/.test(x))
- return (cargo?exams[cargo][4]:all).filter(hasText)
+function dgCargos(){
+ const lista=titles.map((t,i)=>[String(i),t]).filter(([i])=>exams[i]?.[4].filter(hasText).length)
+ for(const x of dg.alvos){const p=provaAchar(x);if(p)lista.unshift([x,p.nome])}
+ return lista
 }
+/* Cargo do diagnóstico: um dos editais do site ou uma prova do catálogo escolhida na entrada. */
+function dgCargoAlvo(){
+ for(const x of dg.alvos){
+  if(/^\d$/.test(x))return {nome:titles[x],ids:exams[x][4],trilha:x}
+  const p=provaAchar(x)
+  if(p)return {nome:p.nome,ids:p.itens.map(q=>q.id)}
+ }
+ return null
+}
+function dgIdsConcurso(){return (dgCargoAlvo()?.ids||all).filter(hasText)}
 function dgMateriasAtuais(){
  return dg.objetivo==='concurso'?Object.entries(dgConcurso).map(([id,[nome]])=>[id,nome]):Object.entries(dgMaterias).map(([id,[nome]])=>[id,nome])
 }
@@ -87,7 +99,7 @@ function dgUltimoEnem(){return dg.notas.filter(n=>n.tipo==='enem').sort((a,b)=>b
 function dgPrioridades(){
  const linhas=[]
  if(dg.objetivo==='concurso'){
-  const ids=dgIdsConcurso(),hist=readSaved('livre').q||{},cargo=dg.alvos.find(x=>/^\d$/.test(x)),proprio=cargo?readSaved(cargo).q||{}:{}
+  const ids=dgIdsConcurso(),hist=readSaved('livre').q||{},cargo=dgCargoAlvo(),proprio=cargo?.trilha?readSaved(cargo.trilha).q||{}:{}
   for(const [id,[nome,re]] of Object.entries(dgConcurso)){
    const itens=ids.filter(i=>re.test(bank[i].area))
    if(!itens.length)continue
@@ -269,7 +281,8 @@ function dgInicio(){
  let visitante=null
  if(account)try{visitante=JSON.parse(localStorage.getItem(dgChave))}catch{}
  el('dgCorpo').innerHTML='<article class="dgCartao"><b class="tag">MEU DIAGNÓSTICO</b><h1 tabindex="-1">Vamos montar o seu plano</h1><p>Conte seu objetivo, seu tempo, seu jeito de estudar e as notas que já tem. No fim, você recebe por onde começar e um treino com questões reais.</p><p class="dgDica">São '+dgLista().length+' etapas curtas. Dá para parar e continuar depois. Não é uma avaliação psicológica.</p><div class="dgAcoes"><button class="primary" id="dgIr">Começar</button>'+(visitante?.versao===1?'<button id="dgTrazer">Usar o que respondi neste navegador sem conta</button>':'')+'</div></article>'
- el('dgIr').onclick=()=>{dg=dgNovo();dgAbrir(0)}
+ // Quem já escolheu a prova começa direto na etapa seguinte à do objetivo.
+ el('dgIr').onclick=()=>{dg=provaNoDiagnostico(dgNovo());dgAbrir(dg.objetivo?1:0)}
  if(el('dgTrazer'))el('dgTrazer').onclick=()=>{dg=visitante;dgGravar();diagnostico()}
 }
 function dgAbrir(i){
@@ -292,6 +305,7 @@ function dgAbrir(i){
 function dgSeguir(){
  const fim=dgPasso===dgListas.length-1
  dg.passo=fim?0:dgPasso+1
+ provaDoDiagnostico(dg,dgPasso)
  if(fim)dg.fim=Date.now()
  const salvo=dgGravar()
  if(fim)dgResultado(salvo);else dgAbrir(dgPasso+1)
@@ -300,7 +314,7 @@ function dgResultado(salvo=true){
  if(dg.objetivo!=='concurso')vLang=dg.lingua
  const tops=dgPrioridades(),plano=dgPlano(),dicas=dgDicas(),cotas=dgCotas||[],concurso=dg.objetivo==='concurso'
  const meta={medicina:'Medicina',administracao:'Administração',outro:dg.curso,concurso:'Concurso'}[dg.objetivo]
- const cargo=concurso&&dg.alvos.find(x=>/^\d$/.test(x)),alvos=concurso?(cargo?titles[cargo]:''):dg.alvos.filter(x=>x!=='nao_sei').join(', ')
+ const cargo=concurso&&dgCargoAlvo(),alvos=concurso?(cargo?cargo.nome:''):dg.alvos.filter(x=>x!=='nao_sei').join(', ')
  const semana=tops.length?Array.from({length:dg.dias},(_,i)=>dg.dias>=4&&i===dg.dias-1?'Refazer as questões erradas da semana':tops[i%tops.length].nome):[]
  const notas=dg.notas.slice().sort((a,b)=>b.ano-a.ano),enem=dgUltimoEnem(),n1=x=>x.toLocaleString('pt-BR',{maximumFractionDigits:1})
  el('dgCorpo').innerHTML='<section class="dgTopo"><b class="tag">MEU DIAGNÓSTICO</b><h1 tabindex="-1">'+esc(meta)+'</h1><p>'+(alvos?esc(alvos)+' · ':'')+dgTempo(dg.minutos)+' por dia, '+dg.dias+(dg.dias===1?' dia':' dias')+' por semana</p>'+(tops.length?'<button class="bright" id="dgTreinar">Começar meu treino →</button>':'')+'</section>'+
