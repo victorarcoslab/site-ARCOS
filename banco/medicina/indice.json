@@ -3,7 +3,8 @@
     "000001.json",
     "000002.json",
     "000003.json",
-    "000004.json"
+    "000004.json",
+    "000005.json"
   ],
   "ids": [
     "inep-enem-2024-regular-d2-azul7-115",
@@ -35,7 +36,17 @@
     "inep-enem-2024-regular-d2-azul7-97",
     "inep-enem-2024-regular-d2-azul7-98",
     "inep-enem-2024-regular-d2-azul7-99",
-    "inep-enem-2024-regular-d2-azul7-100"
+    "inep-enem-2024-regular-d2-azul7-100",
+    "inep-enem-2024-regular-d2-azul7-101",
+    "inep-enem-2024-regular-d2-azul7-102",
+    "inep-enem-2024-regular-d2-azul7-103",
+    "inep-enem-2024-regular-d2-azul7-104",
+    "inep-enem-2024-regular-d2-azul7-105",
+    "inep-enem-2024-regular-d2-azul7-106",
+    "inep-enem-2024-regular-d2-azul7-107",
+    "inep-enem-2024-regular-d2-azul7-108",
+    "inep-enem-2024-regular-d2-azul7-109",
+    "inep-enem-2024-regular-d2-azul7-110"
   ],
   "pendencias": [
     {
@@ -124,17 +135,17 @@
     "caderno": "7 azul",
     "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
     "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
-    "ultimaQuestao": 100,
-    "proximaQuestao": 101,
+    "ultimaQuestao": 110,
+    "proximaQuestao": 111,
     "fimBloco": 114,
     "intervalosAnterioresSemRegistro": [
       [
-        101,
+        111,
         114
       ]
     ],
-    "observacao": "Prosseguir da 101 à 114 do azul. Já conferidas 91 a 100 e 115 a 135 nas quatro cores. Manter a 129 anulada fora do treino. Matemática e demais disciplinas comuns ficam com Administração. Depois, seguir para Biologia da FUVEST e alternar com Unicamp, Unesp, UERJ e outros vestibulares.",
-    "proximaPagina": 5,
+    "observacao": "Concluir as questões 111 a 114 do azul. Os intervalos 91 a 110 e 115 a 135 foram conferidos nas quatro cores, com a 129 anulada fora do treino. As demais disciplinas comuns ficam com Administração. Depois, priorizar Biologia da FUVEST e alternar com Unicamp, Unesp, UERJ e outros vestibulares.",
+    "proximaPagina": 7,
     "proximoCaderno": {
       "instituicao": "USP",
       "banca": "FUVEST",
@@ -178,7 +189,17 @@
     "inep-enem-2024-regular-d2-azul7-97": "inep-enem-2024-regular-d2-cn-solucao-sodio-massa-nacl",
     "inep-enem-2024-regular-d2-azul7-98": "inep-enem-2024-regular-d2-cn-mamiferos-vitelo-lactacao",
     "inep-enem-2024-regular-d2-azul7-99": "inep-enem-2024-regular-d2-cn-doppler-ambulancia-radar",
-    "inep-enem-2024-regular-d2-azul7-100": "inep-enem-2024-regular-d2-cn-mirascopio-espelhos-concavos"
+    "inep-enem-2024-regular-d2-azul7-100": "inep-enem-2024-regular-d2-cn-mirascopio-espelhos-concavos",
+    "inep-enem-2024-regular-d2-azul7-101": "inep-enem-2024-regular-d2-cn-acustica-fala-sala-aula",
+    "inep-enem-2024-regular-d2-azul7-102": "inep-enem-2024-regular-d2-cn-milho-desnaturacao-enzimas",
+    "inep-enem-2024-regular-d2-azul7-103": "inep-enem-2024-regular-d2-cn-aquecedor-solar-conveccao",
+    "inep-enem-2024-regular-d2-azul7-104": "inep-enem-2024-regular-d2-cn-arboviroses-predadores-aquaticos",
+    "inep-enem-2024-regular-d2-azul7-105": "inep-enem-2024-regular-d2-cn-microplasticos-poluentes-lipossoluveis",
+    "inep-enem-2024-regular-d2-azul7-106": "inep-enem-2024-regular-d2-cn-raios-x-inspecao-bagagem",
+    "inep-enem-2024-regular-d2-azul7-107": "inep-enem-2024-regular-d2-cn-nitrito-acido-gastrico",
+    "inep-enem-2024-regular-d2-azul7-108": "inep-enem-2024-regular-d2-cn-agrofloresta-sucessao-ecologica",
+    "inep-enem-2024-regular-d2-azul7-109": "inep-enem-2024-regular-d2-cn-fibras-brancas-salto-altura",
+    "inep-enem-2024-regular-d2-azul7-110": "inep-enem-2024-regular-d2-cn-falsa-coral-mimetismo-batesiano"
   },
   "equivalencias": {
     "inep-enem-2024-regular-d2-amarelo5-91": "inep-enem-2024-regular-d2-azul7-115",
@@ -270,7 +291,37 @@
     "inep-enem-2024-regular-d2-verde8-109": "inep-enem-2024-regular-d2-azul7-99",
     "inep-enem-2024-regular-d2-amarelo5-118": "inep-enem-2024-regular-d2-azul7-100",
     "inep-enem-2024-regular-d2-cinza6-131": "inep-enem-2024-regular-d2-azul7-100",
-    "inep-enem-2024-regular-d2-verde8-110": "inep-enem-2024-regular-d2-azul7-100"
+    "inep-enem-2024-regular-d2-verde8-110": "inep-enem-2024-regular-d2-azul7-100",
+    "inep-enem-2024-regular-d2-amarelo5-124": "inep-enem-2024-regular-d2-azul7-101",
+    "inep-enem-2024-regular-d2-cinza6-115": "inep-enem-2024-regular-d2-azul7-101",
+    "inep-enem-2024-regular-d2-verde8-99": "inep-enem-2024-regular-d2-azul7-101",
+    "inep-enem-2024-regular-d2-amarelo5-125": "inep-enem-2024-regular-d2-azul7-102",
+    "inep-enem-2024-regular-d2-cinza6-116": "inep-enem-2024-regular-d2-azul7-102",
+    "inep-enem-2024-regular-d2-verde8-100": "inep-enem-2024-regular-d2-azul7-102",
+    "inep-enem-2024-regular-d2-amarelo5-126": "inep-enem-2024-regular-d2-azul7-103",
+    "inep-enem-2024-regular-d2-cinza6-117": "inep-enem-2024-regular-d2-azul7-103",
+    "inep-enem-2024-regular-d2-verde8-101": "inep-enem-2024-regular-d2-azul7-103",
+    "inep-enem-2024-regular-d2-amarelo5-127": "inep-enem-2024-regular-d2-azul7-104",
+    "inep-enem-2024-regular-d2-cinza6-118": "inep-enem-2024-regular-d2-azul7-104",
+    "inep-enem-2024-regular-d2-verde8-102": "inep-enem-2024-regular-d2-azul7-104",
+    "inep-enem-2024-regular-d2-amarelo5-128": "inep-enem-2024-regular-d2-azul7-105",
+    "inep-enem-2024-regular-d2-cinza6-119": "inep-enem-2024-regular-d2-azul7-105",
+    "inep-enem-2024-regular-d2-verde8-94": "inep-enem-2024-regular-d2-azul7-105",
+    "inep-enem-2024-regular-d2-amarelo5-129": "inep-enem-2024-regular-d2-azul7-106",
+    "inep-enem-2024-regular-d2-cinza6-120": "inep-enem-2024-regular-d2-azul7-106",
+    "inep-enem-2024-regular-d2-verde8-95": "inep-enem-2024-regular-d2-azul7-106",
+    "inep-enem-2024-regular-d2-amarelo5-130": "inep-enem-2024-regular-d2-azul7-107",
+    "inep-enem-2024-regular-d2-cinza6-121": "inep-enem-2024-regular-d2-azul7-107",
+    "inep-enem-2024-regular-d2-verde8-96": "inep-enem-2024-regular-d2-azul7-107",
+    "inep-enem-2024-regular-d2-amarelo5-131": "inep-enem-2024-regular-d2-azul7-108",
+    "inep-enem-2024-regular-d2-cinza6-122": "inep-enem-2024-regular-d2-azul7-108",
+    "inep-enem-2024-regular-d2-verde8-97": "inep-enem-2024-regular-d2-azul7-108",
+    "inep-enem-2024-regular-d2-amarelo5-132": "inep-enem-2024-regular-d2-azul7-109",
+    "inep-enem-2024-regular-d2-cinza6-123": "inep-enem-2024-regular-d2-azul7-109",
+    "inep-enem-2024-regular-d2-verde8-98": "inep-enem-2024-regular-d2-azul7-109",
+    "inep-enem-2024-regular-d2-amarelo5-133": "inep-enem-2024-regular-d2-azul7-110",
+    "inep-enem-2024-regular-d2-cinza6-105": "inep-enem-2024-regular-d2-azul7-110",
+    "inep-enem-2024-regular-d2-verde8-91": "inep-enem-2024-regular-d2-azul7-110"
   },
   "revisoes": {
     "inep-enem-2024-regular-d2-cn-115-135": {
@@ -296,6 +347,18 @@
       ],
       "paginaGabarito": 1,
       "observacao": "Conferidos os itens 91 a 100 do azul nas quatro cores. Figuras conferidas no verde, páginas 6 e 8, e no azul, página 4. Rechecados os gabaritos das 20 questões anteriores e da anulada (129 azul, 102 amarela, 100 cinza e 124 verde), sem mudança."
+    },
+    "inep-enem-2024-regular-d2-cn-101-110": {
+      "conferidoEm": "2026-12-28",
+      "fonte": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2024",
+      "gabaritos": [
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf"
+      ],
+      "paginaGabarito": 1,
+      "observacao": "Conferidos os itens 101 a 110 do azul e as correspondências nas três outras cores. Figuras de acústica, aquecimento solar e arboviroses na página 5 e fotos de serpentes na página 7 do azul. Rechecadas as respostas dos 30 itens anteriores nas quatro cores, sem alterações. Permanece anulada a questão 129 azul, 102 amarela, 100 cinza e 124 verde."
     }
   }
 }

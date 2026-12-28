@@ -1,0 +1,722 @@
+[
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-101",
+    "area": "medicina",
+    "numero": 101,
+    "pagina": 5,
+    "disciplina": "Física",
+    "assunto": "Ondulatória",
+    "subassunto": "Leitura do nível sonoro e inteligibilidade da fala",
+    "correta": "A",
+    "comentarios": {
+      "A": "Com o ruído máximo, a fala deve alcançar pelo menos 45 + 5 = 50 dB. Trace uma horizontal em 50 dB até a curva e projete o encontro no eixo das distâncias. A leitura fica perto de 3 m.",
+      "B": "Em 4,5 m, a curva já está abaixo de 50 dB. Comparar a fala só com os 45 dB do ruído deixa de lado a margem de 5 dB exigida.",
+      "C": "Aos 6,5 m, o nível da fala já é inferior até ao ruído máximo. A condição exige uma diferença positiva de 5 dB a favor da fala.",
+      "D": "A 8 m, a curva se aproxima de 40 dB. Esse seria o limite obtido ao subtrair 5 de 45, o que colocaria a voz abaixo do ruído.",
+      "E": "Aos 9,5 m, a fala fica abaixo de 40 dB. Estar dentro do alcance mostrado no gráfico não garante a compreensão das palavras."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-acustica-fala-sala-aula",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=5",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-124",
+        "caderno": "5 amarelo",
+        "numero": 124,
+        "pagina": 13,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-115",
+        "caderno": "6 cinza",
+        "numero": 115,
+        "pagina": 10,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-99",
+        "caderno": "8 verde",
+        "numero": 99,
+        "pagina": 4,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-102",
+    "area": "medicina",
+    "numero": 102,
+    "pagina": 5,
+    "disciplina": "Biologia",
+    "assunto": "Bioquímica",
+    "subassunto": "Ação da temperatura sobre enzimas da síntese de amido",
+    "correta": "A",
+    "comentarios": {
+      "A": "O aquecimento altera a estrutura tridimensional de enzimas que participam da síntese de amido. Com menor atividade dessas proteínas, mais açúcar permanece disponível e o milho conserva o sabor doce.",
+      "B": "O resfriamento reduz a velocidade de reações. A preservação do sabor depende de diminuir o consumo dos açúcares já presentes, sem precisar converter outros nutrientes em açúcar.",
+      "C": "Degradar as reservas significaria quebrar moléculas já armazenadas. A observação diz respeito à diminuição da formação de novo amido.",
+      "D": "A fervura retira parte do gás dissolvido na água, mas isso não cria uma barreira à entrada de oxigênio no grão. A síntese de amido tampouco exige O₂ como reagente direto.",
+      "E": "O mergulho em água quente e depois fria não é uma etapa de secagem. Concentrar açúcares por perda de água também não explicaria por que menos glicose se converteu em amido."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-milho-desnaturacao-enzimas",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=5",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-125",
+        "caderno": "5 amarelo",
+        "numero": 125,
+        "pagina": 13,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-116",
+        "caderno": "6 cinza",
+        "numero": 116,
+        "pagina": 10,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-100",
+        "caderno": "8 verde",
+        "numero": 100,
+        "pagina": 4,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-103",
+    "area": "medicina",
+    "numero": 103,
+    "pagina": 5,
+    "disciplina": "Física",
+    "assunto": "Termologia",
+    "subassunto": "Transporte de energia pela circulação da água",
+    "correta": "E",
+    "comentarios": {
+      "A": "A difusão descreve o espalhamento microscópico de partículas. As setas representam um deslocamento coletivo da água pelas tubulações.",
+      "B": "A absorção da luz aquece o coletor. A pergunta acompanha a energia na etapa seguinte, quando ela chega ao reservatório.",
+      "C": "A condução participa da passagem de energia pela parede dos tubos. Para percorrer o circuito até o tanque, a energia acompanha a água em movimento.",
+      "D": "A radiação leva energia do Sol ao coletor. Entre o coletor e o tanque, as setas mostram a circulação de um fluido.",
+      "E": "A água aquecida fica menos densa e sobe para o reservatório, enquanto a água mais fria desce para o coletor. Esse transporte de energia pelo próprio fluido caracteriza a convecção natural."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-aquecedor-solar-conveccao",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=5",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-126",
+        "caderno": "5 amarelo",
+        "numero": 126,
+        "pagina": 13,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-117",
+        "caderno": "6 cinza",
+        "numero": 117,
+        "pagina": 10,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-101",
+        "caderno": "8 verde",
+        "numero": 101,
+        "pagina": 4,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-104",
+    "area": "medicina",
+    "numero": 104,
+    "pagina": 5,
+    "disciplina": "Biologia",
+    "assunto": "Ecologia",
+    "subassunto": "Controle biológico de larvas de mosquitos",
+    "correta": "D",
+    "comentarios": {
+      "A": "Verminoses envolvem parasitas animais. As doenças citadas são causadas por vírus transmitidos pela picada de mosquitos.",
+      "B": "O excesso de nutrientes pode provocar proliferação de algas e perda de oxigênio. Isso poderia contribuir para a perda de biodiversidade, mas falta explicar como ela favorece o vetor.",
+      "C": "Coliformes podem indicar contaminação fecal da água. O contato com essa água não é a via de transmissão das arboviroses em questão.",
+      "D": "A redução da diversidade pode eliminar animais que se alimentam de larvas de mosquitos. Com menos predadores, mais larvas podem chegar à fase adulta, aumentando a exposição às picadas.",
+      "E": "A proximidade entre pessoas e vetores pode favorecer a transmissão. Essa hipótese espacial deixa sem explicação o elo do fluxograma entre a perda de espécies aquáticas e o risco de doença."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-arboviroses-predadores-aquaticos",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=5",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-127",
+        "caderno": "5 amarelo",
+        "numero": 127,
+        "pagina": 13,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-118",
+        "caderno": "6 cinza",
+        "numero": 118,
+        "pagina": 10,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-102",
+        "caderno": "8 verde",
+        "numero": 102,
+        "pagina": 4,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-105",
+    "area": "medicina",
+    "numero": 105,
+    "pagina": 6,
+    "disciplina": "Biologia",
+    "assunto": "Histologia animal",
+    "subassunto": "Afinidade de poluentes apolares por reservas lipídicas",
+    "correta": "D",
+    "comentarios": {
+      "A": "A matriz óssea contém sobretudo colágeno e sais de cálcio. Sua mineralização não dá aos poluentes apolares a afinidade que eles têm por gorduras.",
+      "B": "A mielina é rica em lipídios, mas envolve fibras nervosas e funciona como isolante. O tecido especializado em armazenar grandes volumes de gordura oferece um compartimento maior para esses poluentes.",
+      "C": "Os epitélios revestem superfícies e podem ser a porta de entrada do contaminante. Entrar em contato com ele é diferente de retê-lo em reservas de gordura.",
+      "D": "Os adipócitos armazenam triglicerídeos em grandes gotículas. Os poluentes apolares têm maior solubilidade nessa fase lipídica do que na água, o que favorece seu acúmulo no tecido adiposo.",
+      "E": "O plasma é predominantemente aquoso. Proteínas e lipoproteínas podem transportar substâncias apolares no sangue até os tecidos, mas o transporte não o torna o principal depósito."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-microplasticos-poluentes-lipossoluveis",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=6",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-128",
+        "caderno": "5 amarelo",
+        "numero": 128,
+        "pagina": 14,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-119",
+        "caderno": "6 cinza",
+        "numero": 119,
+        "pagina": 11,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-94",
+        "caderno": "8 verde",
+        "numero": 94,
+        "pagina": 3,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-106",
+    "area": "medicina",
+    "numero": 106,
+    "pagina": 6,
+    "disciplina": "Física",
+    "assunto": "Física moderna",
+    "subassunto": "Atenuação de raios X e sobreposição de objetos",
+    "correta": "D",
+    "comentarios": {
+      "A": "Se o metal não interagisse com a radiação, o feixe passaria por ele sem perda de intensidade. A dificuldade de enxergar os demais objetos vem justamente da forte interação.",
+      "B": "A refração é uma mudança de direção da onda e não explica uma suposta perda de magnetização. Separar o aparelho melhora a imagem mesmo em computadores sem disco magnético.",
+      "C": "A reflexão não é o mecanismo que deposita energia no material. O problema da inspeção é distinguir objetos sobrepostos na projeção, sem depender de aquecimento.",
+      "D": "Peças densas podem atenuar tanto o feixe que poucos fótons chegam ao detector. Na projeção, fica difícil distinguir outros objetos no mesmo trajeto. Passar o computador separado remove essa sobreposição.",
+      "E": "Raios X podem ionizar átomos ao transferir energia. A difração redistribui a radiação em diferentes direções e não é requisito para a ionização. Separar as peças não elimina o caráter ionizante dos raios X."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-raios-x-inspecao-bagagem",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=6",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-129",
+        "caderno": "5 amarelo",
+        "numero": 129,
+        "pagina": 14,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-120",
+        "caderno": "6 cinza",
+        "numero": 120,
+        "pagina": 11,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-95",
+        "caderno": "8 verde",
+        "numero": 95,
+        "pagina": 3,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-107",
+    "area": "medicina",
+    "numero": 107,
+    "pagina": 6,
+    "disciplina": "Biologia",
+    "assunto": "Fisiologia humana",
+    "subassunto": "Acidez gástrica e formação de ácido nitroso",
+    "correta": "E",
+    "comentarios": {
+      "A": "Os rins regulam o pH ao excretar íons e reabsorver bicarbonato. O alimento ingerido não passa pelos túbulos renais para entrar em contato com ácido clorídrico.",
+      "B": "O fígado metaboliza substâncias absorvidas e produz bile. Essa secreção não fornece o ácido clorídrico necessário à reação descrita.",
+      "C": "No duodeno, o bicarbonato ajuda a neutralizar o conteúdo ácido que veio do estômago. O nitrito já encontrou condições favoráveis à protonação antes dessa etapa.",
+      "D": "O pâncreas libera uma secreção rica em bicarbonato no intestino. Seu efeito é reduzir a acidez, o que desfavorece a formação de ácido nitroso a partir do nitrito.",
+      "E": "As células parietais do estômago secretam HCl. No suco gástrico, o nitrito recebe um próton, NO₂⁻ + H⁺ ⇌ HNO₂. Essa etapa permite as reações posteriores com aminas."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-nitrito-acido-gastrico",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=6",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-130",
+        "caderno": "5 amarelo",
+        "numero": 130,
+        "pagina": 14,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-121",
+        "caderno": "6 cinza",
+        "numero": 121,
+        "pagina": 11,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-96",
+        "caderno": "8 verde",
+        "numero": 96,
+        "pagina": 3,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-108",
+    "area": "medicina",
+    "numero": 108,
+    "pagina": 6,
+    "disciplina": "Biologia",
+    "assunto": "Ecologia",
+    "subassunto": "Mudança na composição de comunidades durante a recuperação ambiental",
+    "correta": "B",
+    "comentarios": {
+      "A": "A rotação alterna cultivos na mesma área ao longo de ciclos agrícolas. O exemplo inclui a permanência das árvores e a entrada gradual de outras formas de vegetação.",
+      "B": "Na sucessão ecológica, a composição e a estrutura da comunidade mudam ao longo do tempo. As primeiras plantas alteram condições como luz e umidade e influenciam o estabelecimento de outras espécies, processo que o manejo procura imitar.",
+      "C": "Coevolução exige mudanças evolutivas recíprocas em populações que interagem. O plantio em etapas mostra mudança na composição da comunidade, sem evidência de evolução recíproca.",
+      "D": "Para demonstrar seleção natural, seria necessário relacionar características hereditárias a diferenças de sobrevivência ou reprodução dentro de uma população. Aqui se acompanha a entrada de espécies na área.",
+      "E": "Convergência ocorre quando linhagens distintas evoluem de maneira independente e adquirem características semelhantes. O aumento da variedade de plantas não demonstra essa semelhança evolutiva."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-agrofloresta-sucessao-ecologica",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=6",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-131",
+        "caderno": "5 amarelo",
+        "numero": 131,
+        "pagina": 14,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "B"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-122",
+        "caderno": "6 cinza",
+        "numero": 122,
+        "pagina": 11,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "B"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-97",
+        "caderno": "8 verde",
+        "numero": 97,
+        "pagina": 3,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "B"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-109",
+    "area": "medicina",
+    "numero": 109,
+    "pagina": 6,
+    "disciplina": "Biologia",
+    "assunto": "Fisiologia humana",
+    "subassunto": "Fibras musculares rápidas e potência em esforços breves",
+    "correta": "B",
+    "comentarios": {
+      "A": "O triatlo combina três esforços prolongados. Sustentar a produção aeróbia de ATP favorece fibras bem irrigadas e ricas em mitocôndrias.",
+      "B": "A impulsão do salto exige desenvolver muita força em uma fração de segundo. As fibras rápidas geram alta potência e podem recorrer à fosfocreatina para repor ATP nesse intervalo curto, antes que a fadiga limite o desempenho.",
+      "C": "A marcha exige repetir contrações por uma distância longa. Fibras resistentes à fadiga, com bom aporte de oxigênio, ajudam a manter o ritmo até o fim.",
+      "D": "Na maratona aquática, milhares de braçadas dependem de produção contínua de ATP pelo metabolismo aeróbio. A menor densidade mitocondrial das fibras brancas limita essa capacidade.",
+      "E": "Uma arrancada no ciclismo pode recrutar fibras rápidas. Na prova de estrada, porém, o ciclista precisa sustentar as pedaladas por longos períodos, o que exige resistência aeróbia."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-fibras-brancas-salto-altura",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=6",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-132",
+        "caderno": "5 amarelo",
+        "numero": 132,
+        "pagina": 14,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "B"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-123",
+        "caderno": "6 cinza",
+        "numero": 123,
+        "pagina": 11,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "B"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-98",
+        "caderno": "8 verde",
+        "numero": 98,
+        "pagina": 3,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "B"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-110",
+    "area": "medicina",
+    "numero": 110,
+    "pagina": 7,
+    "disciplina": "Biologia",
+    "assunto": "Evolução",
+    "subassunto": "Mimetismo batesiano e defesa contra predadores",
+    "correta": "D",
+    "comentarios": {
+      "A": "Para facilitar a caça, o padrão teria de enganar as presas de modo a favorecer a aproximação. A semelhança com um animal perigoso explica uma reação de esquiva dos predadores.",
+      "B": "A competição depende de quanto as espécies exploram os mesmos recursos limitados. Anéis de cores semelhantes não indicam uma divisão de alimentos ou de habitat.",
+      "C": "A aparência externa não estabelece compatibilidade reprodutiva. A formação de híbridos exigiria que indivíduos das duas espécies pudessem cruzar e gerar descendentes.",
+      "D": "Predadores que associam o padrão de anéis ao perigo de uma coral-verdadeira podem evitar também a falsa-coral. Na situação descrita, a espécie sem peçonha se beneficia desse engano, um exemplo de mimetismo batesiano.",
+      "E": "Para favorecer o encontro de parceiros da mesma espécie, o sinal precisaria ajudar a reconhecê-los. A semelhança entre espécies diferentes não demonstra essa função reprodutiva."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-falsa-coral-mimetismo-batesiano",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=7",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-133",
+        "caderno": "5 amarelo",
+        "numero": 133,
+        "pagina": 15,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-105",
+        "caderno": "6 cinza",
+        "numero": 105,
+        "pagina": 7,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-91",
+        "caderno": "8 verde",
+        "numero": 91,
+        "pagina": 2,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      }
+    ]
+  }
+]
