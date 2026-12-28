@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Arcos Lab · Concursos</title>
+<!doctype html><html lang="pt-BR"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Arcos Lab · Concursos</title><meta name="theme-color" content="#143E36"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%20width%3D%22100%22%20height%3D%22100%22%20role%3D%22img%22%20aria-label%3D%22Arcos%20Lab%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2226%22%20fill%3D%22%23143E36%22%2F%3E%3Cg%20transform%3D%22translate(16%2017.25)%20scale(.68)%22%3E%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23D7F8A2%22%20stroke-width%3D%2211.2%22%20stroke-linecap%3D%22butt%22%20d%3D%22M6%2094V50a44%2044%200%200%201%2088%200V94M26%2094V50a24%2024%200%200%201%2048%200V94M50%2094V50%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:1080px;padding:0 5%;background:#f5f4ee;color:#193934;font:16px/1.5 system-ui}header,summary,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:24px 0}strong{font-size:24px;letter-spacing:-1px}small,aside{font-size:13px}section,article{border-radius:20px;padding:26px;background:white;margin-bottom:18px}section{position:relative;overflow:hidden;background:#143e36;color:white}svg{position:absolute;right:1%;top:0;height:100%;opacity:.7}h1{font:normal clamp(34px,5vw,54px) Georgia;margin:10px 0}h2{margin:0 0 14px;font-size:21px}main{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}button,select{font:inherit;color:inherit;border-radius:10px;border:1px solid #cedbd4;background:white;padding:12px;cursor:pointer}button{display:block;width:100%;text-align:left;margin:8px 0}button:hover,.good{background:#e3f5dc}.bad{background:#ffe2d6}button:disabled{cursor:default}button.primary{background:#16463d;color:white;text-align:center}label{display:flex;gap:10px;border-bottom:1px solid #eee;padding:14px 0;cursor:pointer}input{accent-color:#16584c;width:19px}input:checked+span{text-decoration:line-through;opacity:.55}progress{width:100%;accent-color:#779850;height:10px}a{color:#156451}aside{padding-bottom:22px}#feedback{margin-top:16px}b.tag{color:#c6ef92;font-size:12px;letter-spacing:2px}summary{cursor:pointer} @media(max-width:730px){main{display:block}svg{opacity:.14}article,section{padding:20px}header small{max-width:160px;text-align:right}}
 </style>
@@ -352,7 +352,33 @@ header .actions #accountBtn{font-weight:650;border-color:#175946;background:#e9f
 #transit .refs{margin-top:5px}
 @media(max-width:700px){#learningDoors,.lessonGrid{grid-template-columns:minmax(0,1fr);gap:9px}#learningDoors button{padding:13px;gap:11px}.lessonLink,.lessonArticle,.transItem{padding:16px}#revision .spread .textlink,#transit .spread .textlink{font-size:13px}.lessonArticle>p{font-size:16px}#learningDoors small{font-size:13px}}
 
-</style><dialog id="studySheet" aria-labelledby="formTitle"><div class=dhead><h2 id=formTitle>Meu plano</h2><button aria-label="Fechar" onclick="el('studySheet').close()">×</button></div><form id=workForm></form></dialog><header><strong><svg class=mark viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#143e36"/><path d="M7 27V17a11 11 0 0 1 22 0v10M12 27V17a6 6 0 0 1 12 0v10M18 27V17" stroke="#d7f8a2" stroke-width="2.3" fill="none"/></svg>Arcos Lab</strong><div class=actions><button onclick="home()">Concursos</button><button onclick="library()">Questões</button><button class=primary onclick="choosePlan()">Meu plano</button><button id=accountBtn onclick="accountDialog()">Entrar</button></div></header><div id=accountBar><button id=resumeBtn class=textlink hidden onclick="resumeStudy()">Continuar de onde parei →</button><button id=syncLabel class=textlink onclick="accountDialog()">Verificando sessão…</button></div>
+</style><style id="arcos-identidade">
+:root{--ink:#143E36;--acid:#D7F8A2;--mint:#A8D6C5;--paper:#F5F4EE;--mute:#395B50}
+body{background:var(--paper);color:var(--ink);font-family:Arial,sans-serif}
+button,select,input,textarea,#authDialog input{font-family:Arial,sans-serif}
+.labLogo{display:block;width:191px;height:auto;max-width:100%}
+header strong{flex:none}
+header .actions #accountBtn,#planner .nowCard .bright,#openCollection{background:var(--acid);border-color:var(--acid);color:var(--ink)}
+header .actions #accountBtn:hover,#openCollection:hover,#planner .nowCard .bright:hover{border-color:var(--ink);box-shadow:0 2px 0 var(--ink)}
+button.primary,header .actions .primary,#planner .nowCard,#intro,#verify,#again{background:var(--ink);color:var(--paper)}
+button.primary:hover:not(:disabled),header .actions .primary:hover{background:var(--mute)}
+#intro{padding:clamp(26px,3.6vw,48px);border-radius:22px}
+#intro svg{right:3%;top:auto;bottom:0;height:auto;width:31%;opacity:1}
+#intro h1{font:normal clamp(42px,5vw,68px)/1.02 Georgia,serif;letter-spacing:-.045em;margin:16px 0}
+#intro em,.nowCard .tag,#intro .tag{color:var(--acid)}
+#intro em{display:block}
+#intro p{font-size:16px;max-width:62%;color:var(--paper)}
+#learningDoors button svg{position:static;width:32px;height:32px;opacity:1;color:var(--ink)}
+#learningDoors button span:last-child{font-size:22px}
+#learningDoors button:hover{background:#e2f0e9;border-color:var(--mint)}
+#openCollection small{color:var(--mute)}
+#collection h1,#imports h1,#transit h1,#revision h1,#cards h2,.nowCard h2{font-family:Georgia,serif;letter-spacing:-.035em}
+#collection h1:after,#imports h1:after,#transit h1:after,#revision h1:after{content:"";display:block;height:5px;width:65px;background:var(--mint);margin-top:15px}
+#planner .hint{background:#e1efe8}
+:focus-visible{outline:3px solid #36806a;outline-offset:3px}
+@media(max-width:760px){header{flex-wrap:wrap}.labLogo{width:166px}#intro{padding:24px 20px}#intro h1{font-size:clamp(35px,7vw,46px)}#intro p{max-width:78%;font-size:15px}#intro svg{right:-12%;width:45%;opacity:.35}}
+@media(max-width:480px){#intro svg{width:47%;right:-17%;opacity:.22}#intro p{max-width:95%}header strong{margin:4px auto}#learningDoors small{font-size:13px}}
+</style><dialog id="studySheet" aria-labelledby="formTitle"><div class=dhead><h2 id=formTitle>Meu plano</h2><button aria-label="Fechar" onclick="el('studySheet').close()">×</button></div><form id=workForm></form></dialog><header><strong><img class="labLogo" width="191" height="30" alt="Arcos Lab" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20603%2096%22%20width%3D%22603%22%20height%3D%2296%22%20role%3D%22img%22%20aria-label%3D%22Arcos%20Lab%22%3E%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23143E36%22%20stroke-width%3D%2211.2%22%20stroke-linecap%3D%22butt%22%20d%3D%22M6%2094V50a44%2044%200%200%201%2088%200V94M26%2094V50a24%2024%200%200%201%2048%200V94M50%2094V50%22%2F%3E%3Cg%20transform%3D%22translate(126%2012)%22%3E%3Cg%20fill-rule%3D%22evenodd%22%20fill%3D%22%23143E36%22%3E%3Cpath%20transform%3D%22translate(0%200)%22%20d%3D%22M0%2072V31C0%2011%2012.6%20-1%2032%20-1S64%2011%2064%2031V72H48.5V53H15.5V72ZM15.5%2040H48.5V30C48.5%2018.6%2042%2013%2032%2013S15.5%2018.6%2015.5%2030Z%22%2F%3E%3Cpath%20transform%3D%22translate(73%200)%22%20d%3D%22M0%2072V18H14V27.3Q18.8%2016%2033.3%2017.2V32C20%2030.8%2015%2036.4%2015%2048.6V72Z%22%2F%3E%3Cpath%20transform%3D%22translate(108%200)%22%20d%3D%22M53.7%2033.3L41.1%2039.3C39.1%2033.8%2035.1%2030%2028.2%2030C20.1%2030%2014.8%2036.2%2014.8%2045S20.1%2060%2028.2%2060C35.1%2060%2039.1%2056.2%2041.1%2050.7L53.7%2056.7C49.4%2067.1%2040.7%2073.3%2028.1%2073.3C11.6%2073.3%200%2061.4%200%2045S11.6%2016.7%2028.1%2016.7C40.7%2016.7%2049.4%2022.9%2053.7%2033.3Z%22%2F%3E%3Cpath%20transform%3D%22translate(164%200)%22%20d%3D%22M0%2045C0%2028.9%2012.3%2016.7%2029%2016.7S58%2028.9%2058%2045S45.7%2073.3%2029%2073.3S0%2061.1%200%2045ZM14.8%2045C14.8%2054%2020.5%2060.1%2029%2060.1S43.2%2054%2043.2%2045S37.5%2029.9%2029%2029.9S14.8%2036%2014.8%2045Z%22%2F%3E%3Cpath%20transform%3D%22translate(225%200)%22%20d%3D%22M0%2056.7L13.5%2053.9C14.9%2059.3%2019.3%2062.2%2025%2062.2C30%2062.2%2033%2060.4%2033%2057.2C33%2048.6%202%2054.7%202%2033.9C2%2023.5%2011.2%2016.7%2024%2016.7C36%2016.7%2044.3%2022%2046.8%2032.2L33.7%2035.1C32.5%2030.7%2028.8%2027.8%2023.5%2027.8C19.1%2027.8%2016.3%2029.7%2016.3%2032.5C16.3%2041.5%2047.8%2035.4%2047.8%2055.7C47.8%2066.7%2038.9%2073.3%2024.4%2073.3C11.5%2073.3%202.2%2067.1%200%2056.7Z%22%2F%3E%3Cpath%20transform%3D%22translate(299%200)%22%20d%3D%22M0%200H15.6V58H49V72H0Z%22%2F%3E%3Cpath%20transform%3D%22translate(351%200)%22%20d%3D%22M0%2045C0%2028.1%2010.9%2016.7%2025.6%2016.7C33.7%2016.7%2040%2020%2043.5%2025.1V18H57.8V72H43.5V64.9C40%2070%2033.7%2073.3%2025.6%2073.3C10.9%2073.3%200%2061.9%200%2045ZM14.9%2045C14.9%2053.8%2020.7%2060%2029.1%2060S43.6%2053.8%2043.6%2045S37.5%2030%2029.1%2030S14.9%2036.2%2014.9%2045Z%22%2F%3E%3Cpath%20transform%3D%22translate(417%200)%22%20d%3D%22M0%2072V-2H15V24.7C18.7%2019.8%2024.8%2016.7%2032.5%2016.7C47.2%2016.7%2058%2028.1%2058%2045S47.2%2073.3%2032.5%2073.3C24.4%2073.3%2018.2%2070%2014.5%2064.9V72ZM14.4%2045C14.4%2053.8%2020.4%2060%2028.8%2060S43.2%2053.8%2043.2%2045S37.2%2030%2028.8%2030S14.4%2036.2%2014.4%2045Z%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E"></strong><div class=actions><button onclick="home()">Concursos</button><button onclick="library()">Questões</button><button class=primary onclick="choosePlan()">Meu plano</button><button id=accountBtn onclick="accountDialog()">Entrar</button></div></header><div id=accountBar><button id=resumeBtn class=textlink hidden onclick="resumeStudy()">Continuar de onde parei →</button><button id=syncLabel class=textlink onclick="accountDialog()">Verificando sessão…</button></div>
 <dialog id=authDialog aria-labelledby=authTitle>
 <div class=dhead><h2 id=authTitle>Entrar</h2><button aria-label="Fechar conta" onclick="closeAccount()">×</button></div>
 <div class=dbody>
@@ -411,22 +437,9 @@ header .actions #accountBtn{font-weight:650;border-color:#175946;background:#e9f
 </section>
 
 <div id="welcome">
-<section id="intro">
-<svg viewBox="0 0 440 220" fill="none" stroke="#a4cbb6" aria-hidden="true">
-<defs>
-<pattern id="grid" width="44" height="22" patternUnits="userSpaceOnUse"><path d="M0 11L22 0 44 11 22 22Z" stroke-opacity=".28" stroke-width=".65"/></pattern>
-<linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".5" stop-color="white"/></linearGradient>
-<mask id="edge"><rect width="440" height="220" fill="url(#fade)" stroke="none"/></mask>
-<g id="floor"><path d="M175 94L280 42 400 101 295 154Z" fill="#24594e"/><path d="M175 94V103L295 163 400 110V101L295 154Z" fill="#163f36"/><path d="M295 154V163M309 148V157M321 142V151M333 136V145M345 130V139M357 124V133M369 118V127M381 112V121M393 106V115"/></g>
-</defs>
-<g mask="url(#edge)"><rect width="440" height="220" fill="url(#grid)" stroke="none"/>
-<path d="M90 98L401 254M100 80L417 239M130 198L440 43M295 0V220M175 25V212M400 18V221" stroke-width=".7" stroke-dasharray="3 4"/>
-<use href="#floor" y="49"/><use href="#floor" y="17"/><use href="#floor" y="-15"/><use href="#floor" y="-47"/>
-<path d="M188 43L294 96 386 50M207 40L295 84 364 50 278 7Z" stroke="#dcfa9c"/><path d="M189 63V85M212 75V97M235 86V108M258 98V120M281 109V131M189 95V117M212 107V129M235 118V140M258 130V152M281 141V163M189 127V149M212 139V161M235 150V172M258 162V184M281 173V195"/>
-<path d="M158 135V90M151 142V98M105 116L295 211 428 145" stroke="#dcfa9c"/>
-</g></svg>
+<section id="intro"><svg aria-hidden="true" viewBox="0 0 320 162" fill="none" stroke="#A8D6C5" stroke-width="12"><path d="M10 166v-6a150 150 0 0 1 300 0v6"/><path d="M34 166v-6a126 126 0 0 1 252 0v6"/><path d="M58 166v-6a102 102 0 0 1 204 0v6"/><path d="M82 166v-6a78 78 0 0 1 156 0v6"/></svg>
 <b class="tag">ARQUITETURA E URBANISMO</b>
-<h1>Concursos em São Paulo</h1><p>Compare salários, confira os requisitos e escolha seu treino.</p>
+<h1>Concursos <em>em São Paulo</em></h1><p>Compare salários, confira os requisitos e escolha seu treino.</p>
 </section><div id=learningDoors>
 <button onclick="spHome()"><svg aria-hidden=true width=33 height=33 viewBox="0 0 32 32" fill=none stroke=currentColor stroke-width=1.7 stroke-linecap=round><rect x=5 y=3 width=22 height=23 rx=4 /><path d="M5 8h22M5 18h22M9 26v3m14-3v3M10 22h1m10 0h1M16 8v10"/></svg><span><b>Provas da SPTrans</b><small>Escolha o cargo e treine com a Vunesp.</small></span><span>→</span></button>
 <button onclick="revisionHome()"><svg aria-hidden=true width=33 height=33 viewBox="0 0 32 32" fill=none stroke=currentColor stroke-width=1.6 stroke-linejoin=round><path d="M3 28L28 3v25H3ZM14 24l10-10v10H14ZM8 23l2 2m2-6 2 2m2-6 2 2m2-6 2 2M4 4h12L4 16Z"/></svg><span><b>Arquitetura básica</b><small>NBR 9050, Plano Diretor e mais temas.</small></span><span>→</span></button>
