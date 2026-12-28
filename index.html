@@ -326,7 +326,8 @@ header .actions #accountBtn{font-weight:650;border-color:#175946;background:#e9f
 #authDialog #authStatus:empty{display:none}
 #accountPanel,#mailPanel{margin-top:22px}
 #authDialog #authFoot{margin-top:18px}
-#authFoot .textlink{margin:0;font-size:15px}
+#authFoot .textlink{display:block;margin:0 0 8px;font-size:15px;text-align:left}
+#authFoot .primary+.textlink{margin-top:14px}
 #authDialog #directLogin{display:block;margin:0 0 14px;font-weight:600;font-size:15px}
 #mailPanel ol{margin:0 0 20px;padding:0;list-style:none;counter-reset:n}
 #mailPanel li{counter-increment:n;display:flex;gap:12px;margin:0 0 12px;font-size:15px;line-height:1.45}
@@ -500,7 +501,7 @@ button.primary:hover:not(:disabled),header .actions .primary:hover{background:va
 <div class=authField id=emailLabel hidden><label for=mailAddress>E-mail</label><input name=email id=mailAddress type=email required maxlength=254 autocomplete=email inputmode=email autocapitalize=none spellcheck=false placeholder="voce@exemplo.com" aria-describedby=mailAddressError disabled><small class=fieldError id=mailAddressError></small></div>
 <div class=authField id=userLabel><label for=username id=loginIdentifier>Usuário</label><input name=username id=username required maxlength=32 autocapitalize=none spellcheck=false autocomplete=username aria-describedby="userTip usernameError"><small id=userTip hidden>De 3 a 32 caracteres: letras sem acento, números, ponto, hífen ou sublinhado.</small><small class=fieldError id=usernameError></small></div>
 <div class=authField id=rescueLabel hidden><label for=accessCode>Código de recuperação</label><input id=accessCode autocomplete=off autocapitalize=none spellcheck=false maxlength=50 aria-describedby="accessCodeTip accessCodeError"><small id=accessCodeTip>São os 36 caracteres que você guardou ao criar a conta.</small><small class=fieldError id=accessCodeError></small></div>
-<div class=authField id=passwordLabel><div class=labelRow><label for=accessPass id=passTitle>Senha</label><button class=textlink type=button id=forgotPass onclick="accountDialog('reset')">Esqueci a senha</button></div><div class=passBox><input name=password id=accessPass type=password autocomplete=current-password required maxlength=128 aria-describedby=accessPassError><button type=button id=showPass aria-pressed=false aria-label="Mostrar senha" onclick="togglePass()">Mostrar</button></div><small class=fieldError id=accessPassError></small></div>
+<div class=authField id=passwordLabel><div class=labelRow><label for=accessPass id=passTitle>Senha</label><button class=textlink type=button id=forgotPass onclick="accountDialog('forgot')">Esqueci a senha</button></div><div class=passBox><input name=password id=accessPass type=password autocomplete=current-password required maxlength=128 aria-describedby=accessPassError><button type=button id=showPass aria-pressed=false aria-label="Mostrar senha" onclick="togglePass()">Mostrar</button></div><small class=fieldError id=accessPassError></small></div>
 <div class=authField id=repeatLabel hidden><label for=repeatPass>Repita a senha</label><input id=repeatPass type=password autocomplete=new-password maxlength=128 aria-describedby=repeatPassError><small class=fieldError id=repeatPassError></small></div>
 <ul id=passRules hidden><li id=ruleSize>Pelo menos 12 caracteres.</li><li id=ruleSame>As duas senhas são iguais.</li></ul>
 <div class=authField id="captchaBox" hidden>
@@ -520,9 +521,9 @@ button.primary:hover:not(:disabled),header .actions .primary:hover{background:va
 </div>
 </form>
 <div id=mailPanel hidden>
-<ol><li><span>Abra a mensagem de <b>no-reply@netlify.com</b>. Se não aparecer em alguns minutos, olhe o spam.</span></li><li><span>Toque no link da mensagem. Ela pode vir em inglês, como <b>Confirm your mail</b>.</span></li><li><span>Depois é só escolher seu usuário e sua senha.</span></li></ol>
-<button type=button class=primary id=resendMail onclick="accountDialog('email')">Pedir outro link</button>
-<small>São até 3 envios em 24 horas. Se você já tem conta com este e-mail, é só entrar.</small>
+<ol><li><span>Abra a mensagem de <b>no-reply@netlify.com</b>. Se não aparecer em alguns minutos, olhe o spam.</span></li><li><span>Toque no link da mensagem. Ela pode vir em inglês, como <b id=mailSubject></b>.</span></li><li><span id=mailNext></span></li></ol>
+<button type=button class=primary id=resendMail onclick="accountDialog(sentFor)">Pedir outro link</button>
+<small>São até 3 envios em 24 horas. <span id=mailTip></span></small>
 </div>
 <div id=accountPanel hidden>
 <div id=rescuePanel hidden>
@@ -540,6 +541,7 @@ button.primary:hover:not(:disabled),header .actions .primary:hover{background:va
 <a id=directLogin hidden href="https://arcoslab.netlify.app/#entrar" rel="noopener noreferrer">Abrir o acesso direto ↗</a>
 <button form=accessForm id=authSubmit class=primary>Entrar</button>
 <button class=textlink type=button id=authBack hidden></button>
+<button class=textlink type=button id=authAlt hidden></button>
 <small id=authPrivacy>Suas respostas e metas do catálogo ficam na nuvem. PDFs e planos importados ficam só neste navegador. A Netlify verifica o seu e-mail.</small>
 </div>
 </div></div></dialog>
@@ -852,11 +854,11 @@ async function refreshCaptcha(){
  }
 }
 
-let activationKey='',lastAddress='',resendAt=0,resendTimer=null
-function updateTicket(t){
- activationKey=t
+let activationKey='',resetKey=false,sentFor='email',lastAddress='',resendAt=0,resendTimer=null
+function updateTicket(t,reset=false){
+ activationKey=t;resetKey=!!t&&reset
  try{
-  if(t)sessionStorage.setItem('arcosAtivar',JSON.stringify({t,until:Date.now()+29*60000}))
+  if(t)sessionStorage.setItem('arcosAtivar',JSON.stringify({t,reset,until:Date.now()+29*60000}))
   else sessionStorage.removeItem('arcosAtivar')
  }catch{}
 }
@@ -880,7 +882,7 @@ function passRules(){
  el('ruleSame').className=first&&first===field('repeatPass')?'ok':''
 }
 function fieldProblem(id){
- const value=field(id),text=value.trim(),create=authMode==='register'||authMode==='reset'
+ const value=field(id),text=value.trim(),create=['register','reset','newpass'].includes(authMode)
  const mailOk=v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)
  if(id==='mailAddress')return !text?'Informe seu e-mail.':mailOk(text)?'':'Confira o e-mail. Exemplo: voce@exemplo.com'
  if(id==='username'){
@@ -919,15 +921,22 @@ function accountDialog(mode='login'){
  const dlg=el('authDialog')
  if(authReload){if(!dlg.open)dlg.showModal();return}
  const signed=!!account&&!sessionExpired
- if(mode==='register'&&!activationKey)mode='email'
- else if(mode==='email'&&activationKey)mode='register'
+ if(mode==='register'&&(!activationKey||resetKey))mode='email'
+ else if(mode==='newpass'&&!resetKey)mode='forgot'
+ else if(mode==='email'&&activationKey&&!resetKey)mode='register'
+ const typed=field('username').trim()
+ if(mode==='forgot'&&typed.includes('@'))lastAddress=typed
  authMode=mode
- const login=mode==='login',reset=mode==='reset',create=mode==='register',mail=mode==='email',sent=mode==='sent'
+ const login=mode==='login',reset=mode==='reset',create=mode==='register',forgot=mode==='forgot',fresh=mode==='newpass',signup=mode==='email',mail=signup||forgot,sent=mode==='sent'
+ if(mail)sentFor=mode
+ const forReset=sentFor==='forgot'
  const labels={
   login:['Que bom ter você de volta','Entre para continuar de onde parou.','Entrar'],
   reset:['Crie uma nova senha','Use o código de recuperação que você guardou ao criar a conta.','Salvar nova senha'],
+  forgot:['Esqueceu a senha?','Informe o e-mail da sua conta. Vamos enviar um link para você criar outra senha.','Enviar link'],
+  newpass:['Crie uma nova senha','Seu e-mail está confirmado. Ao salvar, você sai dos outros aparelhos.','Salvar nova senha'],
   email:['Crie sua conta','Comece pelo seu e-mail. Vamos enviar um link para confirmar que ele é seu.','Enviar link de confirmação'],
-  sent:['Confira seu e-mail','Se '+lastAddress+' puder receber um novo link, ele chega em alguns minutos.',''],
+  sent:['Confira seu e-mail',forReset?'Se houver uma conta com '+lastAddress+', o link chega em alguns minutos.':'Se '+lastAddress+' puder receber um novo link, ele chega em alguns minutos.',''],
   register:['Falta só escolher sua senha','Seu e-mail está confirmado. Escolha como você quer entrar no Arcos Lab.','Criar minha conta']
  }
  const [title,lead,submit]=labels[mode]
@@ -939,16 +948,16 @@ function accountDialog(mode='login'){
  el('authLead').textContent=signed?'Você entrou como '+account.user+'.':lead
  el('accessForm').hidden=el('authSubmit').hidden=signed||sent
  el('mailPanel').hidden=signed||!sent
- el('authTabs').hidden=signed||!login&&!mail
+ el('authTabs').hidden=signed||!login&&!signup
  el('tabLogin').setAttribute('aria-pressed',String(login))
- el('tabSignup').setAttribute('aria-pressed',String(mail))
- el('authSteps').hidden=signed||login||reset
+ el('tabSignup').setAttribute('aria-pressed',String(signup))
+ el('authSteps').hidden=signed||!signup&&!create&&(!sent||forReset)
  const step=create?2:sent?1:0
  Array.from(el('authSteps').children,(item,i)=>{
   item.className=i<step?'past':''
   if(i===step)item.setAttribute('aria-current','step');else item.removeAttribute('aria-current')
  })
- for(const [label,id,show] of [['userLabel','username',!mail],['passwordLabel','accessPass',!mail],['rescueLabel','accessCode',reset],['repeatLabel','repeatPass',reset||create],['emailLabel','mailAddress',mail]]){
+ for(const [label,id,show] of [['userLabel','username',!mail&&!fresh],['passwordLabel','accessPass',!mail],['rescueLabel','accessCode',reset],['repeatLabel','repeatPass',reset||create||fresh],['emailLabel','mailAddress',mail]]){
   const enabled=!signed&&!sent&&show
   el(label).hidden=!enabled;el(id).required=enabled;el(id).disabled=!enabled
  }
@@ -956,16 +965,23 @@ function accountDialog(mode='login'){
  el('loginIdentifier').textContent=login?'Usuário ou e-mail':'Usuário'
  el('username').maxLength=login?254:32
  el('userTip').hidden=!create
- el('passTitle').textContent=reset?'Nova senha':'Senha'
+ el('passTitle').textContent=reset||fresh?'Nova senha':'Senha'
  el('accessPass').autocomplete=login?'current-password':'new-password'
- el('passRules').hidden=!reset&&!create
+ el('passRules').hidden=!reset&&!create&&!fresh
  el('forgotPass').hidden=!login
  el('authSubmit').textContent=submit
  const back=el('authBack')
- back.hidden=signed||login||mail
- back.textContent=create?'Usar outro e-mail':sent?'Já tenho conta':'Voltar para entrar'
- back.onclick=()=>{if(create)updateTicket('');accountDialog(create?'email':'login')}
- el('authPrivacy').hidden=signed||!mail&&!create
+ back.hidden=signed||login||signup
+ back.textContent=create?'Usar outro e-mail':sent&&!forReset?'Já tenho conta':'Voltar para entrar'
+ back.onclick=()=>{if(create||fresh)updateTicket('');accountDialog(create?'email':'login')}
+ const alt=el('authAlt')
+ alt.hidden=signed||!forgot&&!reset
+ alt.textContent=forgot?'Usar o código de recuperação':'Receber um link por e-mail'
+ alt.onclick=()=>accountDialog(forgot?'reset':'forgot')
+ el('mailSubject').textContent=forReset?'Reset your password':'Confirm your mail'
+ el('mailNext').textContent=forReset?'Depois é só escolher a nova senha.':'Depois é só escolher seu usuário e sua senha.'
+ el('mailTip').textContent=forReset?'Não recebeu? Confira se este é o e-mail da sua conta.':'Se você já tem conta com este e-mail, é só entrar.'
+ el('authPrivacy').hidden=signed||!signup&&!create
  authNote('')
  el('accountPanel').hidden=el('regularPanel').hidden=!signed
  el('rescuePanel').hidden=true
@@ -978,7 +994,7 @@ function accountDialog(mode='login'){
  }else if(sent)resendClock()
  if(!dlg.open)dlg.showModal()
  // On touch screens, focusing a field would open the keyboard over the form.
- if(!signed&&!sent&&matchMedia('(pointer:fine)').matches)el(mail?'mailAddress':'username').focus()
+ if(!signed&&!sent&&matchMedia('(pointer:fine)').matches)el(mail?'mailAddress':fresh?'accessPass':'username').focus()
  else el('authTitle').focus({preventScroll:true})
  if(!signed&&!sent)refreshCaptcha()
  dlg.querySelector('.authMain').scrollTop=0
@@ -1010,7 +1026,7 @@ function closeAccount(){
 async function submitAccess(ev){
  ev.preventDefault()
  if(authWorking||!checkFields())return
- const mail=authMode==='email',user=field('username').trim(),password=field('accessPass'),code=field('accessCode').replace(/\s+/g,'')
+ const mail=authMode==='email'||authMode==='forgot',user=field('username').trim(),password=field('accessPass'),code=field('accessCode').replace(/\s+/g,'')
  if(mail)lastAddress=field('mailAddress').trim()
  const challenge=captchaFields()
  if(!challenge.captchaId){authNote('Aguarde o código de segurança ou solicite outro.');return}
@@ -1029,7 +1045,7 @@ async function submitAccess(ev){
   if(result.recovery){
    authReload=true
    el('authTitle').textContent='Guarde seu código'
-   el('authLead').textContent='Conta pronta, '+result.user+'. Este código é o único jeito de trocar a senha se você esquecer. Ele aparece só agora e substitui qualquer código anterior.'
+   el('authLead').textContent=(authMode==='register'?'Conta pronta, ':'Senha trocada, ')+result.user+'. Se um dia você perder o acesso ao seu e-mail, é com este código que troca a senha. Ele aparece só agora e substitui qualquer código anterior.'
    for(const id of ['authTabs','authSteps','authBack','authPrivacy','accessForm','authSubmit','regularPanel'])el(id).hidden=true
    el('accountPanel').hidden=el('rescuePanel').hidden=false
    el('rescueResult').value=result.recovery
@@ -1040,7 +1056,7 @@ async function submitAccess(ev){
  }catch(e){
   button.textContent=label
   if(appService&&!e.status)el('directLogin').hidden=false
-  if(e.status===403&&activationKey){updateTicket('');authWorking=false;accountDialog('email')}
+  if(e.status===403&&activationKey){const next=resetKey?'forgot':'email';updateTicket('');authWorking=false;accountDialog(next)}
   else refreshCaptcha()
   authNote(e.status?e.message:'Não consegui conectar. Confira sua internet e tente de novo.')
   el('authStatus').scrollIntoView?.({block:'nearest'})
@@ -1104,14 +1120,14 @@ async function loadAccount(){
   location.replace('https://arcoslab.netlify.app/ativar.html'+entry)
   return
  }
- const activation=entry.match(/^#ativar=([A-Za-z0-9_-]{43})$/)
+ const activation=entry.match(/^#(ativar|senha)=([A-Za-z0-9_-]{43})$/)
  if(activation){
   history.replaceState(null,'',location.pathname+location.search)
-  updateTicket(activation[1])
+  updateTicket(activation[2],activation[1]==='senha')
  }else{
   try{
    const v=JSON.parse(sessionStorage.getItem('arcosAtivar'))
-   if(v?.until>Date.now()&&/^[A-Za-z0-9_-]{43}$/.test(v.t))activationKey=v.t
+   if(v?.until>Date.now()&&/^[A-Za-z0-9_-]{43}$/.test(v.t)){activationKey=v.t;resetKey=v.reset===true}
    else updateTicket('')
   }catch{}
  }
@@ -1140,8 +1156,8 @@ async function loadAccount(){
  try{checkLogin=sessionStorage.getItem('arcosConfirmarEntrada')==='1';sessionStorage.removeItem('arcosConfirmarEntrada')}catch{}
  if(activation&&account){
   updateTicket('');accountDialog()
-  authNote('Já existe um usuário conectado. Para ativar outra conta, saia e solicite um novo link.')
- }else if((activation||activationKey&&!loginRoute&&!signupRoute)&&!account)accountDialog('register')
+  authNote('Já existe um usuário conectado. Para usar o link, saia da conta e peça outro.')
+ }else if((activation||activationKey&&!loginRoute&&!signupRoute)&&!account)accountDialog(resetKey?'newpass':'register')
  else if(signupRoute)accountDialog('email')
  else if(loginRoute||checkLogin&&!account)accountDialog()
  if(checkLogin&&!account){

@@ -9,7 +9,10 @@ function stale(){
  el('again').hidden=false;button.hidden=true
 }
 if(!confirm&&!recovery||[...hash.keys()].some(k=>!['confirmation_token','recovery_token','type'].includes(k))||!!confirm===!!recovery)stale()
-else button.disabled=false
+else{
+ button.disabled=false
+ if(recovery)el('hint').textContent='Se foi você que pediu este link, toque no botão. Depois é só escolher sua senha.'
+}
 let authorized=false, resume=null
 button.onclick=async()=>{
  button.disabled=true
@@ -54,7 +57,7 @@ button.onclick=async()=>{
   }
   resume=null
   await Promise.race([logout().catch(()=>{}),new Promise(r=>setTimeout(r,3000))])
-  location.replace('https://arcoslab.com/?acesso=1#ativar='+data.ticket)
+  location.replace('https://arcoslab.com/?acesso=1#'+(data.reset?'senha=':'ativar=')+data.ticket)
  }catch{
   if(!authorized){
    el('headline').textContent='Não foi possível confirmar o e-mail'
