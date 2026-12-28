@@ -7,5 +7,9 @@
     "@netlify/functions": "latest",
     "@netlify/identity": "latest",
     "esbuild": "^0.25.12"
+  },
+  "scripts": {
+    "build": "node cloudflare/build.cjs",
+    "test": "npm run build && node cloudflare/test.mjs"
   }
 }

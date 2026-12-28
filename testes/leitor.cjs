@@ -79,8 +79,8 @@ const ok=(v,nome)=>{assert.ok(v,nome);passou++}
   await semRolagem(pg,'figura '+w)
   /* Vestibular */
   await pg.goto('about:blank');await pg.goto(base+'/#medicina-provas');await pg.waitForSelector('#vestCards article')
-  await pg.evaluate(()=>vStartPaper(examLists.medicina[13].prova));await pg.waitForSelector('.qOpcao img')
-  ok(!await pg.locator('#vLetters').isVisible()&&!await pg.locator('#vTopics iframe').count()&&!pg.pdfs.length,'sem PDF no vestibular '+w)
+  await pg.evaluate(()=>vBookStart(13,138));await pg.waitForSelector('.qOpcao img')
+  ok(!await pg.locator('#vTopics .vBody').count()&&!await pg.locator('#vTopics iframe').count()&&!pg.pdfs.length,'sem PDF no vestibular '+w)
   await semRolagem(pg,'vestibular '+w)
   await pg.locator('.qOpcao input').first().focus();await pg.keyboard.press('Space');await pg.keyboard.press('ArrowDown');await pg.keyboard.press('Enter')
   ok(await pg.locator('.qMotivo').count()===5&&await pg.locator('#vContinue').isVisible(),'resposta só pelo teclado no vestibular')
@@ -101,18 +101,37 @@ const ok=(v,nome)=>{assert.ok(v,nome);passou++}
   await pg.locator('#onlyText').check();await pg.waitForSelector('.qOpcao')
   ok(await pg.evaluate(()=>pool().length)===1,'filtro de texto completo')
   /* Idiomas com progresso separado */
-  await pg.evaluate(()=>{showExams('medicina-provas');vStartPaper(examLists.medicina[6].prova)});await pg.waitForSelector('#vTopics .qOpcao')
+  await pg.evaluate(()=>{showExams('medicina-provas');vBookStart(6,1)});await pg.waitForSelector('#vTopics .qOpcao')
   ok((await pg.locator('#vTopics .qEnunciado').textContent()).includes('inglês'),'inglês')
-  await pg.locator('#vTopics select').selectOption('espanhol');await pg.waitForFunction(()=>document.querySelector('#vTopics .qEnunciado')?.textContent.includes('espanhol'))
+  await pg.getByLabel('Língua estrangeira').selectOption('espanhol');await pg.waitForFunction(()=>document.querySelector('#vTopics .qEnunciado')?.textContent.includes('espanhol'))
   await pg.locator('#vTopics .qOpcao label').first().click();await pg.locator('#vTopics .qEnviar').click()
   assert.deepEqual(await pg.evaluate(()=>Object.keys(vCache)),['6-1-es']);passou++
+  assert.deepEqual(pg.erros,[]);await pg.context().close()
+ }
+ { /* Recursos da versão do Cloudflare com a questão em texto: simulado, metas, histórico, comentários e provas novas. */
+  const pg=await nova(390)
+  await pg.goto(base+'/#medicina');await pg.waitForFunction(()=>typeof el==='function'&&!el('vest').hidden&&!booting)
+  await pg.evaluate(()=>{profileStore.setItem('arcosVestTemas1',JSON.stringify({'13-91':{ok:0}}));vGo('desempenho')})
+  ok(await pg.evaluate(()=>vState().legacy['13-91'].ok)===0&&await pg.locator('#bErrors').isEnabled(),'treino antigo entra na revisão de erros')
+  await pg.locator('#bCount').fill('7');await pg.locator('#bGoal button').click();ok(await pg.evaluate(()=>vState().goals.medicina.n)===7,'meta salva')
+  await pg.evaluate(()=>{const q=vPool().get('13-138');vRound([q],'Simulado',10)});await pg.waitForSelector('#vTopics .qOpcao')
+  ok(await pg.locator('.bTimer').isVisible(),'cronômetro com questão em texto')
+  await pg.locator('#vTopics .qOpcao label').first().click();await pg.locator('#vTopics .qEnviar').click();await pg.waitForSelector('[data-again]')
+  ok(await pg.evaluate(()=>vState().events.length===1&&vState().events[0].id==='13-138'&&vState().events[0].pick==='A'),'simulado registra uma resposta no histórico')
+  await pg.evaluate(()=>vGo('desempenho'));ok((await pg.locator('.bLog').first().textContent()).includes('Questão 138'),'resposta aparece no desempenho')
+  await pg.reload();await pg.waitForFunction(()=>typeof el==='function'&&!booting)
+  ok(await pg.evaluate(()=>vState().events.length===1&&vState().goals.medicina.n===7),'histórico e meta mantidos após recarregar')
+  assert.deepEqual(await pg.evaluate(()=>{const q={id:'13-137',paper:examLists.medicina[13]};return Object.keys(vestNotes(q,'B')||{})}),[...'ABCDE']);passou++
+  await pg.evaluate(()=>{const p={lote:199,areas:['medicina'],instituicao:'Amostra',ano:'2000',etapa:'Teste',descricao:'Amostra',prova:'https://exemplo.invalid/a.pdf',gabarito:'https://exemplo.invalid/a.pdf',fonte:'https://exemplo.invalid/',inicio:11,respostas:'ABX',espanhol:'BBX',inicioEspanhol:11,temas:{bio:'11-12'},paginas:[2,2,2],paginasEspanhol:[3]};examLists.medicina.push(p);vCatalog.push([199,p.temas,p.paginas,p.paginasEspanhol,p]);vBookStart(examLists.medicina.length-1)})
+  assert.deepEqual(await pg.evaluate(()=>vSession.items.map(q=>[q.id,q.language])),[['199-11',true],['199-12',false]]);passou++
+  await pg.waitForSelector('.vBody .vFile');ok(await pg.locator('#vTopics .qAviso').count()===1,'prova nova sem texto cai na leitura automática com aviso')
   assert.deepEqual(pg.erros,[]);await pg.context().close()
  }
  { /* Sem lotes publicados, tudo continua como antes. */
   const pg=await nova(390,false);await abrir(pg,[FGV+'-1']);await pg.waitForSelector('#answers button')
   await pg.locator('#answers button').first().click();ok(await pg.locator('#explain .option').count()===5,'fluxo antigo preservado')
-  await pg.evaluate(()=>{showExams('administracao');vStart('mat')});await pg.locator('.vOpts button').first().click()
-  ok(await pg.locator('.vOpts .good').count()===1,'letras do vestibular preservadas')
+  await pg.evaluate(()=>{showExams('administracao');vStart('mat')});await pg.waitForSelector('.vBody .vFile')
+  ok(await pg.locator('#vTopics .qAviso').isVisible()&&await pg.locator('.vOriginal').isVisible(),'pendente do vestibular avisa e oferece o original')
   assert.deepEqual(pg.erros,[]);await pg.context().close()
  }
  if(process.env.PDFJS){ /* Prova pessoal: PDF de amostra em duas colunas, lido só no navegador. */
