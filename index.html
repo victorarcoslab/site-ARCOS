@@ -442,7 +442,7 @@ button.primary:hover:not(:disabled),header .actions .primary:hover{background:va
 <p id=authLead></p>
 <form id=accessForm method=post action="/api/conta" autocomplete=on>
 <label id=emailLabel hidden>E-mail<input name=email id=mailAddress type=email required maxlength=254 autocomplete=email inputmode=email autocapitalize=none spellcheck=false placeholder="voce@exemplo.com" disabled></label>
-<label id=userLabel>Usuário<input name=username id=username required maxlength=32 minlength=3 pattern="[a-zA-Z0-9][a-zA-Z0-9._\-]{2,31}" autocapitalize=none spellcheck=false autocomplete=username placeholder="Seu nome de usuário"></label>
+<label id=userLabel><span id="loginIdentifier">Usuário</span><input name=username id=username required maxlength=32 minlength=3 pattern="[a-zA-Z0-9][a-zA-Z0-9._\-]{2,31}" autocapitalize=none spellcheck=false autocomplete=username placeholder="Seu nome de usuário"></label>
 <small id=userTip hidden>De 3 a 32 caracteres. Use letras sem acento, números, ponto, hífen ou sublinhado.</small>
 <label id=rescueLabel hidden>Código de recuperação<input id=accessCode autocomplete=off autocapitalize=none spellcheck=false placeholder="Código recebido no cadastro" maxlength=50></label>
 <label id=passwordLabel><span id=passTitle>Senha</span><input name=password id=accessPass type=password autocomplete=current-password required minlength=12 maxlength=128 placeholder="Pelo menos 12 caracteres"></label>
@@ -466,7 +466,7 @@ button.primary:hover:not(:disabled),header .actions .primary:hover{background:va
 </form>
 <div id=mailPanel hidden>
 <p>Abra a mensagem de <b>no-reply@netlify.com</b> e clique em <b>Confirm your mail</b> para continuar. Se já tinha confirmado o endereço, você pode receber um link de recuperação.</p>
-<small>Confira também o spam. Se a conta já estiver ativa, entre com seu usuário e senha. Para outro envio, aguarde 15 minutos. São permitidos até 3 por dia.</small>
+<small>Confira também o spam. Se a conta já estiver ativa, use o usuário ou e-mail e a senha. Para outro envio, aguarde 15 minutos. São permitidos até 3 por dia.</small>
 <button type=button class=primary onclick="accountDialog('login')">Ir para o login</button>
 <button type=button class=textlink onclick="accountDialog('email')">Corrigir e-mail ou pedir outro link</button>
 </div>
@@ -813,7 +813,7 @@ function accountDialog(mode='login'){
  authMode=mode
  const login=mode==='login',reset=mode==='reset',create=mode==='register',link=mode==='link',mail=mode==='email',sent=mode==='sent',old=!!previousName
  const labels={
-  login:['Entrar','Acesse o histórico e continue de onde parou.','Entrar'],
+  login:['Entrar','Use seu nome de usuário ou o e-mail confirmado no Arcos Lab.','Entrar'],
   reset:['Recuperar conta','Use seu usuário e o código de recuperação que recebeu ao criar a conta.','Redefinir senha'],
   email:[old?'Confirme seu e-mail':'Criar conta',old?'Seu histórico foi preservado. Confirme o e-mail e escolha “Vincular conta antiga” para continuar.':'Primeiro, confirme um e-mail que você usa. Você vai escolher seu usuário e senha depois de abrir o link.','Enviar link de confirmação'],
   sent:['Confira seu e-mail','Se o endereço puder receber um novo link, ele será enviado para '+lastAddress+'.',''],
@@ -833,6 +833,12 @@ function accountDialog(mode='login'){
  }
  if(mail)el('mailAddress').value=lastAddress
  if((link||reset)&&old)el('username').value=previousName
+ const identifier=el('username')
+ el('loginIdentifier').textContent=login?'Usuário ou e-mail':'Usuário'
+ identifier.maxLength=login?254:32
+ identifier.placeholder=login?'Seu usuário ou e-mail confirmado':'Seu nome de usuário'
+ if(login)identifier.removeAttribute('pattern')
+ else identifier.pattern='[a-zA-Z0-9][a-zA-Z0-9._\\-]{2,31}'
  el('userTip').hidden=!create
  el('passTitle').textContent=reset?'Nova senha':'Senha'
  el('accessPass').autocomplete=login||link?'current-password':'new-password'

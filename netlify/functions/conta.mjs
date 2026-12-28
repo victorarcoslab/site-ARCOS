@@ -134,7 +134,7 @@ const derive=promisify(scrypt)
 const token=()=>randomBytes(32).toString('base64url')
 const cookie='__Host-arcos_estudo'
 const userQuery='SELECT a.id,a.usuario,a.versao,a.dados FROM arcos_alunos a JOIN arcos_sessoes s ON s.aluno=a.id WHERE s.chave=$1 AND s.expira>now() AND a.confirmado_em IS NOT NULL'
-const authError='Confira o usuário e a senha ou use o código de recuperação.'
+const authError='Confira o usuário ou e-mail e a senha. Se precisar, use o código de recuperação.'
 const unauthorized='A sessão mudou ou expirou. Entre novamente.'
 async function secret(pass,salt=token()){
  const buf=await derive(pass.normalize('NFC'),salt,64,{N:131072,r:8,p:1,maxmem:192*1024*1024})
@@ -155,7 +155,7 @@ async function throttle(db,bucket,max){
  return rows[0].n>max
 }
 const badProof='Seu link não é mais válido. Solicite outro e-mail de confirmação.'
-const boundEmail='Este e-mail já está vinculado. Entre com seu usuário e senha.'
+const boundEmail='Este e-mail já está vinculado. Entre com seu usuário ou e-mail e a senha.'
 const unavailable='O envio de confirmações está indisponível agora. Tente de novo em alguns minutos.'
 function cleanMail(address){
  if(typeof address!=='string')return ''
@@ -227,9 +227,14 @@ async function proof(db,ip){
 }
 async function access(db,input,ip,previous){
  const {action,password,code,ticket}=input,user=String(input.user||'').trim().toLowerCase()
- if(!/^[a-z0-9][a-z0-9._-]{2,31}$/.test(user))return send(400,'Use de 3 a 32 letras sem acento, números, ponto, hífen ou sublinhado. Comece por letra ou número.')
+ const byMail=action==='login'&&user.includes('@')
+ if(byMail&&!cleanMail(user))return send(400,'Confira o endereço de e-mail.')
+ if(!byMail&&!/^[a-z0-9][a-z0-9._-]{2,31}$/.test(user))return send(400,'Use de 3 a 32 letras sem acento, números, ponto, hífen ou sublinhado. Comece por letra ou número.')
  if(typeof password!=='string'||password.length<12||password.length>128||!password.trim())return send(400,'Use uma senha de 12 a 128 caracteres.')
- if(await throttle(db,'ip:'+ip,40)||await throttle(db,'nome:'+user,12))return send(429,'Aguarde dez minutos antes de tentar novamente.')
+ if(await throttle(db,'ip:'+ip,40))return send(429,'Aguarde dez minutos antes de tentar novamente.')
+ const emailAccount=byMail?(await db.query('SELECT id,usuario,senha,anterior FROM arcos_alunos WHERE email_hash=$1 AND confirmado_em IS NOT NULL AND NOT anterior',[hash(cleanMail(user))])).rows[0]:null
+ const bucket=byMail&&!emailAccount?'login-mail:'+hash(user):'nome:'+(emailAccount?.usuario??user)
+ if(await throttle(db,bucket,12))return send(429,'Aguarde dez minutos antes de tentar novamente.')
  const recovery=randomBytes(18).toString('hex')
  const verified=typeof ticket==='string'&&/^[a-zA-Z0-9_-]{43}$/.test(ticket)
  let row
@@ -255,7 +260,7 @@ async function access(db,input,ip,previous){
    if(!row)return send(403,badProof)
   }
  }else{
-  const existing=(await db.query('SELECT id,usuario,senha,anterior FROM arcos_alunos WHERE usuario=$1',[user])).rows[0]
+  const existing=byMail?emailAccount:(await db.query('SELECT id,usuario,senha,anterior FROM arcos_alunos WHERE usuario=$1',[user])).rows[0]
   const result=await secret(password,existing?.senha.split(':')[0])
   if(!existing||!same(result,existing.senha))return send(401,authError)
   if(existing.anterior){
@@ -271,7 +276,7 @@ async function access(db,input,ip,previous){
  }
  const session=token()
  await db.query('DELETE FROM arcos_sessoes WHERE chave=$1 OR expira<=now()',[previous])
- await db.query('DELETE FROM arcos_tentativas WHERE alvo=$1 OR vence<=now()',[hash('nome:'+user)])
+ await db.query('DELETE FROM arcos_tentativas WHERE alvo=$1 OR vence<=now()',[hash(bucket)])
  await db.query('INSERT INTO arcos_sessoes(chave,aluno) VALUES($1,$2)',[hash(session),row.id])
  return send(200,{...profile(row),recovery:action==='login'?undefined:recovery},session)
 }
