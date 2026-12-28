@@ -1,4 +1,389 @@
 {
+ "v151-1": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Não há enredo nem personagens de ficção, como num conto. O autor comenta um fato real, a entrega de pizza.",
+   "B": "A notícia informa com neutralidade. Aqui há opinião e graça, como em “neurotizam os motoristas fazendo bibibi”.",
+   "C": "A resenha avalia uma obra, como livro ou filme. O texto parte de um hábito das cidades, não de uma obra.",
+   "D": "O autor não é imparcial: critica os motoboys, brinca com a solução e conclui com humor. Isso afasta a ideia de imparcialidade.",
+   "E": "O texto parte de algo cotidiano, a pizza entregue em casa, e o comenta com leveza até o trocadilho final “acabar em pizza”. São traços de crônica."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-2": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O primeiro parágrafo mostra consumidores que ignoram os transtornos por causa do prazer da pizza. O “Mas” opõe a esse interesse imediato a tecnologia, que se preocupa.",
+   "B": "“Mas” indica oposição, não concordância. A frase também não justifica o despropósito: ela introduz a solução.",
+   "C": "O segundo parágrafo faz o contrário: passa a listar as vantagens da entrega por drone.",
+   "D": "O primeiro parágrafo não trata da importância da tecnologia. Ele descreve os problemas causados pelos motoboys.",
+   "E": "Há oposição, mas as frases anteriores não negam a necessidade de tecnologia. Elas falam do descaso dos consumidores."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-3": {
+  "resposta": "A",
+  "motivos": {
+   "A": "“Fofa e quentinha” traz um diminutivo afetivo e o tom de conversa do dia a dia, marcas do registro coloquial.",
+   "B": "“Comprometer um veículo” e os dados de peso em quilos formam uma frase de registro formal, com argumento objetivo.",
+   "C": "A frase expõe um problema com vocabulário neutro e estrutura da norma-padrão, sem marca de fala informal.",
+   "D": "“Fiação aérea” e “não é favorável a” são escolhas formais, próximas da linguagem técnica.",
+   "E": "A construção com “graças a” e “são os satélites que” é cuidada e segue a norma-padrão, sem coloquialismo."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-4": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A peça fala sobre crianças, não com elas: pede documento do responsável legal. O objetivo central é valorizar o RG infantil e explicar como obtê-lo.",
+   "B": "O texto se dirige a quem pode providenciar o documento. Explica por que o RG infantil importa e informa documentos, custo e agendamento.",
+   "C": "O público está certo, mas o Zé Gotinha aparece como figura conhecida das crianças. A campanha é de identificação, não de vacinação.",
+   "D": "Uma criança desaparecida não seria o leitor da peça. O RG é apresentado como prevenção, e não há convite à vacinação.",
+   "E": "O texto não convoca para a vacinação. O aplicativo aparece só como meio de agendar o atendimento."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-5": {
+  "resposta": "D",
+  "motivos": {
+   "A": "É o contrário: para Pessoa, a escrita segue regras próprias da cultura, e para Perini ela precisa ser aprendida na escola.",
+   "B": "Perini diz que a escrita não é a língua materna, mas não a chama de menos importante. Pessoa a considera essencial à civilização.",
+   "C": "Os dois separam fala e escrita. Pessoa afirma que elas obedecem a regras “essencialmente diferentes”.",
+   "D": "Para Pessoa, a fala segue a maioria, enquanto a escrita conserva formas justas. Para Perini, ela é a língua aprendida na escola, comum a vários países. Nos dois casos, é mais estável que o uso cotidiano.",
+   "E": "Nenhum dos dois fala em língua pura. Eles distinguem usos e funções, não graus de pureza."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-6": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A autora não opõe a precisão da escrita à fala: seu texto escrito traz marcas da oralidade. A associação com Pessoa está trocada.",
+   "B": "Perini diz que o vernáculo brasileiro não é usado em Portugal nem na África. A alternativa afirma o contrário.",
+   "C": "Para Pessoa, pedantismo é usar formas da escrita na conversa. Ele não aplica essa crítica à fala espontânea.",
+   "D": "Trechos como “Fui na delegacia” aproximam a escrita da fala, o fenômeno natural de Pessoa. Também correspondem ao vernáculo que, segundo Perini, é desprezado.",
+   "E": "Pessoa associa as formas “justas e até obrigatórias” à escrita, não à fala. E Perini critica o desprezo à língua materna, em vez de sugeri-lo."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-7": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto oferece escolhas ao usuário, como apelido, telefone e local de trabalho. Não descreve um campo de ação limitado.",
+   "B": "Não há obrigação de expor os dados. A página serve justamente para escolher o que os outros veem.",
+   "C": "O usuário altera apenas as próprias informações, não as de outras pessoas.",
+   "D": "O texto afirma que é possível escolher o que é exibido. O controle depende da decisão do usuário, não está fora dela.",
+   "E": "“É possível escolher quais informações as outras pessoas veem” resume a ideia: o usuário decide o que mostrar e, com isso, influencia sua interação."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-8": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A tirinha não fala em diferenças que desaparecem. A personagem vê a internet como lugar de conflito e engano.",
+   "B": "Ela entra na rede para “fazer inimigos” e diz que ali se fazem “amigos de trouxa”. Para ela, amizade verdadeira na internet é pouco provável.",
+   "C": "A primeira fala mostra gosto por criar inimigos. Nada sugere que eles percam força.",
+   "D": "É o oposto do que ela pensa: os supostos amigos são feitos de trouxa.",
+   "E": "“Fazer de trouxa” é enganar. A fala indica que as pessoas são mais enganadas na internet, não menos."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-9": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O último parágrafo troca a emoção pela explicação com vapor d’água e pressão. E Os Sertões é anterior ao Modernismo.",
+   "B": "O autor não suaviza a seca, que chama de flagelo e desgraça. A obra também não pertence ao Regionalismo de 30.",
+   "C": "Euclides explica a experiência das pedras de sal pela umidade do ar e pelas depressões barométricas. O olhar científico sobre um problema do país é marca do Pré-Modernismo.",
+   "D": "Ele reconhece o “estigma supersticioso”, mas diz que a prática “tem base positiva”. Busca uma razão física para ela, sem aderir à superstição.",
+   "E": "A análise não é ingênua, pois recorre a conceitos de meteorologia. Além disso, a obra é de 1902, muito antes do Pós-Modernismo."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-10": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O sertanejo não foge logo: percorre as terras, busca várzeas melhores para o gado e faz a experiência de Santa Luzia. Une fé e observação para resistir.",
+   "B": "Ele observa o meio para sobreviver, não por curiosidade, e em nenhum momento o despreza.",
+   "C": "Não há descontrole. O texto o mostra precavido, resignado e ativo, mudando os rebanhos de lugar.",
+   "D": "Ele não é descrente: consulta a Providência no dia de Santa Luzia, conforme o costume dos avós.",
+   "E": "O texto fala em espera “resignada”, não em revolta. E suas soluções não se separam da fé, como mostra o ritual das pedras de sal."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-11": {
+  "resposta": "A",
+  "motivos": {
+   "A": "“Lhe” retoma o sertanejo, a quem os sintomas da seca aparecem. “O” retoma “o prelúdio da desgraça”, que ele vê se acentuar até dezembro.",
+   "B": "Quem percebe os sintomas é o sertanejo, não o narrador. E o que se acentua não é uma pessoa, é o prelúdio da desgraça.",
+   "C": "O primeiro referente está certo, mas “vê-o acentuar” fala de algo que cresce até dezembro, o que não se aplica ao narrador.",
+   "D": "O segundo referente está certo, mas os sintomas são da seca e surgem para alguém: o sertanejo.",
+   "E": "O narrador não participa da cena. E o “inverno benfazejo” só aparece adiante, como possibilidade ligada às pedras de sal."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-12": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A malha segue uma ordem geométrica, não o caos. As formas aumentam os efeitos de luz em vez de minimizá-los.",
+   "B": "A imagem é fixa, mas a variação dos quadrados cria relevo e vibração quando alguém a observa. É o princípio da Op Art.",
+   "C": "O foco não é uma contradição entre claro e escuro. O contraste serve para produzir ilusão de volume e movimento.",
+   "D": "O efeito buscado é o de movimento, não o de imobilidade. E ele nasce da variação das formas, não só da semelhança.",
+   "E": "A obra sugere dinamismo, e não estaticidade. A base é uma malha regular que vai se deformando."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-13": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Reconhecer que tudo passa não acalma o poeta. As perguntas do soneto mostram inquietação.",
+   "B": "O soneto pergunta sobre a inconstância deste mundo e não propõe fuga para o transcendental. A pintura mostra uma cena crua de violência.",
+   "C": "Luz e sombra na tela e, no poema, dia e noite, alegria e tristeza, firmeza e inconstância. O contraste expressa os conflitos do homem barroco.",
+   "D": "O Barroco prefere tensão e exagero a equilíbrio e concisão. As duas obras são dramáticas.",
+   "E": "Há melancolia no poema, mas desencanto pela vida não é o que une as obras. O traço comum visível é o jogo de opostos."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-14": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Essa é a informação já conhecida. O texto a apresenta com “Não é novidade para quem já acompanhou o desenvolvimento de um bebê”.",
+   "B": "A novidade vem depois de “Agora, uma equipe...”: os filhotes de sagui também aprimoram a comunicação ao interagir com os pais.",
+   "C": "O estudo não destaca rapidez para começar a se comunicar com os pais. Ele mostra que a interação acelera o desenvolvimento.",
+   "D": "Os filhotes emitiam o “fi” mesmo longe dos pais. A presença deles acelera a evolução, não é condição para o som existir.",
+   "E": "A comparação é um recurso do texto. O resultado novo é a melhora da comunicação dos saguis pela interação."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-15": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Um fato concluído pediria o pretérito perfeito, “chorou”. “Choraria” não afirma que o choro ocorreu.",
+   "B": "O choro de um bebê naquela situação é plausível. A forma verbal não indica algo absurdo ou inacreditável.",
+   "C": "O futuro do pretérito indica o que aconteceria em certa condição: um bebê, se estivesse naquela situação, choraria.",
+   "D": "Uma ordem usaria o imperativo, como “chore”. O trecho apenas compara situações.",
+   "E": "O presente seria “chora”. A forma em -ria projeta uma situação imaginada."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-16": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A referência indica onde e quando o estudo saiu. Citar uma revista científica dá credibilidade à notícia.",
+   "B": "Citar a publicação não livra os pesquisadores de responsabilidade. Mostra de onde veio a informação.",
+   "C": "A referência não garante ausência de erros. Apenas identifica a fonte dos dados.",
+   "D": "Nada no texto levanta suspeita sobre os resultados. A citação produz o efeito contrário, de confiança.",
+   "E": "O leitor até pode procurar a revista, mas a função principal dos parênteses é informar a fonte, não convidar a outras leituras."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-17": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O poema rejeita o formalismo e o virtuosismo. Tem versos livres e vocabulário simples, como “chicote-queimado”.",
+   "B": "O tom é de conversa, com saudade da infância, e os versos e as estrofes têm tamanhos variados. São marcas do Modernismo.",
+   "C": "Os versos não alternam redondilhas: variam de uma só palavra a linhas longas. E a linguagem é mais direta que metafórica.",
+   "D": "A linguagem é coloquial, não erudita. Além disso, verso livre e métrica rigorosa são ideias que se excluem.",
+   "E": "Não há rima regular nem métrica fixa. E o tom é de nostalgia, não apenas de alegria."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-18": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O poeta não tenta convencer nem culpar a cidade. Ele a recorda com carinho.",
+   "B": "A função fática serve para testar ou manter o contato, como em “alô”. O poema se concentra nas lembranças.",
+   "C": "O eu lírico não se afasta da subjetividade. Fala de si: “Recife da minha infância”, “onde eu brincava”.",
+   "D": "A primeira pessoa, as lembranças e o tom nostálgico colocam os sentimentos do eu lírico no centro. É a função emotiva.",
+   "E": "O poema comenta a língua do povo em alguns versos, mas não descreve o próprio ato de escrever. O centro é a memória afetiva."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-19": {
+  "resposta": "E",
+  "motivos": {
+   "A": "“Vós bem sabeis” e “o não dissemos” são formas antigas e solenes, próximas da sintaxe lusitana que o poema critica.",
+   "B": "“Atônita” e “eventual cavalheiro” dão à frase um tom formal, distante da fala popular.",
+   "C": "“Encontrá-la-íamos” é uma mesóclise, forma que quase não existe na fala brasileira.",
+   "D": "“Tomar o pulso ao homem” e “ocasiões de aparato” pertencem a um registro literário e antigo.",
+   "E": "“Me divirto” no início da frase e “molha elas” são usos comuns na fala do Brasil. É a “língua certa do povo” de que o poema trata."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-20": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A campanha não procura acalmar motoristas. Ela pressiona o governo a consertar as ruas.",
+   "B": "Os tuítes são dirigidos ao governo, não feitos por ele. A iniciativa parte de uma campanha publicitária.",
+   "C": "Os sensores transformam o problema em mensagens enviadas ao governo. A tecnologia aproxima a queixa da população de quem administra a cidade.",
+   "D": "O buraco “reclama” como recurso de humor, mas a queixa é a dos moradores. O interesse deles não fica de lado.",
+   "E": "O tom é bem-humorado, de pressão por melhorias. Não há oposição ferrenha nem se discute o valor dos gastos."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-21": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O relógio e a frase “Nem todos nós temos o mesmo tempo” mostram a urgência de quem precisa de sangue. O doador pode esperar; o receptor, não.",
+   "B": "O cartaz não fala em desinteresse de quem recebe. A falta que ele aponta é de tempo.",
+   "C": "O apelo é para doar, e o relógio sugere pressa. Não se diz que cada um deve escolher com calma o momento.",
+   "D": "O texto convida com “Doe vida. Doe sangue.”. Não defende tornar a doação obrigatória.",
+   "E": "O sentido é o oposto: o tempo faz diferença, e por isso a doação é urgente."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-22": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A evasão aparece como fragilidade do programa, não como prova de desinteresse geral dos alunos.",
+   "B": "O texto afirma que o país nunca definiu “uma verdadeira política pública” para a questão. É essa falta que explica a permanência do problema.",
+   "C": "O autor critica justamente a ausência de objetivos de longo prazo e de avaliação dos resultados.",
+   "D": "A crise econômica é citada como contexto que exige avaliar melhor o programa. Não é apontada como a causa do analfabetismo.",
+   "E": "Não saber ler e escrever é a definição do problema, não a sua causa."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-23": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O grito manda calar, mas os anjos não expressam decepção forçada nem isso cabe à traça, que responde contrariada.",
+   "B": "O grito não é só intransigência, e a fala dos anjos vem com risos, não com susto. A traça também não está indiferente.",
+   "C": "“Cala a boca!!” intimida o Grilo. “Você não existe!” acompanha as gargalhadas dos anjos, em tom de zombaria. “Nenhuma!” é a negação irritada da traça esmagada na tela.",
+   "D": "O grito não expressa espanto, e os anjos riem em vez de ficar perplexos. A resposta da traça é enfática, não de descaso.",
+   "E": "O grito até é mal-educado, mas o desinteresse não aparece na traça: ela nega com força qualquer vantagem do livro digital."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-24": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O poema contrasta modos de vida, mas não ataca a cidade por vestir ou comer mal. É lá que estão os banquetes e a casaca.",
+   "B": "O tom não é de sátira que une campo e cidade. O poema marca a diferença: “um Brasi diferente do Brasí das capitá”.",
+   "C": "O poeta tem orgulho do gibão, do bode seco e do feijão. Não há lamento sobre a vida simples.",
+   "D": "O texto não busca integração. Define o Brasil caboclo como “sem mistura de instrangero”.",
+   "E": "O poema valoriza roupa, comida e fala do interior. Nos versos finais, denuncia que o caboclo serve “de iscada” para os homens de posição na eleição."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-25": {
+  "resposta": "B",
+  "motivos": {
+   "A": "“Um Brasi nacioná” tem sentido direto. O poema se apoia mais em descrições concretas do que em figuras.",
+   "B": "As palavras são grafadas como se falam na região: “Caboco”, “capitá”, “liforme”. O registro regional é parte da identidade do cordel.",
+   "C": "O verso valoriza o que é nacional, mas não defende limpar a língua de estrangeirismos.",
+   "D": "“Cum os home” reproduz a fala popular e é compreendido sem dificuldade. Não atrapalha a comunicação.",
+   "E": "As formas citadas são variações da fala, não corrupção da língua. Essa ideia repete um preconceito linguístico."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-26": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A lucrou, mas não sozinho. C comprou por cerca de 410 × 4,0 = R$ 1.640 e vendeu por cerca de 590 × 3,2 = R$ 1.888.",
+   "B": "B teve prejuízo: comprou por cerca de 850 × 2,4 = R$ 2.040 e vendeu por cerca de 410 × 4,0 = R$ 1.640.",
+   "C": "B não lucrou. A alta do dólar não compensou a queda do bitcoin de cerca de 850 para 410 dólares.",
+   "D": "Multiplicando a cotação do bitcoin pela do dólar, A foi de cerca de R$ 300 para R$ 1.050, e C, de cerca de R$ 1.640 para R$ 1.890. Só os dois lucraram.",
+   "E": "C lucrou, mas B não. Além disso, falta o investidor A, que teve o maior ganho."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-27": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Com 5% de ouro, seriam 25 g, que valem R$ 3.500. Isso já supera os R$ 1.920 da medalha inteira.",
+   "B": "Com 2% seriam 10 g de ouro, ou R$ 1.400, mais R$ 1.029 de liga. O total passaria de R$ 2.400.",
+   "C": "Com 0,5% seriam 2,5 g de ouro. A medalha valeria perto de R$ 1.395, menos que R$ 1.920.",
+   "D": "Com 6% seriam 30 g, ou R$ 4.200 só em ouro, mais que o dobro do valor da medalha.",
+   "E": "O valor é 600 × 3,20 = R$ 1.920. De 140x + 2,10(500 − x) = 1 920 vem x ≈ 6,3 g, e 6,3 ÷ 500 ≈ 1,26%."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-28": {
+  "resposta": "D",
+  "motivos": {
+   "A": "1/2 exigiria uma medalha de 250 g em 1912. O cálculo dá cerca de 198 g.",
+   "B": "1/4 corresponderia a 125 g, bem menos que os 198 g obtidos.",
+   "C": "4/5 daria 400 g, o dobro do valor real. É o que resulta de um erro por fator 2 no volume.",
+   "D": "O volume é π × 1,65² × 1,2 ≈ 10,3 mL. A massa é 10,3 × 19,3 ≈ 198 g. Comparada aos 500 g de 2016, dá cerca de 0,4 = 2/5.",
+   "E": "3/4 seriam 375 g. Para isso o cilindro precisaria ter quase o dobro do volume."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-29": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O canal tem 100 − 40 − 40 = 20 mm, centrado em x = 0. Vista de frente, a esquerda é x = −10 e a direita, x = 10. A está no topo (z = 50), B no fundo (z = 15) e C no fundo, em y = 150.",
+   "B": "A está certo, mas B e C ficam na borda direita do canal, onde x = 10, e não −10.",
+   "C": "Os sinais de x em A e B estão trocados. E C fica no fim da peça, em y = 150, não em 100.",
+   "D": "A fica na borda esquerda do canal e B na direita. Os dois não podem ter o mesmo x.",
+   "E": "A e B têm os sinais invertidos, e o comprimento da peça é 150 mm, não 100."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-30": {
+  "resposta": "B",
+  "motivos": {
+   "A": "40% é a metade de 80%, como se branco e preto ocupassem áreas iguais. As brancas somam só 45% do alvo.",
+   "B": "Em unidades iguais, as faixas brancas têm áreas 1, 5, 9, 13 e 17, soma 45 de 100. A probabilidade é 0,80 × 0,45 = 36%.",
+   "C": "44% é o resultado das faixas pretas: 0,80 × 0,55. Elas são maiores porque incluem a faixa externa.",
+   "D": "48% exigiria que o branco ocupasse 60% do alvo. Ele ocupa 45%.",
+   "E": "52% exigiria 65% de área branca. Isso é impossível, pois a maior faixa é preta."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-31": {
+  "resposta": "B",
+  "motivos": {
+   "A": "16,6% é o dobro do correto. Cada calota acrescenta cerca de 4,2%, e são duas.",
+   "B": "O cilindro tem H = 15 − 2 = 13 m e volume 52π. As duas calotas somam 2 × 13π/6 = 13π/3. A razão é (13/3) ÷ 52 = 1/12 ≈ 8,3%.",
+   "C": "4,1% considera apenas uma calota. O tanque tem uma em cada ponta.",
+   "D": "7,5% fica perto, mas a razão exata é 1/12. Usar uma altura de cilindro maior que 13 m leva a valores menores que 8,3%.",
+   "E": "2,6% não corresponde nem a uma calota, que sozinha já representa cerca de 4,2% do cilindro."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-32": {
+  "resposta": "C",
+  "motivos": {
+   "A": "∛(3/4) não corresponde aos dados. As alturas 14 e 16 levam à razão 7/8 entre os volumes.",
+   "B": "∛(7/8) seria a altura se a areia ocupasse a ponta do cone. Ela ocupa a parte da base, em forma de tronco.",
+   "C": "A areia ocupa 14/16 = 7/8 do cone maior. O cone vazio no topo tem 1/8 do volume e, portanto, metade da altura. O tronco fica com a outra metade: h/H₂ = 1/2.",
+   "D": "1/8 é a fração do volume vazio, não a razão entre alturas.",
+   "E": "7/8 é a razão entre os volumes. A altura não varia na mesma proporção, porque o cone não tem largura constante."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Uma aresta de 27,5 cm ou menos daria dez lajotas de até 476 cm. Faltaria cobrir parte dos 510 cm.",
+   "B": "Com 30 cm, dez lajotas somariam cerca de 520 cm, mais que a largura disponível.",
+   "C": "Com 22,5 cm, a fileira teria no máximo 390 cm, bem abaixo de 510 cm.",
+   "D": "Há dez lajotas inteiras empilhadas pelos lados, então cada uma mede 51 cm entre lados opostos. Essa medida é a√3, logo a = 51 ÷ 1,73 ≈ 29,5 cm.",
+   "E": "Com 25 cm, a fileira teria cerca de 433 cm e não cobriria a via."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-34": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O ganho de 27% na primeira hora se soma aos 10% iniciais. A bateria chega a 37%, não a 27%.",
+   "B": "O ritmo normal é 90% ÷ 3 = 30% por hora. Com música são 27% (chega a 37%), com jogo 24% (chega a 61%). Os 39% restantes levam 78 minutos: 120 + 78 = 198.",
+   "C": "Os dois primeiros trechos estão certos, mas faltam 39% a 30% por hora, o que leva 78 minutos, e não 69.",
+   "D": "A primeira hora deu 27%, não 24%, e a recarga não termina em 180 minutos, porque ficou mais lenta nas duas primeiras horas.",
+   "E": "O gráfico esquece os 10% iniciais na primeira hora. O tempo final de 189 minutos também não confere."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-35": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Em 30 ºC, a escala Delisle marca 150 − 1,5 × 30 = 105 ºD.",
+   "B": "Em 33 ºC, a conta dá 150 − 49,5 = 100,5 ºD, muito diferente de 33.",
+   "C": "Em 42 ºC, o valor é 150 − 63 = 87 ºD. As escalas ainda não se igualam.",
+   "D": "Em 55 ºC, são 150 − 82,5 = 67,5 ºD. Está perto, mas não é igual.",
+   "E": "Dos extremos da figura vem D = 150 − 1,5C. Fazendo D = C, 2,5C = 150 e C = 60."
+  },
+  "em": "2026-12-28"
+ },
  "v151-36": {
   "resposta": "A",
   "motivos": {
@@ -10,6 +395,105 @@
   },
   "em": "2026-12-28"
  },
+ "v151-37": {
+  "resposta": "C",
+  "motivos": {
+   "A": "1/6 do frasco seriam cerca de 167 mL, com 1,67 g de princípio ativo. São necessários 1,26 g.",
+   "B": "1/4 do frasco são 250 mL, com 2,5 g, quase o dobro do necessário.",
+   "C": "As pipetas somam 3 × 1,4 + 3 × 2,8 = 12,6 mL, com 1,26 g de princípio ativo. No frasco isso exige 126 mL, cerca de 1/8 de litro.",
+   "D": "1/3 do frasco teria cerca de 3,3 g de princípio ativo, bem acima de 1,26 g.",
+   "E": "1/2 do frasco teria 5 g, cerca de quatro vezes a dose total."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-38": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Para ser 95% mais barato, o grama no frasco teria de custar R$ 12,50. Ele custa R$ 35.",
+   "B": "65% mais barato corresponderia a R$ 87,50 por grama. O valor do frasco é menor que isso.",
+   "C": "72% mais barato daria R$ 70 por grama. Setenta reais é o preço da pipeta inteira, que tem só 0,28 g.",
+   "D": "No frasco há 10 g por R$ 350, ou R$ 35 por grama. Na pipeta há 0,28 g por R$ 70, ou R$ 250 por grama. A economia é 1 − 35/250 = 86%.",
+   "E": "78% mais barato seria R$ 55 por grama. O frasco sai por R$ 35."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-39": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Seis anos de diferença exigiria um tempo real de 20 anos. A equação dá 22.",
+   "B": "Doze anos supõe 26 anos de crescimento real, mas N(22) já é igual a 20.",
+   "C": "Dez anos levaria a 24 anos na curva real, acima dos 22 calculados com ln 3 = 1,1.",
+   "D": "P dobra quando 0,05t = ln 2, ou seja, em 14 anos. N dobra quando e^(−0,05t) = 1/3, em 1,1 ÷ 0,05 = 22 anos. A diferença é de 8 anos.",
+   "E": "Com quatro anos, o tempo real seria 18. Nesse momento N ainda não chegou a 20 indivíduos."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-40": {
+  "resposta": "C",
+  "motivos": {
+   "A": "24 é menor que o valor obtido. Para N = 24, e^(−0,05t) seria 2/9, e em 50 anos ele já caiu para 1/12.",
+   "B": "36 exigiria e^(−0,05t) = 1/27. Em 50 anos o valor é 1/12.",
+   "C": "Como e⁵ = 144, e^(2,5) = 12 e e^(−2,5) = 1/12. Assim, N(50) = 40 ÷ (1 + 3/12) = 40 ÷ 1,25 = 32.",
+   "D": "28 corresponderia a e^(−0,05t) = 1/7, situação anterior aos 50 anos.",
+   "E": "72 é impossível nessa curva, que se aproxima de 40 indivíduos sem ultrapassar esse valor."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-41": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Oito caixas, da 13ª à 20ª, custariam 5 × 180 + 3 × 150 = R$ 1.350. A economia foi de R$ 1.275.",
+   "B": "Seis caixas custam R$ 1.050 e cabem na economia, mas ainda sobra dinheiro para mais uma.",
+   "C": "Cinco caixas custam R$ 900. Sobrariam R$ 375, suficientes para mais duas.",
+   "D": "Quatro caixas custam R$ 720, pouco mais da metade da economia.",
+   "E": "Os descontos do ano somam 425% de R$ 300, ou R$ 1.275. Da 13ª à 17ª, a caixa sai por R$ 180 (total R$ 900). Da 18ª em diante, por R$ 150, e dá para comprar mais duas: 7 caixas."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-42": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O mínimo só seria 10% se os percentuais somassem 110%. Eles somam 90%, então os grupos podem não ter ninguém em comum.",
+   "B": "90% é a soma dos dois sintomas, não a interseção. Ninguém pode ter os dois se não tiver o menos frequente, que atinge 40%.",
+   "C": "Nem o mínimo nem o máximo conferem: a interseção pode ser zero e não passa de 40%.",
+   "D": "Como 40% + 50% = 90%, é possível que ninguém tenha os dois sintomas. No outro extremo, todos os 40% com dor de cabeça também têm náusea.",
+   "E": "40% é o máximo, e não o mínimo. E 50% não é possível, porque só 40% tiveram dor de cabeça."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-43": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O logaritmo de B − A não surge na conta. As taxas aparecem como 1 + B e 1 + A, dentro de potências.",
+   "B": "De C(1 + B)^t = 2C(1 + A)^t, aplica-se log₂: t·log₂(1 + B) = 1 + t·log₂(1 + A). Isolando t, chega-se a esta razão.",
+   "C": "O fator “o dobro” vira log₂ 2 = 1, não 2. E a divisão é entre 1 + B e 1 + A, não entre B e A.",
+   "D": "Além do 2 no numerador, a expressão usa B − A. A diferença correta é entre os logaritmos de 1 + B e de 1 + A.",
+   "E": "Essa razão não considera a condição de dobrar. Ela compara os dois rendimentos, mas o número 2 não entra na conta."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com 15% o lucro de C seria ao menos R$ 5.400. As 20 mil peças dão R$ 5.000.",
+   "B": "20% de R$ 36.000 são R$ 7.200, valor que exigiria mais de 28 mil peças do tipo C.",
+   "C": "Em milhares, o custo dá 150a + 200b + 350c = 38 000, o lucro dá 150a + 200b + 250c = 36 000 e a = b + c. Logo c = 20, e seu lucro é R$ 5.000, cerca de 13,9% de R$ 36.000.",
+   "D": "25% seriam R$ 9.000. O lucro com C é pouco mais da metade disso.",
+   "E": "30% seriam R$ 10.800, mais que o dobro do lucro obtido com C."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-45": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O posto fica com R$ 0,40 por litro comum e R$ 0,25 por litro de taxista. De x + y = 40 000 e 0,40x + 0,25y = 11 200 vem x = 8 000 e y = 32 000, ou seja, 4 vezes.",
+   "B": "Com 7 vezes, seriam 5 000 L comuns e 35 000 L de taxistas. A arrecadação seria R$ 10.750, abaixo de R$ 11.200.",
+   "C": "Com 5 vezes, a arrecadação ficaria em R$ 11.000. Faltariam R$ 200.",
+   "D": "Com 10 vezes, quase todo o volume teria a margem menor, e a arrecadação cairia para cerca de R$ 10.545.",
+   "E": "Com 3 vezes, seriam 10 000 L comuns e 30 000 L de taxistas, com R$ 11.500. O valor passa dos R$ 11.200."
+  },
+  "em": "2026-12-28"
+ },
  "v151-46": {
   "resposta": "D",
   "motivos": {
@@ -18,6 +502,50 @@
    "C": "520 é 52 × 10, o número de opções de uma letra vezes o do caractere especial. Não é a razão entre os dois sistemas.",
    "D": "O alfabeto passa de 26 para 52 opções em quatro posições: 2⁴ = 16. O caractere especial multiplica por 10. O total é 16 × 10 = 160 vezes.",
    "E": "10 vezes conta apenas o caractere especial e ignora que o novo sistema também distingue maiúsculas de minúsculas."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-47": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com 2 ovos, a chance de ao menos um macho é 1 − 1/4 = 75%.",
+   "B": "Com 10 ovos a chance passa de 99%, mas não é o mínimo. Com 7 já se atinge a condição.",
+   "C": "Com 5 ovos, são 1 − 1/32 ≈ 96,9%, ainda abaixo de 99%.",
+   "D": "A chance de só nascerem fêmeas é (1/2)ⁿ, que precisa ser menor que 1%. Como 2⁶ = 64 e 2⁷ = 128, o mínimo é 7.",
+   "E": "100 ovos atendem à condição com enorme folga. O enunciado pede a menor quantidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-48": {
+  "resposta": "E",
+  "motivos": {
+   "A": "3/10 é só a chance da terceira etapa, quando 4, 5 ou 6 na roleta levam à prova 6.",
+   "B": "1/1000 ignora a regra de passar para a prova seguinte. Ela aumenta as chances na segunda e na terceira rodadas.",
+   "C": "15/100 é muito alto. A primeira etapa sozinha já tem chance de 1/10.",
+   "D": "3/1000 considera a regra apenas na terceira rodada. Na segunda, os números 4 e 5 também levam à prova 5.",
+   "E": "Na primeira, só o 4 serve: 1/10. Na segunda, 4 ou 5 levam à prova 5: 2/10. Na terceira, 4, 5 ou 6 levam à 6: 3/10. O produto é 6/1000."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-49": {
+  "resposta": "E",
+  "motivos": {
+   "A": "25% não é possível com dez números de mesma chance. Cada um vale 10%.",
+   "B": "10% conta só o número 3. O número 2 já saiu e também leva à prova 3.",
+   "C": "16% se aproxima de 1/6, como se só houvesse seis números. A roleta continua com dez.",
+   "D": "30% exigiria três números que levassem à prova 3. São apenas dois, o 2 e o 3.",
+   "E": "A prova 3 sai se a roleta parar no 3 ou no 2, que já foi usado e passa para a seguinte. São 2 casos em 10, ou 20%."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-50": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A meta é 12 × 420 = 5 040 mil reais. Até outubro foram 10 × 390 = 3 900 mil. Faltam 1 140 mil, ou 570 mil por mês.",
+   "B": "Com 480 mil por mês, o ano fecharia com média de 405 mil, abaixo da meta.",
+   "C": "450 mil compensa o atraso de um único mês. O déficit é de 30 mil em cada um dos dez meses.",
+   "D": "Com 510 mil por mês, a média anual chegaria a 410 mil. Ainda faltariam 10 mil.",
+   "E": "Com 540 mil por mês, a média seria 415 mil, ainda abaixo de 420 mil."
   },
   "em": "2026-12-28"
  }
