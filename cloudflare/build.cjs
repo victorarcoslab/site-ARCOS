@@ -46,7 +46,8 @@ for(const name of fs.readdirSync('public',{recursive:true})){
  if(meta.isFile())assert(meta.size<=25*1024*1024,'Arquivo acima do limite do Pages: '+name)
 }
 console.log('Rotas verificadas',routes)
-out('_redirects','https://www.arcoslab.com/* https://arcoslab.com/:splat 301\n')
+// www is redirected by the zone rule, before Pages.
+fs.unlinkSync('public/_redirects')
 if(fs.existsSync('public/CNAME')) fs.unlinkSync('public/CNAME')
 out('_routes.json',JSON.stringify({version:1,include:['/cadernos/*'],exclude:[]}))
 out('_worker.js','const catalog = '+JSON.stringify(catalog)+'\n'+read('cloudflare/pdf.mjs'))
