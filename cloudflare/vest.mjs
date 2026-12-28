@@ -63,3 +63,13 @@ assert.equal(merged.q.test.a,1)
 assert.equal(combineVest(merged.vest,merged.vest).events.length,2)
 assert.equal(combineVest({events:[{...e1,id:'<script>'}]}).events.length,0)
 console.log('Histórico de três áreas, metas, duplicatas e conflitos OK')
+
+const notes=JSON.parse(html.split('const vEditorial=')[1].split('\n')[0])
+const catalog=JSON.parse(html.split('const examLists=')[1].split('\n')[0]).medicina
+for(const [id,[letter,,rows]] of Object.entries(notes)){
+ const [i,n]=id.split('-').map(Number)
+ assert.equal(catalog[i].respostas[n-(catalog[i].inicio||1)],letter)
+ assert.equal(rows.length,5)
+ assert(rows.every(s=>typeof s==='string'&&s.trim().length>15))
+}
+console.log(Object.keys(notes).length+' questões de vestibular com comentários validados contra o gabarito')
