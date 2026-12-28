@@ -1,9 +1,156 @@
 {
   "lotes": [
-    "000001.json"
+    "000001.json",
+    "000002.json"
   ],
   "ids": [
-    "inep-enem-2024-regular-d2-azul7-137"
+    "inep-enem-2024-regular-d2-azul7-137",
+    "inep-enem-2024-regular-d2-azul7-138",
+    "inep-enem-2024-regular-d2-azul7-139",
+    "inep-enem-2024-regular-d2-azul7-140",
+    "inep-enem-2024-regular-d2-azul7-141",
+    "inep-enem-2024-regular-d2-azul7-142",
+    "inep-enem-2024-regular-d2-azul7-144",
+    "inep-enem-2024-regular-d2-azul7-145",
+    "inep-enem-2024-regular-d2-azul7-146",
+    "inep-enem-2024-regular-d2-azul7-147"
   ],
-  "pendencias": []
+  "pendencias": [
+    {
+      "ano": 2024,
+      "edicao": "2024",
+      "banca": "Inep",
+      "instituicao": "Enem",
+      "etapa": "Aplicação regular · 2º dia",
+      "caderno": "7 azul",
+      "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+      "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+      "paginaGabarito": 1,
+      "compartilhada": true,
+      "formato": "múltipla escolha",
+      "status": "pendente",
+      "origemComentarios": "Arcos Lab · comentário editorial",
+      "conferidoEm": "2026-12-28",
+      "id": "inep-enem-2024-regular-d2-azul7-143",
+      "area": "administracao",
+      "numero": 143,
+      "pagina": 18,
+      "disciplina": "Matemática",
+      "assunto": "Matemática financeira",
+      "subassunto": "Margem sobre vendas e base de cálculo do lucro",
+      "correta": "D",
+      "comentarios": {
+        "A": "R$ 19,50 por pessoa correspondem à perda de bilheteria por espectador, pois 150 × 65 ÷ 500 = 19,50. Repor só essa perda não garante o lucro pretendido.",
+        "B": "Com margem de 60% nas vendas, R$ 28,80 por pessoa gerariam R$ 8 640 de lucro no consumo. Somados aos R$ 1 400 da bilheteria após o custo, dariam R$ 10 040.",
+        "C": "Dividir a meta por 500 dá R$ 34 de lucro total por pessoa. O gasto no bar é receita e apenas parte dela vira lucro.",
+        "D": "São 300 × 1,5 = 450 meias e 50 inteiras. A receita é R$ 35 750 e sobram R$ 1 400 após o custo. Faltam R$ 15 600. Interpretando 60% como margem sobre vendas, o gasto médio é 15 600 ÷ 0,60 ÷ 500 = R$ 52.",
+        "E": "R$ 68,70 resultam de repartir o custo de produção entre os presentes. A bilheteria já cobre esse custo, e o consumo deve gerar o lucro que falta."
+      },
+      "idCanonico": "inep-enem-2024-regular-d2-mt-show-meias-consumo",
+      "areasCompativeis": [
+        "administracao",
+        "medicina"
+      ],
+      "areaConhecimento": "Matemática e suas Tecnologias",
+      "idioma": "pt-BR",
+      "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+      "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=18",
+      "equivalencias": [
+        {
+          "id": "inep-enem-2024-regular-d2-amarelo5-170",
+          "caderno": "5 amarelo",
+          "numero": 170,
+          "pagina": 29,
+          "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+          "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+          "paginaGabarito": 1,
+          "correta": "D"
+        },
+        {
+          "id": "inep-enem-2024-regular-d2-cinza6-178",
+          "caderno": "6 cinza",
+          "numero": 178,
+          "pagina": 31,
+          "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+          "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+          "paginaGabarito": 1,
+          "correta": "D"
+        },
+        {
+          "id": "inep-enem-2024-regular-d2-verde8-148",
+          "caderno": "8 verde",
+          "numero": 148,
+          "pagina": 19,
+          "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+          "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+          "paginaGabarito": 1,
+          "correta": "D"
+        }
+      ],
+      "motivo": "Base do percentual de lucro não explicitada. O gabarito oficial D usa margem de 60% sobre vendas. Com acréscimo de 60% sobre o custo, a margem seria 60/160 e o consumo médio seria R$ 83,20. Aguardar esclarecimento oficial antes de liberar para treino."
+    }
+  ],
+  "idsCanonicos": {
+    "inep-enem-2024-regular-d2-azul7-137": "inep-enem-2024-regular-d2-mt-media-quatro-provas",
+    "inep-enem-2024-regular-d2-azul7-138": "inep-enem-2024-regular-d2-mt-senha-teclado-alfanumerico",
+    "inep-enem-2024-regular-d2-azul7-139": "inep-enem-2024-regular-d2-mt-artesao-custo-componentes",
+    "inep-enem-2024-regular-d2-azul7-140": "inep-enem-2024-regular-d2-mt-maratona-conceitos-acertos",
+    "inep-enem-2024-regular-d2-azul7-141": "inep-enem-2024-regular-d2-mt-tres-grandezas-maximo",
+    "inep-enem-2024-regular-d2-azul7-142": "inep-enem-2024-regular-d2-mt-mensagem-duplicacao-figuras",
+    "inep-enem-2024-regular-d2-azul7-144": "inep-enem-2024-regular-d2-mt-trapezio-eixo-ps",
+    "inep-enem-2024-regular-d2-azul7-145": "inep-enem-2024-regular-d2-mt-maracana-reducao-area",
+    "inep-enem-2024-regular-d2-azul7-146": "inep-enem-2024-regular-d2-mt-galinheiro-telas-area-maxima",
+    "inep-enem-2024-regular-d2-azul7-147": "inep-enem-2024-regular-d2-mt-maquina-representacoes-racionais"
+  },
+  "equivalencias": {
+    "inep-enem-2024-regular-d2-amarelo5-164": "inep-enem-2024-regular-d2-azul7-137",
+    "inep-enem-2024-regular-d2-cinza6-147": "inep-enem-2024-regular-d2-azul7-137",
+    "inep-enem-2024-regular-d2-verde8-155": "inep-enem-2024-regular-d2-azul7-137",
+    "inep-enem-2024-regular-d2-amarelo5-165": "inep-enem-2024-regular-d2-azul7-138",
+    "inep-enem-2024-regular-d2-cinza6-148": "inep-enem-2024-regular-d2-azul7-138",
+    "inep-enem-2024-regular-d2-verde8-156": "inep-enem-2024-regular-d2-azul7-138",
+    "inep-enem-2024-regular-d2-amarelo5-166": "inep-enem-2024-regular-d2-azul7-139",
+    "inep-enem-2024-regular-d2-cinza6-174": "inep-enem-2024-regular-d2-azul7-139",
+    "inep-enem-2024-regular-d2-verde8-151": "inep-enem-2024-regular-d2-azul7-139",
+    "inep-enem-2024-regular-d2-amarelo5-167": "inep-enem-2024-regular-d2-azul7-140",
+    "inep-enem-2024-regular-d2-cinza6-175": "inep-enem-2024-regular-d2-azul7-140",
+    "inep-enem-2024-regular-d2-verde8-152": "inep-enem-2024-regular-d2-azul7-140",
+    "inep-enem-2024-regular-d2-amarelo5-168": "inep-enem-2024-regular-d2-azul7-141",
+    "inep-enem-2024-regular-d2-cinza6-176": "inep-enem-2024-regular-d2-azul7-141",
+    "inep-enem-2024-regular-d2-verde8-153": "inep-enem-2024-regular-d2-azul7-141",
+    "inep-enem-2024-regular-d2-amarelo5-169": "inep-enem-2024-regular-d2-azul7-142",
+    "inep-enem-2024-regular-d2-cinza6-177": "inep-enem-2024-regular-d2-azul7-142",
+    "inep-enem-2024-regular-d2-verde8-147": "inep-enem-2024-regular-d2-azul7-142",
+    "inep-enem-2024-regular-d2-amarelo5-171": "inep-enem-2024-regular-d2-azul7-144",
+    "inep-enem-2024-regular-d2-cinza6-179": "inep-enem-2024-regular-d2-azul7-144",
+    "inep-enem-2024-regular-d2-verde8-149": "inep-enem-2024-regular-d2-azul7-144",
+    "inep-enem-2024-regular-d2-amarelo5-172": "inep-enem-2024-regular-d2-azul7-145",
+    "inep-enem-2024-regular-d2-cinza6-180": "inep-enem-2024-regular-d2-azul7-145",
+    "inep-enem-2024-regular-d2-verde8-150": "inep-enem-2024-regular-d2-azul7-145",
+    "inep-enem-2024-regular-d2-amarelo5-177": "inep-enem-2024-regular-d2-azul7-146",
+    "inep-enem-2024-regular-d2-cinza6-163": "inep-enem-2024-regular-d2-azul7-146",
+    "inep-enem-2024-regular-d2-verde8-143": "inep-enem-2024-regular-d2-azul7-146",
+    "inep-enem-2024-regular-d2-amarelo5-178": "inep-enem-2024-regular-d2-azul7-147",
+    "inep-enem-2024-regular-d2-cinza6-164": "inep-enem-2024-regular-d2-azul7-147",
+    "inep-enem-2024-regular-d2-verde8-144": "inep-enem-2024-regular-d2-azul7-147"
+  },
+  "retomada": {
+    "ano": 2024,
+    "edicao": "2024",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "ultimaQuestao": 147,
+    "proximaQuestao": 148,
+    "fimBloco": 180,
+    "intervalosAnterioresSemRegistro": [
+      [
+        136,
+        136
+      ]
+    ],
+    "observacao": "Continuar Matemática pela 148 e recuperar a 136 ao concluir o bloco. Rever a pendência da 143 antes de qualquer inclusão equivalente. Ciências da Natureza fica com Medicina."
+  }
 }
