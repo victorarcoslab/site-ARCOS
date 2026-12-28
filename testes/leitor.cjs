@@ -125,6 +125,7 @@ const ok=(v,nome)=>{assert.ok(v,nome);passou++}
   await pg.evaluate(()=>{const p={lote:199,areas:['medicina'],instituicao:'Amostra',ano:'2000',etapa:'Teste',descricao:'Amostra',prova:'https://exemplo.invalid/a.pdf',gabarito:'https://exemplo.invalid/a.pdf',fonte:'https://exemplo.invalid/',inicio:11,respostas:'ABX',espanhol:'BBX',inicioEspanhol:11,temas:{bio:'11-12'},paginas:[2,2,2],paginasEspanhol:[3]};examLists.medicina.push(p);vCatalog.push([199,p.temas,p.paginas,p.paginasEspanhol,p]);vBookStart(examLists.medicina.length-1)})
   assert.deepEqual(await pg.evaluate(()=>vSession.items.map(q=>[q.id,q.language])),[['199-11',true],['199-12',false]]);passou++
   await pg.waitForSelector('.vBody .vFile');ok(await pg.locator('#vTopics .qAviso').count()===1,'prova nova sem texto cai na leitura automática com aviso')
+  assert.deepEqual(await pg.evaluate(()=>{const contar=ArcosQuestao.contar,tem=ArcosQuestao.tem;ArcosQuestao.contar=()=>1;ArcosQuestao.tem=(l,n)=>n===12;vBookStart(examLists.medicina.length-1);ArcosQuestao.contar=contar;ArcosQuestao.tem=tem;return vSession.items.map(q=>q.n)}),[12]);passou++ // pendente de prova nova fica fora
   assert.deepEqual(pg.erros,[]);await pg.context().close()
  }
  { /* Sem lotes publicados, tudo continua como antes. */

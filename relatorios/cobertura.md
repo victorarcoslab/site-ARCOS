@@ -1,18 +1,18 @@
 # Cobertura das questões em texto
 
-Gerado por `node ferramentas/cobertura.cjs`. Pronta significa enunciado, alternativas e recursos conferidos com o original, exibidos sem PDF. O total conta registros do catálogo. Entre as prontas há 8.184 questões diferentes; as demais se repetem em outro caderno.
+Gerado por `node ferramentas/cobertura.cjs`. Pronta significa enunciado, alternativas e recursos conferidos com o original, exibidos sem PDF. O total conta registros do catálogo. Entre as prontas há 9.407 questões diferentes; as demais se repetem em outro caderno.
 
 | Modalidade | Cadernos | Questões | Prontas | Pendentes |
 |---|---:|---:|---:|---:|
 | Concursos | 188 | 8.440 | 7.632 | 808 |
-| Vestibulares | 10 | 791 | 581 | 210 |
-| **Total** | 198 | 9.231 | 8.213 | 1.018 |
+| Vestibulares | 34 | 2.305 | 1.804 | 501 |
+| **Total** | 222 | 10.745 | 9.436 | 1.309 |
 
 As áreas de vestibular compartilham cadernos. Não some as linhas abaixo.
 
 | Área | Cadernos | Questões | Prontas | Pendentes |
 |---|---:|---:|---:|---:|
-| Medicina | 10 | 791 | 581 | 210 |
+| Medicina | 34 | 2.305 | 1.804 | 501 |
 | Administração | 5 | 445 | 300 | 145 |
 
 ## Concursos por fonte do caderno
@@ -50,22 +50,46 @@ As versões em inglês e espanhol contam separadamente.
 | ENEM 2025 · 2º dia · Amarelo 5 | 87 | 70 | 17 | 115, 121, 178 | 0 |
 | ENEM 2024 · 1º dia · Azul 1 | 95 | 86 | 9 | — | 0 |
 | ENEM 2024 · 2º dia · Azul 7 | 89 | 62 | 27 | 129 | 0 |
+| ENEM 2023 · 2º dia · Amarelo 5 · Natureza | 45 | 35 | 10 | — | 0 |
+| ENEM 2022 · 2º dia · Amarelo 5 · Natureza | 45 | 32 | 13 | — | 0 |
+| ENEM 2021 · Digital · 2º dia · Caderno 5 · Natureza | 45 | 39 | 6 | — | 0 |
+| ENEM 2020 · 2º dia · Amarelo 5 · Natureza | 44 | 37 | 7 | 114 | 0 |
+| ENEM 2024 · Reaplicação e PPL · 2º dia · Caderno 5 · Natureza | 45 | 36 | 9 | — | 0 |
+| ENEM 2023 · Reaplicação e PPL · 2º dia · Caderno 5 · Natureza | 45 | 37 | 8 | — | 0 |
+| ENEM 2022 · Reaplicação e PPL · 2º dia · Caderno 5 · Natureza | 45 | 36 | 9 | — | 0 |
+| ENEM 2020 · Reaplicação e PPL · 2º dia · Caderno 5 · Natureza | 44 | 38 | 6 | 135 | 0 |
+| ENEM 2020 · Digital · 2º dia · Caderno 5 · Natureza | 45 | 40 | 5 | — | 0 |
+| FUVEST · USP 2025 · 1ª fase · V1 | 90 | 81 | 9 | — | 0 |
+| FUVEST · USP 2024 · 1ª fase · V | 90 | 73 | 17 | — | 0 |
+| FUVEST · USP 2023 · 1ª fase · V | 90 | 75 | 15 | — | 0 |
+| FUVEST · USP 2020 · 1ª fase · V | 90 | 72 | 18 | — | 0 |
+| FUVEST · USP 2019 · 1ª fase · V | 90 | 59 | 31 | — | 0 |
+| FUVEST · USP 2018 · 1ª fase · V | 90 | 75 | 15 | — | 0 |
+| Unicamp 2027 · 1ª fase · Q e Y | 72 | 55 | 17 | — | 0 |
+| Unicamp 2026 · 1ª fase · Q e X | 72 | 62 | 10 | — | 0 |
+| Unicamp 2025 · 1ª fase · Q e Z | 71 | 54 | 17 | 53 | 0 |
+| Unicamp 2024 · 1ª fase · Q e Y | 72 | 58 | 14 | — | 0 |
+| Unicamp 2022 · 1ª fase · Q e X | 71 | 61 | 10 | 42 | 0 |
+| Unicamp 2021 · 1ª fase · Biológicas e Saúde · Q e Z | 71 | 56 | 15 | 48 | 0 |
+| Unicamp 2021 · 1ª fase · Exatas e Humanas · E e G | 72 | 56 | 16 | — | 0 |
+| PUC-Campinas 2027 · Medicina · Prova Geral | 50 | 43 | 7 | — | 0 |
+| PUC-Campinas 2027 · Medicina · Prova Específica | 20 | 13 | 7 | — | 0 |
 
 ## Por que falta
 
 | Motivo | Questões |
 |---|---:|
-| Dúvida sobre qual texto de apoio pertence à questão, ou texto de apoio com trecho incerto | 358 |
+| Dúvida sobre qual texto de apoio pertence à questão, ou texto de apoio com trecho incerto | 391 |
+| Fórmula, símbolo ou linha que não saiu fiel ao original | 311 |
 | Caderno sem acesso automático (FUVEST, dois da Quadrix) | 257 |
-| Fórmula, símbolo ou linha que não saiu fiel ao original | 164 |
-| Alternativas não identificadas, em geral porque as letras são imagens | 121 |
-| Figura cortada, ilegível ou misturada às alternativas | 63 |
+| Alternativas não identificadas, em geral porque as letras são imagens | 160 |
+| Figura cortada, ilegível ou misturada às alternativas | 128 |
 | Versão em espanhol do vestibular | 30 |
 | Questão não localizada no caderno | 25 |
+| Sem motivo registrado | 7 |
 
 ## Outras pendências
 
 - 694 questões de concurso já têm comentário por alternativa. Comentário não substitui o enunciado.
 - 8 materiais de vestibular têm só link, sem questões mapeadas: FUVEST · USP 2026 · 1ª fase · V1; UERJ 2026 · Exame discursivo; UERJ 2026 · 1º exame de qualificação; UERJ 2026 · 2º exame de qualificação; FGV EAESP · São Paulo 2027 · Vestibular unificado · 1º semestre; FGV EBAPE · Rio de Janeiro 2025 · Administração · 2º semestre; Insper 2026 · Processo seletivo · 2º semestre; Insper 2026 · Processo seletivo · 1º semestre.
-- Banco editorial: 78 registros e 5 pendências. Com enunciado e alternativas: 0. Correspondem a questões do catálogo: 78. Fora do catálogo: 0.
 - A lista por ID está em `cobertura.json` e o motivo de cada pendência em `pendencias.json`.
