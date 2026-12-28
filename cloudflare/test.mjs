@@ -27,3 +27,5 @@ assert(home.includes('Prévia · Progresso apenas neste navegador'))
 assert.throws(()=>readFileSync('public/_redirects'),{code:'ENOENT'})
 assert(JSON.parse(readFileSync('public/versao.json')).questoes>0)
 console.log('Scripts, áreas de estudo, versão e rotas OK')
+
+await import('./vest.mjs')
