@@ -2,7 +2,8 @@
   "lotes": [
     "000001.json",
     "000002.json",
-    "000003.json"
+    "000003.json",
+    "000004.json"
   ],
   "ids": [
     "inep-enem-2024-regular-d2-azul7-115",
@@ -24,7 +25,17 @@
     "inep-enem-2024-regular-d2-amarelo5-110",
     "inep-enem-2024-regular-d2-azul7-133",
     "inep-enem-2024-regular-d2-amarelo5-107",
-    "inep-enem-2024-regular-d2-azul7-135"
+    "inep-enem-2024-regular-d2-azul7-135",
+    "inep-enem-2024-regular-d2-verde8-105",
+    "inep-enem-2024-regular-d2-verde8-106",
+    "inep-enem-2024-regular-d2-azul7-93",
+    "inep-enem-2024-regular-d2-verde8-111",
+    "inep-enem-2024-regular-d2-azul7-95",
+    "inep-enem-2024-regular-d2-verde8-113",
+    "inep-enem-2024-regular-d2-azul7-97",
+    "inep-enem-2024-regular-d2-azul7-98",
+    "inep-enem-2024-regular-d2-azul7-99",
+    "inep-enem-2024-regular-d2-azul7-100"
   ],
   "pendencias": [
     {
@@ -113,17 +124,17 @@
     "caderno": "7 azul",
     "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
     "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
-    "ultimaQuestao": 135,
-    "proximaQuestao": 91,
+    "ultimaQuestao": 100,
+    "proximaQuestao": 101,
     "fimBloco": 114,
     "intervalosAnterioresSemRegistro": [
       [
-        91,
+        101,
         114
       ]
     ],
-    "observacao": "Retomar na 91 do azul e seguir até a 114. O trecho 115 a 135 já foi verificado nas quatro cores. A 129 azul está anulada e suas equivalências ficam na pendência. Matemática e demais disciplinas comuns ficam com Administração. Em seguida, verificar as questões específicas de Medicina da FUVEST e alternar com Unicamp, Unesp, UERJ e outros vestibulares.",
-    "proximaPagina": 2,
+    "observacao": "Prosseguir da 101 à 114 do azul. Já conferidas 91 a 100 e 115 a 135 nas quatro cores. Manter a 129 anulada fora do treino. Matemática e demais disciplinas comuns ficam com Administração. Depois, seguir para Biologia da FUVEST e alternar com Unicamp, Unesp, UERJ e outros vestibulares.",
+    "proximaPagina": 5,
     "proximoCaderno": {
       "instituicao": "USP",
       "banca": "FUVEST",
@@ -157,7 +168,17 @@
     "inep-enem-2024-regular-d2-amarelo5-110": "inep-enem-2024-regular-d2-cn-lampadas-fio-ponte-equilibrio",
     "inep-enem-2024-regular-d2-azul7-133": "inep-enem-2024-regular-d2-cn-biogas-metano-etanol",
     "inep-enem-2024-regular-d2-amarelo5-107": "inep-enem-2024-regular-d2-cn-fitorremediacao-mercurio-biomassa",
-    "inep-enem-2024-regular-d2-azul7-135": "inep-enem-2024-regular-d2-cn-reciclagem-aluminio-bauxita"
+    "inep-enem-2024-regular-d2-azul7-135": "inep-enem-2024-regular-d2-cn-reciclagem-aluminio-bauxita",
+    "inep-enem-2024-regular-d2-verde8-105": "inep-enem-2024-regular-d2-cn-colisao-zona-deformavel",
+    "inep-enem-2024-regular-d2-verde8-106": "inep-enem-2024-regular-d2-cn-celula-microbiana-acetato",
+    "inep-enem-2024-regular-d2-azul7-93": "inep-enem-2024-regular-d2-cn-compostos-organicos-carbono",
+    "inep-enem-2024-regular-d2-verde8-111": "inep-enem-2024-regular-d2-cn-nimesulida-sulfonamida",
+    "inep-enem-2024-regular-d2-azul7-95": "inep-enem-2024-regular-d2-cn-rt-pcr-expressao-genica",
+    "inep-enem-2024-regular-d2-verde8-113": "inep-enem-2024-regular-d2-cn-roda-balanceamento-centro-massa",
+    "inep-enem-2024-regular-d2-azul7-97": "inep-enem-2024-regular-d2-cn-solucao-sodio-massa-nacl",
+    "inep-enem-2024-regular-d2-azul7-98": "inep-enem-2024-regular-d2-cn-mamiferos-vitelo-lactacao",
+    "inep-enem-2024-regular-d2-azul7-99": "inep-enem-2024-regular-d2-cn-doppler-ambulancia-radar",
+    "inep-enem-2024-regular-d2-azul7-100": "inep-enem-2024-regular-d2-cn-mirascopio-espelhos-concavos"
   },
   "equivalencias": {
     "inep-enem-2024-regular-d2-amarelo5-91": "inep-enem-2024-regular-d2-azul7-115",
@@ -219,7 +240,37 @@
     "inep-enem-2024-regular-d2-verde8-118": "inep-enem-2024-regular-d2-amarelo5-107",
     "inep-enem-2024-regular-d2-amarelo5-108": "inep-enem-2024-regular-d2-azul7-135",
     "inep-enem-2024-regular-d2-cinza6-95": "inep-enem-2024-regular-d2-azul7-135",
-    "inep-enem-2024-regular-d2-verde8-119": "inep-enem-2024-regular-d2-azul7-135"
+    "inep-enem-2024-regular-d2-verde8-119": "inep-enem-2024-regular-d2-azul7-135",
+    "inep-enem-2024-regular-d2-azul7-91": "inep-enem-2024-regular-d2-verde8-105",
+    "inep-enem-2024-regular-d2-amarelo5-119": "inep-enem-2024-regular-d2-verde8-105",
+    "inep-enem-2024-regular-d2-cinza6-126": "inep-enem-2024-regular-d2-verde8-105",
+    "inep-enem-2024-regular-d2-azul7-92": "inep-enem-2024-regular-d2-verde8-106",
+    "inep-enem-2024-regular-d2-amarelo5-120": "inep-enem-2024-regular-d2-verde8-106",
+    "inep-enem-2024-regular-d2-cinza6-127": "inep-enem-2024-regular-d2-verde8-106",
+    "inep-enem-2024-regular-d2-amarelo5-121": "inep-enem-2024-regular-d2-azul7-93",
+    "inep-enem-2024-regular-d2-cinza6-128": "inep-enem-2024-regular-d2-azul7-93",
+    "inep-enem-2024-regular-d2-verde8-107": "inep-enem-2024-regular-d2-azul7-93",
+    "inep-enem-2024-regular-d2-azul7-94": "inep-enem-2024-regular-d2-verde8-111",
+    "inep-enem-2024-regular-d2-amarelo5-112": "inep-enem-2024-regular-d2-verde8-111",
+    "inep-enem-2024-regular-d2-cinza6-132": "inep-enem-2024-regular-d2-verde8-111",
+    "inep-enem-2024-regular-d2-amarelo5-113": "inep-enem-2024-regular-d2-azul7-95",
+    "inep-enem-2024-regular-d2-cinza6-133": "inep-enem-2024-regular-d2-azul7-95",
+    "inep-enem-2024-regular-d2-verde8-112": "inep-enem-2024-regular-d2-azul7-95",
+    "inep-enem-2024-regular-d2-azul7-96": "inep-enem-2024-regular-d2-verde8-113",
+    "inep-enem-2024-regular-d2-amarelo5-114": "inep-enem-2024-regular-d2-verde8-113",
+    "inep-enem-2024-regular-d2-cinza6-134": "inep-enem-2024-regular-d2-verde8-113",
+    "inep-enem-2024-regular-d2-amarelo5-115": "inep-enem-2024-regular-d2-azul7-97",
+    "inep-enem-2024-regular-d2-cinza6-135": "inep-enem-2024-regular-d2-azul7-97",
+    "inep-enem-2024-regular-d2-verde8-114": "inep-enem-2024-regular-d2-azul7-97",
+    "inep-enem-2024-regular-d2-amarelo5-116": "inep-enem-2024-regular-d2-azul7-98",
+    "inep-enem-2024-regular-d2-cinza6-129": "inep-enem-2024-regular-d2-azul7-98",
+    "inep-enem-2024-regular-d2-verde8-108": "inep-enem-2024-regular-d2-azul7-98",
+    "inep-enem-2024-regular-d2-amarelo5-117": "inep-enem-2024-regular-d2-azul7-99",
+    "inep-enem-2024-regular-d2-cinza6-130": "inep-enem-2024-regular-d2-azul7-99",
+    "inep-enem-2024-regular-d2-verde8-109": "inep-enem-2024-regular-d2-azul7-99",
+    "inep-enem-2024-regular-d2-amarelo5-118": "inep-enem-2024-regular-d2-azul7-100",
+    "inep-enem-2024-regular-d2-cinza6-131": "inep-enem-2024-regular-d2-azul7-100",
+    "inep-enem-2024-regular-d2-verde8-110": "inep-enem-2024-regular-d2-azul7-100"
   },
   "revisoes": {
     "inep-enem-2024-regular-d2-cn-115-135": {
@@ -233,6 +284,18 @@
       ],
       "paginaGabarito": 1,
       "observacao": "Respostas das questões 115 a 125 do azul mantidas. Equivalências ampliadas no índice. As questões 126 a 135 foram cotejadas nas quatro cores. Anulação mantida na 129 azul, 102 amarela, 100 cinza e 124 verde."
+    },
+    "inep-enem-2024-regular-d2-cn-91-100": {
+      "conferidoEm": "2026-12-28",
+      "fonte": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2024",
+      "gabaritos": [
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf"
+      ],
+      "paginaGabarito": 1,
+      "observacao": "Conferidos os itens 91 a 100 do azul nas quatro cores. Figuras conferidas no verde, páginas 6 e 8, e no azul, página 4. Rechecados os gabaritos das 20 questões anteriores e da anulada (129 azul, 102 amarela, 100 cinza e 124 verde), sem mudança."
     }
   }
 }

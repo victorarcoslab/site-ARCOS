@@ -1,0 +1,722 @@
+[
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "8 verde",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-verde8-105",
+    "area": "medicina",
+    "numero": 105,
+    "pagina": 6,
+    "disciplina": "Física",
+    "assunto": "Mecânica",
+    "subassunto": "Deformação e conservação do momento em colisões",
+    "correta": "B",
+    "comentarios": {
+      "A": "O disparo do airbag depende de sensores e de uma unidade de controle. O efeito mecânico da frente deformável existe mesmo sem esse disparo.",
+      "B": "A deformação permanente transforma parte da energia cinética em energia interna. Ao aumentar o tempo de parada para a mesma variação de momento, a estrutura reduz a força média em módulo, pois Fₘ = |Δp|/Δt no movimento retilíneo.",
+      "C": "O carro transfere momento ao muro. Como o sistema inclui os dois e os ocupantes, as forças internas não alteram o momento total.",
+      "D": "A célula rígida do habitáculo preserva o espaço dos passageiros. Já a região dianteira protege ao ceder progressivamente durante o impacto.",
+      "E": "A velocidade do centro de massa é o momento total dividido pela massa total. Ambos permanecem constantes no sistema isolado, mesmo quando o carro para."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-colisao-zona-deformavel",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf#page=6",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-azul7-91",
+        "caderno": "7 azul",
+        "numero": 91,
+        "pagina": 2,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+        "paginaGabarito": 1,
+        "correta": "B"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-119",
+        "caderno": "5 amarelo",
+        "numero": 119,
+        "pagina": 11,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "B"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-126",
+        "caderno": "6 cinza",
+        "numero": 126,
+        "pagina": 13,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "B"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "8 verde",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-verde8-106",
+    "area": "medicina",
+    "numero": 106,
+    "pagina": 6,
+    "disciplina": "Química",
+    "assunto": "Eletroquímica",
+    "subassunto": "Soma das semirreações em uma célula microbiana",
+    "correta": "C",
+    "comentarios": {
+      "A": "A contagem dos átomos parece fechar, mas a carga passa de −1 para +3. Uma molécula de O₂ recebe só quatro dos oito elétrons liberados por acetato.",
+      "B": "O carbono do combustível deve sair como CO₂. Aqui o acetato aparece como produto, e um único carbono à esquerda teria de originar dois à direita.",
+      "C": "Duplique a redução do oxigênio para consumir os oito elétrons liberados no ânodo. Dos oito H⁺ consumidos, sete são repostos pela oxidação. Das quatro águas produzidas, duas são usadas no ânodo. O saldo é o consumo de um H⁺ e dois O₂ por acetato e a formação de dois CO₂ e duas águas.",
+      "D": "A inversão da reação catódica coloca O₂ entre os produtos. Nesse sentido, as duas etapas liberariam elétrons e não seria possível cancelá-los.",
+      "E": "Formar acetato a partir de CO₂ exige elétrons, assim como reduzir o O₂. Somar duas reduções deixa o circuito sem uma fonte de elétrons."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-celula-microbiana-acetato",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf#page=6",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-azul7-92",
+        "caderno": "7 azul",
+        "numero": 92,
+        "pagina": 2,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-120",
+        "caderno": "5 amarelo",
+        "numero": 120,
+        "pagina": 11,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-127",
+        "caderno": "6 cinza",
+        "numero": 127,
+        "pagina": 13,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-93",
+    "area": "medicina",
+    "numero": 93,
+    "pagina": 2,
+    "disciplina": "Química",
+    "assunto": "Química orgânica",
+    "subassunto": "Critério estrutural de classificação dos compostos orgânicos",
+    "correta": "E",
+    "comentarios": {
+      "A": "O benzeno é orgânico e tóxico. O efeito sobre a saúde não determina a classificação química.",
+      "B": "O polietileno é um polímero orgânico de degradação biológica muito lenta. A facilidade de decomposição depende da estrutura e do ambiente.",
+      "C": "A fixação de CO₂ é uma via de produção de matéria orgânica. Também se obtêm compostos orgânicos por outras rotas, como a hidratação do eteno para produzir etanol.",
+      "D": "O uso de defensivos diz respeito ao modo de produção agrícola. A mesma molécula de glicose tem a mesma classificação química em diferentes sistemas de cultivo.",
+      "E": "O carbono ocupa a posição central na estrutura desses compostos. A ressalva é que a simples presença de carbono não basta, pois CO₂ e carbonatos são classificados como inorgânicos."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-compostos-organicos-carbono",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=2",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-121",
+        "caderno": "5 amarelo",
+        "numero": 121,
+        "pagina": 11,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-128",
+        "caderno": "6 cinza",
+        "numero": 128,
+        "pagina": 13,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-107",
+        "caderno": "8 verde",
+        "numero": 107,
+        "pagina": 6,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "8 verde",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-verde8-111",
+    "area": "medicina",
+    "numero": 111,
+    "pagina": 8,
+    "disciplina": "Química",
+    "assunto": "Ácidos e bases",
+    "subassunto": "Desprotonação da sulfonamida na nimesulida",
+    "correta": "A",
+    "comentarios": {
+      "A": "Localize o N–H vizinho ao grupo SO₂. A base retira esse próton, e a deslocalização da carga negativa pelo sistema da sulfonamida estabiliza o ânion, que interage com a água.",
+      "B": "Os hidrogênios da metila estão ligados ao carbono. Retirar um deles é muito menos favorável do que remover o próton do N–H da sulfonamida.",
+      "C": "A retirada de H⁺ de uma ligação C–H do anel geraria um ânion arila de alta energia. O sítio mais ácido está fora do anel.",
+      "D": "O grupo nitro atrai densidade eletrônica e pode influenciar a acidez de outro sítio. Na estrutura mostrada, ele próprio não tem hidrogênio para doar.",
+      "E": "O oxigênio do éter liga dois carbonos aromáticos. Ele pode aceitar um próton, mas não possui ligação O–H para fornecer o próton à base."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-nimesulida-sulfonamida",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf#page=8",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-azul7-94",
+        "caderno": "7 azul",
+        "numero": 94,
+        "pagina": 3,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-112",
+        "caderno": "5 amarelo",
+        "numero": 112,
+        "pagina": 9,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-132",
+        "caderno": "6 cinza",
+        "numero": 132,
+        "pagina": 15,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-95",
+    "area": "medicina",
+    "numero": 95,
+    "pagina": 3,
+    "disciplina": "Biologia",
+    "assunto": "Biologia molecular",
+    "subassunto": "Detecção de transcritos por RT-PCR",
+    "correta": "A",
+    "comentarios": {
+      "A": "A transcriptase reversa copia em DNA complementar o RNA presente na amostra. Amplificar a sequência correspondente a um RNA mensageiro evidencia que houve transcrição do gene, sem provar por si só que a proteína foi produzida.",
+      "B": "Um plasmídeo pode carregar o gene estudado, mas também há transcritos de genes cromossômicos. Partir de RNA não identifica a localização do DNA original.",
+      "C": "A bactéria pode servir de hospedeira para a clonagem de DNA complementar de outro organismo. A origem bacteriana não é um requisito da transcrição reversa.",
+      "D": "Dominância descreve o efeito de um alelo no fenótipo do heterozigoto. Um alelo recessivo também pode gerar RNA detectável.",
+      "E": "A classificação como autossômico depende da localização cromossômica. Um gene de cromossomo sexual também pode fornecer o RNA usado na reação."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-rt-pcr-expressao-genica",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=3",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-113",
+        "caderno": "5 amarelo",
+        "numero": 113,
+        "pagina": 9,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-133",
+        "caderno": "6 cinza",
+        "numero": 133,
+        "pagina": 15,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-112",
+        "caderno": "8 verde",
+        "numero": 112,
+        "pagina": 8,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "8 verde",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-verde8-113",
+    "area": "medicina",
+    "numero": 113,
+    "pagina": 8,
+    "disciplina": "Física",
+    "assunto": "Mecânica",
+    "subassunto": "Correção vetorial do centro de massa de uma roda",
+    "correta": "C",
+    "comentarios": {
+      "A": "O ponto 1 fica acima do eixo e à direita do centro geométrico. A massa adicional manteria o centro de massa nesse mesmo quadrante.",
+      "B": "O ponto 2 permite compensar o desvio horizontal para a direita. Como também fica acima da linha central, a coordenada vertical continuaria positiva.",
+      "C": "Tome o centro geométrico como origem. Para anular o deslocamento, a massa M da roda e a massa m da peça devem satisfazer M·r⃗CM + m·r⃗peça = 0. O ponto 3 fica na mesma reta do desvio, no sentido oposto, abaixo e à esquerda.",
+      "D": "O ponto 4 fica abaixo do centro, mas à direita. Pode corrigir a altura, porém as duas contribuições horizontais apontam para a direita.",
+      "E": "O ponto 5 está na direção e no sentido do deslocamento original, mais longe do eixo. A peça puxaria o centro de massa ainda mais para fora."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-roda-balanceamento-centro-massa",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf#page=8",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-azul7-96",
+        "caderno": "7 azul",
+        "numero": 96,
+        "pagina": 3,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-114",
+        "caderno": "5 amarelo",
+        "numero": 114,
+        "pagina": 9,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-134",
+        "caderno": "6 cinza",
+        "numero": 134,
+        "pagina": 15,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-97",
+    "area": "medicina",
+    "numero": 97,
+    "pagina": 3,
+    "disciplina": "Química",
+    "assunto": "Soluções",
+    "subassunto": "Concentração de sódio e fração em massa no cloreto de sódio",
+    "correta": "D",
+    "comentarios": {
+      "A": "Os 0,7 g resultam de repartir entre duas colheres o sódio de apenas um litro. O volume total é o dobro, e o sal também contém cloreto.",
+      "B": "Em 1 L há 1,4 g de sódio, equivalentes a cerca de 3,56 g de sal. Dividir essa massa por dois dá 1,78 g, mas as duas colheres correspondem a 2 L.",
+      "C": "Multiplicar 1,4 mg/mL por 2 000 mL dá 2 800 mg. Esses 2,8 g representam o sódio das duas colheres juntas, não o sal de uma delas.",
+      "D": "Cada colher responde por 1,4 g de sódio, metade dos 2,8 g totais. Como um mol de NaCl fornece um mol de Na⁺, a massa por colher é 1,4 × 58,5/23 ≈ 3,56 g. Arredondando, são 3,6 g.",
+      "E": "A conversão de 2,8 g de sódio fornece aproximadamente 7,12 g de NaCl na solução inteira. Para obter a porção pedida ainda é preciso dividir por dois."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-solucao-sodio-massa-nacl",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=3",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-115",
+        "caderno": "5 amarelo",
+        "numero": 115,
+        "pagina": 9,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-135",
+        "caderno": "6 cinza",
+        "numero": 135,
+        "pagina": 15,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-114",
+        "caderno": "8 verde",
+        "numero": 114,
+        "pagina": 8,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-98",
+    "area": "medicina",
+    "numero": 98,
+    "pagina": 4,
+    "disciplina": "Biologia",
+    "assunto": "Evolução",
+    "subassunto": "Reservas embrionárias e lactação nos mamíferos",
+    "correta": "E",
+    "comentarios": {
+      "A": "O número de filhotes varia dentro das linhagens. O elefante, por exemplo, costuma gerar um filhote por gestação. A árvore não indica aumento progressivo da ninhada.",
+      "B": "A fecundação é interna também nos monotremados. A postura do ovo ocorre depois da fecundação e não implica encontro dos gametas no exterior.",
+      "C": "Os três grupos apresentam reprodução sexuada. A diferença entre pôr ovos e gestar internamente diz respeito ao desenvolvimento do embrião.",
+      "D": "O ornitorrinco tem hábitos semiaquáticos, mas deposita ovos amnióticos em uma toca. Seu habitat não indica uma fase de desenvolvimento embrionário livre na água.",
+      "E": "Os ovos dos monotremados têm reservas de vitelo mais abundantes. Nos térios, a nutrição materna durante a gestação reduz a dependência dessas reservas. Após o nascimento, o leite sustenta o filhote, com papel especialmente marcante nos marsupiais. A lactação já ocorre nos três grupos."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-mamiferos-vitelo-lactacao",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=4",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-116",
+        "caderno": "5 amarelo",
+        "numero": 116,
+        "pagina": 10,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-129",
+        "caderno": "6 cinza",
+        "numero": 129,
+        "pagina": 14,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-108",
+        "caderno": "8 verde",
+        "numero": 108,
+        "pagina": 7,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-99",
+    "area": "medicina",
+    "numero": 99,
+    "pagina": 4,
+    "disciplina": "Física",
+    "assunto": "Ondulatória",
+    "subassunto": "Efeito Doppler na sirene e na reflexão do sinal de radar",
+    "correta": "D",
+    "comentarios": {
+      "A": "As duas previsões correspondem ao afastamento. Na aproximação, as frentes sonoras chegam com menor intervalo de tempo e a frequência do eco do radar também aumenta.",
+      "B": "A percepção da sirene está correta. O erro está no eco, pois a aproximação da superfície refletora eleva a frequência recebida pelo radar.",
+      "C": "A reflexão preserva a frequência no referencial da superfície refletora. Como essa superfície se move em relação ao radar, o detector recebe uma frequência diferente da emitida.",
+      "D": "A sirene se aproxima e encurta a distância entre as frentes de onda à frente do veículo. O operador ouve um som mais agudo. O sinal de rádio sofre efeito Doppler na ida e na volta, ambos com aumento de frequência, logo fᵣ > f₀.",
+      "E": "A desigualdade para o radar está correta. O tom grave exigiria menor frequência sonora, o que ocorreria na fase de afastamento da fonte."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-doppler-ambulancia-radar",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=4",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-117",
+        "caderno": "5 amarelo",
+        "numero": 117,
+        "pagina": 10,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-130",
+        "caderno": "6 cinza",
+        "numero": 130,
+        "pagina": 14,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-109",
+        "caderno": "8 verde",
+        "numero": 109,
+        "pagina": 7,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-100",
+    "area": "medicina",
+    "numero": 100,
+    "pagina": 4,
+    "disciplina": "Física",
+    "assunto": "Óptica geométrica",
+    "subassunto": "Convergência de raios e distância entre objeto e imagem no mirascópio",
+    "correta": "C",
+    "comentarios": {
+      "A": "A classificação como real é compatível com o cruzamento dos raios. Os 5 cm medem o diâmetro horizontal da abertura, e a distância pedida é vertical.",
+      "B": "A imagem é real, mas 3,8 cm medem apenas a altura entre a borda comum e um dos vértices. O percurso vertical entre os planos inclui as duas metades.",
+      "C": "O objeto está no foco de E₂. Os raios saem paralelos após a primeira reflexão e E₁ os faz convergir na abertura superior. Como os próprios raios se encontram, a imagem é real. A separação vertical é 3,8 + 3,8 = 7,6 cm.",
+      "D": "A soma das alturas está correta. Uma imagem virtual exigiria que apenas os prolongamentos dos raios se encontrassem, enquanto o desenho mostra convergência efetiva.",
+      "E": "Essa leitura toma apenas metade da altura do conjunto e confunde a ilusão visual com uma imagem virtual. Os raios se cruzam de fato na abertura superior."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-mirascopio-espelhos-concavos",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=4",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-118",
+        "caderno": "5 amarelo",
+        "numero": 118,
+        "pagina": 10,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-131",
+        "caderno": "6 cinza",
+        "numero": 131,
+        "pagina": 14,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-110",
+        "caderno": "8 verde",
+        "numero": 110,
+        "pagina": 7,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      }
+    ]
+  }
+]
