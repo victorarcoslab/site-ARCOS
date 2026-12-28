@@ -1,0 +1,453 @@
+{
+ "aadfde59e491-1": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Trabalho insalubre pode dar direito a adicional ao empregado, mas não livra a empresa de pagar o dano.",
+   "B": "Ser essencial não afasta a responsabilidade. A Constituição não faz essa exceção.",
+   "C": "O dever de pagar vem da Constituição e não depende de a empresa concordar.",
+   "D": "O Tribunal de Contas fiscaliza o dinheiro público. Não autoriza indenização a particular.",
+   "E": "Certa. O art. 37, § 6º, da Constituição faz a empresa que presta serviço público responder pelos danos que seus agentes causam a terceiros."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-2": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Apelação é recurso contra sentença. Aqui ainda não há processo.",
+   "B": "O habeas corpus protege a liberdade de ir e vir, não uma cobrança de tributo.",
+   "C": "Certa. O mandado de segurança protege direito líquido e certo contra ilegalidade ou abuso de poder de autoridade.",
+   "D": "Os embargos de declaração só esclarecem uma decisão confusa ou omissa.",
+   "E": "O agravo de instrumento é recurso contra decisão tomada no meio do processo."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-3": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A revisão pede fato novo ou prova de inocência. Faltar prova no processo penal não mostra que ele é inocente.",
+   "B": "A reintegração exige que a demissão seja anulada. A absolvição por falta de provas não a anula.",
+   "C": "A absolvição penal não gera aposentadoria proporcional.",
+   "D": "A pena administrativa foi regular, então não há dano a indenizar.",
+   "E": "Certa. As esferas são independentes. A penal só pesa na administrativa quando nega o fato ou a autoria (art. 126 da Lei 8.112), e aqui apenas faltaram provas."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-4": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O Tribunal de Contas não revoga atos. Além disso, ato ilegal se anula.",
+   "B": "O Judiciário pode anular o ato ilegal, mas não revogar.",
+   "C": "Revogar é para ato legal que deixou de ser conveniente, e a própria Administração pode agir sem ir à Justiça.",
+   "D": "Certa. O art. 53 da Lei 9.784 manda a Administração anular seus atos ilegais.",
+   "E": "Revogação serve para ato válido, por conveniência. Ato ilegal deve ser anulado."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-5": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Vazar a prova fere a imparcialidade, a moralidade e a igualdade entre candidatos.",
+   "B": "A conduta é punida pela Lei de Improbidade, na Justiça. Não depende do Tribunal de Contas.",
+   "C": "O texto não diz que ele ganhou dinheiro ou bens com isso.",
+   "D": "O caso não fala em prejuízo aos cofres públicos.",
+   "E": "Certa. O art. 11 da Lei 8.429 trata como ofensa aos princípios quebrar o sigilo e frustrar a imparcialidade de concurso para beneficiar alguém."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-6": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O texto diz que descendentes de escravizados ainda vivem em situação parecida com a escravidão. Para eles, a liberdade e a dignidade da Constituição não chegaram de fato.",
+   "B": "O livro mostra o contrário: esse direito não foi garantido a todos.",
+   "C": "A Lei Áurea acabou com a escravidão no papel, mas não deu condições de vida digna.",
+   "D": "O direito pode e deve ser cobrado, pois está na Constituição.",
+   "E": "Reduzir alguém a condição análoga à de escravo é crime, no art. 149 do Código Penal."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-7": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. No ato discricionário, a lei deixa mais de uma solução válida. A Administração escolhe pela oportunidade e conveniência.",
+   "B": "Quem pratica é a Administração, e o critério não é o direito do consumidor.",
+   "C": "Agentes privados não têm essa escolha, e celeridade não é o critério que define o ato.",
+   "D": "O ato segue o direito público, não o privado, e o critério é a conveniência, não a eficiência.",
+   "E": "Pessoalidade é proibida na Administração, que deve ser impessoal."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-8": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O art. 37 admite estrangeiros na forma da lei, mas não cita imigrantes sem documentos.",
+   "B": "Há ressalva: o cargo em comissão, de livre nomeação, não exige concurso.",
+   "C": "Certa. O art. 37, III, fixa validade de até dois anos, com uma prorrogação por igual período.",
+   "D": "O aprovado tem prioridade sobre os novos concursados durante o prazo do edital.",
+   "E": "Os critérios de admissão das pessoas com deficiência são definidos em lei, não livremente."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-9": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Ministérios são da Administração Direta, mas empresas públicas são da Indireta.",
+   "B": "Autarquias são da Indireta, mas o Senado é órgão da Direta.",
+   "C": "Certa. O Tribunal de Contas e o STF são órgãos da própria União, sem personalidade própria. Fazem parte da Direta.",
+   "D": "A Câmara é da Direta, mas as fundações públicas são da Indireta.",
+   "E": "Sociedade de economia mista é da Indireta, mas o TST é órgão da Direta."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-10": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O Judiciário não edita norma para liberar esse direito, que já está na Constituição.",
+   "B": "A família e a sociedade também têm deveres, e os três Poderes devem garantir a educação.",
+   "C": "Certa. O STF decidiu, no Tema 548, que a norma da educação infantil tem eficácia plena e aplicação direta e imediata.",
+   "D": "O Judiciário pode mandar garantir a vaga. O STF não vê ofensa à separação de poderes.",
+   "E": "É dever do Estado, previsto no art. 208 da Constituição, e não só uma meta."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-11": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Cumprir o prazo da lei não adianta, porque a própria lei contraria a Constituição.",
+   "B": "Necessidade do Estado não dispensa o concurso para cargo efetivo.",
+   "C": "O problema não é o custo, e sim entrar no cargo sem concurso.",
+   "D": "Certa. Passar de empregado de estatal a servidor efetivo sem concurso fere o art. 37, II. O STF proíbe isso na Súmula Vinculante 43.",
+   "E": "A semelhança entre as funções não substitui o concurso público."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-12": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O STF, na ADC 36, considerou válida a lei que permite aos conselhos contratar pela CLT.",
+   "B": "O \"sempre\" está errado: os conselhos podem contratar pela CLT.",
+   "C": "O próprio enunciado diz que eles são pessoa jurídica não estatal, sui generis, fora do conceito comum de Administração indireta.",
+   "D": "Os conselhos não estão ligados a ministério nem sujeitos à supervisão ministerial.",
+   "E": "A remuneração é paga e definida pelos conselhos, que têm autonomia financeira."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-13": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A pessoa investigada é sujeito de direitos. Não pode ser tratada como objeto de prova.",
+   "B": "Ela pode ficar calada e também negar o que fez.",
+   "C": "A confissão é aceita como prova, desde que seja livre.",
+   "D": "Certa. O art. 5º, LXIII, da Constituição manda informar o preso de seus direitos, entre eles o de ficar calado.",
+   "E": "Dar nome falso à polícia é crime. A autodefesa não chega a isso (Súmula 522 do STJ)."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-14": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O subsídio do Presidente não é o teto geral.",
+   "B": "Certa. O art. 37, XI, da Constituição fixa como teto o subsídio mensal dos ministros do STF.",
+   "C": "Os senadores também estão sujeitos ao teto. Não são a referência.",
+   "D": "O subsídio dos deputados federais não serve de teto para os servidores.",
+   "E": "Os ministros do TCU seguem o teto, mas não o definem."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-15": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Não existe essa suspensão da nacionalidade na Constituição.",
+   "B": "A perda não é automática. A Emenda 131, de 2023, acabou com essa regra.",
+   "C": "Certa. Desde a Emenda Constitucional 131/2023, a pessoa só perde a nacionalidade brasileira por esse caminho se pedir expressamente.",
+   "D": "Não é preciso decisão do Ministério da Justiça para manter a nacionalidade.",
+   "E": "A regra atual não exige motivo ligado a direitos civis. Basta não pedir a perda."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-16": {
+  "resposta": "E",
+  "motivos": {
+   "A": "2,5 toneladas são 2.500 litros, que a bomba enche em pouco mais de 20 minutos.",
+   "B": "3 toneladas são um décimo do valor certo, erro de vírgula na conversão.",
+   "C": "15 toneladas seriam o resultado com 1 litro por segundo. A bomba joga 2.",
+   "D": "25 toneladas corresponderiam a 12.500 segundos, menos do que as 4h10min.",
+   "E": "Certa. 4h10min são 15.000 segundos. Com 2 litros por segundo, dá 30.000 litros, e cada litro de água tem 1 kg: 30 toneladas."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-17": {
+  "resposta": "B",
+  "motivos": {
+   "A": "76 passa muito do preço com 20% de aumento, que parte de R$ 45,00.",
+   "B": "Certa. R$ 36,00 são 80% do preço original, que é 36 ÷ 0,8 = 45. Com 20% de aumento: 45 × 1,2 = 54.",
+   "C": "51,84 é aplicar 20% duas vezes sobre 36. O aumento deve ser sobre o preço original.",
+   "D": "50,40 é aumentar 40% sobre 36. Os percentuais não podem ser somados assim.",
+   "E": "36,40 mistura a porcentagem com reais."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-18": {
+  "resposta": "E",
+  "motivos": {
+   "A": "1/4 não corresponde à conta dos grupos: são 140 casos em 462, cerca de 30%.",
+   "B": "1/5 seria um estagiário em cinco pessoas, mas isso é a composição do grupo, não a chance.",
+   "C": "4/11 é a chance de uma única pessoa sorteada ser estagiária.",
+   "D": "1/22 é a chance de não haver nenhum estagiário: 21 em 462.",
+   "E": "Certa. São 4 formas de escolher o estagiário e 35 de escolher 4 efetivos entre 7: 140 grupos. O total é 462, e 140/462 = 10/33."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-23": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. 7h05min são 425 minutos. Dividindo por 3, dá 141 minutos e 40 segundos, ou 2h21min40s. A soma é 2 + 21 + 40 = 63.",
+   "B": "Para dar 65, algum dos números teria de ser 2 a mais. A conta exata é 2, 21 e 40.",
+   "C": "68 não bate: 2h21min40s vezes 3 dá exatamente 7h05min, e a soma é 63.",
+   "D": "72 exigiria minutos ou segundos maiores, e o total passaria de 7h05min.",
+   "E": "74 também não corresponde à divisão exata de 425 minutos por 3."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-24": {
+  "resposta": "B",
+  "motivos": {
+   "A": "16 é 8 vezes 2, mas a questão pede o número de duplas diferentes.",
+   "B": "Certa. Cada um dos 8 forma dupla com 7 colegas: 56. Como a dupla AB é igual à BA, divide-se por 2 e dá 28.",
+   "C": "36 é o número de duplas com 9 pessoas, não com 8.",
+   "D": "56 conta cada dupla duas vezes, em ordens diferentes.",
+   "E": "64 é 8 vezes 8 e inclui até a pessoa em dupla com ela mesma."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-25": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Para P ter o dobro de R: 3000 + 100n = 2 × (4000 + 60n). Isso dá −20n = 5000, sem solução para n positivo. O dobro de R cresce 120 por mês, mais que os 100 de P.",
+   "B": "Antes de 2034 P até ultrapassa R, depois de 25 meses, mas ultrapassar não é ter o dobro.",
+   "C": "Entre 2034 e 2044 não ocorre: a distância até o dobro aumenta 20 dólares por mês.",
+   "D": "Entre 2044 e 2054 a distância está ainda maior, então também não acontece.",
+   "E": "Esperar mais não ajuda. A razão entre os valores se aproxima de 100/60, cerca de 1,67, e nunca chega a 2."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-26": {
+  "resposta": "D",
+  "motivos": {
+   "A": "80 é metade do que P pegou (160), e a pergunta compara Q com R.",
+   "B": "45 é a metade do que R pegou, não a diferença.",
+   "C": "40 é a diferença entre P e Q (160 − 120), e a pergunta é sobre Q e R.",
+   "D": "Certa. Restaram 270, que são 27/64 do total: havia 640. P pegou 160, Q pegou 120 e R pegou 90. A diferença é 120 − 90 = 30.",
+   "E": "15 é só metade da diferença entre Q e R."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-27": {
+  "resposta": "D",
+  "motivos": {
+   "A": "1/36 é a chance de uma única ordem, como SORTE, LANCE e outra face. Faltou contar as 6 ordens.",
+   "B": "1/18 é a chance de SORTE e LANCE em dois lançamentos fixos, sem contar o terceiro nem as ordens.",
+   "C": "1/12 considera SORTE em só uma face. O cubo tem duas.",
+   "D": "Certa. SORTE sai com 2/6, LANCE com 1/6 e outra face com 3/6. O produto é 1/36, e há 6 ordens possíveis: 6 × 1/36 = 1/6.",
+   "E": "1/3 é a chance de sair SORTE em um único lançamento."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-28": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Na diagonal de 9 a 85, cada passo soma 19, que é um passo para o lado mais um para baixo. De 9 até 50 são 3 para o lado e 1 para baixo: 41. Logo, para o lado soma 11 e para baixo soma 8. N fica 3 abaixo e 1 ao lado: 9 + 24 + 11 = 44.",
+   "B": "25 é 9 + 16, só dois passos para baixo na primeira coluna.",
+   "C": "33 é 9 + 24, a casa à esquerda de N, na primeira coluna. Faltou somar 11.",
+   "D": "52 passa de 44 em 8, ou seja, conta uma linha a mais.",
+   "E": "66 é 44 + 22, a casa duas colunas à direita de N."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-29": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. 20.656.458 ÷ 203.069.637 ≈ 0,1017. Em porcentagem, multiplica-se por 100: 10,17%.",
+   "B": "1,017% seria cerca de 2 milhões de pessoas, dez vezes menos.",
+   "C": "0,1017 é a fração. Falta multiplicar por 100 para virar x%.",
+   "D": "0,01017% daria só cerca de 20 mil pessoas.",
+   "E": "0,001017% daria cerca de 2 mil pessoas no país inteiro."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-30": {
+  "resposta": "D",
+  "motivos": {
+   "A": "50 é o peso da porção em gramas, não o magnésio.",
+   "B": "54 mg é a quantidade em 50 g. Em 75 g há mais.",
+   "C": "75 é o peso do arroz em gramas, não os miligramas de magnésio.",
+   "D": "Certa. 75 g é uma vez e meia a porção de 50 g. Então há 54 × 1,5 = 81 mg.",
+   "E": "100 mg exigiria cerca de 93 g de arroz."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-31": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A centralização existiu, mas uma marchinha com o apelido do presidente mostra proximidade, não controle.",
+   "B": "A música é de 1931 e não fala de leis trabalhistas.",
+   "C": "O governo provisório é o período, não o que a sensação de intimidade revela.",
+   "D": "Conciliar grupos é habilidade política. O refrão trata da relação afetiva com o povo.",
+   "E": "Certa. Tratar o presidente por \"Gê-gê\" mostra um líder popular e próximo, imagem que Getúlio soube construir."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-32": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O Congresso não ficou fechado de 1964 a 1972. Funcionou com limites e foi fechado em alguns momentos, como em 1968.",
+   "B": "A Ação Libertadora Nacional surgiu depois do golpe, por volta de 1967, e não no governo Goulart.",
+   "C": "Certa. Foram 21 anos de ditadura, sem voto direto para presidente e com direitos cortados. O AI-5, de 1968, tirou o habeas corpus nos crimes políticos.",
+   "D": "As reformas de base eram de Goulart. O golpe foi contra elas.",
+   "E": "O crescimento veio com concentração de renda, e os anos 1980 tiveram inflação alta e crise."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-33": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A República é de 1889, e a igualdade no papel não acabou com a desigualdade de fato.",
+   "B": "A abolição foi em 1888, e a reação ao Ilê Aiyê mostra que o racismo continuava.",
+   "C": "Nos anos 1970 o Brasil vivia uma ditadura, sem livre manifestação garantida.",
+   "D": "Houve muitas lutas negras antes de 1988, como os quilombos, a Frente Negra Brasileira e o próprio Ilê.",
+   "E": "Certa. O mito da democracia racial diz que todos têm as mesmas chances e, assim, esconde o racismo. O jornal chamou de racista justamente quem o denunciava."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-34": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Vargas criou a Petrobras e a Companhia Siderúrgica Nacional como empresas do Estado. Não as privatizou.",
+   "B": "Em 1930 ele chegou ao poder por um movimento armado e, em 1937, deu um golpe. Só em 1950 foi eleito pelo voto direto.",
+   "C": "Ele teve forte oposição da UDN, até a crise que terminou em sua morte, em 1954.",
+   "D": "Certa. Entre 1930 e 1945 foram criadas muitas leis do trabalho, reunidas na CLT em 1943.",
+   "E": "São Paulo foi contra ele no começo dos anos 1930 e fez a Revolução de 1932."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-35": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A democracia aceita ideias diferentes e não exclui um grupo só pela ideologia que defende.",
+   "B": "Certa. No Estado Democrático, o governo não adota religião. É neutro para que todas as crenças, e quem não tem crença, convivam em igualdade.",
+   "C": "Os direitos fundamentais não cedem de forma automática sempre que se fala em interesse público.",
+   "D": "A Constituição proíbe a censura prévia. Quem comete abuso responde depois.",
+   "E": "A separação dos Poderes não é absoluta: eles se controlam uns aos outros."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-36": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A autora trata a independência como um processo, não como um único gesto.",
+   "B": "O texto fala em lutas, disputas e sentimento antilusitano. Não foi pacífica.",
+   "C": "A independência foi o ponto de partida da ideia de nação, e não o ápice.",
+   "D": "O texto fala em incompreensão recíproca, que tornou a união cada vez mais distante.",
+   "E": "Certa. Segundo a autora, faltava construir e definir o Brasil, com identidade própria, em oposição ao ser português."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-37": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Os países citados são economias emergentes, e a maioria foi colônia ou sofreu domínio estrangeiro.",
+   "B": "O nome não segue o mapa: China, Índia, Egito e Irã ficam no hemisfério Norte.",
+   "C": "Nem todos vivem do petróleo, como mostram Brasil, China, Índia e Etiópia.",
+   "D": "A notícia fala de cooperação e economia, não de corrida armamentista.",
+   "E": "A China é uma grande potência industrial, então não cabe chamar o grupo de dependente."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-38": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Há lama e cheiro ruim, mas o lugar da letra é de moradia, com casas, becos e ônibus.",
+   "B": "Certa. A letra mostra gente pobre morando em área de mangue, suja e sem estrutura. É a segregação das moradias nas grandes cidades.",
+   "C": "O lugar é bem definido: os mangues do Recife.",
+   "D": "Becos e transporte coletivo são sinais de cidade, não de campo.",
+   "E": "O mangue é o cenário natural, mas a música fala da vida das pessoas que moram ali."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-39": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O Brasil cresceu em vários períodos do século XX, mas a renda continuou concentrada: o 1% mais rico detém 28,3% dela.",
+   "B": "Nos anos 1990 predominaram o controle da inflação e as privatizações, não políticas desenvolvimentistas.",
+   "C": "As privatizações ganharam força nos anos 1990. Nos 1970, o Estado criou empresas.",
+   "D": "Depois da redemocratização, a seguridade foi ampliada pela Constituição de 1988.",
+   "E": "O \"milagre\" foi de crescimento forte. A hiperinflação veio nos anos 1980."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-40": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Se a natalidade subisse, a população cresceria mais depressa. O gráfico mostra o contrário.",
+   "B": "A expectativa de vida aumentou nesse período, com exceção dos anos de pandemia.",
+   "C": "A mortalidade caiu durante a maior parte do período. Não é ela que explica a queda constante.",
+   "D": "A mudança do campo para a cidade só troca o lugar das pessoas, sem alterar o total do país.",
+   "E": "Certa. As mulheres têm cada vez menos filhos. Por isso a taxa de crescimento caiu de 2,99% para 0,52% ao ano."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-41": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O garimpo causa dano forte, mas em pontos localizados, e pesa mais na Amazônia.",
+   "B": "A monocultura de grãos não arrefeceu. Ela cresceu no Cerrado.",
+   "C": "Certa. A pecuária extensiva ocupa as maiores áreas do Cerrado e troca a vegetação nativa por pasto.",
+   "D": "Loteamentos atingem áreas pequenas perto das cidades.",
+   "E": "Unidades de conservação protegem a biodiversidade, não a reduzem."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-42": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A tese favorece os produtores rurais. Ela não declara inconstitucional a ocupação deles.",
+   "B": "A indenização é uma discussão ligada ao tema, mas não é o que a tese define.",
+   "C": "A tese não trata de quem fiscaliza as terras.",
+   "D": "Certa. Pelo marco temporal, os povos indígenas só teriam direito às terras que ocupavam ou disputavam em 5 de outubro de 1988, data da Constituição.",
+   "E": "A tese limita quais terras podem ser demarcadas. Não manda dar título imediato."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-43": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Os senadores eram contra repartir terras. O texto chama a ideia de utopia.",
+   "B": "O senador diz que ninguém iria para o interior. Não há plano de integração.",
+   "C": "Não havia sindicatos rurais em 1850, e quem fala no texto são os donos de terra.",
+   "D": "Certa. Quem fazia a lei era dono de terra e manteve os preços altos para impedir o acesso dos pobres. A força política do latifúndio continua até hoje.",
+   "E": "Os povos originários não são citados, e a lei não os protegeu."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O Pé-de-Meia é programa de educação, sem relação com o lixo.",
+   "B": "Proteger nascentes e fauna é ação de áreas verdes, não de resíduos.",
+   "C": "Certa. Resíduos sólidos são o lixo. O Lixão Zero busca acabar com os lixões e dar destino correto ao que sobra.",
+   "D": "A qualidade do ar é outra linha da política ambiental.",
+   "E": "O Bolsa Família é transferência de renda, não gestão de resíduos."
+  },
+  "em": "2026-12-28"
+ },
+ "aadfde59e491-45": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Liberalismo valoriza o indivíduo. O texto fala de uma arte vista como coletiva e anônima.",
+   "B": "Os intelectuais europeus olhavam a cultura do povo de fora e de cima, sem crítica à colonização.",
+   "C": "Certa. Separar a arte dos intelectuais da arte \"do povo\", sem autor, mostra uma sociedade dividida em camadas.",
+   "D": "Se houvesse igualdade, os autores populares teriam o nome reconhecido.",
+   "E": "O texto trata de música popular e não defende o fim da escravidão."
+  },
+  "em": "2026-12-28"
+ }
+}
