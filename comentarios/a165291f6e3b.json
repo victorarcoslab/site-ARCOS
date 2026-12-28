@@ -1,0 +1,409 @@
+{
+ "a165291f6e3b-31": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O produto pode ser manipulado, com luvas e outras proteções para a pele.",
+   "B": "Errada. A NR-15 pede pelo menos dez amostragens por ponto, com intervalo mínimo de 20 minutos.",
+   "C": "Errada. O risco grave surge com oxigênio abaixo de 18% em volume. Com 21%, o ar é normal.",
+   "D": "Errada. O asfixiante simples não tem grau de insalubridade fixo. Exige-se manter o oxigênio acima de 18%.",
+   "E": "Certa. O valor teto não pode ser passado em momento nenhum, nem por pouco tempo."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-32": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Pela NHO 01, o limite é de 10.000 impactos por dia. Acima disso, trata-se como ruído contínuo.",
+   "B": "Certa. Nenhum ouvido sem proteção suporta com segurança mais de 140 dB. O dano pode ser imediato.",
+   "C": "Errada. Na NHO 06, o aumento de 1 °C ocorre em menos de 15 minutos, e não de 30.",
+   "D": "Errada. A insalubridade por calor é de grau médio. Não chega ao máximo.",
+   "E": "Errada. O IBUTG é um índice calculado a partir de temperaturas. A média de 60 minutos é outro passo da avaliação."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. I e III estão certos, mas falta o IV: o lixo urbano dá grau máximo.",
+   "B": "Errada. O II é falso. Para agentes biológicos só há grau médio e máximo.",
+   "C": "Errada. O IV está certo, mas o II inclui um grau mínimo que não existe nesse caso.",
+   "D": "Certa. A avaliação é qualitativa, exige contato permanente, e o lixo urbano está no grau máximo.",
+   "E": "Errada. O II não vale: a NR-15 não prevê grau mínimo para agentes biológicos."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-34": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A ficha tem 16 seções, e não 18.",
+   "B": "Errada. Ela pode ser exigida também para produto não classificado como perigoso, quando seu uso traz riscos.",
+   "C": "Errada. A ficha traz primeiros socorros e telefone de emergência, mas não a lista de hospitais próximos.",
+   "D": "Certa. Há uma seção só de informações ecológicas, com os efeitos do produto no ambiente.",
+   "E": "Errada. Derramamento e vazamento têm seção própria, separada de manuseio e armazenamento."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-35": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A NHO 01 define a zona auditiva como a região a cerca de 150 mm da entrada do ouvido, com folga de 50 mm.",
+   "B": "Errada. O que não pode ser passado em momento nenhum é o valor teto. O limite de exposição considera a jornada.",
+   "C": "Errada. Com o incremento, o tempo permitido cai pela metade, e não dobra.",
+   "D": "Errada. O item define o nível de exposição. O normalizado é esse nível convertido para 8 horas.",
+   "E": "Errada. No ruído de impacto, o pico dura menos de 1 segundo, com intervalos maiores que 1 segundo."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-36": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O acompanhamento dura 30 anos, mas a frequência dos exames varia com o tempo de exposição.",
+   "B": "Certa. A NR-15 chama de emergência qualquer evento não programado que aumente a exposição ao asbesto.",
+   "C": "Errada. Quando várias empresas atuam no mesmo local, a contratante responde junto com as contratadas.",
+   "D": "Errada. A pulverização de asbesto é proibida em todas as formas.",
+   "E": "Errada. Quem guarda, lava e descarta a roupa contaminada é o empregador. Assim, a fibra não vai para a casa do trabalhador."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-37": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A definição ficou incompleta: a poeira se forma pela quebra mecânica de sólidos.",
+   "B": "Errada. Fumos são sólidos que vêm da condensação de vapores, em geral metálicos. Líquido disperso forma névoa.",
+   "C": "Errada. Gás é a substância que já é gasosa em condições normais. Não é um líquido aquecido.",
+   "D": "Errada. Névoas vêm da quebra mecânica de líquidos. Vapor metálico condensado forma fumos.",
+   "E": "Certa. O vapor é a fase gasosa de algo que, em condições normais, é líquido ou sólido e pode voltar a esse estado."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-38": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O nível de ação da NHO 01 é de 82 dB(A), e não de 80.",
+   "B": "Errada. O teto para impacto é de 140 dB. Os 115 dB(A) valem para o ruído contínuo.",
+   "C": "Errada. A NHO 01 usa incremento de 3 dB. O de 5 dB é o da NR-15.",
+   "D": "Errada. 85 dB(A) é o limite para 8 horas. O teto do ruído contínuo é 115 dB(A).",
+   "E": "Certa. Abaixo de 80 dB(A), o ruído fica fora do cálculo da dose."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-39": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A perda da aclimatização não ocorre em 48 horas. A norma considera um afastamento mais longo.",
+   "B": "Certa. A NHO 06 cuida do risco à saúde pela sobrecarga de calor. Conforto é outro tema.",
+   "C": "Errada. Com sol direto, o bulbo seco entra na conta, com peso de 10%.",
+   "D": "Errada. Quem não está aclimatizado tem limites mais baixos.",
+   "E": "Errada. Calcula-se a média ponderada no tempo entre as situações, no período de 60 minutos mais desfavorável."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-40": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. 120 minutos é o limite para 91 dB(A) sozinho, sem contar os outros ruídos do dia.",
+   "B": "Errada. Com 60 minutos, a dose seria 0,25 + 0,5 + 0,5 = 1,25, acima do limite.",
+   "C": "Errada. Com 40 minutos, a dose passaria de 1: 0,25 + 0,5 + 0,33 = 1,08.",
+   "D": "Certa. Os limites são 480, 240 e 120 minutos. Já foram 120/480 + 120/240 = 0,75. Restam 0,25 × 120 = 30 minutos.",
+   "E": "Errada. Em 15 minutos a dose seria 0,875. Ainda sobraria tempo, e o enunciado pede o máximo."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-41": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A comunicação é feita pela CAT, seja qual for a gravidade do acidente.",
+   "B": "Errada. Todo acidente de trabalho deve ser comunicado, com ou sem afastamento.",
+   "C": "Errada. A morte exige aviso imediato, mas os demais acidentes também devem ser comunicados.",
+   "D": "Errada. O dever é da empresa. O trabalhador pode comunicar se ela não o fizer.",
+   "E": "Errada. O prazo é até o primeiro dia útil seguinte, e não 48 horas."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-42": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A luminária à prova de explosão evita uma fonte de faísca, mas não mostra que o vapor está se acumulando.",
+   "B": "Certa. O detector avisa assim que o vapor se acumula, e dá tempo de agir antes de chegar ao nível de explosão.",
+   "C": "Errada. A ventilação natural depende do vento e pode não bastar quando o ar está parado.",
+   "D": "Errada. Aterrar evita faísca de eletricidade estática, mas não impede o acúmulo de vapor.",
+   "E": "Errada. Inspecionar a cada seis meses não percebe um vazamento que ocorre hoje."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-43": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A administração pública é uma parte do setor de serviços e tem número menor que o total dele.",
+   "B": "Errada. A construção civil tem acidentes graves, mas menos registros no total.",
+   "C": "Errada. A indústria de transformação vem atrás do setor de serviços em número de registros.",
+   "D": "Errada. A agropecuária registra menos casos que a indústria e os serviços.",
+   "E": "Certa. Serviços reúne o maior número de trabalhadores, em áreas como saúde e comércio, e lidera os registros."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-44": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O contato com os bombeiros ajuda, mas é uma parte do plano de resposta.",
+   "B": "Errada. O treino de evacuação é importante, mas depende de haver um plano para treinar.",
+   "C": "Errada. A simulação testa o que o plano define. Sozinha, não organiza a resposta.",
+   "D": "Errada. Manter os equipamentos é necessário, mas não diz quem faz o quê na emergência.",
+   "E": "Certa. O plano define tarefas, contatos, rotas e treinos. É ele que faz as outras medidas funcionarem juntas."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-45": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Extintores passam por inspeção frequente e recarga quando preciso, e os sistemas fixos, por testes anuais.",
+   "B": "Errada. Olhar por fora não basta. Um equipamento com boa aparência pode falhar na hora do uso.",
+   "C": "Errada. Os prazos estão trocados: o extintor é que pede inspeção mais frequente.",
+   "D": "Errada. O extintor não é trocado a cada dois anos, e o sistema fixo sempre precisa de inspeção.",
+   "E": "Errada. A manutenção do extintor também exige empresa certificada. O pessoal da casa só faz a verificação visual."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-46": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Sem coordenar a resposta e a saída, o registro de manutenção não salva ninguém.",
+   "B": "Errada. Na evacuação, o que importa é sair rápido e em segurança, e não um protocolo de EPI.",
+   "C": "Errada. Relatórios para a gerência não orientam quem precisa sair do prédio.",
+   "D": "Errada. O alarme ajuda, mas sozinho não mostra o caminho nem treina as pessoas.",
+   "E": "Certa. Rotas claras, sinalização e simulações fazem com que todos saibam por onde sair."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-47": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Não cumprir norma é ato inseguro, da pessoa, e não condição do ambiente.",
+   "B": "Errada. Procedimento mal feito é falha de gestão, e não algo físico do local.",
+   "C": "Errada. Usar mal o EPI é ato inseguro do trabalhador.",
+   "D": "Certa. Algo que bloqueia a passagem é um defeito físico do ambiente, que se pode ver e tocar.",
+   "E": "Errada. Falta de treinamento é falha de organização, e não uma condição física do lugar."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-48": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Treinar um substituto é custo indireto: vem depois, como consequência.",
+   "B": "Errada. O aumento do seguro só aparece mais tarde e depende do histórico. A banca o trata como indireto.",
+   "C": "Errada. A produção perdida é custo indireto, difícil de medir na hora.",
+   "D": "Errada. A hora extra dos colegas decorre da ausência, e não do acidente em si. É custo indireto.",
+   "E": "Certa. Consertar ou trocar o que o acidente quebrou é gasto imediato, ligado diretamente a ele."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-49": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A base é de horas trabalhadas, e o multiplicador é um milhão. Não se usam dias nem mil.",
+   "B": "Certa. A taxa mostra quantos acidentes com afastamento ocorrem a cada um milhão de horas trabalhadas.",
+   "C": "Errada. Dividir pelo número de trabalhadores dá outro índice, e não a taxa de frequência.",
+   "D": "Errada. Com dias perdidos no lugar de acidentes, calcula-se a taxa de gravidade.",
+   "E": "Errada. Usa acidentes sem afastamento e número de pessoas. Os dois dados estão trocados."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-50": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A despesa com ações judiciais é um pagamento ligado de forma direta ao acidente.",
+   "B": "Errada. O atendimento médico é o exemplo mais claro de custo direto.",
+   "C": "Certa. O tempo do supervisor não aparece em uma conta do acidente, mas é trabalho desviado. É custo indireto.",
+   "D": "Errada. Trocar o EPI danificado é gasto direto com material.",
+   "E": "Errada. A indenização é paga por causa do acidente. É custo direto."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-51": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O EPI vem por último. Antes, é preciso mostrar que as medidas coletivas e administrativas não são viáveis ou não bastam.",
+   "B": "Errada. A primeira medida contra o ruído é agir na fonte ou no caminho do som, e não dobrar o protetor.",
+   "C": "Errada. A prescrição depende, sim, de se verificar antes a proteção coletiva.",
+   "D": "Errada. As medidas administrativas também vêm antes do EPI.",
+   "E": "Errada. O EPI está na base da hierarquia, e não no topo. Para poeira, primeiro vêm umidificação e exaustão."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-52": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O decibel é logarítmico. De 80 para 110 dB, a intensidade cresce mil vezes, e não trinta.",
+   "B": "Certa. Só o III vale. O ruído da serra não é de impacto e, por isso, é avaliado como contínuo ou intermitente.",
+   "C": "Errada. I erra na escala, e II cria uma faixa que a norma não traz.",
+   "D": "Errada. O III está certo, mas o II não: a norma fala em picos de menos de 1 segundo, com intervalos maiores que 1 segundo.",
+   "E": "Errada. I e II são falsos."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-53": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O globo mede calor radiante. Não representa o metabolismo da pessoa.",
+   "B": "Errada. O IBUTG é calculado com termômetros. Não há calorímetro nem medida de energia interna.",
+   "C": "Errada. Umidade e temperatura de globo não têm essa relação.",
+   "D": "Errada. O globo é, sim, afetado pelo calor radiante, mas pelo infravermelho. A \"radiação inframarrom\" não existe.",
+   "E": "Certa. Ar seco e em movimento evapora mais água do pavio, e isso esfria o bulbo úmido."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-54": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A análise olha o ambiente, os meios de trabalho e a forma como a empresa organiza as tarefas.",
+   "B": "Errada. Não se pode excluir as características das pessoas. É a elas que o trabalho deve se adaptar.",
+   "C": "Errada. Insumos à venda no mercado não são tema da análise ergonômica.",
+   "D": "Errada. Considerar idade, altura e outras características não é discriminar. Serve para adaptar o trabalho.",
+   "E": "Errada. A população de trabalhadores conta, mas os insumos do mercado não."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-55": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A periculosidade não depende de medir agentes ambientais.",
+   "B": "Certa. Mede-se para saber quanto cada grupo está exposto e para confirmar que o controle funciona.",
+   "C": "Errada. Informar possíveis danos à saúde já faz parte do reconhecimento dos riscos.",
+   "D": "Errada. O objetivo é prevenir, e não gerar adicional ou montar o mapa de risco.",
+   "E": "Errada. Caracterizar as atividades e a exposição é tarefa da etapa de reconhecimento."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-56": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A NR-4 dá ao SESMT a tarefa de propor a interrupção do trabalho diante de risco grave e iminente.",
+   "B": "Errada. O III é falso. A CIPA não elabora rotas de fuga para o SESMT escolher.",
+   "C": "Errada. O I está certo, mas o II não: o SESMT orienta e propõe, sem poder de punir.",
+   "D": "Errada. Os dois são falsos. Punir e escolher rotas não são competências dele.",
+   "E": "Errada. Só o I está de acordo com a NR-4."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-57": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A diferença de temperatura faz o ar subir e levar os poluentes. Não os faz cair no ambiente.",
+   "B": "Certa. A pressão cai ao longo do caminho, por causa do atrito. Longe do ventilador, ela é menor.",
+   "C": "Errada. I e II são falsos.",
+   "D": "Errada. O III está certo, mas o II não: o ciclone usa força centrífuga, e não eletromagnética.",
+   "E": "Errada. Só o III está correto."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-58": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Peças grandes e pesadas dessas obras pedem guindastes, que levantam muita carga e se deslocam.",
+   "B": "Errada. A ponte rolante corre em trilhos e, no caso das maiores, levanta centenas de toneladas. \"Fixa\" não a descreve.",
+   "C": "Errada. A dispensa da NR-1 para micro e pequenas empresas é do PGR, e não da APR.",
+   "D": "Errada. A APR é preventiva: é feita antes, e não em reação a acidentes.",
+   "E": "Errada. O controle de trabalhos com calor e faísca é a permissão de trabalho a quente."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-59": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A inspeção verifica algo que já existe e funciona. Não é feita na concepção do sistema.",
+   "B": "Certa. A APR é qualitativa, feita no início do projeto, e serve também para rever unidades em operação.",
+   "C": "Errada. Ficha de inspeção é um formulário, e não uma técnica de análise.",
+   "D": "Errada. A escolha de EPI vem depois de conhecidos os riscos.",
+   "E": "Errada. Esse nome não é o de uma técnica reconhecida. A descrição é da análise preliminar."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-60": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A inspeção é feita de forma regular, antes e depois de problemas, em ambiente, equipamentos e procedimentos.",
+   "B": "Errada. Ela não é só prospectiva nem feita por sorteio. É sistemática e também verifica falhas já ocorridas.",
+   "C": "Errada. Quem inspeciona é a própria empresa ou quem ela indicar, e não a seguradora.",
+   "D": "Errada. O alvo não são só os equipamentos. Condições e modos de trabalho também entram.",
+   "E": "Errada. Não se exige gente de fora. O SESMT e a CIPA da empresa fazem inspeções."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-64": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Essa faixa inclui temperaturas comuns. Não é o que mais mata em espaço confinado.",
+   "B": "Errada. O ruído pode existir, mas não é o risco típico do lugar.",
+   "C": "Errada. Desnível de mais de 2 m é o critério do trabalho em altura.",
+   "D": "Errada. A luz pode ser ruim, mas o perigo principal está no ar.",
+   "E": "Certa. Sem ventilação, gases tóxicos se acumulam e podem matar em minutos."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-65": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Falta falar da entrada limitada e do ar perigoso. O monitoramento é medida de controle, e não definição.",
+   "B": "Errada. O espaço confinado não é projetado para ocupação humana contínua, e a CIPA não o supervisiona.",
+   "C": "Certa. A NR-33 junta os três pontos: não é feito para ocupação contínua, tem acesso limitado e pode ter atmosfera perigosa.",
+   "D": "Errada. Não menciona o acesso limitado nem a atmosfera, que são o centro da definição.",
+   "E": "Errada. É o contrário: um local projetado para ocupação contínua não é espaço confinado."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-66": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A NR-35 pede treinamento teórico e prático, com 8 horas no inicial, antes de começar, e aprovação.",
+   "B": "Errada. A base é a norma brasileira, e não a ISO 45.001. Falta também a aprovação.",
+   "C": "Errada. Não é preciso curso de alpinismo industrial, nem a CIPA supervisiona a capacitação.",
+   "D": "Errada. A supervisão da CIPA não é requisito, e faltam a carga horária e a aprovação.",
+   "E": "Errada. A norma não exige curso técnico nem remete a esse sistema de gestão."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-67": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O ar normal tem 20,9% de oxigênio. Abaixo disso há deficiência, salvo redução monitorada e controlada.",
+   "B": "Errada. O que fica fixo na estrutura é a ancoragem. O absorvedor de energia reduz o impacto da queda no corpo.",
+   "C": "Errada. A atmosfera imediatamente perigosa é a que ameaça a vida ou impede a fuga. Não se define pelo valor teto.",
+   "D": "Errada. O enriquecimento é acima de 23% de oxigênio, e não de 21%.",
+   "E": "Errada. Área classificada tem risco de explosão, por gás, vapor ou poeira inflamável. Não trata de insalubridade."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-68": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O secador de mãos é aceito, pois ninguém toca a mesma superfície para se enxugar.",
+   "B": "Errada. A toalha individual não passa de uma pessoa para outra.",
+   "C": "Errada. O lavatório deve ter material para lavar as mãos, como o sabonete líquido.",
+   "D": "Errada. O papel toalha é usado uma vez e descartado. É uma opção segura.",
+   "E": "Certa. A NR-24 proíbe a toalha coletiva, porque ela passa germes de uma pessoa a outra."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-69": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A NR-18 pede a relação dos EPI, os equipamentos individuais, e não a dos EPCs.",
+   "B": "Certa. O projeto da área de vivência, no canteiro e na frente de trabalho, está na lista da NR-18.",
+   "C": "Errada. A norma fala nos projetos dos sistemas de proteção individual contra quedas. \"Intertravamento\" não consta.",
+   "D": "Errada. O projeto elétrico pedido é o das instalações temporárias.",
+   "E": "Errada. A frase está incompleta: a norma exige que esses projetos sejam feitos por profissional legalmente habilitado."
+  },
+  "em": "2026-12-28"
+ },
+ "a165291f6e3b-70": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A CIPA acompanha a análise de acidentes, mas não abre inquérito nem procura culpados.",
+   "B": "Errada. A CIPA segue o número de empregados. Com poucos, basta um representante nomeado.",
+   "C": "Errada. A NR-18 se aplica justamente às atividades da seção F, da construção.",
+   "D": "Errada. Avaliar riscos e implementar programas é dever da organização. A CIPA acompanha e não fiscaliza.",
+   "E": "Certa. É o objetivo da norma: diretrizes de administração, planejamento e organização para prevenir acidentes na construção."
+  },
+  "em": "2026-12-28"
+ }
+}

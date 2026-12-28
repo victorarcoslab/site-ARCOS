@@ -1,9 +1,553 @@
 {
+ "e99508de58a5-51": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Os domos são peças claras colocadas na cobertura. Deixam entrar luz e, quando abrem, também ar.",
+   "E": "Errada. Luz e ar naturais podem vir de cima. É a solução comum em galpões e áreas longe da fachada."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-52": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O recomendado é encunhar de cima para baixo, depois que a estrutura já se deformou com o peso.",
+   "E": "Certa. O item é falso. Começar pela base faria as paredes de baixo receberem a carga dos andares seguintes e trincarem."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-53": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A carga total é 8 × 5 + 20 = 60 kN. Como tudo é simétrico, cada apoio recebe 30 kN.",
+   "E": "Certa. O item é falso. A soma de 40 e 20 dá os 60 kN, mas a divisão correta é em partes iguais."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-54": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. São três engastes, com nove reações no plano, e só três equações de equilíbrio. Além disso, há um quadro fechado.",
+   "E": "Errada. Para ser isostática, teria só os vínculos necessários. Aqui sobram muitos."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-55": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O epóxi gruda muito bem e tem alta resistência. Por isso, une concretos de idades diferentes e fixa pinos e tirantes.",
+   "E": "Errada. Os dois usos são comuns em reforço e recuperação de estruturas."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-56": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Ao secar, a alvenaria encolhe. Presa nas bordas, ela se solta ou trinca, em geral na vertical.",
+   "E": "Errada. A fissura não surge só por carga ou recalque. A retração do próprio material também a causa."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-57": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Na brasagem capilar, o metal derretido entra na folga entre tubo e conexão e veda bem a junta.",
+   "E": "Errada. O processo é indicado para tubos de cobre com gás, pois dá junta firme e estanque."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-58": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A primeira unidade é a captação, que retira a água do rio, do lago ou do poço.",
+   "E": "Certa. O item é falso. A adução vem depois: é o transporte da água já captada."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-59": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. São as válvulas de descarga, postas nos pontos baixos para esvaziar e limpar a tubulação.",
+   "E": "Errada. Sem elas, não haveria como secar o trecho para fazer manutenção."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-60": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Quem impede a volta da água é a válvula de retenção. A de parada só abre ou fecha a passagem.",
+   "E": "Certa. O item é falso porque troca o nome da válvula que protege a bomba."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-61": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Na rede malhada, a água chega por mais de um caminho. Um conserto não deixa todos sem água, e a pressão fica melhor.",
+   "E": "Errada. Na espinha de peixe, a água segue em um só sentido, e uma falha afeta tudo o que vem depois."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-62": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O filtro retém o que sobrou da decantação, inclusive parte dos micro-organismos, e deixa a água clara.",
+   "E": "Errada. A desinfecção vem depois e completa a tarefa, mas a filtração já remove organismos."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-63": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A vala de infiltração também lança o esgoto no solo. Com risco para o lençol, o indicado é a vala de filtração ou outro tratamento.",
+   "E": "Certa. O item é falso. Infiltração e sumidouro têm o mesmo problema: levam o efluente em direção à água subterrânea."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-64": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. No decantador primário, a água anda devagar, e os sólidos mais pesados vão para o fundo.",
+   "E": "Errada. É um processo físico, pelo peso das partículas. O tratamento por bactérias vem na etapa seguinte."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-65": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Quem recebe as ligações dos prédios ao longo do trecho é o coletor de esgoto. O tronco recebe outros coletores.",
+   "E": "Certa. O item é falso porque dá ao coletor tronco a definição do coletor comum."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-66": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O desgaste natural pela idade, com uso e manutenção normais, é a decrepitude. Obsoletismo é ficar ultrapassado.",
+   "E": "Certa. O item é falso. Um imóvel pode estar bem conservado e, mesmo assim, obsoleto."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-67": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O valor que resta no fim da vida útil é o valor residual. Vantagem da coisa feita é a de já estar pronto.",
+   "E": "Certa. O item é falso porque troca os dois conceitos da avaliação de imóveis."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-68": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NBR 13752 admite o trabalho sumário quando não há condições para o laudo, só como informação preliminar.",
+   "E": "Errada. A forma completa é a regra, mas a norma abre essa exceção em casos especiais."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-69": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O perito pode retirar um pedaço do concreto e levá-lo à ruptura para medir sua resistência.",
+   "E": "Errada. Ensaio destrutivo não derruba a estrutura. Rompe só a amostra, e o furo é depois preenchido."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-70": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Na figura, um só condutor, o PEN, serve de neutro e de proteção. Isso é o esquema TN-C.",
+   "E": "Certa. O item é falso. No TN-S, o neutro e o condutor de proteção seriam separados em toda a instalação."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-71": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. É o que pede o art. 6º, XXV, da Lei 14.133: detalhe suficiente para não mudar qualidade, preço ou prazo depois.",
+   "E": "Errada. O projeto básico não é um esboço. Ele precisa permitir orçar e contratar com segurança."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-72": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A norma trata da representação dos desenhos de arquitetura. As exigências para licenciar são de cada órgão público.",
+   "E": "Certa. O item é falso. Cada prefeitura define o que e como quer receber para aprovar a obra."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-73": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O projeto para licenciamento traz o necessário à aprovação. O detalhe de banheiros e cozinhas é do projeto executivo.",
+   "E": "Certa. O item é falso porque pede, na fase legal, o grau de detalhe da fase de execução."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-74": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Eixos a 120° entre si são da perspectiva isométrica. Na cavaleira, uma face fica de frente, sem deformar.",
+   "E": "Certa. O item é falso porque atribui a uma perspectiva a regra da outra."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-75": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O que não se vê é desenhado com linha tracejada. A traço-ponto estreita serve para eixos e linhas de centro.",
+   "E": "Certa. O item é falso porque confunde o uso dos dois tipos de linha."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-76": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A tabela de revisões registra tudo o que mudou depois da primeira emissão: correção, alteração ou acréscimo.",
+   "E": "Errada. Sem esse registro, a obra poderia seguir uma versão antiga do desenho."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-77": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O desenho deve trazer só as medidas que definem a peça sem dúvida. Medida repetida pode gerar conflito.",
+   "E": "Errada. Cotar demais não ajuda. Se uma medida mudar e a repetida não, o desenho se contradiz."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-78": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O comando calcula área, centroide e momento de inércia de uma região ou de um sólido.",
+   "E": "Errada. O AutoCAD não serve só para desenhar. Ele também dá propriedades geométricas da seção."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-79": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. STRETCH estica parte do objeto e muda sua proporção. Quem amplia ou reduz por igual é o SCALE.",
+   "E": "Certa. O item é falso porque dá a um comando a função do outro."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-80": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O arquivo .ctb liga cor e espessura, mas quem define essa relação é o usuário ou o escritório, e não a norma.",
+   "E": "Certa. O item é falso na segunda frase. A NBR trata dos tipos e larguras de linha, sem fixar cores do programa."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-81": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O comando limpa o desenho: apaga o que está duplicado e une linhas que se sobrepõem ou se seguem.",
+   "E": "Errada. A função descrita é a do OVERKILL, que em português aparece como LIMPEZA."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-82": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O caderno de encargos reúne as regras do contrato da obra, do prazo aos materiais, à fiscalização e ao pagamento.",
+   "E": "Errada. Ele não traz só descrição de materiais. Também fixa direitos e deveres das partes."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-83": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Cada peça técnica precisa ter um responsável com anotação registrada no conselho, inclusive o orçamento e o cronograma.",
+   "E": "Errada. A anotação não vale só para os desenhos. Quem calcula custos e prazos também responde por eles."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-84": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O cronograma não é peça opcional. Ele deve acompanhar a documentação da licitação feita com projeto básico.",
+   "E": "Certa. O item é falso em \"opcional\". A função descrita, de prever os desembolsos, está correta."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-85": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A definição dada é a do caderno de encargos, que reúne também condições de contratação, fiscalização e pagamento.",
+   "E": "Certa. O item é falso porque troca o nome do documento. As especificações técnicas são só uma parte dele."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-87": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A lei proíbe restringir a disputa sem motivo. Se um estudo mostra que a exigência é essencial, ela pode ser feita.",
+   "E": "Errada. O que torna a exigência ilegal é a falta de justificativa técnica, e não a exigência em si."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-88": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. As especificações devem ser precisas já no projeto básico, para que o executivo não mude a qualidade prevista.",
+   "E": "Certa. O item é falso. Definição \"ampla e flexível\" abriria espaço para trocar o material e o preço depois."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-89": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O art. 6º, XXVI, da Lei 14.133 diz que as especificações do projeto executivo seguem as normas técnicas pertinentes.",
+   "E": "Errada. A exigência está na própria definição da lei, e não só em regulamento."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-90": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O cloreto da água salobra corrói o aço. Como o concreto simples não tem armadura, a exigência é menor.",
+   "E": "Errada. A proibição vale para o concreto armado. No simples, a água pode ser usada depois de ensaiada."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-91": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A Lei 14.133 liga a data-base à data do orçamento estimado. Não há duas opções à escolha do edital.",
+   "E": "Certa. O item é falso. O art. 25, § 7º, fixa uma só referência, aqui janeiro de 2023."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-92": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A data-base é janeiro de 2023. Um ano depois, em janeiro de 2024, já cabe o reajuste, com a obra em andamento.",
+   "E": "Errada. O prazo de um ano não se conta da assinatura, em novembro de 2023, e sim do orçamento."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-93": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O prazo de 12 meses conta da data-base do orçamento, e não do início da execução.",
+   "E": "Certa. O item é falso em \"independentemente da data-base\". É ela que define quando cabe o reajuste."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-94": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O art. 25, § 7º, da Lei 14.133 permite mais de um índice, específico ou setorial, conforme os insumos.",
+   "E": "Errada. Um só índice pode não refletir a obra. Aço, asfalto e mão de obra sobem de forma diferente."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-95": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Curva mais inclinada mostra mais valor feito em menos tempo, ou seja, ritmo maior.",
+   "E": "Errada. A altura da curva é o total acumulado. A inclinação é que mostra a velocidade naquele momento."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-96": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O cronograma diz quanto deve ser feito em cada período. Somando, tem-se o valor planejado.",
+   "E": "Errada. Não é preciso esperar a execução. O valor planejado sai do que foi contratado."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-97": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Planejado acima do agregado quer dizer que se fez menos do que o previsto. A obra está atrasada.",
+   "E": "Certa. O item é falso. Para estar adiantada, a curva do valor agregado deveria ficar acima."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-98": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O valor agregado é o serviço executado multiplicado pelo preço previsto. Não depende do custo real da empresa.",
+   "E": "Certa. O item é falso. O custo real é outra medida, usada para comparar com o valor agregado."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-99": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A Lei 14.133 permite exigir registro no conselho profissional. A regra vale igual para todos os licitantes.",
+   "E": "Certa. O item é falso. Exigir o que a lei prevê e a obra precisa não fere a isonomia."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-100": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O art. 67, § 6º, da Lei 14.133 manda que participem. A troca só cabe por profissional de experiência igual ou maior, com aprovação.",
+   "E": "Errada. A empresa não pode ganhar com o currículo de um profissional e executar com outro qualquer."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-101": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O art. 67, II, da Lei 14.133 prevê os atestados de capacidade operacional entre os documentos de habilitação.",
+   "E": "Certa. O item é falso. A exigência tem base expressa na lei."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-102": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A experiência dos engenheiros não substitui o registro nem a capacidade operacional da própria empresa.",
+   "E": "Certa. O item é falso. Capacidade do profissional e capacidade da empresa são exigências diferentes, e faltaram as da empresa."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-103": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O custo do escritório central é dividido entre as obras da empresa. Essa divisão é o rateio.",
+   "E": "Errada. A sede atende várias obras ao mesmo tempo. Por isso, cada uma paga uma parte."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-104": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O encargo financeiro cobre o custo do dinheiro entre o gasto da empresa e o pagamento. Multa não entra no BDI.",
+   "E": "Certa. O item é falso. Multa é punição por falha da contratada e não pode ser repassada ao preço."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-105": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O coeficiente diz quanto se gasta de material, mão de obra ou equipamento para fazer uma unidade do serviço.",
+   "E": "Errada. Ele não é preço. O custo surge ao multiplicar o coeficiente pelo preço do insumo."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-106": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A NR-1 traz como dever do empregador permitir que representantes dos trabalhadores acompanhem a fiscalização.",
+   "E": "Certa. O item é falso em \"facultado\". Não é escolha da empresa."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-107": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Extintores, hidrantes e chuveiros automáticos protegem todos os que estão no local.",
+   "E": "Errada. Proteção coletiva não depende de ser fixa. O que conta é servir ao grupo, e não a uma só pessoa."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-108": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A ordem é: eliminar o risco, usar proteção coletiva, adotar medidas administrativas e, por último, EPI.",
+   "E": "Errada. Mudar a organização do trabalho vem depois, porque a proteção coletiva age no próprio risco."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-109": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Pela NR-6, a adaptação para pessoa com deficiência feita por quem detém o CA não o invalida nem pede outro.",
+   "E": "Certa. O item é falso. Exigir novo certificado dificultaria o acesso dessas pessoas ao EPI adequado."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-110": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Medir mostra se os objetivos estão sendo atingidos. Olha tanto a prevenção quanto os acidentes já ocorridos.",
+   "E": "Errada. A medição não se limita a contar acidentes. As inspeções e outras ações proativas também entram."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-111": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NR-12 aceita separar, bloquear e sinalizar a máquina parada, e também movê-la com segurança para fora da empresa.",
+   "E": "Errada. A máquina sem condição de uso não precisa estar já adequada, desde que ninguém possa usá-la."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-112": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NR-23 manda informar todos os trabalhadores sobre os equipamentos de combate ao fogo e os alarmes.",
+   "E": "Errada. O dever não se limita à brigada. Qualquer pessoa pode ser a primeira a ver o fogo."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-113": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A NHO 06 traz a metodologia da avaliação quantitativa, com medição do IBUTG.",
+   "E": "Certa. O item é falso em \"qualitativa\". Quem mede temperatura e compara com limites faz avaliação quantitativa."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-114": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A NR-11 proíbe, mas abre exceção para máquinas com dispositivo que neutralize os gases.",
+   "E": "Certa. O item é falso em \"de forma alguma\". Há um caso em que o uso é permitido."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-115": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A NR-11 fixa em 60 metros a distância máxima para o transporte manual de um saco.",
+   "E": "Certa. O item é falso no número. Acima de 60 metros, é preciso usar carrinho ou outro meio."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-116": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O inventário trata do trabalho feito nas dependências da contratante, ou em local combinado, e não nas da própria contratada.",
+   "E": "Certa. O item é falso em \"suas dependências\". Na frase, isso aponta para o lugar errado, segundo a NR-1."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-117": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A ventilação geral dilui os poluentes e também serve ao conforto e à eficiência de quem trabalha.",
+   "E": "Certa. O item é falso só no final. A primeira parte descreve bem como ela funciona."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-118": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Numa emergência, todos precisam saber o que fazer e por onde sair, e não só quem combate o fogo.",
+   "E": "Errada. Deixar o plano só com a brigada poria em risco os demais trabalhadores."
+  },
+  "em": "2026-12-28"
+ },
  "e99508de58a5-119": {
   "resposta": "C",
   "motivos": {
    "C": "O item lista o que um plano de ação precisa para ser executado e avaliado: objetivos, recursos, custos, prazos e a estimativa das perdas, que permite comparar o gasto com o benefício.",
    "E": "Nenhum elemento da lista é estranho a um plano de controle de perdas. A estimativa de perdas atuais e futuras, que poderia causar dúvida, é a base para justificar o investimento."
+  },
+  "em": "2026-12-28"
+ },
+ "e99508de58a5-120": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A lista do item é a da NR-26, que segue o sistema mundial de classificação de produtos químicos.",
+   "E": "Errada. Nenhum elemento da lista sobra. O rótulo deve identificar o produto, o perigo e o cuidado."
   },
   "em": "2026-12-28"
  }
