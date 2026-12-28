@@ -1,19 +1,19 @@
 # Cobertura das questões em texto
 
-Gerado por `node ferramentas/cobertura.cjs`. Pronta significa enunciado, alternativas e recursos conferidos com o original, exibidos sem PDF. O total conta registros do catálogo. Entre as prontas há 8.184 questões diferentes; as demais se repetem em outro caderno.
+Gerado por `node ferramentas/cobertura.cjs`. Pronta significa enunciado, alternativas e recursos conferidos com o original, exibidos sem PDF. O total conta registros do catálogo. Entre as prontas há 8.994 questões diferentes; as demais se repetem em outro caderno.
 
 | Modalidade | Cadernos | Questões | Prontas | Pendentes |
 |---|---:|---:|---:|---:|
 | Concursos | 188 | 8.440 | 7.632 | 808 |
-| Vestibulares | 10 | 791 | 581 | 210 |
-| **Total** | 198 | 9.231 | 8.213 | 1.018 |
+| Vestibulares | 29 | 1.601 | 1.391 | 210 |
+| **Total** | 217 | 10.041 | 9.023 | 1.018 |
 
 As áreas de vestibular compartilham cadernos. Não some as linhas abaixo.
 
 | Área | Cadernos | Questões | Prontas | Pendentes |
 |---|---:|---:|---:|---:|
 | Medicina | 10 | 791 | 581 | 210 |
-| Administração | 5 | 445 | 300 | 145 |
+| Administração | 24 | 1.255 | 1.110 | 145 |
 
 ## Concursos por fonte do caderno
 
@@ -50,6 +50,25 @@ As versões em inglês e espanhol contam separadamente.
 | ENEM 2025 · 2º dia · Amarelo 5 | 87 | 70 | 17 | 115, 121, 178 | 0 |
 | ENEM 2024 · 1º dia · Azul 1 | 95 | 86 | 9 | — | 0 |
 | ENEM 2024 · 2º dia · Azul 7 | 89 | 62 | 27 | 129 | 0 |
+| FGV · São Paulo 2027 · Unificado 2027.1 · 18/10/2026 · Tipo 1 | 59 | 59 | 0 | 10 | 0 |
+| FGV · São Paulo 2026 · 2026.2 · Prova 1 | 58 | 58 | 0 | 19, 53 | 0 |
+| FGV · São Paulo 2025 · EAESP 2025.2 · Tipo 1 | 60 | 60 | 0 | — | 0 |
+| FGV · São Paulo 2024 · EAESP 2024.2 · 09/06/2024 · Prova A | 60 | 60 | 0 | — | 0 |
+| FGV · São Paulo 2024 · Unificado 2024.1 · 15/11/2023 · Prova A | 59 | 59 | 0 | 60 | 0 |
+| FGV · São Paulo 2023 · EAESP 2023.2 · 04/06/2023 · Prova A | 60 | 60 | 0 | — | 0 |
+| FGV · São Paulo 2023 · Unificado 2023.1 · Matemática e Humanas | 30 | 30 | 0 | — | 0 |
+| FGV · São Paulo 2023 · Unificado 2023.1 · Inglês e Português | 30 | 30 | 0 | — | 0 |
+| FGV · São Paulo 2022 · EAESP 2022.2 · Matemática e Humanas | 30 | 30 | 0 | — | 0 |
+| FGV · São Paulo 2022 · EAESP 2022.2 · Inglês e Português | 30 | 30 | 0 | — | 0 |
+| FGV · São Paulo 2022 · Unificado 2022.1 · Matemática e Humanas | 29 | 29 | 0 | 13 | 0 |
+| FGV · São Paulo 2022 · Unificado 2022.1 · Inglês e Português · 15/11/2021 | 30 | 30 | 0 | — | 0 |
+| FGV · São Paulo 2021 · Unificado 2021.1 · Matemática e Humanas | 30 | 30 | 0 | — | 0 |
+| FGV · São Paulo 2021 · Unificado 2021.1 · Inglês e Português | 30 | 30 | 0 | — | 0 |
+| FGV · São Paulo 2022 · Unificado 2022.1 · Inglês e Português · 26/11/2021 | 30 | 30 | 0 | — | 0 |
+| Insper 2016 · 1º semestre · Análise Quantitativa e Lógica · Modelo A | 35 | 35 | 0 | — | 0 |
+| Insper 2017 · 1º semestre · Caderno 1 | 50 | 50 | 0 | — | 0 |
+| Insper 2020 · 1º semestre · 22/12/2019 · Caderno 1 | 50 | 50 | 0 | — | 0 |
+| Insper 2019 · 2º semestre · 16/06/2019 · Caderno 1 | 50 | 50 | 0 | — | 0 |
 
 ## Por que falta
 
@@ -67,5 +86,4 @@ As versões em inglês e espanhol contam separadamente.
 
 - 694 questões de concurso já têm comentário por alternativa. Comentário não substitui o enunciado.
 - 8 materiais de vestibular têm só link, sem questões mapeadas: FUVEST · USP 2026 · 1ª fase · V1; UERJ 2026 · Exame discursivo; UERJ 2026 · 1º exame de qualificação; UERJ 2026 · 2º exame de qualificação; FGV EAESP · São Paulo 2027 · Vestibular unificado · 1º semestre; FGV EBAPE · Rio de Janeiro 2025 · Administração · 2º semestre; Insper 2026 · Processo seletivo · 2º semestre; Insper 2026 · Processo seletivo · 1º semestre.
-- Banco editorial: 78 registros e 5 pendências. Com enunciado e alternativas: 0. Correspondem a questões do catálogo: 78. Fora do catálogo: 0.
 - A lista por ID está em `cobertura.json` e o motivo de cada pendência em `pendencias.json`.
