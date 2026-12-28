@@ -4,8 +4,8 @@ const hash=new URLSearchParams(location.hash.slice(1))
 const confirm=hash.get('confirmation_token'), recovery=hash.get('recovery_token')
 function stale(){
  history.replaceState(null,'',location.pathname)
- el('headline').textContent='Confira o link de acesso'
- el('hint').textContent='O link já foi usado, venceu ou está incompleto. Se você concluiu o cadastro, entre com seu usuário. Caso contrário, solicite outro e-mail.'
+ el('headline').textContent='Este link não vale mais'
+ el('hint').textContent='O link já foi usado, venceu ou está incompleto. Se você concluiu o cadastro, é só entrar. Se não, peça outro link.'
  el('again').hidden=false;button.hidden=true
 }
 if(!confirm&&!recovery||[...hash.keys()].some(k=>!['confirmation_token','recovery_token','type'].includes(k))||!!confirm===!!recovery)stale()
@@ -46,7 +46,7 @@ button.onclick=async()=>{
   if(r.status===401||r.status===403){resume=null;return stale()}
   if(!r.ok||!data.ticket||!/^[A-Za-z0-9_-]{43}$/.test(data.ticket)){
    if(r.status===409){
-    el('hint').textContent='Este e-mail já tem uma conta. Acesse com seu usuário e senha.'
+    el('hint').textContent='Este e-mail já tem uma conta. Entre com ele e sua senha.'
     el('again').href='https://arcoslab.com/?acesso=1#entrar';el('again').textContent='Entrar';el('again').hidden=false;button.hidden=true
     await logout().catch(()=>{});return
    }
@@ -58,12 +58,12 @@ button.onclick=async()=>{
  }catch{
   if(!authorized){
    el('headline').textContent='Não foi possível confirmar o e-mail'
-   el('hint').textContent='Abra o e-mail mais recente. Se o link já foi usado, solicite outro. Se a conexão caiu, tente novamente pelo e-mail.'
+   el('hint').textContent='Abra o e-mail mais recente. Se o link já foi usado, peça outro. Se a conexão caiu, tente novamente pelo e-mail.'
    button.hidden=true;el('again').hidden=false
    history.replaceState(null,'',location.pathname)
    return
   }
-  el('hint').textContent='Não foi possível concluir a comunicação. Tente novamente ou solicite outro e-mail.'
+  el('hint').textContent='Não foi possível concluir a comunicação. Tente novamente ou peça outro link.'
   el('again').hidden=false;button.disabled=false;button.textContent='Tentar novamente'
  }
 }

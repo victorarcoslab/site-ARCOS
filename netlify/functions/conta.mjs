@@ -234,7 +234,7 @@ async function access(db,input,ip,previous){
  if(!byMail&&!/^[a-z0-9][a-z0-9._-]{2,31}$/.test(user))return send(400,'Use de 3 a 32 letras sem acento, números, ponto, hífen ou sublinhado. Comece por letra ou número.')
  if(typeof password!=='string'||password.length<12||password.length>128||!password.trim())return send(400,'Use uma senha de 12 a 128 caracteres.')
  if(await throttle(db,'ip:'+ip,40))return send(429,'Aguarde dez minutos antes de tentar novamente.')
- const emailAccount=byMail?(await db.query('SELECT id,usuario,senha,anterior FROM arcos_alunos WHERE email_hash=$1 AND confirmado_em IS NOT NULL AND NOT anterior',[hash(cleanMail(user))])).rows[0]:null
+ const emailAccount=byMail?(await db.query('SELECT id,usuario,senha FROM arcos_alunos WHERE email_hash=$1 AND confirmado_em IS NOT NULL',[hash(cleanMail(user))])).rows[0]:null
  const bucket=byMail&&!emailAccount?'login-mail:'+hash(user):'nome:'+(emailAccount?.usuario??user)
  if(await throttle(db,bucket,12))return send(429,'Aguarde dez minutos antes de tentar novamente.')
  const recovery=randomBytes(18).toString('hex')
@@ -247,44 +247,26 @@ async function access(db,input,ip,previous){
   row=res.rows[0]
   if(!row){
    const active=await db.query('SELECT 1 FROM arcos_ativacoes WHERE chave=$1 AND expira>now()',[hash(ticket)])
-   return active.rowCount?send(409,'Esse usuário já foi escolhido. Se for seu, use “Vincular conta antiga”.'):send(403,badProof)
+   return active.rowCount?send(409,'Esse usuário já foi escolhido. Tente outro.'):send(403,badProof)
   }
  }else if(action==='reset'){
   if(typeof code!=='string'||!/^[a-f0-9]{36}$/i.test(code))return send(400,'Confira o código de recuperação.')
   const newPass=await secret(password)
   const res=await db.query('WITH trocado AS (UPDATE arcos_alunos SET senha=$1,resgate=$2 WHERE usuario=$3 AND resgate=$4 AND confirmado_em IS NOT NULL RETURNING id,usuario,versao,dados), sair AS (DELETE FROM arcos_sessoes WHERE aluno IN (SELECT id FROM trocado)) SELECT * FROM trocado',[newPass,hash(recovery),user,hash(code.toLowerCase())])
   row=res.rows[0]
-  if(!row){
-   const old=await db.query('SELECT 1 FROM arcos_alunos WHERE usuario=$1 AND resgate=$2 AND anterior',[user,hash(code.toLowerCase())])
-   if(!old.rowCount)return send(401,'Usuário ou código incorreto.')
-   if(!verified)return send(200,{legacy:true})
-   row=await bindOld(db,ticket,user,hash(code.toLowerCase()),newPass,hash(recovery))
-   if(!row)return send(403,badProof)
-  }
+  if(!row)return send(401,'Usuário ou código incorreto.')
  }else{
-  const existing=byMail?emailAccount:(await db.query('SELECT id,usuario,senha,anterior FROM arcos_alunos WHERE usuario=$1',[user])).rows[0]
+  const existing=byMail?emailAccount:(await db.query('SELECT id,senha FROM arcos_alunos WHERE usuario=$1 AND confirmado_em IS NOT NULL',[user])).rows[0]
   const result=await secret(password,existing?.senha.split(':')[0])
   if(!existing||!same(result,existing.senha))return send(401,authError)
-  if(existing.anterior){
-   if(action!=='link')return send(200,{legacy:true})
-   if(!verified)return send(403,badProof)
-   row=await bindOld(db,ticket,user,existing.senha,null,hash(recovery))
-   if(!row)return send(403,badProof)
-  }else{
-   if(action==='link')return send(409,'Esta conta já tem um e-mail confirmado. Use Entrar.')
-   row=(await db.query('SELECT id,usuario,versao,dados FROM arcos_alunos WHERE id=$1 AND senha=$2 AND confirmado_em IS NOT NULL',[existing.id,existing.senha])).rows[0]
-   if(!row)return send(401,authError)
-  }
+  row=(await db.query('SELECT id,usuario,versao,dados FROM arcos_alunos WHERE id=$1 AND senha=$2 AND confirmado_em IS NOT NULL',[existing.id,existing.senha])).rows[0]
+  if(!row)return send(401,authError)
  }
  const session=token()
  await db.query('DELETE FROM arcos_sessoes WHERE chave=$1 OR expira<=now()',[previous])
  await db.query('DELETE FROM arcos_tentativas WHERE alvo=$1 OR vence<=now()',[hash(bucket)])
  await db.query('INSERT INTO arcos_sessoes(chave,aluno) VALUES($1,$2)',[hash(session),row.id])
  return send(200,{...profile(row),recovery:action==='login'?undefined:recovery},session)
-}
-async function bindOld(db,ticket,user,cred,pass,rescue){
- const result=await db.query('WITH ligada AS (UPDATE arcos_alunos a SET email_hash=t.email_hash,identidade=t.identidade,confirmado_em=now(),anterior=false,senha=coalesce($4::text,a.senha),resgate=$5 FROM arcos_ativacoes t WHERE a.anterior AND a.usuario=$2 AND (CASE WHEN $4::text IS NULL THEN a.senha ELSE a.resgate END)=$3 AND t.chave=$1 AND t.expira>now() RETURNING a.id,a.usuario,a.dados,a.versao), consumido AS (DELETE FROM arcos_ativacoes WHERE chave=$1 AND EXISTS(SELECT 1 FROM ligada)), sair AS (DELETE FROM arcos_sessoes WHERE aluno IN (SELECT id FROM ligada)) SELECT * FROM ligada',[hash(ticket),user,cred,pass,rescue])
- return result.rows[0]
 }
 const fronts=new Set(['https://arcoslab.com','https://www.arcoslab.com'])
 export default async function handler(req,ctx){
@@ -316,7 +298,7 @@ async function handle(req,ctx){
   let input
   try{input=JSON.parse(text)}catch{return send(400,'Pedido inválido.')}
   const action=input?.action
-  if(!['register','login','reset','logout','load','save','link','captcha','email','proof'].includes(action))return send(400,'Ação inválida.')
+  if(!['register','login','reset','logout','load','save','captcha','email','proof'].includes(action))return send(400,'Ação inválida.')
   const raw=(req.headers.get('Cookie')||'').match(/(?:^|;\s*)__Host-arcos_estudo=([A-Za-z0-9_-]{43})(?=;|$)/)?.[1]
   if(!raw&&action==='load')return send(200,{user:null})
   const key=hash(raw||''),db=getDatabase().pool
@@ -325,7 +307,7 @@ async function handle(req,ctx){
    if(input.purpose==='email'&&!await readyMail())return send(503,unavailable)
    return await issueCaptcha(db,ip,input.audio===true)
   }
-  if(['login','register','reset','link','email','proof'].includes(action)){
+  if(['login','register','reset','email','proof'].includes(action)){
    const host=new URL(req.url).origin
    try{verifyRequestOrigin(req,{allowedOrigins:host==='https://arcoslab.netlify.app'?[host,...fronts]:[host]})}catch{return send(403,'Origem inválida.')}
    if(action==='proof'){
