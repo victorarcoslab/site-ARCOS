@@ -1,0 +1,497 @@
+{
+ "v115-136": {
+  "resposta": "B",
+  "motivos": {
+   "A": "1.650 daria uma receita de 247,5 milhões e um lucro de só 22,5 milhões.",
+   "B": "O investimento é 5 · 45 = 225 milhões e o lucro desejado, 33 milhões: a receita deve ser de 258 milhões. São 150 mil aparelhos: 258.000 ÷ 150 = R$ 1.720,00.",
+   "C": "1.870 é o preço do primeiro semestre, R$ 1.700, com 10% a mais. O aumento de 10% é no lucro.",
+   "D": "2.500 daria um lucro de 150 milhões.",
+   "E": "2.600 daria um lucro de 165 milhões."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-137": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A amplitude é o maior menos o menor: 10,30 − 9,80 = 0,50 cm, a maior de todas.",
+   "B": "A amplitude é 0,05 cm, a menor. As peças fogem dos 10 cm, mas são parecidas entre si.",
+   "C": "A amplitude é 10,20 − 9,80 = 0,40 cm.",
+   "D": "A amplitude é 10,20 − 9,90 = 0,30 cm.",
+   "E": "A amplitude é 9,50 − 9,30 = 0,20 cm."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-138": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com menos funcionários o prazo aumenta, e não cai.",
+   "B": "3 dias seria o prazo se menos gente trabalhasse mais rápido. O prazo aumenta.",
+   "C": "3,3 é próximo de 200 ÷ 60 e não mede o prazo. Com menos gente ele passa de 5 dias.",
+   "D": "São 10 · 5 = 50 dias de trabalho de uma pessoa. Com 6 funcionários, 50 ÷ 6 ≈ 8,3 dias.",
+   "E": "12 vem de dividir 50 por cerca de 4, os demitidos. Ficaram 6."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-139": {
+  "resposta": "D",
+  "motivos": {
+   "A": "44,8 é menos do que o fêmur teria até no quinto mês (46,25 cm).",
+   "B": "46,0 passa da perda de 0,75 cm por mês.",
+   "C": "46,8 passa da perda de 0,75 cm por mês.",
+   "D": "O fêmur perde 0,75 cm por mês. Em quatro meses, 50 − 4 · 0,75 = 47,0 cm.",
+   "E": "47,8 é o tamanho no terceiro mês, 47,75."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-140": {
+  "resposta": "D",
+  "motivos": {
+   "A": "3,25 aumentaria a área das paredes. O perímetro cresceu, e a altura deve cair.",
+   "B": "3,00 aumentaria a área das paredes para 102 m².",
+   "C": "2,50 é a altura antiga. Com o novo perímetro, a área passaria de 80 para 85 m².",
+   "D": "A área lateral era 32 · 2,5 = 80 m². O novo perímetro é 2 · (12 + 5) = 34 m. A altura é 80 ÷ 34 ≈ 2,35 m.",
+   "E": "2,00 daria 68 m², e sobrariam azulejos."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-141": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A potência é a energia dividida pelo tempo, e o resultado ainda é dividido pela área.",
+   "B": "Nada aqui é dividido. Potência por área pede J dividido por s e por m².",
+   "C": "A área é medida em m², e não em m.",
+   "D": "A potência é dividida pela área, e não multiplicada.",
+   "E": "A potência é J/s. Por unidade de área, divide-se por m²: J/(s · m²)."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-142": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Entre O e D há três pontos de dobra, os três pontos de controle. Três seguidos nunca estão alinhados, e a origem é diferente do destino.",
+   "B": "A figura II tem quatro pontos de controle.",
+   "C": "A figura III não mostra ponto de controle entre a origem e o destino.",
+   "D": "Na figura IV a origem e o destino são o mesmo ponto.",
+   "E": "A figura V tem só um ponto de controle."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-143": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O time I caiu de 17% para 15% antes de voltar a 17%.",
+   "B": "O time II ficou em 13% e caiu para 12%.",
+   "C": "O time III ficou parado em 8%.",
+   "D": "O time IV passou de 6% para 7% e depois para 9%: só cresceu.",
+   "E": "O time V caiu de 5% para 4% antes de voltar a 5%."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-144": {
+  "resposta": "D",
+  "motivos": {
+   "A": "3ᵗ triplica a cada hora. A célula triplica a cada duas.",
+   "B": "3²ᵗ multiplica por 9 a cada hora.",
+   "C": "Isso dobra a cada três horas. Os números 2 e 3 estão trocados.",
+   "D": "A cada 2 horas a quantidade é multiplicada por 3. Em t horas há t/2 desses períodos: Q₀ · 3^(t/2).",
+   "E": "Em t = 0 essa expressão dá Q₀/3, e não Q₀."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-145": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Com 9 camisas, cada uma sai por R$ 80. Com 12, por R$ 60: são R$ 20 a menos. Vem de 720/n − 720/(n + 3) = 20, ou n(n + 3) = 108.",
+   "B": "12 é o número de camisas do lote da segunda semana.",
+   "C": "Com 24 camisas a diferença seria 30 − 26,67 = R$ 3,33.",
+   "D": "Com 33 camisas a diferença seria menos de R$ 2.",
+   "E": "105 vem de 108 − 3 e não resolve n(n + 3) = 108."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-146": {
+  "resposta": "C",
+  "motivos": {
+   "A": "80π não corresponde a 10π · (36 − 4).",
+   "B": "160π é metade do volume.",
+   "C": "Os raios são 6 e 2 cm. O volume é π · 10 · (6² − 2²) = 320π cm³.",
+   "D": "640π é o dobro do volume.",
+   "E": "1.280π usa os diâmetros no lugar dos raios."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-147": {
+  "resposta": "B",
+  "motivos": {
+   "A": "R$ 1,40 é menor que os outros, mas não é o máximo possível.",
+   "B": "Os preços por comprimido são R$ 2,00, R$ 1,60, R$ 1,50 e cerca de R$ 1,67. Para ficar abaixo de R$ 1,50, o maior valor é R$ 1,49.",
+   "C": "R$ 1,59 é menor que o do II, mas maior que o do III, R$ 1,50.",
+   "D": "R$ 1,60 é igual ao do II e maior que o do III.",
+   "E": "R$ 1,99 só é menor que o do I."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-148": {
+  "resposta": "E",
+  "motivos": {
+   "A": "12 conta só os casos com o retalho preto em uma das pontas.",
+   "B": "24 conta os casos com o retalho preto nas pontas. Faltam os que o têm no meio.",
+   "C": "34 não corresponde à soma 24 + 36.",
+   "D": "48 multiplica por 4 o caso das pontas. Com o preto no meio há mais opções.",
+   "E": "Com o preto numa ponta, os três quadrados ficam seguidos: 3 · 2 · 2 = 12, e são 2 pontas: 24. Com o preto separando um quadrado de dois: 3 · 3 · 2 = 18, e são 2 posições: 36. Total: 60."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-149": {
+  "resposta": "D",
+  "motivos": {
+   "A": "90 clientes aparecem em um só dia.",
+   "B": "91 é próximo da média, 910 ÷ 10. A pergunta é a moda.",
+   "C": "93 é a mediana, a média entre 92 e 94.",
+   "D": "94 clientes aparecem em três dias (3, 5 e 8), mais que qualquer outro valor.",
+   "E": "97 não aparece em nenhum dia."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-150": {
+  "resposta": "C",
+  "motivos": {
+   "A": "0,32 m seria na escala 1 : 100.",
+   "B": "0,50 m representaria um prédio de 25 m.",
+   "C": "32 ÷ 50 = 0,64 m.",
+   "D": "1,00 m representaria um prédio de 50 m.",
+   "E": "1,32 m representaria um prédio de 66 m."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-151": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A primeira medição já reduziu o volume à metade. O que resta não pode crescer.",
+   "B": "A quantidade de água só diminui, e depois da primeira medição é no máximo V/2.",
+   "C": "Essas frações são maiores que 1/2. Depois da primeira medição, resta no máximo a metade de V.",
+   "D": "Depois da primeira medição resta V/2. O denominador é uma unidade maior que o número da medição.",
+   "E": "Restam V/2, depois 2/3 disso: V/3, depois 3/4 disso: V/4. Na medição n resta V/(n + 1): V/8, V/9 e V/10."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-152": {
+  "resposta": "C",
+  "motivos": {
+   "A": "cm/s mede velocidade.",
+   "B": "cm²/s mede área por tempo. O volume é medido em cm³.",
+   "C": "O equipamento mede volume (cm³) por tempo (s): cm³/s.",
+   "D": "Aqui a razão está invertida: seria tempo por volume.",
+   "E": "A razão está invertida, e cm² mede área."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-153": {
+  "resposta": "C",
+  "motivos": {
+   "A": "0,20 é o preço de custo de cada bombom.",
+   "B": "0,24 é o preço para vender os 25. Só 20 foram vendidos.",
+   "C": "A venda deve render 5 · 1,2 = 6 reais. São 20 bombons: 6 ÷ 20 = R$ 0,30.",
+   "D": "0,35 daria R$ 7, um lucro de 40%.",
+   "E": "0,40 daria R$ 8, um lucro de 60%."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-154": {
+  "resposta": "C",
+  "motivos": {
+   "A": "16 min e 40 s são 1.000 segundos. São precisos 100.000.",
+   "B": "2 h, 46 min e 40 s são 10.000 segundos. São precisos 100.000.",
+   "C": "A cidade precisa de 20 milhões · 1.000 = 2 · 10¹⁰ m³. O rio despeja 2 · 10⁵ por segundo: são 10⁵ segundos, ou 27 h, 46 min e 40 s. Isso é 1 dia, 3 h, 46 min e 40 s.",
+   "D": "11 dias e 13 horas são um milhão de segundos, dez vezes o necessário.",
+   "E": "Mais de 3 meses são 10 milhões de segundos, cem vezes o necessário."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-155": {
+  "resposta": "E",
+  "motivos": {
+   "A": "0,18 multiplica o preço por 1,5. Uma hora e meia são 90 minutos.",
+   "B": "2,18 multiplica o preço por 1,5. Uma hora e meia são 90 minutos.",
+   "C": "3,08 não corresponde a 90 · 0,12 + 2.",
+   "D": "3,18 não corresponde a 90 · 0,12 + 2.",
+   "E": "São 90 minutos: 90 · 0,12 = 10,80. Com a taxa de R$ 2,00, o total é R$ 12,80."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-156": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O leite, 5/6, é menos que uma xícara e vem antes do chocolate, 4/3.",
+   "B": "Em decimais: leite 5/6 ≈ 0,83; chocolate 4/3 ≈ 1,33; açúcar 1 3/4 = 1,75; farinha 9/4 = 2,25.",
+   "C": "O açúcar, 1,75, vem antes da farinha, 2,25.",
+   "D": "Essa é a ordem da maior para a menor quantidade.",
+   "E": "A farinha, 9/4 = 2,25, é a maior quantidade e vem por último."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-157": {
+  "resposta": "D",
+  "motivos": {
+   "A": "De madrugada ainda há mais de 400 mg no organismo. Só às 6 h restam 400.",
+   "B": "De manhã ainda há mais de 200 mg no organismo. Esse valor só chega ao meio-dia.",
+   "C": "De manhã há mais de 200 mg. E, depois da dose da tarde, a quantidade não volta à faixa no mesmo dia.",
+   "D": "Restam 400 mg às 6 h, 200 ao meio-dia e 100 às 18 h. A faixa de 200 a 100 mg é à tarde. Depois da nova dose, são mais de 12 horas até voltar a ela.",
+   "E": "Às 18 h já restam só 100 mg. À noite a quantidade fica abaixo da faixa."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-158": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A cobra 6 horas: 6 · 6 = R$ 36,00.",
+   "B": "B cobra 6,00 mais 4 horas de R$ 3,00, porque os 12 minutos contam como uma: R$ 18,00.",
+   "C": "C, com a tolerância, cobra 5 horas: R$ 30,00.",
+   "D": "D perdoa os 12 minutos: 6,00 pelas duas primeiras horas e 3 · 3,00 pelas outras três: R$ 15,00, o menor valor.",
+   "E": "E cobra 312 minutos: R$ 31,20."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-159": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O atraso também conta. Se T₁ for muito maior que T₂, V₁ fica menor.",
+   "B": "V₁/V₂ = 2 · T₂/T₁. Para ser maior que 1, T₂/T₁ precisa ser maior que 0,5.",
+   "C": "Com a razão menor que 0,5, V₁ fica menor que V₂.",
+   "D": "Com T₁ = T₂, V₁ é maior, mas não é o único caso.",
+   "E": "O limite de 1 não existe. Com a razão igual a 3, por exemplo, V₁ também é maior."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-160": {
+  "resposta": "E",
+  "motivos": {
+   "A": "As sombras têm tamanhos diferentes, porque o disco mudou de distância da luz.",
+   "B": "2 é quanto o disco andou, e não a razão das áreas.",
+   "C": "3 é a razão entre os raios. A área varia com o quadrado.",
+   "D": "4 seria a razão se a distância tivesse dobrado. Ela triplicou.",
+   "E": "O raio da sombra é inversamente proporcional à distância entre o disco e a luz. Ela passou de 1 m para 3 m. O raio fica 3 vezes menor, e a área, 9 vezes."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-161": {
+  "resposta": "D",
+  "motivos": {
+   "A": "90 é 6 · 15. O ritmo de 15 anos só vale no primeiro ano.",
+   "B": "60 não separa os dois primeiros anos dos seguintes.",
+   "C": "44 conta cinco anos depois do segundo. São quatro.",
+   "D": "Aos 2 anos são 24 anos humanos. Os 4 anos seguintes somam 4 · 4 = 16. Total: 40.",
+   "E": "35 não corresponde a 24 + 16."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-162": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O I custa 18 ÷ 3 = R$ 6,00 por quilograma.",
+   "B": "O II custa 10 ÷ 2,5 = R$ 4,00 por quilograma, o menor preço.",
+   "C": "O III custa 8 ÷ 0,5 = R$ 16,00 por quilograma.",
+   "D": "O IV custa R$ 7,00 por quilograma. É a embalagem mais barata, mas não o quilo.",
+   "E": "O V custa 34 ÷ 2 = R$ 17,00 por quilograma."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-163": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A piscina atual tem 50 · 25 · 3 = 3.750 m³. C₁ tem 3 · 25² · 2 = 3.750, e P₂, 64 · 30 · 2 = 3.840. São as mais próximas.",
+   "B": "C₃ tem 3 · 23² · 2,5 = 3.967,5 m³, mais longe de 3.750 que P₂.",
+   "C": "C₂ tem 3.600 m³, e P₁, 2.976. Há opções mais próximas.",
+   "D": "P₂ serve, mas C₃ difere 217,5 m³. C₁ tem o volume exato.",
+   "E": "P₁ tem só 2.976 m³, o mais distante."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-164": {
+  "resposta": "A",
+  "motivos": {
+   "A": "2.500.000 L são 2,5 · 10⁹ cm³, um milhão de vezes a maquete. A escala dos comprimentos é a raiz cúbica: 1 : 100. A piscina fica com 2 m, 25 m e 50 m.",
+   "B": "1.000 é a razão entre litros da piscina e cm³ da maquete, e não entre comprimentos.",
+   "C": "Na escala 1 : 2.000 a piscina teria 1 km de comprimento.",
+   "D": "Na escala 1 : 50.000 a piscina teria 25 km de comprimento.",
+   "E": "Um milhão é a razão entre os volumes. A escala compara comprimentos."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-165": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O I custa 350 ÷ 80 = 4,375 mil reais por m². É o mais barato no total, mas não por m².",
+   "B": "O II custa 450 ÷ 90 = 5 mil reais por m².",
+   "C": "O III custa 480 ÷ 120 = 4 mil reais por m², o menor preço.",
+   "D": "O IV custa 580 ÷ 130 ≈ 4,46 mil reais por m².",
+   "E": "O V custa 620 ÷ 135 ≈ 4,59 mil reais por m²."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-166": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Só a metade de EF já mede cerca de 7,5 m.",
+   "B": "14 m é menos que o dobro de 7,5.",
+   "C": "P está a 16 − 11 = 5 m de BC. Metade de EF é √(9² − 5²) = √56 ≈ 7,5 m. EF mede cerca de 15 m.",
+   "D": "19 m passa do diâmetro do círculo, 18 m.",
+   "E": "23 m passa do diâmetro do círculo, 18 m."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-167": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Em 30 minutos gasta-se metade do valor por hora: 100, 175 e 130. O acumulado é 100, depois 275 e depois 405, subindo sem parar.",
+   "B": "O gasto acumulado não volta a zero a cada atividade.",
+   "C": "O gasto cresce aos poucos durante cada atividade, e não aos saltos.",
+   "D": "A primeira atividade é varrer, com 100 calorias, e não 175.",
+   "E": "Esse gráfico mostra o gasto de cada atividade, sem acumular, e em saltos."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-168": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O terreno 1 tem 44 m só na calçada. Ele se estreita até 22 m, e a quadra de 40 m não cabe.",
+   "B": "O terreno 2 tem o tamanho exato da quadra, sem os 2 m de segurança.",
+   "C": "O terreno 3 deixa só 1 m de cada lado. São precisos 44 m por 24 m.",
+   "D": "A 24 m da calçada, o terreno 4 já tem só 40 m de largura. A quadra com a folga de 2 m não cabe.",
+   "E": "A quadra com a folga pede 44 m por 24 m, com o lado maior paralelo à rua. Só o terreno 5, de 50 m por 40 m, comporta isso."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-169": {
+  "resposta": "C",
+  "motivos": {
+   "A": "76π/3 usa um volume pequeno demais. O volume da casca é 1.084π/3 cm³.",
+   "B": "304π/9 vem da mesma casca pequena demais, dividida por 0,75.",
+   "C": "Os raios são 10 e 9 cm. O volume é (4π/3)(1.000 − 729) = 1.084π/3 cm³. Como 1 g ocupa 0,75 cm³, a massa é (1.084π/3) ÷ 0,75 = 4.336π/9 g.",
+   "D": "4.000π/3 é o volume da bola maciça, sem descontar o interior.",
+   "E": "18.256π/9 usa raio interno menor e diâmetros. A espessura de 1 cm deixa o raio interno com 9 cm."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-170": {
+  "resposta": "B",
+  "motivos": {
+   "A": "18 atende à condição, mas não é o valor máximo.",
+   "B": "Para 2 horas, X cobra 60 + 2 · 18 = R$ 96. Y precisa de 24 + 2v ≤ 96, então v ≤ 36. Para menos tempo a condição também vale.",
+   "C": "48 levaria Y a R$ 120 em 2 horas, acima dos R$ 96 de X.",
+   "D": "54 só empata em 1 hora. Em 2 horas Y cobraria R$ 132.",
+   "E": "78 é o que X cobra por 1 hora no total."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-171": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Os outros quatro somam 244. Para a média 60 são precisos 300 pontos: o reservatório V deve ter 56. O aumento é 56 − 20 = 36.",
+   "B": "40 levaria V a 60, mas não é preciso que cada um tenha 60. A média basta.",
+   "C": "41 passa do mínimo. Bastam 36.",
+   "D": "43 passa do mínimo. Bastam 36.",
+   "E": "44 levaria V a 64. Bastam 56."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-172": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A chance de todas falharem é (1/10)ⁿ. Com 2 duchas é 1/100, e a de ao menos uma funcionar é 99/100.",
+   "B": "Com 8 a condição vale com folga, mas 2 já bastam.",
+   "C": "Com 9 a condição vale com folga, mas 2 já bastam.",
+   "D": "Com 10 a condição vale com folga, mas 2 já bastam.",
+   "E": "Com 11 a condição vale com folga, mas 2 já bastam."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-173": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O período é 8 horas. Em 24 horas o mínimo se repete.",
+   "B": "O mínimo ocorre quando o seno vale 1: πx/4 = π/2, ou x = 2. O período é 8 horas, e o mínimo volta em x = 10 e x = 18: três vezes.",
+   "C": "4 pediria um período de 6 horas. Ele é 2π ÷ (π/4) = 8.",
+   "D": "5 não corresponde a um período de 8 horas em 24.",
+   "E": "7 conta também outros instantes, como os que a temperatura é 20 °C."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-174": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Em ordem, as notas de I são 45, 45, 85 e 90. A mediana é 65, e não 77.",
+   "B": "As notas de III são 55, 75, 75 e 75. A mediana é 75, e não 70.",
+   "C": "A mediana de II é 72,5, e a de III, 75. Os dois informaram 70.",
+   "D": "V acertou, mas a mediana de II é (70 + 75)/2 = 72,5.",
+   "E": "IV: 35, 35, 85 e 90, mediana 60. V: 60, 70, 70 e 75, mediana 70. Os dois acertaram."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-175": {
+  "resposta": "E",
+  "motivos": {
+   "A": "As faces laterais de um paralelepípedo reto são retângulos. Aqui são trapézios.",
+   "B": "As faces de um paralelepípedo são paralelogramos. Aqui há trapézios.",
+   "C": "A pirâmide tem uma só base e termina em um vértice. Aqui há duas faces paralelas.",
+   "D": "As bases são retângulos, com quatro lados, e não hexágonos.",
+   "E": "São duas bases retangulares paralelas e quatro trapézios, com arestas laterais que se encontrariam num ponto. É uma pirâmide de base quadrangular cortada."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-176": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A matriz final tem um valor para cada candidato, em uma coluna. E os números não correspondem.",
+   "B": "A: 9 · 3 + 6 · 2 + 7 = 46. B: 8 · 3 + 7 · 2 + 8 = 46. C: 9 · 3 + 5 · 2 + 6 = 43.",
+   "C": "As notas do candidato A são 27 + 12 + 7 = 46, e não 66.",
+   "D": "Esses são os produtos de cada nota pelo peso. Falta somar cada linha.",
+   "E": "Aqui o peso foi aplicado por candidato, e não por prova, e falta somar."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-177": {
+  "resposta": "B",
+  "motivos": {
+   "A": "1/72 não corresponde a 21/252.",
+   "B": "As compras possíveis são C(10,5) = 252. Com os três defeituosos, faltam 2 dos 7 perfeitos: C(7,2) = 21. A chance é 21/252 = 1/12.",
+   "C": "1/4 não corresponde a 21/252.",
+   "D": "3/10 é a chance de um computador tirado ao acaso ter defeito.",
+   "E": "3/7 é a razão entre defeituosos e perfeitos."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-178": {
+  "resposta": "D",
+  "motivos": {
+   "A": "120 é pouco: só os cinco primeiros anos somam 67, e 2010 sozinho dá 65.",
+   "B": "134 é o dobro da soma dos cinco primeiros anos. Os lucros crescem.",
+   "C": "1.025 é o lucro só de 2014.",
+   "D": "O lucro do ano n é 2ⁿ + 1. A soma de 2 + 4 + … + 1.024 é 2.046, e os dez \"+1\" somam 10: 2.056.",
+   "E": "2.074 não corresponde a 2.046 + 10."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-179": {
+  "resposta": "E",
+  "motivos": {
+   "A": "10⁹ é um bilhão. Mil trilhões são 10³ · 10¹².",
+   "B": "10¹² é um trilhão, e ∅ é o símbolo do conjunto vazio.",
+   "C": "10¹² é um trilhão. Falta multiplicar por mil.",
+   "D": "∅ é o símbolo do conjunto vazio, e não do infinito.",
+   "E": "Mil é 10³ e trilhões, 10¹²: juntos, 10¹⁵. O infinito se escreve ∞."
+  },
+  "em": "2026-12-28"
+ },
+ "v115-180": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Aumentar 4,0 faria o visor marcar 5,2 °C por minuto.",
+   "B": "Aumentar 3,0 faria o visor marcar 4,2 °C por minuto.",
+   "C": "Aumentar 1,0 faria o líquido cair 11 °C em 5 minutos. Só faltam 2.",
+   "D": "Aos 5 min: 30 − 7 = 23 °C. Com 0,9 por minuto, aos 15: 14 °C. Com 1,2, aos 25: 2 °C. Faltam 2 °C em 5 minutos, ou 0,4 por minuto. De 1,2 para 0,4, diminui 0,8.",
+   "E": "O visor marca 1,2 °C. Diminuir 3,0 deixaria um valor negativo, e o líquido esquentaria."
+  },
+  "em": "2026-12-28"
+ }
+}

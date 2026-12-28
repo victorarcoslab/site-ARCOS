@@ -1,0 +1,684 @@
+{
+ "v13-92": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Assim as cargas e os átomos não fecham: faltam a água formada no cátodo e mais oxigênio.",
+   "B": "Essa equação está invertida. A célula consome o acetato e o transforma em gás carbônico.",
+   "C": "Para igualar os 8 elétrons, a segunda equação é multiplicada por 2. Somando e cancelando água e H⁺, fica CH₃COO⁻ + H⁺ + 2 O₂ → 2 CO₂ + 2 H₂O.",
+   "D": "O oxigênio é consumido no cátodo. Ele não pode aparecer entre os produtos.",
+   "E": "O acetato é o combustível, consumido pelas bactérias, e não um produto da reação."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-93": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Há compostos orgânicos tóxicos, como o metanol. O efeito na saúde não define a classe.",
+   "B": "Muitos plásticos são orgânicos e quase não se degradam na natureza.",
+   "C": "Os compostos orgânicos podem ter várias origens. Não precisam partir do gás carbônico.",
+   "D": "Esse é o sentido de \"alimento orgânico\", ligado ao modo de cultivo, e não o da Química.",
+   "E": "A Química atual chama de orgânicos os compostos que têm o carbono como elemento principal, sejam naturais ou feitos em laboratório."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-94": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O H ligado ao nitrogênio da sulfonamida é ácido, porque o SO₂ atrai elétrons e estabiliza a carga negativa que sobra. A base retira esse próton.",
+   "B": "Os hidrogênios da metila são muito pouco ácidos perto do H ligado ao nitrogênio.",
+   "C": "Os hidrogênios do anel aromático não são retirados por bases comuns.",
+   "D": "O grupo nitro não tem hidrogênio para ceder à base.",
+   "E": "O oxigênio do éter está ligado a dois carbonos e não tem hidrogênio para ceder."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-95": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A RT-PCR parte do RNA. Só há RNA mensageiro dos genes que a célula está usando, isto é, dos genes expressos.",
+   "B": "Genes de plasmídeos são DNA. Para detectá-los basta a PCR comum.",
+   "C": "O gene bacteriano pode ser detectado diretamente no DNA. A técnica não é exclusiva de bactérias.",
+   "D": "A dominância é uma relação entre alelos. O RNA não indica se um gene é dominante.",
+   "E": "O tipo de cromossomo em que o gene está não interfere na técnica, que parte do RNA."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-96": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O ponto 1 está acima do centro, do mesmo lado do CM. O peso ali o afastaria ainda mais.",
+   "B": "O ponto 2 está à esquerda, mas também acima do centro. Ele corrige só o desvio horizontal.",
+   "C": "O CM está à direita e acima do centro da roda. O peso deve ficar do lado oposto, à esquerda e abaixo, na linha que passa pelo CM e pelo centro: ponto 3.",
+   "D": "O ponto 4 está abaixo, mas à direita do centro. Ele não corrige o desvio para a direita.",
+   "E": "O ponto 5 fica do mesmo lado do CM e aumentaria o desequilíbrio."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-97": {
+  "resposta": "D",
+  "motivos": {
+   "A": "0,7 g é um décimo do sal total. São duas colheres, e não dez.",
+   "B": "1,8 g é a metade do valor certo, como se fossem quatro colheres.",
+   "C": "2,8 g é a massa de sódio nos 2 L, e não a de sal em uma colher.",
+   "D": "Em 2 L há 2.000 · 1,4 = 2.800 mg de sódio. Isso vem de 2,8 · 58,5/23 ≈ 7,1 g de NaCl. Dividindo por duas colheres, cerca de 3,6 g.",
+   "E": "7,0 g é o sal das duas colheres juntas."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-98": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O número de filhotes por ninhada não é o padrão que separa esses grupos.",
+   "B": "Os três grupos têm fecundação interna.",
+   "C": "Todos os mamíferos já têm só reprodução sexuada. Não houve essa mudança entre eles.",
+   "D": "O ornitorrinco já põe seus ovos em terra. O embrião não se desenvolve no ambiente aquático.",
+   "E": "O ornitorrinco põe ovos com vitelo. No canguru e no elefante, a nutrição passa a vir da placenta e do leite, e a vesícula vitelínica perde importância."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-99": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Na aproximação as frentes de onda chegam mais juntas. O som fica mais agudo, e não mais grave.",
+   "B": "O som mais agudo está certo, mas a onda refletida pela ambulância que se aproxima volta com frequência maior.",
+   "C": "A frequência só seria igual se a ambulância estivesse parada em relação ao radar.",
+   "D": "Pelo efeito Doppler, na aproximação a frequência percebida aumenta. Vale para o som da sirene e para as ondas de rádio refletidas.",
+   "E": "A relação entre as frequências está certa, mas o som também fica mais agudo."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-100": {
+  "resposta": "C",
+  "motivos": {
+   "A": "5 cm é a largura da abertura de E₂, e não a distância até a imagem.",
+   "B": "3,8 cm é a altura de um só espelho. A luz sai do fundo e a imagem se forma na abertura de cima.",
+   "C": "Os raios se cruzam de fato na abertura, e a imagem é real. Do vértice de E₁ ao de E₂ são 3,8 + 3,8 = 7,6 cm.",
+   "D": "A distância está certa, mas a imagem é real: forma-se no encontro dos próprios raios, e não dos prolongamentos.",
+   "E": "A imagem é real, e a distância soma as alturas dos dois espelhos."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-101": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A fala precisa chegar com 45 + 5 = 50 dB. No gráfico, a curva passa por 50 dB perto de 3 m.",
+   "B": "Em 4,5 m o nível já é de cerca de 45 dB, igual ao ruído de fundo. Falta a folga de 5 dB.",
+   "C": "Em 6,5 m o nível é de pouco mais de 40 dB, abaixo do ruído.",
+   "D": "Em 8,0 m o nível é de cerca de 40 dB, abaixo do ruído.",
+   "E": "Em 9,5 m o nível fica abaixo de 40 dB, o menor entre as opções."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-102": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A água fervente altera a forma das enzimas que transformam glicose em amido. Sem elas, o açúcar permanece no milho.",
+   "B": "A água gelada só interrompe o cozimento. A glicose foi conservada, e não convertida.",
+   "C": "Se as reservas fossem degradadas, a quantidade de glicose mudaria. O que parou foi a produção de amido.",
+   "D": "A transformação de glicose em amido depende de enzimas, e não da entrada de oxigênio.",
+   "E": "As espigas foram mergulhadas em água. O sabor não vem da perda de água dos grãos."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-103": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A difusão espalha partículas de uma substância em outra. Ela não é o processo que leva o calor ao reservatório.",
+   "B": "A absorção ocorre no coletor, que recebe a radiação do Sol. A pergunta é sobre a passagem para o reservatório.",
+   "C": "Na condução o calor passa de partícula a partícula, sem transporte de matéria. Aqui a água se desloca.",
+   "D": "A irradiação leva a energia do Sol até o coletor, e não do coletor ao reservatório.",
+   "E": "A água aquecida fica menos densa, sobe para o reservatório, e a fria desce. O calor é levado pelo movimento da água: convecção."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-104": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Verminoses não são transmitidas por mosquitos, e o fluxograma trata das arboviroses.",
+   "B": "A eutrofização não aparece no fluxograma, que passa da água contaminada à perda de biodiversidade.",
+   "C": "O contato com coliformes causa outras doenças. O texto trata das transmitidas por mosquitos.",
+   "D": "A água contaminada reduz a biodiversidade aquática, incluindo peixes e insetos que comem larvas. Sem esses predadores, os mosquitos se multiplicam.",
+   "E": "O fluxograma mostra uma mudança no ambiente aquático, e não a mudança das pessoas para perto dos mosquitos."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-105": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O osso é formado sobretudo por sais minerais e colágeno, com pouca gordura.",
+   "B": "O tecido nervoso tem lipídios, mas o principal depósito de gordura do corpo é outro.",
+   "C": "O epitélio é feito de células justapostas e tem pouca gordura acumulada.",
+   "D": "Os poluentes são apolares e lipossolúveis. Eles se dissolvem em gordura e se acumulam onde ela fica armazenada, no tecido adiposo.",
+   "E": "O sangue é, na maior parte, água. Substâncias apolares se dissolvem pouco nele."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-106": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Os componentes metálicos interagem muito com os raios X e aparecem como áreas escuras.",
+   "B": "Os raios X não são usados para desmagnetizar discos. O motivo é a formação da imagem.",
+   "C": "O aquecimento é desprezível nessa inspeção e não justifica a retirada do aparelho.",
+   "D": "As partes densas do computador absorvem os raios X e deixam uma sombra. O que estiver atrás ou à frente fica escondido.",
+   "E": "O problema não é a ionização dos metais, e sim o que deixa de aparecer na imagem."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-107": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O rim filtra o sangue. Ele não secreta ácido clorídrico.",
+   "B": "O fígado produz bile e não ácido clorídrico.",
+   "C": "No intestino o meio é básico, e o ácido que vem do estômago é neutralizado.",
+   "D": "O pâncreas libera bicarbonato e enzimas, e não ácido clorídrico.",
+   "E": "A reação precisa de ácido clorídrico, que é secretado no estômago. Ali o nitrito das carnes encontra o ácido."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-108": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Na rotação de culturas alternam-se plantios no mesmo solo. Não há aumento gradual da diversidade.",
+   "B": "As comunidades vegetais mudam aos poucos, das primeiras plantas até um ambiente mais diverso. É o que ocorre na sucessão ecológica.",
+   "C": "Na coevolução duas espécies evoluem uma em resposta à outra, ao longo de muitas gerações.",
+   "D": "A seleção muda a frequência de características dentro de uma população. Aqui muda o conjunto de espécies.",
+   "E": "Na convergência, espécies distantes adquirem formas parecidas. O texto fala da troca de espécies na área."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-109": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O triatlo dura horas e depende das fibras vermelhas, resistentes à fadiga.",
+   "B": "O salto é um esforço curto e explosivo. As fibras brancas são rápidas e trabalham com pouco oxigênio, o que favorece esse tipo de prova.",
+   "C": "A marcha atlética é uma prova longa, de resistência.",
+   "D": "A maratona aquática exige esforço prolongado, com muito uso de oxigênio.",
+   "E": "O ciclismo em estrada dura horas e favorece quem tem mais fibras vermelhas."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-110": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A coloração chamativa não ajuda na caça. Ela serve de aviso aos predadores.",
+   "B": "A semelhança de cor não muda o que cada espécie come nem onde vive.",
+   "C": "São espécies de gêneros diferentes. A cor parecida não permite que cruzem.",
+   "D": "Os predadores evitam as cores da coral-verdadeira, que é peçonhenta. A falsa-coral, parecida com ela, também é evitada: é o mimetismo.",
+   "E": "A semelhança com outra espécie não ajuda a encontrar parceiros da própria."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-111": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O crustáceo tem exoesqueleto também quando jovem.",
+   "B": "Partir só as articulações não daria espaço para todo o corpo crescer.",
+   "C": "O exoesqueleto é uma estrutura rígida e sem vida. Ele não é remodelado aos poucos.",
+   "D": "O animal solta o exoesqueleto antigo e cresce enquanto o novo ainda está mole. Isso se repete: são as mudas, ou ecdises.",
+   "E": "Os crustáceos têm justamente muitos sais no exoesqueleto. Ele não estica."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-113": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Na etapa 1 o N₂ vira NH₃: o nitrogênio é reduzido, de 0 para −3.",
+   "B": "Na etapa 2 o nitrato vira N₂: o nitrogênio é reduzido, de +5 para 0.",
+   "C": "Na etapa 3 o CO₂ é fixado em matéria orgânica: o carbono é reduzido.",
+   "D": "Na etapa 4 as plantas também fixam CO₂, com redução do carbono.",
+   "E": "Nas nitrificantes o nitrogênio da amônia é oxidado a nitrito e nitrato. Na etapa 5 ocorre o mesmo tipo de mudança: o carbono orgânico é oxidado a CO₂."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-115": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Os vacúolos armazenam e digerem substâncias. Eles não formam os prolongamentos da ameba.",
+   "B": "As mitocôndrias fornecem energia. A falta delas não explica a perda imediata do formato.",
+   "C": "Os prolongamentos e o movimento da ameba dependem dos microfilamentos de actina do citoesqueleto. A citocalasina B impede sua montagem.",
+   "D": "O material genético continua na célula. A mudança é no formato e no movimento.",
+   "E": "A membrana continua envolvendo a célula, que só ficou arredondada. Quem a empurra é o citoesqueleto."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-116": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O hidróxido de magnésio é pouco solúvel e fica sólido no líquido. O filtro retém o sólido e deixa passar a solução com Ca²⁺.",
+   "B": "A catação separa à mão pedaços grandes de sólidos, e não um sólido fino em água.",
+   "C": "A destilação separa líquidos ou recupera o solvente de uma solução. Gastaria muita energia sem necessidade.",
+   "D": "Dissolver o sólido faria o contrário da separação.",
+   "E": "Evaporar a água deixaria o hidróxido misturado com os sais de cálcio."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-117": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O canto não é um sinal de que o animal saiu de seu ambiente. Ele também canta onde é nativo.",
+   "B": "Os anuros são sensíveis à poluição, mas o som não serve para avisar dela.",
+   "C": "O barulho pode revelar que há muitos deles, mas não é essa a função do canto.",
+   "D": "O canto não atrai insetos. Esses animais caçam pela visão.",
+   "E": "O canto dos anuros machos, chamado coaxar, serve para atrair as fêmeas da espécie na época de reprodução."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-118": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com pH 9,5 há muito OH⁻, que consome H⁺ e favorece a mineralização.",
+   "B": "O pH 11,0 é o mais básico do quadro e o que mais protege contra a desmineralização.",
+   "C": "O pH 7,7 ainda é básico e tem menos H⁺ que o do creme IV.",
+   "D": "A desmineralização consome H⁺. Ela é maior onde há mais H⁺, ou seja, no menor pH: 6,9.",
+   "E": "O pH 7,3 é levemente básico, e o fosfato e o cálcio favorecem a mineralização."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-120": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A aids vem da destruição dos linfócitos T pelo HIV. O HTLV-1 faz o contrário, aumenta sua produção.",
+   "B": "O vírus estimula a multiplicação dos linfócitos T. Essa multiplicação sem controle pode levar a um câncer, a leucemia ou o linfoma de células T.",
+   "C": "O diabetes está ligado à insulina, e não à multiplicação de linfócitos.",
+   "D": "A hepatite B é causada por outro vírus, que infecta o fígado.",
+   "E": "A hemorragia está ligada a plaquetas e à coagulação, e não aos linfócitos T."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-122": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O gelo das paredes isola o calor das pessoas. Dentro do iglu fica mais quente que lá fora, acima de 0 °C, e a água não congela.",
+   "B": "A umidade do ar não impede o congelamento. O que decide é a temperatura.",
+   "C": "O ar isolante conserva o calor do ambiente, mas a água congelaria se ali fizesse menos de 0 °C.",
+   "D": "Sem convecção a água também congela, se a temperatura for baixa o bastante.",
+   "E": "A pressão no iglu é praticamente a mesma de fora e não muda o ponto de congelamento."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-123": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Os dois compostos têm o grupo COOH: ligado ao anel no composto 1 e no fim de uma cadeia no composto 2.",
+   "B": "A cetona só aparece no composto 2, no anel de cinco carbonos.",
+   "C": "A ligação dupla de alceno só aparece na cadeia lateral do composto 2.",
+   "D": "Nenhum deles tem OH em carbono saturado. O do composto 1 está ligado ao anel aromático.",
+   "E": "O fenol, OH ligado ao anel aromático, só aparece no composto 1."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-124": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As bactérias do tubo 1 ficam só no alto, onde há oxigênio. As facultativas crescem no tubo todo.",
+   "B": "O tubo 1 mostra bactérias que dependem do oxigênio, e as do tubo 2 fogem dele.",
+   "C": "No tubo 1 ficam no alto, junto do oxigênio: aeróbias estritas. No 2, no fundo, longe dele: anaeróbias estritas. No 3, por toda parte: facultativas.",
+   "D": "As posições do tubo 1 e do tubo 2 estão trocadas. O oxigênio entra por cima.",
+   "E": "O tubo 2 tem bactérias só no fundo, e as facultativas são as que se espalham."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-125": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As colisões entre átomos geram calor, e não a luz da fosforescência.",
+   "B": "Os átomos não têm cor própria que brilhe no escuro. A cor vem da energia da luz emitida.",
+   "C": "A luz ambiente leva elétrons a níveis de maior energia. Quando voltam aos poucos, eles emitem a luz amarelo-esverdeada.",
+   "D": "Reações nucleares mudam o núcleo dos átomos. Aqui só os elétrons mudam de nível.",
+   "E": "No escuro não há luz para refletir. A placa emite luz própria."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-126": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A proteína spike age como antígeno. O corpo a reconhece como estranha e produz anticorpos específicos contra ela, além de células de memória.",
+   "B": "Na imunidade passiva a pessoa recebe anticorpos prontos. A vacina faz o próprio corpo produzi-los.",
+   "C": "A memória imunológica vem de células de defesa que permanecem no corpo. O genoma não é alterado.",
+   "D": "A proteína da vacina não neutraliza o vírus. Quem faz isso são os anticorpos que ela induz.",
+   "E": "Os receptores das células humanas não são modificados. Os anticorpos impedem o vírus de chegar a eles."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-128": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Os cátions já perderam elétrons. O grafeno não os oxida: atrai-os com seus elétrons.",
+   "B": "Impedir a passagem de água protegeria a placa, mas não geraria energia.",
+   "C": "O texto não descreve uma reação química acelerada, e sim o acúmulo de cargas.",
+   "D": "Os íons ficam na água, e os elétrons, no grafeno. Não se forma um novo material.",
+   "E": "Os cátions da chuva ficam junto à superfície e os elétrons do grafeno, do outro lado. A separação de cargas cria a diferença de potencial."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-132": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Em A o trecho QA é 1/6 do fio. L₁ receberia 3 V, a metade do que precisa.",
+   "B": "As duas lâmpadas pedem 1,5 A, e a bateria deve ter 6 + 12 = 18 V. L₁ precisa de 6 V, um terço do total: 16 cm a partir de Q, que é o ponto B.",
+   "C": "Em C, no meio do fio, cada lâmpada receberia 9 V: demais para L₁ e pouco para L₂.",
+   "D": "Em D a tensão se inverte: 12 V para L₁ e 6 V para L₂.",
+   "E": "Em E, L₁ receberia 15 V e L₂, só 3 V."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-133": {
+  "resposta": "C",
+  "motivos": {
+   "A": "300 g não corresponde aos 700 L de metano presentes em 1 m³ de biogás.",
+   "B": "400 g de metano ocupam 550 L, menos que os 700 do biogás necessário.",
+   "C": "10 mol de etanol são 460 g, ou 0,59 L, que equivalem a 1 m³ de biogás. Nele há 700 L de metano: 700/22 · 16 ≈ 510 g.",
+   "D": "590 repete os números do volume de etanol (0,59 L), e não a massa de metano.",
+   "E": "720 g é próximo do valor sem os 70%: 1.000/22 · 16 ≈ 727 g."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-134": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Na fitoestabilização o mercúrio continua no solo, junto às raízes. Ele não é retirado.",
+   "B": "Na fitovolatilização o mercúrio passa para o ar e pode voltar ao solo e à água.",
+   "C": "O mercúrio é um elemento. Enzimas não conseguem degradá-lo.",
+   "D": "A fitoestimulação serve para contaminantes orgânicos, que os microrganismos degradam.",
+   "E": "As plantas acumulam o metal na parte aérea e depois são colhidas e retiradas. O mercúrio sai da área e não entra na cadeia alimentar."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-137": {
+  "resposta": "B",
+  "motivos": {
+   "A": "4 é a média errada, obtida com a divisão por 5.",
+   "B": "Se a soma é S, S/4 − S/5 = 1, então S/20 = 1 e S = 20. A média certa é 20 ÷ 4 = 5.",
+   "C": "Com média 6 a soma seria 24, e 24 ÷ 5 = 4,8. A diferença não seria 1.",
+   "D": "19 é a soma menos 1, e não uma média.",
+   "E": "21 é a soma mais 1, e não uma média."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-138": {
+  "resposta": "B",
+  "motivos": {
+   "A": "11.520 vem de 16 · 720. As escolhas dos algarismos são 5 · 4 = 20.",
+   "B": "São 5 · 4 = 20 pares de algarismos distintos. As teclas 2, 5 e 7 têm 3 + 3 + 4 = 10 letras: 10 · 9 · 8 = 720. O total é 20 · 720 = 14.400.",
+   "C": "18.000 vem de 25 · 720, que permite repetir o algarismo.",
+   "D": "312.000 usa as 26 letras. Só valem as 10 das teclas indicadas.",
+   "E": "390.000 usa as 26 letras e ainda permite repetir o algarismo."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-139": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Na loja I são 2 · 3 + 1 = R$ 7,00. Na II são 2 · 2 + 4 = R$ 8,00. A I sai mais barata.",
+   "B": "R$ 4,00 é o preço de uma unidade de cada. O enfeite leva duas de X.",
+   "C": "R$ 6,00 é o preço de uma unidade de cada na loja II. O enfeite completo ali custa 8.",
+   "D": "Importa o total do enfeite, e não o componente de menor preço.",
+   "E": "O X é mais barato na II, mas o Y custa R$ 4,00 ali, e o total fica maior."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-140": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Felipe teve 52,5% de acertos. Bom pede pelo menos 60%.",
+   "B": "João acertou 75%, ou 150 questões: muito bom. Felipe acertou 150 · 0,7 = 105, ou 52,5%: regular.",
+   "C": "45% viria de tirar 30 pontos de 75. O desconto é de 30% das questões de João.",
+   "D": "O conceito bom vai até menos de 75%. Com 75% exatos, João já é muito bom.",
+   "E": "João, com 75%, é muito bom, e Felipe, com 52,5%, passa dos 50% do insatisfatório."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-141": {
+  "resposta": "B",
+  "motivos": {
+   "A": "1,0 é o valor mínimo de III no trecho, quando II vale 3.",
+   "B": "Com I de 1 a 3, II vai de 1,5 a 3,5. Nesse trecho, III começa em 4 − 1,5 = 2,5, cai a 1 e sobe só até 2. O máximo é 2,5.",
+   "C": "III só vale 3,0 quando II chega a 4, ou seja, I = 4.",
+   "D": "3,5 é o maior valor da grandeza II no trecho, e não da III.",
+   "E": "4,0 é o valor de III quando II = 0, fora do trecho."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-142": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Na 1ª etapa há 3 figuras, e cada etapa seguinte dobra a quantidade. Até a 20ª são 19 duplicações: 3 · 2¹⁹.",
+   "B": "2²⁰ conta uma duplicação a mais. A 1ª etapa não dobra nada.",
+   "C": "2²¹ conta duas duplicações a mais.",
+   "D": "Isso conta 20 duplicações e tira uma figura. Nenhuma figura é apagada.",
+   "E": "Essa é a soma das figuras do visor em todas as etapas. A mensagem tem só as da última."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-143": {
+  "resposta": "D",
+  "motivos": {
+   "A": "19,50 é o que resulta de tratar 60% como 0,6 de outra conta. O lucro por pessoa já teria de ser 31,20.",
+   "B": "28,80 é menos que o lucro necessário por pessoa, R$ 31,20.",
+   "C": "34,00 é 17.000 ÷ 500. Falta descontar o que já veio dos ingressos e aplicar os 60%.",
+   "D": "Foram 450 meias e 50 inteiras: 29.250 + 6.500 = R$ 35.750, que deixam 1.400 de lucro. Faltam 15.600, que são 60% das vendas: 26.000 ÷ 500 = R$ 52,00.",
+   "E": "68,70 é o custo do evento por pessoa (34.350 ÷ 500)."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-144": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O cone surge do giro de um triângulo retângulo. O trapézio tem um lado PQ que gera uma base menor.",
+   "B": "O cilindro surge do giro de um retângulo. Aqui PQ e SR têm tamanhos diferentes.",
+   "C": "A pirâmide não é um sólido de revolução: suas faces são planas.",
+   "D": "PQ e SR, perpendiculares ao eixo, geram dois círculos de tamanhos diferentes. O lado inclinado QR gera a superfície lateral: é um tronco de cone.",
+   "E": "O tronco de pirâmide tem faces planas e bases com vértices. O giro gera bases circulares."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-145": {
+  "resposta": "D",
+  "motivos": {
+   "A": "24 é o dobro da redução dos lados: 2 · (5 + 7), a queda do perímetro.",
+   "B": "35 é 5 · 7, o produto das reduções dos lados.",
+   "C": "555 é a metade da redução certa.",
+   "D": "A área passou de 110 · 75 = 8.250 para 105 · 68 = 7.140 m². A redução é 1.110 m².",
+   "E": "1.145 é a redução certa mais 35. A área dos cantos foi contada duas vezes."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-146": {
+  "resposta": "B",
+  "motivos": {
+   "A": "85 não é a medida de nenhum lado na área máxima.",
+   "B": "O gasto é 40L + 30C = 6.000. A área é máxima quando os dois gastos são iguais: 40L = 3.000 e 30C = 3.000. Então L = 75 e C = 100.",
+   "C": "175 é a soma dos dois lados, 75 + 100.",
+   "D": "200 é o valor de C se não houvesse tela nos outros lados. A área seria zero.",
+   "E": "350 é o perímetro do galinheiro."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-147": {
+  "resposta": "B",
+  "motivos": {
+   "A": "4 elevado a 1/2 é a raiz de 4, ou seja, 2. É diferente de 4 1/2.",
+   "B": "4 1/2 = 4,5, 18/4 = 4,5 e 4,5 são a mesma quantidade.",
+   "C": "10/45 é cerca de 0,22, bem menor que 4,5.",
+   "D": "10/45 e 4/5 são menores que 1, e 4,5, não.",
+   "E": "10/45, 18/4 e 4/5 são três valores diferentes: 0,22, 4,5 e 0,8."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-151": {
+  "resposta": "E",
+  "motivos": {
+   "A": "4,18 é cem vezes menor que o valor certo.",
+   "B": "8,36 vem de dividir 1.672 por 200. A área usa a escala ao quadrado.",
+   "C": "41,80 é dez vezes menor que o valor certo.",
+   "D": "83,60 divide a área pela escala sem elevá-la ao quadrado, com erro nas unidades.",
+   "E": "1.672 m² são 16.720.000 cm². A área divide-se por 200² = 40.000: 418 cm²."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-152": {
+  "resposta": "A",
+  "motivos": {
+   "A": "S₁ ≈ 14,5 − 10 = 4,5. S₃ ≈ 17,1 − 14,8 = 2,3. S₂ é zero, porque as linhas se encontram. A ordem é S₁, S₃, S₂.",
+   "B": "S₂ é zero, o menor saldo, e não o maior.",
+   "C": "S₂ é zero. Além disso, S₁ é maior que S₃.",
+   "D": "Em junho de 2010 as exportações são maiores, mas a distância entre as linhas é menor que em junho de 2009.",
+   "E": "Essa é a ordem do menor valor de S₁ para o fim. S₁ é o maior saldo."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-153": {
+  "resposta": "D",
+  "motivos": {
+   "A": "13.525,0 multiplica por 100 em vez de dividir.",
+   "B": "135,25 é o número sem o símbolo de porcentagem. Falta dividir por 100.",
+   "C": "13,525 divide só por 10.",
+   "D": "Porcentagem é divisão por 100: 135,25 ÷ 100 = 1,3525.",
+   "E": "0,13525 divide por 1.000 e representaria 13,525%."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-156": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O 2,00 já é o valor de F. Multiplicar por F contaria a tarifa duas vezes.",
+   "B": "São R$ 2,00 fixos, mais 0,26 por minuto (0,26T) e 1,40 por quilômetro (1,40D).",
+   "C": "Falta o preço de R$ 1,40 multiplicando a distância.",
+   "D": "Falta somar a tarifa fixa de R$ 2,00.",
+   "E": "Faltam os preços por minuto e por quilômetro, 0,26 e 1,40."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-157": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com 12,50 o total cairia para R$ 77,50. Ele deve continuar em R$ 135,00.",
+   "B": "R$ 20,00 desconta os 5 reais em cada porção. O aumento da taxa é um só, dividido por 5 porções.",
+   "C": "Hoje são 10 + 5 · 25 = R$ 135,00. Com a taxa nova, 15 + 5p = 135, então p = R$ 24,00.",
+   "D": "R$ 30,00 aumenta o preço. A taxa subiu, e a porção precisa baratear.",
+   "E": "R$ 37,50 aumenta o preço da porção em 50%, como a taxa."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-158": {
+  "resposta": "C",
+  "motivos": {
+   "A": "147 é o preço dos 35 L que dão a máscara. Eles cobrem só 17,5 ha, e são precisos 20.",
+   "B": "150 é o preço dos 50 L do tipo B, sem a máscara.",
+   "C": "Só com o tipo B são 20 ÷ 0,4 = 50 L, R$ 150,00, mais R$ 12,50 da máscara: R$ 162,50, o menor gasto.",
+   "D": "165,75 é o gasto com 35 L do A e 6,25 L do B, com a máscara de brinde. Sai mais caro.",
+   "E": "168 é o gasto com 40 L do tipo A, com a máscara de brinde."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-162": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Comprando em fevereiro, maio é a 4ª parcela, e também a 16ª, a 28ª, até a 100ª. São 9 parcelas gratuitas, incluindo a última, que é a mais cara.",
+   "B": "Comprando em abril são também 9 parcelas gratuitas, mas da 2ª à 98ª, mais baratas.",
+   "C": "Comprando em maio, as gratuitas vão da 1ª à 97ª. São as mais baratas entre os casos com 9.",
+   "D": "Comprando em junho, maio é a 12ª parcela. São só 8 gratuitas.",
+   "E": "Comprando em agosto, maio é a 10ª parcela. São só 8 gratuitas."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-163": {
+  "resposta": "D",
+  "motivos": {
+   "A": "54 soma os trechos retos a um arco de só 24 cm.",
+   "B": "60 soma os trechos retos a um arco de só 30 cm. Os dois arcos somam 38.",
+   "C": "66 usa meia volta em cada polia: 30 + 12 + 24. Os arcos não são de 180°.",
+   "D": "Os trechos retos somam 30 cm. Na polia menor o arco é de 150°: 24 · 150/360 = 10 cm. Na maior é de 210°: 48 · 210/360 = 28 cm. O total é 68 cm.",
+   "E": "72 soma os trechos retos a 42 cm de arcos, mais que os 38 que tocam as polias."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-164": {
+  "resposta": "C",
+  "motivos": {
+   "A": "De 2 a 3 é próximo do raio do círculo inscrito no triângulo, 2,9 km.",
+   "B": "De 4 a 5 não serve: 4,5 km é menos que metade do lado do triângulo.",
+   "C": "H é o centro do triângulo equilátero. A distância até o vértice é 10/√3 ≈ 5,8 km.",
+   "D": "De 7 a 8 passa do valor, 5,8 km.",
+   "E": "De 8 a 9 fica a altura do triângulo, 8,7 km. A distância é dois terços dela."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-172": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A câmera I vai até 1/5 do percurso. O encontro é depois da metade.",
+   "B": "A câmera II cobre de 20% a 50% do percurso. O encontro é em 62,5%.",
+   "C": "A câmera III cobre de 50% a 60%. O encontro é um pouco adiante.",
+   "D": "Os ônibus se aproximam a 400 m/min. Em 9.000 ÷ 400 = 22,5 min, A percorre 5.625 m, ou 62,5%. A câmera IV cobre de 60% a 70%.",
+   "E": "A câmera V cobre de 70% a 100%. O encontro ocorre antes."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-173": {
+  "resposta": "A",
+  "motivos": {
+   "A": "São 24 + 48 + 70 = 142 pessoas entre 25 e 45 anos, contra 126 até 25 e 132 a partir de 45.",
+   "B": "A faixa está certa, mas o motivo, não. A chance depende do total de pessoas, e não das porcentagens mínimas.",
+   "C": "O aumento dos percentuais não importa. Até 25 anos são 16 + 30 + 80 = 126 pessoas.",
+   "D": "Na produção essa faixa é a maior, com 80 pessoas, mas no total da empresa são 126.",
+   "E": "Porcentagens de setores com tamanhos diferentes não podem ser somadas. São 40 + 42 + 50 = 132 pessoas."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-175": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Isso usa 20 como raio e ignora que ele é o comprimento da circunferência.",
+   "B": "Isso usa 10 e 20 sem calcular o raio a partir da circunferência.",
+   "C": "Isso toma o diâmetro, 20/π, como se fosse o raio.",
+   "D": "Com 20 cm de volta, o raio é 20/(2π) = 10/π. O volume é π · (10/π)² · 10 = 1.000/π cm³, o dobro do da outra embalagem.",
+   "E": "500/π é o volume da embalagem 1, com 10 cm de volta e 20 de altura."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-176": {
+  "resposta": "B",
+  "motivos": {
+   "A": "7 é o valor da reta em 2023.",
+   "B": "A reta passa por 4 em 2014, 5 em 2017 e 6 em 2020: sobe 1 a cada 3 anos. Em 2023 chega a 7, e em 2026, a 8.",
+   "C": "9 é o valor da reta em 2029.",
+   "D": "10 pediria uma subida de quase 1 por ano. Ela é de 1 a cada 3.",
+   "E": "11 pediria uma subida de 1 por ano a partir de 6."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-177": {
+  "resposta": "C",
+  "motivos": {
+   "A": "2.400 é o custo variável de 80 mochilas. Falta o custo fixo.",
+   "B": "2.520 é 80 · 31,50. O custo médio muda com a quantidade.",
+   "C": "De 30 para 50 mochilas o custo sobe R$ 600: são R$ 30 por mochila. Partindo de 50, 1.650 + 30 · 30 = R$ 2.550.",
+   "D": "2.700 soma os custos de 30 e 50 mochilas e conta o fixo duas vezes.",
+   "E": "2.800 vem de 80 · 35, o custo médio para 30 mochilas."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-178": {
+  "resposta": "E",
+  "motivos": {
+   "A": "56 não corresponde à média dos dois valores centrais, 60 e 64.",
+   "B": "58 não corresponde à média dos dois valores centrais, 60 e 64.",
+   "C": "59 é a média dos seis valores (354 ÷ 6).",
+   "D": "60 é o terceiro valor em ordem. Com seis dados, faz-se a média com o quarto.",
+   "E": "Em ordem: 46, 54, 60, 64, 64, 66. A mediana é (60 + 64)/2 = 62."
+  },
+  "em": "2026-12-28"
+ },
+ "v13-179": {
+  "resposta": "C",
+  "motivos": {
+   "A": "1.000 é a diferença entre os engenheiros I e II.",
+   "B": "1.500 não é a diferença entre nenhum dos pares: elas são 1.000, 2.500 e 3.500.",
+   "C": "São 28.500 para 22 + 20 + 15 = 57 horas: R$ 500 por hora. A maior diferença é entre I e III: 7 h, ou R$ 3.500.",
+   "D": "3.800 não corresponde a 7 horas de R$ 500.",
+   "E": "5.250 não corresponde a 7 horas de R$ 500."
+  },
+  "em": "2026-12-28"
+ }
+}

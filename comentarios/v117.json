@@ -1,0 +1,497 @@
+{
+ "v117-136": {
+  "resposta": "B",
+  "motivos": {
+   "A": "11/25 é 22/50, a parte marcada pelo jogador. A pergunta é a do sistema.",
+   "B": "O jogador marcou 22 números. O sistema completa 50 − 22 = 28. A razão é 28/50 = 14/25.",
+   "C": "14/11 compara os números do sistema com os do jogador. A comparação é com os 50.",
+   "D": "A razão está invertida: 50 por 28.",
+   "E": "A razão está invertida, e usa os números do jogador."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-137": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Elevar ao quadrado três vezes multiplica os expoentes, e não os soma. E a raiz é cúbica.",
+   "B": "Cada toque em A multiplica o expoente por 2: 8 elevado a 2 · 2 · 2 = 8. Depois, B extrai a raiz cúbica.",
+   "C": "A tecla A eleva ao quadrado, e não ao cubo, e nada é somado.",
+   "D": "Os quadrados são aplicados um sobre o outro, e não somados.",
+   "E": "Esse produto é 8⁶. Três quadrados seguidos dão 8⁸."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-138": {
+  "resposta": "C",
+  "motivos": {
+   "A": "1,08 é o preço por lata só do segundo pack, com desconto.",
+   "B": "1,40 não corresponde a 34,56 ÷ 24.",
+   "C": "O segundo pack sai por 21,60 · 0,6 = 12,96. Os dois custam 34,56. Dividindo por 24 latas: R$ 1,44.",
+   "D": "1,76 é quase o preço sem desconto, R$ 1,80.",
+   "E": "1,78 é quase o preço sem desconto, R$ 1,80."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-139": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O I rende (5,00 − 2,80) · 5.000 = R$ 11.000. É o mais vendido, mas ganha pouco por unidade.",
+   "B": "O II rende (5,50 − 3,00) · 4.800 = R$ 12.000.",
+   "C": "O III rende (5,00 − 2,50) · 4.750 = R$ 11.875.",
+   "D": "O IV rende (7,00 − 3,50) · 4.600 = R$ 16.100, o maior lucro.",
+   "E": "O V rende (7,50 − 3,70) · 4.200 = R$ 15.960. Tem o maior ganho por unidade, mas vende menos."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-140": {
+  "resposta": "E",
+  "motivos": {
+   "A": "250 é mais que toda a meta, que é cortar 160 kWh.",
+   "B": "150 é quase toda a meta. A família já economizou 90.",
+   "C": "126 não corresponde a 160 − 90.",
+   "D": "90 é o que já foi economizado: 36 + 30 + 14 + 10.",
+   "E": "A meta é cortar 40% de 400 = 160 kWh. Já foram 36 da geladeira, 30, 14 e 10: 90 no total. Faltam 70."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-141": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O inseto não passa sobre os lados CD e DA.",
+   "B": "O inseto não passa sobre o lado CD.",
+   "C": "O inseto não passa sobre CD nem DA, e a última parte, de G a E, projeta a diagonal.",
+   "D": "X se projeta em B, Y e G em C, F em B e E em A. O trajeto cobre AB e BC, e a volta de G a E dá a diagonal CA.",
+   "E": "Falta a diagonal: o trecho final, de G a E, se projeta em CA."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-142": {
+  "resposta": "B",
+  "motivos": {
+   "A": "−60 é medido a partir da Avenida B.",
+   "B": "O eixo x é a Avenida A, e a B fica abaixo dela. A 40 m na direção de B, a ordenada é −40.",
+   "C": "Ordenada 0 seria um ponto sobre a própria Avenida A.",
+   "D": "40 seria na direção da Avenida C. O hotel está na direção da B.",
+   "E": "60 está no sentido contrário e com a distância errada."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-143": {
+  "resposta": "C",
+  "motivos": {
+   "A": "√2 não é a altura da estrutura. Ela é √(3² − 1²) = √8.",
+   "B": "1,5 não corresponde a √8 − 0,5, que é cerca de 2,3.",
+   "C": "A altura da estrutura vem do triângulo de lados 3, 3 e 2: √(9 − 1) = √8. O assento fica a 0,5 m do chão: x = √8 − 0,5.",
+   "D": "√10 soma os quadrados. O lado de 3 m é a hipotenusa.",
+   "E": "√8 é a altura toda. Falta tirar o meio metro do assento ao chão."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-144": {
+  "resposta": "B",
+  "motivos": {
+   "A": "19 não corresponde a 6 + 7 + 7.",
+   "B": "O maior ângulo é B: AC = 18. O menor é C: AB = 12. Então BC = 14. A dobra passa pelos pontos médios: DB = 6, BE = 7 e EC = 7. A soma é 20.",
+   "C": "21 não corresponde a 6 + 7 + 7.",
+   "D": "23 vem de trocar os lados: usa metade de 18 na conta.",
+   "E": "24 não corresponde a 6 + 7 + 7."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-145": {
+  "resposta": "E",
+  "motivos": {
+   "A": "No suporte I os três círculos de diâmetro 6 não cabem: o lado inclinado corta o da ponta.",
+   "B": "O suporte II comporta os três recipientes, mas tem 144 cm², mais que o V.",
+   "C": "No suporte III cabe um só recipiente.",
+   "D": "O suporte IV tem 3 cm de largura. Nenhum recipiente cabe inteiro.",
+   "E": "No V cabem os três: um no canto e os outros ao lado de cada borda, com o ponto mais distante a cerca de 12,5 cm do centro. A área é 3,14 · 169/4 ≈ 132,7 cm², menor que a do II."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-146": {
+  "resposta": "B",
+  "motivos": {
+   "A": "1/16 é a razão entre os acréscimos, e não entre as medidas da folha.",
+   "B": "Uma polegada tem 25 mm. A largura fica 595 + 25 = 620, e o comprimento, 840 + 16 · 25 = 1.240.",
+   "C": "Isso soma 1 e 16 milímetros. São polegadas.",
+   "D": "Uma polegada são 25 mm. Aqui foram somados 2,5 e 40.",
+   "E": "Aqui a polegada foi tomada como 250 mm."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-147": {
+  "resposta": "D",
+  "motivos": {
+   "A": "2.600 não corresponde a 1.000 + 800 + 2.000.",
+   "B": "2.800 deixa de fora a primeira etapa.",
+   "C": "3.000 deixa de fora a segunda etapa.",
+   "D": "Primeira etapa: 4.000 m a 4 m/s, 1.000 s. Segunda: 4.000 m a 5 m/s, 800 s. Terceira: 8.000 m a 4 m/s, 2.000 s. Total: 3.800 s.",
+   "E": "4.000 seria o tempo com todas as voltas a 4 m/s."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-148": {
+  "resposta": "B",
+  "motivos": {
+   "A": "500 vem de usar L como raio. L é o diâmetro, e a circunferência é πL.",
+   "B": "x km são 1.000x metros. A cada volta o pneu anda πL metros. São 1.000x/(πL) voltas, e D é k vezes isso.",
+   "C": "Falta o π no comprimento da volta.",
+   "D": "O número de voltas depende do comprimento πL, e não de L².",
+   "E": "Isso divide pela área do círculo. A volta é medida pelo comprimento."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-149": {
+  "resposta": "B",
+  "motivos": {
+   "A": "100.000 não corresponde à diferença 1.000.000 − 600.000.",
+   "B": "Cada muda ocupa 0,1 · 0,2 = 0,02 m². A área antiga, 12.000 m², tinha 600.000 mudas. A nova, 20.000 m², tem 1.000.000. São 400.000 a mais.",
+   "C": "600.000 é a quantidade no terreno antigo.",
+   "D": "1.000.000 é o total no novo terreno, e não a diferença.",
+   "E": "1.600.000 é a soma dos dois terrenos."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-150": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A primeira cena é a da pizza no forno com o cachorro saindo, a 5.",
+   "B": "A primeira cena é a 5. Na 2 a pizza sai do forno, meia hora depois.",
+   "C": "O vizinho tocou a campainha 5 minutos antes do telefone. A 4 vem antes da 3.",
+   "D": "O cachorro só entrou quando o vizinho voltou, e a pizza já estava fora do forno. A 2 vem antes da 1.",
+   "E": "Pizza no forno e cachorro saindo (5), vizinho na porta (4), telefone (3), pizza fora do forno (2) e volta do vizinho com o cachorro entrando (1)."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-151": {
+  "resposta": "A",
+  "motivos": {
+   "A": "São precisos 150 ÷ 5 = 30 m². Com 6 m de comprimento, a largura é 5 m. Ela tem 3: faltam 2.",
+   "B": "4 levaria a largura a 7 m, mais que o necessário.",
+   "C": "5 é a nova largura, e não o aumento.",
+   "D": "10 vem de dividir 30 por 3. O lado que fica é o de 6 m.",
+   "E": "12 é o aumento da área, em m², e não da largura."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-152": {
+  "resposta": "B",
+  "motivos": {
+   "A": "9 conta também tempos em que o arquivo estava sendo baixado.",
+   "B": "O download trava quando o gráfico fica horizontal: de 3 a 6 s e de 10 a 12 s. São 3 + 2 = 5 segundos.",
+   "C": "3 conta só a primeira parada.",
+   "D": "2 conta só a segunda parada.",
+   "E": "Há dois trechos horizontais no gráfico."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-153": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A pressão cai de cerca de 120 para 100 a 105, mais de 10%.",
+   "B": "A pressão cai de cerca de 125 para 100 a 105, mais de 10%.",
+   "C": "A pressão cai de cerca de 110 para 92 a 95, mais de 10%.",
+   "D": "A pressão cai de cerca de 105 para 92 a 95, por volta de 10% ou mais.",
+   "E": "A pressão vai de cerca de 152 para, no mínimo, 142. A queda é de menos de 7%, abaixo dos 10%."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-154": {
+  "resposta": "D",
+  "motivos": {
+   "A": "2,1 está muito abaixo. As latas somavam cerca de 300 kcal, mais de 10% da dieta.",
+   "B": "4,2 é próximo da conta com uma só lata trocada.",
+   "C": "4,4 é a conta com uma só lata trocada.",
+   "D": "Duas latas têm 700 · 85/200 = 297,5 kcal. Os sucos têm 50. A redução é 247,5, e 247,5 ÷ 2.800 ≈ 8,8%.",
+   "E": "10,6 tira os refrigerantes, mas não soma os sucos."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-155": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A custa 25 + 55 · 1,50 + 50 · 2,00 = R$ 207,50.",
+   "B": "B custa 60 + 10 · 1,00 + 50 · 1,20 = R$ 130,00, o menor valor.",
+   "C": "C custa 60 + 50 · 1,50 = R$ 135,00. Os 75 minutos cabem no plano, mas a outra tarifa é maior.",
+   "D": "D custa 120 + 50 · 0,90 = R$ 165,00.",
+   "E": "E custa 120 + 50 · 1,20 = R$ 180,00."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-156": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Hoje são 40 · 30 + 60 · 15 = R$ 2.100. Com a promoção, 72 pagam R$ 22 e 84 pagam R$ 11: 1.584 + 924 = 2.508. O aumento é de R$ 408.",
+   "B": "O aumento é de R$ 408, e não passa de 500.",
+   "C": "O aumento é de R$ 408, bem abaixo de 800.",
+   "D": "O aumento é de R$ 408, bem abaixo de 1.200.",
+   "E": "O aumento é de R$ 408, bem abaixo de 2.000."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-157": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com C = 0 isso daria D = 50, e não 150.",
+   "B": "Com C = 0 isso daria D = 75, e não 150.",
+   "C": "Com C = 0 isso daria D = 100, e não 150. Os coeficientes estão trocados.",
+   "D": "A reta passa por (0; 150) e (100; 0): D = 150 − 1,5C. Multiplicando por 2, 2D + 3C = 300.",
+   "E": "Com C = 100 isso daria D ≈ 83, e não 0."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-158": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Só 4G está dividido por H. A soma toda deve ser dividida.",
+   "B": "O triplo da massa (3M) mais o quádruplo da gordura (4G), tudo dividido por H.",
+   "C": "1/3 e 1/4 são a terça e a quarta parte, e não o triplo e o quádruplo.",
+   "D": "O 3 multiplica só M. Aqui ele multiplica também 4G.",
+   "E": "O 4 multiplica só G. Aqui ele multiplica também 3M."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-159": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Isso equivale a x² + x = 380. Um time não joga contra si: é x menos 1.",
+   "B": "Cada um dos x times recebe os outros x − 1 uma vez em casa: x(x − 1) = 380, ou x² − x = 380.",
+   "C": "x² contaria também jogos de um time contra si mesmo.",
+   "D": "2x − x é só x. Seriam 380 times.",
+   "E": "O número de jogos não é o dobro do número de times."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-160": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O aumento foi 3,676 − 3,654 = R$ 0,022.",
+   "B": "Nesse intervalo o preço caiu R$ 0,021.",
+   "C": "O aumento foi 3,691 − 3,655 = R$ 0,036.",
+   "D": "O aumento foi 3,755 − 3,691 = R$ 0,064, o maior.",
+   "E": "O aumento foi 3,773 − 3,755 = R$ 0,018. O preço é o mais alto, mas o aumento é pequeno."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-161": {
+  "resposta": "C",
+  "motivos": {
+   "A": "9,90 é menos que o obtido: o carro gastou 93 litros.",
+   "B": "10,43 não corresponde a 1.009 ÷ 93.",
+   "C": "Com gasolina, 559 ÷ 13 = 43 L. Com álcool, 450 ÷ 9 = 50 L. O rendimento é 1.009 ÷ 93 ≈ 10,85 km/L, mais próximo de 10,84.",
+   "D": "11,00 é a média simples de 13 e 9. As quantidades de litros são diferentes.",
+   "E": "12,11 é mais do que o carro fez com 93 litros."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-162": {
+  "resposta": "A",
+  "motivos": {
+   "A": "R² − x² é maior quando x² é o menor possível, ou seja, x = 0. A velocidade é máxima no centro do tubo.",
+   "B": "Em x = R a velocidade é zero: é a parede do tubo.",
+   "C": "2R fica fora do tubo.",
+   "D": "K não muda a posição do máximo, só o valor da velocidade.",
+   "E": "K²R² é a velocidade máxima, e não a posição."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-163": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com o tanque de 1 kg, os combustíveis teriam 32 e 36 kg, na razão 8/9.",
+   "B": "Com o tanque de 3,5 kg, a razão seria 29,5/33,5, diferente de 7/8.",
+   "C": "4 kg é a diferença entre as duas massas, e não a do tanque.",
+   "D": "A diferença de 4 kg é 1/8 da massa do etanol: ele tem 32 kg. O tanque vazio tem 37 − 32 = 5 kg.",
+   "E": "Com o tanque de 9 kg, a razão seria 24/28, diferente de 7/8."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-164": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Para 1 h 50 min contam 2 horas: X cobra 6,50, Y 7,40 e Z 7,00. Para 4 horas: X cobra 11,50, Y 14,80 e Z 11,00.",
+   "B": "Y custa mais nos dois casos: 7,40 e 14,80.",
+   "C": "Para 2 horas cobradas, Y custa 7,40, e X, 6,50.",
+   "D": "Está invertido: X é melhor no tempo menor, e Z, no maior.",
+   "E": "Para 2 horas cobradas, Z custa 7,00, e X, 6,50."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-165": {
+  "resposta": "C",
+  "motivos": {
+   "A": "156 não corresponde a 0,30 ÷ 0,003.",
+   "B": "125 vem de 1 ÷ 0,008, que é dos juros simples. Aqui eles são compostos.",
+   "C": "2 = 1,008ⁿ. Com logaritmos, n = log 2 ÷ log 1,008 = 0,30 ÷ 0,003 = 100 meses.",
+   "D": "10 vem de usar 0,03, o logaritmo de 1,08. A taxa de 0,8% dá 1,008.",
+   "E": "1,5 vem de dividir 0,30 por 0,20. O divisor é o logaritmo de 1,008."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-166": {
+  "resposta": "B",
+  "motivos": {
+   "A": "162 é o número de acessos da sexta semana.",
+   "B": "O número sobe 2 por semana. Depois de mais 5 semanas, 160 + 5 · 2 = 170.",
+   "C": "172 conta seis semanas a mais. São cinco.",
+   "D": "312 é próximo do dobro. O crescimento é de só 2 por semana.",
+   "E": "320 dobra o valor da quinta semana."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-167": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Num crescimento exponencial a partir de 120, a produção não cai a zero.",
+   "B": "120 é a produção de janeiro. Ela cresce todo mês.",
+   "C": "De março a abril a produção dobrou (480 para 960). De janeiro a março, dobrando duas vezes, 120 vira 480. Em fevereiro foram 240.",
+   "D": "300 é a média entre 120 e 480, que vale no crescimento linear.",
+   "E": "400 não mantém a razão constante entre os meses."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-168": {
+  "resposta": "B",
+  "motivos": {
+   "A": "300 é só a parte da área. Falta a taxa fixa.",
+   "B": "Cada metro quadrado custa (45 − 35)/5 = R$ 2,00. 25 + 150 · 2 = R$ 325,00.",
+   "C": "400 não corresponde a 25 + 150 · 2.",
+   "D": "1.050 multiplica 150 por 7, que é 35 ÷ 5. Isso repete a taxa fixa.",
+   "E": "3.750 multiplica 150 por 25, a taxa fixa."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-169": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Em t = 4/3 a quantidade seria só cerca de 134.",
+   "B": "Em t = 7/5 a quantidade seria só cerca de 137.",
+   "C": "Em t = 24/5 a quantidade seria só cerca de 472.",
+   "D": "81 · 3^(m/3) + 2 = 6.563, então 3^(m/3) = 81 = 3⁴. Logo m/3 = 4 e m = 12.",
+   "E": "81 é o valor de 3^(m/3), e não de m."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-170": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Em Belo Horizonte são 8,0 · 2,24 + 16,50 = R$ 34,42, o menor gasto.",
+   "B": "Em Brasília são 13,0 · 3,00 + 15,00 = R$ 54,00. A limpeza é a mais barata, mas o combustível pesa.",
+   "C": "Em Curitiba são 9,5 · 2,40 + 15,50 = R$ 38,30.",
+   "D": "No Rio de Janeiro são 14,5 · 2,10 + 18,00 = R$ 48,45.",
+   "E": "Em São Paulo são 7,5 · 2,50 + 20,00 = R$ 38,75."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-171": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A dieta I soma 264 + 126 + 174 = 564 kcal.",
+   "B": "A dieta II soma 228 + 126 + 210 = 564 kcal.",
+   "C": "A dieta III soma 252 + 117 + 192 = 561 kcal, a menor.",
+   "D": "A dieta IV soma 264 + 144 + 168 = 576 kcal.",
+   "E": "A dieta V soma 276 + 108 + 186 = 570 kcal."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-172": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Em ordem: 8, 8, 9, 9, 10, 11, 13. O valor do meio é 9.",
+   "B": "9,7 é próximo da média (68 ÷ 7). A pergunta é a mediana.",
+   "C": "10 é o quinto valor em ordem. O do meio é o quarto.",
+   "D": "10,2 não corresponde ao valor do meio.",
+   "E": "13 é o maior valor."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-173": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A média é 830 ÷ 10 = 83%, abaixo de 90%.",
+   "B": "A mediana é (80 + 90)/2 = 85%, abaixo de 90%.",
+   "C": "A média é 83%, e não 90%.",
+   "D": "90% aparece três vezes, mais que qualquer outro valor. A moda é igual ao índice da empresa.",
+   "E": "A mediana é 85%, e não 90%."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-174": {
+  "resposta": "B",
+  "motivos": {
+   "A": "15,6% é a parte da M₁: 0,5 ÷ 3,2.",
+   "B": "As peças defeituosas são 0,5% (M₁), 0,9% (M₂) e 1,8% (M₃): 3,2% no total. 0,9 ÷ 3,2 ≈ 28,1%.",
+   "C": "43,7% é a parte da M₁ e da M₂ juntas.",
+   "D": "56,2% é a parte da M₃: 1,8 ÷ 3,2.",
+   "E": "71,8% é a chance de não ter vindo da M₂."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-175": {
+  "resposta": "B",
+  "motivos": {
+   "A": "2/8 usa a quantidade de dígitos da senha. A chance depende dos valores possíveis.",
+   "B": "São 10 opções para o primeiro dígito e 9 para o segundo, que é diferente: 90 pares. Só um está certo: 1/90.",
+   "C": "A ordem importa. Só um dos 90 pares é a senha.",
+   "D": "1/100 inclui os pares de dígitos iguais. O usuário sabe que são distintos.",
+   "E": "2/100 inclui os pares iguais e conta duas ordens."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-176": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O atacante I tem 50 gols. O II tem 51.",
+   "B": "O I tem 50 gols, e o meio-campista V, 46 assistências. Os dois ficam atrás.",
+   "C": "O II soma 51 gols (média 17), contra 50 e 48. O IV soma 48 assistências (média 16), contra 46.",
+   "D": "O meio-campista V soma 46 assistências. O IV tem 48.",
+   "E": "O atacante III soma 48 gols, o menor total."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-177": {
+  "resposta": "C",
+  "motivos": {
+   "A": "41,8 é um dos valores do quadro, abaixo da média.",
+   "B": "42,4 fica pouco abaixo da média, 42,6.",
+   "C": "A soma é 213,0. Dividida por 5, dá 42,6 km.",
+   "D": "42,8 é a mediana, e não a média.",
+   "E": "43,4 é a moda, e não a média."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-178": {
+  "resposta": "E",
+  "motivos": {
+   "A": "150 é o aumento para os cinco juntos.",
+   "B": "121 é a meta por vendedor (605 ÷ 5), e não o aumento.",
+   "C": "91 é a média atual por vendedor.",
+   "D": "35 não corresponde a 121 − 91.",
+   "E": "A média dos cinco anos é 2.275 ÷ 5 = 455. Faltam 605 − 455 = 150, ou 30 por vendedor."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-179": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com 840 o aumento seria de R$ 58,80. 840 é 252 ÷ 0,30, que soma os dois percentuais.",
+   "B": "Com 1.680 o aumento seria de R$ 117,60.",
+   "C": "Com 2.100 o aumento seria de R$ 147,00.",
+   "D": "O transporte sobe 10% de 10% = 1% do salário. A alimentação, 20% de 30% = 6%. São 7% = 252, então o salário é R$ 3.600,00.",
+   "E": "Com 5.200 o aumento seria de R$ 364,00."
+  },
+  "em": "2026-12-28"
+ },
+ "v117-180": {
+  "resposta": "E",
+  "motivos": {
+   "A": "1,4 não corresponde a 5/7 de 3,5.",
+   "B": "1,5 não corresponde a 5/7 de 3,5.",
+   "C": "1,7 é próximo da metade. O verde é 5 partes em 7.",
+   "D": "2,3 fica abaixo de 5/7 de 3,5.",
+   "E": "Em 7 litros são 5 de verde. Em 3,5 litros, a metade, são 2,5."
+  },
+  "em": "2026-12-28"
+ }
+}

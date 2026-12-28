@@ -1,4 +1,92 @@
 {
+ "v15-91": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A eritropoietina não atua no ritmo do coração. Ela age na produção de glóbulos vermelhos.",
+   "B": "O pulmão continua com o mesmo volume. O que muda é o sangue.",
+   "C": "Massa muscular aumenta com treino e com anabolizantes. A eritropoietina não faz isso.",
+   "D": "Mais oxigênio favorece o trabalho aeróbico, e não o anaeróbico.",
+   "E": "Ela estimula a eritropoiese, a formação de hemácias. Mais hemácias levam mais oxigênio aos músculos."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-92": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Nos pneus o carro volta, e a variação de velocidade é maior no mesmo tempo: a força é maior. Nos blocos ele para, e toda a energia cinética se dissipa.",
+   "B": "É o inverso. Nos blocos o carro apenas para, então a variação de velocidade e a força são menores.",
+   "C": "A força é menor nos blocos. E a energia dissipada difere, pois nos pneus o carro volta com parte dela.",
+   "D": "A força está certa, mas nos pneus sobra energia cinética na volta. Dissipa-se menos.",
+   "E": "A energia está certa, mas a força é menor nos blocos, pois o carro não ricocheteia."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-94": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Autoimunidade é atacar as próprias células sadias. Aqui o alvo é uma molécula do tumor.",
+   "B": "Hipersensibilidade é uma reação exagerada, como a alergia. Não é o que se busca.",
+   "C": "A resposta inata é geral. O texto descreve o reconhecimento de uma molécula certa.",
+   "D": "O protozoário modificado mostra a molécula do tumor às defesas. Elas aprendem a reconhecer esse antígeno e atacam as células que o têm.",
+   "E": "Reduzir a inflamação diminuiria a defesa. Aqui o objetivo é ativá-la."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-96": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Difração aparece em aberturas do tamanho do comprimento de onda. O texto diz que o buraco é \"muito maior\".",
+   "B": "Se a água absorvesse a luz, o cômodo ficaria escuro.",
+   "C": "Polarizar é filtrar a direção de vibração. Isso não espalha a luz pela casa.",
+   "D": "A reflexão dentro da garrafa pode ajudar, mas a luz precisa entrar na água e sair dela, e isso é refração.",
+   "E": "A luz do sol muda de direção ao passar do ar para a água e da água para o ar. Assim ela se espalha pelo cômodo."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-97": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A coagulação junta as partículas em flocos. Ela prepara a retirada, mas os flocos ainda estão na água.",
+   "B": "Na decantação, os flocos pesados vão para o fundo do tanque. É aí que sai a maior parte dos sólidos.",
+   "C": "A filtração retém o que sobrou depois da decantação, uma parte menor.",
+   "D": "A desinfecção mata microrganismos, em geral com cloro.",
+   "E": "A fluoretação acrescenta flúor para proteger os dentes."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-98": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A glicólise ocorre no citosol e não usa a ATP sintetase.",
+   "B": "A fermentação ocorre sem oxigênio e fora da mitocôndria.",
+   "C": "O ciclo do ácido cítrico ocorre na matriz e não depende do fluxo de prótons pela ATP sintetase.",
+   "D": "A oxidação do piruvato vem antes do ciclo e não envolve a volta dos prótons.",
+   "E": "Na fosforilação oxidativa, os prótons passam pela ATP sintetase e formam ATP. A termogenina os desvia, e a energia vira calor."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-99": {
+  "resposta": "A",
+  "motivos": {
+   "A": "R = U/i. Rota 1: 510/4 = 127,5. Rota 2: 608/4 = 152. Rota 3: 575/3 ≈ 191,7. A ordem é 1, 2, 3.",
+   "B": "A rota 3 tem d.d.p. menor que a 2, mas corrente menor também. A sua resistência é a maior.",
+   "C": "A rota 1 tem a mesma corrente da 2 e d.d.p. menor. Ela vem antes.",
+   "D": "A rota 3 tem a maior resistência e fica em último, e não em primeiro.",
+   "E": "Essa é a ordem da maior para a menor resistência. O aplicativo usa a crescente."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-100": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O N2 se forma pela ação de bactérias desnitrificantes. Não é o pH baixo que o produz diretamente.",
+   "B": "Em meio ácido, a amônia recebe H+ e deixa de ser NH3.",
+   "C": "Com mais H+ no solo, o equilíbrio NH3 + H+ ⇌ NH4+ se desloca para o lado do amônio.",
+   "D": "O nitrito vem da nitrificação, feita por bactérias, que a acidez prejudica.",
+   "E": "O nitrato é a última etapa da nitrificação. Solo mais ácido não a favorece."
+  },
+  "em": "2026-12-28"
+ },
  "v15-101": {
   "resposta": "C",
   "motivos": {
@@ -7,6 +95,259 @@
    "C": "Bastonetes respondem à quantidade de fótons. Se são mais sensíveis, bastam poucos fótons para gerar resposta, e o animal enxerga bem com pouca luz.",
    "D": "É o contrário: maior sensibilidade significa precisar de menos luz para enxergar.",
    "E": "Distinguir cores em ambiente iluminado depende dos cones. O enunciado só altera os bastonetes."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-103": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A bactéria não se alimenta do vírus. As duas presenças disputam recursos da célula.",
+   "B": "Os mosquitos cruzam e passam a bactéria aos filhotes. Eles não são estéreis.",
+   "C": "A bactéria vive dentro das células, mas não muda os genes do mosquito.",
+   "D": "Bactéria e vírus \"necessitarão de recursos comuns\" dentro da célula do mosquito. A bactéria leva vantagem e o vírus se multiplica menos.",
+   "E": "Nenhum material do vírus é posto na bactéria. A Wolbachia é usada como ela é."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-104": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Adaptada ao clima, a jaqueira se espalha, ocupa o espaço das plantas nativas e reduz a variedade da flora.",
+   "B": "Os animais que comem jaca não se eliminam por isso. O dano maior é às plantas nativas.",
+   "C": "Aumentar relações entre seres vivos não reduziria a biodiversidade.",
+   "D": "Nenhuma população se mantém por muito tempo acima do que o ambiente suporta.",
+   "E": "Ajudar a espalhar sementes nativas seria bom para a biodiversidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-105": {
+  "resposta": "B",
+  "motivos": {
+   "A": "1,50 m não vem das equações. Com a velocidade certa, a altura é maior.",
+   "B": "A queda de 1 m leva √0,2 s. Então v² = 3²/0,2 = 45, e a altura é v²/2g = 45/20 = 2,25 m.",
+   "C": "4,00 m exigiria v² = 80, e o experimento dá 45.",
+   "D": "4,50 m resulta de esquecer o 2 na conta: v²/g em vez de v²/2g.",
+   "E": "5,00 m corresponderia a uma saída de 10 m/s. A água sai a cerca de 6,7 m/s."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-106": {
+  "resposta": "C",
+  "motivos": {
+   "A": "RB72: a perda é de 35%. Sobram 13,0 · 0,65 = 8,45 g/L.",
+   "B": "RB84: começa com mais sacarose, mas perde 40%. Sobram 10,8 g/L.",
+   "C": "RB92: a perda é de 0,6 · 50% = 30%. Sobram 16,0 · 0,70 = 11,2 g/L, o maior valor.",
+   "D": "SP79: perde só 25%, mas começa com 14,0. Sobram 10,5 g/L.",
+   "E": "SP80: perde 45%. Sobram 17,0 · 0,55 = 9,35 g/L."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-107": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Concentrar RNA não resolve. A polimerase da PCR copia DNA.",
+   "B": "Procurar anticorpos é outro tipo de teste, o sorológico.",
+   "C": "O teste não cultiva o vírus. A própria PCR multiplica o material genético.",
+   "D": "Purificar ajuda, mas o RNA purificado ainda não pode ser copiado pela enzima da PCR.",
+   "E": "O vírus tem RNA, e a PCR trabalha com DNA. A transcrição reversa faz o cDNA que será amplificado."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-112": {
+  "resposta": "C",
+  "motivos": {
+   "A": "H2 sairia da reação do ácido com um metal. O mármore é um carbonato.",
+   "B": "O oxigênio do carbonato vai para a água e para o CO2. Não sai como O2.",
+   "C": "CaCO3 + 2 HCl → CaCl2 + H2O + CO2. Todo carbonato com ácido libera gás carbônico.",
+   "D": "O CO surge de queima incompleta, e aqui não há combustão.",
+   "E": "O cloro fica na solução como íon cloreto, no CaCl2."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-114": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A molécula modula a coagulação. Pode evitar coágulos que entopem vasos e causam o AVC isquêmico.",
+   "B": "Anemia por perda de sangue se trata com reposição. Dificultar a coagulação poderia piorar o sangramento.",
+   "C": "Urticária é reação alérgica, ligada à histamina, e não à coagulação.",
+   "D": "O inchaço dos linfonodos faz parte da defesa contra infecções. A coagulação não o controla.",
+   "E": "A pressão alta tem outros mecanismos. O texto fala só de coagulação."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-115": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Para entrar em espiral, um planeta teria de perder energia. A troca não causa isso.",
+   "B": "Nenhuma força nova aparece para fazer os planetas oscilarem.",
+   "C": "A força continua a mesma de antes. Quem não caía no Sol não cairá no buraco negro.",
+   "D": "A precessão depende da massa central e da distância, que não mudaram.",
+   "E": "A força da gravidade depende da massa e da distância. As duas são iguais, então as órbitas não mudam."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-116": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Catalisador acelera reações sem se gastar. O ozônio reage e se consome.",
+   "B": "O ozônio é um oxidante muito forte. Destrói os microrganismos, mas ataca também o tecido humano.",
+   "C": "Redutor cede elétrons. O ozônio faz o contrário: retira elétrons.",
+   "D": "O ozônio não age doando H+.",
+   "E": "O ozônio não age recebendo H+ nem liberando OH−."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-117": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Pleiotropia é um gene que afeta várias características. Aqui se trata de um gene ligado ou desligado em cada célula.",
+   "B": "O gene não muda. O cromossomo apenas fica inativo.",
+   "C": "Interação gênica envolve genes diferentes numa mesma característica.",
+   "D": "Penetrância incompleta é ter o gene e não mostrar nada. Aqui o que varia é o grau.",
+   "E": "Em cada mulher, a proporção de células com o X normal ativo é diferente. A doença pode aparecer mais ou menos forte."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-120": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Os dois gases têm moléculas de tamanho quase igual. Peneira não os separa.",
+   "B": "A centrifugação joga para fora as moléculas mais pesadas, com urânio-238. Usa justamente a diferença de massa.",
+   "C": "Os isótopos têm a mesma química. Um solvente dissolveria os dois por igual.",
+   "D": "As temperaturas de ebulição são praticamente iguais. A destilação não separa os isótopos.",
+   "E": "A separação magnética comum vale para materiais atraídos por ímã, o que não é o caso desse gás."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-121": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O código genético é o mesmo em todos. O que está alterado é um gene.",
+   "B": "A terapia não mexe no RNA ribossômico. Ela leva uma cópia do gene.",
+   "C": "Não se criam mutações. Uma cópia normal é acrescentada.",
+   "D": "O vírus leva o gene, e não a proteína pronta. Ela só aparece depois de a célula produzi-la.",
+   "E": "A célula da retina recebe o gene RPE65 normal, passa a usá-lo e produz a enzima que faltava."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-122": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O radical •SO4− retira elétrons do TCE, que vira CO2. O carbono se oxida e o persulfato se reduz.",
+   "B": "O TCE não troca só um átomo. Ele é quebrado até virar H2O, CO2 e Cl−.",
+   "C": "Os produtos são água, gás e íons dissolvidos. Não se forma um sólido.",
+   "D": "Desidratar é retirar água. Aqui a água é um dos produtos finais da degradação.",
+   "E": "Neutralização é ácido com base. O persulfato age como oxidante."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-123": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Queimar lixo não atinge os insetos que transmitem as doenças.",
+   "B": "Rede de esgoto evita doenças de água contaminada. Essas duas passam por picada.",
+   "C": "Vermífugo serve contra o verme da filariose. A leishmaniose é causada por protozoário.",
+   "D": "A filariose é transmitida pelo mosquito Culex, e a leishmaniose, pelo mosquito-palha. Combater os insetos evita as duas.",
+   "E": "Carne malpassada transmite teníase, e não essas doenças."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-125": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O ácido com cianeto forma HCN, gás muito venenoso. O ácido nítrico oxida com força a sacarose, que é matéria orgânica.",
+   "B": "A ordem está trocada. O gás tóxico vem do conjunto 1 e a oxidação, do conjunto 2.",
+   "C": "O sal formado no conjunto 1 é KCl, comum. O perigo é o gás HCN.",
+   "D": "No conjunto 2, o ácido oxida a sacarose. O risco é a reação violenta, e não um gás oxidante.",
+   "E": "Nem o sal do conjunto 1 é o tóxico, nem o conjunto 2 se define por gás oxidante."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-127": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Zircônia e alumina são óxidos, e não metais redutores ligados ao ferro.",
+   "B": "Os óxidos já estão oxidados. Não podem se oxidar no lugar do ferro.",
+   "C": "O filme é de zircônia e alumina, e não de óxido do próprio ferro.",
+   "D": "O filme cerâmico cobre a superfície. Oxigênio e água não chegam ao ferro.",
+   "E": "Galvanizar é cobrir com zinco, que é metal. Aqui se usa cerâmica."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-128": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O vacúolo incha, mas não se parte. O pigmento segue dentro dele.",
+   "B": "A parede celular segura a célula e impede que ela estoure.",
+   "C": "No meio hipotônico a água entra na célula e vai para o vacúolo. Ele cresce e o roxo fica mais claro.",
+   "D": "A parede é resistente e aguenta a pressão da água.",
+   "E": "Murchar aconteceria em meio hipertônico, com a água saindo."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-129": {
+  "resposta": "B",
+  "motivos": {
+   "A": "1,0 seria se os dois esquentassem igual. A água guarda mais calor por volume.",
+   "B": "Com o mesmo calor e o mesmo volume, a variação é inversa a densidade · calor específico: (1 000 · 4,2)/(2 500 · 0,8) = 4 200/2 000 = 2,1.",
+   "C": "2,5 é só a razão das densidades.",
+   "D": "5,3 é só a razão dos calores específicos, 4,2/0,8. Falta contar as densidades.",
+   "E": "13,1 vem de multiplicar as duas razões, quando a das densidades deve dividir."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-130": {
+  "resposta": "D",
+  "motivos": {
+   "A": "2,4 µg é a massa que resta perto do 19º dia, bem antes dos 40 dias.",
+   "B": "1,5 µg é a massa depois de 24 dias, três meias-vidas.",
+   "C": "0,8 µg corresponde a cerca de 32 dias, quatro meias-vidas (0,75 µg).",
+   "D": "A massa cai à metade em 8 dias. Em 40 dias são 5 meias-vidas: 12/32 = 0,375 µg, cerca de 0,4.",
+   "E": "0,2 µg é a massa depois de 48 dias, seis meias-vidas."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-131": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Os exemplos descrevem modos de reprodução. Não mostram a fêmea mudando o macho.",
+   "B": "Na espécie 1 não há cuidado dos pais, e ela se reproduz.",
+   "C": "Não existe espécie mais evoluída que outra. Todas estão adaptadas.",
+   "D": "Muitos ovos sem cuidado ou poucos ovos bem protegidos: os dois caminhos deixam descendentes.",
+   "E": "O número de gametas é próprio de cada espécie. O texto não mostra o ambiente mudando esse número."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-132": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A produção é maior em janeiro e menor em julho. É o padrão do hemisfério Sul fora do Equador, com sol o ano todo: Trópico de Capricórnio.",
+   "B": "No Trópico de Câncer o verão é em julho. A maior barra seria a de 10/07.",
+   "C": "No Polo Norte não há sol em janeiro. A barra seria zero.",
+   "D": "No Polo Sul não há sol em julho. O gráfico mostra produção nesse mês.",
+   "E": "No Equador os dias variam pouco. As barras seriam quase iguais, com máximos perto de março e setembro."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-133": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Uma pilha invertida anula outra: sobra 1,5 V. A lâmpada tem 4,5 Ω e as três pilhas, 1,5 Ω. A corrente é 1,5/6 = 0,25 A.",
+   "B": "0,33 A esquece a resistência interna das pilhas: 1,5/4,5.",
+   "C": "0,75 A é a corrente com as três pilhas na posição certa: 4,5/6.",
+   "D": "1,00 A é a corrente nominal da lâmpada, 4,5 W/4,5 V.",
+   "E": "1,33 A não é possível. Nem com as três pilhas certas a corrente passa de 0,75 A."
+  },
+  "em": "2026-12-28"
+ },
+ "v15-134": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Os ensaios têm as mesmas condições. Só a temperatura varia.",
+   "B": "Temperatura não aumenta a energia de ativação. A atividade cai porque a enzima perde a forma.",
+   "C": "A enzima é catalisador e não se gasta na reação.",
+   "D": "A quantidade de substrato é a mesma em todos os ensaios.",
+   "E": "Acima da temperatura ideal, perto de 15 °C, a enzima se deforma. O H2O2 já não se encaixa bem e a decomposição diminui."
   },
   "em": "2026-12-28"
  }

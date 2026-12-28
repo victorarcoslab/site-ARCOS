@@ -1,0 +1,486 @@
+{
+ "v112-136": {
+  "resposta": "D",
+  "motivos": {
+   "A": "379 trata o ano da placa como 1671. MCDLXIX é 1469.",
+   "B": "381 trata o ano da placa como 1669: soma D e tira C do lugar errado. CD vale 400.",
+   "C": "579 trata o ano da placa como 1471. IX vale 9, e não 11.",
+   "D": "M = 1000, CD = 400, LX = 60 e IX = 9: o ano é 1469. Em 2050 serão 2050 − 1469 = 581 anos.",
+   "E": "601 trata o ano da placa como 1449. LX vale 60, e não 40."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-137": {
+  "resposta": "D",
+  "motivos": {
+   "A": "101 é o número 5 na base decimal. A soma é 21.",
+   "B": "1101 é o número 13 na base decimal.",
+   "C": "1111 é o número 15 na base decimal. Falta levar o 1 na coluna em que se soma 1 + 1.",
+   "D": "1001 + 1100: nas três primeiras colunas da direita, 1, 0 e 1. Na quarta, 1 + 1 = 10. O resultado é 10101, que vale 16 + 4 + 1 = 21.",
+   "E": "11001 é o número 25 na base decimal."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-138": {
+  "resposta": "C",
+  "motivos": {
+   "A": "700.000 não corresponde à soma. Só os 20 primeiros terrenos já rendem 400.000.",
+   "B": "1.600.000 é o valor de 20 terrenos a R$ 20 mil e 40 a R$ 30 mil. São 50 a R$ 30 mil.",
+   "C": "Sobram 2,1 hectares = 21.000 m², ou 70 terrenos. São 20 · 20.000 + 50 · 30.000 = 400.000 + 1.500.000 = R$ 1.900.000.",
+   "D": "2.200.000 pediria 60 terrenos a R$ 30 mil. São 50.",
+   "E": "2.800.000 seria o valor se os 3 hectares virassem terrenos. É preciso tirar 0,9 de ruas e calçadas."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-139": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A ordem não importa: são C(6,2) escolhas de tecidos e C(15,5) de pedras. Como a fantasia usa os dois, as quantidades se multiplicam.",
+   "B": "A soma contaria fantasias feitas só com tecidos ou só com pedras. Ela usa os dois.",
+   "C": "Faltam os fatores que tiram os itens não escolhidos, e as quantidades deveriam ser multiplicadas.",
+   "D": "A conta da combinação está incompleta: faltam 4! e 10! nos denominadores.",
+   "E": "Isso escolhe 7 itens quaisquer entre os 21, sem garantir 2 tecidos e 5 pedras."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-140": {
+  "resposta": "B",
+  "motivos": {
+   "A": "1,31 não corresponde à diferença 4,2 − 2,3.",
+   "B": "Em 4 anos, A custa 180 + 4 · 60 = 420 mil, ou 4,2 mil por usuário. B custa 120 + 4 · 16 = 184 mil, ou 2,3 mil por usuário. A economia é 1,9 mil reais.",
+   "C": "2,30 é o custo por usuário do laboratório B, e não a economia.",
+   "D": "2,36 é a diferença total, 236 mil, dividida por 100. Cada custo deve ser dividido pelo seu número de usuários.",
+   "E": "2,95 é a diferença total, 236 mil, dividida por 80. Cada custo deve ser dividido pelo seu número de usuários."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-141": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O leve (90) fica abaixo da faixa, e a subida forte (140) fica acima.",
+   "B": "O leve no plano tem 90 bpm, abaixo do mínimo de cerca de 103.",
+   "C": "A subida forte tem 140 bpm, acima do máximo de cerca de 135.",
+   "D": "A frequência máxima é 220 − 61 = 159. A faixa vai de 0,65 · 159 ≈ 103 a 0,85 · 159 ≈ 135. Ficam dentro dela 120 (forte no plano) e 130 (subida moderada).",
+   "E": "Esses são justamente os dois trechos fora da faixa: um abaixo e outro acima."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-142": {
+  "resposta": "C",
+  "motivos": {
+   "A": "6 lavagens completas dão R$ 210, menos que R$ 300.",
+   "B": "8 lavagens completas dão R$ 280. Ainda faltam R$ 20.",
+   "C": "O menor número usa só lavagens completas: 300 ÷ 35 ≈ 8,6. São precisas 9, que rendem R$ 315.",
+   "D": "15 é o número necessário se todas forem simples (15 · 20 = 300).",
+   "E": "20 é o preço da lavagem simples, e não o número de lavagens."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-143": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Na Farmácia 1 o total é 45 + 40 + 50 = R$ 135.",
+   "B": "X e Y na Farmácia 1 e Z na 3 custam 85 + 35 = R$ 120.",
+   "C": "Na Farmácia 2, X e Y com desconto custam 100 · 0,8 = R$ 80. Com Z a R$ 35 na Farmácia 3, o total é R$ 115, o menor.",
+   "D": "X na Farmácia 2, sem comprar Y, sai por R$ 50. Com Y e Z na 3, o total é R$ 130.",
+   "E": "Na Farmácia 3 o total é 145 · 0,8 = R$ 116, só R$ 1 a mais que a melhor opção."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-144": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Cada cubo tem 6 faces quadradas: 12 quadrados. Cada uma das 12 arestas do cubo menor forma, com a aresta correspondente do maior e duas hastes iguais, um trapézio isósceles: 12.",
+   "B": "24 conta cada trapézio duas vezes. Há um para cada uma das 12 arestas.",
+   "C": "As arestas correspondentes têm tamanhos diferentes, e o quadrilátero entre elas não é um paralelogramo.",
+   "D": "8 é o número de hastes que ligam os cubos. Os trapézios são um por aresta, 12.",
+   "E": "As hastes de ligação são iguais, e o trapézio é isósceles. As faces dos cubos são quadradas."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-145": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Só existe uma face oposta a cada face do octaedro, e não quatro.",
+   "B": "Só existe uma face oposta a cada face. As faces 1 e 3 tocam a cinza em algum vértice.",
+   "C": "A face 1 e a cinza têm vértice em comum quando o octaedro é montado.",
+   "D": "A face 2 e a cinza têm vértice em comum quando o octaedro é montado.",
+   "E": "Da face cinza até a 4 passa-se por três dobras que não giram em torno do mesmo vértice. Ao montar, a 4 não tem aresta nem vértice em comum com a cinza."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-146": {
+  "resposta": "D",
+  "motivos": {
+   "A": "9,07 é perto da medida de um só lado. A barra tem três.",
+   "B": "13,60 é 8 · 1,7. O lado não é a altura multiplicada por √3.",
+   "C": "20,40 é 12 · 1,7. O perímetro do triângulo é 16 · 1,7.",
+   "D": "O lado é 2h/√3 = 16√3/3. O perímetro é 3 vezes isso: 16√3 ≈ 16 · 1,7 = 27,2 cm. O valor mais próximo é 27,18.",
+   "E": "36,24 é cerca de quatro lados. O triângulo tem três."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-147": {
+  "resposta": "C",
+  "motivos": {
+   "A": "216 é bem menos que um cilindro com a base menor, que já teria 576 mL.",
+   "B": "408 é menos que os 576 mL de um cilindro com o diâmetro da base.",
+   "C": "A caneca é um tronco de cone de raios 5 e 4 e altura 12. O volume é (3 · 12/3) · (25 + 20 + 16) = 12 · 61 = 732 cm³, ou 732 mL.",
+   "D": "2.196 é 3 · 732. Falta dividir por 3 na fórmula do tronco.",
+   "E": "2.928 é 4 · 732. É o que se obtém usando os diâmetros no lugar dos raios."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-148": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O triângulo tem 144 · 1,7/4 = 61,2 cm², menos que o círculo.",
+   "B": "O quadrado tem 64 cm², menos que o círculo.",
+   "C": "O retângulo tem 88 cm² e custa R$ 0,88, acima do limite.",
+   "D": "O hexágono tem 6 · 36 · 1,7/4 = 91,8 cm² e custa cerca de R$ 0,92, acima do limite.",
+   "E": "O círculo tem 3 · 5² = 75 cm² e custa R$ 0,75. É o maior entre os que custam até R$ 0,80."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-149": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Falta um fator de s⁻¹ e sobra um de m⁻¹. O quadrado da velocidade dá m²/s².",
+   "B": "Velocidade ao quadrado dá m² · s⁻², e a densidade, kg · m⁻³. Multiplicando, kg · m⁻¹ · s⁻².",
+   "C": "Isso vem de dividir a densidade pelo quadrado da velocidade. As duas se multiplicam.",
+   "D": "Esse é o inverso da unidade correta.",
+   "E": "Isso vem de dividir o quadrado da velocidade pela densidade. As duas se multiplicam."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-150": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com 22 camisetas ainda sobraria massa de duas camisetas.",
+   "B": "Igualando as viagens, 1 calça + 1 sapato = 6 camisetas. A viagem II equivale a 18 + 2 · 6 = 30 camisetas mais 1 calça. Levando 2 calças e 1 sapato, isso é 6 camisetas mais 1 calça. Sobram 30 − 6 = 24.",
+   "C": "26 camisetas passariam dos 10 kg em duas camisetas.",
+   "D": "33 passa do limite. Só com camisetas e uma calça, já seriam 30.",
+   "E": "39 passa do limite. Só com camisetas e uma calça, já seriam 30."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-151": {
+  "resposta": "D",
+  "motivos": {
+   "A": "15,9 seria um desempenho pior. O motor novo economiza combustível.",
+   "B": "16,1 soma 0,1 ao desempenho. O 0,1 L é de economia a cada 20 km.",
+   "C": "16,4 não corresponde à conta 20 ÷ 1,15.",
+   "D": "Em 20 km o motor antigo gasta 20 ÷ 16 = 1,25 L. O novo gasta 1,15 L. O desempenho é 20 ÷ 1,15 ≈ 17,4 km/L.",
+   "E": "18,0 pediria um gasto de cerca de 1,11 L em 20 km. O novo motor gasta 1,15 L."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-152": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O piso tem comprimento e largura dobrados, e a área fica 4 vezes maior, e não o dobro.",
+   "B": "Nas paredes só o comprimento dobra, porque a altura não muda: o dobro da área. No piso dobram as duas medidas: 4 vezes a área.",
+   "C": "As paredes não quadruplicam, porque a altura é a mesma.",
+   "D": "As respostas estão trocadas: o dobro é das paredes, e 4 vezes é do piso.",
+   "E": "8 vezes seria o aumento de um volume com três medidas dobradas."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-153": {
+  "resposta": "D",
+  "motivos": {
+   "A": "1,12 usa o diâmetro como se fosse o raio. O raio é 2,5 m.",
+   "B": "Com 3,10 m caberiam cerca de 58 m³, menos que os 84 necessários.",
+   "C": "Com 4,35 m caberiam cerca de 81,6 m³, um pouco menos que os 84.",
+   "D": "O consumo é 100 · 120 · 7 = 84.000 L = 84 m³. A base tem 3 · 2,5² = 18,75 m². A altura é 84 ÷ 18,75 = 4,48 m.",
+   "E": "5,60 m sobraria: dá 105 m³, mais que os 84 necessários."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-154": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Até 5.000 o imposto é zero. Depois sobe 10% até 500. De 10.000 em diante sobe 30%, chegando a 500 + 1.500 = 2.000 em 15.000. A segunda reta é mais inclinada.",
+   "B": "Em 15.000 o imposto é 2.000, e não 1.000. A última parte deve subir mais depressa.",
+   "C": "O imposto é zero até 5.000, e não começa a subir desde o início.",
+   "D": "Dentro de cada faixa o imposto cresce com o preço. Não fica fixo em degraus.",
+   "E": "Em 15.000 o imposto é 2.000, e não 1.000. E até 5.000 o gráfico deve mostrar o imposto zero."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-155": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A arrecadação é um produto de preço por público, e o gráfico é uma parábola, e não uma reta.",
+   "B": "Os pontos separados estão certos, mas a arrecadação não cresce sempre: com desconto de 20 reais ela é zero.",
+   "C": "Com desconto de 20 reais, o ingresso é grátis e a arrecadação é zero. E o gráfico não é uma reta.",
+   "D": "A curva tem a forma certa, mas o preço só assume valores inteiros. O gráfico é de pontos separados.",
+   "E": "Com desconto x, a arrecadação é (20 − x)(200 + 40x). Ela vale 4.000 em x = 0, chega ao máximo perto de x = 7 e zera em x = 20. Como x é inteiro, são pontos separados."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-156": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A coluna 1 soma 0 + 0 + 2 + 1 + 1 = 4 dezenas, a menor.",
+   "B": "A coluna 2 soma 4 + 0 + 2 + 0 + 2 = 8 dezenas.",
+   "C": "A coluna 3 soma 2 + 6 + 0 + 2 + 0 = 10 dezenas.",
+   "D": "A coluna 4 soma 2 + 2 + 3 + 0 + 4 = 11 dezenas.",
+   "E": "O destino é a coluna. A coluna 5 soma 5 + 3 + 0 + 4 + 0 = 12 dezenas de famílias, a maior."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-157": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O consumo por passageiro cai 10%, mas há 10% a mais de passageiros.",
+   "B": "O consumo é multiplicado por 1,1 (passageiros) e por 0,9 (consumo por passageiro). 1,1 · 0,9 = 0,99, ou 1% menor.",
+   "C": "Aumentar 10% e reduzir 10% não se anulam: 1,1 · 0,9 = 0,99.",
+   "D": "O resultado é 0,99, menor que 1. O consumo cai 1%, e não sobe.",
+   "E": "Só o número de passageiros aumenta, e o consumo por passageiro cai. O total não sobe 11%."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-158": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O grupo com 2 pessoas leva 4 · 3/2 = 6 segundos. A troca só termina quando o último pneu fica pronto, então o tempo é 6 segundos.",
+   "B": "O tempo do grupo reduzido é 6 s: 3 pessoas · 4 s = 12, e 12 ÷ 2 = 6.",
+   "C": "5 é a média entre 4 e 6. É preciso esperar o grupo mais lento.",
+   "D": "4,5 é a média dos quatro grupos. É preciso esperar o mais lento.",
+   "E": "4,4 divide o trabalho todo por 11 pessoas. Cada grupo só trabalha no seu pneu."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-159": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O I exige 16 sachês por causa do mineral A (800 ÷ 50). Custa R$ 32.",
+   "B": "O II exige 6 sachês por causa do mineral C (1.200 ÷ 200). Custa R$ 18.",
+   "C": "O III exige 4 sachês por causa dos minerais A e C. Custa R$ 20.",
+   "D": "O IV exige 2 sachês, que dão 1.200, 1.000 e 2.000 mg. Custa R$ 12, o menor gasto.",
+   "E": "O V exige 2 sachês, porque um só dá 400 mg de A e 800 de B. Custa R$ 16."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-160": {
+  "resposta": "C",
+  "motivos": {
+   "A": "12,5 é o preço do quilo de frango, e não a redução.",
+   "B": "28% confunde a nova quantidade, 280 g, com a redução.",
+   "C": "A batata passa a custar 0,6 · 7,50 = R$ 4,50. Com R$ 2 da hortaliça, sobram R$ 3,50 para o frango: 3,50 ÷ 12,50 = 280 g. São 120 g a menos que 400, ou 30%.",
+   "D": "50% é o aumento do preço da batata.",
+   "E": "70% é a parte de frango que fica, e não a que sai."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-161": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Em t = 0, P = −3, o que pede −A cos com A = 3. O período é π, então ω = 2π/π = 2. A expressão é −3 cos(2t).",
+   "B": "Em t = 0 essa função vale 0, e o gráfico começa em −3.",
+   "C": "Em t = 0 essa função vale 3, e o gráfico começa em −3.",
+   "D": "A amplitude é 3. O 6 é a distância entre o mínimo e o máximo.",
+   "E": "A amplitude é 3, e em t = 0 o seno vale 0. O gráfico começa em −3."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-162": {
+  "resposta": "E",
+  "motivos": {
+   "A": "√5 é a diferença entre as raízes de a² + a − 1 = 0. A mensagem é a soma das duas maiores soluções da equação toda.",
+   "B": "√3 não aparece em nenhuma solução: elas são 2, −1 e (−1 ± √5)/2.",
+   "C": "√1 é a soma de 2 e −1, que não são as duas maiores soluções.",
+   "D": "(−1 + √5)/2 é só uma das soluções. Falta somar a maior, 2.",
+   "E": "Como x * y = x(y + 1), ou a² + a − 1 = 0, com a = (−1 ± √5)/2, ou 1 + a − a² + 1 = 0, com a = 2 ou −1. As duas maiores são 2 e (−1 + √5)/2. A soma é (3 + √5)/2."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-163": {
+  "resposta": "C",
+  "motivos": {
+   "A": "576 é 24², a razão entre as áreas, e não entre os comprimentos.",
+   "B": "240 vem de dividir 384 por 1,6, com erro na conversão. 38,4 m são 3.840 cm.",
+   "C": "38,4 m = 3.840 cm. 3.840 ÷ 160 = 24. Na largura também: 168 ÷ 7 = 24. A escala é 1 : 24.",
+   "D": "1 : 4,2 deixaria a ponte da réplica com mais de 9 m.",
+   "E": "1 : 2,4 deixaria a ponte da réplica com 16 m. Falta um fator 10 na conversão."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-164": {
+  "resposta": "D",
+  "motivos": {
+   "A": "0,17 não chega perto do número já registrado em 2010, cerca de 1,91.",
+   "B": "0,49 é próximo da razão inversa, a população dividida pelos médicos.",
+   "C": "1,71 é próximo da razão de 2000 (292 ÷ 170 ≈ 1,72).",
+   "D": "Os médicos crescem 73.000 por década: 438.000 em 2020. A população cresce em média (23.000 + 21.000)/2 = 22.000 milhares: 213.000. A razão é 438 ÷ 213 ≈ 2,06.",
+   "E": "3,32 é a razão entre os aumentos (73 ÷ 22), e não entre os totais."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-165": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O lucro de janeiro foi 10 − 5 = 5 milhões.",
+   "B": "O lucro de fevereiro foi 20 − 10 = 10 milhões, o maior do período.",
+   "C": "O lucro de março foi 15 − 10 = 5 milhões.",
+   "D": "O lucro de abril foi 20 − 15 = 5 milhões.",
+   "E": "O lucro de maio foi 28 − 25 = 3 milhões. A receita foi a maior, mas a despesa também."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-166": {
+  "resposta": "C",
+  "motivos": {
+   "A": "45,4% é a razão 236 ÷ 519,2, e não o aumento.",
+   "B": "54,5% é o aumento dividido pelo valor final. A base é o valor inicial.",
+   "C": "O aumento foi 519,2 − 236 = 283,2. Dividido pelo valor inicial, 283,2 ÷ 236 = 1,2, ou 120%.",
+   "D": "220% é o valor final em relação ao inicial. O aumento é 100 pontos menor.",
+   "E": "283,2 é o aumento em milhões, e não em porcentagem."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-167": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Até 600 são 5 + 10 + 5 = 20 imóveis, menos da metade de 105.",
+   "B": "Até 700 são 35 imóveis, menos da metade.",
+   "C": "Metade de 105 é 52,5. Até 700 são 35 imóveis, e até 800, 55. Então o menor valor da lista é 800.",
+   "D": "Até 900 a condição vale, mas 800 já basta.",
+   "E": "1.000 também atende à condição, mas não é o menor valor."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-168": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A, E, O e S são as mais frequentes do texto original, e não do codificado.",
+   "B": "D está certa, mas as frequências seguem a ordem do texto original, e não a do alfabeto.",
+   "C": "As mais frequentes no original são A, E, O e S. Três posições à frente, elas viram D, H, R e V.",
+   "D": "A letra A vira D, e não R. A ordem não corresponde às mais frequentes.",
+   "E": "Isso anda três posições para trás. A regra anda para a frente."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-169": {
+  "resposta": "C",
+  "motivos": {
+   "A": "11 é a moda junto com outros valores, e não a mediana.",
+   "B": "15 é o sexto valor em ordem. Com 12 valores, a mediana é a média do sexto e do sétimo.",
+   "C": "Em ordem: 11, 11, 12, 13, 15, 15, 16, 16, 17, 18, 20, 24. O sexto é 15 e o sétimo, 16. A mediana é 15,5.",
+   "D": "15,7 é próximo da média, 188 ÷ 12. A pergunta é a mediana.",
+   "E": "17,5 é a média entre o menor (11) e o maior (24) valor."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-170": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O I tem a maior capacidade, mas só 20% de ocupação: 21 bilhões de litros.",
+   "B": "O II tem 30% de 100: 30 bilhões de litros.",
+   "C": "O III tem 50% de 20: 10 bilhões de litros.",
+   "D": "O IV tem 40% de 80: 32 bilhões de litros, o maior volume.",
+   "E": "O V tem a maior ocupação, 60%, mas de 40: 24 bilhões de litros."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-171": {
+  "resposta": "D",
+  "motivos": {
+   "A": "9 é a menor idade, e também a frequência da idade 27.",
+   "B": "12 é a frequência da idade 18, e não uma média de idades.",
+   "C": "18 é a média simples das três idades. Há mais alunos de 27 que de 9, o que puxa a média para cima.",
+   "D": "(6 · 9 + 12 · 18 + 9 · 27)/27 = (54 + 216 + 243)/27 = 513/27 = 19.",
+   "E": "27 é a maior idade e também o total de alunos."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-172": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com 10 e 80, a média seria 0,3 + 4 + 1,2 = 5,5 minutos. O texto diz 6.",
+   "B": "10 + 90 + 10 passa de 100%.",
+   "C": "2x + y = 100 e 3x + 5y + 12x = 600. Trocando y por 100 − 2x, vem 5x = 100. Então x = 20 e y = 60.",
+   "D": "20 + 80 + 20 passa de 100%.",
+   "E": "Com 25 e 50, a média seria 0,75 + 2,5 + 3 = 6,25 minutos. O texto diz 6."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-173": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Com média 5, o coeficiente seria 1,5/5 = 0,3, maior que o atual.",
+   "B": "Com média 9,5, o coeficiente seria cerca de 0,16, maior que o atual, 0,1.",
+   "C": "Com média 10, o coeficiente seria 0,15. O desvio maior pede uma média maior.",
+   "D": "Com média 10,5, o coeficiente seria cerca de 0,14, ainda maior que 0,1.",
+   "E": "O coeficiente atual é 1/10 = 0,1. Para a nova ração, 1,5/x < 0,1 pede x > 15."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-174": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O lanche I somou 1.245, média 415.",
+   "B": "O lanche II somou 1.230, média 410. Vendeu muito só na Franquia II.",
+   "C": "O lanche III somou 1.220, média de cerca de 406,7, a menor.",
+   "D": "O lanche IV somou 1.233, média 411.",
+   "E": "O lanche V somou 435 + 425 + 420 = 1.280, média de cerca de 426,7, a maior."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-175": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Para a comissão I a média teria de ser menor que 2. Todos os meses passaram disso.",
+   "B": "(3 · 3,5 + 2 · 2,5 + 2 · 5 + 4 · 3 + 7,5)/12 = 45/12 = 3,75, entre 2 e 4.",
+   "C": "4,3 é a média simples dos cinco valores, que ignora a quantidade de meses. A média correta é 3,75.",
+   "D": "A média 3,75 fica abaixo de 5. Só três meses chegaram a esse valor.",
+   "E": "A média 3,75 fica bem abaixo de 6. Só um mês passou desse valor."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-176": {
+  "resposta": "A",
+  "motivos": {
+   "A": "As diárias custam d · n. Soma-se a limpeza L e a taxa de serviço, que é s aplicado ao total das diárias: d · n · s.",
+   "B": "A taxa incide sobre o total das diárias, e não sobre uma só. Falta o n.",
+   "C": "O preço da diária deve ser multiplicado pelo número de diárias, e s é uma porcentagem.",
+   "D": "Falta somar o valor das próprias diárias, d · n.",
+   "E": "s é uma porcentagem e precisa ser aplicada sobre d · n, e não somada como valor."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-177": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com 2 dardos a chance é 1 − 1/4 = 75%, menor que a atual.",
+   "B": "A chance de errar todos os n dardos é (1/2)ⁿ. Com 4, a de acertar ao menos um é 1 − 1/16 = 93,75%, acima de 90%. Com 3 é 87,5%, abaixo.",
+   "C": "Com 6 dardos a chance passa de 98%, mas 4 já bastam.",
+   "D": "Com 9 dardos a condição é atendida, mas 4 já bastam.",
+   "E": "Com 10 dardos a condição é atendida, mas 4 já bastam."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-179": {
+  "resposta": "E",
+  "motivos": {
+   "A": "5φ + 3 é φ⁵, como mostra o quadro.",
+   "B": "7φ + 2 não segue o padrão, em que cada potência é a soma das duas anteriores.",
+   "C": "9φ + 6 não é a soma de φ⁵ e φ⁶.",
+   "D": "11φ + 7 soma φ⁶ com φ⁴, e não com φ⁵.",
+   "E": "φ⁷ = φ · φ⁶ = 8φ² + 5φ = 8(φ + 1) + 5φ = 13φ + 8. É também a soma de φ⁵ e φ⁶."
+  },
+  "em": "2026-12-28"
+ },
+ "v112-180": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O contorno é um hexágono, mas não há losango no centro. As diagonais passam todas pelo ponto central.",
+   "B": "O quadrado seria a projeção de um cubo apoiado numa face. Este está apoiado num vértice.",
+   "C": "O retângulo surge quando se olha o cubo de lado, e não de cima, na direção da diagonal.",
+   "D": "O retângulo surge quando se olha o cubo de lado, e faltam as diagonais.",
+   "E": "Visto na direção da diagonal vertical, os dois vértices dela caem no centro, e os outros seis formam um hexágono regular. As arestas e as diagonais restantes viram o contorno e as três diagonais do hexágono."
+  },
+  "em": "2026-12-28"
+ }
+}
