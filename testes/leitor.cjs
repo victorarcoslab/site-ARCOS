@@ -46,7 +46,7 @@ const ok=(v,nome)=>{assert.ok(v,nome);passou++}
    if(/\.pdf$/i.test(u.pathname)||u.pathname.endsWith('leitor.html')||u.pathname.includes('pdf.min'))pg.pdfs.push(u.href)
    if(u.href.includes('/pdf.js/4.10.38/')&&process.env.PDFJS)return rota.fulfill({contentType:'text/javascript',body:fs.readFileSync(path.join(process.env.PDFJS,'build',path.basename(u.pathname)))})
    if(u.origin!==base&&u.protocol!=='blob:')return rota.abort()
-   if(comAmostras&&u.pathname==='/questoes/indice.json')return rota.fulfill({json:indice})
+   if(u.pathname==='/questoes/indice.json')return rota.fulfill({json:comAmostras?indice:{versao:1,lotes:{}}})
    if(comAmostras&&u.pathname===fig)return rota.fulfill({contentType:'image/svg+xml',body:svg})
    const lote=u.pathname.match(/^\/questoes\/(\w+)\.json$/)?.[1]
    if(comAmostras&&dados[lote])return rota.fulfill({json:dados[lote]})
