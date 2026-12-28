@@ -1,0 +1,838 @@
+{
+ "0de8181b77ab-1": {
+  "resposta": "E",
+  "motivos": {
+   "A": "São personagens diferentes: o primeiro \"que\" retoma \"o cavaleiro\", quem venceria o gigante; \"um guerreiro tão poderoso\" é o próprio gigante Morholt.",
+   "B": "Em \"se dirigiram\" e \"servir-se\", o \"se\" faz parte do verbo pronominal. Não é um pronome que esteja retomando um personagem citado antes, como a alternativa afirma de todos os casos.",
+   "C": "O segundo \"que\" retoma \"a arma de seu adversário\": foi a arma que atravessou a coxa de Tristão, e não o adversário.",
+   "D": "\"Os dois combatentes\" reúne Tristão e o gigante, mas \"cada um\" é distributivo: aponta para um de cada vez, e não para os dois em conjunto.",
+   "E": "Certa. \"Lhe transpassou a coxa\" quer dizer a coxa dele, de Tristão; \"lhe enfiou a ponta da espada no crânio\" quer dizer o crânio dele, de Morholt. Nos dois casos \"lhe\" indica posse, e o dono muda."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-2": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Ao pé de\" uma árvore significa perto dela, encostado nela, o mesmo que \"junto a\".",
+   "B": "\"À mercê de\" significa sob o poder, na dependência de alguém. \"A favor de\" indica apoio, ideia bem diferente.",
+   "C": "\"A expensas de\" quer dizer às custas de, com o outro pagando. \"À disposição de\" significa pronto para servir.",
+   "D": "\"À custa de\" indica o meio ou o preço pago por algo. \"A cargo de\" indica quem é o responsável por uma tarefa.",
+   "E": "\"À beira de\" uma estrada é na margem dela, na borda. \"Ao lado de\" é mais vago e serve para qualquer proximidade lateral, sem a noção de margem."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-3": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O rebaixamento evitado é um fato que se verifica na tabela do campeonato. Não há o que defender com argumentos.",
+   "B": "A prisão de ladrões é uma notícia: ou aconteceu ou não aconteceu.",
+   "C": "É a constatação de um costume, com tom de informação, e não uma opinião a ser sustentada.",
+   "D": "O pagamento dos salários é um acontecimento relatado, sem julgamento de quem fala.",
+   "E": "Certa. Chamar Mandela de líder mundial e símbolo da liberdade é um juízo de valor. Quem afirma isso precisa apresentar razões, e é assim que nasce uma tese."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-5": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O interesse de muita gente torna o tema popular, mas não o torna discutível.",
+   "B": "Certa. Só se argumenta quando há divergência. Como uns acreditam nos objetos voadores e outros não, existe o que defender e o que contestar.",
+   "C": "A possibilidade de acordo pode até surgir no fim do debate, mas não é o que faz um tema render argumentação.",
+   "D": "Se houvesse uma opinião já comprovada pela ciência, a discussão estaria praticamente encerrada.",
+   "E": "A quantidade de estudos mostra que o tema foi pesquisado, e não que haja posições opostas sobre ele."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-6": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Lá\" substitui \"à Grécia\" e indica lugar. É advérbio que faz o papel de pronome, por isso a classificação de pronome adverbial.",
+   "B": "\"Eles\" retoma \"templos antigos\", mas é pronome pessoal, e não relativo. Relativos são \"que\", \"o qual\", \"cujo\".",
+   "C": "\"Aquele\" é mesmo demonstrativo, mas aponta para o mais distante, Guilherme. Para retomar Márcio, o último citado, seria \"este\".",
+   "D": "\"Daquilo\" é a preposição \"de\" com o demonstrativo \"aquilo\". Não se trata de pronome adverbial.",
+   "E": "O pronome \"o\" é pessoal, mas é masculino. Para retomar \"essa lembrança\" seria preciso usar \"a\"."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-7": {
+  "resposta": "D",
+  "motivos": {
+   "A": "No corredor do andar passam pessoas, e não carros. \"Eles\" retoma \"os vizinhos\".",
+   "B": "Quem deixou o irmão sair foi o pai, porque o pai confia no primo. \"Ele\" retoma \"meu pai\".",
+   "C": "O que a pessoa procurou foram as caixas. \"As\" retoma \"caixas de velas\", e não só \"velas\".",
+   "D": "Certa. \"Isso\" resume toda a informação anterior: o fato de João não poder vir ajudar hoje à noite.",
+   "E": "\"Minha\" acompanha a ideia de garagem: Júlia pega na tua garagem, e Pedro, na minha garagem."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-8": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"Ele\" é pronome pessoal. Não é uma palavra de sentido mais amplo que \"oftalmologista\".",
+   "B": "\"Deles\" é a preposição \"de\" com o pronome \"eles\". A retomada é por pronome, e não por hiperônimo.",
+   "C": "\"Isso\" é um demonstrativo que resume a frase anterior inteira, sem relação de classe e espécie.",
+   "D": "Certa. \"Escritor\" é a classe geral, e Guimarães Rosa é um dos escritores. Trocar o específico pelo geral é usar um hiperônimo.",
+   "E": "\"Alegria\" e \"contentamento\" têm sentido equivalente. A troca é por sinônimo."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-9": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Sério\" é uma qualidade de comportamento e aceita grau: muito sério, pouco sério.",
+   "B": "\"Jovem\" e \"triunfantes\" caracterizam alguém e as manhãs e aceitam grau: muito jovem, mais triunfantes.",
+   "C": "Certa. \"Hereditária\" é adjetivo de relação: indica o que vem por herança. Por isso não aceita grau, já que não se diz \"muito hereditária\".",
+   "D": "\"Inocente\" e \"simples\" atribuem qualidades e podem ser intensificados: muito inocente.",
+   "E": "\"Doce\" expressa uma qualidade, e a própria frase a coloca em grau: \"mais doce\"."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-10": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Todas as frases falam de Cardoso, retomado por \"ele\", e cada uma acrescenta algo: a aparência, o cargo, a chegada à cidade.",
+   "B": "O que se repete é sempre o personagem do começo. O texto não pega um termo novo da frase anterior para desenvolvê-lo na seguinte.",
+   "C": "O tema é um só do início ao fim: Cardoso. Não surge assunto novo a cada frase.",
+   "D": "Os pais aparecem só de passagem no final. Nenhum outro personagem é acrescentado a cada trecho.",
+   "E": "O lugar é a mesma pequena cidade, e a referência ao passado aparece apenas na última frase."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-11": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"Terríveis\" é adjetivo e qualifica \"crianças\". Não virou substantivo.",
+   "B": "Certa. \"Melhor\" é adjetivo e, com o artigo \"o\" na frente, passa a funcionar como substantivo: \"o melhor da minha infância\", isto é, a melhor parte.",
+   "C": "\"O amor\" é substantivo de origem. O artigo não mudou a classe da palavra.",
+   "D": "\"Excesso\" já é substantivo, e a frase não traz adjetivo usado no lugar de nome.",
+   "E": "\"Pobre\" e \"distante\" continuam adjetivos, pois qualificam o substantivo \"parente\", que está na frase."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-12": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O sentido foi invertido: \"que não participam dela\" seria \"excluídos dela\", e não \"inseridos nela\".",
+   "B": "\"Desvalorizado\" é quem perdeu valor ou não é reconhecido. Quem não tem valor é \"sem valor\", algo diferente.",
+   "C": "\"Que mostra\" indica a cara que a pessoa exibe. \"Demonstrada\" quer dizer provada ou manifestada e não cabe para um rosto.",
+   "D": "O sentido seria próximo, mas a troca desmonta a frase: em \"nunca o teve\", o \"o\" retoma \"juízo\", palavra que some quando se escreve \"desajuizado\".",
+   "E": "Certa. A casa \"que está ao lado da tua\" é a casa \"próxima à tua\". O sentido se mantém, e o adjetivo concorda com \"casa\"."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-13": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"Dadas\" tem de concordar com \"as circunstâncias\", feminino plural. Não há outra forma possível.",
+   "B": "Certa. O adjetivo pode concordar com \"as mudanças\" (forem indispensáveis) ou ficar no singular, na construção \"que for indispensável\", com sentido de \"que for indispensável fazer\".",
+   "C": "\"Postas\" concorda obrigatoriamente com \"essas alegações\".",
+   "D": "\"Atendidas\" concorda obrigatoriamente com \"as reclamações\".",
+   "E": "\"Serem\" é verbo, e a questão trata de concordância nominal. Além disso, o plural se deve ao sujeito \"os decretos\"."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-14": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Todas\" concorda com \"as minhas ideias\", feminino plural. Está correto.",
+   "B": "\"Todos os instantes\" traz a concordância normal com o substantivo masculino plural.",
+   "C": "Certa. É a frase com erro: \"todo\" se refere a \"uma graça\" e deveria ser \"toda sua\". É assim, no feminino, que a concordância pede.",
+   "D": "\"Toda aquela união\" concorda com \"união\", feminino singular. Está correto.",
+   "E": "Em \"todo-poderosa\", a palavra \"todo\" funciona como advérbio dentro do composto e não varia. A forma está certa."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-15": {
+  "resposta": "E",
+  "motivos": {
+   "A": "\"Quite\" concorda com \"ela\", no singular. No plural seria \"quites\". Não há erro.",
+   "B": "\"Anexos\" concorda com \"os documentos\", masculino plural. Está certo mesmo antes do verbo.",
+   "C": "\"Baratas\" concorda com \"essas coisas\", feminino plural.",
+   "D": "\"Pouca\" concorda com \"coragem\", feminino singular.",
+   "E": "Certa. É a frase com erro: o plural de \"qualquer\" é \"quaisquer\". O correto é \"Quaisquer que sejam as razões\"."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-16": {
+  "resposta": "E",
+  "motivos": {
+   "A": "\"Brilhante\" é predicativo: atribui uma característica ao estilo por meio da construção \"manter brilhante\".",
+   "B": "\"Chique\" vem depois do verbo de ligação \"é\" e funciona como predicativo.",
+   "C": "\"Bom\" liga-se a \"você\" pelo verbo \"é\". É predicativo do sujeito.",
+   "D": "\"Calvo\" liga-se a \"quem\" pelo verbo \"é\". Também é predicativo do sujeito.",
+   "E": "Certa. \"Belo\" está ao lado do substantivo \"porte\", sem verbo no meio. É adjunto adnominal, função diferente das outras quatro."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-17": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"Tórax\" está certo, mas \"recorde\" não leva acento: a sílaba forte é \"cor\", e paroxítona terminada em \"e\" não é acentuada.",
+   "B": "Certa. \"Recém\" e \"refém\" são oxítonas terminadas em \"em\", caso em que o acento é obrigatório.",
+   "C": "\"Difícil\" está certo, mas \"gratuito\" não tem acento. O \"ui\" é ditongo e se pronuncia numa sílaba só: gra-tui-to.",
+   "D": "\"Saúva\" está certo, mas \"hifens\" não leva acento: paroxítonas terminadas em \"ens\" não são acentuadas. O singular \"hífen\" é que é.",
+   "E": "\"Grácil\" está certo, mas \"Nobel\" é oxítona terminada em \"l\" e não recebe acento."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-18": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"Árvore de ouro\" indica de que material a árvore seria feita.",
+   "B": "\"Selva de concreto\" indica o material que forma essa selva.",
+   "C": "\"Estátuas de pedra\" é o exemplo clássico de matéria: feitas de pedra.",
+   "D": "Certa. Em \"pavão de hoje\" e \"espanador de amanhã\", a preposição indica tempo, e não o material de que algo é feito.",
+   "E": "\"Pão de trigo\" indica o ingrediente, a matéria do pão."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-19": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O texto abre dizendo que falar as coisas como são \"pode tornar-se incômodo\" e lembra que recorremos a \"mentiras piedosas\" para não ofender.",
+   "B": "O texto não chama a verdade de mágica. E o plano político é citado como lugar onde ela costuma faltar.",
+   "C": "O autor diz o contrário: definir a verdade é simples, \"pô-la em prática é difícil\".",
+   "D": "O texto fala de uma dimensão social da verdade, e não de uma dimensão desconhecida.",
+   "E": "O ditado romano fala em ser e parecer virtuosa. Não afirma que a verdade fosse impraticável na política."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-21": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"Ter cuidado\" é tomar cuidado, agir com ele. \"Mostrar cuidado\" é só deixar que os outros vejam, outro sentido.",
+   "B": "Certa. \"Ter tempo\" é dispor de tempo. O verbo é mais preciso, e a regência foi ajustada: \"de quanto menos tempo se dispõe\".",
+   "C": "\"Desfrutar\" é aproveitar algo bom. Não combina com um parto difícil, que se enfrenta.",
+   "D": "\"Não se regulamente para as refeições\" não é o mesmo que \"não ter hora fixa\", e a troca deixa a frase sem o objeto original.",
+   "E": "\"Ter curiosidade\" é senti-la. \"Ganhar curiosidade\" é passar a tê-la, o que muda o sentido. Além disso, o primeiro \"tenho\" nem foi trocado."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-22": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"Mais\" intensifica o adjetivo \"trabalhadora\". A ideia é de grau, e não de quantidade.",
+   "B": "\"Mais\" intensifica \"sábio\" e forma o superlativo. Também é grau.",
+   "C": "\"Nunca mais\" indica tempo: o tempo perdido não volta em momento algum.",
+   "D": "Certa. \"Mais tempo\" quer dizer maior quantidade de tempo, em oposição a \"menos tempo\". \"Mais\" acompanha um substantivo.",
+   "E": "\"Mais tarde\" traz \"mais\" intensificando o advérbio \"tarde\"."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-23": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Escolher\" completa \"saber\", como em \"saber fazer\". É infinitivo.",
+   "B": "Depois da preposição \"a\", \"se queixar\" é infinitivo: os primeiros a fazer algo.",
+   "C": "Certa. O \"se\" indica condição futura: \"Se chegar antes da hora\". Teste com um verbo irregular: \"se fizer\", e não \"se fazer\". Logo, é futuro do subjuntivo.",
+   "D": "\"Esperar\" é o sujeito de \"é\", usado como nome da ação. É infinitivo.",
+   "E": "Depois da preposição \"por\", \"descobrir\" é infinitivo: há menos por fazer."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-24": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"De nada servirá\" traz uma expressão de valor próprio, com sentido de \"para nada\". A banca considerou que a preposição tem significado e não é mera exigência de um termo que veio antes dela.",
+   "B": "Quem gosta, gosta \"de\" algo. O verbo \"gostar\", que vem antes, exige a preposição.",
+   "C": "\"Vingar-se\" pede a preposição \"de\": vingar-se de alguém.",
+   "D": "O substantivo \"certeza\", que vem antes, exige \"de\": certeza de alguma coisa.",
+   "E": "O verbo \"desconfiar\" pede \"de\": desconfiar de alguém."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-25": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Da natalidade\" é o que sofre a ação: controla-se a natalidade. É complemento nominal.",
+   "B": "\"De utopias\" completa \"realização\": realizam-se utopias. O termo é alvo da ação.",
+   "C": "Certa. \"Caminho\" não é nome de ação e não pede complemento. \"Do progresso\" só especifica qual caminho, por isso é adjunto adnominal.",
+   "D": "\"Do amor\" completa \"construção\": constrói-se o amor. É complemento nominal.",
+   "E": "\"De borboletas\" completa \"coleção\", ligada a colecionar: colecionam-se borboletas."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-26": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Até que se case\" marca o limite de tempo: o homem é incompleto até aquele momento.",
+   "B": "\"Há até certa graça\" indica inclusão, com o sentido de \"inclusive\".",
+   "C": "\"Até cocheiro de ônibus\" inclui um caso extremo na lista do que ele aceitaria ser. Equivale a \"inclusive\".",
+   "D": "\"E até sueco\" acrescenta um item surpreendente à lista de línguas, com valor de inclusão.",
+   "E": "\"Até pedias\" significa \"inclusive pedias\". Não há limite de tempo."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-27": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"É pouco, e quem não o aceita é louco\" opõe duas ideias: apesar de pouco, o conselho deve ser aceito. O \"e\" pode ser trocado por \"mas\".",
+   "B": "\"Mulheres e elefantes\" é uma soma de dois sujeitos.",
+   "C": "\"De palavra e de pensamento\" soma duas coisas que mudam.",
+   "D": "\"Difíceis de configurar e nunca têm memória\" soma dois defeitos, no mesmo sentido.",
+   "E": "\"Ondulante e variável\" soma duas características parecidas."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-28": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"À tarde\" e \"à noite\" são locuções adverbiais femininas e levam crase. \"De manhã\" e \"ao meio-dia\" também estão corretos.",
+   "B": "Certa. É a frase com erro: \"a sério\" não leva crase, porque \"sério\" é palavra masculina e não admite o artigo \"a\".",
+   "C": "\"Vale a experiência\" não tem preposição: o verbo \"valer\" liga-se direto ao complemento. A falta de acento está certa.",
+   "D": "\"Semelhante\" exige a preposição \"a\", e \"massa\" aceita o artigo \"a\". A crase está correta.",
+   "E": "\"Comparados\" pede \"a\", e \"severidade\" é feminino com artigo. A crase está correta."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-29": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"Não são capazes\" e \"são incapazes\" dizem a mesma coisa.",
+   "B": "Certa. É a reescrita inadequada: \"não é permanente\" quer dizer que a vida acaba, é passageira. \"Volúvel\" é quem muda de opinião ou de gosto com facilidade.",
+   "C": "Se não existe passado nem futuro na arte, só existe o presente. O sentido se mantém.",
+   "D": "\"Nada entendo\" equivale a \"não entendo nada\", e \"independe disso\" equivale a \"não precisa disso\".",
+   "E": "\"Não pode imitá-lo\" e \"é incapaz de imitá-lo\" têm o mesmo sentido."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-30": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Curta a vida\" promete prazer. O apelo é positivo, e não ameaçador.",
+   "B": "É uma recomendação de precaução para viagens, sem falar de um mal que possa acontecer.",
+   "C": "Certa. \"Permaneça vivo!\" sugere que quem não consultar o médico pode morrer. O leitor é levado a agir pelo medo.",
+   "D": "O apelo é ao agrado das crianças, que adoram mel.",
+   "E": "É um simples convite ao consumo, sem ameaça."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-31": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Se P, então Q\" equivale a \"não P ou Q\": nega-se a primeira parte, troca-se por \"ou\" e mantém-se a segunda.",
+   "B": "A equivalência usa \"ou\", e não \"e\". Com \"e\", a frase exigiria que não chovesse e que se usasse guarda-chuva.",
+   "C": "Essa é a negação da condicional, o caso em que ela é falsa, e não uma frase equivalente.",
+   "D": "É a recíproca, que inverte a ordem. Posso usar guarda-chuva por outro motivo, sem chuva.",
+   "E": "A contrapositiva correta seria \"se não uso guarda-chuva, então não está chovendo\". Faltou negar a segunda parte."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-33": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Um quinto de 2,25 é 0,45, e o valor procurado é 0,25.",
+   "B": "Um quinto de 2,05 é 0,41, acima de 0,25.",
+   "C": "Um quinto de 1,75 é 0,35, acima de 0,25.",
+   "D": "Um quinto de 1,35 é 0,27, perto, mas ainda diferente de 0,25.",
+   "E": "Certa. Um sétimo de 0,875 é 0,125, e dois sétimos são 0,25. Se 0,25 é um quinto do número, o número é 5 × 0,25 = 1,25."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-34": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Daqui a 20 anos, as idades serão 56 e 92, e 56 ÷ 92 dá cerca de 61%.",
+   "B": "Certa. Há 24 anos, o filho tinha 12 e o pai, 48. Hoje têm 36 e 72. Em 18 anos terão 54 e 90, e 54 é 60% de 90.",
+   "C": "Daqui a 16 anos, as idades serão 52 e 88, e 52 ÷ 88 dá cerca de 59%.",
+   "D": "Daqui a 15 anos, as idades serão 51 e 87, cerca de 58,6%.",
+   "E": "Daqui a 12 anos, as idades serão 48 e 84, cerca de 57%."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-35": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A diferença é de 288 km. Com até 75 km de diferença, o trajeto quase dividido ao meio gastaria mais de 40 litros.",
+   "B": "Com 150 km de diferença, seriam 186 km na cidade e 336 na estrada: cerca de 43 litros, e não 40.",
+   "C": "Com 225 km de diferença, seriam 148,5 e 373,5 km: 41,4 litros, ainda acima de 40.",
+   "D": "Certa. Sejam c e e as distâncias: c + e = 522 e c/9 + e/15 = 40. Resolvendo, c = 117 e e = 405. A diferença é 405 − 117 = 288 km.",
+   "E": "Com 300 km de diferença, seriam 111 e 411 km: 39,7 litros, já abaixo dos 40 gastos."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-36": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Só na 1ª coluna o número pintado é N × 10. Na 2ª coluna já é 2 × 9.",
+   "B": "N × N são os números da outra diagonal: 1, 4, 9, 16...",
+   "C": "Com 10 − N, a 1ª coluna daria 1 × 9 = 9, mas o número pintado nela é 10.",
+   "D": "9 + N acerta a 1ª coluna (1 × 10), mas erra a 2ª: daria 2 × 11 = 22, e o certo é 18.",
+   "E": "Certa. Na coluna 1 a linha é 10, na coluna 2 é 9, e assim até a coluna 10, linha 1. Linha e coluna somam sempre 11, então a linha é 11 − N."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-37": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A conta é 1,2 × 0,8 = 0,96. A redução é de 4%, e não de 10%.",
+   "B": "Certa. Se a área de R1 é C × L, a de R2 é 1,2C × 0,8L = 0,96 × C × L. Falta 0,04, ou seja, 4%.",
+   "C": "Aumentar 20% e diminuir 20% não se anulam, porque são porcentagens que se multiplicam.",
+   "D": "O resultado 0,96 é menor que 1. A área diminui, e não aumenta.",
+   "E": "A área não aumenta, e a variação é de 4%."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-38": {
+  "resposta": "C",
+  "motivos": {
+   "A": "São 15 subconjuntos. Uma contagem de 12 deixa três de fora.",
+   "B": "Falta um: a fórmula dá C(6, 4) = 15.",
+   "C": "Certa. Com 4 escolhidos, sobram 5 números não escolhidos, que criam 6 espaços. Cada escolhido ocupa um espaço diferente: C(6, 4) = 15.",
+   "D": "Há um a mais. Todos ficam entre {1, 3, 5, 7} e {3, 5, 7, 9}, e são 15.",
+   "E": "Com 18, estariam sendo contados casos repetidos ou com números consecutivos."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-40": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Restaram 21 bolinhas, e 21 não é divisível por 4.",
+   "B": "21 não termina em 0 nem em 5, então não é múltiplo de 5.",
+   "C": "21 é ímpar e não pode ser múltiplo de 6.",
+   "D": "Certa. Se 14 é um terço, antes de Bruno havia 42. Sobraram 28, César levou um quarto (7) e restaram 21 = 3 × 7.",
+   "E": "21 é ímpar e não pode ser múltiplo de 8."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-41": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Os onze números somam 11 × 8 = 88. Sem o 7, os dez originais somam 81, e a média era 8,1.",
+   "B": "A média era 8,1. Acima de 8,12, a soma passaria de 81,2.",
+   "C": "Uma média de 8,17 daria soma de 81,7, e a soma original é 81.",
+   "D": "Uma média de 8,22 daria soma de 82,2, acima de 81.",
+   "E": "Uma média de 8,27 daria soma de 82,7, acima de 81."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-42": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Para negar \"todas têm\", basta uma que não tenha. Dizer que nenhuma feira tem é ir longe demais.",
+   "B": "\"No máximo uma barraca\" não nega \"pelo menos uma\": uma feira com exatamente uma atende às duas frases.",
+   "C": "Também exagera: afirma que não há tapioca em feira alguma, quando uma única exceção já basta.",
+   "D": "Certa. \"Em qualquer feira há pelo menos uma\" vira \"existe ao menos uma feira em que nenhuma\": troca-se todo por existe e pelo menos uma por nenhuma.",
+   "E": "Uma barraca que não vende tapioca não impede que outra venda. A frase original poderia continuar verdadeira."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-43": {
+  "resposta": "E",
+  "motivos": {
+   "A": "R$ 1.212,00 com 20% de juros daria R$ 1.454,40, menos que o valor pago.",
+   "B": "R$ 1.224,00 com 20% daria R$ 1.468,80, ainda abaixo do pago.",
+   "C": "R$ 1.236,00 com 20% daria R$ 1.483,20, ainda abaixo do pago.",
+   "D": "R$ 1.248,00 com 20% daria R$ 1.497,60, um pouco abaixo de R$ 1.500,60.",
+   "E": "Certa. O valor pago é 1,2 vezes o preço à vista: 1.500,60 ÷ 1,2 = R$ 1.250,50."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "44% é a parcela de todos os funcionários que está na Categoria 1, e não a fração dela com gratificação.",
+   "B": "33% seria o caso se a Categoria 1 tivesse 33% dos funcionários, mas ela tem 44%.",
+   "C": "Certa. Com gratificação são 30% no total, então a Categoria 2 tem 12%, somando 34%. Sobram 66% para as outras duas: 44% na 1 e 22% na 3. Logo, 11 ÷ 44 = 25%.",
+   "D": "15% não sai da conta: 15% de 44% dá 6,6%, e o quadro informa 11%.",
+   "E": "11% é a parte calculada sobre todos os funcionários da empresa, e não só sobre os da Categoria 1."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-45": {
+  "resposta": "C",
+  "motivos": {
+   "A": "2/3 é maior que 1/2, o máximo possível para resultados distintos em dois lançamentos de uma moeda.",
+   "B": "2/9 não aparece com as probabilidades 1/4 e 3/4, cujos produtos têm denominador 16.",
+   "C": "Certa. CARA tem 1/4 e COROA, 3/4. Resultados distintos: 1/4 × 3/4 + 3/4 × 1/4 = 6/16 = 3/8.",
+   "D": "3/16 é a chance de uma só ordem, como CARA e depois COROA. Falta somar a ordem inversa.",
+   "E": "4/9 seria o resultado com probabilidades 1/3 e 2/3, isto é, COROA duas vezes mais provável, e não três."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-46": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Os ângulos são proporcionais a 1/2, 1/3, 1/4 e 1/6, ou 6, 4, 3 e 2. A soma é 15 partes para 360°, 24° cada. Maior: 144°; menor: 48°; diferença: 96°.",
+   "B": "A diferença vale 4 partes de 24°, que dão 96°. 93° não é múltiplo de 24°.",
+   "C": "87° não corresponde a um número inteiro de partes de 24°.",
+   "D": "84° seriam 3,5 partes, mas a diferença entre 6 e 2 é de 4 partes.",
+   "E": "81° não corresponde às 4 partes de 24° que separam o maior do menor."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-47": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O número é 257. Resto 2 exigiria 249, que tem soma dos algarismos igual a 15.",
+   "B": "Resto 5 exigiria 252, que é par.",
+   "C": "Resto 7 exigiria 254, que também é par.",
+   "D": "Resto 8 exigiria 255, cuja soma dos algarismos é 12, e não 14.",
+   "E": "Certa. O número é 2du, com d + u = 12 e u − 2 = d. Daí u = 7 e d = 5: 257. Como 13 × 19 = 247, o resto é 10."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-48": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com A par e B ímpar, A⊗B = 1, e 1⊗A = 1. Então nem sempre dá 0.",
+   "B": "Com A = 2 e B = 1, o resultado é 1, mesmo com A par.",
+   "C": "Com A = 1 e B = 3, A⊗B = 0, e 0⊗1 = 1, mesmo com A ímpar.",
+   "D": "Certa. Se B é ímpar: com A par, 1⊗A dá 1; com A ímpar, A⊗B = 0 e 0⊗A dá 1. O resultado depende só de B.",
+   "E": "Com A e B pares, A⊗B = 0 e 0⊗A = 0. Então nem sempre dá 1."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-49": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Horácio, George e Inácio são mais altos que Fausto. Ele tem a 4ª maior altura, e não a 3ª.",
+   "B": "Não se sabe quem é maior entre George e Inácio, então não dá para garantir que George seja o mais alto.",
+   "C": "Horácio pode ser o 2º ou o 3º, conforme a altura de Inácio.",
+   "D": "Inácio só é comparado com Fausto. Ele pode ser o 1º, o 2º ou o 3º.",
+   "E": "Certa. Fausto tem três pessoas acima dele e não é o mais baixo. Só sobra Jacinto para ficar abaixo de todos."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-50": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Grande: 15,40 ÷ 0,5 = R$ 30,80 por litro. Pequena: 11,41 ÷ 0,35 = R$ 32,60 por litro. A diferença é R$ 1,80.",
+   "B": "As contas por litro dão 32,60 e 30,80. A diferença não é de R$ 0,81.",
+   "C": "R$ 0,63 é a diferença em 350 mL (1,80 × 0,35), e não em um litro.",
+   "D": "R$ 0,09 não chega nem à diferença em 100 mL, que é de R$ 0,18.",
+   "E": "Os preços por litro são diferentes: R$ 32,60 contra R$ 30,80."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-51": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A ferramenta não procura duplicatas. Ela só reorganiza os pedaços dos arquivos no disco.",
+   "B": "Nenhum arquivo é apagado na desfragmentação.",
+   "C": "Compactar é outro recurso. A desfragmentação não diminui o tamanho dos arquivos.",
+   "D": "Erros de disco são tratados pela verificação de erros (chkdsk), e defeito físico não se corrige por programa.",
+   "E": "Certa. Ela junta os pedaços de cada arquivo que estavam espalhados, e a leitura no disco rígido fica mais rápida."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-52": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O Gerenciador de Tarefas lista os processos em execução e o uso de processador e memória. Abre com Ctrl+Shift+Esc.",
+   "B": "Serviços de Componente administra componentes COM+, sem servir de lista dos processos em execução.",
+   "C": "O Agendador de Tarefas programa ações para rodar em data ou evento marcado.",
+   "D": "O Gerenciador do Hyper-V cuida de máquinas virtuais.",
+   "E": "O Visualizador XPS abre documentos no formato XPS."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-53": {
+  "resposta": "B",
+  "motivos": {
+   "A": "FAT é antigo e não tem permissões, criptografia nem compactação próprias.",
+   "B": "Certa. O NTFS é o padrão do Windows e oferece permissões por usuário, criptografia (EFS) e compactação.",
+   "C": "HPFS foi criado para o sistema OS/2, da IBM.",
+   "D": "ExFAT é usado em pen drives e cartões e não tem os recursos de permissão do NTFS.",
+   "E": "Ext4 é um sistema de arquivos do Linux."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-54": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Referências é a guia que reúne sumário, notas de rodapé e citações.",
+   "B": "Correspondências é a guia de mala direta, envelopes e etiquetas.",
+   "C": "Certa. Os estilos, como \"Título 1\", guardam fonte, tamanho e cor e podem ser aplicados de novo com um clique.",
+   "D": "Design cuida do visual do documento como um todo, com temas e cores.",
+   "E": "Layout trata da página: margens, orientação e colunas."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-55": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Contínuo\" cria uma nova seção sem mudar de página. Serve, por exemplo, para trocar o número de colunas no meio da folha.",
+   "B": "Isso descreve a quebra de página, que não cria seção.",
+   "C": "A quebra é inserida uma vez, no ponto do cursor, e não em todas as páginas.",
+   "D": "Começar na página seguinte é o efeito da opção \"Próxima Página\".",
+   "E": "Bordas de página são configuradas em outro recurso, na guia Design."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-56": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Centralizar deixa o texto no meio, com as duas margens irregulares.",
+   "B": "\"Espaçar\" não é uma opção de alinhamento do Word.",
+   "C": "Realçar é passar uma cor de fundo no texto, como um marca-texto.",
+   "D": "\"Organizar\" serve para objetos e janelas, e não para alinhar parágrafos.",
+   "E": "Certa. Justificar distribui o espaço entre as palavras para o texto encostar nas duas margens."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-57": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A fórmula colada soma valores que existem. O resultado não é zero.",
+   "B": "25 seria a soma de toda a coluna C (3 + 8 + 2 + 5 + 7), o que ocorreria se não houvesse cifrões.",
+   "C": "Certa. Ao colar em C6, B1, B4 e B5 viram C1, C4 e C5, mas $B$2 e $B$3 ficam fixos: 3 + 15 + 18 + 5 + 7 = 48.",
+   "D": "68 é o valor de B6. A fórmula copiada muda as referências sem cifrão.",
+   "E": "93 é a soma das duas colunas inteiras (68 + 25), o que a fórmula não faz."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-58": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O Excel mantém só o valor da célula superior esquerda e avisa que os outros serão descartados.",
+   "B": "O conteúdo da primeira célula é preservado, e ainda é possível desfazer a ação com Ctrl+Z.",
+   "C": "Os outros valores não são mantidos. O alinhamento à direita também não faz parte do recurso.",
+   "D": "Nada vai para a área de transferência. Isso só acontece ao copiar ou recortar.",
+   "E": "As células vizinhas não recebem cópia alguma."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-59": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Hexadecimal não é categoria de formato. Há função para converter, como DECAHEX.",
+   "B": "Não existe categoria \"hierárquica\" na formatação de números.",
+   "C": "Certa. \"Contábil\" está na lista, ao lado de Geral, Número, Moeda, Data e Porcentagem. Ela alinha os símbolos de moeda e as vírgulas.",
+   "D": "\"Tabular\" não aparece entre as categorias de número.",
+   "E": "Binária também não é categoria. A conversão é feita por função, como DECABIN."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-60": {
+  "resposta": "C",
+  "motivos": {
+   "A": "21 é a porta do FTP, usado para transferir arquivos.",
+   "B": "80 é a porta do HTTP, das páginas da web sem criptografia.",
+   "C": "Certa. O IMAP sem criptografia usa a porta 143. Com SSL/TLS, usa a 993.",
+   "D": "443 é a porta do HTTPS, das páginas com criptografia.",
+   "E": "8080 é uma porta alternativa para HTTP, comum em servidores proxy."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-61": {
+  "resposta": "E",
+  "motivos": {
+   "A": "OWL e RDF são linguagens da web semântica, e não formatos de mensagem.",
+   "B": "RDF descreve dados na web, e ASPX é uma página de servidor da Microsoft.",
+   "C": "HTML é válido, mas ASPX não é formato de e-mail.",
+   "D": "Texto sem formatação é válido, mas OWL não é.",
+   "E": "Certa. O Outlook permite redigir em HTML, em Texto sem formatação e em Rich Text."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-62": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O sinal de igual é aceito em nomes de pasta.",
+   "B": "Certa. O asterisco é proibido no Windows, assim como \\ / : ? \" < > e |. Ele é usado como curinga em buscas.",
+   "C": "A cerquilha é aceita em nomes de pasta.",
+   "D": "A exclamação é aceita em nomes de pasta.",
+   "E": "Os parênteses são aceitos. O próprio Windows os usa em nomes como \"Nova pasta (2)\"."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-63": {
+  "resposta": "E",
+  "motivos": {
+   "A": "30 MB são milhões de bytes, bem menos que gigabytes e terabytes.",
+   "B": "100 B são só 100 bytes, o menor valor da lista.",
+   "C": "1 KB equivale a cerca de mil bytes.",
+   "D": "15 GB é grande, mas 3 TB equivalem a cerca de 3.000 GB.",
+   "E": "Certa. A ordem crescente é B, KB, MB, GB, TB. O terabyte é a maior unidade da lista."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-64": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Não existe permissão para \"modificar cabeçalho\" de pasta.",
+   "B": "\"Atribuir ponteiro\" não faz parte das permissões do Windows.",
+   "C": "Certa. As permissões básicas são controle total, modificar, ler e executar, listar conteúdo da pasta, leitura e gravação.",
+   "D": "\"Substituir codificação\" não é uma permissão de pasta.",
+   "E": "\"Converter pasta\" não aparece entre as permissões."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-65": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Com o arquivo na nuvem, basta enviar um link ou dar acesso a outra pessoa, de qualquer lugar.",
+   "B": "A atualização do Windows é feita pelo Windows Update, sem relação com a nuvem de arquivos.",
+   "C": "Guardar arquivos na nuvem não protege o computador contra invasões.",
+   "D": "Vírus são combatidos pelo antivírus. Um arquivo infectado pode até ser sincronizado pela nuvem.",
+   "E": "Quem controla a entrada no computador é a conta de usuário do sistema, e não o serviço de nuvem."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-66": {
+  "resposta": "E",
+  "motivos": {
+   "A": "OneDrive é nuvem, mas PowerShell é um programa de linha de comando do Windows.",
+   "B": "Dropbox é nuvem, mas a Microsoft Store é uma loja de aplicativos.",
+   "C": "Edge e Chrome são navegadores.",
+   "D": "Google Drive é nuvem, mas Edge é um navegador.",
+   "E": "Certa. O Google Drive, do Google, e o OneDrive, da Microsoft, são serviços de armazenamento em nuvem."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-67": {
+  "resposta": "D",
+  "motivos": {
+   "A": "UPS é o nobreak, que mantém a energia quando a luz cai.",
+   "B": "O modem converte o sinal para ligar a rede ao provedor. Não filtra acessos.",
+   "C": "O DNS traduz nomes de sites em endereços IP.",
+   "D": "Certa. O firewall fica entre a rede privada e a Internet, examina o tráfego e bloqueia o que as regras não permitem.",
+   "E": "A bridge liga dois segmentos de rede, sem a função de bloquear acessos indevidos."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-68": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O ransomware bloqueia ou criptografa os dados e exige um resgate (\"ransom\", em inglês).",
+   "B": "O adware exibe propagandas, sem sequestrar dados.",
+   "C": "SQL Injection é uma técnica que insere comandos no banco de dados de um site. Não é um software que cobra resgate.",
+   "D": "Heap Overflow é uma falha de memória explorada em programas.",
+   "E": "Shareware é um modo de distribuir programas para teste, e não um ataque."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-69": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com 3 pessoas não haveria utilidade para palestras. O limite é bem maior.",
+   "B": "10 está muito abaixo do limite das contas gratuitas.",
+   "C": "Certa. Contas pessoais gratuitas permitem até 100 participantes por reunião no Google Meet.",
+   "D": "1.000 participantes só em planos pagos para empresas.",
+   "E": "5.000 não é o limite das contas pessoais gratuitas."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-70": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O sinal de igual não exclui palavras da busca.",
+   "B": "Certa. Com o menos colado à palavra, o Google tira os resultados que a contêm. Exemplo: jaguar -carro.",
+   "C": "O asterisco funciona como curinga, no lugar de uma palavra desconhecida.",
+   "D": "A cerquilha serve para buscar hashtags, e não para excluir termos.",
+   "E": "A exclamação não tem função de exclusão na busca."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-71": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A Lei Orgânica prevê cinco conselheiros: dois escolhidos pelo Prefeito, com aprovação da Câmara, e três escolhidos pela Câmara.",
+   "B": "O número total está certo, mas a divisão foi invertida: a maioria é escolhida pela Câmara.",
+   "C": "Sete é o número de conselheiros dos tribunais de contas dos Estados, e não do Município de São Paulo.",
+   "D": "Sete conselheiros é a composição estadual. No Município de São Paulo, são cinco.",
+   "E": "Nove é o número de ministros do Tribunal de Contas da União."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-72": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O prazo não é de noventa dias nem se conta da morte do Prefeito. Ele corre a partir da última vaga, a do Vice.",
+   "B": "Certa. Com os dois cargos vagos na segunda metade do mandato, a Câmara elege os substitutos trinta dias depois da última vaga. É o mesmo modelo do art. 81, § 1º, da Constituição.",
+   "C": "O Presidente do Tribunal de Justiça não entra na sucessão do Prefeito, que fica no âmbito do Município.",
+   "D": "O Presidente da Câmara só assume de forma provisória, até a eleição. Não completa o mandato.",
+   "E": "A eleição direta em noventa dias vale quando as vagas ocorrem nos dois primeiros anos. Aqui já é o terceiro."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-73": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O mínimo é um terço dos vereadores, e a iniciativa popular exige cinco por cento. Secretários não podem propor emenda.",
+   "B": "Os três autores estão certos, mas os números não: é um terço, e não um quinto, e cinco por cento, e não três.",
+   "C": "Certa. Podem propor emenda à Lei Orgânica um terço dos vereadores, no mínimo, o Prefeito e os cidadãos, com assinatura de ao menos cinco por cento dos eleitores.",
+   "D": "Secretários Municipais não têm essa iniciativa, falta a iniciativa popular, e o mínimo de vereadores é um terço.",
+   "E": "O um terço está certo, mas Secretários não podem propor emenda, e os cidadãos ficaram de fora."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-74": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O erro está no fim: os motivos do veto são comunicados ao Presidente da Câmara em quarenta e oito horas, e não em cinco dias.",
+   "B": "O veto é apreciado em um único turno de votação e discussão, e não em dois.",
+   "C": "O erro está no prazo: derrubado o veto, o Prefeito tem quarenta e oito horas para promulgar, como na Constituição, e não cinco dias.",
+   "D": "O silêncio do Prefeito vale como sanção, e não como veto. É a chamada sanção tácita.",
+   "E": "Certa. O veto parcial atinge o texto integral de artigo, parágrafo, inciso ou alínea. Assim, não se pode cortar uma palavra e mudar o sentido da lei."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-75": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Prefeito no exercício do cargo é julgado, nos crimes comuns, pelo Tribunal de Justiça (Constituição, art. 29, X). O desvio foi de imposto municipal, sem interesse da União.",
+   "B": "O tribunal eleitoral julgaria crime eleitoral. Aqui houve desvio de dinheiro público.",
+   "C": "O juiz de 1ª instância não julga o Prefeito por crime ligado ao cargo e cometido durante o mandato, por causa do foro especial.",
+   "D": "O STJ julga governadores, entre outras autoridades, mas não prefeitos.",
+   "E": "O STF julga autoridades como o Presidente da República e os parlamentares federais, e não prefeitos."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-76": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O Regimento exige representação assinada, no mínimo, pela maioria absoluta da Câmara, lida em Plenário por um dos signatários, em qualquer fase da sessão, com fundamentação detalhada das irregularidades.",
+   "B": "A Comissão Processante é formada por sorteio, mas a composição e as regras de instalação descritas aqui não são as do Regimento.",
+   "C": "O prazo do parecer é de vinte dias e não pode ser prorrogado. A alternativa fala em dez dias, com prorrogação.",
+   "D": "O acusado é notificado e pode se defender por escrito, mas os prazos indicados aqui não são os do Regimento.",
+   "E": "O Regimento não reserva o parecer a uma sessão extraordinária convocada só para isso."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-77": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A inviolabilidade do vereador vale no exercício do mandato e na circunscrição do Município (Constituição, art. 29, VIII). O discurso foi em Santos, fora de São Paulo.",
+   "B": "A conclusão está certa, mas o motivo não: a proteção vale em todo o Município, e não só dentro da Câmara.",
+   "C": "A proteção não alcança o Estado inteiro nem o que é dito fora do exercício do mandato.",
+   "D": "Exige corretamente o exercício do mandato, mas amplia a proteção para todo o Estado. O limite é o Município.",
+   "E": "Vereador não tem proteção em todo o país, e ela depende do exercício do mandato."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-78": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O Regimento não manda convocar sessões seguidas para a mesma data até que a Mesa seja eleita.",
+   "B": "O quórum do primeiro escrutínio é de maioria absoluta, e não de três quintos.",
+   "C": "A eleição em primeiro escrutínio depende da maioria absoluta dos vereadores. O Regimento não exige três quintos.",
+   "D": "Certa. No empate, vence o concorrente mais idoso. Se ainda assim continuar empatado, a vaga é decidida por sorteio.",
+   "E": "A forma de votação descrita, com cédula própria, não é a que o Regimento prevê para escolher a Mesa."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-79": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O 1º Vice-Presidente substitui o Presidente nas ausências. O Presidente estava na sessão.",
+   "B": "O 2º Vice-Presidente só atua na falta do Presidente e do 1º Vice.",
+   "C": "O 1º Secretário cuida de tarefas de apoio, como a leitura de documentos, e não da condução dos debates.",
+   "D": "O 2º Secretário auxilia nos registros da sessão. Não controla o orador.",
+   "E": "Certa. Quem dirige a sessão é o Presidente. Por isso cabe a ele avisar o orador de que o tempo acabou."
+  },
+  "em": "2026-12-28"
+ },
+ "0de8181b77ab-80": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A lei de diretrizes orçamentárias pede maioria absoluta, mais da metade de todos os vereadores. O título de cidadão honorário pede maioria qualificada, de dois terços.",
+   "B": "Os quóruns foram trocados: o mais alto é o do título honorário, e não o da lei orçamentária.",
+   "C": "A primeira parte está certa, mas o quórum do título honorário é a maioria qualificada, e não uma \"maioria especial\".",
+   "D": "A maioria qualificada vale só para o título. A lei de diretrizes orçamentárias pede maioria absoluta.",
+   "E": "A maioria absoluta vale só para a lei de diretrizes. O título honorário exige quórum maior."
+  },
+  "em": "2026-12-28"
+ }
+}

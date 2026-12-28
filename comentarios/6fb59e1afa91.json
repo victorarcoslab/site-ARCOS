@@ -1,0 +1,458 @@
+{
+ "6fb59e1afa91-42": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Se o risco já foi eliminado, com a instalação desenergizada, a palavra \"somente\" deixa de caber. A permissão de trabalho não é exigida para todo serviço elétrico.",
+   "E": "Certa. A permissão para trabalho é uma forma de controlar riscos que continuam presentes. Suprimido o agente de risco, ela não é condição obrigatória."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-43": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NR-13 trata como condição de grave e iminente risco o atraso na inspeção de segurança periódica da caldeira, que pode esconder um defeito capaz de causar explosão.",
+   "E": "Não é só uma falha de papelada. Sem a inspeção não se sabe se a caldeira aguenta a pressão, e a norma classifica a situação como risco grave."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-44": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. É a regra geral da NR-37: o deslocamento entre o continente e a plataforma deve ser feito por helicóptero. Embarcações são admitidas só sob certas condições.",
+   "E": "A possibilidade de usar barco é exceção, com limite de distância, onda e vento. O item traz a regra geral da norma, por isso está correto."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-45": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Oxigênio demais também é perigoso: faz materiais pegarem fogo com mais facilidade e queimarem mais rápido. Por isso a atmosfera enriquecida é considerada perigosa.",
+   "E": "A falta de oxigênio não é o único problema. O excesso aumenta muito o risco de incêndio e explosão."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-46": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NR-35 inclui as condições meteorológicas adversas entre os pontos da análise de risco. Vento, chuva e raios aumentam a chance de queda.",
+   "E": "O clima faz diferença no trabalho em altura, e a NR-35 cita o assunto de forma expressa. Deixá-lo de fora tornaria a análise falha."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-47": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Procurar o chefe antes de parar poderia custar a vida do trabalhador. Primeiro ele interrompe, depois comunica.",
+   "E": "Certa. É o direito de recusa: diante de risco grave e iminente, o trabalhador pode interromper a tarefa e avisa em seguida o superior."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-48": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O Código de Trânsito manda guardar distância de segurança lateral e frontal considerando a velocidade e as condições do local, da circulação, do veículo e do clima.",
+   "E": "Não há uma distância única. Com chuva, pista ruim ou velocidade alta, o carro demora mais para parar, e a distância precisa aumentar."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-49": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Quem usa ferramentas vibratórias, como marteletes, costuma receber ruído e vibração juntos, e a vibração em mãos e braços pode agravar a perda auditiva.",
+   "E": "Parecem agentes sem relação, mas atuam ao mesmo tempo e um pode piorar o efeito do outro. Por isso a presença de vibração é levada em conta."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-50": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Limites pensados para 8 horas por dia e 40 por semana não servem direto para outra jornada. Quem trabalha mais horas absorve mais e tem menos tempo de recuperação.",
+   "E": "Aplicar o mesmo número a qualquer jornada daria uma avaliação errada. Os fatores de ajuste corrigem o limite para o tempo real de exposição."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-51": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NR-1 só proíbe exigir a volta enquanto o risco continuar. Comprovadas as medidas corretivas, o empregador pode pedir o retorno.",
+   "E": "O direito de parar existe enquanto dura o risco grave e iminente. Resolvido o problema, a interrupção perde o motivo."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-52": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O programa de proteção respiratória precisa de um só administrador qualificado, de preferência das áreas de higiene ocupacional, medicina do trabalho ou engenharia de segurança.",
+   "E": "Dividir a responsabilidade entre vários deixaria dúvida sobre quem decide. Por isso se indica uma pessoa, com qualificação na área."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-53": {
+  "resposta": "E",
+  "motivos": {
+   "C": "A CIPA ajuda na prevenção, faz o plano de trabalho e acompanha os riscos, mas essa tarefa específica não é dela.",
+   "E": "Certa. Pela NR-4, quem elabora o plano de trabalho e monitora metas, indicadores e resultados de segurança e saúde é o SESMT."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-54": {
+  "resposta": "E",
+  "motivos": {
+   "C": "A seção 1 só identifica o produto e a empresa que o fornece. Ela não descreve os perigos.",
+   "E": "Certa. Os perigos, os pictogramas e as frases de perigo e precaução ficam na seção 2, chamada \"Identificação de perigos\"."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-55": {
+  "resposta": "E",
+  "motivos": {
+   "C": "A guarda dos registros é mesmo do empregador, mas o prazo indicado não é o da norma.",
+   "E": "Certa. O Anexo 6 da NR-15 fixa para os registros das operações de mergulho o prazo mínimo de cinco anos, e não de vinte."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-56": {
+  "resposta": "E",
+  "motivos": {
+   "C": "O item fala em toda a jornada, mas a norma define um intervalo exato para a medição. Trocar um pelo outro muda o resultado.",
+   "E": "Certa. Pelo Anexo 3 da NR-15, a taxa metabólica média é a obtida no período de 60 minutos corridos que resulte na condição mais crítica, e não durante a jornada."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-57": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. No tanque enterrado, a terra em volta isola o líquido do calor e do ar. Por isso o sistema fixo de combate não é exigido para ele.",
+   "E": "A exigência de sistema fixo vale para tanques de superfície, que ficam expostos ao fogo e podem aquecer uns aos outros. O enterrado tem risco bem menor."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-58": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O cálculo considera o pior cenário possível, tanto para a água quanto para a espuma, e supõe que haja um único incêndio de cada vez.",
+   "E": "Dimensionar para vários eventos ao mesmo tempo encareceria o sistema sem necessidade. A regra é cobrir o maior risco em um evento."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-59": {
+  "resposta": "E",
+  "motivos": {
+   "C": "O extintor 10-A de água é próprio para sólidos, como papel e madeira. Ali o risco é de fogo em líquido.",
+   "E": "Certa. Líquido inflamável é fogo de classe B. A água pode espalhar as chamas, e o indicado é extintor de pó ou de espuma."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-60": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Para a água chegar ao fogo é preciso ter onde guardá-la, a reserva de incêndio, e por onde levá-la, a rede de tubulação, além de hidrantes e mangueiras.",
+   "E": "O item diz \"entre outras coisas\", então não pretende listar tudo. Os dois componentes citados são de fato necessários."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-61": {
+  "resposta": "E",
+  "motivos": {
+   "C": "O coordenador atua na execução, durante a emergência. Quem elabora o plano precisa ter habilitação técnica para isso.",
+   "E": "Certa. O plano deve ser feito por profissional habilitado, que analisa os riscos da planta. O coordenador de emergência não é o autor obrigatório."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-62": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Primeiro se conhecem a planta e a vizinhança; depois se identificam os riscos, para eliminar, reduzir ou controlar cada um. O plano nasce dessa análise.",
+   "E": "Não se planeja a resposta a riscos que não foram levantados. Por isso a avaliação vem antes e faz parte da elaboração."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-63": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O brigadista atua na emergência, por exemplo no abandono da área, e também na prevenção, orientando os colegas de forma contínua.",
+   "E": "A brigada não serve só para apagar fogo. A educação do público interno faz parte das ações de prevenção dela."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-64": {
+  "resposta": "E",
+  "motivos": {
+   "C": "O líder coordena a equipe, mas o atendimento direto não é tarefa própria dele. O item trocou os papéis.",
+   "E": "Certa. Os responsáveis pelo atendimento direto no local da emergência são os brigadistas, que agem sob a coordenação do líder."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-65": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O PPP reúne os dados que a empresa informa sobre as condições de trabalho e a exposição a agentes nocivos. Serve de prova para a aposentadoria especial.",
+   "E": "O item descreve a finalidade do PPP perante o INSS. Não se confunde com o laudo técnico, que serve de base para o preenchimento."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-66": {
+  "resposta": "E",
+  "motivos": {
+   "C": "A ordem está trocada. Dar preferência à reparação seria esperar o acidente acontecer para só então agir.",
+   "E": "Certa. A PNSST dá precedência às ações de promoção, proteção e prevenção sobre as de assistência, reabilitação e reparação."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-68": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Doze contribuições é a carência comum do benefício por doença sem relação com o trabalho. Em acidente, a regra é outra.",
+   "E": "Certa. A Lei 8.213/1991, no art. 26, dispensa a carência quando a incapacidade vem de acidente. Basta ser segurado."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-69": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Contato eventual, ou seja, por acaso ou em tempo muito reduzido, não dá direito ao adicional.",
+   "E": "Certa. A CLT exige exposição permanente a inflamáveis, e a Súmula 364 do TST aceita também a intermitente. A eventual fica de fora."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-70": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NR-20 divide as instalações em classes I, II e III, conforme a atividade e a capacidade de armazenamento, permanente ou transitória. Quanto maior a classe, maiores as exigências.",
+   "E": "Os dois critérios citados, atividade e capacidade, são os da NR-20. O armazenamento transitório também entra na conta."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-71": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Uma equipe pequena, com gente de quem projetou e de quem vai operar, líder independente e alguém para registrar: é a composição recomendada para o HAZOP.",
+   "E": "O líder independente evita que o projetista defenda o próprio projeto, e o registro garante que as decisões sejam cumpridas. Nada no item contraria o método."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-72": {
+  "resposta": "E",
+  "motivos": {
+   "C": "A APR é muito usada na fase de projeto de sistemas novos, mas não só nela. Cada obra tem terreno, vizinhança e serviços próprios.",
+   "E": "Certa. O canteiro tem riscos sérios, como queda, soterramento e choque. A APR deve ser feita antes da implantação, e não é desnecessária."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-73": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O essencial está correto: a APR é feita antes da operação, para levantar riscos e medidas, e vem antes de técnicas mais detalhadas, como o HAZOP.",
+   "E": "A palavra \"profunda\" pode causar dúvida, porque a APR é uma análise inicial. A banca, porém, considerou o item certo pela função e pela ordem descritas."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-74": {
+  "resposta": "E",
+  "motivos": {
+   "C": "A primeira parte faz sentido, já que a APR serve para instalações novas. O erro aparece no modo de fazer.",
+   "E": "Certa. A APR é um estudo prévio, feito com documentos e reuniões. Energizar os circuitos para \"simular\" o risco exporia as pessoas ao choque."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-75": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Sem informação suficiente ou com o projeto mudando toda hora, os resultados do estudo perderiam a validade.",
+   "E": "Certa. O HAZOP precisa de projeto definido, com fluxogramas e dados do processo. Quando faltam dados, usa-se a APR."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-76": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Até \"melhoria de sua segurança\" o item está certo. O problema é encerrar sem conferir a mudança.",
+   "E": "Certa. Uma modificação pode criar novos perigos. Por isso o sistema alterado precisa ser analisado de novo antes do encerramento."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-77": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. No grupo II, o trabalho contribui para a doença, mas não é a única causa possível. É o caso das lesões osteomusculares, que também surgem fora do trabalho.",
+   "E": "Não é grupo I, em que a doença só existe por causa do trabalho, como a silicose. Digitar muito favorece a lesão, mas outros fatores também contam."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-78": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Os três primeiros grupos citados estão certos. O quarto, de eventos agudos ou acidentes típicos, foi acrescentado pela banca.",
+   "E": "Certa. A classificação de Schilling tem três grupos, e não quatro. Também não se limita ao caso clínico individual, pois usa dados de estudos com populações."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-79": {
+  "resposta": "E",
+  "motivos": {
+   "C": "No grupo I a doença depende do trabalho para existir, como a intoxicação por chumbo. A asma ele já tinha.",
+   "E": "Certa. A tinta desencadeou a crise de uma doença anterior. É o grupo III: o trabalho provoca um distúrbio latente ou agrava uma doença já estabelecida."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-80": {
+  "resposta": "E",
+  "motivos": {
+   "C": "A regra das doenças endêmicas tem exceção, e o caso se encaixa nela: ele só foi à região por ordem do trabalho.",
+   "E": "Certa. A Lei 8.213/1991 reconhece a doença endêmica como do trabalho quando ela resulta de exposição determinada pela natureza do trabalho."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-81": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. É o conceito do art. 19 da Lei 8.213/1991: ocorre no exercício do trabalho e causa morte ou perda ou redução da capacidade, permanente ou temporária.",
+   "E": "A perda não precisa ser definitiva. A lei inclui a redução temporária, por isso a definição do item está completa."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-82": {
+  "resposta": "E",
+  "motivos": {
+   "C": "O afastamento não é requisito para existir acidente de trabalho. Há acidentes com e sem afastamento.",
+   "E": "Certa. A queda ocorreu no local de trabalho e causou lesão, então é acidente de trabalho. A comunicação deve ser emitida mesmo sem afastamento."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-83": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A ANP fiscaliza as refinarias e pode fazer vistoria técnica de rotina, avisando antes a empresa, ainda que isso interfira na operação normal naquele momento.",
+   "E": "O incidente não ter causado danos não impede a vistoria. E o interesse da segurança vem antes da rotina de produção."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-84": {
+  "resposta": "E",
+  "motivos": {
+   "C": "O programa cumpre uma obrigação, mas não apaga as outras. Uma norma não dispensa a empresa de seguir as demais.",
+   "E": "Certa. A NR-1 diz que cumprir as normas regulamentadoras não desobriga de outras disposições, inclusive as de convenções e acordos coletivos."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-85": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Para apurar um incidente, a ANP precisa entrar sem demora e sem aviso prévio. Avisar antes daria chance de alterar provas.",
+   "E": "O aviso prévio faz sentido em vistoria de rotina. Na apuração de um incidente, o acesso é imediato e irrestrito."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-86": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O burnout nasce de pressão, sobrecarga e más relações no trabalho. Agir sobre a gestão e sobre essas relações é uma forma de preveni-lo.",
+   "E": "O problema não é só da pessoa. Ele tem causas na organização do trabalho, que podem ser controladas pela empresa."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-87": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Quinze dias é o prazo a partir do qual o INSS passa a pagar o benefício. Não é o prazo desse exame.",
+   "E": "Certa. A NR-7 exige o exame de retorno quando a ausência, por doença ou acidente, é de 30 dias ou mais."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-88": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NR-17 lista na organização do trabalho o ritmo, a exigência de tempo, o conteúdo das tarefas e os aspectos cognitivos que possam comprometer a segurança e a saúde.",
+   "E": "Mobiliário não é tudo na ergonomia. A pressa e o esforço mental também adoecem, e a norma manda considerá-los."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-89": {
+  "resposta": "E",
+  "motivos": {
+   "C": "O valor de 65 dB(A) é limite de conforto. Passar dele incomoda, mas não quer dizer que o ambiente seja insalubre.",
+   "E": "Certa. A insalubridade por ruído contínuo depende do limite da NR-15, de 85 dB(A) para 8 horas. Acima de 65 dB(A) não há adicional automático."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-90": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Quase todo o item segue a NR-17. O erro está no final: manter a mesma postura por muito tempo cansa e causa dor.",
+   "E": "Certa. O posto de trabalho deve favorecer a alternância de posturas, e não a manutenção de uma só."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-91": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O SCI dá uma estrutura única de comando e funções, que cresce conforme a necessidade. Serve tanto para um incidente quanto para vários ao mesmo tempo.",
+   "E": "O sistema não se limita a casos simples ou isolados. Ele foi pensado para integrar órgãos diferentes em situações complexas."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-92": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O princípio do poluidor-pagador está no decreto do P2R2: quem polui arca com os custos do dano, e não a sociedade.",
+   "E": "Ele não é uma licença para poluir mediante pagamento. O sentido é responsabilizar quem causou o dano, como diz o item."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-93": {
+  "resposta": "E",
+  "motivos": {
+   "C": "A palavra \"individual\" engana: refere-se a cada instalação, e não a cada pessoa. Orientação de fuga é assunto do plano de abandono.",
+   "E": "Certa. O PEI descreve como a instalação vai responder a um incidente de poluição por óleo: recursos, equipes e procedimentos."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-94": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Na biorremediação, bactérias e fungos usam os hidrocarbonetos do petróleo como alimento e os transformam em substâncias mais simples.",
+   "E": "Não se trata de retirar o óleo por meio mecânico nem de dissolvê-lo com produto químico. A degradação é feita por microrganismos, como diz o item."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-95": {
+  "resposta": "E",
+  "motivos": {
+   "C": "A exigência de um plano para cada plataforma não considera que, no mesmo campo, elas podem ser tratadas em conjunto.",
+   "E": "Certa. Para um conjunto de plataformas desabitadas e operadas a distância, admite-se um único PEI, sem um documento para cada uma."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-96": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. É o que diz o art. 18, § 3º, do Decreto 10.950/2022: enquanto o poluidor não for identificado, os entes federativos executam as ações de resposta, no âmbito de suas competências.",
+   "E": "O óleo não pode esperar a investigação. O poder público age primeiro e depois cobra os custos de quem poluiu, se ele for identificado."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-97": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O art. 13 do decreto manda comunicar de imediato o Ibama, o órgão ambiental estadual, a Capitania dos Portos e a ANP, seja qual for a medida já tomada.",
+   "E": "Controlar o vazamento por conta própria não dispensa o aviso. E o órgão estadual está expressamente na lista do decreto."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-98": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O art. 21 do decreto lista entre os instrumentos os Planos de Emergência Individuais, o Sistema de Comando de Incidentes e as cartas de sensibilidade ambiental ao óleo.",
+   "E": "Os três instrumentos constam da lista do decreto. O item não diz que são os únicos, só os dá como exemplos."
+  },
+  "em": "2026-12-28"
+ },
+ "6fb59e1afa91-100": {
+  "resposta": "E",
+  "motivos": {
+   "C": "O envio de relatórios de situação existe, mas quem define a frequência não é o órgão estadual.",
+   "E": "Certa. Pelo art. 15 do decreto, a periodicidade é fixada pelo Grupo de Acompanhamento e Avaliação ou pelo Coordenador Operacional."
+  },
+  "em": "2026-12-28"
+ }
+}
