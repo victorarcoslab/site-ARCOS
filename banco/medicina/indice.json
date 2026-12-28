@@ -1,7 +1,8 @@
 {
   "lotes": [
     "000001.json",
-    "000002.json"
+    "000002.json",
+    "000003.json"
   ],
   "ids": [
     "inep-enem-2024-regular-d2-azul7-115",
@@ -14,9 +15,96 @@
     "inep-enem-2024-regular-d2-azul7-122",
     "inep-enem-2024-regular-d2-azul7-123",
     "inep-enem-2024-regular-d2-azul7-124",
-    "inep-enem-2024-regular-d2-amarelo5-98"
+    "inep-enem-2024-regular-d2-amarelo5-98",
+    "inep-enem-2024-regular-d2-azul7-126",
+    "inep-enem-2024-regular-d2-verde8-128",
+    "inep-enem-2024-regular-d2-verde8-123",
+    "inep-enem-2024-regular-d2-verde8-125",
+    "inep-enem-2024-regular-d2-amarelo5-109",
+    "inep-enem-2024-regular-d2-amarelo5-110",
+    "inep-enem-2024-regular-d2-azul7-133",
+    "inep-enem-2024-regular-d2-amarelo5-107",
+    "inep-enem-2024-regular-d2-azul7-135"
   ],
-  "pendencias": [],
+  "pendencias": [
+    {
+      "ano": 2024,
+      "edicao": "2024",
+      "banca": "Inep",
+      "instituicao": "Enem",
+      "etapa": "Aplicação regular · 2º dia",
+      "caderno": "7 azul",
+      "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+      "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+      "paginaGabarito": 1,
+      "compartilhada": true,
+      "formato": "múltipla escolha",
+      "status": "pendente",
+      "origemComentarios": "Arcos Lab · comentário editorial",
+      "conferidoEm": "2026-12-28",
+      "id": "inep-enem-2024-regular-d2-azul7-129",
+      "area": "medicina",
+      "numero": 129,
+      "pagina": 13,
+      "disciplina": "Física",
+      "assunto": "Calorimetria",
+      "subassunto": "Balanço de energia e rendimento de uma cafeteira",
+      "correta": null,
+      "comentarios": {
+        "A": "Para rendimento de 100%, a energia recebida pela água deveria coincidir com a elétrica. Aquecer 500 g em 80 °C exige 500 × 4,2 × 80 = 168 000 J. Em 180 s, a cafeteira fornece 700 × 180 = 126 000 J.",
+        "B": "Dividir 126 000 por 168 000 dá 75%, mas inverte a razão. O rendimento é a energia útil dividida pela energia fornecida, o que daria cerca de 133%, incompatível com o modelo.",
+        "C": "Com 60% de rendimento, apenas 75 600 J aqueceriam a água. Isso elevaria a temperatura em 36 °C, levando-a de 20 °C a 56 °C.",
+        "D": "A 7,5%, o calor aproveitado seria 9 450 J. Dividido pela capacidade térmica de 2 100 J/°C, daria um aquecimento de apenas 4,5 °C.",
+        "E": "Aplicar 5,1% a 126 000 J fornece 6 426 J, suficientes para elevar a temperatura em cerca de 3,1 °C. A variação indicada é de 80 °C."
+      },
+      "idCanonico": "inep-enem-2024-regular-d2-cn-cafeteira-rendimento-termico",
+      "areasCompativeis": [
+        "medicina",
+        "administracao"
+      ],
+      "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+      "idioma": "pt-BR",
+      "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+      "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=13",
+      "equivalencias": [
+        {
+          "id": "inep-enem-2024-regular-d2-amarelo5-102",
+          "caderno": "5 amarelo",
+          "numero": 102,
+          "pagina": 5,
+          "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+          "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+          "paginaGabarito": 1,
+          "correta": null,
+          "resultadoOficial": "Anulado"
+        },
+        {
+          "id": "inep-enem-2024-regular-d2-cinza6-100",
+          "caderno": "6 cinza",
+          "numero": 100,
+          "pagina": 5,
+          "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+          "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+          "paginaGabarito": 1,
+          "correta": null,
+          "resultadoOficial": "Anulado"
+        },
+        {
+          "id": "inep-enem-2024-regular-d2-verde8-124",
+          "caderno": "8 verde",
+          "numero": 124,
+          "pagina": 12,
+          "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+          "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+          "paginaGabarito": 1,
+          "correta": null,
+          "resultadoOficial": "Anulado"
+        }
+      ],
+      "resultadoOficial": "Anulado",
+      "motivo": "Anulação confirmada na página 1 dos quatro gabaritos do Inep. Nenhuma alternativa válida. Na revisão editorial, a razão entre a energia necessária e a fornecida é 168/126 ≈ 1,33, acima do limite físico para o aquecimento descrito."
+    }
+  ],
   "retomada": {
     "ano": 2024,
     "edicao": "2024",
@@ -25,16 +113,29 @@
     "caderno": "7 azul",
     "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
     "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
-    "ultimaQuestao": 125,
-    "proximaQuestao": 126,
-    "fimBloco": 135,
+    "ultimaQuestao": 135,
+    "proximaQuestao": 91,
+    "fimBloco": 114,
     "intervalosAnterioresSemRegistro": [
       [
         91,
         114
       ]
     ],
-    "observacao": "Concluir Ciências da Natureza, revisar a anulação da 129 e depois cobrir 91 a 114. Reservar Matemática para Administração. Usar as equivalências de cor antes de incluir novos itens."
+    "observacao": "Retomar na 91 do azul e seguir até a 114. O trecho 115 a 135 já foi verificado nas quatro cores. A 129 azul está anulada e suas equivalências ficam na pendência. Matemática e demais disciplinas comuns ficam com Administração. Em seguida, verificar as questões específicas de Medicina da FUVEST e alternar com Unicamp, Unesp, UERJ e outros vestibulares.",
+    "proximaPagina": 2,
+    "proximoCaderno": {
+      "instituicao": "USP",
+      "banca": "FUVEST",
+      "ano": 2025,
+      "edicao": "2026",
+      "etapa": "2ª fase · 2º dia",
+      "disciplina": "Biologia",
+      "inicioBloco": "B01",
+      "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-prova.pdf",
+      "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-respostas-esperadas-biologia.pdf",
+      "observacao": "Prova e respostas esperadas localizadas. Nenhum item importado. Conferir a seleção da carreira, os subitens discursivos e eventuais retificações antes de incluir."
+    }
   },
   "idsCanonicos": {
     "inep-enem-2024-regular-d2-azul7-115": "inep-enem-2024-regular-d2-cn-ameba-citocalasina",
@@ -47,7 +148,16 @@
     "inep-enem-2024-regular-d2-azul7-122": "inep-enem-2024-regular-d2-cn-iglu-formas-gelo",
     "inep-enem-2024-regular-d2-azul7-123": "inep-enem-2024-regular-d2-cn-pesticidas-carboxila",
     "inep-enem-2024-regular-d2-azul7-124": "inep-enem-2024-regular-d2-cn-tubos-gradiente-oxigenio",
-    "inep-enem-2024-regular-d2-amarelo5-98": "inep-enem-2024-regular-d2-cn-placa-fosforescencia-zns"
+    "inep-enem-2024-regular-d2-amarelo5-98": "inep-enem-2024-regular-d2-cn-placa-fosforescencia-zns",
+    "inep-enem-2024-regular-d2-azul7-126": "inep-enem-2024-regular-d2-cn-vacina-espicula-anticorpos",
+    "inep-enem-2024-regular-d2-verde8-128": "inep-enem-2024-regular-d2-cn-cilindro-blindagem-eletrostatica",
+    "inep-enem-2024-regular-d2-verde8-123": "inep-enem-2024-regular-d2-cn-grafeno-chuva-dupla-camada",
+    "inep-enem-2024-regular-d2-verde8-125": "inep-enem-2024-regular-d2-cn-ciclo-otto-expansao",
+    "inep-enem-2024-regular-d2-amarelo5-109": "inep-enem-2024-regular-d2-cn-leds-paralelo-resistores",
+    "inep-enem-2024-regular-d2-amarelo5-110": "inep-enem-2024-regular-d2-cn-lampadas-fio-ponte-equilibrio",
+    "inep-enem-2024-regular-d2-azul7-133": "inep-enem-2024-regular-d2-cn-biogas-metano-etanol",
+    "inep-enem-2024-regular-d2-amarelo5-107": "inep-enem-2024-regular-d2-cn-fitorremediacao-mercurio-biomassa",
+    "inep-enem-2024-regular-d2-azul7-135": "inep-enem-2024-regular-d2-cn-reciclagem-aluminio-bauxita"
   },
   "equivalencias": {
     "inep-enem-2024-regular-d2-amarelo5-91": "inep-enem-2024-regular-d2-azul7-115",
@@ -60,6 +170,69 @@
     "inep-enem-2024-regular-d2-amarelo5-95": "inep-enem-2024-regular-d2-azul7-122",
     "inep-enem-2024-regular-d2-amarelo5-96": "inep-enem-2024-regular-d2-azul7-123",
     "inep-enem-2024-regular-d2-amarelo5-97": "inep-enem-2024-regular-d2-azul7-124",
-    "inep-enem-2024-regular-d2-azul7-125": "inep-enem-2024-regular-d2-amarelo5-98"
+    "inep-enem-2024-regular-d2-azul7-125": "inep-enem-2024-regular-d2-amarelo5-98",
+    "inep-enem-2024-regular-d2-cinza6-108": "inep-enem-2024-regular-d2-azul7-115",
+    "inep-enem-2024-regular-d2-verde8-132": "inep-enem-2024-regular-d2-azul7-115",
+    "inep-enem-2024-regular-d2-cinza6-109": "inep-enem-2024-regular-d2-azul7-116",
+    "inep-enem-2024-regular-d2-verde8-133": "inep-enem-2024-regular-d2-azul7-116",
+    "inep-enem-2024-regular-d2-cinza6-110": "inep-enem-2024-regular-d2-azul7-117",
+    "inep-enem-2024-regular-d2-verde8-134": "inep-enem-2024-regular-d2-azul7-117",
+    "inep-enem-2024-regular-d2-cinza6-111": "inep-enem-2024-regular-d2-azul7-118",
+    "inep-enem-2024-regular-d2-verde8-135": "inep-enem-2024-regular-d2-azul7-118",
+    "inep-enem-2024-regular-d2-cinza6-96": "inep-enem-2024-regular-d2-amarelo5-104",
+    "inep-enem-2024-regular-d2-verde8-120": "inep-enem-2024-regular-d2-amarelo5-104",
+    "inep-enem-2024-regular-d2-cinza6-97": "inep-enem-2024-regular-d2-azul7-120",
+    "inep-enem-2024-regular-d2-verde8-121": "inep-enem-2024-regular-d2-azul7-120",
+    "inep-enem-2024-regular-d2-cinza6-98": "inep-enem-2024-regular-d2-amarelo5-106",
+    "inep-enem-2024-regular-d2-verde8-122": "inep-enem-2024-regular-d2-amarelo5-106",
+    "inep-enem-2024-regular-d2-cinza6-112": "inep-enem-2024-regular-d2-azul7-122",
+    "inep-enem-2024-regular-d2-verde8-129": "inep-enem-2024-regular-d2-azul7-122",
+    "inep-enem-2024-regular-d2-cinza6-113": "inep-enem-2024-regular-d2-azul7-123",
+    "inep-enem-2024-regular-d2-verde8-130": "inep-enem-2024-regular-d2-azul7-123",
+    "inep-enem-2024-regular-d2-cinza6-114": "inep-enem-2024-regular-d2-azul7-124",
+    "inep-enem-2024-regular-d2-verde8-131": "inep-enem-2024-regular-d2-azul7-124",
+    "inep-enem-2024-regular-d2-cinza6-102": "inep-enem-2024-regular-d2-amarelo5-98",
+    "inep-enem-2024-regular-d2-verde8-126": "inep-enem-2024-regular-d2-amarelo5-98",
+    "inep-enem-2024-regular-d2-amarelo5-99": "inep-enem-2024-regular-d2-azul7-126",
+    "inep-enem-2024-regular-d2-cinza6-103": "inep-enem-2024-regular-d2-azul7-126",
+    "inep-enem-2024-regular-d2-verde8-127": "inep-enem-2024-regular-d2-azul7-126",
+    "inep-enem-2024-regular-d2-azul7-127": "inep-enem-2024-regular-d2-verde8-128",
+    "inep-enem-2024-regular-d2-amarelo5-100": "inep-enem-2024-regular-d2-verde8-128",
+    "inep-enem-2024-regular-d2-cinza6-104": "inep-enem-2024-regular-d2-verde8-128",
+    "inep-enem-2024-regular-d2-azul7-128": "inep-enem-2024-regular-d2-verde8-123",
+    "inep-enem-2024-regular-d2-amarelo5-101": "inep-enem-2024-regular-d2-verde8-123",
+    "inep-enem-2024-regular-d2-cinza6-99": "inep-enem-2024-regular-d2-verde8-123",
+    "inep-enem-2024-regular-d2-azul7-130": "inep-enem-2024-regular-d2-verde8-125",
+    "inep-enem-2024-regular-d2-amarelo5-103": "inep-enem-2024-regular-d2-verde8-125",
+    "inep-enem-2024-regular-d2-cinza6-101": "inep-enem-2024-regular-d2-verde8-125",
+    "inep-enem-2024-regular-d2-azul7-131": "inep-enem-2024-regular-d2-amarelo5-109",
+    "inep-enem-2024-regular-d2-cinza6-91": "inep-enem-2024-regular-d2-amarelo5-109",
+    "inep-enem-2024-regular-d2-verde8-115": "inep-enem-2024-regular-d2-amarelo5-109",
+    "inep-enem-2024-regular-d2-azul7-132": "inep-enem-2024-regular-d2-amarelo5-110",
+    "inep-enem-2024-regular-d2-cinza6-92": "inep-enem-2024-regular-d2-amarelo5-110",
+    "inep-enem-2024-regular-d2-verde8-116": "inep-enem-2024-regular-d2-amarelo5-110",
+    "inep-enem-2024-regular-d2-amarelo5-111": "inep-enem-2024-regular-d2-azul7-133",
+    "inep-enem-2024-regular-d2-cinza6-93": "inep-enem-2024-regular-d2-azul7-133",
+    "inep-enem-2024-regular-d2-verde8-117": "inep-enem-2024-regular-d2-azul7-133",
+    "inep-enem-2024-regular-d2-azul7-134": "inep-enem-2024-regular-d2-amarelo5-107",
+    "inep-enem-2024-regular-d2-cinza6-94": "inep-enem-2024-regular-d2-amarelo5-107",
+    "inep-enem-2024-regular-d2-verde8-118": "inep-enem-2024-regular-d2-amarelo5-107",
+    "inep-enem-2024-regular-d2-amarelo5-108": "inep-enem-2024-regular-d2-azul7-135",
+    "inep-enem-2024-regular-d2-cinza6-95": "inep-enem-2024-regular-d2-azul7-135",
+    "inep-enem-2024-regular-d2-verde8-119": "inep-enem-2024-regular-d2-azul7-135"
+  },
+  "revisoes": {
+    "inep-enem-2024-regular-d2-cn-115-135": {
+      "conferidoEm": "2026-12-28",
+      "fonte": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2024",
+      "gabaritos": [
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf"
+      ],
+      "paginaGabarito": 1,
+      "observacao": "Respostas das questões 115 a 125 do azul mantidas. Equivalências ampliadas no índice. As questões 126 a 135 foram cotejadas nas quatro cores. Anulação mantida na 129 azul, 102 amarela, 100 cinza e 124 verde."
+    }
   }
 }

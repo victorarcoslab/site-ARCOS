@@ -1,0 +1,650 @@
+[
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-126",
+    "area": "medicina",
+    "numero": 126,
+    "pagina": 12,
+    "disciplina": "Biologia",
+    "assunto": "Imunologia",
+    "subassunto": "Reconhecimento de antígenos e imunização ativa",
+    "correta": "A",
+    "comentarios": {
+      "A": "Os linfócitos B que reconhecem a espícula podem se diferenciar em plasmócitos. Eles secretam anticorpos específicos, alguns capazes de bloquear a ligação do vírus à célula.",
+      "B": "Na imunização passiva, a pessoa recebe anticorpos prontos. A vacina apresenta o antígeno para que o próprio organismo desenvolva a resposta, o que caracteriza imunização ativa.",
+      "C": "A memória depende da seleção e da persistência de linfócitos específicos. A espícula não precisa se integrar ao DNA da pessoa para que essas células respondam a um novo contato.",
+      "D": "A espícula funciona como alvo da resposta imune. Quem pode neutralizar a partícula viral é o anticorpo que se liga a ela, bloqueando a entrada na célula.",
+      "E": "Um anticorpo pode encobrir a região da espícula usada para a ligação. Isso dificulta o encaixe sem alterar a estrutura do receptor humano."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-vacina-espicula-anticorpos",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=12",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-99",
+        "caderno": "5 amarelo",
+        "numero": 99,
+        "pagina": 4,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-103",
+        "caderno": "6 cinza",
+        "numero": 103,
+        "pagina": 6,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-127",
+        "caderno": "8 verde",
+        "numero": 127,
+        "pagina": 13,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "8 verde",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-verde8-128",
+    "area": "medicina",
+    "numero": 128,
+    "pagina": 13,
+    "disciplina": "Física",
+    "assunto": "Eletrostática",
+    "subassunto": "Indução de cargas e blindagem em condutor oco",
+    "correta": "E",
+    "comentarios": {
+      "A": "As retas atravessam o cilindro como se o metal não estivesse ali. Um campo no metal moveria as cargas livres, o que contradiz o equilíbrio eletrostático.",
+      "B": "As setas apontam da barra negativa para a positiva e as linhas atravessam a cavidade. Uma carga de prova positiva seria repelida pela barra A e atraída por B.",
+      "C": "O desenho reconhece a deformação perto do metal, mas inverte o sentido do campo entre as barras e ainda mostra linhas na cavidade blindada.",
+      "D": "As linhas se cruzam no centro e atravessam a região blindada. O cruzamento atribuiria direções diferentes ao campo elétrico no mesmo ponto.",
+      "E": "As cargas livres se redistribuem na superfície, com excesso de elétrons no lado voltado para A. O campo externo se deforma e chega perpendicularmente ao condutor. No modelo da figura, a cavidade sem carga fica sem campo."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-cilindro-blindagem-eletrostatica",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf#page=13",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-azul7-127",
+        "caderno": "7 azul",
+        "numero": 127,
+        "pagina": 12,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-100",
+        "caderno": "5 amarelo",
+        "numero": 100,
+        "pagina": 4,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-104",
+        "caderno": "6 cinza",
+        "numero": 104,
+        "pagina": 6,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "8 verde",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-verde8-123",
+    "area": "medicina",
+    "numero": 123,
+    "pagina": 12,
+    "disciplina": "Química",
+    "assunto": "Eletroquímica",
+    "subassunto": "Separação de cargas na interface entre grafeno e solução",
+    "correta": "E",
+    "comentarios": {
+      "A": "Oxidar um cátion exigiria retirar dele elétrons e aumentar seu número de oxidação. A figura mostra a aproximação de cargas opostas, sem indicar essa transferência.",
+      "B": "Mesmo uma barreira impermeável poderia apenas reter a água. Para produzir tensão é preciso explicar a separação de cargas entre a solução e o grafeno.",
+      "C": "Reduzir a energia de ativação seria uma função catalítica. O esquema explica a tensão pela distribuição de cargas e não apresenta uma reação cuja velocidade precise aumentar.",
+      "D": "Os íons continuam na fase aquosa, próximos à superfície. Essa organização na interface não equivale à fabricação de um material compósito.",
+      "E": "Os cátions da água atraem elétrons móveis do grafeno. As cargas opostas ficam próximas, mas separadas em duas camadas, criando uma diferença de potencial como em um capacitor."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-grafeno-chuva-dupla-camada",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf#page=12",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-azul7-128",
+        "caderno": "7 azul",
+        "numero": 128,
+        "pagina": 13,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-101",
+        "caderno": "5 amarelo",
+        "numero": 101,
+        "pagina": 5,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-99",
+        "caderno": "6 cinza",
+        "numero": 99,
+        "pagina": 5,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "8 verde",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-verde8-125",
+    "area": "medicina",
+    "numero": 125,
+    "pagina": 12,
+    "disciplina": "Física",
+    "assunto": "Termodinâmica",
+    "subassunto": "Trabalho mecânico e expansão adiabática no ciclo Otto",
+    "correta": "C",
+    "comentarios": {
+      "A": "Na etapa II, o volume diminui. O pistão comprime a mistura e transfere energia ao gás. O trabalho realizado pelo gás é negativo.",
+      "B": "Na etapa III, a pressão cresce a volume constante. A combustão eleva a energia interna, mas o pistão ainda não se desloca e o trabalho de expansão é zero.",
+      "C": "De 3 a 4, o gás quente se expande e empurra o pistão. Como a etapa IV é adiabática, Q = 0. Pela primeira lei, o trabalho positivo realizado pelo gás vem da diminuição de sua energia interna, W = −ΔU.",
+      "D": "Na etapa V, o gás perde calor a volume constante. O segmento vertical no gráfico indica que não há deslocamento do pistão nem trabalho de expansão.",
+      "E": "Na etapa VI, o pistão reduz o volume para expulsar os gases. Essa etapa requer trabalho mecânico e corresponde ao escape do motor."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-ciclo-otto-expansao",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf#page=12",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-azul7-130",
+        "caderno": "7 azul",
+        "numero": 130,
+        "pagina": 13,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-103",
+        "caderno": "5 amarelo",
+        "numero": 103,
+        "pagina": 5,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-101",
+        "caderno": "6 cinza",
+        "numero": 101,
+        "pagina": 5,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "5 amarelo",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-amarelo5-109",
+    "area": "medicina",
+    "numero": 109,
+    "pagina": 8,
+    "disciplina": "Física",
+    "assunto": "Eletrodinâmica",
+    "subassunto": "Polarização de LEDs e limitação de corrente por ramo",
+    "correta": "B",
+    "comentarios": {
+      "A": "O único resistor conduz a soma das correntes. Com 3,0 V nos LEDs, ele recebe 1,5 V e deixa passar 1,0 mA ao todo. Os dois LEDs precisariam de 2,0 mA no total.",
+      "B": "Cada ramo recebe 4,5 V e tem um LED no sentido de condução. Restam 4,5 − 3,0 = 1,5 V no resistor de cada ramo. Pela lei de Ohm, 1,5 V ÷ 1 500 Ω = 0,001 A, ou 1,0 mA por LED.",
+      "C": "Há um resistor por ramo, mas os dois LEDs estão invertidos em relação ao polo positivo da fonte. A corrente convencional teria de passar pelo sentido bloqueado.",
+      "D": "Em série, as quedas de tensão se somam. Só os dois LEDs já exigiriam 6,0 V para acender, acima dos 4,5 V disponíveis mesmo antes de considerar os resistores.",
+      "E": "Os dois LEDs estão polarizados inversamente e bloqueiam a corrente. Além disso, um único resistor compartilhado limitaria a corrente total mesmo se os LEDs fossem virados."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-leds-paralelo-resistores",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf#page=8",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-azul7-131",
+        "caderno": "7 azul",
+        "numero": 131,
+        "pagina": 14,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+        "paginaGabarito": 1,
+        "correta": "B"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-91",
+        "caderno": "6 cinza",
+        "numero": 91,
+        "pagina": 2,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "B"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-115",
+        "caderno": "8 verde",
+        "numero": 115,
+        "pagina": 9,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "B"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "5 amarelo",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-amarelo5-110",
+    "area": "medicina",
+    "numero": 110,
+    "pagina": 8,
+    "disciplina": "Física",
+    "assunto": "Eletrodinâmica",
+    "subassunto": "Equilíbrio de uma ponte com lâmpadas e fio resistivo uniforme",
+    "correta": "B",
+    "comentarios": {
+      "A": "Antes da conexão, o trecho QA corresponde a 1/6 do fio e a uma queda de 3 V para uma fonte de 18 V. A queda de Q até P precisa ser de 6 V, portanto A e P não estão no mesmo potencial.",
+      "B": "As correntes nominais coincidem, pois 9/6 = 18/12 = 1,5 A. Assim, o amperímetro deve marcar zero. Para que P e S tenham o mesmo potencial, a queda desde Q deve ser 6 dos 18 V. No fio uniforme, isso ocorre a 48 × 6/18 = 16 cm de Q, em B.",
+      "C": "O ponto médio divide a tensão em duas partes iguais de 9 V com a ponte aberta. As lâmpadas exigem quedas na proporção 6 para 12, de modo que o meio do fio não equilibra a ponte.",
+      "D": "D fica a 32 cm de Q. A queda até esse ponto seria de 12 V antes da conexão. Esse valor corresponde à lâmpada do lado de R, invertendo a ordem das tensões.",
+      "E": "Até E há cinco dos seis segmentos do fio. Com a ponte aberta, restariam só 3 V entre E e R. A segunda lâmpada precisa de 12 V entre P e R, por isso ligar E a P desviaria corrente."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-lampadas-fio-ponte-equilibrio",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf#page=8",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-azul7-132",
+        "caderno": "7 azul",
+        "numero": 132,
+        "pagina": 14,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+        "paginaGabarito": 1,
+        "correta": "B"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-92",
+        "caderno": "6 cinza",
+        "numero": 92,
+        "pagina": 2,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "B"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-116",
+        "caderno": "8 verde",
+        "numero": 116,
+        "pagina": 9,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "B"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-133",
+    "area": "medicina",
+    "numero": 133,
+    "pagina": 14,
+    "disciplina": "Química",
+    "assunto": "Cálculos químicos",
+    "subassunto": "Densidade, fração volumétrica e massa de metano",
+    "correta": "C",
+    "comentarios": {
+      "A": "Multiplicar os 510 g de metano por 0,59 dá cerca de 300 g. O fator de 0,59 L por metro cúbico já foi usado ao converter o volume de etanol em volume de biogás.",
+      "B": "Multiplicar 510 por 0,78 aproxima o resultado de 400, mas 0,78 g/mL é a densidade do etanol líquido. Ela serve para converter a massa de etanol em volume e não para corrigir a massa de metano.",
+      "C": "Dez mol de etanol têm massa de 460 g e ocupam 460/0,78 ≈ 590 mL. Isso equivale a 1 m³ de biogás. A parcela de metano é 0,70 × 1 000 = 700 L. Logo, a massa é (700/22) × 16 ≈ 509 g.",
+      "D": "O número 590 expressa o volume de etanol em mililitros. Para obter gramas de metano ainda é preciso usar a equivalência energética, a fração de metano e o volume molar.",
+      "E": "Usar todo o metro cúbico como se fosse metano puro levaria a (1 000/22) × 16 ≈ 727 g. Os demais gases ocupam 30% desse volume."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-biogas-metano-etanol",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=14",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-111",
+        "caderno": "5 amarelo",
+        "numero": 111,
+        "pagina": 8,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-93",
+        "caderno": "6 cinza",
+        "numero": 93,
+        "pagina": 2,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-117",
+        "caderno": "8 verde",
+        "numero": 117,
+        "pagina": 9,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "5 amarelo",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-amarelo5-107",
+    "area": "medicina",
+    "numero": 107,
+    "pagina": 7,
+    "disciplina": "Biologia",
+    "assunto": "Ecologia",
+    "subassunto": "Fitoextração de mercúrio e prevenção da contaminação trófica",
+    "correta": "E",
+    "comentarios": {
+      "A": "A estabilização reduz a mobilidade do metal junto às raízes. Mesmo que diminua a exposição, o mercúrio continua na área contaminada.",
+      "B": "A volatilização transfere o mercúrio para a atmosfera. Ele pode voltar a se depositar em solos ou águas e entrar em cadeias alimentares.",
+      "C": "Enzimas podem transformar compostos de mercúrio e alterar sua toxicidade, mas não degradam o elemento químico. A transformação por si só não o retira do local.",
+      "D": "A estimulação favorece a atividade de microrganismos na região das raízes. Ainda que eles imobilizassem o mercúrio, a massa do metal permaneceria na área.",
+      "E": "Na fitoextração, as raízes absorvem o metal e a planta o acumula em tecidos que podem ser colhidos. Retirar essa biomassa e dar a ela destinação segura remove o mercúrio acumulado e evita que ele chegue aos consumidores pela alimentação."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-fitorremediacao-mercurio-biomassa",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf#page=7",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-azul7-134",
+        "caderno": "7 azul",
+        "numero": 134,
+        "pagina": 15,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-94",
+        "caderno": "6 cinza",
+        "numero": 94,
+        "pagina": 3,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-118",
+        "caderno": "8 verde",
+        "numero": 118,
+        "pagina": 10,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-28",
+    "id": "inep-enem-2024-regular-d2-azul7-135",
+    "area": "medicina",
+    "numero": 135,
+    "pagina": 15,
+    "disciplina": "Química",
+    "assunto": "Química ambiental",
+    "subassunto": "Relação de massas entre alumínio reciclado e minério poupado",
+    "correta": "D",
+    "comentarios": {
+      "A": "Os 2,6% que ficaram fora da reciclagem representam 10 400 t de alumínio. Esse cálculo mede as latas não recuperadas e usa a massa do metal, enquanto a pergunta trata do minério poupado.",
+      "B": "Multiplicar 400 000 por 0,974 dá 389 600 t de alumínio recuperado. Falta converter essa massa de metal em massa de minério.",
+      "C": "Com 500 000 t de bauxita seria possível produzir apenas 100 000 t de alumínio, pois o rendimento em massa é 10/50. O volume recuperado corresponde a quase quatro vezes essa massa de metal.",
+      "D": "A reciclagem recuperou 0,974 × 400 000 = 389 600 t de alumínio. Cada tonelada do metal exige 50/10 = 5 t de bauxita. Assim, foram poupadas 1 948 000 t de minério, aproximadamente 1,9 × 10⁶ t.",
+      "E": "Usar 50 como fator de conversão levaria a cerca de 2 × 10⁷ t. Os 50 kg de minério rendem 10 kg de metal, então o fator por quilograma é 5."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-reciclagem-aluminio-bauxita",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=15",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-108",
+        "caderno": "5 amarelo",
+        "numero": 108,
+        "pagina": 7,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-95",
+        "caderno": "6 cinza",
+        "numero": 95,
+        "pagina": 3,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-119",
+        "caderno": "8 verde",
+        "numero": 119,
+        "pagina": 10,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      }
+    ]
+  }
+]
