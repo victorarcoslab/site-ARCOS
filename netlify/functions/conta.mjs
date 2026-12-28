@@ -175,10 +175,12 @@ async function sendMail(db,email,ip){
  if(!mail)return send(400,'Informe um endereço de e-mail válido.')
  if(!await readyMail())return send(503,unavailable)
  const key=hash(mail)
- if(await throttle(db,'emitir:'+ip,8)||await throttle(db,'destino:'+key,3))return send(429,'Aguarde 15 minutos antes de pedir outro e-mail.')
+ if(await throttle(db,'emitir:'+ip,8)||await throttle(db,'destino:'+key,3))return send(429,'Muitas tentativas. Aguarde até 10 minutos antes de tentar novamente.')
  await db.query("DELETE FROM arcos_pedidos_email p WHERE criado<now()-interval '7 days' AND (identidade IS NULL OR EXISTS (SELECT 1 FROM arcos_alunos a WHERE a.email_hash=p.email_hash) OR EXISTS(SELECT 1 FROM arcos_pedidos_email n WHERE n.email_hash=p.email_hash AND n.identidade IS NOT NULL AND n.criado>p.criado))")
- const previous=(await db.query("SELECT identidade,criado>now()-interval '15 minutes' AS recente FROM arcos_pedidos_email WHERE email_hash=$1 AND identidade IS NOT NULL ORDER BY criado DESC LIMIT 1",[key])).rows[0]
- if(previous?.recente)return send(429,'Já houve um pedido recente. Confira o spam ou aguarde 15 minutos para pedir outro link.')
+ const previous=(await db.query("SELECT identidade,criado>now()-interval '1 minute' AS recente FROM arcos_pedidos_email WHERE email_hash=$1 AND identidade IS NOT NULL ORDER BY criado DESC LIMIT 1",[key])).rows[0]
+ if(previous?.recente)return send(429,'Já houve um pedido recente. Confira o spam ou aguarde 1 minuto a partir do último envio para pedir outro link.')
+ const daily=await db.query("SELECT 1 FROM arcos_pedidos_email WHERE email_hash=$1 AND identidade IS NOT NULL AND criado>now()-interval '24 hours' LIMIT 1 OFFSET 2",[key])
+ if(daily.rowCount)return send(429,'Já foram registrados três envios nas últimas 24 horas. Aguarde o primeiro completar 24 horas para solicitar outro.')
  // A new Identity user has a random, undisclosed credential. The real account is created only after verification.
  const nonce=token()
  await db.query('INSERT INTO arcos_pedidos_email(tentativa,email_hash) VALUES($1,$2)',[hash(nonce),key])
@@ -201,7 +203,7 @@ async function sendMail(db,email,ip){
   if(linked.rowCount!==1)return send(503,unavailable)
   return send(200,{sent:true})
  }catch(e){
-  if(e?.status===429||/rate limit|too many/i.test(e?.message||''))return send(429,'Aguarde 15 minutos para pedir outro link. O limite é de três e-mails por dia.')
+  if(e?.status===429||/rate limit|too many/i.test(e?.message||''))return send(429,'O serviço de e-mail atingiu o limite de envios. Tente mais tarde.')
   if(/already registered|already been registered|already exists/i.test(e?.message||''))return send(200,{sent:true})
   if(/webhook|validation hook/i.test(e?.message||''))return send(503,'O serviço não conseguiu concluir a validação do cadastro. Tente novamente mais tarde.')
   if(/invalid.*email|email.*invalid/i.test(e?.message||''))return send(400,'Não foi possível enviar o link. Confira se o endereço digitado está correto.')
