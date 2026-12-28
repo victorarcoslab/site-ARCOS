@@ -1,0 +1,266 @@
+{
+ "f777d6853bae-71": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O anúncio para lugares públicos é o cartaz (2), e não o folder (3).",
+   "B": "O primeiro item é o cartaz (2), e não o banner (4).",
+   "C": "O cartão-postal (1) é o quarto item, remetido sem envelope.",
+   "D": "Certa. Cartaz (2), panfleto (5), folder com dobras (3), cartão-postal (1) e banner (4).",
+   "E": "O panfleto (5) é o segundo item: grande quantidade e formato pequeno."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-72": {
+  "resposta": "B",
+  "motivos": {
+   "A": "CMYK e Pantone são usados na offset.",
+   "B": "Certa. O RGB é cor de luz, usada em telas. Para imprimir, converte-se em CMYK ou Pantone.",
+   "C": "Esses dois são justamente os usados na impressão.",
+   "D": "O CMYK é o sistema mais comum da offset.",
+   "E": "O Pantone é usado em cores especiais na offset."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-73": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Correta: o briefing é feito em conjunto e traz dados para o projeto.",
+   "B": "Correta: tarefas pequenas podem dispensar o documento.",
+   "C": "Correta: ele registra o que foi combinado entre as partes.",
+   "D": "Certa. É a incorreta: o briefing guia a criação do começo ao fim. Não é só um papel jurídico.",
+   "E": "Correta: quanto maior o projeto, mais completo o briefing."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-74": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A I e a II também estão certas.",
+   "B": "Faltam a II e a III.",
+   "C": "Falta a IV: o objeto nasce de decisões tomadas ao longo do processo.",
+   "D": "Falta a I: projetar faz parte da atividade.",
+   "E": "Certa. Design é projeto, com criatividade dirigida a um problema e decisões ao longo do caminho."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-75": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Comunicação por correio eletrônico é e-mail marketing (3), e não aplicativo (2).",
+   "B": "Certa. E-mail marketing (3), posts (4), site (1) e aplicativo (2).",
+   "C": "O site (1) é o terceiro item: páginas ligadas por links.",
+   "D": "O conteúdo publicado em plataforma é o post (4), e não o site (1).",
+   "E": "O primeiro item é o e-mail marketing (3), e não o site (1)."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-76": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Premiere: vídeo. Photoshop: foto. Illustrator: vetor. InDesign: páginas. After Effects: animação. XD: interfaces.",
+   "B": "Fotografia é no Photoshop (A), e não no Illustrator (C).",
+   "C": "Edição de vídeos é no Premiere (F). O After Effects (D) é para animação.",
+   "D": "Vídeo não se edita no Photoshop (A).",
+   "E": "Diagramação é no InDesign (B), e não no Premiere (F)."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-77": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A II e a III estão erradas.",
+   "B": "A II está errada: foto com baixa resolução sai borrada.",
+   "C": "A II está errada, embora a I esteja certa.",
+   "D": "A III está errada: sangria é a sobra da arte além do corte.",
+   "E": "Certa. Cores em CMYK ou Pantone e arquivo já no tamanho final evitam surpresas na gráfica."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-78": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O JPG não aceita transparência.",
+   "B": "O SVG e o TIFF foram bem descritos nas afirmativas, logo são verdadeiras.",
+   "C": "Certa. O JPG não tem transparência, e o PNG tem. As outras três descrições estão corretas.",
+   "D": "O TIFF é bom para impressão, e o BMP é mesmo pesado.",
+   "E": "A última é falsa: o PNG permite transparência."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-79": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O vetor é feito de linhas calculadas e serve bem a logotipos. A imagem em pixels serve bem a fotografias.",
+   "B": "A II está errada: ampliar uma imagem de pixels a deixa quadriculada.",
+   "C": "A II está errada, e ficou de fora a I.",
+   "D": "A II descreve uma vantagem do vetor, e não da imagem rasterizada.",
+   "E": "A III também está certa."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-80": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Ajustar cores com catálogo resolve a prova de cor (E), e não a sangria (B).",
+   "B": "Conferir a boneca resolve a paginação (D), e não as fontes (C).",
+   "C": "O primeiro item trata de cor (E), e não de paginação (D).",
+   "D": "Certa. Cor: E. Boneca: D. Fontes em curvas: C. Sangria: B. Imagens de 300 dpi: A.",
+   "E": "A boneca mostra a ordem das páginas (D), e não a cor (E)."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-81": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O JPG perde qualidade e não guarda textos e vetores.",
+   "B": "O TIFF serve para imagens, e não para o trabalho todo.",
+   "C": "O PNG é formato para telas.",
+   "D": "O DOC pode ser editado e muda de aparência em outro computador.",
+   "E": "Certa. O PDF guarda fontes, imagens e cores e sai igual em qualquer lugar."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-82": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Na flexografia, a matriz de borracha imprime direto.",
+   "B": "Certa. Na offset, a imagem passa da chapa para um cilindro de borracha, e dele para o papel.",
+   "C": "Na tipografia, os tipos tocam o papel.",
+   "D": "Na serigrafia, a tinta passa pela tela direto no suporte.",
+   "E": "A impressão digital não usa matriz física."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-83": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Faca (D) dá o formato. Relevo (E), a textura. Verniz (B) cobre tudo ou partes. Hot stamping (C) usa calor. Encadernação (F) une. Laminação (A) é a película.",
+   "B": "Dar o formato é da faca especial (D), e não do relevo (E).",
+   "C": "A película plástica é a laminação (A), no último item.",
+   "D": "O verniz (B) é o terceiro item, com brilho, textura e aroma.",
+   "E": "Calor é do hot stamping (C), no quarto item."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-84": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. As orelhas trazem textos sobre o livro e o autor e deixam a capa mais firme.",
+   "B": "A II está errada: orelha não é acabamento de superfície.",
+   "C": "A II está errada, e ficou de fora a I.",
+   "D": "A laminação continua necessária se o projeto pedir.",
+   "E": "A III também está certa: a dobra reforça a capa."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-85": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Página dupla é só ver duas páginas lado a lado.",
+   "B": "Estilos de parágrafo padronizam textos.",
+   "C": "Certa. O que se põe na página mestre aparece em todas as páginas ligadas a ela.",
+   "D": "Camadas separam elementos dentro da página.",
+   "E": "A caixa de texto só abriga o texto."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-86": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A espiral é um tipo de encadernação.",
+   "B": "A capa dura protege o livro, mas não é película.",
+   "C": "Silk screen é um processo de impressão.",
+   "D": "Wire-o é encadernação com anéis de metal.",
+   "E": "Certa. \"Shrink\" é encolher em inglês. O plástico encolhe com calor e envolve a peça."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-87": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Fólio (D) é o número da página. Sumário (A) lista os conteúdos. Legenda (C) explica imagens. Expediente (B) traz os créditos.",
+   "B": "O número da página é o fólio (D), e não o sumário (A).",
+   "C": "O expediente (B) traz créditos, e não a numeração.",
+   "D": "A lista de matérias é o sumário (A), e não a legenda (C).",
+   "E": "A legenda (C) é o terceiro item, que acompanha ilustrações."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-88": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A distribuição de cores ajuda, mas não define hierarquia.",
+   "B": "Descreve o estilo das imagens.",
+   "C": "Isso trata de acessibilidade.",
+   "D": "Certa. Tamanho, posição e contraste mostram o que é mais importante e guiam o olhar.",
+   "E": "É o contrário: com tudo igual, não há hierarquia."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-89": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A I está errada: RGB é cor de tela, e a imagem de pixels não serve bem à matriz.",
+   "B": "A III também está certa.",
+   "C": "Certa. A serigrafia usa uma tela por cor. Servem bem o traço em uma cor e o vetor em cores Pantone.",
+   "D": "A II também está certa.",
+   "E": "A I não pode ser usada nesse método."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-90": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A II está errada: sem regras, cada um mudaria a marca.",
+   "B": "A II contraria a própria razão do manual.",
+   "C": "Certa. O manual protege a marca e reúne versões, cores e letras permitidas.",
+   "D": "A I também está certa.",
+   "E": "A III também está certa."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-91": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Belas artes é a produção artística, e não a montagem da exposição.",
+   "B": "Certa. A expografia cuida do desenho e da linguagem da exposição.",
+   "C": "UX é a experiência do usuário, mais ligada a produtos digitais.",
+   "D": "Sinalização é só uma parte do projeto.",
+   "E": "Ergonomia trata do conforto e da segurança no uso."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-93": {
+  "resposta": "B",
+  "motivos": {
+   "A": "É necessário: a bola sobe e desce, ou seja, se move no eixo Y.",
+   "B": "Certa. É a exceção. Os keyframes ímpares guardam a bola na posição inicial. Basta repeti-los.",
+   "C": "É necessário: nos pares a bola muda de posição, até o chão.",
+   "D": "É necessário: na queda, a bola acelera.",
+   "E": "É necessário: na subida, a bola perde velocidade."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-94": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A segunda é falsa: o texto vindo do Illustrator não pode ser editado diretamente.",
+   "B": "A segunda é falsa, embora a terceira seja verdadeira.",
+   "C": "Certa. Para ter as camadas separadas, importa-se como composição, e não como footage. O arquivo fica vinculado e se atualiza.",
+   "D": "A primeira é falsa: como footage, as camadas vêm juntas.",
+   "E": "A primeira e a segunda são falsas, e a terceira é verdadeira."
+  },
+  "em": "2026-12-28"
+ },
+ "f777d6853bae-95": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a incorreta: seletores como :hover e :focus criam interatividade com CSS.",
+   "B": "Correta: a marcação com sentido ajuda leitores de tela.",
+   "C": "Correta: boas práticas de busca, como textos alternativos, ajudam também na acessibilidade.",
+   "D": "Correta: dados estruturados ajudam o buscador a entender a página.",
+   "E": "Correta: as duas são abordagens comuns de projeto responsivo."
+  },
+  "em": "2026-12-28"
+ }
+}

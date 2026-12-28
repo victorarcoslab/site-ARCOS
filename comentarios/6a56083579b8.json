@@ -1,0 +1,277 @@
+{
+ "6a56083579b8-71": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A memória secundária é a maior e a mais lenta. Não pode abrir a lista.",
+   "B": "Certa. Os registradores são os menores e mais rápidos. A principal fica no meio, e a secundária é a maior e mais lenta.",
+   "C": "A cache é menor e mais rápida que a principal. Não pode vir no fim.",
+   "D": "Está na ordem contrária: vai da maior para a menor.",
+   "E": "Começa pela maior e mais lenta."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-72": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A unidade de controle envia os sinais que comandam a movimentação dos dados e instruções.",
+   "B": "O clock só marca o ritmo.",
+   "C": "A ULA faz contas e comparações.",
+   "D": "O registrador de instruções só guarda a instrução atual.",
+   "E": "O registrador de dados só guarda o dado em trânsito."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-73": {
+  "resposta": "E",
+  "motivos": {
+   "A": "CISC e RISC são tipos de processador.",
+   "B": "Binária e hexadecimal são formas de escrever números.",
+   "C": "Vetorial e predicada não são modos de transmissão.",
+   "D": "Escalar e pipelining tratam da execução de instruções.",
+   "E": "Certa. Um bit depois do outro é serial. Vários bits juntos é paralela."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-74": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A I está errada: o # é aceito em arquivos e em pastas.",
+   "B": "A II está errada: não há limite de 64 pastas.",
+   "C": "A I e a II estão erradas.",
+   "D": "Certa. Shift + Del apaga sem passar pela Lixeira, depois de pedir confirmação.",
+   "E": "Só a III está certa."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-75": {
+  "resposta": "B",
+  "motivos": {
+   "A": "23 deixa de fora os 9 do Prod.03.",
+   "B": "Certa. A fórmula soma o Dia 2 só onde o Dia 1 passa de 10: linhas de 34, 12 e 15. Dá 11 + 12 + 9 = 32.",
+   "C": "35 é a soma de toda a coluna Dia 2, sem o critério.",
+   "D": "80 é a soma da coluna Dia 1.",
+   "E": "84 não resulta da soma pedida."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-76": {
+  "resposta": "D",
+  "motivos": {
+   "A": "30 é menos que o máximo.",
+   "B": "64 é o limite do nome de um campo, e não do conteúdo.",
+   "C": "128 é menos que o máximo.",
+   "D": "Certa. O Texto Curto aceita até 255 caracteres.",
+   "E": "Para textos maiores que 255, usa-se o Texto Longo."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-77": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A II está errada: a quebra contínua começa a seção na mesma página.",
+   "B": "A II está errada, embora a I esteja certa.",
+   "C": "A II está errada, e ficou de fora a I.",
+   "D": "Certa. \"Próxima Página\" começa a seção na página seguinte, e \"Página Par\", na próxima página de número par.",
+   "E": "A quebra contínua não é posta em todas as páginas."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-78": {
+  "resposta": "C",
+  "motivos": {
+   "A": "16 bits dariam poucos endereços.",
+   "B": "32 bits é o tamanho do endereço IPv4.",
+   "C": "Certa. São 48 bits, escritos em seis pares hexadecimais, como 00:1A:2B:3C:4D:5E.",
+   "D": "256 bits não é o tamanho do endereço MAC.",
+   "E": "512 bits não é o tamanho do endereço MAC."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-79": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. No T568A, o par verde vem primeiro: branco do verde no pino 1 e verde no 2.",
+   "B": "O laranja nos pinos 1 e 2 é do padrão T568B, e o azul não entra ali.",
+   "C": "O branco do azul fica no pino 5.",
+   "D": "O par marrom fica nos pinos 7 e 8.",
+   "E": "O pino 1 está certo, mas o azul fica no pino 4."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-80": {
+  "resposta": "B",
+  "motivos": {
+   "A": "G.653 é um tipo de fibra óptica.",
+   "B": "Certa. O 802.11 é a família do Wi-Fi. A versão g chega a 54 Mbps.",
+   "C": "1000BASE-T1 é uma rede com cabo.",
+   "D": "FTTH é fibra até a casa.",
+   "E": "G.652D é um tipo de fibra óptica."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-81": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Nessa camada atuam as placas e os switches.",
+   "B": "Certa. O roteador lê o endereço IP e escolhe o caminho. Isso é da camada de internet, ou rede.",
+   "C": "No transporte atuam o TCP e o UDP.",
+   "D": "Na aplicação ficam serviços como web e e-mail.",
+   "E": "Sessão é uma camada do modelo OSI, e não do TCP/IP."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-82": {
+  "resposta": "D",
+  "motivos": {
+   "A": "10.10.10.10 é da classe A, mas é endereço de rede privada.",
+   "B": "247.255.255.255 é da classe E, reservada.",
+   "C": "224.0.0.0 é da classe D, de multicast.",
+   "D": "Certa. 127.0.0.1 é o localhost: a máquina fala consigo mesma.",
+   "E": "192.168.1.1 é da classe C, de rede privada."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-83": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Indicar servidor DNS é papel do registro NS.",
+   "B": "CNAME é o tipo do registro, e não um servidor.",
+   "C": "O ftp aqui é só um nome, e não servidor de nomes.",
+   "D": "O registro não dá permissão de transferência.",
+   "E": "Certa. O CNAME cria um apelido: quem procura ftp chega a server01."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-84": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O cliente pergunta na rede quem é o servidor, que pode entregar IP, máscara, gateway e DNS.",
+   "B": "A III está errada: o administrador escolhe a duração.",
+   "C": "A III está errada: não há 30 minutos fixos no protocolo.",
+   "D": "A II também está certa.",
+   "E": "A III está errada, então não são todas."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-85": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O nslookup consulta nomes no DNS.",
+   "B": "\"cmdnet\" não é comando do Windows.",
+   "C": "Certa. O netstat mostra conexões abertas, portas e estatísticas de protocolos.",
+   "D": "\"nsnet\" não é comando do Windows.",
+   "E": "\"netprint\" não é esse comando."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-86": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O ICMPv6 leva avisos de erro na rede IPv6.",
+   "B": "O SIP serve para iniciar chamadas de voz.",
+   "C": "O DCCP é um protocolo de transporte.",
+   "D": "O SNMP serve para monitorar equipamentos.",
+   "E": "Certa. O IPSec cifra e autentica os pacotes, no modo túnel ou no modo transporte."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-87": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"Globaladdress\" não é tipo de firewall.",
+   "B": "Certa. Stateful quer dizer \"com estado\": ele lembra as conexões abertas e só deixa passar o que pertence a elas.",
+   "C": "\"Localaddress\" não é tipo de firewall.",
+   "D": "\"Coreless\" não é tipo de firewall.",
+   "E": "O stateless analisa cada pacote sozinho, sem lembrar da conexão."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-88": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A chave privada do destinatário serve para abrir o que foi cifrado para ele.",
+   "B": "A chave pública do destinatário serve para outros lhe mandarem mensagens cifradas.",
+   "C": "As chaves do destinatário não provam quem assinou.",
+   "D": "A chave privada do remetente é secreta. Só ele a usa, para assinar.",
+   "E": "Certa. O remetente assina com a privada dele, e qualquer um confere com a pública dele."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-89": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Primeiro o completo de domingo, depois os incrementais em ordem: segunda e terça. O de quarta ainda não tinha sido feito.",
+   "B": "O incremental de terça tem só o que mudou desde segunda.",
+   "C": "A ordem dos incrementais está trocada: um arquivo antigo cobriria o mais novo.",
+   "D": "Faltam as mudanças de segunda. Bastaria isso se o backup fosse diferencial.",
+   "E": "Está na ordem contrária."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-90": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O 4 é divisível por 2 e não é impresso. O 5 nem é testado.",
+   "B": "Certa. O programa mostra os números primos de 2 a 4. O 2 e o 3 passam. O 4 dá resto 0 com 2 e fica de fora.",
+   "C": "O 4 não é primo, e faltou o 3.",
+   "D": "O 4 não é impresso, porque a variável NEP muda para 1.",
+   "E": "O laço vai só até 4, e o 4 não é primo."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-91": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O Hyper-V cria máquinas virtuais.",
+   "B": "O NPS cuida de autenticação de rede.",
+   "C": "O shell de rede é o netsh, com outros comandos.",
+   "D": "O DirectAccess dá acesso remoto.",
+   "E": "Certa. Install-WindowsFeature é um comando do PowerShell."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-92": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O Windows 11 pede 4 GB de RAM e TPM 2.0, entre outros itens.",
+   "B": "O tamanho da conta ou senha não é requisito de instalação.",
+   "C": "O UEFI é exigido, mas a RAM mínima é 4 GB, e não 16.",
+   "D": "Não há velocidade mínima de 100 Mbps, e a RAM está errada.",
+   "E": "Bastam 64 GB de armazenamento, e o TPM é o 2.0."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-93": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A I está errada: negar o Controle Total nega tudo, inclusive ler e executar.",
+   "B": "A I está errada, embora a II esteja certa.",
+   "C": "Certa. Negar vale mais do que permitir, e \"Alterar Permissões\" está entre as permissões avançadas.",
+   "D": "A II também está certa.",
+   "E": "A I está errada, embora a III esteja certa."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-94": {
+  "resposta": "D",
+  "motivos": {
+   "A": "PointOfService não guarda o Registro.",
+   "B": "A pasta State guarda o estado da instalação.",
+   "C": "Resources guarda temas visuais.",
+   "D": "Certa. Ali ficam SYSTEM, SOFTWARE, SAM, SECURITY e outros. O do usuário fica na pasta dele.",
+   "E": "A pasta Boot guarda arquivos de inicialização."
+  },
+  "em": "2026-12-28"
+ },
+ "6a56083579b8-95": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A I está errada: losangos são relacionamentos. As entidades são os retângulos.",
+   "B": "Certa. A notação é (mínima, máxima), e tanto entidades como relacionamentos podem ter atributos.",
+   "C": "A I está errada, embora a III esteja certa.",
+   "D": "A III também está certa.",
+   "E": "A II também está certa."
+  },
+  "em": "2026-12-28"
+ }
+}
