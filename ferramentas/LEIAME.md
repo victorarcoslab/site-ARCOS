@@ -10,6 +10,8 @@ O aluno lê e responde na tela quando a questão está em `questoes/`. Sem texto
 4. Grave só as questões completas em `questoes/<lote>.json`. As outras continuam pendentes.
 5. Rode `node ferramentas/validar.cjs` e `node ferramentas/cobertura.cjs [pasta banco da branch acervo-questoes]`.
 
+O passo 2 serve para um caderno avulso. Para o catálogo, use `ferramentas/transcrever/`, descrito abaixo.
+
 Nunca complete um trecho ausente por dedução nem a partir dos comentários.
 
 ## Formato do lote
@@ -51,3 +53,28 @@ O arquivo do lote é `questoes/v<lote>.json`. O número do lote nunca muda, porq
 ## Teste
 
 `node publicar.cjs && PDFJS=/caminho/pdfjs-dist node testes/leitor.cjs capturas`. As amostras do teste não são questões de prova e não vão para `public/`.
+
+`node testes/questoes-reais.cjs` monta na tela todas as questões publicadas em 360, 390, 768 e 1440 px e procura rolagem lateral, alternativa vazia, imagem ausente e falta de gabarito.
+
+## Transcrição em lote
+
+Precisa de Python com PyMuPDF e Pillow, `tesseract` com o idioma `por`, `hunspell` com `pt_BR` e Node. A pasta de trabalho fica fora do repositório.
+
+```
+export TRANSCREVER=/pasta/de/trabalho
+python3 ferramentas/transcrever/preparar.py [lotes]     baixa os cadernos e faz o OCR
+sh ferramentas/transcrever/tudo.sh [pasta-questoes]     extrai, confere e, com a pasta, grava os lotes
+```
+
+1. `monta.py` lê os caracteres do PDF e monta enunciado, apoio, alternativas, tabelas e figuras. O que gera dúvida recebe um aviso e fica pendente.
+2. `confere.py` compara cada linha com o OCR da página, uma leitura independente. `suspeitas.py` lista as divergências.
+3. `falta.py` procura linhas do caderno que não entraram em nenhuma questão.
+4. `revisa.py saida.png <lote>:<n> ...` põe o original ao lado da transcrição. Olhe assim toda divergência, fórmula, tabela, texto de apoio novo e uma amostra sorteada.
+5. `exporta.py` grava só as questões aprovadas e `pendencias.json`, com o motivo das demais. Copie esse arquivo para `relatorios/`. Remova de `questoes/` o lote que deixou de ter questões.
+
+O que a revisão decidiu fica em `transcrever/dados/`:
+
+- `figuras.json`: descrição de cada figura, por caderno, página e posição. `X` retira um enfeite, `!` mantém a questão pendente. Figura sem descrição não passa.
+- `ajustes.json`, por lote: `apoio` confirma (`ok`) ou descarta (`fora`) um texto sem faixa de questões, `pendente` segura uma questão, `libera` aceita um aviso já olhado, `tira_inicio` remove o número de página colado no texto.
+- `vistas.json`: divergências do OCR já olhadas no original. Uma divergência nova deixa a questão pendente.
+- `vocab.json`: palavras dos cadernos, usadas para desfazer hífen de fim de linha.

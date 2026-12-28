@@ -1,38 +1,38 @@
 # Cobertura das questões em texto
 
-Gerado por `node ferramentas/cobertura.cjs`. Pronta significa enunciado, alternativas e recursos conferidos com o original, exibidos sem PDF. O total conta registros do catálogo. Repetições entre cadernos só podem ser contadas depois da transcrição.
+Gerado por `node ferramentas/cobertura.cjs`. Pronta significa enunciado, alternativas e recursos conferidos com o original, exibidos sem PDF. O total conta registros do catálogo. Entre as prontas há 8.184 questões diferentes; as demais se repetem em outro caderno.
 
 | Modalidade | Cadernos | Questões | Prontas | Pendentes |
 |---|---:|---:|---:|---:|
-| Concursos | 188 | 8.440 | 0 | 8.440 |
-| Vestibulares | 10 | 791 | 0 | 791 |
-| **Total** | 198 | 9.231 | 0 | 9.231 |
+| Concursos | 188 | 8.440 | 7.632 | 808 |
+| Vestibulares | 10 | 791 | 581 | 210 |
+| **Total** | 198 | 9.231 | 8.213 | 1.018 |
 
 As áreas de vestibular compartilham cadernos. Não some as linhas abaixo.
 
 | Área | Cadernos | Questões | Prontas | Pendentes |
 |---|---:|---:|---:|---:|
-| Medicina | 10 | 791 | 0 | 791 |
-| Administração | 5 | 445 | 0 | 445 |
+| Medicina | 10 | 791 | 581 | 210 |
+| Administração | 5 | 445 | 300 | 145 |
 
 ## Concursos por fonte do caderno
 
 | Fonte | Cadernos | Questões | Prontas | Pendentes |
 |---|---:|---:|---:|---:|
-| conhecimento.fgv.br | 46 | 2.003 | 0 | 2.003 |
-| arquivos.qconcursos.com | 40 | 1.986 | 0 | 1.986 |
-| cdn.cebraspe.org.br | 26 | 1.663 | 0 | 1.663 |
-| sistemas.institutoverbena.ufg.br | 46 | 1.362 | 0 | 1.362 |
-| www.gov.br | 8 | 387 | 0 | 387 |
-| copeve.ufal.br | 6 | 236 | 0 | 236 |
-| ibade.org.br | 5 | 196 | 0 | 196 |
+| conhecimento.fgv.br | 46 | 2.003 | 1.943 | 60 |
+| arquivos.qconcursos.com | 40 | 1.986 | 1.762 | 224 |
+| cdn.cebraspe.org.br | 26 | 1.663 | 1.501 | 162 |
+| sistemas.institutoverbena.ufg.br | 46 | 1.362 | 1.318 | 44 |
+| www.gov.br | 8 | 387 | 356 | 31 |
+| copeve.ufal.br | 6 | 236 | 231 | 5 |
+| ibade.org.br | 5 | 196 | 188 | 8 |
 | quadrix.org.br | 2 | 178 | 0 | 178 |
-| selecon.org.br | 2 | 107 | 0 | 107 |
-| www.ufsm.br | 2 | 100 | 0 | 100 |
-| concurso.fundacaocefetminas.org.br | 2 | 73 | 0 | 73 |
-| anexos.cdn.selecao.net.br | 1 | 50 | 0 | 50 |
-| fs.ibfc.org.br | 1 | 50 | 0 | 50 |
-| php.coperve.ufsc.br | 1 | 49 | 0 | 49 |
+| selecon.org.br | 2 | 107 | 97 | 10 |
+| www.ufsm.br | 2 | 100 | 42 | 58 |
+| concurso.fundacaocefetminas.org.br | 2 | 73 | 56 | 17 |
+| anexos.cdn.selecao.net.br | 1 | 50 | 46 | 4 |
+| fs.ibfc.org.br | 1 | 50 | 50 | 0 |
+| php.coperve.ufsc.br | 1 | 49 | 42 | 7 |
 
 ## Vestibulares por caderno
 
@@ -41,19 +41,31 @@ As versões em inglês e espanhol contam separadamente.
 | Caderno | Questões | Prontas | Pendentes | Anuladas | Sem página |
 |---|---:|---:|---:|---|---:|
 | FUVEST · USP 2027 · 1ª fase · V1 | 79 | 0 | 79 | 23 | 79 |
-| UniCesumar 2027 · 1º semestre · Prova A | 50 | 0 | 50 | — | 0 |
-| UniCesumar 2026 · 2º semestre · Prova A | 50 | 0 | 50 | — | 0 |
-| UniCesumar 2026 · 1º semestre · Prova A | 50 | 0 | 50 | — | 0 |
-| UniEVANGÉLICA 2025 · 2º semestre · Medicina | 99 | 0 | 99 | 59 | 0 |
-| UniEVANGÉLICA 2025 · 1º semestre · Medicina | 97 | 0 | 97 | 4, 8, 81 | 0 |
-| ENEM 2025 · 1º dia · Azul 1 | 95 | 0 | 95 | — | 0 |
-| ENEM 2025 · 2º dia · Amarelo 5 | 87 | 0 | 87 | 115, 121, 178 | 0 |
-| ENEM 2024 · 1º dia · Azul 1 | 95 | 0 | 95 | — | 0 |
-| ENEM 2024 · 2º dia · Azul 7 | 89 | 0 | 89 | 129 | 0 |
+| UniCesumar 2027 · 1º semestre · Prova A | 50 | 43 | 7 | — | 0 |
+| UniCesumar 2026 · 2º semestre · Prova A | 50 | 42 | 8 | — | 0 |
+| UniCesumar 2026 · 1º semestre · Prova A | 50 | 47 | 3 | — | 0 |
+| UniEVANGÉLICA 2025 · 2º semestre · Medicina | 99 | 72 | 27 | 59 | 0 |
+| UniEVANGÉLICA 2025 · 1º semestre · Medicina | 97 | 77 | 20 | 4, 8, 81 | 0 |
+| ENEM 2025 · 1º dia · Azul 1 | 95 | 82 | 13 | — | 0 |
+| ENEM 2025 · 2º dia · Amarelo 5 | 87 | 70 | 17 | 115, 121, 178 | 0 |
+| ENEM 2024 · 1º dia · Azul 1 | 95 | 86 | 9 | — | 0 |
+| ENEM 2024 · 2º dia · Azul 7 | 89 | 62 | 27 | 129 | 0 |
+
+## Por que falta
+
+| Motivo | Questões |
+|---|---:|
+| Dúvida sobre qual texto de apoio pertence à questão, ou texto de apoio com trecho incerto | 358 |
+| Caderno sem acesso automático (FUVEST, dois da Quadrix) | 257 |
+| Fórmula, símbolo ou linha que não saiu fiel ao original | 164 |
+| Alternativas não identificadas, em geral porque as letras são imagens | 121 |
+| Figura cortada, ilegível ou misturada às alternativas | 63 |
+| Versão em espanhol do vestibular | 30 |
+| Questão não localizada no caderno | 25 |
 
 ## Outras pendências
 
 - 694 questões de concurso já têm comentário por alternativa. Comentário não substitui o enunciado.
 - 8 materiais de vestibular têm só link, sem questões mapeadas: FUVEST · USP 2026 · 1ª fase · V1; UERJ 2026 · Exame discursivo; UERJ 2026 · 1º exame de qualificação; UERJ 2026 · 2º exame de qualificação; FGV EAESP · São Paulo 2027 · Vestibular unificado · 1º semestre; FGV EBAPE · Rio de Janeiro 2025 · Administração · 2º semestre; Insper 2026 · Processo seletivo · 2º semestre; Insper 2026 · Processo seletivo · 1º semestre.
-- Banco editorial: 68 registros e 5 pendências. Com enunciado e alternativas: 0. Correspondem a questões do catálogo: 68. Fora do catálogo: 0.
-- A lista por ID está em `cobertura.json`.
+- Banco editorial: 78 registros e 5 pendências. Com enunciado e alternativas: 0. Correspondem a questões do catálogo: 78. Fora do catálogo: 0.
+- A lista por ID está em `cobertura.json` e o motivo de cada pendência em `pendencias.json`.

@@ -1,0 +1,454 @@
+{
+ "014fe10c7a2b": {
+  "apoio": {
+   "t1": "ok"
+  },
+  "pendente": {}
+ },
+ "08fb5103779a": {
+  "apoio": {
+   "t1": "ok"
+  },
+  "pendente": {}
+ },
+ "1ea07fb8da2b": {
+  "apoio": {
+   "t1": "ok"
+  },
+  "pendente": {}
+ },
+ "40ab342d43ad": {
+  "apoio": {
+   "t1": "ok"
+  },
+  "pendente": {}
+ },
+ "4b411396fb07": {
+  "apoio": {
+   "t1": "ok"
+  },
+  "pendente": {}
+ },
+ "4dcf7c03336e": {
+  "apoio": {
+   "t17": "ok",
+   "t19": "ok",
+   "t20": "ok"
+  },
+  "pendente": {}
+ },
+ "4f34bc83f037": {
+  "apoio": {
+   "t1": "ok"
+  },
+  "pendente": {}
+ },
+ "6e84661dc5d5": {
+  "apoio": {
+   "t26": "fora"
+  },
+  "pendente": {}
+ },
+ "73cfd76a1994": {
+  "apoio": {
+   "t1": "ok"
+  },
+  "pendente": {}
+ },
+ "81191aee213b": {
+  "apoio": {
+   "t41": "ok"
+  },
+  "pendente": {
+   "1": "referência com sobrescrito fora do lugar"
+  }
+ },
+ "81524702cc9b": {
+  "apoio": {
+   "t1": "ok"
+  },
+  "pendente": {}
+ },
+ "86ee99fd9f72": {
+  "apoio": {
+   "t1": "ok"
+  },
+  "pendente": {}
+ },
+ "8c1327496ab3": {
+  "apoio": {
+   "t1": "ok"
+  },
+  "pendente": {}
+ },
+ "8f03a5708b83": {
+  "apoio": {
+   "t41": "ok"
+  },
+  "pendente": {}
+ },
+ "986e6eaadae5": {
+  "apoio": {
+   "t1": "ok"
+  },
+  "pendente": {}
+ },
+ "9e4461a475bf": {
+  "apoio": {
+   "t1": "ok",
+   "t6": "ok",
+   "t11": "ok"
+  },
+  "pendente": {},
+  "libera": {
+   "t6": [
+    "traco-solto"
+   ]
+  }
+ },
+ "a082b196e7b9": {
+  "apoio": {
+   "t1": "ok"
+  },
+  "pendente": {}
+ },
+ "a2c5af8aab69": {
+  "apoio": {
+   "t1": "ok"
+  },
+  "pendente": {}
+ },
+ "b8e9c84c0780": {
+  "apoio": {
+   "t1": "fora"
+  },
+  "pendente": {}
+ },
+ "c08db41e6b27": {
+  "apoio": {
+   "t1": "ok"
+  },
+  "pendente": {}
+ },
+ "d29d24107d5f": {
+  "apoio": {
+   "t67": "fora"
+  },
+  "pendente": {}
+ },
+ "d698ebedaf66": {
+  "apoio": {
+   "t1": "ok"
+  },
+  "pendente": {}
+ },
+ "d868e36c0dc5": {
+  "apoio": {
+   "t1": "ok"
+  },
+  "pendente": {}
+ },
+ "dc20aadd62b6": {
+  "apoio": {
+   "t89": "fora"
+  },
+  "pendente": {}
+ },
+ "e63f0276f64a": {
+  "apoio": {
+   "t1": "ok"
+  },
+  "pendente": {}
+ },
+ "e9c9f5e08f02": {
+  "apoio": {
+   "t1": "ok"
+  },
+  "pendente": {}
+ },
+ "f57e1d0b0253": {
+  "apoio": {
+   "t1": "ok"
+  },
+  "pendente": {}
+ },
+ "v12": {
+  "apoio": {
+   "t46": "fora",
+   "t1": "fora"
+  },
+  "pendente": {}
+ },
+ "v2": {
+  "apoio": {
+   "t44": "ok"
+  },
+  "pendente": {}
+ },
+ "v3": {
+  "apoio": {
+   "t41": "ok",
+   "t44": "ok"
+  },
+  "pendente": {}
+ },
+ "v4": {
+  "apoio": {
+   "t13": "ok",
+   "t17": "ok"
+  },
+  "pendente": {
+   "72": "equação química com índices perdidos"
+  }
+ },
+ "v5": {
+  "apoio": {
+   "t15": "ok",
+   "t18": "ok"
+  },
+  "pendente": {
+   "77": "equação química com índices perdidos"
+  }
+ },
+ "v6": {
+  "apoio": {
+   "t46": "fora",
+   "t1": "fora"
+  },
+  "pendente": {},
+  "libera": {
+   "48": [
+    "traco-solto"
+   ],
+   "51": [
+    "traco-solto"
+   ],
+   "61": [
+    "traco-solto"
+   ],
+   "64": [
+    "traco-solto"
+   ],
+   "69": [
+    "traco-solto"
+   ],
+   "72": [
+    "traco-solto"
+   ],
+   "80": [
+    "traco-solto"
+   ],
+   "83": [
+    "traco-solto"
+   ]
+  }
+ },
+ "be4cd4fe1a12": {
+  "apoio": {},
+  "pendente": {
+   "*": "caderno com colunas mal delimitadas"
+  }
+ },
+ "v13": {
+  "apoio": {},
+  "pendente": {
+   "166": "equação ilegível na fonte do arquivo"
+  },
+  "tira_inicio": {
+   "172": "4 "
+  }
+ },
+ "4e661baffe68": {
+  "apoio": {},
+  "pendente": {
+   "57": "cabeçalho da tabela separado"
+  }
+ },
+ "6303fd778550": {
+  "apoio": {
+   "t11": "fora",
+   "t16": "fora"
+  },
+  "pendente": {}
+ },
+ "2de1e9122810": {
+  "apoio": {},
+  "pendente": {},
+  "libera": {
+   "t51": [
+    "traco-solto"
+   ]
+  }
+ },
+ "34037961aa25": {
+  "apoio": {},
+  "pendente": {},
+  "libera": {
+   "t51": [
+    "traco-solto"
+   ]
+  }
+ },
+ "6fb59e1afa91": {
+  "apoio": {},
+  "pendente": {},
+  "libera": {
+   "t51": [
+    "traco-solto"
+   ],
+   "t41": [
+    "traco-solto"
+   ]
+  }
+ },
+ "82b66572d02c": {
+  "apoio": {},
+  "pendente": {},
+  "libera": {
+   "t51": [
+    "traco-solto"
+   ]
+  }
+ },
+ "91bd2f1fe421": {
+  "apoio": {},
+  "pendente": {},
+  "libera": {
+   "t51": [
+    "traco-solto"
+   ]
+  }
+ },
+ "bed5499a3712": {
+  "apoio": {},
+  "pendente": {},
+  "libera": {
+   "t51": [
+    "traco-solto"
+   ]
+  }
+ },
+ "cc4c258f971d": {
+  "apoio": {},
+  "pendente": {},
+  "libera": {
+   "t51": [
+    "traco-solto"
+   ]
+  }
+ },
+ "da6699ead376": {
+  "apoio": {},
+  "pendente": {},
+  "libera": {
+   "t51": [
+    "traco-solto"
+   ]
+  }
+ },
+ "e56a89b1d8f9": {
+  "apoio": {},
+  "pendente": {},
+  "libera": {
+   "t51": [
+    "traco-solto"
+   ]
+  }
+ },
+ "e99508de58a5": {
+  "apoio": {},
+  "pendente": {},
+  "libera": {
+   "t51": [
+    "traco-solto"
+   ]
+  }
+ },
+ "f5c768358bb8": {
+  "apoio": {},
+  "pendente": {},
+  "libera": {
+   "t51": [
+    "traco-solto"
+   ]
+  }
+ },
+ "fedd9e6ed147": {
+  "apoio": {},
+  "pendente": {},
+  "libera": {
+   "t51": [
+    "traco-solto"
+   ]
+  }
+ },
+ "b695c85abcce": {
+  "apoio": {},
+  "pendente": {},
+  "libera": {
+   "t51": [
+    "traco-solto"
+   ]
+  }
+ },
+ "669bf3aeb7d2": {
+  "apoio": {},
+  "pendente": {},
+  "libera": {
+   "t21": [
+    "traco-solto"
+   ]
+  }
+ },
+ "197513995cde": {
+  "apoio": {},
+  "pendente": {},
+  "libera": {
+   "90": [
+    "traco-solto"
+   ]
+  }
+ },
+ "e3f08a111a94": {
+  "apoio": {},
+  "pendente": {},
+  "libera": {
+   "63": [
+    "traco-solto"
+   ]
+  }
+ },
+ "v7": {
+  "apoio": {},
+  "pendente": {},
+  "libera": {
+   "143": [
+    "traco-solto"
+   ],
+   "146": [
+    "traco-solto"
+   ],
+   "152": [
+    "traco-solto"
+   ],
+   "156": [
+    "traco-solto"
+   ],
+   "161": [
+    "traco-solto"
+   ],
+   "169": [
+    "traco-solto"
+   ],
+   "173": [
+    "traco-solto"
+   ],
+   "174": [
+    "traco-solto"
+   ],
+   "180": [
+    "traco-solto"
+   ]
+  }
+ }
+}
