@@ -1,0 +1,522 @@
+[
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-27",
+    "id": "inep-enem-2024-regular-d2-azul7-116",
+    "area": "medicina",
+    "numero": 116,
+    "pagina": 9,
+    "disciplina": "Química",
+    "assunto": "Separação de misturas",
+    "subassunto": "Filtração de precipitado",
+    "correta": "A",
+    "comentarios": {
+      "A": "O Mg(OH)₂ forma partículas sólidas. Um filtro com poros adequados retém o precipitado e deixa passar a solução que contém Ca²⁺.",
+      "B": "A separação manual exige fragmentos que se possam distinguir e apanhar. O precipitado está disperso em partículas finas no líquido.",
+      "C": "A destilação permite recolher a água condensada. Os sais não voláteis ficariam no recipiente junto com o sólido de interesse.",
+      "D": "Dissolver o precipitado eliminaria a fase sólida que permite separá-lo dos íons em solução. A água já atua como solvente da mistura.",
+      "E": "Ao evaporar toda a água, os sais dissolvidos também ficam no resíduo. O objetivo é retirar apenas o precipitado."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-precipitacao-magnesio",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=9",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-92",
+        "caderno": "5 amarelo",
+        "numero": 92,
+        "pagina": 2,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-27",
+    "id": "inep-enem-2024-regular-d2-azul7-117",
+    "area": "medicina",
+    "numero": 117,
+    "pagina": 9,
+    "disciplina": "Biologia",
+    "assunto": "Comportamento animal",
+    "subassunto": "Comunicação acústica e reprodução de anuros",
+    "correta": "E",
+    "comentarios": {
+      "A": "O canto também ocorre na região de origem da espécie. A introdução em outro local explica a presença dos animais no bairro, mas não a função do som.",
+      "B": "Para relacionar o canto à poluição seria preciso comparar ambientes com diferentes níveis de exposição. O simples fato de o local ser urbano não demonstra essa relação.",
+      "C": "Um macho pode vocalizar mesmo em baixa densidade populacional. O volume percebido pelos moradores não permite concluir que faltam recursos para a população.",
+      "D": "A captura de insetos é uma atividade alimentar. O chamado de anúncio dos anuros transmite informação a outros indivíduos da espécie, sem servir de guia para as presas.",
+      "E": "Em muitos anuros, os machos emitem um canto de anúncio com características próprias da espécie. Assim, as fêmeas podem reconhecer e localizar parceiros reprodutivos."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-anuros-brooklin",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=9",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-93",
+        "caderno": "5 amarelo",
+        "numero": 93,
+        "pagina": 2,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-27",
+    "id": "inep-enem-2024-regular-d2-azul7-118",
+    "area": "medicina",
+    "numero": 118,
+    "pagina": 9,
+    "disciplina": "Química",
+    "assunto": "Equilíbrio químico",
+    "subassunto": "Influência do pH na dissolução da hidroxiapatita",
+    "correta": "D",
+    "comentarios": {
+      "A": "O meio com bicarbonato tem pH 9,5. A atividade de H⁺ é cerca de 10^(2,6) ≈ 398 vezes menor que em IV, o que reduz o estímulo à dissolução.",
+      "B": "O pH 11 corresponde à menor atividade de H⁺ da tabela. Além disso, eventual liberação de Ca²⁺ fornece um íon comum que favorece a formação do sólido.",
+      "C": "O valor 7,7 supera 6,9 em 0,8 unidade. Assim, há cerca de 6,3 vezes menos H⁺ disponível para a reação de dissolução que em IV.",
+      "D": "A dissolução do mineral consome H⁺. Pelo princípio de Le Chatelier, aumentar a atividade desse reagente favorece a perda de mineral. IV tem o menor pH, 6,9, e portanto a maior atividade de H⁺.",
+      "E": "O pH 7,3 já implica menor atividade de H⁺ que em IV. O fosfato de cálcio ainda pode fornecer íons comuns aos produtos da dissolução, dificultando a perda de mineral."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-hidroxiapatita-dentifricios",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=9",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-94",
+        "caderno": "5 amarelo",
+        "numero": 94,
+        "pagina": 2,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "D"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "5 amarelo",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-27",
+    "id": "inep-enem-2024-regular-d2-amarelo5-104",
+    "area": "medicina",
+    "numero": 104,
+    "pagina": 6,
+    "disciplina": "Física",
+    "assunto": "Cinemática vetorial",
+    "subassunto": "Composição de velocidades em correnteza",
+    "correta": "B",
+    "comentarios": {
+      "A": "Só os dois lados de 800 m consomem 40 min. Mesmo o trecho mais rápido de 400 m exige 5 min, o que já ultrapassa 42 min antes de fechar a volta.",
+      "B": "Para evitar deriva, o nadador usa 30 m/min contra a corrente nos lados longos. Sobram √(50² − 30²) = 40 m/min na direção de cada lado. A volta leva 2 × 800/40 + 400/20 + 400/80 = 65 min.",
+      "C": "Os lados curtos consomem 20 e 5 min. Para totalizar 72 min, os longos teriam de durar 47 min, mas a componente útil de 40 m/min permite percorrer 1 600 m em 40 min.",
+      "D": "Esse total resulta de usar 20 m/min em ambos os lados longos e somar 25 min. A subtração direta de 30 de 50 só vale quando se nada exatamente contra a corrente.",
+      "E": "Dividir o perímetro de 2 400 m por 20 m/min supõe oposição frontal da corrente em toda a volta. Isso só acontece no percurso da boia 2 à 3."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-natacao-boias-correnteza",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf#page=6",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-azul7-119",
+        "caderno": "7 azul",
+        "numero": 119,
+        "pagina": 10,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+        "paginaGabarito": 1,
+        "correta": "B"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-27",
+    "id": "inep-enem-2024-regular-d2-azul7-120",
+    "area": "medicina",
+    "numero": 120,
+    "pagina": 10,
+    "disciplina": "Biologia",
+    "assunto": "Virologia",
+    "subassunto": "HTLV-1 e proliferação de linfócitos T",
+    "correta": "B",
+    "comentarios": {
+      "A": "A aids é a síndrome de imunodeficiência associada ao HIV. A semelhança entre as células infectadas pelos dois vírus não implica a mesma doença.",
+      "B": "A proliferação persistente de linfócitos T infectados pode favorecer a expansão de um clone maligno. Um exemplo é a leucemia/linfoma de células T do adulto associada ao HTLV-1.",
+      "C": "O diabetes envolve falhas na produção ou na ação da insulina. O aumento da população de linfócitos descrito não demonstra nenhum desses mecanismos.",
+      "D": "A hepatite B tem como agente o HBV. Compartilhar vias de transmissão com esse vírus não permite atribuir a doença ao HTLV-1.",
+      "E": "Uma hemorragia exige perda de sangue dos vasos. O aumento de linfócitos, por si só, não demonstra lesão vascular nem deficiência de plaquetas ou de coagulação."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-htlv1-linfocitos",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=10",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-105",
+        "caderno": "5 amarelo",
+        "numero": 105,
+        "pagina": 6,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "B"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "5 amarelo",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-27",
+    "id": "inep-enem-2024-regular-d2-amarelo5-106",
+    "area": "medicina",
+    "numero": 106,
+    "pagina": 6,
+    "disciplina": "Física",
+    "assunto": "Dinâmica",
+    "subassunto": "Forças de contato no impacto com o solo",
+    "correta": "A",
+    "comentarios": {
+      "A": "No último quadro, o garoto chega ao solo deslocando-se para a esquerda e para baixo. O chão exerce uma normal para cima e atrito para a direita, contrário ao deslizamento. A soma aponta para cima e para a direita.",
+      "B": "Uma seta para a esquerda acompanha o deslocamento horizontal em vez de freá-lo. Também falta a componente vertical de contato.",
+      "C": "A componente para cima representa corretamente a normal. Já a componente para a esquerda aumentaria o deslizamento que o atrito deve reduzir.",
+      "D": "Uma seta vertical representaria apenas a normal. Como há movimento horizontal no impacto e o solo oferece atrito, a força de contato também tem componente horizontal.",
+      "E": "A seta para a direita indica o sentido do atrito, mas omite a força normal que freia a queda quando o garoto encontra o chão."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-balanco-contato-solo",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf#page=6",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-azul7-121",
+        "caderno": "7 azul",
+        "numero": 121,
+        "pagina": 10,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-27",
+    "id": "inep-enem-2024-regular-d2-azul7-122",
+    "area": "medicina",
+    "numero": 122,
+    "pagina": 11,
+    "disciplina": "Física",
+    "assunto": "Termologia",
+    "subassunto": "Solidificação da água e isolamento térmico",
+    "correta": "A",
+    "comentarios": {
+      "A": "Na situação ilustrada, o interior se mantém acima do ponto de congelamento da água, próximo de 0 °C à pressão ambiente. O congelador retira calor até essa temperatura e continua retirando calor durante a solidificação.",
+      "B": "A umidade do ar afeta a evaporação na superfície. Mesmo em ar úmido, a água pode congelar se perder calor suficiente para um meio mais frio.",
+      "C": "O ar parado pode retardar trocas térmicas, mas isso altera o tempo de resfriamento. Se o ambiente permanecesse suficientemente frio, esse isolamento parcial não impediria a formação de gelo.",
+      "D": "Mesmo sem circulação do ar, há transferência de energia por condução e radiação. A ausência de convecção não estabelece se a água atingirá o ponto de congelamento.",
+      "E": "Variações usuais da pressão atmosférica alteram muito pouco o ponto de fusão do gelo. Além disso, para o gelo comum, reduzir um pouco a pressão eleva ligeiramente essa temperatura."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-iglu-formas-gelo",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=11",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-95",
+        "caderno": "5 amarelo",
+        "numero": 95,
+        "pagina": 3,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-27",
+    "id": "inep-enem-2024-regular-d2-azul7-123",
+    "area": "medicina",
+    "numero": 123,
+    "pagina": 11,
+    "disciplina": "Química",
+    "assunto": "Química orgânica",
+    "subassunto": "Reconhecimento de carboxila em fórmulas estruturais",
+    "correta": "A",
+    "comentarios": {
+      "A": "Procure um carbono ligado por dupla a um oxigênio e por ligação simples a OH. Essa carboxila aparece desenhada junto ao anel aromático em 1 e abreviada como COOH na cadeia lateral de 2.",
+      "B": "Na cetona, o carbono da carbonila se liga a dois carbonos. Isso ocorre no anel de cinco membros de 2. Em 1, a carbonila pertence à carboxila.",
+      "C": "A cadeia lateral de 2 contém uma ligação C=C alifática. Em 1, as ligações desenhadas no anel fazem parte de um sistema aromático com elétrons deslocalizados.",
+      "D": "Para identificar um álcool, procure OH ligado a carbono saturado. As hidroxilas mostradas pertencem a carboxilas ou estão ligadas diretamente ao anel aromático.",
+      "E": "A hidroxila ligada diretamente ao anel aromático de 1 caracteriza um fenol. O anel de 2 não é aromático e a hidroxila da sua carboxila não é fenólica."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-pesticidas-carboxila",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=11",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-96",
+        "caderno": "5 amarelo",
+        "numero": 96,
+        "pagina": 3,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-27",
+    "id": "inep-enem-2024-regular-d2-azul7-124",
+    "area": "medicina",
+    "numero": 124,
+    "pagina": 11,
+    "disciplina": "Biologia",
+    "assunto": "Microbiologia",
+    "subassunto": "Distribuição bacteriana em gradiente de oxigênio",
+    "correta": "C",
+    "comentarios": {
+      "A": "Essa ordem acerta o fundo do tubo 2, mas troca 1 e 3. Um organismo facultativo também cresce nas regiões profundas, enquanto o aeróbio estrito fica restrito à região oxigenada.",
+      "B": "O tubo 2 tem crescimento no fundo, onde há menos oxigênio, o oposto do esperado para um aeróbio estrito. A alta densidade no topo de 3 também exclui um anaeróbio estrito.",
+      "C": "O oxigênio entra pela superfície. O crescimento só no alto de 1 indica dependência de O₂, e só no fundo de 2 indica intolerância a ele. Em 3 há crescimento em toda a coluna, mais intenso no alto, típico do metabolismo facultativo.",
+      "D": "O tubo 3 corresponde ao facultativo, mas os dois primeiros estão invertidos. O anaeróbio estrito evita justamente o topo, onde se concentram as células de 1.",
+      "E": "O primeiro tubo está bem classificado. Um facultativo também cresceria perto da superfície de 2, e um aeróbio estrito não explicaria as células distribuídas até o fundo de 3."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-tubos-gradiente-oxigenio",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=11",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-97",
+        "caderno": "5 amarelo",
+        "numero": 97,
+        "pagina": 3,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "5 amarelo",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-27",
+    "id": "inep-enem-2024-regular-d2-amarelo5-98",
+    "area": "medicina",
+    "numero": 98,
+    "pagina": 4,
+    "disciplina": "Química",
+    "assunto": "Estrutura eletrônica",
+    "subassunto": "Fosforescência em sólidos dopados",
+    "correta": "C",
+    "comentarios": {
+      "A": "Colisões podem redistribuir energia pelo material. Sozinhas, elas não explicam o armazenamento de energia da iluminação anterior nem a emissão posterior de fótons de cor definida.",
+      "B": "A cor observada depende da energia dos fótons emitidos pelo sólido. Atribuir uma cor fixa aos átomos individuais não explica por que é preciso iluminar a placa antes.",
+      "C": "A luz excita elétrons no material. Estados de longa duração podem reter parte dessa energia. Na desexcitação radiativa, a diferença de energia é emitida como fóton, ΔE = hν, e o brilho persiste após apagar a luz.",
+      "D": "Uma reação nuclear alteraria o núcleo ou seu estado de energia. O mecanismo descrito depende da excitação eletrônica do sólido pela luz ambiente e dispensa mudanças nucleares.",
+      "E": "A reflexão redireciona luz que chega à placa naquele instante. Sem iluminação incidente, ela não pode sustentar o brilho observado no escuro."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-cn-placa-fosforescencia-zns",
+    "areasCompativeis": [
+      "medicina",
+      "administracao"
+    ],
+    "areaConhecimento": "Ciências da Natureza e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf#page=4",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-azul7-125",
+        "caderno": "7 azul",
+        "numero": 125,
+        "pagina": 12,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      }
+    ]
+  }
+]

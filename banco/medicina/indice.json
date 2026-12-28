@@ -1,9 +1,65 @@
 {
   "lotes": [
-    "000001.json"
+    "000001.json",
+    "000002.json"
   ],
   "ids": [
-    "inep-enem-2024-regular-d2-azul7-115"
+    "inep-enem-2024-regular-d2-azul7-115",
+    "inep-enem-2024-regular-d2-azul7-116",
+    "inep-enem-2024-regular-d2-azul7-117",
+    "inep-enem-2024-regular-d2-azul7-118",
+    "inep-enem-2024-regular-d2-amarelo5-104",
+    "inep-enem-2024-regular-d2-azul7-120",
+    "inep-enem-2024-regular-d2-amarelo5-106",
+    "inep-enem-2024-regular-d2-azul7-122",
+    "inep-enem-2024-regular-d2-azul7-123",
+    "inep-enem-2024-regular-d2-azul7-124",
+    "inep-enem-2024-regular-d2-amarelo5-98"
   ],
-  "pendencias": []
+  "pendencias": [],
+  "retomada": {
+    "ano": 2024,
+    "edicao": "2024",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "ultimaQuestao": 125,
+    "proximaQuestao": 126,
+    "fimBloco": 135,
+    "intervalosAnterioresSemRegistro": [
+      [
+        91,
+        114
+      ]
+    ],
+    "observacao": "Concluir Ciências da Natureza, revisar a anulação da 129 e depois cobrir 91 a 114. Reservar Matemática para Administração. Usar as equivalências de cor antes de incluir novos itens."
+  },
+  "idsCanonicos": {
+    "inep-enem-2024-regular-d2-azul7-115": "inep-enem-2024-regular-d2-cn-ameba-citocalasina",
+    "inep-enem-2024-regular-d2-azul7-116": "inep-enem-2024-regular-d2-cn-precipitacao-magnesio",
+    "inep-enem-2024-regular-d2-azul7-117": "inep-enem-2024-regular-d2-cn-anuros-brooklin",
+    "inep-enem-2024-regular-d2-azul7-118": "inep-enem-2024-regular-d2-cn-hidroxiapatita-dentifricios",
+    "inep-enem-2024-regular-d2-amarelo5-104": "inep-enem-2024-regular-d2-cn-natacao-boias-correnteza",
+    "inep-enem-2024-regular-d2-azul7-120": "inep-enem-2024-regular-d2-cn-htlv1-linfocitos",
+    "inep-enem-2024-regular-d2-amarelo5-106": "inep-enem-2024-regular-d2-cn-balanco-contato-solo",
+    "inep-enem-2024-regular-d2-azul7-122": "inep-enem-2024-regular-d2-cn-iglu-formas-gelo",
+    "inep-enem-2024-regular-d2-azul7-123": "inep-enem-2024-regular-d2-cn-pesticidas-carboxila",
+    "inep-enem-2024-regular-d2-azul7-124": "inep-enem-2024-regular-d2-cn-tubos-gradiente-oxigenio",
+    "inep-enem-2024-regular-d2-amarelo5-98": "inep-enem-2024-regular-d2-cn-placa-fosforescencia-zns"
+  },
+  "equivalencias": {
+    "inep-enem-2024-regular-d2-amarelo5-91": "inep-enem-2024-regular-d2-azul7-115",
+    "inep-enem-2024-regular-d2-amarelo5-92": "inep-enem-2024-regular-d2-azul7-116",
+    "inep-enem-2024-regular-d2-amarelo5-93": "inep-enem-2024-regular-d2-azul7-117",
+    "inep-enem-2024-regular-d2-amarelo5-94": "inep-enem-2024-regular-d2-azul7-118",
+    "inep-enem-2024-regular-d2-azul7-119": "inep-enem-2024-regular-d2-amarelo5-104",
+    "inep-enem-2024-regular-d2-amarelo5-105": "inep-enem-2024-regular-d2-azul7-120",
+    "inep-enem-2024-regular-d2-azul7-121": "inep-enem-2024-regular-d2-amarelo5-106",
+    "inep-enem-2024-regular-d2-amarelo5-95": "inep-enem-2024-regular-d2-azul7-122",
+    "inep-enem-2024-regular-d2-amarelo5-96": "inep-enem-2024-regular-d2-azul7-123",
+    "inep-enem-2024-regular-d2-amarelo5-97": "inep-enem-2024-regular-d2-azul7-124",
+    "inep-enem-2024-regular-d2-azul7-125": "inep-enem-2024-regular-d2-amarelo5-98"
+  }
 }
