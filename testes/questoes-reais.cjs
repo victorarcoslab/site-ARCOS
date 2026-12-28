@@ -21,7 +21,7 @@ const lotes=JSON.parse(fs.readFileSync(path.join(publico,'questoes/indice.json')
   await pg.goto(base+'/');await pg.waitForFunction(()=>typeof el==='function'&&!el('welcome').hidden&&!booting)
   await pg.evaluate(()=>{const c=document.createElement('main');c.id='teste';c.style.cssText='position:fixed;inset:0;overflow:auto;background:#fff;z-index:99999;padding:16px';document.body.append(c)})
   let vistas=0
-  for(const lote of ids.length?[...new Set(ids.map(x=>x.slice(0,x.lastIndexOf('-'))))]:Object.keys(lotes)){
+  for(const lote of ids.length?[...new Set(ids.map(x=>x.split('-')[0]))]:Object.keys(lotes)){
    const r=await pg.evaluate(async([lote,so])=>{
     const dados=await (await fetch('/questoes/'+lote+'.json')).json(),c=document.getElementById('teste'),ruins=[],imagens=new Set();let n=0
     for(const q of dados.questoes){
@@ -41,7 +41,7 @@ const lotes=JSON.parse(fs.readFileSync(path.join(publico,'questoes/indice.json')
   }
   if(capturas){fs.mkdirSync(capturas,{recursive:true})
    for(const id of ids){
-    const i=id.lastIndexOf('-');
+    const i=id.indexOf('-');
     await pg.evaluate(async([lote,id])=>{const d=await (await fetch('/questoes/'+lote+'.json')).json(),q=d.questoes.find(x=>x.id===id);ArcosQuestao.montar(document.getElementById('teste'),{...q,blocosApoio:(q.apoio||[]).flatMap(a=>d.apoios[a])},{nome:x=>q.opcoes[0].conteudo.length?x:{C:'Certo',E:'Errado'}[x],responder:()=>{}});document.getElementById('teste').scrollTop=0},[id.slice(0,i),id])
     await pg.waitForTimeout(150);await pg.screenshot({path:path.join(capturas,id+'-'+w+'.png')})
    }}

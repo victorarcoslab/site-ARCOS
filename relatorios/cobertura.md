@@ -1,19 +1,19 @@
 # Cobertura das questões em texto
 
-Gerado por `node ferramentas/cobertura.cjs`. Pronta significa enunciado, alternativas e recursos conferidos com o original, exibidos sem PDF. O total conta registros do catálogo. Entre as prontas há 10.277 questões diferentes; as demais se repetem em outro caderno.
+Gerado por `node ferramentas/cobertura.cjs`. Pronta significa enunciado, alternativas e recursos conferidos com o original, exibidos sem PDF. O total conta registros do catálogo. Entre as prontas há 11.532 questões diferentes; as demais se repetem em outro caderno.
 
 | Modalidade | Cadernos | Questões | Prontas | Pendentes |
 |---|---:|---:|---:|---:|
 | Concursos | 188 | 8.440 | 7.632 | 808 |
-| Vestibulares | 54 | 3.175 | 2.674 | 501 |
-| **Total** | 242 | 11.615 | 10.306 | 1.309 |
+| Vestibulares | 72 | 4.430 | 3.929 | 501 |
+| **Total** | 260 | 12.870 | 11.561 | 1.309 |
 
 As áreas de vestibular compartilham cadernos. Não some as linhas abaixo.
 
 | Área | Cadernos | Questões | Prontas | Pendentes |
 |---|---:|---:|---:|---:|
 | Medicina | 34 | 2.305 | 1.804 | 501 |
-| Administração | 25 | 1.315 | 1.170 | 145 |
+| Administração | 43 | 2.570 | 2.425 | 145 |
 
 ## Concursos por fonte do caderno
 
@@ -94,6 +94,24 @@ As versões em inglês e espanhol contam separadamente.
 | Insper 2017 · 1º semestre · Caderno 1 | 50 | 50 | 0 | — | 0 |
 | Insper 2020 · 1º semestre · 22/12/2019 · Caderno 1 | 50 | 50 | 0 | — | 0 |
 | Insper 2019 · 2º semestre · 16/06/2019 · Caderno 1 | 50 | 50 | 0 | — | 0 |
+| ENEM 2023 · 1º dia · Caderno 1 · Linguagens e Humanas | 95 | 95 | 0 | — | 0 |
+| ENEM 2023 · 2º dia · Caderno 5 · Matemática | 44 | 44 | 0 | 177 | 0 |
+| ENEM 2022 · 1º dia · Caderno 1 · Linguagens e Humanas | 95 | 95 | 0 | — | 0 |
+| ENEM 2022 · 2º dia · Caderno 5 · Matemática | 44 | 44 | 0 | 175 | 0 |
+| ENEM 2021 · 1º dia · Caderno 1 · Linguagens e Humanas | 95 | 95 | 0 | — | 0 |
+| ENEM 2021 · 2º dia · Caderno 5 · Matemática | 44 | 44 | 0 | 178 | 0 |
+| ENEM 2020 · 1º dia · Caderno 1 · Linguagens e Humanas | 95 | 95 | 0 | — | 0 |
+| ENEM 2020 · 2º dia · Caderno 5 · Matemática | 44 | 44 | 0 | 141 | 0 |
+| ENEM 2024 · Reaplicação e PPL · 1º dia · Caderno 1 · Linguagens e Humanas | 95 | 95 | 0 | — | 0 |
+| ENEM 2024 · Reaplicação e PPL · 2º dia · Caderno 5 · Matemática | 45 | 45 | 0 | — | 0 |
+| ENEM 2023 · Reaplicação e PPL · 1º dia · Caderno 1 · Linguagens e Humanas | 95 | 95 | 0 | — | 0 |
+| ENEM 2023 · Reaplicação e PPL · 2º dia · Caderno 5 · Matemática | 45 | 45 | 0 | — | 0 |
+| ENEM 2022 · Reaplicação e PPL · 1º dia · Caderno 1 · Linguagens e Humanas | 95 | 95 | 0 | — | 0 |
+| ENEM 2022 · Reaplicação e PPL · 2º dia · Caderno 5 · Matemática | 45 | 45 | 0 | — | 0 |
+| ENEM 2021 · Reaplicação e PPL · 1º dia · Caderno 1 · Linguagens e Humanas | 94 | 94 | 0 | 34 | 0 |
+| ENEM 2021 · Reaplicação e PPL · 2º dia · Caderno 5 · Matemática | 45 | 45 | 0 | — | 0 |
+| ENEM 2020 · Reaplicação e PPL · 1º dia · Caderno 1 · Linguagens e Humanas | 95 | 95 | 0 | — | 0 |
+| ENEM 2020 · Reaplicação e PPL · 2º dia · Caderno 5 · Matemática | 45 | 45 | 0 | — | 0 |
 
 ## Por que falta
 
