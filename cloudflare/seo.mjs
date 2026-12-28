@@ -30,6 +30,7 @@ for(const [id,l] of Object.entries(catalogo().lotes)){
 }
 const inicio=ler('index.html')
 assert(inicio.includes('<link rel="canonical" href="'+SITE+'/">')&&inicio.includes('<title>Arcos Lab: o método mais eficiente'))
+assert(inicio.includes('<meta name="google-site-verification" content="'),'Falta o código do Search Console na página inicial')
 for(const [,ref] of inicio.slice(inicio.indexOf('id="siteLinks"')).split('</nav>')[0].matchAll(/href="([^"]+)"/g))assert(existsSync(arquivo(ref)),'Link da página inicial: '+ref)
 assert(ler('robots.txt').includes('Sitemap: '+SITE+'/sitemap.xml'))
 assert(ler('sitemap.xml').includes('/sitemap-paginas.xml'))
