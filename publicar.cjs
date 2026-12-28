@@ -4,7 +4,7 @@ const {erros,prontas,cat}=require('./ferramentas/validar.cjs').validar()
 if(erros.length)throw Error('Questões inválidas:\n'+erros.join('\n'))
 fs.rmSync('public/questoes',{recursive:true,force:true})
 for(const name of fs.readdirSync('.')){
- if(/^(?:index\.html|leitor\.html|ativar\.html|CNAME|_redirects|_headers|questao\.js|diagnostico\.js|prova\.js|pessoal\.js|provas-[a-z]+\.js|extrator\.js|questoes|(?:acervo|resolucoes)-[a-f0-9]+\.js|marcenaria|cc-arq-office|dicadavizinha|naokius|paraguay-house|presidente-prudente-house|ugc|white-house-apartment)$/.test(name))
+ if(/^(?:index\.html|leitor\.html|ativar\.html|CNAME|_redirects|_headers|questao\.js|diagnostico\.js|gratis\.js|prova\.js|pessoal\.js|provas-[a-z]+\.js|extrator\.js|questoes|(?:acervo|resolucoes)-[a-f0-9]+\.js|marcenaria|cc-arq-office|dicadavizinha|naokius|paraguay-house|presidente-prudente-house|ugc|white-house-apartment)$/.test(name))
    fs.cpSync(name,'public/'+name,{recursive:true})
 }
 const explicacoes=require('./ferramentas/comentarios.cjs').juntar('public/questoes',cat)
