@@ -415,6 +415,26 @@ button.primary:hover:not(:disabled),header .actions .primary:hover{background:va
 #sheetFoot{padding:14px;border-top:1px solid var(--line);justify-content:space-between;font-size:14px}
 #sheetFoot button{width:auto;margin:0}
 @media(max-width:680px){#vestHero p{max-width:100%}#vestHero:after{display:none}#vestTools select{flex:1 1 135px}#vestCount{width:100%}#areaMenu{justify-content:space-between}#sheetFoot{padding:10px}}
+</style><style>
+#vModes,.vFilters,.vOpts,.vRunActions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#vModes button,.vFilters button,.vOpts button,.vRunActions button{width:auto;margin:0;text-align:center;border-radius:24px;padding:10px 16px;font-size:14px}
+#vModes{margin:16px 0}#vModes button{font-weight:bold}
+#vModes [aria-pressed=true]{background:var(--ink);color:white}
+.vFilters{margin:16px 0}.vFilters button{padding:8px 13px}.vFilters [aria-pressed=true]{background:var(--acid);border-color:var(--acid)}
+#vTopics .lessonLink{color:var(--ink)}#vTopics .lessonLink b{margin-bottom:6px}
+#vTopics .lessonArticle>small{display:block}#vTopics h2{font:normal clamp(28px,4vw,40px)/1.1 Georgia;letter-spacing:-.035em;margin:16px 0}
+#vTopics .lessonArticle{padding:clamp(16px,3vw,32px);overflow-wrap:anywhere}
+#vTopics .vOpts button{padding:0;width:44px;height:44px;font-weight:bold}
+#vTopics .vOpts .good{background:var(--acid);color:var(--ink);border-color:#31734e}
+#vTopics .vOpts .bad{background:#ffe2d6;color:#882b10;border-color:#ba4a24}
+#vTopics .vOpts button:disabled{opacity:1}
+#vTopics iframe{width:100%;height:58vh;border:1px solid var(--line);border-radius:12px;margin-top:12px}
+#vTopics .vRunActions{justify-content:space-between;margin-top:14px}
+#vTopics .vRunActions button{margin:0}
+#vTopics select{max-width:100%;margin:8px 0}
+#vTopics .vPdf{display:inline-block;background:var(--acid);color:var(--ink);padding:10px 16px;border-radius:22px;font-weight:bold;text-decoration:none}
+#vTopics .vResult{margin:15px 0;line-height:1.45}
+@media(max-width:480px){#vModes button{flex:1;padding:10px 5px;font-size:13px}.vFilters button{font-size:13px;padding:8px 10px}#vTopics .vOpts{gap:5px}#vTopics .vOpts button{width:39px;height:39px}}
 </style><dialog id="studySheet" aria-labelledby="formTitle"><div class=dhead><h2 id=formTitle>Meu plano</h2><button aria-label="Fechar" onclick="el('studySheet').close()">×</button></div><form id=workForm></form></dialog><header><strong><img class="labLogo" width="191" height="30" alt="Arcos Lab" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20603%2096%22%20width%3D%22603%22%20height%3D%2296%22%20role%3D%22img%22%20aria-label%3D%22Arcos%20Lab%22%3E%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23143E36%22%20stroke-width%3D%2211.2%22%20stroke-linecap%3D%22butt%22%20d%3D%22M6%2094V50a44%2044%200%200%201%2088%200V94M26%2094V50a24%2024%200%200%201%2048%200V94M50%2094V50%22%2F%3E%3Cg%20transform%3D%22translate(126%2012)%22%3E%3Cg%20fill-rule%3D%22evenodd%22%20fill%3D%22%23143E36%22%3E%3Cpath%20transform%3D%22translate(0%200)%22%20d%3D%22M0%2072V31C0%2011%2012.6%20-1%2032%20-1S64%2011%2064%2031V72H48.5V53H15.5V72ZM15.5%2040H48.5V30C48.5%2018.6%2042%2013%2032%2013S15.5%2018.6%2015.5%2030Z%22%2F%3E%3Cpath%20transform%3D%22translate(73%200)%22%20d%3D%22M0%2072V18H14V27.3Q18.8%2016%2033.3%2017.2V32C20%2030.8%2015%2036.4%2015%2048.6V72Z%22%2F%3E%3Cpath%20transform%3D%22translate(108%200)%22%20d%3D%22M53.7%2033.3L41.1%2039.3C39.1%2033.8%2035.1%2030%2028.2%2030C20.1%2030%2014.8%2036.2%2014.8%2045S20.1%2060%2028.2%2060C35.1%2060%2039.1%2056.2%2041.1%2050.7L53.7%2056.7C49.4%2067.1%2040.7%2073.3%2028.1%2073.3C11.6%2073.3%200%2061.4%200%2045S11.6%2016.7%2028.1%2016.7C40.7%2016.7%2049.4%2022.9%2053.7%2033.3Z%22%2F%3E%3Cpath%20transform%3D%22translate(164%200)%22%20d%3D%22M0%2045C0%2028.9%2012.3%2016.7%2029%2016.7S58%2028.9%2058%2045S45.7%2073.3%2029%2073.3S0%2061.1%200%2045ZM14.8%2045C14.8%2054%2020.5%2060.1%2029%2060.1S43.2%2054%2043.2%2045S37.5%2029.9%2029%2029.9S14.8%2036%2014.8%2045Z%22%2F%3E%3Cpath%20transform%3D%22translate(225%200)%22%20d%3D%22M0%2056.7L13.5%2053.9C14.9%2059.3%2019.3%2062.2%2025%2062.2C30%2062.2%2033%2060.4%2033%2057.2C33%2048.6%202%2054.7%202%2033.9C2%2023.5%2011.2%2016.7%2024%2016.7C36%2016.7%2044.3%2022%2046.8%2032.2L33.7%2035.1C32.5%2030.7%2028.8%2027.8%2023.5%2027.8C19.1%2027.8%2016.3%2029.7%2016.3%2032.5C16.3%2041.5%2047.8%2035.4%2047.8%2055.7C47.8%2066.7%2038.9%2073.3%2024.4%2073.3C11.5%2073.3%202.2%2067.1%200%2056.7Z%22%2F%3E%3Cpath%20transform%3D%22translate(299%200)%22%20d%3D%22M0%200H15.6V58H49V72H0Z%22%2F%3E%3Cpath%20transform%3D%22translate(351%200)%22%20d%3D%22M0%2045C0%2028.1%2010.9%2016.7%2025.6%2016.7C33.7%2016.7%2040%2020%2043.5%2025.1V18H57.8V72H43.5V64.9C40%2070%2033.7%2073.3%2025.6%2073.3C10.9%2073.3%200%2061.9%200%2045ZM14.9%2045C14.9%2053.8%2020.7%2060%2029.1%2060S43.6%2053.8%2043.6%2045S37.5%2030%2029.1%2030S14.9%2036.2%2014.9%2045Z%22%2F%3E%3Cpath%20transform%3D%22translate(417%200)%22%20d%3D%22M0%2072V-2H15V24.7C18.7%2019.8%2024.8%2016.7%2032.5%2016.7C47.2%2016.7%2058%2028.1%2058%2045S47.2%2073.3%2032.5%2073.3C24.4%2073.3%2018.2%2070%2014.5%2064.9V72ZM14.4%2045C14.4%2053.8%2020.4%2060%2028.8%2060S43.2%2053.8%2043.2%2045S37.2%2030%2028.8%2030S14.4%2036.2%2014.4%2045Z%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E"></strong><div class=actions><button onclick="home()">Concursos</button><button onclick="library()">Questões</button><button class=primary onclick="choosePlan()">Meu plano</button><button id=accountBtn onclick="accountDialog()">Entrar</button></div></header><div id=accountBar><button id=resumeBtn class=textlink hidden onclick="resumeStudy()">Continuar de onde parei →</button><button id=syncLabel class=textlink onclick="accountDialog()">Verificando sessão…</button></div>
 <dialog id=authDialog aria-labelledby=authTitle>
 <div class=dhead><h2 id=authTitle>Entrar</h2><button aria-label="Fechar conta" onclick="closeAccount()">×</button></div>
@@ -478,8 +498,10 @@ button.primary:hover:not(:disabled),header .actions .primary:hover{background:va
 </nav>
 <div id="vest" hidden>
 <section id="vestHero"><b class="tag">VESTIBULARES</b><h1 id="vestTitle" tabindex="-1"></h1><p id="vestLead"></p></section>
-<div id="vestTools"><select id="vestSchool" aria-label="Instituição ou exame"></select><select id="vestYear" aria-label="Ano da edição"></select><small id="vestCount" role="status"></small></div>
-<div id="vestCards"></div>
+<div id="vModes"><button id="vByTopic" onclick="vGo('temas')">Por assunto</button><button id="vByBook" onclick="vGo('provas')">Provas completas</button></div>
+<div id="vTopics"></div>
+<div id="vBooks"><div id="vestTools"><select id="vestSchool" aria-label="Instituição ou exame"></select><select id="vestYear" aria-label="Ano da edição"></select><small id="vestCount" role="status"></small></div>
+<div id="vestCards"></div></div>
 </div>
 <dialog id="answerSheet" aria-labelledby="sheetExam">
 <div class="dhead"><h2 id="sheetExam"></h2><button onclick="el('answerSheet').close()" aria-label="Fechar folha">×</button></div>
@@ -2392,7 +2414,120 @@ function selectArea(where){
  }
  document.title='Arcos Lab · '+(where==='vest'?examAreas[examArea]:'Concursos')
 }
-function showExams(area){
+const vCatalog=[[0,{"ling":"1-7 14 16 18 19 22 27 51-53 54 57 68-72 76-80","hum":"8-13 15 17 20 21 24-26 28 30 43-45 49 50","mat":"13 31 32 34 35 37 42 59 67","bio":"29 46-48 58 60-64","fis":"36 39 56 73-75","qui":"33 38 40 41 55 65 66","lit":"2 3 5 7 14 16 27 57 76-80","his":"8-10 15 17 21 24-26 43","geo":"20 28 30 44 45 49 50","ing":"51-53 68-70","gen":"60 61 64","eco":"29 48","prob":"59","fin":"37","geom":"31 67","dados":"13"},[],[]],[1,{"bio":"1-10","fis":"11-15","qui":"16-20","hum":"21-30","his":"21-25 30","geo":"26-29","ling":"31-45","lit":"36-40","ing":"41-45","mat":"46-50","gen":"3 4 6 8 10","eco":"1","saude":"5 7"},[4,4,4,5,5,5,5,6,6,6,7,7,7,7,7,8,8,8,8,9,11,11,11,11,12,12,12,12,13,13,13,13,14,14,14,15,15,16,16,17,17,17,18,18,19,19,19,20,20,20],[]],[2,{"bio":"1-10","fis":"11-15","qui":"16-20","hum":"21-30","his":"21-25","geo":"26-30","ling":"31-45","lit":"36-40","ing":"41-45","mat":"46-50","gen":"2","eco":"8-10","saude":"1 4","geom":"47 49","fin":"50"},[4,4,4,4,4,5,5,5,5,5,6,6,6,6,7,7,7,8,8,8,10,10,10,10,11,11,11,12,12,12,12,12,12,13,13,13,13,14,14,15,15,15,15,16,17,17,17,18,18,18],[]],[3,{"bio":"1-10","fis":"11-15","qui":"16-20","hum":"21-30","his":"21-25","geo":"26-30","ling":"31-45","lit":"36-40","ing":"41-45","mat":"46-50","gen":"7","eco":"2-4","saude":"6","dados":"48"},[4,4,4,4,4,5,5,5,5,5,5,6,6,6,6,7,7,7,7,7,9,9,10,10,11,11,11,12,12,12,13,13,14,14,15,15,15,16,16,17,18,18,18,20,20,21,21,21,21,22],[]],[4,{"ling":"1-30","ing":"11-20","lit":"21-30","hum":"31-50","geo":"31-40","his":"41-50","bio":"51-60","fis":"61-70","qui":"71-80","mat":"81-90","gen":"52 54 60","saude":"56","fin":"81","geom":"87-89","prob":"90"},[5,5,5,6,6,6,7,7,7,7,9,10,10,10,10,10,11,11,11,11,12,12,13,13,13,14,14,14,14,15,15,15,16,16,16,16,17,17,17,17,18,18,18,18,18,19,19,19,19,19,20,20,20,20,20,21,21,21,21,22,22,22,23,23,23,23,23,24,24,24,24,24,25,25,25,25,26,26,26,26,26,26,27,27,27,27,27,27,28,28],[8,8,8,8,8,8,9,9,9,9]],[5,{"ling":"1-30","ing":"11-20","lit":"21-30","hum":"31-50","geo":"31-40","his":"41-50","bio":"51-60","fis":"61-70","qui":"71-80","mat":"81-90","gen":"51 53 57","saude":"54 59","geom":"89"},[6,6,7,7,7,7,8,8,8,8,10,11,11,11,11,11,12,12,12,12,12,12,13,13,14,14,15,15,15,15,15,15,16,16,16,17,17,17,18,18,18,19,19,19,19,19,20,20,20,20,21,21,21,21,22,22,22,22,22,23,23,23,23,24,24,24,25,25,25,25,25,26,26,26,26,26,27,27,27,27,27,28,28,28,28,28,28,29,29,29],[9,9,9,9,9,9,10,10,10,10]],[6,{"ling":"1-45","ing":"1-5","hum":"46-90","lit":"6 7 11 16 21 34","his":"53 56 58 64 69 78 83 87","geo":"46 47 54 59 63 68 71 77 80","soc":"48 50 55 60 62 66 76 79 81 82 88"},[2,2,2,3,3,7,7,7,7,7,8,8,8,8,9,9,9,10,10,10,10,11,11,12,12,13,13,13,13,14,14,14,14,15,15,15,16,16,17,17,18,18,19,19,19,22,22,22,23,23,23,24,24,24,24,24,25,25,25,25,25,26,26,26,27,27,27,27,27,28,28,28,28,28,28,29,29,29,29,29,30,30,30,30,30,31,31,31,31,31],[4,4,4,5,5]],[7,{"bio":"92-95 98 99 102 111 112 122 131 133 134","fis":"91 97 101 103-105 107 113 118 120 124 125 128 130 135","qui":"96 100 106 108-110 114 116 117 119 123 126 127 129 132","mat":"136-180","gen":"102","eco":"94 95 111 122 134","saude":"93 98 99 112 131","prob":"145 154 162 169 179","fin":"140 146 165 172 173","geom":"136 141 144 151 156 160 166 168 174 175 177","dados":"139 148 157 167 180","ele":"104 113 120 125 135"},[2,2,2,2,3,3,3,3,3,3,4,5,5,6,6,6,7,7,8,8,8,8,9,9,9,10,10,11,11,11,11,12,12,12,12,13,13,13,14,14,14,15,15,15,15,16,16,16,16,17,17,17,17,18,19,19,20,20,21,21,22,22,22,22,23,23,24,24,25,25,25,26,26,26,26,26,27,28,28,28,28,29,29,30,30,30,31,31,31,31],[]],[12,{"ling":"1-45","ing":"1-5","hum":"46-90","lit":"20 22 25 28 32","his":"47 50 51 64 75 77 84 85","geo":"46 48 53 63 68 71 86 88 89","soc":"54 58 62 67 72 79 82 87 90"},[2,2,2,3,3,5,5,5,6,6,6,7,7,7,8,8,8,9,9,9,10,10,11,11,11,12,12,12,13,13,13,14,14,14,15,15,16,16,16,17,17,17,18,18,18,20,20,20,20,21,21,21,21,22,22,22,22,23,23,23,23,24,24,24,24,25,25,25,26,26,26,26,27,27,27,27,28,28,28,29,29,29,29,30,30,30,31,31,31,31],[3,4,4,4,4]],[13,{"bio":"95 98 102 104 105 107-113 115 117 120 124 126 134","fis":"91 96 99-101 103 106 119 121 122 127 128 130-132","qui":"92-94 97 114 116 118 123 125 133 135","mat":"136-180","gen":"95 112 115","eco":"105 108 110 134","saude":"104 107 120 126","prob":"138 147 165 173 180","fin":"139 143 150 152 157 162 176 177 179","geom":"144-146 149 151 155 159-161 163 164 166 171 174 175","dados":"137 140 178","ele":"127 128 131 132"},[2,2,2,3,3,3,3,4,4,4,5,5,5,5,6,6,6,6,6,7,7,7,8,8,9,9,9,9,10,10,10,11,11,11,12,12,12,13,13,13,14,14,14,15,15,16,16,16,17,17,17,18,18,18,18,19,19,19,19,20,20,20,20,21,21,21,22,22,22,22,23,24,24,24,25,25,25,26,27,27,28,28,29,29,30,30,31,31,31,31],[]]]
+const vNotes=[["bio","Biologia","Natureza","Relacione estruturas, funções e níveis de organização dos seres vivos.","Da célula ao ambiente","Identifique se a questão trata de uma organela, de um organismo ou de uma população. Procure o mecanismo que liga a alteração descrita ao efeito observado.","A perda de água por osmose altera o volume celular. Já a redução de uma população exige analisar sobrevivência, reprodução e migração.","Uma mudança em um indivíduo não demonstra evolução da população."],["gen","Genética e biologia celular","Natureza","Revise herança, divisão celular e expressão gênica.","Do DNA à característica","Separe genótipo de fenótipo. Em cruzamentos, liste os gametas de cada indivíduo antes de combinar as probabilidades. Na expressão gênica, diferencie transcrição de tradução.","Em Aa × Aa, cada genitor transmite A ou a com a mesma probabilidade. A chance de aa é 1/4.","Dominância não significa que um alelo seja o mais frequente."],["eco","Ecologia e ambiente","Natureza","Estude interações, cadeias alimentares e mudanças ambientais.","Energia e matéria","Siga as setas da cadeia do alimento ao consumidor. Parte da energia é dissipada em cada nível. Os elementos químicos circulam entre os organismos e o ambiente.","Uma alga fixa carbono pela fotossíntese. Ao consumir a alga, um animal incorpora parte desse carbono.","Matéria circula. A energia disponível diminui ao longo da cadeia."],["saude","Saúde e fisiologia","Natureza","Associe funções do organismo a mecanismos de defesa e transmissão.","Como interpretar o caso","Identifique o agente, a via de transmissão e a resposta do organismo. Em questões de fisiologia, localize o órgão e a função afetada antes de ler as opções.","A vacina estimula uma resposta imune. Um soro com anticorpos específicos fornece anticorpos já formados.","Observe se o enunciado pede prevenção, transmissão ou mecanismo de defesa."],["qui","Química","Natureza","Interprete modelos moleculares, soluções e transformações químicas.","Das partículas às quantidades","Equilibre a equação antes de comparar quantidades em mol. Em soluções, identifique a unidade da concentração e use o volume final.","Uma solução com 12 g de soluto em 0,5 L tem concentração de 24 g/L.","Coeficientes estequiométricos dão proporções em mol. Para comparar massas, considere as massas molares."],["fis","Física","Natureza","Organize grandezas, unidades e relações de causa e efeito.","Escolha do modelo","Desenhe o sistema, indique o referencial e identifique as forças ou transferências de energia. Verifique a unidade pedida antes de calcular.","Um móvel que percorre 150 m em 30 s tem rapidez média de 5 m/s, equivalente a 18 km/h.","A distância percorrida pode ser maior que o módulo do deslocamento."],["ele","Eletricidade e magnetismo","Natureza","Relacione tensão, corrente, potência e campos.","Circuitos","Em série, a corrente é a mesma. Em paralelo, os ramos têm a mesma tensão. Para potência constante, multiplique a potência pelo intervalo para calcular energia.","Um aparelho de 500 W ligado por duas horas consome 1 kWh.","Potência é a taxa de transferência de energia. Verifique se o tempo está em horas ou segundos."],["mat","Matemática","Matemática","Transforme informações de textos, gráficos e tabelas em relações matemáticas.","Montagem do cálculo","Escolha a incógnita, escreva as restrições e identifique quais grandezas variam juntas. Confira se a resposta cabe no intervalo esperado.","Uma taxa fixa de R$ 8 mais R$ 3 por unidade produz a função C(x) = 8 + 3x.","Uma parcela fixa impede que o custo total seja diretamente proporcional à quantidade."],["fin","Custos e matemática financeira","Matemática","Compare preços, reajustes, receitas e despesas.","Base de comparação","Converta opções para o mesmo período e a mesma unidade. Calcule o preço por unidade e considere despesas fixas. Para reajustes sucessivos, multiplique os fatores.","Um aumento de 20% seguido de desconto de 20% leva R$ 100 a R$ 96.","Cada percentual incide sobre o valor atualizado."],["dados","Estatística e leitura de dados","Matemática","Interprete tabelas, gráficos e medidas de tendência central.","Como resumir dados","Leia os eixos e as unidades. Para a mediana, ordene os valores. Para uma média ponderada, divida a soma dos produtos pela soma dos pesos.","Nos valores 2, 3 e 10, a média é 5 e a mediana é 3.","Ao reunir grupos de tamanhos diferentes, pondere as médias pelos tamanhos dos grupos."],["prob","Probabilidade e combinatória","Matemática","Organize possibilidades e reconheça quando a ordem importa.","Espaço amostral","Liste os resultados possíveis. Divida casos favoráveis pelo total apenas quando os resultados forem equiprováveis. Em retiradas sem reposição, atualize o total a cada etapa.","Ao escolher duas pessoas entre cinco para uma dupla, há 5 × 4 ÷ 2 = 10 possibilidades.","Uma dupla não tem ordem. Presidente e vice têm funções diferentes."],["geom","Geometria e medidas","Matemática","Relacione figuras planas, sólidos, escalas e coordenadas.","Dimensões","Marque as medidas conhecidas no desenho. Ao multiplicar todos os comprimentos por k, a área é multiplicada por k² e o volume por k³.","Um cubo com o dobro da aresta tem oito vezes o volume inicial.","Converter centímetros em metros exige fatores diferentes para comprimento, área e volume."],["ling","Linguagens e interpretação","Linguagens","Analise intenção, contexto, gênero e recursos visuais.","Como encontrar evidências","Leia primeiro o comando e identifique a operação pedida. Volte ao texto e procure a palavra, imagem ou contraste que sustenta a alternativa.","Em uma tirinha, a imagem pode contradizer a fala e produzir ironia.","Uma informação verdadeira pode não responder à pergunta."],["lit","Literatura e leitura literária","Linguagens","Observe narrador, voz poética e construção de sentido.","Forma e efeito","Identifique quem fala, para quem fala e o que muda entre o início e o fim do trecho. Relacione escolhas de ritmo, imagens e vocabulário ao efeito produzido.","Uma repetição no começo de vários versos pode marcar insistência e criar ritmo.","Não atribua automaticamente ao autor as opiniões de um personagem."],["ing","Língua estrangeira","Linguagens","Pratique leitura em inglês e, quando disponível, espanhol.","Leitura contextual","Identifique o gênero e o tema geral. Use conectivos, pronomes e palavras repetidas para reconstruir relações entre frases.","However e sin embargo podem introduzir contraste com a ideia anterior.","Confira o idioma escolhido e a numeração no caderno."],["hum","Ciências humanas","Humanas","Compare fontes, processos históricos e relações sociais e territoriais.","Contexto da fonte","Identifique autoria, data, região e público. Em seguida, separe a descrição do fenômeno da explicação proposta pelo texto.","Dois relatos de uma greve podem enfatizar condições de trabalho ou efeitos econômicos, conforme o ponto de vista.","Evite projetar valores e instituições atuais sobre outras épocas."],["his","História","Humanas","Estude mudanças políticas, econômicas e culturais em diferentes períodos.","Cronologia e fontes","Posicione o documento no tempo. Relacione atores, interesses e consequências, distinguindo processos longos de acontecimentos imediatos.","A abolição legal da escravidão no Brasil em 1888 não eliminou as desigualdades sociais herdadas do período escravista.","A data de produção de um relato pode ser posterior ao evento narrado."],["geo","Geografia e território","Humanas","Interprete mapas, fenômenos naturais e transformações do espaço.","Escala e distribuição","Leia título, legenda, escala e período. Compare padrões regionais e procure processos que expliquem a distribuição espacial.","Um município mais populoso pode ter menor densidade demográfica se ocupar área proporcionalmente maior.","Diferencie números absolutos, taxas e densidades."],["soc","Filosofia e sociologia","Humanas","Examine argumentos sobre poder, ética, conhecimento e cidadania.","Reconstrução do argumento","Identifique a tese, as razões apresentadas e a conclusão. Observe como o autor define os conceitos usados.","Um texto que descreve uma regra social e outro que defende sua justiça realizam operações diferentes.","Escolha a alternativa compatível com o argumento do texto, mesmo quando sua opinião pessoal for outra."]]
+let vFilter='Todos',vLang='respostas',vSession=null,vCache={},vSaved=true
+function vIndex(){
+ const pool=examLists[examArea], byId={}
+ for(const [index,labels,pages,spanish] of vCatalog){
+  const paper=examLists.medicina[index]
+  if(!pool.some(p=>p.prova===paper.prova))continue
+  for(const [label,list] of Object.entries(labels)){
+   const items=byId[label]??=[]
+   for(const range of list.split(' ')){
+    const [start,end=start]=range.split('-').map(Number)
+    for(let n=start;n<=end;n++){
+     const j=n-(paper.inicio||1),alt=spanish.length?(index<6?n-11:n-1):-1
+     const language=alt>=0&&alt<spanish.length
+     if(paper.respostas[j]==='X')continue
+     items.push({paper,index,n,j,page:pages[j],altPage:language?spanish[alt]:null,language,id:index+'-'+n})
+    }
+   }
+  }
+ }
+ return vNotes.map(([id,title,group,lead,sub,body,example,trap])=>{
+  const items=byId[id]||[],count=new Set(items.map(q=>q.index)).size
+  return {id,title,group,lead,sub,body,example,trap,items,count}
+ }).filter(l=>l.items.length)
+}
+function vRead(){
+ vSaved=true
+ try{vCache=JSON.parse(profileStore.getItem('arcosVestTemas1')||'{}')||{}}catch{vCache={};vSaved=false}
+}
+function vSeen(q){return !!vCache[q.id]}
+function vGo(part){
+ const target='#'+examArea+(part==='temas'?'':'-'+part)
+ if(location.hash!==target&&location.protocol!=='file:')history.pushState(null,'',target)
+ vDisplay(part)
+ el('vModes').scrollIntoView({block:'start'})
+}
+function vDisplay(part){
+ vSession=null
+ const books=part==='provas'
+ el('vBooks').hidden=!books;el('vTopics').hidden=books
+ el('vByTopic').setAttribute('aria-pressed',String(!books))
+ el('vByBook').setAttribute('aria-pressed',String(books))
+ el('vestLead').textContent=books?'Consulte os cadernos e gabaritos oficiais. Algumas provas são comuns a vários cursos.':'Escolha um assunto, revise os conceitos e treine com questões reais de vestibulares.'
+ if(books){el('vTopics').innerHTML='';renderExams();return}
+ const lesson=vIndex().find(x=>x.id===part)
+ if(lesson)vLesson(lesson)
+ else vList(vFilter)
+}
+function vList(group){
+ vFilter=group
+ const priority=examArea==='medicina'?['bio','gen','qui','eco','saude','fis']:['fin','dados','prob','mat','ling','geo']
+ const rank=l=>priority.includes(l.id)?priority.indexOf(l.id):99
+ const list=vIndex().filter(l=>group==='Todos'||group===l.group).sort((a,b)=>rank(a)-rank(b)||b.count-a.count||b.items.length-a.items.length)
+ const unique=new Set(list.flatMap(l=>l.items.map(q=>q.id))),books=new Set(list.flatMap(l=>l.items.map(q=>q.index)))
+ el('vTopics').innerHTML='<h2>Estudar por assunto</h2><div class="vFilters">'+['Todos','Natureza','Matemática','Linguagens','Humanas'].map(g=>'<button aria-pressed="'+(g===group)+'" onclick="vList(this.textContent)">'+g+'</button>').join('')+'</div><p class="subtle">'+unique.size+' questões em '+books.size+' cadernos com correção. Cada questão conta uma vez no total, mesmo quando aparece em vários temas. Anuladas excluídas.</p><p class="subtle">'+(vSaved?'Progresso dos treinos por assunto salvo neste navegador. Questões comuns contam nas duas áreas.':'Armazenamento indisponível. O progresso pode ser perdido.')+'</p><div class="lessonGrid">'+list.map(l=>{
+  const seen=l.items.filter(vSeen).length
+  return '<button class="lessonLink" data-topic="'+l.id+'" onclick="vGo(this.dataset.topic)"><span class="spread"><span>'+l.count+(l.count===1?' caderno':' cadernos')+' · '+l.items.length+' questões</span><span aria-hidden="true">→</span></span><b>'+esc(l.title)+'</b><small>'+seen+' de '+l.items.length+' respondidas</small><progress value="'+seen+'" max="'+l.items.length+'"></progress></button>'
+ }).join('')+'</div>'
+}
+function vLesson(l){
+ const seen=l.items.filter(vSeen).length
+ const go='<button class="primary" data-topic="'+l.id+'" onclick="vStart(this.dataset.topic)">Praticar '+l.items.length+' questões →</button>'
+ const sources=[...new Set(l.items.map(q=>q.paper))].map(p=>outLink(p.instituicao+' '+p.ano+' · '+p.etapa,p.prova)).join('')
+ el('vTopics').innerHTML='<article class="lessonArticle"><button class="textlink" onclick="vGo(&quot;temas&quot;)">← Todos os assuntos</button><h2>'+esc(l.title)+'</h2><p>'+esc(l.lead)+'</p><small>'+seen+' de '+l.items.length+' respondidas · '+l.count+' cadernos</small>'+go+'<h3>'+esc(l.sub)+'</h3><p>'+esc(l.body)+'</p><div class="exemplo"><b>Exemplo</b><br>'+esc(l.example)+'</div><div class="alerta"><b>Atenção na prova</b><br>'+esc(l.trap)+'</div><h3>Cadernos oficiais</h3><div class="refs">'+sources+'</div>'+go+'</article>'
+}
+function vStart(id){
+ const l=vIndex().find(l=>l.id===id)
+ const items=l.items.slice().sort((a,b)=>Number(vSeen(a))-Number(vSeen(b))||(vCache[a.id]?.ok||0)-(vCache[b.id]?.ok||0))
+ vSession={l,items,at:0,hits:0,graded:false}
+ vQuestion()
+}
+function vQuestion(){
+ const s=vSession,q=s.items[s.at],p=q.paper
+ s.graded=false
+ const page=q.language&&vLang==='espanhol'?q.altPage:q.page
+ const url=p.prova+(page?'#page='+page:'')
+ const lang=q.language?'<select aria-label="Língua estrangeira" onchange="vLang=this.value;vQuestion()"><option value="respostas">Inglês</option><option value="espanhol" '+(vLang==='espanhol'?'selected':'')+'>Espanhol</option></select>':''
+ el('vTopics').innerHTML='<article class="lessonArticle"><button class="textlink" onclick="vDisplay(vSession.l.id)">← Voltar à revisão</button><small>'+esc(s.l.title)+' · '+(s.at+1)+' de '+s.items.length+'</small><progress max="'+s.items.length+'" value="'+s.at+'"></progress><h2>Questão '+q.n+'</h2><p>'+esc(p.instituicao+' '+p.ano+' · '+p.etapa)+(page?' · Página '+page+' do PDF':'')+'</p>'+lang+'<div><a class="vPdf" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">Abrir questão no caderno ↗</a></div><details><summary>Ver PDF aqui</summary></details><h3>Marque sua resposta</h3><div class="vOpts">'+Array.from('ABCDE'.slice(0,p.alternativas||5),a=>'<button onclick="vGrade(this.textContent)">'+a+'</button>').join('')+'</div><div class="vResult" role="status"></div><div class="vRunActions"><span>Acertos no treino · '+s.hits+'</span><button class="primary" id="vContinue" hidden onclick="vNext()">Próxima →</button></div></article>'
+ const details=el('vTopics').querySelector('details')
+ details.ontoggle=()=>{if(details.open&&!details.querySelector('iframe'))details.insertAdjacentHTML('beforeend','<iframe loading="lazy" title="Caderno oficial" src="'+esc(url)+'"></iframe>')}
+ el('vTopics').scrollIntoView({block:'start'})
+}
+function vGrade(letter){
+ const s=vSession
+ if(!s||s.graded)return
+ const q=s.items[s.at],p=q.paper,answer=p[q.language?vLang:'respostas'][q.j],ok=answer===letter
+ s.graded=true;if(ok)s.hits++
+ vCache[q.id]={ok:Number(ok)}
+ try{profileStore.setItem('arcosVestTemas1',JSON.stringify(vCache))}catch{vSaved=false}
+ const box=el('vTopics')
+ for(const b of box.querySelectorAll('.vOpts button')){
+  b.disabled=true
+  if(b.textContent===answer)b.className='good'
+  else if(b.textContent===letter)b.className='bad'
+ }
+ const lang=box.querySelector('select');if(lang)lang.disabled=true
+ box.querySelector('.vResult').innerHTML=(ok?'Correta!':'Você marcou '+letter+'. Resposta correta: '+answer+'.')+' '+outLink('Conferir gabarito',p.gabarito)+(vSaved?'':' · Progresso não salvo.')
+ box.querySelector('.vRunActions span').textContent='Acertos no treino · '+s.hits
+ el('vContinue').hidden=false
+ if(s.at+1===s.items.length)el('vContinue').textContent='Ver resultado'
+ box.querySelector('progress').value=s.at+1
+}
+function vNext(){
+ const s=vSession
+ if(!s?.graded)return
+ if(++s.at<s.items.length)return vQuestion()
+ el('vTopics').innerHTML='<article class="lessonArticle"><h2>'+s.hits+' de '+s.items.length+' acertos</h2><p>'+esc(s.l.title)+'</p><button class="primary" onclick="vDisplay(vSession.l.id)">Rever assunto</button><button onclick="vGo(&quot;temas&quot;)">Todos os assuntos</button></article>'
+}
+
+function showExams(path){
+ const [area,part='temas']=path.split('-')
+ if(examArea!==area||part==='temas')vFilter='Todos'
+ vRead()
  examArea=area
  route('vest')
  el('vest').dataset.area=area
@@ -2404,7 +2539,8 @@ function showExams(area){
   el(id).innerHTML='<option value="">'+label+'</option>'+items.map(v=>'<option>'+esc(v)+'</option>').join('')
   el(id).onchange=renderExams
  }
- renderExams()
+ vDisplay(part)
+ if(part!=='temas'&&location.protocol!=='file:')history.replaceState(null,'',location.pathname+location.search+'#'+path)
 }
 function examLinks(p){
  const link=(url,label)=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+label+' ↗</a>'
@@ -2417,7 +2553,7 @@ function renderExams(){
   return '<article><small>'+esc(p.ano)+' · '+esc(p.etapa)+'</small><h2>'+esc(p.instituicao)+'</h2><p>'+esc(p.descricao)+'</p><div class="vLinks">'+examLinks(p)+'</div>'+(p.respostas?'<button class="primary" onclick="openExamSheet('+i+')">Responder · '+p.respostas.length+' questões</button>':'')+'</article>'
  }).filter(Boolean)
  el('vestCount').textContent=cards.length+(cards.length===1?' material':' materiais')
- el('vestCards').innerHTML=cards.join('')||'<p>Nenhuma prova nessa combinação. <button class="textlink" onclick="showExams(examArea)">Limpar filtros</button></p>'
+ el('vestCards').innerHTML=cards.join('')||'<p>Nenhuma prova nessa combinação. <button class="textlink" onclick="showExams(examArea+&quot;-provas&quot;)">Limpar filtros</button></p>'
 }
 function openExamSheet(i){
  const p=sheetPaper=examLists[examArea][i]
@@ -2449,9 +2585,9 @@ function examResult(grade){
 }
 window.addEventListener('hashchange',()=>{
  const area=location.hash.slice(1)
- if(Object.hasOwn(examAreas,area)||area==='concursos'||!area){
+ if(Object.hasOwn(examAreas,area.split('-')[0])||area==='concursos'||!area){
   if(el('answerSheet').open)el('answerSheet').close()
-  if(Object.hasOwn(examAreas,area))showExams(area)
+  if(Object.hasOwn(examAreas,area.split('-')[0]))showExams(area)
   else home()
  }
 })
@@ -2459,7 +2595,7 @@ window.addEventListener('hashchange',()=>{
 function startApp(){
  setupLibrary()
  const hash=location.hash
- if(Object.hasOwn(examAreas,hash.slice(1)))showExams(hash.slice(1))
+ if(Object.hasOwn(examAreas,hash.slice(1).split('-')[0]))showExams(hash.slice(1))
  else if(hash==='#sptrans')spHome()
  else if(hash==='#arquitetura')revisionHome()
  else if(hash.startsWith('#arquitetura-'))openLesson(hash.slice(13))
