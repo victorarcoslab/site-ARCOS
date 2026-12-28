@@ -25,3 +25,10 @@ const jump=html.slice(html.indexOf('function vJump('),html.indexOf('// Coordinat
 const session={l:{id:'provas'},items:[1,2,3,4,5,6,7,8,9,10],at:0,graded:false}
 Function('vSession','vQuestion',jump+';vJump(7)')(session,()=>{})
 assert.deepEqual(session.items,[8,9,10,1,2,3,4,5,6,7])
+
+for(const tail of [' #####','#####',' # # # # #','']){
+ const fixture=vestLines(['{12}','Comando','(A) A','(B) B','(C) C','(D) D','(E) C# e #tema.'+tail,'#####','Outro conteúdo','{13}'].map((s,i)=>w(s,35,70+i*15)),600,840,5,0)
+ assert.equal(vestSplit(fixture,12,5,5).blocks[4].text,'C# e #tema.')
+}
+assert.equal(vestSplit(four.map(r=>r.s==='d) delta'?{...r,s:'d) delta #####'}:r),1,4,5).blocks[3].text,'delta')
+console.log('Separadores de fim de questão OK')

@@ -2569,7 +2569,7 @@ function vestSplit(rows,n,count,pg){
  const start=rows.findIndex(r=>r.n===n&&(!pg||r.page===pg))
  if(start<0)return null
  const first=rows[start]
- let end=rows.findIndex((r,i)=>i>start&&(r.n===n+1||/^.{0,35}para (?:responder )?[aà]s quest[oõ]es/i.test(r.s)))
+ let end=rows.findIndex((r,i)=>i>start&&(r.n===n+1||/^(?:#\s*){3,}$/.test(r.s)||/^.{0,35}para (?:responder )?[aà]s quest[oõ]es/i.test(r.s)))
  if(end<0)end=rows.length
  const section=rows.slice(start+1,end)
  const marks=[]
@@ -2614,7 +2614,9 @@ function vestSplit(rows,n,count,pg){
  for(const [i,m] of marks.entries()){
   const until=marks[i+1]?.j??section.length
   const lines=section.slice(m.j,until)
-  const text=[lines[0].s.slice(m.skip),...lines.slice(1).map(r=>r.s)].join(' ').trim()
+  let text=[lines[0].s.slice(m.skip),...lines.slice(1).map(r=>r.s)].join(' ').trim()
+  // Some booklets encode the divider after the last choice as a run of hashes.
+  if(i===count-1)text=text.replace(/(?:#\s*){3,}$/,'').trimEnd()
   blocks.push({text,parts:fragment(start+1+m.j,start+1+until)})
  }
  return {first,intro,prompt,parts:fragment(start,start+1+marks[0].j),blocks}
