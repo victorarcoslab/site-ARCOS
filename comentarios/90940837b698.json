@@ -1,4 +1,213 @@
 {
+ "90940837b698-51": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Conteúdo líquido (anecoico), paredes finas, contorno regular e sem calcificação: é um cisto simples, benigno. Não precisa de exame novo nem de acompanhamento.",
+   "B": "O cisto simples já fica definido pela ultrassonografia. Tomografia e encaminhamento seriam excesso.",
+   "C": "Tamanho não torna o cisto complexo. O que pesa é ter paredes grossas, septos, calcificação ou parte sólida.",
+   "D": "A ausência de calcificação é sinal de cisto simples, e não de complexo.",
+   "E": "A ultrassonografia distingue bem líquido de sólido. A lesão descrita é claramente líquida."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-52": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O carcinoma de células renais responde pela grande maioria dos cânceres de rim em adultos.",
+   "B": "É mais comum em pessoas mais velhas, em geral depois dos 50 anos.",
+   "C": "É mais comum em homens do que em mulheres, e não o contrário.",
+   "D": "Há fatores de risco bem conhecidos, como tabagismo, obesidade e hipertensão.",
+   "E": "Não se recomenda exame de rotina na população sem sintomas."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-54": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Na hepatite autoimune, o que mais sobe são AST e ALT, e costumam aparecer FAN, antimúsculo liso ou anti-LKM. Aqui são negativos.",
+   "B": "Certa. Mulher de meia-idade, coceira, fosfatase alcalina e gama-GT muito altas e anticorpo antimitocôndria positivo formam o quadro típico.",
+   "C": "A colangite esclerosante atinge mais homens e não se liga ao antimitocôndria.",
+   "D": "HBsAg e anti-HBc negativos, com anti-HBs positivo, indicam vacinação, e não hepatite B.",
+   "E": "O tratamento de base é o ácido ursodesoxicólico, e não os imunossupressores."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-55": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Dor atrás dos olhos, petéquias e prova do laço são da definição de dengue.",
+   "B": "Exantema com gânglios atrás da orelha, na nuca e no pescoço é a definição de rubéola.",
+   "C": "Certa. Febre e manchas na pele com tosse, coriza ou conjuntivite, em qualquer idade, definem o caso suspeito de sarampo.",
+   "D": "Febre súbita com dor articular intensa é a definição de chikungunya.",
+   "E": "Exantema com coceira, conjuntivite sem pus e dor articular é a definição de zika."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-56": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A tríplice viral protege contra sarampo, caxumba e rubéola. A varicela entra na tetraviral.",
+   "B": "A vacina é feita de vírus vivos enfraquecidos, e não de partes de bactérias.",
+   "C": "Certa. De 20 a 29 anos são duas doses, e de 30 a 59 anos, uma, descontando as que a pessoa já tomou.",
+   "D": "O intervalo mínimo entre as doses é de 30 dias.",
+   "E": "Por ter vírus vivo, a vacina é contraindicada na gravidez."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-57": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Subtrair 20 não faz sentido: quem fumasse um maço por dia teria carga zero.",
+   "B": "Certa. Cigarros por dia divididos por 20 dão os maços por dia. Multiplicando pelos anos, tem-se a carga em anos-maço.",
+   "C": "Multiplicar por 20 daria um número enorme. É preciso dividir, porque o maço tem 20 cigarros.",
+   "D": "O número 30 não entra na conta, e os anos multiplicam, não subtraem.",
+   "E": "Também usa o 30 e a subtração, que não fazem parte da fórmula."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-58": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O hipotireoidismo não impede o uso da bupropiona.",
+   "B": "A úlcera péptica não é contraindicação absoluta.",
+   "C": "Na insuficiência renal, ajusta-se a dose, sem proibição absoluta.",
+   "D": "Certa. A bupropiona diminui o limiar para convulsões. Quem tem epilepsia não pode usá-la.",
+   "E": "Em idosos, usa-se com cautela, mas a idade não proíbe."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-59": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Ela já respondeu à vacina. Não há motivo para refazer o esquema.",
+   "B": "Quem tem resposta comprovada não precisa de reforço depois do acidente.",
+   "C": "A imunoglobulina é para quem não tem proteção, como a pessoa não vacinada ou que não respondeu à vacina.",
+   "D": "Vacina com imunoglobulina é a conduta para quem não foi vacinado.",
+   "E": "Certa. Vacinação completa com resposta adequada já protege, mesmo com paciente-fonte portador do vírus."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-60": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Todos os cinco itens valem 1 ponto: sem ascite, sem encefalopatia, albumina acima de 3,5, bilirrubina abaixo de 2 e INR abaixo de 1,7. Total 5, classe A.",
+   "B": "Para somar 7 seria preciso ter alguma alteração, e 7 já é classe B.",
+   "C": "Não há ascite, encefalopatia nem exames alterados que levem a 9 pontos.",
+   "D": "10 pontos indicariam doença avançada, o oposto do caso.",
+   "E": "8 pontos seriam classe B, e não C. E o paciente soma só 5."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-61": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O exame indicado para confirmar é a sorologia com IgM, e não um teste rápido.",
+   "B": "O teste molecular não é o marcador sorológico pedido nem o exame de rotina.",
+   "C": "A IgG indica infecção antiga ou vacina. Sozinha, não mostra doença recente.",
+   "D": "Certa. A IgM contra o vírus A aparece na fase aguda e confirma a infecção recente.",
+   "E": "A IgE está ligada a alergias, e não ao diagnóstico de hepatite."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-62": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Uma dose por semana, durante três semanas, é esquema para outras infecções, como a donovanose.",
+   "B": "Certa. Os agentes mais comuns são o gonococo, tratado com ceftriaxona, e a clamídia, tratada com 1 g de azitromicina.",
+   "C": "Só a ceftriaxona trata o gonococo, mas deixa a clamídia sem cobertura.",
+   "D": "Aciclovir trata herpes, que causa vesículas e úlceras, e não pus na uretra.",
+   "E": "O metronidazol trata tricomoníase. Faltaria cobrir o gonococo."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-63": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A cândida é uma causa comum, mas as outras duas também são.",
+   "B": "A tricomoníase é comum, mas não é a única.",
+   "C": "Falta a Trichomonas vaginalis, também citada no protocolo.",
+   "D": "Falta a Candida albicans, causa muito frequente de corrimento com coceira.",
+   "E": "Certa. Candidíase, vaginose por Gardnerella e tricomoníase são as três causas mais comuns."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-64": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Os bloqueadores de canal de cálcio causam mais inchaço nas pernas e dor de cabeça.",
+   "B": "Certa. A tosse seca e o angioedema são típicos dessa classe, por causa do acúmulo de bradicinina. São exemplos captopril e enalapril.",
+   "C": "Os diuréticos de alça causam perda de potássio e de líquido.",
+   "D": "Os betabloqueadores causam pulso lento, broncoespasmo e cansaço.",
+   "E": "Os de ação central causam sonolência e boca seca."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-65": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Hipopotassemia com nódulo na adrenal aponta para hiperaldosteronismo (4), e não para doença do rim (2).",
+   "B": "O primeiro achado não é da artéria renal (3). O nódulo é na adrenal.",
+   "C": "As duas últimas foram trocadas: ureia e creatinina altas com anemia são da doença do rim (2), e o sopro abdominal é da artéria renal (3).",
+   "D": "Certa. Nódulo adrenal: 4. Ronco e sonolência: 1. Anemia e creatinina alta: 2. Sopro e rins de tamanhos diferentes: 3.",
+   "E": "O nódulo adrenal não tem relação com a apneia do sono (1), que aparece no segundo item."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-66": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Idade abaixo de 60 anos é uma das situações previstas na diretriz.",
+   "B": "Diabetes na gravidez anterior aumenta o risco e está na lista.",
+   "C": "A síndrome metabólica com hipertensão está na lista.",
+   "D": "IMC acima de 35 está na lista.",
+   "E": "Certa. É a exceção: a diretriz fala em glicemia de jejum acima de 110 mg/dL, e não a partir de 100."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-67": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O valor mínimo adotado é de 5% do peso. Já traz ganho na prevenção do diabetes, e perder mais ajuda mais.",
+   "B": "7% foi a meta de um grande estudo americano de prevenção, e não o mínimo aqui pedido.",
+   "C": "10% traz mais benefício, mas não é o mínimo recomendado.",
+   "D": "12% está acima do mínimo recomendado.",
+   "E": "15% é meta de tratamento da obesidade mais intensa, e não o mínimo para prevenção."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-68": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O rastreamento é anual, mas usa os dois exames, a albumina e a taxa de filtração, e não um ou outro.",
+   "B": "A frequência é anual, e a taxa de filtração se calcula com a creatinina do sangue, e não com a ureia da urina.",
+   "C": "A coleta de 24 horas não é exigência. Basta uma amostra.",
+   "D": "Certa. A amostra isolada de urina é suficiente e bem mais prática que juntar urina o dia todo.",
+   "E": "É o contrário: a amostra isolada tem boa correlação com a urina de 24 horas."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-69": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Abaixo de 5,7% é o valor de quem não tem diabetes.",
+   "B": "6,5% é o valor usado para o diagnóstico. Como meta geral, aumentaria o risco de hipoglicemia.",
+   "C": "Certa. Abaixo de 7% é a meta geral, por reduzir danos aos olhos, rins e nervos.",
+   "D": "7,5% é meta menos rígida, para casos individuais.",
+   "E": "8% é aceito em idosos frágeis ou com outras doenças, e não para todos."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-70": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Catarro crônico aponta mais para bronquite crônica ou bronquiectasia.",
+   "B": "Barulho ao puxar o ar sugere problema na laringe ou na traqueia.",
+   "C": "Tontura e formigamento junto com falta de ar sugerem respiração acelerada por ansiedade.",
+   "D": "Dor no peito leva a pensar em outras causas.",
+   "E": "Certa. Chiado e aperto no peito, que vão e voltam, são sintomas típicos da asma."
+  },
+  "em": "2026-12-28"
+ },
  "90940837b698-71": {
   "resposta": "C",
   "motivos": {
@@ -7,6 +216,215 @@
    "C": "A espirometria mede a limitação ao fluxo expiratório e ajuda a documentar sua variação. Por isso serve tanto ao diagnóstico quanto ao acompanhamento.",
    "D": "Confirmar a obstrução não basta para separar asma com obstrução fixa de DPOC, porque as duas podem ter resultado parecido. A distinção depende também da história clínica e de outros exames.",
    "E": "A sobreposição entre asma e DPOC é reconhecida pelo conjunto de dados clínicos e exames. A espirometria sozinha não é determinante para esse diagnóstico."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-72": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Nenhum dos quatro critérios está alterado: poucos sintomas de dia, nenhum à noite, pouco remédio de resgate e vida normal.",
+   "B": "Seria parcialmente controlada com um ou dois critérios alterados.",
+   "C": "Não controlada exige três ou quatro critérios alterados.",
+   "D": "O questionário mede controle. Não diz se a asma é alérgica nem se é grave.",
+   "E": "\"Eosinofílica\" é um tipo de inflamação, que o questionário não avalia."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-73": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O tempo de 7 dias foi abandonado porque cura menos.",
+   "B": "Dez dias ainda é menos eficaz do que o recomendado no consenso.",
+   "C": "Certa. O IV Consenso indica a terapia tríplice por 14 dias, que aumenta a chance de eliminar a bactéria.",
+   "D": "Falta a amoxicilina, e o tempo é curto.",
+   "E": "O tempo está certo, mas falta a claritromicina."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-74": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Náuseas e vômitos não fazem parte dos critérios.",
+   "B": "Eructação excessiva não é critério, e faltam a plenitude e a saciedade precoce.",
+   "C": "Pirose e regurgitação sugerem refluxo.",
+   "D": "Certa. São os quatro sintomas dos critérios de Roma: plenitude após comer, saciedade precoce, dor e queimação no epigástrio.",
+   "E": "Hemorragia é sinal de alarme. Indica doença orgânica, e não funcional."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-75": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Soro e anti-histamínico são apoio. O que salva é a adrenalina, dada primeiro.",
+   "B": "O corticoide demora horas para agir e não é o tratamento imediato.",
+   "C": "Mudar a dose não resolve: corticoide não substitui a adrenalina.",
+   "D": "A dose está dez vezes maior que a correta. 3 a 5 mL dessa solução seriam perigosos.",
+   "E": "Certa. A adrenalina é o primeiro tratamento, de 0,3 a 0,5 mL da solução 1:1.000, com repetição se preciso."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-76": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Descreve a onda T normal.",
+   "B": "Certa. O potássio alto deixa a onda T pontuda, estreita e alta, em forma de tenda.",
+   "C": "Alterações da onda T em V1 e V2 não são o sinal típico de potássio alto.",
+   "D": "Onda T negativa de V1 a V4 faz pensar em isquemia ou em sobrecarga do lado direito.",
+   "E": "Onda T achatada é sinal de potássio baixo."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-77": {
+  "resposta": "C",
+  "motivos": {
+   "A": "50 a 100 ms é a faixa da duração do QRS.",
+   "B": "100 a 150 ms é pouco para o QT, que cobre toda a contração e o relaxamento dos ventrículos.",
+   "C": "Certa. O QT corrigido normal fica, em geral, entre 300 e 440 ms.",
+   "D": "Acima de 500 ms, há risco alto de arritmia grave.",
+   "E": "650 a 740 ms seria um alongamento extremo."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-78": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A furosemida faz perder potássio. Ela causa hipocalemia, e não hipercalemia.",
+   "B": "O ciprofloxacino pode alongar o QT, mas a furosemida não aumenta o potássio.",
+   "C": "A cloroquina alonga o QT, mas a primeira parte está errada, porque a furosemida baixa o potássio.",
+   "D": "A amiodarona alonga o QT, mas a furosemida elimina potássio pela urina.",
+   "E": "Certa. A espironolactona poupa potássio e pode elevá-lo. A eritromicina pode alongar o QT."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-79": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Obras têm entulho e tijolos, mas não são o único lugar de risco.",
+   "B": "Caixas de frutas e legumes abrigam escorpiões, mas os outros grupos também se expõem.",
+   "C": "Falta o grupo que lida com animais e trabalha no campo.",
+   "D": "Falta a construção civil, um dos grupos de maior exposição.",
+   "E": "Certa. Quem mexe em entulho, em caixas de hortifrúti ou trabalha com animais e em campo tem mais contato com o escorpião."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-80": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Vômitos são sinal de caso moderado ou grave, mais comum em crianças.",
+   "B": "A sudorese pode aparecer, mas não é o principal sintoma.",
+   "C": "Os pelos arrepiados podem surgir no local, mas nem sempre.",
+   "D": "Certa. A dor forte e imediata no local é o sintoma principal e está presente em quase todos os casos.",
+   "E": "Vermelhidão e inchaço costumam ser discretos."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-81": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Dores no corpo e nas juntas são sintomas comuns da dengue, sem indicar gravidade.",
+   "B": "Certa. Dor na barriga, intensa ou à palpação, é sinal de alarme: pode indicar perda de líquido dos vasos.",
+   "C": "Petéquias fazem parte dos sintomas da definição de caso. O sinal de alarme é o sangramento de mucosa.",
+   "D": "A prova do laço ajuda na suspeita, mas não é sinal de alarme.",
+   "E": "Náuseas e vômitos são comuns. O alarme são os vômitos persistentes."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-82": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Enzimas do fígado acima de 1.000 mostram dano grave de órgão, um dos critérios de dengue grave.",
+   "B": "A queda dos leucócitos é comum na dengue sem gravidade.",
+   "C": "Petéquias aparecem em casos leves.",
+   "D": "As manchas na pele são sintoma comum da doença.",
+   "E": "A prova do laço positiva entra na suspeita, e não na gravidade."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-83": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Glóbulos grandes sugerem falta de vitamina B12 ou de folato.",
+   "B": "Na falta de ferro, o VCM cai, o RDW sobe e a saturação fica baixa.",
+   "C": "Certa. Faltando ferro, os glóbulos ficam pequenos (VCM), pálidos (HCM) e de tamanhos variados (RDW), com pouca transferrina carregada.",
+   "D": "Valores normais não combinam com anemia por falta de ferro já instalada.",
+   "E": "O VCM e a saturação estão certos, mas o HCM cai e o RDW aumenta."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-84": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Em homens nessa idade, a perda de sangue pelo tubo digestivo é a causa mais comum. É preciso investigar, inclusive câncer de intestino.",
+   "B": "Sangrar pelo pulmão a ponto de faltar ferro é raro.",
+   "C": "A retirada do estômago reduz a absorção, mas é bem menos comum.",
+   "D": "Na hemólise, o ferro costuma ser reaproveitado pelo corpo.",
+   "E": "A doença renal causa anemia principalmente por falta de eritropoetina."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-85": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Falta o telemonitoramento, também previsto no artigo 5º.",
+   "B": "O telediagnóstico é só uma das modalidades.",
+   "C": "Certa. As três constam do artigo 5º, junto com teleconsulta, teleinterconsulta, telecirurgia e teleconsultoria.",
+   "D": "A teletriagem é prevista, mas não sozinha.",
+   "E": "O telemonitoramento é previsto, mas não é o único."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-86": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A segunda é falsa: a consulta presencial continua a ser a referência.",
+   "B": "A primeira é verdadeira: é a definição de teleconsulta da resolução.",
+   "C": "A segunda é falsa, e a terceira é verdadeira.",
+   "D": "Certa. A teleconsulta é a consulta a distância, o padrão de referência é o presencial, e nas doenças crônicas a consulta presencial deve ocorrer no máximo a cada 180 dias.",
+   "E": "A primeira e a terceira são verdadeiras."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-87": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A Vigilância em Saúde é só uma parte das ações.",
+   "B": "A Vigilância Epidemiológica acompanha doenças e é um dos campos do sistema.",
+   "C": "A Farmacovigilância acompanha efeitos de medicamentos.",
+   "D": "Certa. É a definição do SUS no artigo 4º da Lei 8.080/1990.",
+   "E": "O Programa de Saúde da Família é uma estratégia dentro do SUS."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-88": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A lei diz que a iniciativa privada pode participar do SUS em caráter complementar (art. 4º, § 2º).",
+   "B": "A lei não fala em participação permanente. Ela ocorre quando a rede pública não basta.",
+   "C": "A prioridade é do serviço público.",
+   "D": "O papel principal é do poder público, e não do privado.",
+   "E": "A participação segue regras e contrato. Não é livre de limites."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-89": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. São os cinco critérios do ATP III: pressão, cintura, glicemia, triglicerídeos e HDL. Três alterados fecham o diagnóstico.",
+   "B": "Fumar e beber são fatores de risco, mas não critérios. Faltam a cintura e o HDL.",
+   "C": "O ATP III usa a cintura, e não o IMC, e não inclui o álcool.",
+   "D": "O IMC, o sedentarismo e o LDL não são critérios.",
+   "E": "O ácido úrico e o LDL não entram na definição."
+  },
+  "em": "2026-12-28"
+ },
+ "90940837b698-90": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A faixa indicada na época era de 50 a 69 anos, como está no cartaz.",
+   "B": "Começar aos 40 não era a recomendação do Ministério da Saúde para o rastreamento.",
+   "C": "O intervalo recomendado era de dois anos, e não anual.",
+   "D": "Três anos não era o intervalo recomendado.",
+   "E": "Certa. O cartaz segue a orientação do INCA na data da prova: 50 a 69 anos, a cada dois anos."
   },
   "em": "2026-12-28"
  }
