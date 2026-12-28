@@ -15,8 +15,19 @@ for (const line of read('_redirects').trim().split(/\r?\n/)) {
 }
 const html = read('public/index.html')
 const bank = read('public/'+html.match(/src="\/(acervo-[a-f0-9]+\.js)"/)[1])
-const books = JSON.parse(bank.slice(bank.indexOf('{'),bank.lastIndexOf('}')+1)).books
+const {books,topics} = JSON.parse(bank.slice(bank.indexOf('{'),bank.lastIndexOf('}')+1))
 for (const book of books) assert(catalog['/cadernos/'+book.id+'.pdf'], 'Caderno ausente: '+book.id)
+const seen = new Set()
+for (const b of books) {
+ assert(b.board && b.year && b.rows.length && b.letters, 'Metadados ausentes: '+b.id)
+ for (const [n,answer,page,t] of b.rows) {
+  const id=b.id+'-'+n
+  assert(!seen.has(id),'Questão repetida: '+id)
+  seen.add(id)
+  assert(answer && b.letters.includes(answer) && topics[t] && Number(page)>0,'Gabarito, tema ou página inválidos: '+id)
+ }
+}
+console.log(seen.size+' questões com referência de tema, página e gabarito')
 const pathUtil = require('node:path')
 const routes = ["marcenaria","cc-arq-office","dicadavizinha","naokius","paraguay-house","presidente-prudente-house","ugc","white-house-apartment","marcenaria/studio"]
 for (const dir of routes) {
@@ -29,7 +40,9 @@ for (const dir of routes) {
   }
 }
 for(const name of fs.readdirSync('public',{recursive:true})){
- const meta = fs.statSync(pathUtil.join('public',name))
+ assert(!/(^|[\\/])(?:\.git|\.env(?:\..*)?|node_modules)(?:[\\/]|$)|\.(?:pem|key|sql|sqlite|bak|pfx|dump)$/i.test(name),'Arquivo privado: '+name)
+ const meta = fs.lstatSync(pathUtil.join('public',name))
+ assert(!meta.isSymbolicLink(),'Link simbólico: '+name)
  if(meta.isFile())assert(meta.size<=25*1024*1024,'Arquivo acima do limite do Pages: '+name)
 }
 console.log('Rotas verificadas',routes)
@@ -41,7 +54,11 @@ out('_headers',`/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: no-referrer
   Content-Security-Policy: frame-ancestors 'self'; base-uri 'self'; object-src 'none'
+/versao.json
+  Cache-Control: no-store
 https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+https://:preview.arcoslab.pages.dev/*
   X-Robots-Tag: noindex
 `)
 // Keep authentication on its original host during the front-end staging phase.
@@ -51,5 +68,8 @@ const end = html.indexOf(' for(const url of (appService?',start)
 assert(start>0 && end>start)
 const page = (html.slice(0,start)+html.slice(end)).replace("appService?[b.url]:['/cadernos/'+b.id+'.pdf',b.url]", "['/cadernos/'+b.id+'.pdf',b.url]")
 assert(page.includes("for(const url of (['/cadernos/"))
+const rev=process.env.CF_PAGES_COMMIT_SHA || 'local'
+assert(/^(?:local|[a-f0-9]{40})$/.test(rev))
+out('versao.json',JSON.stringify({versao:rev.slice(0,12),questoes:seen.size,cadernos:books.length}))
 out('index.html',page.replace('<title>','<meta name="generator" content="Arcos Lab · Cloudflare Pages"><title>'))
 console.log(books.length+' cadernos validados')
