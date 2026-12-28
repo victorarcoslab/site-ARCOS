@@ -461,14 +461,63 @@ button.primary:hover:not(:disabled),header .actions .primary:hover{background:va
 #vTopics .vOpts .good{background:var(--acid);color:var(--ink);border-color:#31734e}
 #vTopics .vOpts .bad{background:#ffe2d6;color:#882b10;border-color:#ba4a24}
 #vTopics .vOpts button:disabled{opacity:1}
-#vTopics iframe{width:100%;height:58vh;border:1px solid var(--line);border-radius:12px;margin-top:12px}
+#vTopics .vNative{max-width:820px;margin-inline:auto}
+#vTopics .vNative h2{margin:22px 0 6px}
+#vTopics .vMeta,#vTopics .vOriginal{color:#51665e;font-size:14px;line-height:1.5}
+#vTopics .vOriginal{display:inline-block;margin-top:20px;text-underline-offset:4px}
+#vTopics .vChecked{margin:22px 0 0;border-top:1px solid var(--line);padding-top:18px}
+#vTopics .vBody{margin:22px 0 0;border-top:1px solid var(--line);padding-top:18px;font:400 17px/1.7 system-ui,sans-serif;color:#20372f}
+#vTopics .vBody p{margin:0 0 16px;font:inherit;color:inherit;max-width:none;white-space:pre-line}
+#vTopics .vBody aside{border-left:3px solid #7fa889;padding:14px 19px 1px;background:#f5f7f2;margin-bottom:20px}
+#vTopics .vBody h3{font:650 16px/1.4 system-ui,sans-serif;margin:24px 0 12px}
+#vTopics .vBody canvas{width:100%;height:auto;display:block;max-width:680px;margin:0 auto}
+#vTopics .vBody .vOpts{display:grid;gap:10px}
+#vTopics .vBody .vOpts button{width:100%;height:auto;display:flex;align-items:flex-start;text-align:left;gap:14px;color:var(--ink);font:400 16px/1.55 system-ui,sans-serif;padding:15px;border:1px solid #cedbd3;border-radius:14px;background:#fff;white-space:normal}
+#vTopics .vBody .vOpts button span{flex:1;min-width:0;padding:3px 0}
+#vTopics .vBody .vOpts button b{display:grid;place-items:center;flex:0 0 32px;height:32px;font:650 15px system-ui;border-radius:50%;background:#ecf2ee;color:var(--ink)}
+#vTopics .vBody button:is(:focus-visible,:hover):enabled{border-color:#26604b;box-shadow:0 0 0 1px #26604b}
+#vTopics .vBody .vOpts .good{border-color:#47835f;background:#eef9e4}
+#vTopics .vBody .vOpts .good b{color:white;background:#22604c}
+#vTopics .vBody .vOpts .bad{background:#fff3eb;border-color:#c56646}
+#vTopics .vBody .vOpts .bad b{background:#9d411f;color:white}
+#vTopics .vBody .vShort{display:flex;gap:7px}
+#vTopics .vBody .vShort button{width:auto;padding:5px}
+#vTopics .vFile{cursor:pointer;text-decoration:underline;font-size:15px}
+@media(max-width:540px){#vTopics .vBody .vOpts:not(.vShort) button{padding:11px;gap:10px}#vTopics .vBody{font-size:16px}#vTopics .vBody .vShort button{padding:3px}}
+#vTopics .vBody .vSwitch{font:500 13px system-ui;color:#48685b;background:transparent;width:auto;border:0;padding:4px 0;margin:6px 0 0;text-decoration:underline;text-underline-offset:3px}
+#vTopics .vBody [hidden]{display:none!important}
+#vTopics .vNative progress{accent-color:#36795e;height:6px;width:100%}
+#vTopics .vBody p{font-size:clamp(16px,1.4vw,18px);line-height:1.7}
+
 #vTopics .vRunActions{justify-content:space-between;margin-top:14px}
 #vTopics .vRunActions button{margin:0}
 #vTopics select{max-width:100%;margin:8px 0}
 #vTopics .vPdf{display:inline-block;background:var(--acid);color:var(--ink);padding:10px 16px;border-radius:22px;font-weight:bold;text-decoration:none}
 #vTopics .vResult{margin:15px 0;line-height:1.45}
 @media(max-width:480px){#vModes button{flex:1;padding:10px 5px;font-size:13px}.vFilters button{font-size:13px;padding:8px 10px}#vTopics .vOpts{gap:5px}#vTopics .vOpts button{width:39px;height:39px}}
-</style><dialog id="studySheet" aria-labelledby="formTitle"><div class=dhead><h2 id=formTitle>Meu plano</h2><button aria-label="Fechar" onclick="el('studySheet').close()">×</button></div><form id=workForm></form></dialog><header><strong><img class="labLogo" width="191" height="30" alt="Arcos Lab" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20603%2096%22%20width%3D%22603%22%20height%3D%2296%22%20role%3D%22img%22%20aria-label%3D%22Arcos%20Lab%22%3E%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23143E36%22%20stroke-width%3D%2211.2%22%20stroke-linecap%3D%22butt%22%20d%3D%22M6%2094V50a44%2044%200%200%201%2088%200V94M26%2094V50a24%2024%200%200%201%2048%200V94M50%2094V50%22%2F%3E%3Cg%20transform%3D%22translate(126%2012)%22%3E%3Cg%20fill-rule%3D%22evenodd%22%20fill%3D%22%23143E36%22%3E%3Cpath%20transform%3D%22translate(0%200)%22%20d%3D%22M0%2072V31C0%2011%2012.6%20-1%2032%20-1S64%2011%2064%2031V72H48.5V53H15.5V72ZM15.5%2040H48.5V30C48.5%2018.6%2042%2013%2032%2013S15.5%2018.6%2015.5%2030Z%22%2F%3E%3Cpath%20transform%3D%22translate(73%200)%22%20d%3D%22M0%2072V18H14V27.3Q18.8%2016%2033.3%2017.2V32C20%2030.8%2015%2036.4%2015%2048.6V72Z%22%2F%3E%3Cpath%20transform%3D%22translate(108%200)%22%20d%3D%22M53.7%2033.3L41.1%2039.3C39.1%2033.8%2035.1%2030%2028.2%2030C20.1%2030%2014.8%2036.2%2014.8%2045S20.1%2060%2028.2%2060C35.1%2060%2039.1%2056.2%2041.1%2050.7L53.7%2056.7C49.4%2067.1%2040.7%2073.3%2028.1%2073.3C11.6%2073.3%200%2061.4%200%2045S11.6%2016.7%2028.1%2016.7C40.7%2016.7%2049.4%2022.9%2053.7%2033.3Z%22%2F%3E%3Cpath%20transform%3D%22translate(164%200)%22%20d%3D%22M0%2045C0%2028.9%2012.3%2016.7%2029%2016.7S58%2028.9%2058%2045S45.7%2073.3%2029%2073.3S0%2061.1%200%2045ZM14.8%2045C14.8%2054%2020.5%2060.1%2029%2060.1S43.2%2054%2043.2%2045S37.5%2029.9%2029%2029.9S14.8%2036%2014.8%2045Z%22%2F%3E%3Cpath%20transform%3D%22translate(225%200)%22%20d%3D%22M0%2056.7L13.5%2053.9C14.9%2059.3%2019.3%2062.2%2025%2062.2C30%2062.2%2033%2060.4%2033%2057.2C33%2048.6%202%2054.7%202%2033.9C2%2023.5%2011.2%2016.7%2024%2016.7C36%2016.7%2044.3%2022%2046.8%2032.2L33.7%2035.1C32.5%2030.7%2028.8%2027.8%2023.5%2027.8C19.1%2027.8%2016.3%2029.7%2016.3%2032.5C16.3%2041.5%2047.8%2035.4%2047.8%2055.7C47.8%2066.7%2038.9%2073.3%2024.4%2073.3C11.5%2073.3%202.2%2067.1%200%2056.7Z%22%2F%3E%3Cpath%20transform%3D%22translate(299%200)%22%20d%3D%22M0%200H15.6V58H49V72H0Z%22%2F%3E%3Cpath%20transform%3D%22translate(351%200)%22%20d%3D%22M0%2045C0%2028.1%2010.9%2016.7%2025.6%2016.7C33.7%2016.7%2040%2020%2043.5%2025.1V18H57.8V72H43.5V64.9C40%2070%2033.7%2073.3%2025.6%2073.3C10.9%2073.3%200%2061.9%200%2045ZM14.9%2045C14.9%2053.8%2020.7%2060%2029.1%2060S43.6%2053.8%2043.6%2045S37.5%2030%2029.1%2030S14.9%2036.2%2014.9%2045Z%22%2F%3E%3Cpath%20transform%3D%22translate(417%200)%22%20d%3D%22M0%2072V-2H15V24.7C18.7%2019.8%2024.8%2016.7%2032.5%2016.7C47.2%2016.7%2058%2028.1%2058%2045S47.2%2073.3%2032.5%2073.3C24.4%2073.3%2018.2%2070%2014.5%2064.9V72ZM14.4%2045C14.4%2053.8%2020.4%2060%2028.8%2060S43.2%2053.8%2043.2%2045S37.2%2030%2028.8%2030S14.4%2036.2%2014.4%2045Z%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E"></strong><div class=actions><button onclick="home()">Concursos</button><button onclick="library()">Questões</button><button class=primary onclick="choosePlan()">Meu plano</button><button id=accountBtn onclick="accountDialog()">Entrar</button></div></header><div id=accountBar><button id=resumeBtn class=textlink hidden onclick="resumeStudy()">Continuar de onde parei →</button><button id=syncLabel class=textlink onclick="accountDialog()">Verificando sessão…</button></div>
+#bHelp{width:min(650px,94vw);max-height:88dvh;overflow:auto;padding:0;border:0;border-radius:20px;color:var(--ink)}
+#bHelp .dhead{position:sticky;top:0;background:#fff;z-index:2}#bHelp .dbody{padding:18px 24px 26px;overflow-wrap:anywhere}#bHelp p{line-height:1.65;font-size:15px}#bHelp a,.bReport{color:#205444;text-decoration:underline;text-underline-offset:3px}
+#accountBar{flex-wrap:wrap;gap:8px}#accountBar .bHelpBtn,.bReport{font:500 13px system-ui;display:inline-block;margin:10px 0}
+#vTopics .bl .bStats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:18px 0}
+.bl .bStats div{background:#edf3eb;border-radius:13px;padding:clamp(8px,1.6vw,18px);font:500 13px system-ui}
+.bl .bStats strong{display:block;font:500 clamp(20px,3.6vw,34px) Georgia;margin-bottom:6px}
+.bl progress{width:100%;accent-color:#215944}.bl #bGoal,.bl .bFlex,.bTimer{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:16px 0}.bl #bCount{width:85px}
+.bl #bGoal button,.bl .bFlex button,.bTimer button{margin:0;width:auto}.bl .bFlex label{display:grid;gap:3px}.bTimer{justify-content:space-between;background:#eff6df;padding:10px 16px;border-radius:14px;font-weight:bold;font-variant-numeric:tabular-nums}
+#vTopics .bl .bLog{display:flex;gap:10px;background:white;justify-content:space-between;text-align:left;align-items:center;width:100%;border-radius:10px;padding:14px;margin:8px 0}
+.bl .bLog small{display:block;color:#4c655d;font-weight:400;margin-top:5px}.bl .bLog b{font-size:13px}.bl .bLog:hover{background:#f0f7ea!important}
+#vModes{flex-wrap:wrap}#vModes button{min-width:min-content}#vTopics .vOriginal{margin-right:18px}
+@media(max-width:520px){#vModes button{min-width:100px}#accountBar .bHelpBtn{margin:0}#vTopics .bl .bStats{gap:5px}.bl .bLog{font-size:14px}#bHelp .dbody{padding:12px 17px}}.bComment{margin:18px 0;padding:16px;background:#f5f8f2;border-radius:14px}.bComment details{border-top:1px solid #ccdbcf;padding:10px 0}.bComment summary{cursor:pointer;font-weight:bold}.bComment p{font-weight:400;line-height:1.65;color:var(--ink)}
+</style><dialog id="studySheet" aria-labelledby="formTitle"><div class=dhead><h2 id=formTitle>Meu plano</h2><button aria-label="Fechar" onclick="el('studySheet').close()">×</button></div><form id=workForm></form></dialog><header><strong><img class="labLogo" width="191" height="30" alt="Arcos Lab" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20603%2096%22%20width%3D%22603%22%20height%3D%2296%22%20role%3D%22img%22%20aria-label%3D%22Arcos%20Lab%22%3E%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23143E36%22%20stroke-width%3D%2211.2%22%20stroke-linecap%3D%22butt%22%20d%3D%22M6%2094V50a44%2044%200%200%201%2088%200V94M26%2094V50a24%2024%200%200%201%2048%200V94M50%2094V50%22%2F%3E%3Cg%20transform%3D%22translate(126%2012)%22%3E%3Cg%20fill-rule%3D%22evenodd%22%20fill%3D%22%23143E36%22%3E%3Cpath%20transform%3D%22translate(0%200)%22%20d%3D%22M0%2072V31C0%2011%2012.6%20-1%2032%20-1S64%2011%2064%2031V72H48.5V53H15.5V72ZM15.5%2040H48.5V30C48.5%2018.6%2042%2013%2032%2013S15.5%2018.6%2015.5%2030Z%22%2F%3E%3Cpath%20transform%3D%22translate(73%200)%22%20d%3D%22M0%2072V18H14V27.3Q18.8%2016%2033.3%2017.2V32C20%2030.8%2015%2036.4%2015%2048.6V72Z%22%2F%3E%3Cpath%20transform%3D%22translate(108%200)%22%20d%3D%22M53.7%2033.3L41.1%2039.3C39.1%2033.8%2035.1%2030%2028.2%2030C20.1%2030%2014.8%2036.2%2014.8%2045S20.1%2060%2028.2%2060C35.1%2060%2039.1%2056.2%2041.1%2050.7L53.7%2056.7C49.4%2067.1%2040.7%2073.3%2028.1%2073.3C11.6%2073.3%200%2061.4%200%2045S11.6%2016.7%2028.1%2016.7C40.7%2016.7%2049.4%2022.9%2053.7%2033.3Z%22%2F%3E%3Cpath%20transform%3D%22translate(164%200)%22%20d%3D%22M0%2045C0%2028.9%2012.3%2016.7%2029%2016.7S58%2028.9%2058%2045S45.7%2073.3%2029%2073.3S0%2061.1%200%2045ZM14.8%2045C14.8%2054%2020.5%2060.1%2029%2060.1S43.2%2054%2043.2%2045S37.5%2029.9%2029%2029.9S14.8%2036%2014.8%2045Z%22%2F%3E%3Cpath%20transform%3D%22translate(225%200)%22%20d%3D%22M0%2056.7L13.5%2053.9C14.9%2059.3%2019.3%2062.2%2025%2062.2C30%2062.2%2033%2060.4%2033%2057.2C33%2048.6%202%2054.7%202%2033.9C2%2023.5%2011.2%2016.7%2024%2016.7C36%2016.7%2044.3%2022%2046.8%2032.2L33.7%2035.1C32.5%2030.7%2028.8%2027.8%2023.5%2027.8C19.1%2027.8%2016.3%2029.7%2016.3%2032.5C16.3%2041.5%2047.8%2035.4%2047.8%2055.7C47.8%2066.7%2038.9%2073.3%2024.4%2073.3C11.5%2073.3%202.2%2067.1%200%2056.7Z%22%2F%3E%3Cpath%20transform%3D%22translate(299%200)%22%20d%3D%22M0%200H15.6V58H49V72H0Z%22%2F%3E%3Cpath%20transform%3D%22translate(351%200)%22%20d%3D%22M0%2045C0%2028.1%2010.9%2016.7%2025.6%2016.7C33.7%2016.7%2040%2020%2043.5%2025.1V18H57.8V72H43.5V64.9C40%2070%2033.7%2073.3%2025.6%2073.3C10.9%2073.3%200%2061.9%200%2045ZM14.9%2045C14.9%2053.8%2020.7%2060%2029.1%2060S43.6%2053.8%2043.6%2045S37.5%2030%2029.1%2030S14.9%2036.2%2014.9%2045Z%22%2F%3E%3Cpath%20transform%3D%22translate(417%200)%22%20d%3D%22M0%2072V-2H15V24.7C18.7%2019.8%2024.8%2016.7%2032.5%2016.7C47.2%2016.7%2058%2028.1%2058%2045S47.2%2073.3%2032.5%2073.3C24.4%2073.3%2018.2%2070%2014.5%2064.9V72ZM14.4%2045C14.4%2053.8%2020.4%2060%2028.8%2060S43.2%2053.8%2043.2%2045S37.2%2030%2028.8%2030S14.4%2036.2%2014.4%2045Z%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E"></strong><div class=actions><button onclick="home()">Concursos</button><button onclick="library()">Questões</button><button class=primary onclick="choosePlan()">Meu plano</button><button id=accountBtn onclick="accountDialog()">Entrar</button></div></header><dialog id="bHelp" aria-labelledby="bTitle" class="bl"><div class="dhead"><h2 id="bTitle">Ajuda e privacidade</h2><button type="button" aria-label="Fechar ajuda" onclick="el('bHelp').close()">×</button></div>
+<div class="dbody"><p>Arcos Lab · Versão de testes</p><h3>Precisa de ajuda?</h3><p>Para avisar sobre um erro ou pedir ajuda com sua conta, escreva para <a href="mailto:victor@arcoslab.com">victor@arcoslab.com</a>. Informe a prova e o número da questão. Nunca envie sua senha, código de acesso ou link de confirmação.</p>
+<details><summary>Diagnóstico desta aba</summary><p id="bHealth"></p><p>Contagem local das últimas dez falhas desta aba. Nenhum texto digitado ou senha é incluído. Para comunicar o problema, use o e-mail acima.</p></details><h3>Privacidade</h3><p>Responsável pelo Arcos Lab <strong>Victor Fioretti</strong>. Para atender solicitações de acesso, correção, portabilidade ou exclusão de dados, podemos precisar confirmar a titularidade da conta pelo e-mail cadastrado.</p>
+<p>Como visitante, suas respostas ficam neste navegador. Em um computador compartilhado, outras pessoas que usem o mesmo perfil do navegador podem vê-las. A importação de histórico de visitante para a conta exige confirmação.</p>
+<p>Com uma conta, usamos e-mail, nome de usuário e dados de autenticação para identificar você e permitir a recuperação de acesso. A senha de estudo é protegida por uma função de hash com salt. Usamos histórico, respostas, datas e metas para medir seu desempenho, retomar treinos e sincronizar o catálogo. Os arquivos que você seleciona no leitor ficam no seu dispositivo.</p>
+<p>Usamos armazenamento local, dados de sessão e cookies para manter a conta e salvar o progresso. A hospedagem e o serviço de autenticação podem processar endereço IP, horários e dados técnicos de requisições para operar o site, limitar tentativas e investigar falhas. A Cloudflare serve as páginas e a Netlify atende às contas. Durante a transição, o domínio pode ainda carregar páginas do GitHub Pages. O leitor de PDF pode consultar o CDN do Cloudflare e os sites das bancas. Esses fornecedores podem processar dados fora do Brasil.</p>
+<p>Os registros da conta são mantidos enquanto a conta estiver ativa. Para encerrar a conta, solicite a exclusão pelo e-mail acima. Podemos precisar manter registros específicos para cumprir obrigações legais ou proteger direitos. Para remover o histórico de visitante, limpe os dados deste site no navegador. Isso também pode apagar arquivos e progresso sem cópia.</p>
+<h3>Termos de uso</h3><p>O acesso de teste é gratuito. Use uma conta pessoal e mantenha os dados de acesso em sigilo. Se você é menor de idade, use o serviço com orientação do responsável. Não tente acessar dados de terceiros, automatizar cadastros ou redistribuir o acervo.</p>
+<p>O Arcos Lab é independente das bancas. Os materiais pertencem aos respectivos titulares. A leitura automática pode omitir símbolos ou imagens. Consulte os links oficiais para confirmar enunciados, gabaritos, editais e prazos. O desempenho mostrado serve para estudo e não representa nota oficial ou garantia de aprovação.</p>
+<p>Para correções ou solicitações de titulares de direitos, indique o material e sua origem no <a href="mailto:victor@arcoslab.com?subject=Acervo%20Arcos%20Lab">contato do acervo</a>.</p>
+</div></dialog><div id=accountBar><button class="textlink bHelpBtn" onclick="bHelpOpen()">Ajuda e privacidade</button><button id=resumeBtn class=textlink hidden onclick="resumeStudy()">Continuar de onde parei →</button><button id=syncLabel class=textlink onclick="accountDialog()">Verificando sessão…</button></div>
 <dialog id=authDialog aria-labelledby=authTitle>
 <div class=dhead><h2 id=authTitle>Entrar</h2><button aria-label="Fechar conta" onclick="closeAccount()">×</button></div>
 <div class=dbody>
@@ -510,7 +559,7 @@ button.primary:hover:not(:disabled),header .actions .primary:hover{background:va
 <div id=guestPanel hidden><p id=guestText></p><button onclick="importGuest()" id=importGuest>Copiar meu progresso de visitante</button></div>
 <button onclick="logoutAccount()" id=exitAccount>Sair da conta</button>
 </div></div>
-<p role=status id=authStatus></p>
+<button class="textlink" type="button" onclick="bHelpOpen()">Termos de uso e privacidade</button><p role=status id=authStatus></p>
 <a id=directLogin hidden href="https://arcoslab.netlify.app/#entrar" rel="noopener noreferrer">Acesso direto ao Arcos Lab ↗</a>
 <div id=authLinks><button class=textlink type=button id=toggleAuth onclick="accountDialog(authMode==='login'?'email':'login')">Criar conta</button>
 <button class=textlink type=button hidden id=oldAccess onclick="accountDialog(authMode==='link'?'register':'link')">Vincular conta antiga</button>
@@ -531,7 +580,7 @@ button.primary:hover:not(:disabled),header .actions .primary:hover{background:va
 </nav>
 <div id="vest" hidden>
 <section id="vestHero"><b class="tag">VESTIBULARES</b><h1 id="vestTitle" tabindex="-1"></h1><p id="vestLead"></p></section>
-<div id="vModes"><button id="vByTopic" onclick="vGo('temas')">Por assunto</button><button id="vByBook" onclick="vGo('provas')">Provas completas</button></div>
+<div id="vModes"><button id="vProgress" onclick="vGo('desempenho')">Desempenho</button><button id="vByTopic" onclick="vGo('temas')">Por assunto</button><button id="vByBook" onclick="vGo('provas')">Provas completas</button></div>
 <div id="vTopics"></div>
 <div id="vBooks"><div id="vestTools"><select id="vestSchool" aria-label="Instituição ou exame"></select><select id="vestYear" aria-label="Ano da edição"></select><small id="vestCount" role="status"></small></div>
 <div id="vestCards"></div></div>
@@ -653,7 +702,7 @@ button.primary:hover:not(:disabled),header .actions .primary:hover{background:va
 <button onclick="changeZoom('page')">Inteira</button><button onclick="changeZoom('focus')">Foco</button><button onclick="changeZoom('large')" aria-label="Ampliar">＋</button>
 </div>
 <div id=paper tabindex=0 role="region" aria-label="Página da prova"></div><small id=docHint></small></div>
-<div id=nativa></div><div id=answers></div><div id=feedback aria-live=polite></div><div id=explain></div><div id=forward></div><div id=quickNav></div></article></div><div><article id=total></article><article id=miniPlan></article></div></main>
+<div id=nativa></div><div id=answers></div><div id=bArchReport></div><div id=feedback aria-live=polite></div><div id=explain></div><div id=forward></div><div id=quickNav></div></article></div><div><article id=total></article><article id=miniPlan></article></div></main>
 <main id=report hidden><div><article><h2>Evolução de acertos</h2><div id=chart></div><p id=trend></p><small>Últimos 8 blocos de 5 respostas. A comparação usa blocos completos, incluindo repetições.</small></article><article><h2>Questões com mais erros</h2><div id=miss></div></article></div><div><article><h2>Por tema</h2><div id=stats></div><p id=focus></p><div id=train></div></article><article><h2>Histórico</h2><div id=history></div></article></div></main></div><aside id=status>Progresso salvo neste navegador.</aside><script src="/acervo-c243e795e52f.js"></script><script src="/resolucoes-07a247a69bbf.js"></script><script src="/questao.js"></script><script>
 const appService=['https://arcoslab.com','https://www.arcoslab.com'].includes(location.origin)?'https://arcoslab.netlify.app':''
 let account=null,authMode='login',authWorking=false,authReload=false,activeSync=null,syncTimer=null,booting=true
@@ -701,7 +750,7 @@ function mergeHistory(base,local){
   for(const row of [...a.study.sessions,...b.study.sessions])sessions.set(JSON.stringify(row),row)
   study.sessions=[...sessions.values()].sort((x,y)=>x.day-y.day)
  }
- return JSON.stringify({...a,...b,q,log,days:{...a.days,...b.days},study})
+ return JSON.stringify({...a,...b,q,log,days:{...a.days,...b.days},study,...(a.vest||b.vest?{vest:combineVest(a.vest,b.vest)}:{})})
 }
 function mergeCloud(remote){
  if(!remote||remote.id!==account.id)throw Error('A sessão mudou. Recarregue a página.')
@@ -744,7 +793,7 @@ async function syncNow(keepalive=false){
    }
    syncLabel('Progresso sincronizado');return true
   }catch(e){
-   syncLabel(e.status===401?'Sessão expirada · Entrar novamente':'Pendente · Tentar sincronizar',true)
+   betaIssue('conta');syncLabel(e.status===401?'Sessão expirada · Entrar novamente':'Pendente · Tentar sincronizar',true)
    if(e.status===401)sessionExpired=true
    return false
   }finally{activeSync=null}
@@ -759,7 +808,7 @@ function guestRecords(){
    const k='arcosProvas1-'+i,s=localStorage.getItem(k)
    if(!s)continue
    const row=JSON.parse(s)
-   if(row?.log?.length||row?.study?.sessions?.length)out[k]=s
+   if(row?.log?.length||row?.study?.sessions?.length||row?.vest?.events?.length||row?.vest?.goals&&Object.keys(row.vest.goals).length)out[k]=s
   }
   const goals=localStorage.getItem('arcosDailyPlan')
   if(goals)out.arcosDailyPlan=goals
@@ -1187,6 +1236,7 @@ function setupLibrary(){
  }
 }
 function route(where){
+ if(where!=='vest'){stopBetaClock();vSession=null}
  selectArea(where)
  for(let name of ['welcome','study','collection','imports','transit','revision','vest'])el(name).hidden=name!==where
  if(where!=='study')clearPaper()
@@ -1526,7 +1576,7 @@ function turnDay(){
 document.addEventListener('visibilitychange',turnDay);setInterval(turnDay,30000)
 
 function practice(t,id){regular();el('topic').value=t;view(false,true);next(id)}
-function save(){try{profileStore.setItem(key,JSON.stringify(db))}catch{el('status').textContent='Armazenamento indisponível. O progresso fica apenas nesta sessão.'}}
+function save(){try{if(key==='arcosProvas1-livre'){const past=readSaved('livre');if(past.vest)db.vest=combineVest(past.vest,db.vest)}profileStore.setItem(key,JSON.stringify(db))}catch{el('status').textContent='Armazenamento indisponível. O progresso fica apenas nesta sessão.'}}
 const pdfBase='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/'
 let pdfLib,activePaper,drawToken=0,zoomMode='focus',activeView=null
 function getCatalogPaper(id){
@@ -1601,6 +1651,7 @@ async function drawPage(p){
  el('prevPage').onclick=()=>drawPage(p-1)
  el('nextPage').onclick=()=>drawPage(p+1)
  el('linkPDF').href=pageLink(b.url,p)
+ el('bArchReport').replaceChildren(betaReport(label(q)+' · página '+p))
  el('returnPage').hidden=p===q.page
  box.innerHTML='<div class="loading">Abrindo a página '+p+' da prova…</div>'
  el('docHint').textContent='Use Foco para voltar à questão e as setas para consultar as páginas vizinhas.'
@@ -2222,7 +2273,7 @@ function extractItem(list,number,letters){
  let text=ordered.slice(start,end<0?undefined:end).map(w=>w.s).join(' ').replace(/\s+/g,' ').trim()
  if(letters==='CE'&&text.length<12)return ''
  if(text.length>5700)return ''
- return text
+ return cleanQuestionText(text)
 }
 function requestText(q,body){
  const how=q.book.letters==='CE'?'Avalie a afirmativa e explique por que o julgamento contrário está errado.':'Explique cada alternativa, na ordem '+q.book.letters.split('').join(', ')+'. Identifique o motivo do acerto ou do erro, com contas quando necessário.'
@@ -2380,7 +2431,7 @@ function report(t){
 }
 function clearQuestion(){
  el('explain').replaceChildren()
- for(const name of ['nativa','answers','feedback','forward','subject','question','count','quickNav'])el(name).replaceChildren()
+ for(const name of ['nativa','bArchReport','answers','feedback','forward','subject','question','count','quickNav'])el(name).replaceChildren()
  clearPaper();current=null
 }
 function pool(){
@@ -2428,6 +2479,7 @@ let nativeCard=null,nativeQuestion=null
 function showQuestion(q){
  nativeCard=nativeQuestion=null
  const b=q.book,here=()=>current===q.id
+ el('bArchReport').replaceChildren(betaReport(label(q)+' · página '+q.page))
  const mount=(data,note)=>{
   nativeQuestion=data
   el('reader').hidden=true
@@ -2535,13 +2587,108 @@ function vIndex(){
   return {id,title,group,lead,sub,body,example,trap,items,count}
  }).filter(l=>l.items.length)
 }
+function combineVest(a={},b={}){
+ const rows=new Map()
+ for(const e of [...(a.events||[]),...(b.events||[])]){
+  if(!e||!['medicina','administracao'].includes(e.area)||!Number.isSafeInteger(e.time)||!/^\d+-\d+$/.test(e.id)||!['respostas','espanhol'].includes(e.lang)||!/^[A-E]$/.test(e.pick)||![0,1].includes(e.ok))continue
+  rows.set([e.area,e.time,e.id,e.pick,e.lang].join('/'),e)
+ }
+ const goals={}
+ for(const area of ['medicina','administracao']){
+  const x=a.goals?.[area],y=b.goals?.[area]
+  const g=(x?.time||0)>(y?.time||0)?x:y
+  if(g&&Number.isInteger(g.n)&&g.n>0&&g.n<=300)goals[area]=g
+ }
+ const legacy={}
+ for(const bag of [a.legacy,b.legacy])for(const [id,row] of Object.entries(bag||{})){
+  if(/^\d+-\d+$/.test(id)&&[0,1].includes(row?.ok))legacy[id]={ok:row.ok}
+ }
+ return {legacy,goals,events:[...rows.values()].sort((x,y)=>x.time-y.time).slice(-8000)}
+}
+function vState(){
+ const state=readSaved('livre')
+ let legacy={}
+ try{legacy=JSON.parse(profileStore.getItem('arcosVestTemas1')||'{}')}catch{}
+ return combineVest({legacy},state.vest)
+}
+function vWrite(delta){
+ const root=readSaved('livre')
+ root.vest=combineVest(vState(),delta)
+ profileStore.setItem('arcosProvas1-livre',JSON.stringify(root))
+ if(typeof key!=='undefined'&&key==='arcosProvas1-livre'&&db)db.vest=root.vest
+}
 function vRead(){
  vSaved=true
- try{vCache=JSON.parse(profileStore.getItem('arcosVestTemas1')||'{}')||{}}catch{vCache={};vSaved=false}
+ const state=vState()
+ vCache={...state.legacy}
+ for(const e of state.events)if(e.area===examArea)vCache[e.id+(e.lang==='espanhol'?'-es':'')]=e
 }
-/* Inglês e espanhol são questões diferentes. O id antigo continua valendo para o inglês. */
 function vKey(q){return q.id+(q.language&&vLang==='espanhol'?'-es':'')}
 function vSeen(q){return !!vCache[vKey(q)]}
+let betaClock=0
+function stopBetaClock(){clearInterval(betaClock);betaClock=0}
+function betaDay(t){return Math.floor((t-10800000)/86400000)}
+function vPool(){
+ const map=new Map()
+ for(const l of vIndex())for(const q of l.items)if(!map.has(q.id))map.set(q.id,q)
+ return map
+}
+function vPanel(){
+ stopBetaClock()
+ const state=vState(),now=Date.now(),area=examArea
+ const events=state.events.filter(e=>e.area===area),last=events.slice(-20).reverse()
+ const today=events.filter(e=>betaDay(e.time)===betaDay(now)).length
+ const hits=events.reduce((a,e)=>a+e.ok,0)
+ const pool=vPool(),errors=[...pool.values()].filter(q=>vCache[vKey(q)]?.ok===0)
+ const goal=state.goals[area]?.n||10
+ const pct=events.length?Math.round(100*hits/events.length)+'%':'—'
+ el('vTopics').innerHTML='<article class="lessonArticle bl"><small>'+esc(examAreas[area])+'</small><h2>Meu desempenho</h2>'+
+ '<div class="bStats"><div><strong>'+today+' / '+goal+'</strong>Hoje</div><div><strong>'+pct+'</strong>Acertos</div><div><strong>'+errors.length+'</strong>Para revisar</div></div>'+
+ '<progress aria-label="Progresso de hoje" value="'+today+'" max="'+goal+'"></progress><form id="bGoal"><label>Meta diária <input required id="bCount" type="number" min="1" max="300" value="'+goal+'"></label><button>Salvar meta</button></form><p role="status" id="bNotice"></p>'+
+ '<button id="bErrors" '+(!errors.length?'disabled':'')+'>Caderno de erros · '+errors.length+'</button>'+
+ '<h3>Simulado com cronômetro</h3><p>Questões do catálogo, sem repetição nesta rodada. Você verá a correção ao final.</p><div class="bFlex"><label>Questões <select id="bSize"><option>5</option><option selected>10</option><option>20</option></select></label><label>Minutos <select id="bMinutes"><option>10</option><option selected>20</option><option>40</option><option>60</option></select></label><button class="primary" id="bStart">Começar</button></div>'+
+ '<h3>Histórico recente</h3><small>'+events.length+' respostas registradas nesta área. Treinos anteriores sem data contam apenas na revisão.</small>'+
+ (last.map((e,i)=>{const q=pool.get(e.id);return q?'<button class="bLog" data-review="'+i+'"><span>'+esc(q.paper.instituicao+' '+q.paper.ano+' · Questão '+q.n)+'<small>'+new Date(e.time).toLocaleString('pt-BR')+' · Marcou '+e.pick+'</small></span><b>'+(e.ok?'Acertou':'Revisar')+'</b></button>':''}).join('')||'<p>Responda uma questão para começar seu histórico.</p>')+'</article>'
+ el('bGoal').onsubmit=e=>{e.preventDefault();try{vWrite({goals:{[area]:{n:Number(el('bCount').value),time:Date.now()}}});vPanel();el('bNotice').textContent='Meta atualizada.'}catch{el('bNotice').textContent='Não foi possível salvar a meta.'}}
+ el('bErrors').onclick=()=>vRound(errors,'Caderno de erros')
+ el('bStart').onclick=()=>{
+  const a=[...pool.values()].filter(q=>q.index!==4&&q.index!==5)
+  for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}
+  vRound(a.slice(0,Number(el('bSize').value)),'Simulado',Number(el('bMinutes').value))
+ }
+ for(const btn of el('vTopics').querySelectorAll('[data-review]'))btn.onclick=()=>{
+  const e=last[btn.dataset.review];vLang=e.lang;vRound([pool.get(e.id)],'Revisão')
+ }
+}
+function vRound(items,title,minutes){
+ if(!items.length)return
+ vSession={l:{id:'desempenho',title},items,at:0,hits:0,graded:false,until:minutes?Date.now()+60000*minutes:0,review:[]}
+ vQuestion()
+}
+function vTimer(s){
+ stopBetaClock()
+ if(!s.until)return
+ const clock=document.createElement('div')
+ clock.className='bTimer'
+ clock.innerHTML='<span role="timer"></span><button type="button">Encerrar</button>'
+ el('vTopics').querySelector('progress').after(clock)
+ clock.querySelector('button').onclick=()=>{if(confirm('Encerrar o simulado e ver a correção?'))vSummary(s)}
+ const tick=()=>{
+  if(vSession!==s||!clock.isConnected||el('vest').hidden){stopBetaClock();return}
+  const n=Math.ceil((s.until-Date.now())/1000)
+  if(n<=0)return vSummary(s)
+  clock.querySelector('span').textContent=Math.floor(n/60)+':'+String(n%60).padStart(2,'0')+' restantes'
+ }
+ betaClock=setInterval(tick,500);tick()
+}
+function vSummary(s){
+ stopBetaClock();vSession=null
+ const total=s.items.length-(s.unavailable||0),missing=total-s.review.length
+ el('vTopics').innerHTML='<article class="lessonArticle bl"><h2>'+s.hits+' de '+total+' acertos</h2><p>'+missing+' em branco · '+(s.unavailable||0)+' indisponíveis, fora da nota</p>'+
+ s.review.map((r,i)=>'<button class="bLog" data-again="'+i+'"><span>'+esc(r.q.paper.instituicao+' · '+r.q.n)+'<small>Marcou '+r.pick+' · Gabarito '+r.answer+'</small></span><b>'+(r.pick===r.answer?'Acertou':'Revisar')+'</b></button>').join('')+'<button onclick="vGo(\'desempenho\')">Meu desempenho</button></article>'
+ for(const btn of el('vTopics').querySelectorAll('[data-again]'))btn.onclick=()=>{const r=s.review[btn.dataset.again];vLang=r.lang;vRound([r.q],'Revisão')}
+ el('vTopics').scrollIntoView({block:'start'})
+}
 function vHasText(q){return ArcosQuestao.tem('v'+q.index,q.n,q.language&&vLang==='espanhol'?'es':'')}
 let vOnlyText=false
 function vGo(part){
@@ -2551,12 +2698,14 @@ function vGo(part){
  el('vModes').scrollIntoView({block:'start'})
 }
 function vDisplay(part){
- vSession=null
+ stopBetaClock();vRead();vSession=null
  const books=part==='provas'
  el('vBooks').hidden=!books;el('vTopics').hidden=books
- el('vByTopic').setAttribute('aria-pressed',String(!books))
+ el('vProgress').setAttribute('aria-pressed',String(part==='desempenho'))
+ el('vByTopic').setAttribute('aria-pressed',String(!books&&part!=='desempenho'))
  el('vByBook').setAttribute('aria-pressed',String(books))
  el('vestLead').textContent=books?'Consulte os cadernos e gabaritos oficiais. Algumas provas são comuns a vários cursos.':'Escolha um assunto, revise os conceitos e treine com questões reais de vestibulares.'
+ if(part==='desempenho')return vPanel()
  if(books){el('vTopics').innerHTML='';renderExams();return}
  const lesson=vIndex().find(x=>x.id===part)
  if(lesson)vLesson(lesson)
@@ -2581,7 +2730,27 @@ function vLesson(l){
 }
 function vTextOption(l){
  const ready=l.items.filter(vHasText).length
- return ready&&ready<l.items.length?'<label class="qSomente"><input type="checkbox" '+(vOnlyText?'checked':'')+' onchange="vOnlyText=this.checked"><span>Somente as '+ready+' com texto completo na tela</span></label>':''
+ return ready&&ready<l.items.length?'<label class="qSomente"><input type="checkbox" '+(vOnlyText?'checked':'')+' onchange="vOnlyText=this.checked"><span>Somente as '+ready+' com texto conferido</span></label>':''
+}
+function vBookStart(i,number){
+ const p=examLists[examArea][i], index=examLists.medicina.findIndex(b=>b.prova===p.prova)
+ const [, ,pages,spanish]=vCatalog.find(row=>row[0]===index)
+ const items=Array.from(p.respostas,(answer,j)=>{
+  const n=(p.inicio||1)+j,alt=index<6?n-11:n-1
+  return {paper:p,index,n,j,page:pages[j],altPage:spanish[alt],language:!!spanish[alt],id:index+'-'+n}
+ }).filter(q=>p.respostas[q.j]!=='X')
+ const offset=items.findIndex(q=>q.n===number)
+ if(offset>0)items.push(...items.splice(0,offset))
+ vSession={l:{id:'provas',title:p.instituicao+' · '+p.ano},items,at:0,hits:0,graded:false}
+ el('vBooks').hidden=true;el('vTopics').hidden=false
+ vQuestion()
+}
+function vJump(k){
+ const s=vSession
+ if(s.graded||k<0||k>=s.items.length)return
+ if(s.l.id==='provas')s.items.push(...s.items.splice(s.at,k-s.at))
+ else s.items.splice(s.at,0,s.items.splice(k,1)[0])
+ vQuestion()
 }
 function vStart(id){
  const l=vIndex().find(l=>l.id===id),ready=l.items.filter(vHasText)
@@ -2589,12 +2758,296 @@ function vStart(id){
  vSession={l,items,at:0,hits:0,graded:false}
  vQuestion()
 }
-function vStartPaper(url){
- const items=[...new Map(vIndex().flatMap(l=>l.items).filter(q=>q.paper.prova===url&&vHasText(q)).map(q=>[q.n,q])).values()].sort((a,b)=>a.n-b.n)
- if(!items.length)return
- el('vBooks').hidden=true;el('vTopics').hidden=false
- vSession={l:{id:'provas',title:items[0].paper.instituicao+' '+items[0].paper.ano},items,at:0,hits:0,graded:false}
- vQuestion()
+// Coordinates in PDF points. Keep each column in reading order.
+function cleanQuestionText(value){
+ return value.replace(/[#＃](?:[\s\u200b-\u200f\ufeff]*[#＃]){2,}/gu,' ').replace(/[ \t]{2,}/g,' ').trim()
+}
+function vestLines(items,w,h,page,index){
+ const words=items.filter(x=>x.str?.trim()).map(x=>({x:x.transform[4],y:h-x.transform[5],s:x.str.trim().replace(/\u00ad/g,''),size:x.height||10,end:x.transform[4]+x.width})).filter(x=>x.y>h*.029&&x.y<h*.961&&x.x>=0&&x.x<w)
+ const wide=words.filter(x=>x.x<w*.42&&x.end>w*.56&&x.s.length>10).length
+ const columns=index<=3||index===13||(!wide&&index<6&&words.some(x=>x.x>=w*.49&&x.x<w*.62&&/^(?:quest|[a-e]\)|\([a-e]\))/i.test(x.s)))
+ const out=[]
+ for(let c=0;c<(columns?2:1);c++){
+  const col=words.filter(x=>!columns||Number(x.x>=w*.496)===c).sort((a,b)=>a.y-b.y)
+  const rows=[]
+  for(const word of col){
+   let r=rows.at(-1)
+   if(!r||word.y-r.y>Math.max(2,word.size*.28)){r={page,c,w,h,y:word.y,x:word.x,left:columns?c*w/2:0,right:columns?(c+1)*w/2:w,words:[]};rows.push(r)}
+   r.words.push(word)
+  }
+  for(const r of rows){
+   r.words.sort((a,b)=>a.x-b.x)
+   r.x=r.words[0].x;r.size=Math.max(...r.words.map(x=>x.size))
+   r.s=r.words.map((x,i)=>((i&&x.x-r.words[i-1].end>1.1)?' ':'')+x.s).join('').replace(/\s+/g,' ').trim()
+   const cleanLine=cleanQuestionText(r.s)
+   if(r.s&&!cleanLine)r.divider=true
+   r.s=cleanLine
+   if(/Concurso Vestibular FUVEST|^Vestibular de Medicina|^LC\s*[\-–]|^CH\s*[\-–]|^CN\s*[\-–]|^MT\s*[\-–]|^CADERNO \d+|^Página \d+ de /i.test(r.s))continue
+   const label=r.s.normalize('NFKC').replace(/[{}\s_–—•|\u200b-\u200f]+/g,'').match(/^(?:quest[aã]o(?:n[º°.]?)?)?0*(\d{1,3})[.):-]?$/i)
+   if(label&&(r.x-r.left<w*.18||/quest/i.test(r.s))&&(/quest/i.test(r.s)||index<=3&&r.size>=6))r.n=Number(label[1])
+   out.push(r)
+  }
+ }
+ return out
+}
+function vestSplit(rows,n,count,pg){
+ const letters='ABCDE'.slice(0,count)
+ rows=rows.map(r=>{
+  if(r.divider||!/[#＃]/.test(r.s))return r
+  const s=cleanQuestionText(r.s)
+  return {...r,s,divider:!s}
+ })
+ const start=rows.findIndex(r=>r.n===n&&(!pg||r.page===pg))
+ if(start<0)return null
+ const first=rows[start]
+ let end=rows.findIndex((r,i)=>i>start&&(r.n===n+1||/^.{0,35}para (?:responder )?[aà]s quest[oõ]es/i.test(r.s)))
+ if(end<0)end=rows.length
+ const section=rows.slice(start+1,end)
+ const marks=[]
+ for(let j=0;j<section.length;j++){
+  const r=section[j],m=r.s.match(/^(?:\(\s*([a-e])\s*\)|([a-e])\)|([A-E])(?:\s+|$))\s*/i)
+  if(!m||r.x-r.left>r.w*.19)continue
+  const key=(m[1]||m[2]||m[3]).toUpperCase()
+  if(m[3]&&m[3]!==key)continue
+  if(key==='A'&&marks.length===1&&(!m[3]||r.words[0]?.s==='A'||!marks[0].punct&&r.s.startsWith('A ')))marks.length=0
+  if(m[3]&&marks[0]?.punct)continue
+  if(key!==letters[marks.length])continue
+  marks.push({j,skip:m[0].length,punct:!m[3]})
+  if(marks.length===count)break
+ }
+ if(marks.length===count){
+  const divider=section.findIndex((row,i)=>i>marks.at(-1).j&&row.divider)
+  if(divider>=0){section.length=divider;end=start+1+divider}
+ }
+ const support=rows.findLastIndex((r,i)=>i<start&&/para (?:responder )?[aà]s quest[oõ]es/i.test(r.s))
+ let intro=[]
+ if(support>=0){
+  const nums=rows[support].s.match(/\d+/g)?.map(Number)||[]
+  if(n>=nums[0]&&n<=nums.at(-1)){
+   const stop=rows.findIndex((r,i)=>i>support&&r.n===nums[0])
+   if(stop>support)intro=rows.slice(support,stop).filter(r=>!r.divider)
+  }
+ }
+ const boundary=rows[end]
+ const blocks=[]
+ function fragment(from,until){
+  const parts=[]
+  for(const r of rows.slice(from,until)){
+   let last=parts.at(-1)
+   if(!last||last.page!==r.page||last.c!==r.c){last={page:r.page,c:r.c,left:r.left,right:r.right,top:r.y-r.size-3,bottom:r.h*.955,lines:[]};parts.push(last)}
+   last.lines.push(r)
+  }
+  const next=rows[until],last=parts.at(-1)
+  if(last&&next&&next.page===last.page&&next.c===last.c)last.bottom=next.y-next.size-4
+  return parts
+ }
+ if(marks.length!==count){
+  if(!boundary||!section.length)return null
+  return {first,intro,scan:fragment(start,end)}
+ }
+ const prompt=section.slice(0,marks[0].j).filter(r=>!r.divider)
+ for(const [i,m] of marks.entries()){
+  const until=marks[i+1]?.j??section.length
+  const lines=section.slice(m.j,until)
+  const text=cleanQuestionText([lines[0].s.slice(m.skip),...lines.slice(1).map(r=>r.s)].join(' '))
+  blocks.push({text,parts:fragment(start+1+m.j,start+1+until)})
+ }
+ return {first,intro,prompt,parts:fragment(start,start+1+marks[0].j),blocks}
+}
+
+const vDocs=new Map()
+async function vLoad(index){
+ if(vDocs.has(index))return vDocs.get(index)
+ const job=(async()=>{
+  const lib=await (pdfLib??=import(pdfBase+'pdf.min.mjs'))
+  lib.GlobalWorkerOptions.workerSrc=pdfBase+'pdf.worker.min.mjs'
+  const p=examLists.medicina[index]
+  for(const url of ['/cadernos/vest-'+index+'.pdf',p.prova,...(index===0?['https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf']:[])]){
+   try{
+    const res=await fetch(url,{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(22000)})
+    if(!res.ok||res.headers.get('content-type')?.includes('text/html'))continue
+    const data=new Uint8Array(await res.arrayBuffer())
+    if(!new TextDecoder().decode(data.slice(0,900)).includes('%PDF-'))continue
+    return {pdf:await lib.getDocument({data,isEvalSupported:false}).promise,pages:new Map()}
+   }catch{}
+  }
+  throw Error('Fonte indisponível')
+ })()
+ vDocs.set(index,job)
+ if(vDocs.size>2)vDocs.delete(vDocs.keys().next().value)
+ try{return await job}catch(e){vDocs.delete(index);throw e}
+}
+async function vReadQuestion(q,pg,doc){
+ const {index,n,paper}=q,count=paper.alternativas||5
+ const get=async num=>{
+  if(num<1||num>doc.pdf.numPages)return []
+  if(!doc.pages.has(num)){
+   const page=await doc.pdf.getPage(num),v=page.getViewport({scale:1}),list=await page.getTextContent()
+   doc.pages.set(num,vestLines(list.items,v.width,v.height,num,index))
+  }
+  return doc.pages.get(num)
+ }
+ let page=pg
+ if(!page){
+  for(let k=2;k<=doc.pdf.numPages;k++){
+   const lines=await get(k)
+   if(lines.some(r=>r.n===n)){page=k;break}
+  }
+ }
+ if(!page)return null
+ const around=await Promise.all([page-1,page,page+1].map(get))
+ let rows=around.flat()
+ // The second language starts a new numbering sequence in the same booklet.
+ const cut=rows.findIndex((r,i)=>i>=around[0].length+around[1].length&&r.n&&r.n<=n&&/quest/i.test(r.s))
+ if(cut>0)rows=rows.slice(0,cut)
+ const lastOnPage=n===(paper.inicio||1)+paper.respostas.length-1||q.language&&(n===5||n===20)
+ if(lastOnPage)rows=around.slice(0,2).flat()
+ const result=vestSplit(rows,n,count,page)
+ if(result)result.page=page
+ return result
+}
+function vTextLines(lines){
+ const paragraphs=[]
+ for(let i=0;i<lines.length;i++){
+  const r=lines[i],last=lines[i-1]
+  if(!last||r.y-last.y>r.size*1.63||/^(?:Disponível em|Fonte:|Texto [IVX]+$|Considerando|Com base|De acordo|Assinale|Segundo o texto)/i.test(r.s)||r.size<last.size*.8||r.size>last.size*1.22)paragraphs.push([])
+  paragraphs.at(-1).push(r.s)
+ }
+ return paragraphs.map(p=>'<p>'+esc(cleanQuestionText(p.join(' ')))+'</p>').join('')
+}
+function vVisual(parts){
+ return parts.some(part=>{
+  const a=part.lines
+  return a.some((r,i)=>i&&r.y-a[i-1].y>34||/[∫√∑∏≠≤≥]|�|[\uE000-\uF8FF]/.test(r.s)||r.words.some(w=>w.size<r.size*.68))||part.bottom-a.at(-1).y>38&&part.bottom<part.lines[0].h*.95
+ })
+}
+async function vPictures(host,parts,doc,title){
+ for(const part of parts){
+  if(!host.isConnected)return
+  const page=await doc.pdf.getPage(part.page),scale=2.25,view=page.getViewport({scale})
+  const left=part.left+(part.left?1:10),top=Math.max(0,part.top),width=part.right-left-3,height=Math.max(15,part.bottom-top)
+  const c=document.createElement('canvas')
+  c.width=Math.ceil(width*scale);c.height=Math.ceil(height*scale)
+  c.setAttribute('role','img');c.setAttribute('aria-label',title)
+  await page.render({canvasContext:c.getContext('2d'),viewport:view,transform:[1,0,0,1,-left*scale,-top*scale]}).promise
+  host.appendChild(c)
+ }
+}
+async function vFill(host,q,pg,doc){
+ const url=host.querySelector('.vOriginal')
+ const body=host.querySelector('.vBody')
+ try{
+  doc=doc||await vLoad(q.index)
+  const data=await vReadQuestion(q,pg,doc)
+  if(!host.isConnected)return
+  if(!data)throw Error('Separação indisponível')
+  url.href=q.paper.prova+'#page='+data.page
+  body.innerHTML=''
+  const count=q.paper.alternativas||5
+  const letters='ABCDE'.slice(0,count)
+  if(data.intro.length)body.innerHTML='<aside>'+vTextLines(data.intro)+'</aside>'
+  if(data.scan)await vPictures(body,data.scan,doc,'Enunciado e alternativas da questão '+q.n)
+  else{
+   const prose=data.prompt.map(r=>r.s).join(' ')
+   const visual=!data.prompt.length||data.prompt.some(r=>/na figura|no esquema|no gráfico|na imagem|na tabela|na tirinha|na charge|mapa a seguir|gráfico a seguir/i.test(r.s))
+   const preferImage=visual||vVisual(data.parts)&&(!/[a-zà-ú]{4}/i.test(prose)||prose.length<110||/[√∫∑≥≤�]|(?:gráfico|figura|ilustração|diagrama|cartum|esquema|tabela|fotografia|tirinha|quadrinhos|charge|mapa|imagem|pintura|desenho|estrutura molecular)/i.test(prose))
+   const copy=document.createElement('div'),picture=document.createElement('div')
+   copy.innerHTML=vTextLines(data.prompt)
+   body.append(copy,picture)
+   if(prose){
+    const toggle=document.createElement('button')
+    toggle.className='textlink vSwitch';toggle.type='button'
+    const show=async image=>{
+     if(image&&!picture.childElementCount){
+      toggle.disabled=true
+      try{await vPictures(picture,data.parts,doc,'Enunciado original da questão '+q.n)}
+      catch{image=false;picture.replaceChildren()}
+      finally{toggle.disabled=false}
+     }
+     picture.hidden=!image;copy.hidden=image
+     toggle.textContent=image?'Ler como texto':'Conferir recorte original'
+     toggle.setAttribute('aria-pressed',String(image))
+    }
+    toggle.onclick=()=>show(picture.hidden)
+    body.append(toggle)
+    await show(preferImage)
+   }else await vPictures(picture,data.parts,doc,'Enunciado original da questão '+q.n)
+  }
+  const list=document.createElement('div')
+  list.className='vOpts'+(data.scan?' vShort':'')
+  body.insertAdjacentHTML('beforeend','<h3>Marque sua resposta</h3>')
+  body.appendChild(list)
+  for(const [i,a] of Array.from(letters).entries()){
+   const b=document.createElement('button')
+   b.type='button';b.dataset.choice=a;b.disabled=true
+   b.innerHTML='<b>'+a+'</b>'
+   list.append(b)
+   if(!data.scan){
+    const option=data.blocks[i],span=document.createElement('span')
+    b.append(span)
+    if(!option.text||vVisual(option.parts)&&option.text.length<100)await vPictures(span,option.parts,doc,'Alternativa '+a)
+    else span.textContent=cleanQuestionText(option.text)
+   }
+   b.onclick=()=>{if(host.isConnected)vGrade(a)}
+  }
+  for(const b of list.children)b.disabled=false
+  body.setAttribute('aria-busy','false')
+ }catch(e){
+  if(!host.isConnected)return
+  body.setAttribute('aria-busy','false')
+  body.innerHTML='<p>Não foi possível separar esta questão com segurança. Tente novamente ou selecione o caderno original no seu dispositivo.</p><button type="button" class="shortbtn">Tentar novamente</button> <label class="vFile">Selecionar PDF<input type="file" accept="application/pdf" hidden></label>'
+  betaIssue(doc?'leitura':'carregamento')
+  if(!doc)body.querySelector('p').textContent='O caderno oficial não respondeu. Tente novamente ou selecione a prova original para ler as questões aqui.'
+  body.querySelector('button').onclick=()=>vQuestion()
+  if(vSession?.until){
+   const bypass=document.createElement('button')
+   bypass.type='button';bypass.textContent='Pular questão indisponível'
+   bypass.onclick=()=>{
+    if(!host.isConnected||!vSession?.until)return
+    const s=vSession
+    s.unavailable=(s.unavailable||0)+1
+    if(++s.at>=s.items.length)vSummary(s)
+    else vQuestion()
+   }
+   body.append(bypass)
+   return
+  }
+  const available=vSession.items.findIndex((other,i)=>i>vSession.at&&other.index!==q.index)
+  if(available>vSession.at){
+   const skip=document.createElement('button')
+   skip.type='button';skip.className='textlink'
+   skip.textContent='Tentar outra prova deste assunto →'
+   skip.onclick=()=>vJump(available)
+   body.append(skip)
+  }
+  body.querySelector('input').onchange=async ev=>{
+   const file=ev.target.files[0];if(!file)return
+   try{
+    const lib=await (pdfLib??=import(pdfBase+'pdf.min.mjs'))
+    lib.GlobalWorkerOptions.workerSrc=pdfBase+'pdf.worker.min.mjs'
+    const local={pdf:await lib.getDocument({data:new Uint8Array(await file.arrayBuffer()),isEvalSupported:false}).promise,pages:new Map()}
+    vDocs.set(q.index,Promise.resolve(local))
+    await vFill(host,q,pg,local)
+   }catch{body.querySelector('p').textContent='Não foi possível ler esse arquivo.'}
+  }
+ }
+}
+
+/* Texto conferido quando houver. Senão, a leitura automática do caderno, com aviso. */
+function vText(card,q,page){
+ const s=vSession,body=card.querySelector('.vBody')
+ const automatic=()=>{
+  body.className='vBody'
+  body.insertAdjacentHTML('beforebegin','<p class="qAviso">Texto lido automaticamente do caderno, ainda não conferido. Em caso de dúvida, consulte a prova original.</p>')
+  vFill(card,q,page)
+ }
+ if(!vHasText(q))return automatic()
+ body.className='vChecked'
+ ArcosQuestao.buscar('v'+q.index,q.n,q.language&&vLang==='espanhol'?'es':'').then(data=>{
+  if(!body.isConnected)return
+  s.data=data;s.card=ArcosQuestao.montar(body,data,{responder:vGrade})
+  body.setAttribute('aria-busy','false')
+ }).catch(()=>{if(body.isConnected){betaIssue('carregamento');automatic()}})
 }
 function vQuestion(){
  const s=vSession,q=s.items[s.at],p=q.paper
@@ -2602,36 +3055,52 @@ function vQuestion(){
  const page=q.language&&vLang==='espanhol'?q.altPage:q.page
  const url=p.prova+(page?'#page='+page:'')
  const lang=q.language?'<select aria-label="Língua estrangeira" onchange="vLang=this.value;vQuestion()"><option value="respostas">Inglês</option><option value="espanhol" '+(vLang==='espanhol'?'selected':'')+'>Espanhol</option></select>':''
- el('vTopics').innerHTML='<article class="lessonArticle"><button class="textlink" onclick="vDisplay(vSession.l.id)">← Voltar à revisão</button><small>'+esc(s.l.title)+' · '+(s.at+1)+' de '+s.items.length+'</small><progress max="'+s.items.length+'" value="'+s.at+'"></progress><h2>Questão '+q.n+'</h2><p>'+esc(p.instituicao+' '+p.ano+' · '+p.etapa)+(page?' · Página '+page+' do PDF':'')+'</p>'+lang+'<div><a class="vPdf" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">Abrir questão no caderno ↗</a></div><details><summary>Ver PDF aqui</summary></details><div id="vNative"></div><div id="vLetters"><h3>Marque sua resposta</h3><div class="vOpts">'+Array.from('ABCDE'.slice(0,p.alternativas||5),a=>'<button data-letter="'+a+'" onclick="vGrade(this.dataset.letter)">'+a+'</button>').join('')+'</div></div><div class="vResult" role="status"></div><div class="vRunActions"><span>Acertos no treino · '+s.hits+'</span><button class="primary" id="vContinue" hidden onclick="vNext()">Próxima →</button></div></article>'
- const details=el('vTopics').querySelector('details')
- details.ontoggle=()=>{if(details.open&&!details.querySelector('iframe'))details.insertAdjacentHTML('beforeend','<iframe loading="lazy" title="Caderno oficial" src="'+esc(url)+'"></iframe>')}
+ el('vTopics').innerHTML='<article class="lessonArticle vNative"><button class="textlink" onclick="vDisplay(vSession.l.id)">← '+(s.l.id==='provas'?'Voltar às provas':'Voltar à revisão')+'</button><small>'+esc(s.l.title)+' · '+(s.at+1)+' de '+s.items.length+'</small><progress max="'+s.items.length+'" value="'+s.at+'"></progress><h2>Questão '+q.n+'</h2><div class="vMeta">'+esc(p.instituicao+' · '+p.ano+' · '+p.etapa)+'</div>'+lang+(s.l.id==='provas'?'<select aria-label="Ir para questão" onchange="vJump(Number(this.value))">'+s.items.map((v,k)=>k<s.at?'':'<option value="'+k+'">Questão '+v.n+'</option>').join('')+'</select>':'')+'<div class="vBody" aria-busy="true"><p role="status">Carregando enunciado e alternativas…</p></div><div class="vResult" role="status"></div><div class="vRunActions"><span>Acertos no treino · '+s.hits+'</span><button class="primary" id="vContinue" hidden onclick="vNext()">Próxima →</button></div><a class="vOriginal" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">Consultar prova original ↗</a></article>'
+ const card=el('vTopics').querySelector('.vNative')
+ card.append(betaReport(p.instituicao+' '+p.ano+' · '+p.etapa+' · questão '+q.n))
+ if(s.until){card.querySelector('.vRunActions span').textContent='Correção ao final';vTimer(s)}
+ if(s===vSession)vText(card,q,page)
  el('vTopics').scrollIntoView({block:'start'})
- const box=el('vTopics'),letters=el('vLetters'),pdf=[box.querySelector('.vPdf').parentElement,details]
- if(!vHasText(q)){el('vNative').innerHTML='<p class="qAviso">O texto desta questão ainda não foi conferido. Por enquanto, leia no caderno original.</p>';return}
- letters.hidden=true;pdf.forEach(x=>x.hidden=true)
- const place=el('vNative');place.textContent='Carregando a questão…'
- ArcosQuestao.buscar('v'+q.index,q.n,q.language&&vLang==='espanhol'?'es':'').then(data=>{
-  if(!place.isConnected)return
-  s.card=ArcosQuestao.montar(place,data,{responder:vGrade});s.data=data
-  const original=box.querySelector('.vPdf');original.textContent='Consultar original ↗';original.className='textlink vOriginal';place.after(pdf[0]);pdf[0].hidden=false
- }).catch(()=>{if(place.isConnected){place.replaceChildren();letters.hidden=false;pdf.forEach(x=>x.hidden=false)}})
+}
+const vEditorial={"13-137":["B","Média aritmética",["Se a média correta fosse 4, a soma seria 16. Dividir por 5 daria 3,2 e a diferença seria 0,8.","Com soma S, a diferença entre as médias é S/4 − S/5 = S/20. Igualar a diferença a 1 dá S = 20 e a média correta é 20/4 = 5.","A média 6 exigiria soma 24. A divisão por 5 daria 4,8, com diferença de 1,2.","Uma média de 19 corresponderia a soma 76. O erro seria de 3,8 unidades.","Com média 21, a soma seria 84. Dividir por 5 daria 16,8, uma diferença de 4,2."]],"13-115":["C","Citoesqueleto e movimento ameboide",["Vacúolos participam da digestão ou do equilíbrio osmótico. A formação de pseudópodes depende de outra estrutura.","Mitocôndrias fornecem energia para vários processos. O efeito específico da citocalasina B é sobre a organização da actina.","A actina forma microfilamentos. A droga dificulta seu alongamento, o que compromete tanto a forma da ameba quanto a extensão de pseudópodes.","O DNA contém instruções para a síntese de proteínas. A droga interfere diretamente na montagem do citoesqueleto.","A membrana acompanha as mudanças de forma. A força que produz as projeções depende dos filamentos de actina."]],"13-116":["A","Filtração de precipitado",["O Mg(OH)₂ forma partículas sólidas. Um filtro com poros adequados retém o precipitado e deixa passar a solução que contém Ca²⁺.","A separação manual exige fragmentos que se possam distinguir e apanhar. O precipitado está disperso em partículas finas no líquido.","A destilação permite recolher a água condensada. Os sais não voláteis ficariam no recipiente junto com o sólido de interesse.","Dissolver o precipitado eliminaria a fase sólida que permite separá-lo dos íons em solução. A água já atua como solvente da mistura.","Ao evaporar toda a água, os sais dissolvidos também ficam no resíduo. O objetivo é retirar apenas o precipitado."]],"13-117":["E","Comunicação acústica e reprodução de anuros",["O canto também ocorre na região de origem da espécie. A introdução em outro local explica a presença dos animais no bairro, mas não a função do som.","Para relacionar o canto à poluição seria preciso comparar ambientes com diferentes níveis de exposição. O simples fato de o local ser urbano não demonstra essa relação.","Um macho pode vocalizar mesmo em baixa densidade populacional. O volume percebido pelos moradores não permite concluir que faltam recursos para a população.","A captura de insetos é uma atividade alimentar. O chamado de anúncio dos anuros transmite informação a outros indivíduos da espécie, sem servir de guia para as presas.","Em muitos anuros, os machos emitem um canto de anúncio com características próprias da espécie. Assim, as fêmeas podem reconhecer e localizar parceiros reprodutivos."]],"13-118":["D","Influência do pH na dissolução da hidroxiapatita",["O meio com bicarbonato tem pH 9,5. A atividade de H⁺ é cerca de 10^(2,6) ≈ 398 vezes menor que em IV, o que reduz o estímulo à dissolução.","O pH 11 corresponde à menor atividade de H⁺ da tabela. Além disso, eventual liberação de Ca²⁺ fornece um íon comum que favorece a formação do sólido.","O valor 7,7 supera 6,9 em 0,8 unidade. Assim, há cerca de 6,3 vezes menos H⁺ disponível para a reação de dissolução que em IV.","A dissolução do mineral consome H⁺. Pelo princípio de Le Chatelier, aumentar a atividade desse reagente favorece a perda de mineral. IV tem o menor pH, 6,9, e portanto a maior atividade de H⁺.","O pH 7,3 já implica menor atividade de H⁺ que em IV. O fosfato de cálcio ainda pode fornecer íons comuns aos produtos da dissolução, dificultando a perda de mineral."]],"13-119":["B","Composição de velocidades em correnteza",["Só os dois lados de 800 m consomem 40 min. Mesmo o trecho mais rápido de 400 m exige 5 min, o que já ultrapassa 42 min antes de fechar a volta.","Para evitar deriva, o nadador usa 30 m/min contra a corrente nos lados longos. Sobram √(50² − 30²) = 40 m/min na direção de cada lado. A volta leva 2 × 800/40 + 400/20 + 400/80 = 65 min.","Os lados curtos consomem 20 e 5 min. Para totalizar 72 min, os longos teriam de durar 47 min, mas a componente útil de 40 m/min permite percorrer 1 600 m em 40 min.","Esse total resulta de usar 20 m/min em ambos os lados longos e somar 25 min. A subtração direta de 30 de 50 só vale quando se nada exatamente contra a corrente.","Dividir o perímetro de 2 400 m por 20 m/min supõe oposição frontal da corrente em toda a volta. Isso só acontece no percurso da boia 2 à 3."]],"13-120":["B","HTLV-1 e proliferação de linfócitos T",["A aids é a síndrome de imunodeficiência associada ao HIV. A semelhança entre as células infectadas pelos dois vírus não implica a mesma doença.","A proliferação persistente de linfócitos T infectados pode favorecer a expansão de um clone maligno. Um exemplo é a leucemia/linfoma de células T do adulto associada ao HTLV-1.","O diabetes envolve falhas na produção ou na ação da insulina. O aumento da população de linfócitos descrito não demonstra nenhum desses mecanismos.","A hepatite B tem como agente o HBV. Compartilhar vias de transmissão com esse vírus não permite atribuir a doença ao HTLV-1.","Uma hemorragia exige perda de sangue dos vasos. O aumento de linfócitos, por si só, não demonstra lesão vascular nem deficiência de plaquetas ou de coagulação."]],"13-121":["A","Forças de contato no impacto com o solo",["No último quadro, o garoto chega ao solo deslocando-se para a esquerda e para baixo. O chão exerce uma normal para cima e atrito para a direita, contrário ao deslizamento. A soma aponta para cima e para a direita.","Uma seta para a esquerda acompanha o deslocamento horizontal em vez de freá-lo. Também falta a componente vertical de contato.","A componente para cima representa corretamente a normal. Já a componente para a esquerda aumentaria o deslizamento que o atrito deve reduzir.","Uma seta vertical representaria apenas a normal. Como há movimento horizontal no impacto e o solo oferece atrito, a força de contato também tem componente horizontal.","A seta para a direita indica o sentido do atrito, mas omite a força normal que freia a queda quando o garoto encontra o chão."]],"13-122":["A","Solidificação da água e isolamento térmico",["Na situação ilustrada, o interior se mantém acima do ponto de congelamento da água, próximo de 0 °C à pressão ambiente. O congelador retira calor até essa temperatura e continua retirando calor durante a solidificação.","A umidade do ar afeta a evaporação na superfície. Mesmo em ar úmido, a água pode congelar se perder calor suficiente para um meio mais frio.","O ar parado pode retardar trocas térmicas, mas isso altera o tempo de resfriamento. Se o ambiente permanecesse suficientemente frio, esse isolamento parcial não impediria a formação de gelo.","Mesmo sem circulação do ar, há transferência de energia por condução e radiação. A ausência de convecção não estabelece se a água atingirá o ponto de congelamento.","Variações usuais da pressão atmosférica alteram muito pouco o ponto de fusão do gelo. Além disso, para o gelo comum, reduzir um pouco a pressão eleva ligeiramente essa temperatura."]],"13-123":["A","Reconhecimento de carboxila em fórmulas estruturais",["Procure um carbono ligado por dupla a um oxigênio e por ligação simples a OH. Essa carboxila aparece desenhada junto ao anel aromático em 1 e abreviada como COOH na cadeia lateral de 2.","Na cetona, o carbono da carbonila se liga a dois carbonos. Isso ocorre no anel de cinco membros de 2. Em 1, a carbonila pertence à carboxila.","A cadeia lateral de 2 contém uma ligação C=C alifática. Em 1, as ligações desenhadas no anel fazem parte de um sistema aromático com elétrons deslocalizados.","Para identificar um álcool, procure OH ligado a carbono saturado. As hidroxilas mostradas pertencem a carboxilas ou estão ligadas diretamente ao anel aromático.","A hidroxila ligada diretamente ao anel aromático de 1 caracteriza um fenol. O anel de 2 não é aromático e a hidroxila da sua carboxila não é fenólica."]],"13-124":["C","Distribuição bacteriana em gradiente de oxigênio",["Essa ordem acerta o fundo do tubo 2, mas troca 1 e 3. Um organismo facultativo também cresce nas regiões profundas, enquanto o aeróbio estrito fica restrito à região oxigenada.","O tubo 2 tem crescimento no fundo, onde há menos oxigênio, o oposto do esperado para um aeróbio estrito. A alta densidade no topo de 3 também exclui um anaeróbio estrito.","O oxigênio entra pela superfície. O crescimento só no alto de 1 indica dependência de O₂, e só no fundo de 2 indica intolerância a ele. Em 3 há crescimento em toda a coluna, mais intenso no alto, típico do metabolismo facultativo.","O tubo 3 corresponde ao facultativo, mas os dois primeiros estão invertidos. O anaeróbio estrito evita justamente o topo, onde se concentram as células de 1.","O primeiro tubo está bem classificado. Um facultativo também cresceria perto da superfície de 2, e um aeróbio estrito não explicaria as células distribuídas até o fundo de 3."]],"13-125":["C","Fosforescência em sólidos dopados",["Colisões podem redistribuir energia pelo material. Sozinhas, elas não explicam o armazenamento de energia da iluminação anterior nem a emissão posterior de fótons de cor definida.","A cor observada depende da energia dos fótons emitidos pelo sólido. Atribuir uma cor fixa aos átomos individuais não explica por que é preciso iluminar a placa antes.","A luz excita elétrons no material. Estados de longa duração podem reter parte dessa energia. Na desexcitação radiativa, a diferença de energia é emitida como fóton, ΔE = hν, e o brilho persiste após apagar a luz.","Uma reação nuclear alteraria o núcleo ou seu estado de energia. O mecanismo descrito depende da excitação eletrônica do sólido pela luz ambiente e dispensa mudanças nucleares.","A reflexão redireciona luz que chega à placa naquele instante. Sem iluminação incidente, ela não pode sustentar o brilho observado no escuro."]]}
+function vestNotes(q,answer){
+ const record=vEditorial[q.id]
+ if(!record||record[0]!==answer||q.paper.prova!=="https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf")return null
+ return Object.fromEntries(record[2].map((note,i)=>['ABCDE'[i],note]))
+}
+function vExplain(q,answer,letter){
+ const record=vEditorial[q.id]
+ if(!record||record[0]!==answer||q.paper.prova!=="https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf")return ''
+ const [key,topic,rows]=record
+ return '<section class="bComment"><h3>'+esc(topic)+'</h3>'+rows.map((note,i)=>{
+  const a='ABCDE'[i]
+  return '<details '+(a===key||a===letter?'open':'')+'><summary>'+a+(a===key?' · Correta':a===letter?' · Sua resposta':'')+'</summary><p>'+esc(note)+'</p></details>'
+ }).join('')+'<small>Comentário editorial do Arcos Lab</small></section>'
 }
 function vGrade(letter){
  const s=vSession
- if(!s||s.graded)return
+ if(!s||s.graded||!s.items[s.at])return
  const q=s.items[s.at],p=q.paper,answer=p[q.language?vLang:'respostas'][q.j],ok=answer===letter
+ if(s.until&&Date.now()>=s.until)return vSummary(s)
  s.graded=true;if(ok)s.hits++
- vCache[vKey(q)]={ok:Number(ok)}
- try{profileStore.setItem('arcosVestTemas1',JSON.stringify(vCache))}catch{vSaved=false}
+ const event={area:examArea,id:q.id,time:Date.now(),lang:q.language?vLang:'respostas',pick:letter,ok:Number(ok)}
+ vCache[vKey(q)]=event
+ try{vWrite({events:[event]});vSaved=true}catch{vSaved=false}
  const box=el('vTopics')
+ if(s.until){
+  s.review.push({q,answer,pick:letter,lang:event.lang})
+  if(++s.at>=s.items.length)return vSummary(s)
+  return vQuestion()
+ }
  for(const b of box.querySelectorAll('.vOpts button')){
   b.disabled=true
-  if(b.dataset.letter===answer)b.className='good'
-  else if(b.dataset.letter===letter)b.className='bad'
+  if(b.dataset.choice===answer)b.className='good'
+  else if(b.dataset.choice===letter)b.className='bad'
  }
- s.card?.corrigir(letter,answer,s.data.comentarios,s.data.origemComentarios)
- const lang=box.querySelector('select');if(lang)lang.disabled=true
- box.querySelector('.vResult').innerHTML=(ok?'Correta!':'Você marcou '+letter+'. Resposta correta: '+answer+'.')+' '+outLink('Conferir gabarito',p.gabarito)+(vSaved?'':' · Progresso não salvo.')
+ const notes=s.card?s.data.comentarios||vestNotes(q,answer):null
+ s.card?.corrigir(letter,answer,notes,s.data.comentarios?s.data.origemComentarios:'Comentário editorial do Arcos Lab')
+ for(const select of box.querySelectorAll('select'))select.disabled=true
+ box.querySelector('.vResult').innerHTML=(ok?'Correta!':'Você marcou '+letter+'. Resposta correta: '+answer+'.')+' '+outLink('Conferir gabarito',p.gabarito)+(vSaved?'':' · Progresso não salvo.')+(notes?'':vExplain(q,answer,letter))
  box.querySelector('.vRunActions span').textContent='Acertos no treino · '+s.hits
  el('vContinue').hidden=false
  if(s.at+1===s.items.length)el('vContinue').textContent='Ver resultado'
@@ -2645,10 +3114,10 @@ function vNext(){
 }
 
 function showExams(path){
- const [area,part='temas']=path.split('-')
+ const [area,part='temas',paperId,questionNumber]=path.split('-')
  if(examArea!==area||part==='temas')vFilter='Todos'
- vRead()
  examArea=area
+ vRead()
  route('vest')
  el('vest').dataset.area=area
  el('vestTitle').textContent=examAreas[area]
@@ -2660,6 +3129,10 @@ function showExams(path){
   el(id).onchange=renderExams
  }
  vDisplay(part)
+ if(part==='provas'&&/^\d+$/.test(paperId)&&/^\d+$/.test(questionNumber)){
+  const exam=examLists[area][Number(paperId)]
+  if(exam?.respostas&&/^[ABCDE]$/.test(exam.respostas[Number(questionNumber)-(exam.inicio||1)]||''))vBookStart(Number(paperId),Number(questionNumber))
+ }
  if(part!=='temas'&&location.protocol!=='file:')history.replaceState(null,'',location.pathname+location.search+'#'+path)
 }
 function examLinks(p){
@@ -2668,10 +3141,9 @@ function examLinks(p){
 }
 function renderExams(){
  const school=el('vestSchool').value,year=el('vestYear').value
- const ready={};for(const q of new Map(vIndex().flatMap(l=>l.items).map(q=>[q.id,q])).values())if(vHasText(q))ready[q.paper.prova]=(ready[q.paper.prova]||0)+1
  const cards=examLists[examArea].map((p,i)=>{
   if(school&&school!==p.instituicao||year&&year!==p.ano)return ''
-  return '<article><small>'+esc(p.ano)+' · '+esc(p.etapa)+'</small><h2>'+esc(p.instituicao)+'</h2><p>'+esc(p.descricao)+'</p><div class="vLinks">'+examLinks(p)+'</div>'+(ready[p.prova]?'<button class="primary" data-url="'+esc(p.prova)+'" onclick="vStartPaper(this.dataset.url)">Resolver na tela · '+ready[p.prova]+' questões</button>':'')+(p.respostas?'<button class="primary" onclick="openExamSheet('+i+')">Responder · '+p.respostas.length+' questões</button>':'')+'</article>'
+  return '<article><small>'+esc(p.ano)+' · '+esc(p.etapa)+'</small><h2>'+esc(p.instituicao)+'</h2><p>'+esc(p.descricao)+'</p><div class="vLinks">'+examLinks(p)+'</div>'+(p.respostas?'<button class="primary" onclick="vBookStart('+i+')">Resolver no site</button><button class="textlink" onclick="openExamSheet('+i+')">Usar só o cartão de respostas</button>':'')+'</article>'
  }).filter(Boolean)
  el('vestCount').textContent=cards.length+(cards.length===1?' material':' materiais')
  el('vestCards').innerHTML=cards.join('')||'<p>Nenhuma prova nessa combinação. <button class="textlink" onclick="showExams(examArea+&quot;-provas&quot;)">Limpar filtros</button></p>'
@@ -2713,6 +3185,31 @@ window.addEventListener('hashchange',()=>{
  }
 })
 
+function bHelpOpen(){
+ let status='Sem falhas detectadas nesta aba.'
+ try{
+  const events=JSON.parse(sessionStorage.getItem('arcosFalhas')||'[]')
+  if(events.length)status=['conta','leitura','carregamento','interface'].map(k=>k+' ('+events.filter(x=>x===k).length+')').join(' · ')
+ }catch{status='Diagnóstico indisponível.'}
+ el('bHealth').textContent=status
+ el('bHelp').showModal()
+}
+function betaIssue(category){
+ try{
+  const known=['conta','leitura','carregamento','interface']
+  if(!known.includes(category))return
+  const events=JSON.parse(sessionStorage.getItem('arcosFalhas')||'[]')
+  sessionStorage.setItem('arcosFalhas',JSON.stringify([...events.slice(-9),category]))
+ }catch{}
+}
+window.addEventListener('error',()=>betaIssue('interface'))
+window.addEventListener('unhandledrejection',()=>betaIssue('interface'))
+function betaReport(label){
+ const a=document.createElement('a')
+ a.className='bReport';a.textContent='Reportar problema'
+ a.href='mailto:victor@arcoslab.com?subject='+encodeURIComponent('Arcos Lab · questão')+'&body='+encodeURIComponent(label+'\n\nProblema observado: ')
+ return a
+}
 function startApp(){
  setupLibrary()
  const hash=location.hash
