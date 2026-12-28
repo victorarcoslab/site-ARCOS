@@ -134,7 +134,7 @@ const derive=promisify(scrypt)
 const token=()=>randomBytes(32).toString('base64url')
 const cookie='__Host-arcos_estudo'
 const userQuery='SELECT a.id,a.usuario,a.versao,a.dados FROM arcos_alunos a JOIN arcos_sessoes s ON s.aluno=a.id WHERE s.chave=$1 AND s.expira>now() AND a.confirmado_em IS NOT NULL'
-const authError='Confira o usuário ou e-mail e a senha. Se precisar, use o código de recuperação.'
+const authError='Confira o usuário ou e-mail e a senha. Se esqueceu a senha, peça um link em “Esqueci a senha”.'
 const unauthorized='A sessão mudou ou expirou. Entre novamente.'
 async function secret(pass,salt=token()){
  const buf=await derive(pass.normalize('NFC'),salt,64,{N:131072,r:8,p:1,maxmem:192*1024*1024})
@@ -154,7 +154,9 @@ async function throttle(db,bucket,max){
  const {rows}=await db.query("INSERT INTO arcos_tentativas(alvo,vence,n) VALUES ($1,now()+interval '10 minutes',1) ON CONFLICT(alvo) DO UPDATE SET n=CASE WHEN arcos_tentativas.vence<now() THEN 1 ELSE arcos_tentativas.n+1 END, vence=CASE WHEN arcos_tentativas.vence<now() THEN now()+interval '10 minutes' ELSE arcos_tentativas.vence END RETURNING n",[hash(bucket)])
  return rows[0].n>max
 }
-const badProof='Seu link não é mais válido. Solicite outro e-mail de confirmação.'
+// Read by the page to decide which options it may offer.
+const recursos=['email']
+const badProof='Seu link não é mais válido. Peça outro.'
 const boundEmail='Este e-mail já está vinculado. Entre com seu usuário ou e-mail e a senha.'
 const unavailable='O envio de confirmações está indisponível agora. Tente de novo em alguns minutos.'
 function cleanMail(address){
@@ -213,6 +215,28 @@ async function sendMail(db,email,ip){
   return send(503,unavailable)
  }
 }
+// The answer is the same whether or not the address has an account, so this cannot be used to discover who studies here.
+async function sendReset(db,email,ip){
+ const mail=cleanMail(email)
+ if(!mail)return send(400,'Informe um endereço de e-mail válido.')
+ const key=hash(mail)
+ if(await throttle(db,'emitir:'+ip,8)||await throttle(db,'destino:'+key,3))return send(429,'Muitas tentativas. Aguarde até 10 minutos antes de tentar novamente.')
+ const row=(await db.query('SELECT identidade FROM arcos_alunos WHERE email_hash=$1 AND confirmado_em IS NOT NULL',[key])).rows[0]
+ if(!row)return send(200,{sent:true})
+ const nonce=hash(token())
+ const allowed=await db.query("INSERT INTO arcos_pedidos_email(tentativa,email_hash,usado,identidade) SELECT $1,$2::text,true,$3::text WHERE NOT EXISTS(SELECT 1 FROM arcos_pedidos_email WHERE email_hash=$2 AND identidade IS NOT NULL AND criado>now()-interval '1 minute') AND (SELECT count(*) FROM arcos_pedidos_email WHERE email_hash=$2 AND identidade IS NOT NULL AND criado>now()-interval '24 hours')<3 RETURNING tentativa",[nonce,key,row.identidade])
+ if(!allowed.rowCount)return send(200,{sent:true})
+ try{
+  const identity=await admin.getUser(row.identidade)
+  if(!identity?.confirmedAt||cleanMail(identity.email)!==mail)throw Error('identidade divergente')
+  await requestPasswordRecovery(mail)
+  return send(200,{sent:true})
+ }catch(e){
+  await db.query('DELETE FROM arcos_pedidos_email WHERE tentativa=$1',[nonce])
+  console.error('Falha no link de senha',Number(e?.status)||'indisponível')
+  return send(503,'O envio do link está indisponível agora. Tente de novo em alguns minutos.')
+ }
+}
 async function proof(db,ip){
  if(await throttle(db,'confirmar:'+ip,18))return send(429,'Aguarde dez minutos antes de tentar novamente.')
  const current=await getUser()
@@ -221,20 +245,40 @@ async function proof(db,ip){
  const mail=cleanMail(identity?.email)
  if(!identity?.confirmedAt||!mail||current.id!==identity.id)return send(403,badProof)
  const key=hash(mail)
- if((await db.query('SELECT 1 FROM arcos_alunos WHERE email_hash=$1 OR identidade=$2',[key,identity.id])).rowCount)return send(409,boundEmail)
+ const owner=(await db.query('SELECT (email_hash=$1 AND identidade=$2 AND confirmado_em IS NOT NULL) AS mesma FROM arcos_alunos WHERE email_hash=$1 OR identidade=$2 ORDER BY 1 LIMIT 1',[key,identity.id])).rows[0]
+ if(owner&&!owner.mesma)return send(409,boundEmail)
  const ticket=token()
  await db.query('DELETE FROM arcos_ativacoes WHERE expira<=now()')
  const issued=await db.query("INSERT INTO arcos_ativacoes(chave,email_hash,identidade) SELECT $1,$2::text,$3::text WHERE EXISTS(SELECT 1 FROM arcos_pedidos_email WHERE email_hash=$2 AND identidade=$3 AND usado AND criado>now()-interval '7 days') ON CONFLICT(email_hash) DO UPDATE SET chave=excluded.chave,identidade=excluded.identidade,expira=excluded.expira RETURNING chave",[hash(ticket),key,identity.id])
- return issued.rowCount?send(200,{ticket}):send(403,badProof)
+ return issued.rowCount?send(200,{ticket,reset:!!owner}):send(403,badProof)
+}
+const badPassword=password=>typeof password!=='string'||password.length<12||password.length>128||!password.trim()
+async function enter(db,row,previous,recovery){
+ const session=token()
+ await db.query('DELETE FROM arcos_sessoes WHERE chave=$1 OR expira<=now()',[previous])
+ await db.query('INSERT INTO arcos_sessoes(chave,aluno) VALUES($1,$2)',[hash(session),row.id])
+ return send(200,{...profile(row),recovery},session)
+}
+async function newPassword(db,input,ip,previous){
+ const {password,ticket}=input
+ if(badPassword(password))return send(400,'Use uma senha de 12 a 128 caracteres.')
+ if(typeof ticket!=='string'||!/^[a-zA-Z0-9_-]{43}$/.test(ticket))return send(403,badProof)
+ if(await throttle(db,'ip:'+ip,40))return send(429,'Aguarde dez minutos antes de tentar novamente.')
+ const recovery=randomBytes(18).toString('hex')
+ const res=await db.query('WITH prova AS (DELETE FROM arcos_ativacoes WHERE chave=$1 AND expira>now() RETURNING email_hash,identidade), trocado AS (UPDATE arcos_alunos a SET senha=$2,resgate=$3 FROM prova p WHERE a.email_hash=p.email_hash AND a.identidade=p.identidade AND a.confirmado_em IS NOT NULL RETURNING a.id,a.usuario,a.versao,a.dados), sair AS (DELETE FROM arcos_sessoes WHERE aluno IN (SELECT id FROM trocado)) SELECT * FROM trocado',[hash(ticket),await secret(password),hash(recovery)])
+ const row=res.rows[0]
+ if(!row)return send(403,badProof)
+ await db.query('DELETE FROM arcos_tentativas WHERE alvo=$1',[hash('nome:'+row.usuario)])
+ return await enter(db,row,previous,recovery)
 }
 async function access(db,input,ip,previous){
  const {action,password,code,ticket}=input,user=String(input.user||'').trim().toLowerCase()
  const byMail=action==='login'&&user.includes('@')
  if(byMail&&!cleanMail(user))return send(400,'Confira o endereço de e-mail.')
  if(!byMail&&!/^[a-z0-9][a-z0-9._-]{2,31}$/.test(user))return send(400,'Use de 3 a 32 letras sem acento, números, ponto, hífen ou sublinhado. Comece por letra ou número.')
- if(typeof password!=='string'||password.length<12||password.length>128||!password.trim())return send(400,'Use uma senha de 12 a 128 caracteres.')
+ if(badPassword(password))return send(400,'Use uma senha de 12 a 128 caracteres.')
  if(await throttle(db,'ip:'+ip,40))return send(429,'Aguarde dez minutos antes de tentar novamente.')
- const emailAccount=byMail?(await db.query('SELECT id,usuario,senha,anterior FROM arcos_alunos WHERE email_hash=$1 AND confirmado_em IS NOT NULL AND NOT anterior',[hash(cleanMail(user))])).rows[0]:null
+ const emailAccount=byMail?(await db.query('SELECT id,usuario,senha FROM arcos_alunos WHERE email_hash=$1 AND confirmado_em IS NOT NULL',[hash(cleanMail(user))])).rows[0]:null
  const bucket=byMail&&!emailAccount?'login-mail:'+hash(user):'nome:'+(emailAccount?.usuario??user)
  if(await throttle(db,bucket,12))return send(429,'Aguarde dez minutos antes de tentar novamente.')
  const recovery=randomBytes(18).toString('hex')
@@ -247,44 +291,23 @@ async function access(db,input,ip,previous){
   row=res.rows[0]
   if(!row){
    const active=await db.query('SELECT 1 FROM arcos_ativacoes WHERE chave=$1 AND expira>now()',[hash(ticket)])
-   return active.rowCount?send(409,'Esse usuário já foi escolhido. Se for seu, use “Vincular conta antiga”.'):send(403,badProof)
+   return active.rowCount?send(409,'Esse usuário já foi escolhido. Tente outro.'):send(403,badProof)
   }
  }else if(action==='reset'){
   if(typeof code!=='string'||!/^[a-f0-9]{36}$/i.test(code))return send(400,'Confira o código de recuperação.')
   const newPass=await secret(password)
   const res=await db.query('WITH trocado AS (UPDATE arcos_alunos SET senha=$1,resgate=$2 WHERE usuario=$3 AND resgate=$4 AND confirmado_em IS NOT NULL RETURNING id,usuario,versao,dados), sair AS (DELETE FROM arcos_sessoes WHERE aluno IN (SELECT id FROM trocado)) SELECT * FROM trocado',[newPass,hash(recovery),user,hash(code.toLowerCase())])
   row=res.rows[0]
-  if(!row){
-   const old=await db.query('SELECT 1 FROM arcos_alunos WHERE usuario=$1 AND resgate=$2 AND anterior',[user,hash(code.toLowerCase())])
-   if(!old.rowCount)return send(401,'Usuário ou código incorreto.')
-   if(!verified)return send(200,{legacy:true})
-   row=await bindOld(db,ticket,user,hash(code.toLowerCase()),newPass,hash(recovery))
-   if(!row)return send(403,badProof)
-  }
+  if(!row)return send(401,'Usuário ou código incorreto.')
  }else{
-  const existing=byMail?emailAccount:(await db.query('SELECT id,usuario,senha,anterior FROM arcos_alunos WHERE usuario=$1',[user])).rows[0]
+  const existing=byMail?emailAccount:(await db.query('SELECT id,senha FROM arcos_alunos WHERE usuario=$1 AND confirmado_em IS NOT NULL',[user])).rows[0]
   const result=await secret(password,existing?.senha.split(':')[0])
   if(!existing||!same(result,existing.senha))return send(401,authError)
-  if(existing.anterior){
-   if(action!=='link')return send(200,{legacy:true})
-   if(!verified)return send(403,badProof)
-   row=await bindOld(db,ticket,user,existing.senha,null,hash(recovery))
-   if(!row)return send(403,badProof)
-  }else{
-   if(action==='link')return send(409,'Esta conta já tem um e-mail confirmado. Use Entrar.')
-   row=(await db.query('SELECT id,usuario,versao,dados FROM arcos_alunos WHERE id=$1 AND senha=$2 AND confirmado_em IS NOT NULL',[existing.id,existing.senha])).rows[0]
-   if(!row)return send(401,authError)
-  }
+  row=(await db.query('SELECT id,usuario,versao,dados FROM arcos_alunos WHERE id=$1 AND senha=$2 AND confirmado_em IS NOT NULL',[existing.id,existing.senha])).rows[0]
+  if(!row)return send(401,authError)
  }
- const session=token()
- await db.query('DELETE FROM arcos_sessoes WHERE chave=$1 OR expira<=now()',[previous])
  await db.query('DELETE FROM arcos_tentativas WHERE alvo=$1 OR vence<=now()',[hash(bucket)])
- await db.query('INSERT INTO arcos_sessoes(chave,aluno) VALUES($1,$2)',[hash(session),row.id])
- return send(200,{...profile(row),recovery:action==='login'?undefined:recovery},session)
-}
-async function bindOld(db,ticket,user,cred,pass,rescue){
- const result=await db.query('WITH ligada AS (UPDATE arcos_alunos a SET email_hash=t.email_hash,identidade=t.identidade,confirmado_em=now(),anterior=false,senha=coalesce($4::text,a.senha),resgate=$5 FROM arcos_ativacoes t WHERE a.anterior AND a.usuario=$2 AND (CASE WHEN $4::text IS NULL THEN a.senha ELSE a.resgate END)=$3 AND t.chave=$1 AND t.expira>now() RETURNING a.id,a.usuario,a.dados,a.versao), consumido AS (DELETE FROM arcos_ativacoes WHERE chave=$1 AND EXISTS(SELECT 1 FROM ligada)), sair AS (DELETE FROM arcos_sessoes WHERE aluno IN (SELECT id FROM ligada)) SELECT * FROM ligada',[hash(ticket),user,cred,pass,rescue])
- return result.rows[0]
+ return await enter(db,row,previous,action==='login'?undefined:recovery)
 }
 const fronts=new Set(['https://arcoslab.com','https://www.arcoslab.com'])
 export default async function handler(req,ctx){
@@ -316,16 +339,16 @@ async function handle(req,ctx){
   let input
   try{input=JSON.parse(text)}catch{return send(400,'Pedido inválido.')}
   const action=input?.action
-  if(!['register','login','reset','logout','load','save','link','captcha','email','proof'].includes(action))return send(400,'Ação inválida.')
+  if(!['register','login','reset','logout','load','save','captcha','email','proof','forgot','newpass'].includes(action))return send(400,'Ação inválida.')
   const raw=(req.headers.get('Cookie')||'').match(/(?:^|;\s*)__Host-arcos_estudo=([A-Za-z0-9_-]{43})(?=;|$)/)?.[1]
-  if(!raw&&action==='load')return send(200,{user:null})
+  if(!raw&&action==='load')return send(200,{user:null,recursos})
   const key=hash(raw||''),db=getDatabase().pool
   const ip=ctx.ip||'local'
   if(action==='captcha'){
    if(input.purpose==='email'&&!await readyMail())return send(503,unavailable)
    return await issueCaptcha(db,ip,input.audio===true)
   }
-  if(['login','register','reset','link','email','proof'].includes(action)){
+  if(['login','register','reset','email','proof','forgot','newpass'].includes(action)){
    const host=new URL(req.url).origin
    try{verifyRequestOrigin(req,{allowedOrigins:host==='https://arcoslab.netlify.app'?[host,...fronts]:[host]})}catch{return send(403,'Origem inválida.')}
    if(action==='proof'){
@@ -334,6 +357,8 @@ async function handle(req,ctx){
    }
    if(!await checkCaptcha(db,input,ip))return send(400,'Código de segurança incorreto ou vencido. Digite o novo código.')
    if(action==='email')return await sendMail(db,input.email,ip)
+   if(action==='forgot')return await sendReset(db,input.email,ip)
+   if(action==='newpass')return await newPassword(db,input,ip,key)
    return await access(db,input,ip,key)
   }
   if(action==='logout'){
@@ -342,7 +367,7 @@ async function handle(req,ctx){
   }
   if(action==='load'){
    const row=(await db.query(userQuery,[key])).rows[0]
-   return row?send(200,profile(row)):send(200,{user:null},'')
+   return row?send(200,{...profile(row),recursos}):send(200,{user:null,recursos},'')
   }
   const {values,id,version}=input
   if(!Number.isSafeInteger(version)||version<0||typeof id!=='string'||!values||Array.isArray(values)||typeof values!=='object')return send(400,'Dados inválidos.')

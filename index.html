@@ -269,45 +269,94 @@ header .actions #accountBtn{font-weight:650;border-color:#175946;background:#e9f
 #accountBar{display:flex;align-items:center;justify-content:flex-end;gap:18px;flex-wrap:wrap;margin:-8px 0 14px;min-height:20px}
 #accountBar .textlink{font-size:13px;margin:0;padding:0;max-width:100%;overflow-wrap:anywhere}
 #accountBar #syncLabel{color:var(--mute);text-decoration:none;font-size:12px}
-#accountBar #syncLabel.warn,#authStatus{color:#9e391a}
-#authDialog{width:min(445px,94vw)}
-#authDialog h2{font:normal 30px Georgia;letter-spacing:-.7px;margin:0;overflow-wrap:anywhere}
-#authDialog label{display:block;border:0;padding:0;margin:12px 0 4px;font-size:14px;font-weight:600}
-#authDialog input{padding:12px;width:100%;border-radius:10px;border:1px solid #adbfba;background:white;color:var(--ink);font:16px system-ui;margin:5px 0}
-#authDialog #rescueResult{font:14px monospace}
-#authDialog p{margin:6px 0 12px;font-size:15px;overflow-wrap:anywhere}
+#accountBar #syncLabel.warn{color:#9e391a}
+#authDialog{width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;border-radius:0;background:var(--paper);overflow:hidden}
+#authDialog[open]{display:grid;grid-template-columns:minmax(0,1fr)}
+#authDialog::backdrop{background:var(--paper)}
+#authDialog [hidden]{display:none!important}
+#authDialog .authArt{display:none}
+#authDialog .authMain{display:flex;flex-direction:column;min-width:0;overflow-y:auto;overscroll-behavior:contain;padding:max(18px,env(safe-area-inset-top)) 20px max(24px,env(safe-area-inset-bottom))}
+#authDialog .authBar{display:flex;align-items:center;justify-content:space-between;min-height:44px;flex:none}
+#authDialog .authBar img{width:150px}
+#authDialog .authClose{display:grid;place-content:center;width:44px;height:44px;margin:0;padding:0;border:1px solid var(--line);border-radius:50%;background:#fff;color:var(--ink);font-size:24px;line-height:1}
+#authDialog .authBody{width:min(100%,420px);margin:0 auto;padding:22px 0 8px}
+#authTabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;margin:0 0 26px;background:#e3e8df;border-radius:14px}
+#authTabs button{margin:0;padding:11px 8px;border:0;border-radius:11px;background:transparent;color:var(--mute);font-size:15px;font-weight:600;text-align:center}
+#authTabs [aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 1px 4px #143e3626}
+#authSteps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;list-style:none;margin:0 0 24px;padding:0;font-size:13px;color:var(--mute)}
+#authSteps li{border-top:4px solid #d3dcd3;padding-top:8px;margin:0}
+#authSteps .past{border-color:var(--mint)}
+#authSteps [aria-current]{border-color:var(--ink);color:var(--ink);font-weight:700}
+#authDialog h2{font:normal clamp(32px,8vw,40px)/1.1 Georgia,serif;letter-spacing:-.035em;margin:0;overflow-wrap:anywhere;outline:none}
+#authDialog p{margin:10px 0 0;font-size:16px;line-height:1.5;color:var(--mute);overflow-wrap:anywhere}
+#authDialog form{margin:22px 0 0}
+#authDialog .authField{margin:0 0 18px}
+#authDialog .authField label{display:block;border:0;padding:0;margin:0 0 7px;font-size:15px;font-weight:600}
+#authDialog .labelRow{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+#authDialog .labelRow .textlink{margin:0;padding:2px 0;font-size:14px}
+#authDialog input:not([type=checkbox]){display:block;width:100%;height:50px;margin:0;padding:0 14px;border:1px solid #9db3aa;border-radius:12px;background:#fff;color:var(--ink);font-size:16px}
+#authDialog input::placeholder{color:#6a7f77}
+#authDialog input[aria-invalid=true]{border-color:#a83b17;box-shadow:0 0 0 1px #a83b17}
+#authDialog small{display:block;margin:7px 0 0;color:var(--mute);font-size:14px;line-height:1.4}
+#authDialog .fieldError{color:#9a3412;font-weight:600}
+#authDialog .fieldError:empty{display:none}
+#authDialog .passBox{position:relative}
+#authDialog .passBox input{padding-right:92px}
+#authDialog .passBox button{position:absolute;right:5px;top:5px;width:auto;height:40px;margin:0;padding:0 11px;border:0;border-radius:9px;background:transparent;color:var(--ink);font-size:14px;font-weight:600}
+#passRules{list-style:none;margin:-4px 0 18px;padding:0;font-size:14px;color:var(--mute)}
+#passRules li{display:flex;gap:8px;align-items:center;margin:4px 0}
+#passRules li:before{content:"";flex:none;width:16px;height:16px;border:1.5px solid #8ba399;border-radius:50%}
+#passRules .ok{color:var(--ink);font-weight:600}
+#passRules .ok:before{border-color:var(--ink);background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23D7F8A2' stroke-width='2.2' d='M4 8.3l2.7 2.6L12 5.4'/%3E%3C/svg%3E") center/100%}
+#authDialog #captchaBox{margin:0 0 18px}
+#authDialog #captchaPicture{display:block;width:100%;height:auto;aspect-ratio:360/92;border:1px solid #cadbd0;border-radius:12px 12px 0 0;border-bottom:0}
+#authDialog #captchaPicture:not([hidden])~#captchaAnswer{border-radius:0 0 12px 12px}
+#authDialog #captchaAnswer{font-variant-numeric:tabular-nums}
+#authDialog #captchaSound{margin:0 0 10px}
+#authDialog #captchaPlayer{display:block;width:100%;height:46px;margin:8px 0 0}
+#authDialog .captchaActions{display:flex;flex-wrap:wrap;gap:0 16px}
+#authDialog .captchaActions button{margin:0;padding:2px 0;font-size:14px}
+#authDialog #captchaStatus.warn{color:#9a3412;font-weight:600}
+#authDialog .primary{display:block;width:100%;min-height:52px;margin:0;padding:12px 16px;border-radius:12px;font-size:16px;font-weight:700;text-align:center}
+#authDialog .second{display:block;width:100%;min-height:48px;margin:10px 0 0;padding:11px 16px;border:1px solid #9db3aa;border-radius:12px;background:#fff;color:var(--ink);font-size:15px;font-weight:600;text-align:center;text-decoration:none}
+#authDialog button:disabled{opacity:.6;cursor:not-allowed}
+#authDialog :is(input,button,a):focus-visible{outline:3px solid #36806a;outline-offset:2px}
+#authDialog #authStatus{margin:0 0 16px;padding:12px 14px;border-radius:12px;background:#fdeee6;color:#8a2f10;font-size:15px;font-weight:600}
+#authDialog #authStatus.info{background:#e1efe8;color:var(--ink)}
 #authDialog #authStatus:empty{display:none}
-#authDialog small{display:block;color:#456158;font-size:13px;margin:3px 0 8px}
-#authDialog #authLinks{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin:5px 0 16px}
-#authLinks button{font-size:14px;margin:0}
-#authDialog button:disabled{opacity:.6;cursor:wait}
-#guestPanel{background:#f5f6f1;border-radius:12px;padding:12px;margin:10px 0}
+#accountPanel,#mailPanel{margin-top:22px}
+#authDialog #authFoot{margin-top:18px}
+#authFoot .textlink{display:block;margin:0 0 8px;font-size:15px;text-align:left}
+#authFoot .primary+.textlink{margin-top:14px}
+#authDialog #authPrivacy .textlink{display:inline;margin:0;padding:0;font-size:inherit}
+#authDialog #directLogin{display:block;margin:0 0 14px;font-weight:600;font-size:15px}
+#mailPanel ol{margin:0 0 20px;padding:0;list-style:none;counter-reset:n}
+#mailPanel li{counter-increment:n;display:flex;gap:12px;margin:0 0 12px;font-size:15px;line-height:1.45}
+#mailPanel li:before{content:counter(n);flex:none;width:26px;height:26px;border-radius:50%;background:var(--acid);display:grid;place-content:center;font-size:13px;font-weight:700}
+#authDialog #rescueResult{font:600 clamp(11px,3.3vw,15px) monospace;background:#eaf6d5;border-color:#b9d58c;text-overflow:ellipsis}
+#rescuePanel .pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px}
+#authDialog .keepCheck{display:flex;align-items:flex-start;gap:10px;margin:0 0 16px;padding:0;border:0;font-size:15px;line-height:1.4;cursor:pointer}
+#authDialog .keepCheck input{flex:none;width:20px;height:20px;margin:0;accent-color:var(--ink)}
+#authDialog .keepCheck input:checked+span{text-decoration:none;opacity:1}
+#guestPanel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;margin:16px 0}
+#authDialog #guestPanel p{margin:0;font-size:15px}
+@media(min-width:900px){
+#authDialog[open]{grid-template-columns:minmax(380px,46%) minmax(0,1fr)}
+#authDialog .authArt{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:30px;padding:clamp(32px,4vw,60px);background:var(--ink);color:var(--paper)}
+#authDialog .authArt img{filter:brightness(0) invert(1)}
+#authDialog .authArt b{display:block;font:normal clamp(42px,4.6vw,68px)/1.03 Georgia,serif;letter-spacing:-.045em;max-width:9em}
+#authDialog .authArt em{display:block;color:var(--acid)}
+#authDialog .authArt p{max-width:30em;margin-top:20px;color:var(--paper)}
+#authDialog .authArt svg{position:absolute;z-index:-1;right:-9%;top:0;width:70%;height:auto;color:var(--mint);opacity:.28}
+#authDialog .authMain{padding:28px clamp(28px,4vw,60px)}
+#authDialog .authBar{justify-content:flex-end}
+#authDialog .authBody{margin:auto}
+#authDialog .authBar img{display:none}
+}
+@media(max-width:340px){#rescuePanel .pair{grid-template-columns:1fr}}
 @media(max-width:640px){header{flex-wrap:wrap;padding:14px 0 15px}header .actions{width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}header .actions button{padding:8px 3px;font-size:12px;text-align:center;width:100%;white-space:nowrap}header .mark{display:block}header strong{font-size:20px;margin-bottom:6px}#accountBar{gap:6px 13px;justify-content:space-between}}
 
 
-#authDialog #captchaBox{margin:13px 0 10px;border-top:1px solid var(--line);padding-top:1px}
-#authDialog #captchaPicture{display:block;max-width:100%;width:100%;height:auto;border:1px solid #cadbd0;border-radius:10px}
-#authDialog .captchaActions{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:2px 10px}
-#authDialog .captchaActions button{width:auto;margin:0;padding:7px 0;min-height:36px;font-size:13px;color:#185445}
-#authDialog #captchaBox label{margin:9px 0 6px}
-#authDialog #captchaAnswer{margin:0 0 4px;font-variant-numeric:tabular-nums}
-#authDialog #captchaPlayer{display:block;width:100%;height:46px;margin:4px 0 10px}
-#authDialog #captchaStatus[role=status]{color:#495d56}
-#authDialog #captchaStatus.warn{color:#9e391a}
-#authDialog #captchaBox[hidden],#authDialog #captchaBox [hidden]{display:none!important}
-
-#authDialog [hidden]{display:none!important}
-#authDialog{max-height:94dvh;overflow:auto;overscroll-behavior:contain}
-#authDialog .dbody{max-height:none}
-#authDialog #authLinks{align-items:center;justify-content:flex-start;gap:4px 17px;margin:8px 0 14px}
-#authDialog #mailPanel b{overflow-wrap:anywhere}
-#authDialog #authStatus{font-weight:500}
-#authDialog #authLead{line-height:1.42}
-#authDialog #mailPanel{padding-bottom:12px}
-#authDialog input:focus-visible,#authDialog button:focus-visible{outline:3px solid #468366;outline-offset:2px}
-#authDialog .primary{margin-top:12px}
-#authDialog #directLogin{display:block;margin:5px 0 11px}
-@media(max-width:470px){#authDialog .dbody{padding:14px 17px}#authDialog .dhead{padding:14px 17px}#authDialog #captchaPicture{max-width:306px}}
 
 #learningDoors{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:15px 0}
 #learningDoors button{display:flex;align-items:center;gap:14px;margin:0;border:1px solid #c4d4c9;padding:17px;border-radius:16px;background:#fff;color:#173e34}
@@ -355,7 +404,7 @@ header .actions #accountBtn{font-weight:650;border-color:#175946;background:#e9f
 </style><style id="arcos-identidade">
 :root{--ink:#143E36;--acid:#D7F8A2;--mint:#A8D6C5;--paper:#F5F4EE;--mute:#395B50}
 body{background:var(--paper);color:var(--ink);font-family:Arial,sans-serif}
-button,select,input,textarea,#authDialog input{font-family:Arial,sans-serif}
+button,select,input,textarea{font-family:Arial,sans-serif}
 .labLogo{display:block;width:191px;height:auto;max-width:100%}
 header strong{flex:none}
 header .actions #accountBtn,#planner .nowCard .bright,#openCollection{background:var(--acid);border-color:var(--acid);color:var(--ink)}
@@ -519,53 +568,66 @@ button.primary:hover:not(:disabled),header .actions .primary:hover{background:va
 <p>Para correções ou solicitações de titulares de direitos, indique o material e sua origem no <a href="mailto:victor@arcoslab.com?subject=Acervo%20Arcos%20Lab">contato do acervo</a>.</p>
 </div></dialog><div id=accountBar><button class="textlink bHelpBtn" onclick="bHelpOpen()">Ajuda e privacidade</button><button id=resumeBtn class=textlink hidden onclick="resumeStudy()">Continuar de onde parei →</button><button id=syncLabel class=textlink onclick="accountDialog()">Verificando sessão…</button></div>
 <dialog id=authDialog aria-labelledby=authTitle>
-<div class=dhead><h2 id=authTitle>Entrar</h2><button aria-label="Fechar conta" onclick="closeAccount()">×</button></div>
-<div class=dbody>
+<aside class=authArt aria-hidden=true>
+<img class="labLogo" data-logo alt="" width=191 height=30>
+<div><b>Estude com o que <em>já caiu na prova.</em></b><p>Com uma conta, seu progresso acompanha você no celular e no computador.</p></div>
+<svg viewBox="0 0 100 97" fill="none" stroke="currentColor" stroke-width="5"><path d="M4 97V50a46 46 0 0 1 92 0v47M16 97V50a34 34 0 0 1 68 0v47M28 97V50a22 22 0 0 1 44 0v47M40 97V50a10 10 0 0 1 20 0v47"/></svg>
+</aside>
+<div class=authMain>
+<div class=authBar><img class="labLogo" data-logo alt="Arcos Lab" width=150 height=24><button type=button class=authClose aria-label="Fechar" onclick="closeAccount()">×</button></div>
+<div class=authBody>
+<div id=authTabs role=group aria-label="Acesso à conta"><button type=button id=tabLogin onclick="accountDialog('login')">Entrar</button><button type=button id=tabSignup onclick="accountDialog('email')">Criar conta</button></div>
+<ol id=authSteps aria-label="Etapas do cadastro"><li>1. E-mail</li><li>2. Confirmação</li><li>3. Senha</li></ol>
+<h2 id=authTitle tabindex=-1>Entrar</h2>
 <p id=authLead></p>
-<form id=accessForm method=post action="/api/conta" autocomplete=on>
-<label id=emailLabel hidden>E-mail<input name=email id=mailAddress type=email required maxlength=254 autocomplete=email inputmode=email autocapitalize=none spellcheck=false placeholder="voce@exemplo.com" disabled></label>
-<label id=userLabel><span id="loginIdentifier">Usuário</span><input name=username id=username required maxlength=32 minlength=3 pattern="[a-zA-Z0-9][a-zA-Z0-9._\-]{2,31}" autocapitalize=none spellcheck=false autocomplete=username placeholder="Seu nome de usuário"></label>
-<small id=userTip hidden>De 3 a 32 caracteres. Use letras sem acento, números, ponto, hífen ou sublinhado.</small>
-<label id=rescueLabel hidden>Código de recuperação<input id=accessCode autocomplete=off autocapitalize=none spellcheck=false placeholder="Código recebido no cadastro" maxlength=50></label>
-<label id=passwordLabel><span id=passTitle>Senha</span><input name=password id=accessPass type=password autocomplete=current-password required minlength=12 maxlength=128 placeholder="Pelo menos 12 caracteres"></label>
-<label id=repeatLabel hidden>Repita a senha<input id=repeatPass type=password autocomplete=new-password minlength=12 maxlength=128></label>
-<div id="captchaBox" hidden>
-  <label for="captchaAnswer">Verificação de segurança</label>
-  <img id="captchaPicture" alt="Desafio de seis números para evitar cadastros automáticos. Também há uma opção de áudio." width="360" height="92" hidden>
+<form id=accessForm method=post action="/api/conta" autocomplete=on novalidate>
+<div class=authField id=emailLabel hidden><label for=mailAddress>E-mail</label><input name=email id=mailAddress type=email required maxlength=254 autocomplete=email inputmode=email autocapitalize=none spellcheck=false placeholder="voce@exemplo.com" aria-describedby=mailAddressError disabled><small class=fieldError id=mailAddressError></small></div>
+<div class=authField id=userLabel><label for=username id=loginIdentifier>Usuário</label><input name=username id=username required maxlength=32 autocapitalize=none spellcheck=false autocomplete=username aria-describedby="userTip usernameError"><small id=userTip hidden>De 3 a 32 caracteres: letras sem acento, números, ponto, hífen ou sublinhado.</small><small class=fieldError id=usernameError></small></div>
+<div class=authField id=rescueLabel hidden><label for=accessCode>Código de recuperação</label><input id=accessCode autocomplete=off autocapitalize=none spellcheck=false maxlength=50 aria-describedby="accessCodeTip accessCodeError"><small id=accessCodeTip>São os 36 caracteres que você guardou ao criar a conta. Perdeu o código? Escreva para victor@arcoslab.com.</small><small class=fieldError id=accessCodeError></small></div>
+<div class=authField id=passwordLabel><div class=labelRow><label for=accessPass id=passTitle>Senha</label><button class=textlink type=button id=forgotPass onclick="accountDialog('forgot')">Esqueci a senha</button></div><div class=passBox><input name=password id=accessPass type=password autocomplete=current-password required maxlength=128 aria-describedby=accessPassError><button type=button id=showPass aria-pressed=false aria-label="Mostrar senha" onclick="togglePass()">Mostrar</button></div><small class=fieldError id=accessPassError></small></div>
+<div class=authField id=repeatLabel hidden><label for=repeatPass>Repita a senha</label><input id=repeatPass type=password autocomplete=new-password maxlength=128 aria-describedby=repeatPassError><small class=fieldError id=repeatPassError></small></div>
+<ul id=passRules hidden><li id=ruleSize>Pelo menos 12 caracteres.</li><li id=ruleSame>As duas senhas são iguais.</li></ul>
+<div class=authField id="captchaBox" hidden>
+  <div class=labelRow><label for="captchaAnswer">Digite os 6 números</label>
   <div class="captchaActions">
-    <button id="captchaChange" class="textlink" type="button" onclick="refreshCaptcha()">Trocar código</button>
+    <button id="captchaChange" class="textlink" type="button" onclick="refreshCaptcha()">Trocar</button>
     <button id="captchaListen" class="textlink" type="button" onclick="switchCaptchaType()">Usar áudio</button>
-  </div>
+  </div></div>
   <div id="captchaSound" hidden>
     <small id="captchaGuide">Conte os bipes de cada um dos seis grupos. Uma pausa longa separa os grupos. Três bipes valem 3.</small>
     <audio id="captchaPlayer" aria-label="Código de segurança em áudio" aria-describedby="captchaGuide" controls preload="none"></audio>
   </div>
-  <input id="captchaAnswer" type="text" inputmode="numeric" autocomplete="off" autocapitalize="none" spellcheck="false" pattern="[1-8]{6}" maxlength="6" placeholder="Digite os 6 números" aria-describedby="captchaStatus" required disabled>
+  <img id="captchaPicture" alt="Desafio de seis números para evitar acessos automáticos. Também há uma opção de áudio." width="360" height="92" hidden>
+  <input id="captchaAnswer" type="text" inputmode="numeric" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="6" aria-describedby="captchaStatus captchaAnswerError" required disabled>
+  <small class=fieldError id=captchaAnswerError></small>
   <small id="captchaStatus" role="status" aria-live="polite"></small>
 </div>
-
-<button id=authSubmit class=primary>Entrar</button>
 </form>
 <div id=mailPanel hidden>
-<p>Abra a mensagem de <b>no-reply@netlify.com</b> e clique em <b>Confirm your mail</b> para continuar. Se já tinha confirmado o endereço, você pode receber um link de recuperação.</p>
-<small>Confira também o spam. Se a conta já estiver ativa, use o usuário ou e-mail e a senha. Para outro envio, aguarde 1 minuto. São permitidos até 3 envios em 24 horas.</small>
-<button type=button class=primary onclick="accountDialog('login')">Ir para o login</button>
-<button type=button class=textlink onclick="accountDialog('email')">Corrigir e-mail ou pedir outro link</button>
+<ol><li><span>Abra a mensagem de <b>no-reply@netlify.com</b>. Se não aparecer em alguns minutos, olhe o spam.</span></li><li><span>Toque no link da mensagem. Ela pode vir em inglês, como <b id=mailSubject></b>.</span></li><li><span id=mailNext></span></li></ol>
+<button type=button class=primary id=resendMail onclick="accountDialog(sentFor)">Pedir outro link</button>
+<small>São até 3 envios em 24 horas. <span id=mailTip></span></small>
 </div>
 <div id=accountPanel hidden>
-<div id=rescuePanel hidden><small>Guarde este novo código em um gerenciador de senhas. Ele substitui qualquer código anterior. Ele aparece uma única vez e permite redefinir a senha.</small><input id=rescueResult aria-label="Seu código de recuperação" readonly onclick="this.select()"><button class=primary id=finishSignup onclick="finishAccess()">Guardei meu código · Continuar</button></div>
+<div id=rescuePanel hidden>
+<input id=rescueResult aria-label="Seu código de recuperação" readonly onclick="this.select()">
+<div class=pair><button type=button class=second id=copyCode onclick="copyRescue()">Copiar código</button><button type=button class=second onclick="downloadRescue()">Baixar arquivo</button></div>
+<label class=keepCheck><input type=checkbox id=keptCode onchange="el('finishSignup').disabled=!this.checked"><span>Guardei o código em um lugar seguro.</span></label>
+<button type=button class=primary id=finishSignup onclick="finishAccess()" disabled>Começar a estudar</button></div>
 <div id=regularPanel hidden>
-<button id=backupNow class=primary onclick="refreshAccount()">Sincronizar agora</button>
-<div id=guestPanel hidden><p id=guestText></p><button onclick="importGuest()" id=importGuest>Copiar meu progresso de visitante</button></div>
-<button onclick="logoutAccount()" id=exitAccount>Sair da conta</button>
+<button type=button id=backupNow class=primary onclick="refreshAccount()">Sincronizar agora</button>
+<div id=guestPanel hidden><p id=guestText></p><button type=button class=second onclick="importGuest()" id=importGuest>Copiar meu progresso de visitante</button></div>
+<button type=button class=second onclick="logoutAccount()" id=exitAccount>Sair da conta</button>
 </div></div>
-<button class="textlink" type="button" onclick="bHelpOpen()">Termos de uso e privacidade</button><p role=status id=authStatus></p>
-<a id=directLogin hidden href="https://arcoslab.netlify.app/#entrar" rel="noopener noreferrer">Acesso direto ao Arcos Lab ↗</a>
-<div id=authLinks><button class=textlink type=button id=toggleAuth onclick="accountDialog(authMode==='login'?'email':'login')">Criar conta</button>
-<button class=textlink type=button hidden id=oldAccess onclick="accountDialog(authMode==='link'?'register':'link')">Vincular conta antiga</button>
-<button class=textlink type=button id=forgotPass onclick="accountDialog('reset')">Esqueci a senha</button></div>
-<small id=authPrivacy>O Arcos Lab usa a Netlify para verificar seu e-mail. Respostas e metas do catálogo ficam na nuvem. PDFs e planos importados ficam neste navegador.</small>
-</div></dialog>
+<div id=authFoot>
+<p role=status id=authStatus></p>
+<a id=directLogin hidden href="https://arcoslab.netlify.app/#entrar" rel="noopener noreferrer">Abrir o acesso direto ↗</a>
+<button form=accessForm id=authSubmit class=primary>Entrar</button>
+<button class=textlink type=button id=authBack hidden></button>
+<button class=textlink type=button id=authAlt hidden></button>
+<small id=authPrivacy>Suas respostas e metas do catálogo ficam na nuvem. PDFs e planos importados ficam só neste navegador. A Netlify verifica o seu e-mail. <button class=textlink type=button onclick="bHelpOpen()">Termos de uso e privacidade</button></small>
+</div>
+</div></div></dialog>
 <section id=revision hidden>
 <div class=spread><button class=textlink onclick="home()">← Concursos</button><button class=textlink onclick="library()">Banco de questões →</button></div>
 <div id=reviewBody></div>
@@ -824,11 +886,11 @@ function captchaFields(){
 function hideCaptcha(){
  captchaSerial++
  captchaTicket=''
+ fieldError('captchaAnswer')
  el('captchaBox').hidden=true
  const answer=el('captchaAnswer')
  answer.disabled=true
  answer.value=''
- answer.setCustomValidity('')
  const audio=el('captchaPlayer')
  if(audio.hasAttribute('src')){
   audio.pause()
@@ -849,7 +911,6 @@ async function refreshCaptcha(){
  const change=el('captchaChange'),listen=el('captchaListen')
  el('captchaBox').hidden=false
  answer.disabled=false
- answer.setCustomValidity('Aguarde o código de segurança.')
  change.disabled=listen.disabled=true
  listen.textContent=captchaWithAudio?'Usar imagem':'Usar áudio'
  notice.className=''
@@ -867,142 +928,231 @@ async function refreshCaptcha(){
    el('captchaSound').hidden=false
   }
   answer.value=''
-  answer.setCustomValidity('')
-  notice.textContent='Este código vale por 5 minutos.'
+  notice.textContent='Vale por 5 minutos.'
  }catch(e){
   if(generation!==captchaSerial)return
   captchaTicket=''
   notice.className='warn'
-  notice.textContent=e.status?e.message:'Não foi possível carregar o código. Use “Trocar código” para tentar novamente.'
-  answer.setCustomValidity(notice.textContent)
+  notice.textContent=e.status?e.message:'Não foi possível carregar o código. Toque em “Trocar” para tentar novamente.'
  }finally{
   if(generation===captchaSerial)change.disabled=listen.disabled=false
  }
 }
 
-let activationKey='',previousName='',lastAddress=''
-function updateTicket(t){
- activationKey=t
+// The account service announces e-mail login and password links. Until it does, the screen keeps to what it accepts.
+let mailAccess=false
+let activationKey='',resetKey=false,sentFor='email',lastAddress='',resendAt=0,resendTimer=null
+function updateTicket(t,reset=false){
+ activationKey=t;resetKey=!!t&&reset
  try{
-  if(t)sessionStorage.setItem('arcosAtivar',JSON.stringify({t,until:Date.now()+29*60000}))
+  if(t)sessionStorage.setItem('arcosAtivar',JSON.stringify({t,reset,until:Date.now()+29*60000}))
   else sessionStorage.removeItem('arcosAtivar')
  }catch{}
+}
+function authNote(text,info=false){
+ el('authStatus').className=info?'info':''
+ el('authStatus').textContent=text
+}
+function fieldError(id,text=''){
+ el(id+'Error').textContent=text
+ el(id).setAttribute('aria-invalid',String(!!text))
+}
+function togglePass(show=el('accessPass').type==='password'){
+ el('accessPass').type=el('repeatPass').type=show?'text':'password'
+ el('showPass').textContent=show?'Ocultar':'Mostrar'
+ el('showPass').setAttribute('aria-pressed',String(show))
+ el('showPass').setAttribute('aria-label',show?'Ocultar senha':'Mostrar senha')
+}
+function passRules(){
+ const first=field('accessPass')
+ el('ruleSize').className=first.length>=12?'ok':''
+ el('ruleSame').className=first&&first===field('repeatPass')?'ok':''
+}
+function fieldProblem(id){
+ const value=field(id),text=value.trim(),create=['register','reset','newpass'].includes(authMode)
+ const mailOk=v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)
+ if(id==='mailAddress')return !text?'Informe seu e-mail.':mailOk(text)?'':'Confira o e-mail. Exemplo: voce@exemplo.com'
+ if(id==='username'){
+  if(!text)return authMode!=='login'?'Informe um usuário.':mailAccess?'Informe seu usuário ou e-mail.':'Informe seu usuário.'
+  if(authMode==='login'&&text.includes('@'))return !mailAccess?'Entre com seu nome de usuário, não com o e-mail.':mailOk(text)?'':'Confira o e-mail digitado.'
+  return /^[a-z0-9][a-z0-9._-]{2,31}$/i.test(text)?'':'Use de 3 a 32 letras sem acento, números, ponto, hífen ou sublinhado, começando por letra ou número.'
+ }
+ if(id==='accessCode')return /^[a-f0-9]{36}$/i.test(value.replace(/\s+/g,''))?'':'O código tem 36 caracteres, com números e letras de A a F.'
+ if(id==='accessPass'){
+  if(!text)return 'Informe a senha.'
+  return value.length<12?(create?'A senha precisa ter 12 caracteres ou mais.':'As senhas do Arcos Lab têm 12 caracteres ou mais.'):''
+ }
+ if(id==='repeatPass')return value===field('accessPass')?'':'As duas senhas precisam ser iguais.'
+ return /^[1-8]{6}$/.test(text)?'':'Digite os 6 números da imagem ou do áudio.'
+}
+function checkFields(){
+ let first=null
+ for(const id of ['mailAddress','username','accessCode','accessPass','repeatPass','captchaAnswer']){
+  if(el(id).disabled)continue
+  const problem=fieldProblem(id)
+  fieldError(id,problem)
+  if(problem&&!first)first=id
+ }
+ if(first)el(first).focus()
+ return !first
+}
+function resendClock(){
+ clearTimeout(resendTimer)
+ const left=Math.ceil((resendAt-Date.now())/1000),button=el('resendMail')
+ button.disabled=left>0
+ button.textContent=left>0?'Pedir outro link em '+(left>90?Math.ceil(left/60)+' min':left+' s'):'Pedir outro link'
+ if(left>0)resendTimer=setTimeout(resendClock,1000)
 }
 function accountDialog(mode='login'){
  if(authWorking||booting)return
  const dlg=el('authDialog')
  if(authReload){if(!dlg.open)dlg.showModal();return}
  const signed=!!account&&!sessionExpired
- if((mode==='register'||mode==='link')&&!activationKey)mode='email'
+ if(mode==='register'&&(!activationKey||resetKey))mode='email'
+ else if(mode==='newpass'&&!resetKey)mode='forgot'
+ if(mode==='forgot'&&!mailAccess)mode='reset'
+ else if(mode==='email'&&activationKey&&!resetKey)mode='register'
+ const typed=field('username').trim()
+ if(mode==='forgot'&&typed.includes('@'))lastAddress=typed
  authMode=mode
- const login=mode==='login',reset=mode==='reset',create=mode==='register',link=mode==='link',mail=mode==='email',sent=mode==='sent',old=!!previousName
+ const login=mode==='login',reset=mode==='reset',create=mode==='register',forgot=mode==='forgot',fresh=mode==='newpass',signup=mode==='email',mail=signup||forgot,sent=mode==='sent'
+ if(mail)sentFor=mode
+ const forReset=sentFor==='forgot'
  const labels={
-  login:['Entrar','Use seu nome de usuário ou o e-mail confirmado no Arcos Lab.','Entrar'],
-  reset:['Recuperar conta','Use seu usuário e o código de recuperação que recebeu ao criar a conta.','Redefinir senha'],
-  email:[old?'Confirme seu e-mail':'Criar conta',old?'Seu histórico foi preservado. Confirme o e-mail e escolha “Vincular conta antiga” para continuar.':'Primeiro, confirme um e-mail que você usa. Você vai escolher seu usuário e senha depois de abrir o link.','Enviar link de confirmação'],
-  sent:['Confira seu e-mail','Se o endereço puder receber um novo link, ele será enviado para '+lastAddress+'.',''],
-  register:['E-mail confirmado','Escolha seu usuário e senha. Se já estudava aqui, escolha “Vincular conta antiga” para manter seu progresso.','Criar minha conta'],
-  link:['Vincular conta antiga','Use o usuário e a senha que você já tinha no Arcos Lab para associar este e-mail ao seu progresso.','Confirmar e continuar']
+  login:['Que bom ter você de volta','Entre para continuar de onde parou.','Entrar'],
+  reset:['Crie uma nova senha','Use o código de recuperação que você guardou ao criar a conta.','Salvar nova senha'],
+  forgot:['Esqueceu a senha?','Informe o e-mail da sua conta. Vamos enviar um link para você criar outra senha.','Enviar link'],
+  newpass:['Crie uma nova senha','Seu e-mail está confirmado. Ao salvar, você sai dos outros aparelhos.','Salvar nova senha'],
+  email:['Crie sua conta','Comece pelo seu e-mail. Vamos enviar um link para confirmar que ele é seu.','Enviar link de confirmação'],
+  sent:['Confira seu e-mail',forReset?'Se houver uma conta com '+lastAddress+', o link chega em alguns minutos.':'Se '+lastAddress+' puder receber um novo link, ele chega em alguns minutos.',''],
+  register:['Falta só escolher sua senha','Seu e-mail está confirmado. Escolha como você quer entrar no Arcos Lab.','Criar minha conta']
  }
  const [title,lead,submit]=labels[mode]
  hideCaptcha()
  el('accessForm').reset()
- el('authTitle').textContent=signed?'Minha conta':title
+ togglePass(false);passRules()
+ for(const id of ['mailAddress','username','accessCode','accessPass','repeatPass','captchaAnswer'])fieldError(id)
+ el('authTitle').textContent=signed?'Sua conta':title
  el('authLead').textContent=signed?'Você entrou como '+account.user+'.':lead
- el('accessForm').hidden=el('authLinks').hidden=signed||sent
+ el('accessForm').hidden=el('authSubmit').hidden=signed||sent
  el('mailPanel').hidden=signed||!sent
- for(const [label,id,show] of [['userLabel','username',!mail],['passwordLabel','accessPass',!mail],['rescueLabel','accessCode',reset],['repeatLabel','repeatPass',reset||create],['emailLabel','mailAddress',mail]]){
+ el('authTabs').hidden=signed||!login&&!signup
+ el('tabLogin').setAttribute('aria-pressed',String(login))
+ el('tabSignup').setAttribute('aria-pressed',String(signup))
+ el('authSteps').hidden=signed||!signup&&!create&&(!sent||forReset)
+ const step=create?2:sent?1:0
+ Array.from(el('authSteps').children,(item,i)=>{
+  item.className=i<step?'past':''
+  if(i===step)item.setAttribute('aria-current','step');else item.removeAttribute('aria-current')
+ })
+ for(const [label,id,show] of [['userLabel','username',!mail&&!fresh],['passwordLabel','accessPass',!mail],['rescueLabel','accessCode',reset],['repeatLabel','repeatPass',reset||create||fresh],['emailLabel','mailAddress',mail]]){
   const enabled=!signed&&!sent&&show
   el(label).hidden=!enabled;el(id).required=enabled;el(id).disabled=!enabled
  }
  if(mail)el('mailAddress').value=lastAddress
- if((link||reset)&&old)el('username').value=previousName
- const identifier=el('username')
- el('loginIdentifier').textContent=login?'Usuário ou e-mail':'Usuário'
- identifier.maxLength=login?254:32
- identifier.placeholder=login?'Seu usuário ou e-mail confirmado':'Seu nome de usuário'
- if(login)identifier.removeAttribute('pattern')
- else identifier.pattern='[a-zA-Z0-9][a-zA-Z0-9._\\-]{2,31}'
+ el('loginIdentifier').textContent=login&&mailAccess?'Usuário ou e-mail':'Usuário'
+ el('username').maxLength=login?254:32
  el('userTip').hidden=!create
- el('passTitle').textContent=reset?'Nova senha':'Senha'
- el('accessPass').autocomplete=login||link?'current-password':'new-password'
+ el('passTitle').textContent=reset||fresh?'Nova senha':'Senha'
+ el('accessPass').autocomplete=login?'current-password':'new-password'
+ el('passRules').hidden=!reset&&!create&&!fresh
+ el('forgotPass').hidden=!login
  el('authSubmit').textContent=submit
- el('toggleAuth').textContent=login?'Criar conta':'Voltar ao login'
- el('forgotPass').hidden=!login&&!link
- el('oldAccess').hidden=!activationKey||mail
- el('oldAccess').textContent=link?'Criar uma conta nova':create?'Vincular conta antiga':'Concluir confirmação'
- el('oldAccess').onclick=()=>accountDialog(link?'register':create?'link':old?'link':'register')
- el('authStatus').textContent=''
+ const back=el('authBack')
+ back.hidden=signed||login||signup
+ back.textContent=create?'Usar outro e-mail':sent&&!forReset?'Já tenho conta':'Voltar para entrar'
+ back.onclick=()=>{if(create||fresh)updateTicket('');accountDialog(create?'email':'login')}
+ const alt=el('authAlt')
+ alt.hidden=signed||!mailAccess||!forgot&&!reset
+ alt.textContent=forgot?'Usar o código de recuperação':'Receber um link por e-mail'
+ alt.onclick=()=>accountDialog(forgot?'reset':'forgot')
+ el('mailSubject').textContent=forReset?'Reset your password':'Confirm your mail'
+ el('mailNext').textContent=forReset?'Depois é só escolher a nova senha.':'Depois é só escolher seu usuário e sua senha.'
+ el('mailTip').textContent=forReset?'Não recebeu? Confira se este é o e-mail da sua conta.':'Se você já tem conta com este e-mail, é só entrar'+(mailAccess?'.':' com seu usuário.')
+ el('authPrivacy').hidden=signed||!signup&&!create
+ authNote('')
  el('accountPanel').hidden=el('regularPanel').hidden=!signed
  el('rescuePanel').hidden=true
+ clearTimeout(resendTimer)
  if(signed){
   const local=guestRecords(),count=Object.keys(local).length
   el('guestPanel').hidden=!count
   el('guestText').textContent='Há dados de visitante neste navegador. Copie apenas se forem seus. As tentativas são combinadas com as da conta e o original é preservado.'
-  el('authStatus').textContent=changes.size?'Alguns resultados ainda não foram enviados.':''
- }
+  authNote(changes.size?'Alguns resultados ainda não foram enviados.':'')
+ }else if(sent)resendClock()
  if(!dlg.open)dlg.showModal()
- if(!signed&&!sent){
-  refreshCaptcha()
-  el(mail?'mailAddress':'username').focus()
- }
- dlg.scrollTop=0
+ // On touch screens, focusing a field would open the keyboard over the form.
+ if(!signed&&!sent&&matchMedia('(pointer:fine)').matches)el(mail?'mailAddress':fresh?'accessPass':'username').focus()
+ else el('authTitle').focus({preventScroll:true})
+ if(!signed&&!sent)refreshCaptcha()
+ dlg.querySelector('.authMain').scrollTop=0
+}
+async function copyRescue(){
+ try{await navigator.clipboard.writeText(field('rescueResult'));el('copyCode').textContent='Copiado'}
+ catch{el('rescueResult').select();authNote('Não consegui copiar. Selecione o código e copie manualmente.')}
+}
+function downloadRescue(){
+ const link=document.createElement('a')
+ link.href=URL.createObjectURL(new Blob(['Arcos Lab\nCódigo de recuperação: '+field('rescueResult')+'\nUse em "Esqueci a senha". Não compartilhe.\n'],{type:'text/plain'}))
+ link.download='arcos-lab-codigo-de-recuperacao.txt'
+ link.click()
+ setTimeout(()=>URL.revokeObjectURL(link.href),1000)
 }
 function finishAccess(){
  if(appService&&!account)try{sessionStorage.setItem('arcosConfirmarEntrada','1')}catch{}
  authReload=false;updateTicket('')
- try{localStorage.removeItem('arcosVincular');localStorage.setItem('arcosSessionChange',String(Date.now()))}catch{}
+ try{localStorage.setItem('arcosSessionChange',String(Date.now()))}catch{}
  location.reload()
 }
 function closeAccount(){
  if(authWorking)return
  if(authReload){if(confirm('Já guardou seu código? Ele não será exibido novamente.'))finishAccess();return}
+ clearTimeout(resendTimer)
  hideCaptcha()
  el('accessForm').reset();el('authDialog').close()
 }
 async function submitAccess(ev){
  ev.preventDefault()
- if(authWorking)return
- const mail=authMode==='email',user=field('username').trim(),password=field('accessPass'),code=field('accessCode').replace(/\s+/g,'')
- if((authMode==='register'||authMode==='reset')&&password!==field('repeatPass')){el('authStatus').textContent='As senhas precisam ser iguais.';return}
+ if(authWorking||!checkFields())return
+ const mail=authMode==='email'||authMode==='forgot',user=field('username').trim(),password=field('accessPass'),code=field('accessCode').replace(/\s+/g,'')
  if(mail)lastAddress=field('mailAddress').trim()
  const challenge=captchaFields()
- if(!challenge.captchaId){el('authStatus').textContent='Aguarde o código de segurança ou solicite outro.';return}
- authWorking=true;el('authSubmit').disabled=true;el('authStatus').textContent='Aguarde…'
+ if(!challenge.captchaId){authNote('Aguarde o código de segurança ou solicite outro.');return}
+ const button=el('authSubmit'),label=button.textContent
+ authWorking=true;button.disabled=true;button.textContent='Aguarde…';authNote('')
  try{
   const data=mail?{email:lastAddress}:{user,password,code,ticket:activationKey}
   const result=await accountCall(authMode,{...data,...challenge})
-  if(result.sent||result.legacy){
-   if(result.legacy){
-    previousName=user
-    try{localStorage.setItem('arcosVincular',String(Date.now()))}catch{}
-   }
-   authWorking=false;accountDialog(result.sent?'sent':activationKey?'link':'email');return
+  if(result.sent){
+   resendAt=Date.now()+(mailAccess?60000:900000)
+   authWorking=false;accountDialog('sent');return
   }
   if(!result.user||!result.id)throw Error('Sessão indisponível')
   hideCaptcha();updateTicket('')
   el('accessForm').reset()
   if(result.recovery){
    authReload=true
-   el('authTitle').textContent='Código de recuperação'
-   el('authLead').textContent='Acesso liberado para '+result.user+'.'
-   el('authLinks').hidden=el('accessForm').hidden=el('regularPanel').hidden=true
+   el('authTitle').textContent='Guarde seu código'
+   el('authLead').textContent=(authMode==='register'?'Conta pronta, ':'Senha trocada, ')+result.user+(mailAccess?'. Se um dia você perder o acesso ao seu e-mail, é com este código que troca a senha. Ele':'. Este código é o único jeito de trocar a senha se você esquecer. Ele aparece só agora e substitui qualquer código anterior.')
+   for(const id of ['authTabs','authSteps','authBack','authPrivacy','accessForm','authSubmit','regularPanel'])el(id).hidden=true
    el('accountPanel').hidden=el('rescuePanel').hidden=false
    el('rescueResult').value=result.recovery
-   el('authStatus').textContent=''
-   el('finishSignup').focus()
+   el('keptCode').checked=false;el('finishSignup').disabled=true
+   el('authTitle').focus()
+   el('authDialog').querySelector('.authMain').scrollTop=0
   }else finishAccess()
  }catch(e){
+  button.textContent=label
   if(appService&&!e.status)el('directLogin').hidden=false
-  if(e.status===403&&activationKey){updateTicket('');authWorking=false;accountDialog('email')}
+  if(e.status===403&&activationKey){const next=resetKey?'forgot':'email';updateTicket('');authWorking=false;accountDialog(next)}
   else refreshCaptcha()
-  el('authStatus').textContent=e.status?e.message:'Não consegui conectar. Confira sua internet e tente de novo.'
+  authNote(e.status===409&&authMode==='register'?'Esse usuário já foi escolhido. Tente outro.':e.status?e.message:'Não consegui conectar. Confira sua internet e tente de novo.')
   el('authStatus').scrollIntoView?.({block:'nearest'})
  }
- finally{authWorking=false;el('authSubmit').disabled=false}
+ finally{authWorking=false;button.disabled=false}
 }
 async function refreshAccount(){
- if(!await syncNow()){el('authStatus').textContent='Não foi possível sincronizar. Verifique a conexão e tente novamente.';return}
+ if(!await syncNow()){authNote('Não foi possível sincronizar. Verifique a conexão e tente novamente.');return}
  location.reload()
 }
 async function importGuest(){
@@ -1023,7 +1173,7 @@ async function logoutAccount(){
   if(!await syncNow()&&!confirm('Há dados pendentes. Sair mesmo assim? As alterações ficarão pendentes nesta aba.'))return
   await accountCall('logout')
   finishAccess()
- }catch{el('authStatus').textContent='Não foi possível sair. Reconecte e tente novamente.'}
+ }catch{authNote('Não foi possível sair. Reconecte e tente novamente.')}
  finally{authWorking=false;el('exitAccount').disabled=false}
 }
 function rememberAttempt(q){
@@ -1047,6 +1197,8 @@ function resumeStudy(){
 }
 async function loadAccount(){
  el('accessForm').onsubmit=submitAccess
+ for(const id of ['mailAddress','username','accessCode','accessPass','repeatPass','captchaAnswer'])el(id).addEventListener('input',()=>{fieldError(id);passRules()})
+ for(const img of document.querySelectorAll('#authDialog [data-logo]'))img.src=document.querySelector('header .labLogo').src
  el('authDialog').addEventListener('cancel',ev=>{ev.preventDefault();closeAccount()})
  if(location.protocol==='file:'){booting=false;startApp();return}
  document.body.inert=true
@@ -1056,22 +1208,21 @@ async function loadAccount(){
   location.replace('https://arcoslab.netlify.app/ativar.html'+entry)
   return
  }
- const activation=entry.match(/^#ativar=([A-Za-z0-9_-]{43})$/)
- let linkFirst=false
+ const activation=entry.match(/^#(ativar|senha)=([A-Za-z0-9_-]{43})$/)
  if(activation){
   history.replaceState(null,'',location.pathname+location.search)
-  updateTicket(activation[1])
+  updateTicket(activation[2],activation[1]==='senha')
  }else{
   try{
    const v=JSON.parse(sessionStorage.getItem('arcosAtivar'))
-   if(v?.until>Date.now()&&/^[A-Za-z0-9_-]{43}$/.test(v.t))activationKey=v.t
+   if(v?.until>Date.now()&&/^[A-Za-z0-9_-]{43}$/.test(v.t)){activationKey=v.t;resetKey=v.reset===true}
    else updateTicket('')
   }catch{}
  }
- try{linkFirst=Date.now()-Number(localStorage.getItem('arcosVincular'))<3600000}catch{}
  let warning=false
  try{
   const result=await accountCall('load')
+  mailAccess=result.recursos?.includes('email')===true
   if(result.user){
    account=result
    const pending=JSON.parse(sessionStorage.getItem('arcos-fila-'+result.id)||'{}')
@@ -1094,12 +1245,12 @@ async function loadAccount(){
  try{checkLogin=sessionStorage.getItem('arcosConfirmarEntrada')==='1';sessionStorage.removeItem('arcosConfirmarEntrada')}catch{}
  if(activation&&account){
   updateTicket('');accountDialog()
-  el('authStatus').textContent='Já existe um usuário conectado. Para ativar outra conta, saia e solicite um novo link.'
- }else if((activation||activationKey&&!loginRoute&&!signupRoute)&&!account)accountDialog(linkFirst?'link':'register')
+  authNote('Já existe um usuário conectado. Para usar o link, saia da conta e peça outro.')
+ }else if((activation||activationKey&&!loginRoute&&!signupRoute)&&!account)accountDialog(resetKey?'newpass':'register')
  else if(signupRoute)accountDialog('email')
  else if(loginRoute||checkLogin&&!account)accountDialog()
  if(checkLogin&&!account){
-  el('authStatus').textContent='A conta foi validada, mas este navegador não manteve a sessão. Use o acesso direto abaixo e entre com o mesmo usuário.'
+  authNote('A conta foi validada, mas este navegador não manteve a sessão. Use o acesso direto abaixo e entre com o mesmo usuário.')
  }
  if(appService)el('directLogin').hidden=!!account||!(warning||checkLogin)
  if(account)window.addEventListener('pagehide',()=>syncNow(true))
