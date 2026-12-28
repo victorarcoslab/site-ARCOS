@@ -1,0 +1,13 @@
+{
+ "a2c5af8aab69-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A hidrogenação de óleos é uma redução, mas o catalisador usual é um metal como níquel, paládio ou platina, não organolítio.",
+   "B": "Na polimerização por adição, os monômeros se somam sem perder átomos. Formar água, HCl ou CO₂ como subproduto é próprio da condensação.",
+   "C": "Na condensação, os grupos funcionais se unem por adição e em seguida eliminam uma molécula pequena, como água. A repetição desse par de etapas forma o polímero e o subproduto.",
+   "D": "A esterificação está bem descrita até a última parte. O carbono da carbonila tem carga parcial positiva e atua como eletrófilo. O nucleófilo é o álcool.",
+   "E": "Na transesterificação, um éster reage com um álcool e gera outro éster e outro álcool. Não se forma água."
+  },
+  "em": "2026-12-28"
+ }
+}

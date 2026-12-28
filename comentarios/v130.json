@@ -1,0 +1,651 @@
+{
+ "v130-1": {
+  "resposta": "D",
+  "motivos": {
+   "A": "85% de 10 é 8,5, e o número de pessoas que disseram \"sim\" precisa ser inteiro.",
+   "B": "85% de 15 é 12,75, que não é um número inteiro de pessoas.",
+   "C": "85% de 17 é 14,45. O 17 aparece na fração 17/20, mas é o número de \"sim\", não o total.",
+   "D": "85% = 85/100 = 17/20, fração que não se simplifica mais. O total tem de ser múltiplo de 20, e o menor é 20, com 17 respostas \"sim\".",
+   "E": "85% de 50 é 42,5, que não é inteiro. E existe um total menor que serve, 20."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-2": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Se o caldo custasse 8, os outros dois itens somariam 22, com diferença de 14 reais, e não 10.",
+   "B": "Se o caldo custasse 9, os outros dois somariam 21, com diferença de 12 reais.",
+   "C": "Chamando de x o preço do caldo, os outros dois juntos custam x + 10. Então x + (x + 10) = 30 e x = 10.",
+   "D": "Se o caldo custasse 11, os outros dois somariam 19, com diferença de 8 reais.",
+   "E": "Se o caldo custasse 12, os outros dois somariam 18, com diferença de 6 reais."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-3": {
+  "resposta": "B",
+  "motivos": {
+   "A": "3 250 não é múltiplo de 11, e o grupo produziu a mesma quantidade em cada um dos 11 dias.",
+   "B": "Se o plano era x peças por dia, 11(x + 30) = 12x + 80, então x = 250. O grupo fez 280 por dia em 11 dias: 3 080 peças, ou seja, a meta de 3 000 mais 80.",
+   "C": "3 050 daria só 50 peças acima da meta de 3 000. O enunciado fala em 80 a mais.",
+   "D": "2 930 é menor que a meta, que era de 12 · 250 = 3 000 peças.",
+   "E": "2 780 também fica abaixo da meta de 3 000 peças, e o grupo a superou em 80."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-4": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Chamando AB de a e a razão de r: AC = 2a + r = 18 e CE = 2a + 5r = 34. Subtraindo, 4r = 16 e r = 4. Então a = 7 e BC = 7 + 4 = 11 cm.",
+   "B": "Com BC = 12, AB seria 6 e a razão, 6. CD e DE seriam 18 e 24, com soma 42, e não 34.",
+   "C": "Com BC = 13, AB seria 5 e a razão, 8. CD e DE somariam 21 + 29 = 50.",
+   "D": "Com BC = 14, AB seria 4 e a razão, 10. CD e DE somariam 24 + 34 = 58.",
+   "E": "Com BC = 15, AB seria 3 e a razão, 12. CD e DE somariam 27 + 39 = 66."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-5": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Um ângulo ACO de 10° corresponderia a um ângulo B de 100°, e não de 110°.",
+   "B": "15° corresponderia a B = 105°.",
+   "C": "O ângulo B enxerga o arco maior AC, que mede 2 · 110° = 220°. O arco menor mede 140°, e esse é o ângulo AOC. Como OA = OC, o triângulo AOC é isósceles e ACO = (180° − 140°)/2 = 20°.",
+   "D": "25° corresponderia a B = 115°.",
+   "E": "30° corresponderia a B = 120°."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-6": {
+  "resposta": "D",
+  "motivos": {
+   "A": "13 deixa de contar 3 unidades. É o total sem um dos trechos de 3, como o de C até L.",
+   "B": "A soma dos quatro trechos, 3 + 6 + 4 + 3, dá mais que 14.",
+   "C": "15 não pode ocorrer: um caminho fechado feito só de passos horizontais e verticais entre pontos inteiros tem comprimento par.",
+   "D": "Cada trecho mede a distância horizontal mais a vertical. L a A: 1 + 2 = 3. A a B: 4 + 2 = 6. B a C: 1 + 3 = 4. C a L: 2 + 1 = 3. A soma é 16.",
+   "E": "17 é maior que o mínimo, que é 16. Também é ímpar, o que um caminho fechado desse tipo não permite."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-7": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O logaritmo só existe para número positivo, então N não pode ser −31.",
+   "B": "39 viria de tratar os logaritmos como somas e subtrações de números. Somar logs é multiplicar, e subtrair é dividir.",
+   "C": "20 é 5 · 4. O correto é dividir 5³ por 25², o que dá 1/5, e então multiplicar por 4.",
+   "D": "5/4 é o inverso do resultado. O fator 25² fica no denominador.",
+   "E": "3 log 5 = log 125, e 2 log 25 = log 625. Então N = 125 · 4/625 = 4/5."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-8": {
+  "resposta": "B",
+  "motivos": {
+   "A": "4/√5 ≈ 1,79 é maior que 1, e nenhum cosseno passa de 1.",
+   "B": "A hipotenusa é BC = √(16 + 4) = 2√5. O ângulo CAD é igual ao ângulo B, pois os dois somados ao ângulo C dão 90°. E cos B = AB/BC = 4/(2√5) = 2/√5.",
+   "C": "1/2 é a tangente do ângulo (AC/AB = 2/4), não o cosseno.",
+   "D": "√5/2 ≈ 1,12 é maior que 1. É o inverso do valor correto.",
+   "E": "√5/4 ≈ 0,56 não é a razão entre cateto adjacente e hipotenusa, que é 4/(2√5) ≈ 0,89."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-9": {
+  "resposta": "D",
+  "motivos": {
+   "A": "1/12 corresponderia a 2 casos em 24, e são 6.",
+   "B": "1/8 corresponderia a 3 casos em 24, e são 6 as duplas de urnas possíveis.",
+   "C": "1/6 corresponderia a 4 casos em 24. O número de duplas entre 4 urnas é 6, não 4.",
+   "D": "Há 4! = 24 distribuições. Escolhem-se as 2 urnas certas de C(4, 2) = 6 maneiras, e as outras duas têm de ficar trocadas, o que só ocorre de 1 maneira. A probabilidade é 6/24 = 1/4.",
+   "E": "1/2 corresponderia a 12 casos em 24. Depois de escolher a dupla certa, as outras bolas só podem ficar trocadas, sem mais opções."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-11": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com gorjeta de 1,30, a refeição custaria 12,50, e a gorjeta seria de 10,4%, não 15%.",
+   "B": "O total é 115% da refeição: 13,80 ÷ 1,15 = 12,00. A gorjeta é 13,80 − 12,00 = 1,80, que é 15% de 12.",
+   "C": "Com gorjeta de 2,00, a refeição custaria 11,80, e a gorjeta passaria de 16%.",
+   "D": "2,10 é perto de 15% de 13,80 (2,07). Mas os 15% incidem sobre a refeição, e não sobre o total já com gorjeta.",
+   "E": "Com gorjeta de 2,20, a refeição custaria 11,60, e a gorjeta seria de quase 19%."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-12": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com 2,3 m/s o eco voltaria com cerca de 100,3 kHz, abaixo dos 101 kHz percebidos.",
+   "B": "101/99 = (340 + v)/(340 − v). Multiplicando em cruz, 101 · 340 − 101v = 99 · 340 + 99v, então 200v = 680 e v = 3,4 m/s.",
+   "C": "Com 4,3 m/s o eco voltaria com cerca de 101,5 kHz.",
+   "D": "Com 5,6 m/s o eco voltaria com cerca de 102,3 kHz.",
+   "E": "Com 6,7 m/s, quase o dobro da velocidade certa, o eco voltaria com cerca de 103 kHz."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-13": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Com 72 m, o gol teria 72/12 = 6 m de largura, e ele tem 7 m.",
+   "B": "Com 75 m, o gol teria 6,25 m de largura.",
+   "C": "Com 78 m, o gol teria 6,5 m de largura.",
+   "D": "Com 81 m, o gol teria 6,75 m de largura.",
+   "E": "Por semelhança de triângulos, a distância é 12 vezes a largura, pois 60 cm ÷ 5 cm = 12. Para o gol de 7 m, 12 · 7 = 84 m."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-14": {
+  "resposta": "E",
+  "motivos": {
+   "A": "85% significaria 15 textos errados em cada 100 publicados. Na conta certa são 5.",
+   "B": "88% não resulta dos dados. De 100 resumos, 80 são publicados, e 76 deles estão corretos.",
+   "C": "90% significaria 8 errados entre 80 publicados. São 4.",
+   "D": "92% não corresponde a 76 corretos em 80 publicados.",
+   "E": "De 100 resumos, 80 são corretos e o filtro publica 76 deles (95%). Dos 20 com alucinação, passam 4 (20%). São 80 publicados, 76 corretos: 76/80 = 95%."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-15": {
+  "resposta": "B",
+  "motivos": {
+   "A": "38 230 é menor que o valor depois de 4 anos, 40 960.",
+   "B": "Cada ano multiplica o valor por 0,8: 80 000, 64 000, 51 200 e, no quarto ano, 40 960. É 100 000 · 0,8⁴.",
+   "C": "55 350 está acima até do valor do terceiro ano, 51 200.",
+   "D": "60 870 fica abaixo do valor do segundo ano, 64 000, mas ainda faltam dois anos de depreciação.",
+   "E": "70 210 está entre os valores do primeiro e do segundo ano. Faltam mais de dois anos de perda."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-16": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A tira não remete a outro texto conhecido. A graça vem de uma palavra só.",
+   "B": "\"Chato\" pode ser \"aborrecido\" ou \"plano\". O coelho usa o primeiro sentido, e o outro entende o segundo, que combina com os terraplanistas, para quem a Terra é plana.",
+   "C": "Paradoxo seria reunir ideias que se contradizem. Aqui há uma palavra com dois sentidos.",
+   "D": "Redundância é repetir a mesma ideia. A resposta não repete, muda o sentido.",
+   "E": "Metalinguagem é a linguagem que fala dela mesma. Os personagens não comentam a palavra nem a tirinha."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-17": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Teorizar seria formular conceitos abstratos. O autor faz o contrário: troca o conceito de \"habitus\" por palavras comuns.",
+   "B": "Digressão é o desvio do assunto. O trecho continua no mesmo tema, e até retoma o título.",
+   "C": "Ilação é uma conclusão tirada do que foi dito. A frase não acrescenta conclusão, reapresenta a lição de outra maneira.",
+   "D": "\"Em linguagem corrente\" anuncia que a ideia de Elias será dita de modo mais simples, sem o termo técnico \"habitus\".",
+   "E": "Ressalva limita ou corrige o que se disse. O \"Ou\" aqui introduz outra forma de dizer o mesmo."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-18": {
+  "resposta": "E",
+  "motivos": {
+   "A": "\"Controlar impulsos e instintos\" é usado no sentido próprio, de conter reações.",
+   "B": "A frase é técnica e literal: descreve o que o processo produziu.",
+   "C": "\"Manuais\", \"século 15\" e \"evolução\" aparecem com o sentido comum. A frase é informativa.",
+   "D": "\"Barbárie\" é usada no sentido corrente de falta de civilização. A imagem mais claramente figurada está em outro trecho.",
+   "E": "\"Contaminar\" é próprio de doenças. Dizer que virtudes \"contaminaram o país\" é usar a palavra em sentido figurado, como se fossem um mal que se espalha."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-19": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Ação pontual ocorre em um instante e se encerra. Internalizar comportamentos é um processo que tem início e segue.",
+   "B": "A locução não diz que o processo terminou, diz que ele começou.",
+   "C": "\"Passar a\" + infinitivo marca o começo de uma ação: antes não internalizavam, e a partir de então, sim.",
+   "D": "A ação pode ter continuado depois, mas o que \"passaram a\" destaca é o início.",
+   "E": "Intermitente é o que para e recomeça. Nada na locução indica interrupções."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-20": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Os termos vêm de \"civilizar\", que indica ação, não estado.",
+   "B": "\"Descivilização\" até indica processo ou resultado, mas o sufixo dela é \"-ção\", que não aparece em todas as palavras da lista.",
+   "C": "\"Civilizados\" e \"descivilizadas\" são adjetivos, mas a terminação \"-ado/-ada\" não está nas outras palavras.",
+   "D": "O elemento comum, além de \"civil\", é \"-iz(ar)\", que forma verbos de ação, como em \"civilizar\" e \"descivilizar\". As palavras da lista derivam desses verbos.",
+   "E": "O agente é indicado por \"-dor\", presente só em \"civilizador\" e \"descivilizador\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-21": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Passaram a premiar\" continua na voz ativa, só muda para o plural.",
+   "B": "\"Certos comportamentos distintos\" é plural, e o verbo da frase está no passado. \"Passa a ser premiado\" erra o número e o tempo.",
+   "C": "O objeto \"certos comportamentos distintos\" vira sujeito, e o verbo concorda com ele: \"Certos comportamentos distintos passaram a ser premiados pela sociedade\".",
+   "D": "\"Passam a premiar\" é voz ativa e está no presente.",
+   "E": "A voz é passiva e o tempo está certo, mas o sujeito é plural: \"comportamentos passaram a ser premiados\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-22": {
+  "resposta": "A",
+  "motivos": {
+   "A": "\"Para\" + infinitivo mostra o objetivo: os indivíduos internalizaram os comportamentos com o fim de atender ao grupo.",
+   "B": "A consequência seria o que resulta da ação. Aqui se diz com que intenção ela é feita.",
+   "C": "Conclusão viria com \"portanto\" ou \"logo\". O trecho não encerra um raciocínio.",
+   "D": "Causa seria o motivo anterior, com \"porque\" ou \"por\". \"Para\" aponta para a frente, para o que se quer alcançar.",
+   "E": "Condição exigiria \"se\" ou \"caso\". A frase não impõe uma hipótese."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-23": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O narrador entra no íntimo das personagens e mistura sua voz à delas, como em \"Impossível abandonar o anjinho aos bichos do mato\", que é o pensamento de Fabiano.",
+   "B": "O narrador está em terceira pessoa e não atua na história.",
+   "C": "Ele conhece os sentimentos: \"Tinha o coração grosso\", \"Fabiano desejou matá-lo\", \"teve pena\". Não fica só no exterior.",
+   "D": "O relato é coerente. Dar voz ao que as personagens sentem não o torna inconsistente.",
+   "E": "Não há argumentos sociológicos no texto. Os fatos são mostrados pela ação e pela percepção das personagens."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-24": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Sinha Vitória \"estirou o beiço\", fez \"sons guturais\" e uma \"interjeição gutural\". A comunicação por gestos e sons mostra como a família domina pouco a palavra.",
+   "B": "Ninguém a cala. Fabiano segue a indicação dela, e ela aprova o que ele faz.",
+   "C": "Os dois agem em acordo: ela indica o caminho e \"aprovou esse arranjo\". Não há hostilidade.",
+   "D": "Fabiano também fala pouco, com xingamentos curtos. O texto não aponta diferença de instrução entre eles.",
+   "E": "Ela afirma que \"estavam perto\" e aponta os juazeiros. Isso mostra expectativa de chegar, não descrença."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-25": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto não prega uma doutrina nem ensina o que pensar. Ele mostra a cena.",
+   "B": "Escapista seria a ficção que faz esquecer a realidade. O romance põe o leitor diante da seca e da fome.",
+   "C": "O pai agride o filho porque está exausto, faminto e sem rumo. A cena mostra que a miséria embrutece as pessoas, e com isso critica as condições sociais.",
+   "D": "Demagogia seria explorar a emoção para agradar ao público. A linguagem seca evita o sentimentalismo.",
+   "E": "A cena é tratada com gravidade. Não há ironia no sofrimento da criança."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-26": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Há figuras no texto, como as comparações \"frio como um defunto\" e \"finos como cambitos\".",
+   "B": "Há muitas frases curtas, como \"O pirralho não se mexeu\". Elas ajudam a criar a secura do estilo.",
+   "C": "O discurso direto aparece nas falas de Fabiano: \"— Anda, condenado do diabo\".",
+   "D": "O vocabulário regional está presente: \"aió\", \"cambaio\", \"cambitos\", \"juazeiros\".",
+   "E": "Paródia é a imitação de outro texto com efeito cômico. Não há nada disso no trecho, que é sério e direto."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-27": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Os pronomes \"se\" acompanham verbos como \"aproximar-se\" e \"sentar-se\". Não indicam posse.",
+   "B": "\"Gritou-lhe\" quer dizer \"gritou para ele\". O \"lhe\" é objeto indireto.",
+   "C": "\"Lhe deu pancadas\" quer dizer \"deu pancadas nele\". É objeto indireto, quem recebe a ação.",
+   "D": "\"Aparecia-lhe\" quer dizer \"aparecia para ele\", e \"irritava-o\" tem objeto direto. Nenhum indica posse.",
+   "E": "\"Os bracinhos que lhe caíam sobre o peito\" equivale a \"que caíam sobre o seu peito\". O \"lhe\" indica de quem é o peito, com valor de posse."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-28": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O verso de Verlaine resume o Simbolismo. O poema tem título musical, repete sons (\"sombras\", \"sacrários\", \"sacrossantas\", \"sidéreas\") e termina com \"cítaras, harpas, bandolins, violinos\".",
+   "B": "A ourivesaria do verso é ideal parnasiano. Aqui a forma é cuidada, mas o que domina é a sugestão musical e o mistério.",
+   "C": "Não há modelos ou temas da Antiguidade clássica. O vocabulário é místico e sensorial.",
+   "D": "Fugir das cidades é lema do Arcadismo. O poema não opõe campo e cidade.",
+   "E": "Ensinar e agradar é preceito clássico, de Horácio. O poema sugere sensações, sem ensinar nada."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-29": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Brumas\" nomeia a névoa. É parte da paisagem descrita.",
+   "B": "\"Ocaso\" é o pôr do sol, elemento da cena.",
+   "C": "A interjeição \"Ah!\" exprime diretamente a emoção de quem fala. É onde o eu lírico mais claramente se manifesta.",
+   "D": "\"Mórbidos\" traz uma avaliação, mas aplicada aos plenilúnios. A interjeição revela o eu de forma mais direta.",
+   "E": "\"Azul\" representa o céu. A maiúscula o torna simbólico, mas não exprime a emoção de um eu."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-30": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A biografia não explica o poema, e o texto não traz sinal de doutrina luterana.",
+   "B": "\"Sacrários\", \"incensos\" e \"turíbulos divinos\" criam um clima de mistério e elevação. A busca do que está além do mundo material é própria do Simbolismo.",
+   "C": "O poema não trata de cultos afro-brasileiros nem da presença ou ausência deles.",
+   "D": "O poema não se dirige a uma divindade nem pede ou agradece. Ele descreve um pôr do sol em clima sagrado.",
+   "E": "Não há rito nem convite ao leitor. Os termos religiosos servem para criar atmosfera."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-31": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto fala do temor de Pepys de uma invasão, mas diz que os holandeses não atacaram Londres.",
+   "B": "A frota inglesa estava sob ataque. O texto não diz que ela venceu de forma decisiva.",
+   "C": "O diário já existia, e Pepys escreveu nele naquele dia. O texto não diz que começou ali.",
+   "D": "Para Pepys, a crise era \"that the largest part of his money might be taken\", caso os holandeses subissem o Tâmisa e tomassem Londres.",
+   "E": "O medo era de saque pelos invasores, não de uma crise financeira. A fortuna dele estava em moedas de ouro."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-32": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O plano não foi esperto: as moedas foram enterradas em plena luz do dia, a 15 centímetros de profundidade.",
+   "B": "Pepys não ficou pobre. Ele recuperou o ouro.",
+   "C": "As moedas estavam em um cofre na casa dele. O texto não fala de bancos.",
+   "D": "O texto não compara a confiança na família com a confiança no governo.",
+   "E": "A mulher e o pai tiveram de levar sacos de ouro para o campo e os enterraram mal. A história ilustra a frase \"It is not easy to hold on to wealth in coin form\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-33": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto não fala em inflação no caso de Pepys. O risco era de roubo pelos invasores.",
+   "B": "Ele ficou consternado (\"to his dismay\") porque o ouro foi enterrado \"in broad daylight, only six inches deep\": o horário e a pouca profundidade.",
+   "C": "O autor põe isso em dúvida: \"can anyone say with confidence where one's life savings are?\".",
+   "D": "O texto mostra os problemas de enterrar moedas. Não diz que era o modo mais seguro.",
+   "E": "O texto diz que os métodos modernos \"seem easier and safer\", com ressalvas. Não afirma que a insegurança seja igual."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-34": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A frase critica os franceses em geral (\"You French\") e o papel que perseguem. O texto não relaciona isso à vida religiosa.",
+   "B": "O povo dele tinha comércio, na forma de troca. O texto não fala de propriedade privada.",
+   "C": "Ele diz que o papel \"is nothing\". Mostra estranheza, não medo.",
+   "D": "O texto não conta que ele tenha visto alguém destruído pela ambição.",
+   "E": "O parágrafo explica que quem vive em sociedades de troca costuma ficar confuso com a ideia de moeda. A fala do Huron é o exemplo: o papel, para ele, não vale nada."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-35": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O texto não diz que Descartes revelou uma falha na linha de pensamento dos céticos. Ele partiu da dúvida deles e apresentou uma solução para ela.",
+   "B": "Ele considera a hipótese de um demônio que o engane. Isso mostra que não descartou por completo essa possibilidade.",
+   "C": "A certeza dele é sobre a própria existência. Os sentidos podem enganar, então a existência dos outros não fica garantida.",
+   "D": "A frase dele diz isso: mesmo pensando que tudo é falso, \"I who thought was something\". Não conseguiu negar que existia.",
+   "E": "O texto diz que ele decidiu duvidar de tudo o que fosse possível e que a obra é \"the starting point of modern philosophy\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-36": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O método é a dúvida, usada desde o início. A \"rocha\" é o que ele encontrou com ela.",
+   "B": "A certeza vale para o próprio pensamento, não para testar objetos.",
+   "C": "\"Rock\" é uma base firme: a verdade \"so solid and so certain\" que nem as suposições dos céticos conseguiam abalar.",
+   "D": "Não é um caminho até a verdade, é a própria verdade encontrada, \"I think, therefore I am\".",
+   "E": "Ele não chegou a uma compreensão dos céticos, mas a algo que resistia às dúvidas deles."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-37": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto fala em \"three men\", sem dizer que eram jornalistas de alto cargo da imprensa estatal.",
+   "B": "Eles foram condenados por extorsão, e não por publicar notícias sobre empresas do governo.",
+   "C": "Algumas empresas \"just paid up\" para evitar problemas na abertura de capital. Uma mandou 50 000 yuans e outra, 30 000.",
+   "D": "Os três homens foram condenados, então as autoridades agiram. Quem deixou de denunciar foram algumas empresas.",
+   "E": "O texto não diz que isso ocorria há muitos anos nem atribui o crime a jornalistas da província."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-38": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O título diz que a extorsão por notícias \"is prevalent in China\", e o último parágrafo trata de um problema geral.",
+   "B": "O texto diz que as empresas queriam evitar transtornos na abertura de capital. Não diz que qualquer transtorno acaba com o negócio.",
+   "C": "As empresas pagaram \"to avoid disruptions to the listing process\". A desconfiança da polícia não é citada.",
+   "D": "Os promotores acharam o fato preocupante. O texto não diz que os executivos viam o pagamento como custo normal.",
+   "E": "O texto não trata de desconfiança do governo em relação a empresários."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-39": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto não menciona uma lei contra difamação.",
+   "B": "O texto fala em histórias positivas e em notícias que somem, e não em transformar rotineiramente a verdade em mentira.",
+   "C": "O suborno é uma das consequências, não aquilo a que \"That\" se refere.",
+   "D": "\"That\" retoma a frase anterior: a tarefa dos jornalistas estatais é criar \"positive energy\" para \"flatter and praise the government\". É essa imprensa dócil que estimula práticas antiéticas.",
+   "E": "O texto não compara quanto se ganha nem o perigo de dizer a verdade."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-40": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto não mostra Einstein preocupado com os motivos da fama. A pergunta constata um mistério.",
+   "B": "Mais de setenta anos depois da morte, ele \"has remained so\" popular, e a teoria ainda está além da compreensão de quase todos. A pergunta continuaria válida.",
+   "C": "O texto não diz que ele achava a fama irritante.",
+   "D": "Não há nada no texto sobre ele se sentir fracassado.",
+   "E": "O texto não diz que a teoria foi fácil de formular, e sim que é difícil de entender."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-41": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto mostra o contrário: gosta-se dele sem adotar a visão de mundo da teoria.",
+   "B": "O texto não trata de mídia eletrônica nem compara a popularidade dos dois.",
+   "C": "O autor diz que a comoção ocorre \"for no clear reason\". Não afirma que entender a teoria reduziria o carisma.",
+   "D": "O livro não convenceu o público a abandonar suas intuições. Isso não quer dizer que os leitores ficaram mais confusos.",
+   "E": "\"Our minds and imaginations remain stubbornly on the side of Isaac Newton\": quase todos ainda acham que a maçã cai puxada pela força da gravidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-42": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Harvey guardou o cérebro por décadas. Depois da morte dele, em 2007, o órgão foi para o National Museum of Health and Medicine.",
+   "B": "Os olhos não foram dados como perdidos. Foram entregues ao oculista, que os guardou em um cofre.",
+   "C": "Harvey ficou com o cérebro, mas o texto não fala em luta contra a cremação.",
+   "D": "O texto não trata de instruções para o funeral, diz só que o corpo foi cremado.",
+   "E": "A carta do cônsul foi enviada a Berlim em 1930. O texto não diz que foi revelada depois da morte de Einstein."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-43": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Lutar bem e sobreviver vale para qualquer soldado. O texto explica o que tornava o exército alemão tão tenaz.",
+   "B": "O estudo concluiu que o soldado lutava pelo \"primary group\", os seis a dez companheiros mais próximos: \"he was defending his friends\".",
+   "C": "O texto diz que a ideologia pouco pesou na tenacidade em combate, sem afirmar em que os soldados pensavam na frente.",
+   "D": "O texto não diz que companheiros são a única maneira de sobreviver à guerra.",
+   "E": "A comparação com os americanos trata da reposição de soldados e vem depois. Não é a realidade citada no primeiro parágrafo."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto diz que a ideologia não explicava a tenacidade em combate, não que o interesse por política tenha acabado.",
+   "B": "O texto não compara trair o país com trair os companheiros.",
+   "C": "\"When that immediate social network broke down through heavy casualties, surrender quickly followed\": com o grupo desfeito, os que restavam se rendiam.",
+   "D": "É a suposição dos comandantes aliados, que o estudo derrubou.",
+   "E": "O texto não fala da população civil nem mede o efeito da propaganda sobre os soldados."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-45": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Os veteranos eram distantes, mas o texto não diz que viam o novato como subversivo.",
+   "B": "O problema era a falta de laços com o grupo, não o treinamento diferente.",
+   "C": "O texto não fala em ressentimento por falta de experiência. A razão da distância era outra.",
+   "D": "Os veteranos \"often refused to learn a new arrival's name\", porque era provável que ele morresse nas primeiras 48 horas.",
+   "E": "O texto fala em taxas muito altas de colapso psiquiátrico, mas não compara com todos os outros grupos do exército."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-46": {
+  "resposta": "D",
+  "motivos": {
+   "A": "As regras de 2026 do TSE proíbem que sistemas de IA recomendem ou favoreçam candidaturas, mesmo a pedido do usuário.",
+   "B": "A Justiça Eleitoral proíbe os deepfakes na campanha, inclusive com nudez ou pornografia, por enganarem o eleitor e atingirem a honra.",
+   "C": "As normas de 2026 citam a violência política contra a mulher entre as condutas proibidas no uso de IA.",
+   "D": "Mudar a distribuição, sem apagar publicações nem suspender contas, foi o que a rede fez para atender à Justiça Eleitoral. É a forma de cumprir a regra, e não uma prática que ameace a eleição.",
+   "E": "Ranquear, sugerir ou priorizar candidatos e partidos por IA é vedado pelo TSE em 2026."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-47": {
+  "resposta": "A",
+  "motivos": {
+   "A": "PIS, Cofins, IPI, ICMS e ISS dão lugar ao IBS, de estados e municípios, e à CBS, federal. O IPI é mantido só em casos ligados à Zona Franca de Manaus.",
+   "B": "É o contrário: a cobrança passa ao destino, onde o bem é consumido, o que reduz a guerra fiscal entre os estados.",
+   "C": "Os tributos atuais não são mantidos, são extintos aos poucos. E não há redução geral de 10%.",
+   "D": "O ICMS é substituído pelo IBS, que continua sendo de estados e municípios, com gestão compartilhada.",
+   "E": "O imposto seletivo incide sobre bens e serviços prejudiciais à saúde ou ao meio ambiente, como cigarros e bebidas alcoólicas, e não sobre joias."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-48": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A perseguição e a divulgação de imagens íntimas pela internet são formas de violência reconhecidas pela lei brasileira.",
+   "B": "A legislação foi alterada para permitir a monitoração eletrônica do agressor durante as medidas protetivas.",
+   "C": "A própria lei prevê a ação integrada de segurança, Justiça, saúde e assistência social.",
+   "D": "O feminicídio é crime previsto em lei, e evitar que a violência chegue a ele faz parte do enfrentamento.",
+   "E": "Não corresponde: desde 2023 a lei diz que as medidas protetivas podem ser concedidas sem boletim de ocorrência e sem ação judicial prévia."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Está correta: o norte da África foi conquistado a partir do século VII, e ao sul do Saara o islã chegou sobretudo com os comerciantes.",
+   "B": "Está correta: ouro do Sudão Ocidental e sal do Saara eram a base das trocas, levadas por caravanas de dromedários.",
+   "C": "Está incorreta. A islamização da região se deu pelo comércio transaariano e pela ação de comerciantes, eruditos e grupos do norte da África, e não por fuga de árabes das Cruzadas, travadas no Oriente Médio.",
+   "D": "Está correta: Tombuctu foi centro de comércio e de estudos islâmicos, com mesquitas e escolas.",
+   "E": "Está correta: Ibn Battuta descreve no Mali o respeito às práticas islâmicas ao lado de costumes locais mais antigos."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-50": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Locke não trata a liberdade religiosa como superior a qualquer norma. Ele parte dos direitos civis, que são de todos.",
+   "B": "O texto condena a violência: \"Deve-se evitar toda violência e injúria\". Não vale defender a fé por todos os meios.",
+   "C": "Os direitos do cidadão \"são invioláveis\", seja qual for a religião, e nenhuma igreja \"tem qualquer poder sobre a outra\". São os dois pontos da alternativa.",
+   "D": "Locke não afirma que todas as doutrinas são igualmente verdadeiras. Ele fala de direitos e de poder, não de verdade.",
+   "E": "Uma religião oficial contraria o texto, que descreve a Igreja como \"sociedade livre e voluntária\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-51": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A independência do Haiti foi proclamada em 1804 por Dessalines, com Toussaint já morto. E a primeira república independente das Américas foram os Estados Unidos.",
+   "B": "Na América espanhola, o processo foi conduzido sobretudo pelas elites criollas, que mantiveram o poder.",
+   "C": "O Congresso do Panamá não alcançou a integração. Poucos países participaram e os acordos quase não saíram do papel.",
+   "D": "A invasão francesa levou a corte portuguesa ao Brasil em 1808 e, na Espanha, afastou o rei do trono, o que enfraqueceu a autoridade sobre as colônias e abriu espaço para as independências.",
+   "E": "Houve movimentos separatistas, como a Confederação do Equador, em 1824, e a Farroupilha, em 1835. A estabilidade não foi imediata."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-52": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A terceira afirmativa é falsa, e a segunda, verdadeira. A sequência V – F – V erra as duas.",
+   "B": "A primeira é verdadeira: o conflito nasceu das disputas no Prata, sobre fronteiras, governos e navegação dos rios.",
+   "C": "A primeira e a segunda são verdadeiras: havia disputas na Bacia do Prata, e a Tríplice Aliança foi firmada em 1865, após o Paraguai entrar em território argentino. A terceira é falsa: o Paraguai não era potência industrial, e a historiografia atual rejeita a tese de guerra provocada pelo Reino Unido.",
+   "D": "As duas primeiras são verdadeiras, e a terceira, falsa. É a sequência toda invertida.",
+   "E": "A terceira é falsa. A ideia de um Paraguai industrializado que ameaçava os britânicos não se apoia nas pesquisas recentes."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-53": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A afirmativa I está correta, mas a II e a III também estão.",
+   "B": "Falta a III: as Mães da Praça de Maio passaram a se reunir em Buenos Aires em 1977, durante a ditadura argentina.",
+   "C": "Falta a II: o feminismo brasileiro cresceu nos anos 1970, com atuação nas ruas e a ideia de que \"o pessoal é político\".",
+   "D": "Falta a I: a Marcha sobre Washington, de 1963, reuniu o movimento contra a segregação, com Martin Luther King.",
+   "E": "As três estão corretas. Os três movimentos usaram o espaço público para reivindicar direitos: a população negra nos Estados Unidos, as mulheres no Brasil e as mães de desaparecidos na Argentina."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-54": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A I está correta, mas não é a única: a II e a III também descrevem bem o período.",
+   "B": "A II está correta, mas a I também: a redemocratização reconstruiu as instituições sem eliminar os conflitos.",
+   "C": "Falta a III: a desconfiança em relação à representação política e a polarização ajudam a entender as manifestações recentes.",
+   "D": "Falta a I, que trata da reconstrução das instituições e da ampliação da participação, como a ocupação de 1985 mostra.",
+   "E": "As três estão corretas. A democracia foi reconstruída com conflitos, resistiu a dois impeachments e ao 8 de janeiro, e convive com desconfiança e polarização."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-55": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A I está correta, mas a II e a III também estão.",
+   "B": "Falta a III: com menos árvores, há menos evapotranspiração e menos chuva, o que ameaça a própria floresta.",
+   "C": "Falta a II: grandes e médios fazendeiros respondem pela maior parte do desmatamento, e os pequenos pesam onde se concentram.",
+   "D": "Falta a I: estradas valorizam as terras e atraem a grilagem.",
+   "E": "As três estão corretas. Estradas atraem a especulação, os fazendeiros são os principais responsáveis no arco do desmatamento, e a perda de árvores reduz a chuva que mantém a floresta."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-56": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Está correta: diante das tarifas, países e empresas buscaram outros mercados e fornecedores.",
+   "B": "Está correta: a China passou a controlar a exportação de terras raras, usadas em baterias, turbinas e eletrônicos.",
+   "C": "Está correta: a União Europeia depende da proteção militar americana e fez concessões para evitar tarifas maiores.",
+   "D": "Está incorreta. Em 2025 os Estados Unidos impuseram tarifas ao México e ao Canadá sobre produtos fora das regras do acordo. A relação ficou tensa, em vez de seguir como antes.",
+   "E": "Está correta: nos países ricos, serviços e alta tecnologia concentram a economia, e a indústria tradicional segue perdendo peso."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-57": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A I está correta, mas a II também: com menos adultos, falta gente para trabalhar.",
+   "B": "A I e a II estão corretas: há mais idosos para sustentar, o que pressiona a previdência, e menos pessoas em idade de trabalhar. A III é falsa.",
+   "C": "A III é falsa: o just in time surgiu no Japão décadas antes, para reduzir estoques e desperdícios, e não para resolver a falta de trabalhadores.",
+   "D": "A III é falsa e a I, verdadeira. O problema de mão de obra continua, com o país recorrendo a robôs, idosos e imigrantes.",
+   "E": "A III não está correta. O just in time é um método de produção que evita estoques, e não resposta ao envelhecimento."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-58": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A primeira afirmativa também é verdadeira: a indústria automobilística chegou nos anos 1950, com petróleo barato.",
+   "B": "As três são verdadeiras. A indústria de automóveis e o petróleo barato incentivaram as rodovias, que oferecem flexibilidade e entrega porta a porta e podem ser abertas em terra e asfaltadas depois.",
+   "C": "A terceira é verdadeira: uma rodovia pode ser construída em etapas, o que reduz o investimento inicial. A ferrovia exige a linha pronta.",
+   "D": "A segunda é verdadeira: o caminhão chega a quase todo lugar e entrega na porta, o que o trem não faz.",
+   "E": "A primeira e a terceira também são verdadeiras, pois tratam do contexto dos anos 1950 e do custo inicial menor."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-59": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Está correta: petróleo e gás somam 58% do consumo, mas só 9% da produção. O bloco depende de importação.",
+   "B": "Está correta: a energia nuclear, 31% da produção, quase não emite gases de efeito estufa ao gerar eletricidade.",
+   "C": "Está incorreta. Os combustíveis sólidos são só 18% da produção e têm sido reduzidos por serem poluentes. A falta do gás russo foi enfrentada com gás de outros países, economia de energia e fontes renováveis.",
+   "D": "Está correta: as renováveis já são 42% da produção, resultado de políticas de descarbonização.",
+   "E": "Está correta: gerar energia renovável dentro do bloco reduz a dependência externa e as emissões."
+  },
+  "em": "2026-12-28"
+ },
+ "v130-60": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O contorno do Pacífico é formado por limites de placas. Elas se chocam, e uma mergulha sob a outra, o que causa terremotos e vulcões.",
+   "B": "El Niño é um fenômeno climático de aquecimento das águas do oceano. Não provoca terremotos.",
+   "C": "A saída de lava é efeito do movimento das placas, não a causa da instabilidade.",
+   "D": "As ondas sísmicas são produzidas pelo terremoto. São resultado, não origem.",
+   "E": "Falhas e fraturas são consequência do movimento das placas, como a própria alternativa diz (\"decorrentes dos movimentos tectônicos\")."
+  },
+  "em": "2026-12-28"
+ }
+}

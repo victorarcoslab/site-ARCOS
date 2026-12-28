@@ -1,0 +1,12 @@
+{
+ "6dc2614bc246-45": {
+  "resposta": "A",
+  "motivos": {
+   "A": "No isolante, a banda de valência está cheia e a banda proibida é larga. Os elétrons quase não alcançam a banda de condução, e por isso o material conduz muito pouco.",
+   "B": "Uma banda parcialmente preenchida deixaria estados livres para os elétrons se moverem, o que é próprio de condutor, não de isolante.",
+   "C": "Banda cheia com banda proibida grande é a descrição do isolante. Atribuí-la ao condutor inverte os conceitos.",
+   "D": "No condutor metálico há uma banda parcialmente cheia ou bandas sobrepostas, sem uma banda proibida a vencer. Banda proibida relativamente pequena é característica de semicondutor."
+  },
+  "em": "2026-12-28"
+ }
+}

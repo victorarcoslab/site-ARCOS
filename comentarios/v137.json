@@ -1,0 +1,662 @@
+{
+ "v137-1": {
+  "resposta": "C",
+  "motivos": {
+   "A": "32 °C só seria atingido após 16 minutos, quando a diferença cai para 4 °C.",
+   "B": "Em 12 minutos há três quedas pela metade. 46 °C corresponderia a uma diferença de 18 °C, que não aparece nessa sequência.",
+   "C": "A diferença inicial é 92 – 28 = 64. Em 12 minutos ela cai pela metade três vezes: 32, 16, 8. O chá está a 28 + 8 = 36 °C.",
+   "D": "42 °C corresponderia a uma diferença de 14 °C, mas após 12 minutos ela é de 8 °C.",
+   "E": "30 °C só seria atingido após 20 minutos, com diferença de 2 °C."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-2": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Na amostra, 80 de 120 são tilápias, ou 2/3. Se 480 são 2/3 do total, o lago tem 480·3/2 = 720 peixes.",
+   "B": "Com 600 peixes, as tilápias seriam 80% do lago, e não 2/3.",
+   "C": "Com 680 peixes, as tilápias seriam cerca de 71% do lago, e não 2/3.",
+   "D": "Com 580 peixes, as tilápias seriam cerca de 83% do lago, e não 2/3.",
+   "E": "Com 640 peixes, as tilápias seriam 75% do lago, e não 2/3."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-3": {
+  "resposta": "C",
+  "motivos": {
+   "A": "14% sobre os R$ 2.000,00 devidos daria parcela de R$ 2.280,00.",
+   "B": "Com 6%, a parcela seria de R$ 2.120,00.",
+   "C": "Depois da entrada, a dívida era de 2.500 – 500 = R$ 2.000,00. Ela pagou R$ 2.200,00, ou R$ 200,00 de juros: 200/2.000 = 10%.",
+   "D": "Com 12%, a parcela seria de R$ 2.240,00.",
+   "E": "8% vem de dividir R$ 200,00 pelo preço à vista. Os juros incidem só sobre os R$ 2.000,00 que faltavam pagar."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-4": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A área da gigante é 4·π·5² = 100π. Então R² = 100 e R = 10 cm. Quadruplicar a área exige só dobrar o raio.",
+   "B": "Com raio 13, a área seria 169π, quase 7 pizzas míni.",
+   "C": "Com raio 9, a área seria 81π, pouco mais de 3 pizzas míni.",
+   "D": "Com raio 14, a área seria 196π, quase 8 pizzas míni.",
+   "E": "Com raio 12, a área seria 144π, quase 6 pizzas míni."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-5": {
+  "resposta": "E",
+  "motivos": {
+   "A": "56 não é o produto dos lados, que medem 13 e 6.",
+   "B": "14 viria de subtrair as coordenadas sem cuidar dos sinais: 7 · 2. As distâncias corretas são 13 e 6.",
+   "C": "70 não corresponde a 13 · 6.",
+   "D": "60 usa 10 como base, mas o retângulo vai de x = –3 até x = 10, ou 13 unidades.",
+   "E": "Os lados medem 10 – (–3) = 13 e 4 – (–2) = 6. A área é 13 · 6 = 78."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-6": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Em 11 horas, 2 máquinas fariam cerca de 147 litros.",
+   "B": "Em 9 horas, 2 máquinas fariam 120 litros.",
+   "C": "Em 10 horas, 2 máquinas fariam cerca de 133 litros.",
+   "D": "Cada máquina faz 120/(3·6) = 20/3 de litro por hora. Duas fazem 40/3, e 160/(40/3) = 12 horas.",
+   "E": "Em 8 horas, 2 máquinas fariam cerca de 107 litros."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-7": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Os logaritmos transformam potência em produto e divisão em subtração. Aqui se manteve a forma da expressão original.",
+   "B": "log(A²) = 2a, log(∛B) = b/3, e a divisão por C subtrai c. O resultado é 2a + b/3 – c.",
+   "C": "O expoente 2 multiplica o logaritmo, e não o eleva ao quadrado. A raiz cúbica divide por 3.",
+   "D": "A divisão por C subtrai c, e não divide a soma por c.",
+   "E": "Há dois erros: a² no lugar de 2a e a divisão por c no lugar da subtração."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-8": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O lado é 7. Área 6 exigiria altura menor que 1, mas BP = 2√10.",
+   "B": "12 é o produto de AP e PD, e não a área do losango.",
+   "C": "6√3 exigiria altura de cerca de 1,5, e BP mede cerca de 6,3.",
+   "D": "7√7 exigiria BP = √7, mas BP² = 49 – 9 = 40.",
+   "E": "O lado é AD = 3 + 4 = 7, e AB também mede 7. No triângulo ABP, BP² = 7² – 3² = 40 e BP = 2√10. A área é 7·2√10 = 14√10."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-9": {
+  "resposta": "D",
+  "motivos": {
+   "A": "5/6 é a soma de 1/2 e 1/3, os valores dados, e não os pedidos.",
+   "B": "No 4º quadrante o seno é negativo, então sen(b) = –2√2/3.",
+   "C": "No 2º quadrante o cosseno é negativo, e no 4º o seno é negativo. Os dois sinais estão trocados.",
+   "D": "cos²(a) = 1 – 1/4, e no 2º quadrante cos(a) = –√3/2. sen²(b) = 1 – 1/9, e no 4º quadrante sen(b) = –2√2/3. A soma é –√3/2 – 2√2/3.",
+   "E": "No 2º quadrante o cosseno é negativo, então cos(a) = –√3/2."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-10": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Se a base vira 1,25 da original, a altura deve virar 1/1,25 = 0,8 da original: redução de 20%.",
+   "B": "Com 23% a menos, o volume seria 1,25 · 0,77 = 0,9625 do original.",
+   "C": "Com 21% a menos, o volume seria 1,25 · 0,79 = 0,9875 do original.",
+   "D": "Com 24% a menos, o volume seria 1,25 · 0,76 = 0,95 do original.",
+   "E": "Com 22% a menos, o volume seria 1,25 · 0,78 = 0,975 do original."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-11": {
+  "resposta": "D",
+  "motivos": {
+   "A": "16 é menor que a soma dos perímetros de dois retângulos opostos, que é 18.",
+   "B": "21 não corresponde à soma de retângulos opostos: 12 + 6 e 10 + 8 dão 18.",
+   "C": "20 não corresponde aos dados: os dois pares opostos somam 18.",
+   "D": "Dois retângulos opostos pela diagonal têm, juntos, as larguras e alturas de R. Assim o perímetro de R é 12 + 6 = 18, igual a 10 + 8.",
+   "E": "24 seria maior que a soma de dois retângulos opostos, que já cobre todo o contorno de R."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-12": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Com 12 jogos sem perder, o mínimo seria 12 · 8 = 96 pontos.",
+   "B": "Com 10 jogos sem perder, o mínimo seria 80 pontos, acima de 75.",
+   "C": "Com 13 jogos sem perder, o mínimo seria 104 pontos.",
+   "D": "Com 11 jogos sem perder, o mínimo seria 88 pontos.",
+   "E": "9v + 8e = 75 só tem uma solução com números naturais: v = 3 e e = 6 (27 + 48). São 3 + 6 = 9 jogos sem derrota."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-13": {
+  "resposta": "B",
+  "motivos": {
+   "A": "24 é o número de escritas em que S e P aparecem juntas.",
+   "B": "Com a letra E repetida, há 5!/2! = 60 escritas. Com S e P juntas, são 2 · 4!/2! = 24. Restam 60 – 24 = 36.",
+   "C": "60 conta todas as escritas, inclusive as que têm S e P juntas.",
+   "D": "120 trata os dois E como letras diferentes e inclui S e P juntas.",
+   "E": "48 conta as escritas com S e P juntas como se os dois E fossem diferentes."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-14": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com moda 7, a mediana seria 4 e a média, 3. A soma 15 exigiria que os dois menores somassem –3.",
+   "B": "19 é possível, mas não é a menor moda.",
+   "C": "Seja m a mediana. A moda é m + 3, maior que a mediana, e ocupa os dois últimos lugares. A soma a + b + m + 2(m + 3) = 5(m – 1) dá a + b = 2m – 11. Os dois menores são diferentes, então a + b ≥ 3 e m ≥ 7. A moda mínima é 10, com 1, 2, 7, 10, 10.",
+   "D": "17 é possível, mas há moda menor, 10.",
+   "E": "12 é possível, mas 1, 2, 7, 10, 10 já cumpre tudo com moda 10."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-15": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com 4/3, as M1 fariam 1,6 vez a produção das M2, e os defeitos passariam de 2%.",
+   "B": "Para o defeito médio ser 2%, exatamente entre 1% e 3%, cada tipo deve produzir a mesma quantidade. Como cada M1 produz 1,2 vez uma M2, 1,2·n₁ = n₂ e n₁/n₂ = 5/6.",
+   "C": "2/3 respeita o limite de defeitos, mas usa menos M1 do que se poderia, com produtividade menor.",
+   "D": "6/7 já passa do limite: 1,2 · 6/7 é maior que 1, e as M1 fariam mais da metade dos parafusos.",
+   "E": "Com 8/5, as M1 fariam quase o dobro da produção das M2, e os defeitos passariam de 2%."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-16": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A graça não vem de uma palavra com vários sentidos: \"telefone\" e \"telefonar\" têm o sentido comum.",
+   "B": "A tirinha não cita nem imita outro texto.",
+   "C": "A fala é clara e não admite duas leituras.",
+   "D": "O espanto só faz sentido porque se pressupõe que ninguém mais usa o telefone para telefonar. Essa ideia não é dita, mas sustenta o humor.",
+   "E": "Não há suavização de algo desagradável: a personagem grita sua surpresa."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-17": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A III está certa, mas a I também: os dois centenários vieram depois de uma pandemia.",
+   "B": "A II está errada: o texto fala em ocupação de todo o território e mostra que a população urbana foi de 10% para 85%.",
+   "C": "A I está certa, mas não é a única: a III também está.",
+   "D": "A interiorização não é citada como causa de aumento da população rural. O texto mostra o contrário, um país muito mais urbano.",
+   "E": "I: gripe espanhola em 1922 e covid-19 no segundo centenário. III: \"sem revoluções\" detalha a ideia de que houve mais continuidades do que rupturas."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-18": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O trecho relata fatos em sentido literal: revolta e estado de sítio.",
+   "B": "\"Na cauda de\" é figurado: a pandemia não tem cauda. A expressão indica o que vem logo depois, na sequência.",
+   "C": "O trecho lista os grupos que formavam a população, sem figura.",
+   "D": "\"Ajustes entre grupos dirigentes\" explica o termo \"revolução\" de forma direta.",
+   "E": "\"Taxas medíocres\" é uma avaliação direta do crescimento, sem figura."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-19": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O sujeito é \"as mortes\", feminino plural: o correto seria \"são calculadas\".",
+   "B": "\"Mais continuidades\" é plural, e \"existir\" concorda com o sujeito: \"existem\".",
+   "C": "\"Participar de\" e \"comparecer a\" pedem preposições diferentes. \"A que compareceram 14 países\" respeita a regência.",
+   "D": "\"Conhecido\" refere-se a \"problema\", no singular, e não a \"todos\".",
+   "E": "Com \"talvez\" o verbo fica no subjuntivo: \"estejamos brincando, ou brigando\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-20": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Esse \"a\" é preposição exigida por \"destinada\" e vem antes do verbo \"garantir\".",
+   "B": "\"A de 1930\" equivale a \"a revolução de 1930\". O pronome retoma \"revolução\" e evita a repetição.",
+   "C": "Em \"a partir de\", o \"a\" é preposição da locução.",
+   "D": "Em \"a meu ver\", o \"a\" é preposição de uma expressão fixa.",
+   "E": "Em \"a taxas medíocres\", o \"a\" é preposição. Se fosse artigo, estaria no plural."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-21": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A natureza é cenário e fonte de comparações, mas o foco está nas virtudes de Peri.",
+   "B": "O romance não defende a pureza de raça: aproxima Peri de Cecília e Álvaro.",
+   "C": "Peri é constante e fiel, o contrário da inconstância atribuída aos indígenas por missionários.",
+   "D": "Como na teoria ligada a Rousseau, Peri é nobre, leal e puro por natureza, sem ter sido corrompido pela civilização.",
+   "E": "O perspectivismo é conceito da antropologia do fim do século XX, sem relação com Alencar."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-22": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Honra e lealdade não são traços do cenário tropical.",
+   "B": "Os valores vêm do código de cavalaria, e não de regras religiosas dos jesuítas.",
+   "C": "Fugere urbem, fugir da cidade, é tema árcade e não aparece no trecho.",
+   "D": "Não há referência à maçonaria no texto.",
+   "E": "A honra, a \"lealdade cavalheiresca\", o dever e a proteção da dama vêm dos cavaleiros medievais, que o Romantismo idealizou. Peri é um cavaleiro indígena."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-23": {
+  "resposta": "D",
+  "motivos": {
+   "A": "É a voz do narrador, que compara os dois homens em linguagem culta e abstrata.",
+   "B": "É o narrador que descreve a dedicação de Peri.",
+   "C": "É uma descrição do gesto do índio feita pelo narrador.",
+   "D": "Peri fala de si em terceira pessoa e se compara a animais: andorinha, cascavel, tigre e ema. É a tentativa de imitar o modo de pensar e falar do indígena.",
+   "E": "É o narrador que conta o que cada um percebeu do outro."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-24": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Vazar em\" é despejar dentro, o contrário de retirar. E obstinação não é flexibilidade.",
+   "B": "\"Derramara em\" serve, mas transigência é ceder, o oposto de obstinação.",
+   "C": "\"Vazar em\" significa verter, derramar dentro. \"Obstinação\" é a persistência firme de Álvaro, isto é, perseverança.",
+   "D": "\"Afastar de\" inverte o sentido de Deus pôr nas almas o germe do heroísmo.",
+   "E": "\"Interromper\" não tem relação com \"vazar\", e obstinação não é insensibilidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-25": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O Pós-impressionismo é anterior ao Modernismo e não se define por exaltar o progresso.",
+   "B": "O Futurismo exaltava a máquina, a velocidade e a eletricidade. O poema mostra máquinas inúteis e um mundo em que os homens \"matam-se como percevejos\".",
+   "C": "O Fauvismo trata do uso intenso da cor, e não de uma visão do progresso.",
+   "D": "O Cubismo decompõe as formas, sem fazer do progresso sua bandeira.",
+   "E": "O Verde-amarelismo defendia o nacionalismo, tema ausente do poema."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-26": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A dúvida sobre a possibilidade de fazer poesia no mundo das máquinas e da guerra acompanha a literatura moderna, que reflete sobre si mesma.",
+   "B": "Muitos autores modernos trataram do tema, e não só Drummond.",
+   "C": "O poema é de 1930, antes da Segunda Guerra, e fala da morte do último trovador em 1914.",
+   "D": "O poema não defende uma causa política. A dúvida é sobre a própria poesia.",
+   "E": "Os trovadores medievais cantavam o amor e a sátira, e não a impossibilidade de compor."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-27": {
+  "resposta": "E",
+  "motivos": {
+   "A": "\"Trovador\" representa o poeta, mas não traz exagero.",
+   "B": "\"Máquinas\" aparece em sentido literal, com ironia sobre seu uso.",
+   "C": "\"Sem-fio\" é o telégrafo ou o rádio, em sentido próprio.",
+   "D": "Os percevejos entram em comparação (\"como percevejos\"), e não como metáfora com exagero.",
+   "E": "Chamar o choro de \"segundo dilúvio\" é metáfora e também exagero: tanta lágrima inundaria a Terra."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-28": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Machado criou personagens brasileiras sem cor local forçada. O \"sentimento íntimo\" citado vem de seu ensaio \"Instinto de nacionalidade\", e \"Brás Cubas\" é apontado como marco dessa maturidade.",
+   "B": "Aluísio Azevedo, naturalista, valoriza justamente o ambiente e os tipos.",
+   "C": "\"O Ateneu\" se destaca pelo estilo, mas a citação entre aspas é de Machado.",
+   "D": "\"Os sertões\" é de 1902 e trata diretamente do sertão, e a frase citada não é de Euclides.",
+   "E": "\"Macunaíma\" é de 1928, fora do período do livro, que vai de 1870 a 1920."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-29": {
+  "resposta": "C",
+  "motivos": {
+   "A": "No Barroco não havia ainda o projeto de criar tipos nacionais.",
+   "B": "O Arcadismo preferia pastores e cenários clássicos.",
+   "C": "O Romantismo quis afirmar a nação com o índio heroico, o sertanejo e o gaúcho, muitas vezes com cor local enfeitada.",
+   "D": "O Parnasianismo buscava forma perfeita e temas clássicos.",
+   "E": "O Simbolismo tratava do mistério e da espiritualidade, e não de tipos nacionais."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-30": {
+  "resposta": "A",
+  "motivos": {
+   "A": "\"Ainda quando\" tem valor de concessão: mesmo que trate de assuntos remotos. \"Posto que\" significa \"embora\".",
+   "B": "\"Por conseguinte\" indica conclusão.",
+   "C": "\"A menos que\" indica condição de exceção e mudaria o sentido.",
+   "D": "\"Assim que\" indica o momento em que algo acontece.",
+   "E": "\"Ao passo que\" indica contraste ou proporção entre dois fatos."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-31": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Não tem apoio: o texto diz que ele nunca aceitou dinheiro, mas não que os aliados insistiram em pagar grandes somas.",
+   "B": "Tem apoio: foi ele que procurou os aliados, por horror aos nazistas.",
+   "C": "Tem apoio: os britânicos o dispensaram, e depois a CIA o chamou de espião mais importante da guerra.",
+   "D": "Tem apoio: para os alemães era traidor, e ele queria ajudar seus compatriotas.",
+   "E": "Tem apoio: durante a guerra ainda trabalhava no ministério. Depois foi rejeitado e virou vendedor."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-32": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Ele se recusou várias vezes a entrar no partido e protestava com amigos, mas o texto não diz que ele era discreto no começo da carreira.",
+   "B": "Durante a guerra não foi descoberto. Depois dela, foi chamado de traidor, e suas tentativas de voltar ao ministério foram recusadas.",
+   "C": "O texto diz que ele não aceitou dinheiro, sem afirmar que não precisava.",
+   "D": "Ele trabalhou como vendedor porque não o aceitaram de volta, e não como disfarce.",
+   "E": "Ele quis encurtar a guerra, mas o texto não diz que ela duraria muitos anos mais."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A frase defende trair a pátria antes de trair um amigo, o contrário da reação dos governos.",
+   "B": "A frase fala da necessidade de inimigos, o que não explica o desprezo por Kolbe.",
+   "C": "A frase é sobre obedecer a ordens. O problema apontado em Kolbe era ter traído o país.",
+   "D": "Para esses governos, o país vinha acima de tudo, certo ou errado. Por isso quem ajudou o inimigo era traidor, mesmo contra o nazismo.",
+   "E": "A frase acusa os humanitários de hipocrisia, e não de traição."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-34": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Antes da guerra ele já se recusava a entrar no partido nazista. Não era ambivalente.",
+   "B": "O que prejudicou sua carreira foi não se filiar ao partido, e não a data em que entrou.",
+   "C": "O texto não fala de documentos liberados logo depois da guerra.",
+   "D": "O texto diz que o nome dele \"is still not mentioned in German history books\".",
+   "E": "O texto não informa o que pensa hoje a maioria dos alemães."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-35": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto não fala de apoio unânime: há funcionários críticos ao nazismo, como Kolbe e um superior.",
+   "B": "A cerimônia era sobre Kolbe, e não sobre a omissão do ministério diante dos nazistas.",
+   "C": "O texto não diz que o ministério justificou atrocidades.",
+   "D": "O texto trata só do caso de Kolbe, e a vergonha se refere ao que veio depois da guerra.",
+   "E": "Fischer lamenta que o ministério tenha recusado e desprezado Kolbe depois da guerra, falha que a homenagem tentava reparar."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-36": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Não tem apoio: desprezar Kolbe como traidor não é o mesmo que continuar a apoiar Hitler.",
+   "B": "Tem apoio: seu nome não aparece nos livros de história alemães, e a homenagem era recente.",
+   "C": "Tem apoio: ele passou informações sobre os planos militares japoneses no Sudeste Asiático.",
+   "D": "Tem apoio: o que o levou a agir foi saber do assassinato de doentes mentais.",
+   "E": "Pode ser lida como apoiada: ele se decidiu em 1941 e só entregou documentos em 1943, embora o texto explique que esperou uma oportunidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-37": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Os americanos e o MI6 já o reconheciam no fim da guerra, muito antes de 1971.",
+   "B": "Quem não se filiava perdia bons postos, mas o texto não fala em eficiência.",
+   "C": "Entrar na lista de mensageiros diplomáticos, privilégio dado por um superior, foi o que lhe permitiu levar os documentos à Suíça.",
+   "D": "É o contrário: os nazistas matavam quem consideravam \"inútil\", e o texto não fala em proteger os úteis.",
+   "E": "Kolbe e amigos espalhavam panfletos, o que mostra que alguma ação era possível."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-38": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A controvérsia não vem de falta de informação, e sim do julgamento moral sobre a espionagem.",
+   "B": "Muitos alemães o viam como traidor ou culpado por mortes, ou seja, achavam que o bem que ele buscou não justificava seus atos.",
+   "C": "O trecho fala do povo derrotado, e não do que aconteceria com uma vitória.",
+   "D": "O trecho não trata de prisão nem de outro fim para a guerra.",
+   "E": "O texto não diz que ele esperava gratidão dos alemães."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-39": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto cita três emergências, mas fala de 11 gestações que deram errado.",
+   "B": "O texto não diz que o risco surgiu logo depois do nascimento do filho.",
+   "C": "O atendimento a manteve viva. O texto não diz que sem ele ela não teria filhos.",
+   "D": "O texto não compara a gravidade dos três casos.",
+   "E": "Os casos citados são aborto espontâneo com infecção, gravidez ectópica e gravidez molar. Foram emergências tratadas, e não necessariamente abortos que ela escolheu."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-40": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto descreve a decisão sem chamar de ultrapassada a moral por trás dela.",
+   "B": "O texto não comenta os fundamentos jurídicos da decisão.",
+   "C": "A Corte devolveu aos 50 estados o poder de legislar sobre o tema, então cada um pode ter sua própria lei.",
+   "D": "O texto mostra o contrário: a tendência mundial é de leis mais permissivas.",
+   "E": "5% e 36% são dados sobre mulheres no mundo, e não nos Estados Unidos."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-41": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto atribui a sobrevivência dela ao atendimento rápido, e não diz que as leis sobre aborto a salvaram.",
+   "B": "O texto não faz previsão sobre onde ela poderia morar.",
+   "C": "Sete estados proibiram o aborto em uma semana, mas o texto não prevê que a grande maioria o faça.",
+   "D": "O texto diz que proibir \"tends not to reduce by much the number of abortions\".",
+   "E": "É o contrário: o texto diz que a proibição pode tornar a gravidez menos segura."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-42": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Wilde diz que a imprensa é uma melhora em relação ao instrumento de tortura, embora ruim.",
+   "B": "A imprensa percebe que o público quer saber tudo, \"except what is worth knowing\", e fornece isso de propósito, como um comerciante.",
+   "C": "Wilde critica esse poder, em vez de admirá-lo.",
+   "D": "Ele diz \"we are dominated by Journalism\", mas não que seja impossível escapar.",
+   "E": "O texto não diz que os jornalistas seriam incapazes. Muitos são cultos e fazem isso contra a vontade."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-43": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A frase não compara o cuidado das pessoas, e sim o que se permite publicar.",
+   "B": "O texto não diz que os franceses se interessam menos por celebridades.",
+   "C": "Na França não se publicam detalhes de divórcios, só o fato de que ocorreram. A vida privada fica mais protegida.",
+   "D": "O texto diz que o jornalista francês é limitado, e não que a liberdade de imprensa seja desconhecida.",
+   "E": "A diferença está na divulgação dos processos, e não em serem mais civilizados."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-44": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto não diz que divórcios são raros na França.",
+   "B": "A diferença está no que se publica, e não no tipo de divórcio de cada país.",
+   "C": "O texto diz que é na Inglaterra que há jornalistas sérios e jornais indecentes.",
+   "D": "O texto não chama de vulgar a opinião pública dos dois países nem compara sua força.",
+   "E": "Na França, limita-se o jornalista e se dá liberdade ao artista. Na Inglaterra, ocorre o contrário."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-45": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Não é a opinião dele: Wilde diz que jornalistas cultos acabam publicando o que desprezam por causa das condições da profissão.",
+   "B": "É opinião dele: alguns, \"being poor\", veem nos escândalos uma fonte de renda.",
+   "C": "É opinião dele: alguns \"take a real pleasure in publishing horrible things\".",
+   "D": "É opinião dele: a concorrência obriga a satisfazer o \"gross popular appetite\".",
+   "E": "É opinião dele: a posição é \"very degrading\", e a maioria sente isso com intensidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-46": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O Concílio foi uma reação: a Reforma começou em 1517, quase trinta anos antes.",
+   "B": "Trento confirmou os sete sacramentos, o culto dos santos e o valor das boas obras para a salvação, ao lado da fé.",
+   "C": "O Concílio reforçou a hierarquia e a disciplina do clero.",
+   "D": "A missa continuou em latim. As línguas locais só foram adotadas depois do Concílio Vaticano II, no século XX.",
+   "E": "Não se criou a obrigação de concílios periódicos: o seguinte só ocorreu em 1869."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-47": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto não fala de mapeamento detalhado dos povos feito pelos portugueses.",
+   "B": "O texto não trata de bandeirantes nem diz que os povos do interior eram menos hostis.",
+   "C": "O texto mostra grupos locais que se dividiam e se refaziam, e não sociedades centralizadas.",
+   "D": "Fragmentação e recomposição dos grupos, papel de chefes e xamãs e guerra explicam tanto a resistência quanto a adaptação.",
+   "E": "O texto não cita canibalismo. A guerra aparece como parte da identidade dos grupos."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-48": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Nas Américas da época Moderna, o trabalho de africanos e indígenas escravizados sustentou plantações e minas que enriqueceram os países europeus.",
+   "B": "No Brasil e no sul dos Estados Unidos, a escravidão cresceu no século XIX, longe de ser residual.",
+   "C": "Um sistema econômico pode combinar formas de trabalho, com uma delas predominando.",
+   "D": "A escravidão doméstica também era violenta. A diferença está no uso do trabalho e no comércio de pessoas.",
+   "E": "O capitalismo conviveu com a escravidão e ainda convive com formas de trabalho forçado."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As figuras são grotescas, de cabeça aberta e armadas, com um prédio em chamas ao fundo. Não há harmonia.",
+   "B": "Filossemitismo é simpatia pelos judeus. O nacionalista do quadro representa o contrário.",
+   "C": "O nacionalista armado, o jornalista com jornais, o político, o religioso e os soldados mostram uma elite que alimentava a intolerância e a violência.",
+   "D": "Grosz critica o militarismo e o nacionalismo, e não a falta de firmeza dos governantes.",
+   "E": "A ausência dos sindicatos não os acusa: o título aponta os \"pilares\" criticados."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-50": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Roosevelt tentou ampliar a Suprema Corte e adotou a política de boa vizinhança, mas o combate às máfias não define seus governos.",
+   "B": "O divórcio e os costumes não foram marca de seus governos.",
+   "C": "O Congresso não foi fechado durante a guerra.",
+   "D": "Os Estados Unidos não adotaram um regime totalitário. O combate intenso ao comunismo veio depois, na Guerra Fria.",
+   "E": "O New Deal enfrentou a Grande Depressão, a Lei Seca acabou em 1933 e, na guerra, os EUA lutaram ao lado da URSS e da Inglaterra."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-51": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A guerrilha de esquerda já havia sido derrotada. Culpá-la era justamente o plano dos autores.",
+   "B": "A bomba explodiu no carro com o sargento e um capitão do Exército. Militares contrários à abertura queriam criar pânico e frear a volta da democracia. O atentado é datado de 30 de abril de 1981, embora o enunciado traga 1980.",
+   "C": "Não há indício de participação de agentes dos Estados Unidos.",
+   "D": "O show era do Dia do Trabalhador, e os sindicalistas eram parte do público, não autores do ataque.",
+   "E": "A ação não foi espontânea: foi planejada por militares ligados à repressão."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-52": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A II também está certa: carros e ônibus emitem gases que aquecem a atmosfera.",
+   "B": "A I também está certa: o solo coberto por construções e asfalto não absorve a água.",
+   "C": "A I está certa, mas as outras duas também estão.",
+   "D": "A III também está certa: lixo e esgoto entopem os rios e espalham doenças.",
+   "E": "As três descrevem impactos reais em São Paulo: solo impermeável e enchentes, poluição dos veículos e calor urbano, lixo e esgoto nos rios."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-53": {
+  "resposta": "C",
+  "motivos": {
+   "A": "É correta: o capital circula entre países com rapidez, puxado por bancos e grandes empresas.",
+   "B": "É correta: grandes centros organizam o comércio e as redes internacionais.",
+   "C": "É a incorreta: capitais e mercadorias circulam com mais liberdade, mas os países mantêm e até reforçam o controle da entrada de pessoas.",
+   "D": "É correta: a internet ampliou o acesso à informação.",
+   "E": "É correta: a OMC atua para reduzir barreiras e regular o comércio."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-54": {
+  "resposta": "A",
+  "motivos": {
+   "A": "As duas primeiras são verdadeiras: as cidades globais concentram pesquisa, mídia e decisão e são pontos fixos que organizam os fluxos. A terceira é falsa: a influência delas cresceu com a abertura da economia.",
+   "B": "A segunda é verdadeira e a terceira é falsa.",
+   "C": "A primeira é verdadeira: concentrar funções superiores é o que define a cidade global.",
+   "D": "A terceira é falsa: as privatizações não limitaram a circulação nem reduziram sua influência.",
+   "E": "As duas primeiras são verdadeiras, e a terceira é falsa."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-55": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O envelhecimento reduz a força de trabalho, mas vem com aumento, e não queda, da expectativa de vida.",
+   "B": "Com mais idosos e menos trabalhadores, a arrecadação tende a cair.",
+   "C": "A UE não abriu suas fronteiras aos países do norte da África.",
+   "D": "Com mais aposentados para cada trabalhador que contribui, fica difícil financiar a previdência. É o principal problema da baixa fecundidade.",
+   "E": "Com menos jovens, falta mão de obra. As máquinas ajudam a compensar, em vez de agravar o problema."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-56": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A II também está certa: a contaminação altera organismos e desequilibra o ecossistema.",
+   "B": "I: a chuva leva os agrotóxicos a rios e lagos. II: a contaminação da água e do ar afeta os seres vivos. A III é falsa: os produtos prejudicam os microrganismos do solo e sua fertilidade.",
+   "C": "A III é falsa: agrotóxicos matam parte da vida microbiana do solo.",
+   "D": "A III impede esta resposta: o uso intenso empobrece o solo.",
+   "E": "A III é falsa, e a II, correta, ficou de fora."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-57": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O êxodo rural foi intenso, e não moderado.",
+   "B": "A concentração de renda não explica a distribuição da população no espaço.",
+   "C": "A urbanização acelerada levou a população para as cidades, e a transição demográfica, com queda da mortalidade e depois da natalidade, mudou o ritmo de crescimento.",
+   "D": "Houve migração entre regiões, mas o país não difundiu políticas para aumentar a natalidade.",
+   "E": "O IDH brasileiro subiu no período, em vez de cair."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-58": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Impostos sobre consumo entram no preço e são iguais para todos. Como o pobre gasta quase tudo o que ganha com o básico, paga proporcionalmente mais: 32% contra 21%.",
+   "B": "O texto trata de quem paga mais impostos, e não de estímulo ao emprego formal. Os encargos costumam ser vistos como obstáculo à contratação.",
+   "C": "O texto afirma que os impostos indiretos têm maior participação.",
+   "D": "O imposto sobre grandes fortunas está previsto na Constituição, mas nunca foi regulamentado.",
+   "E": "Os mais ricos pagam proporcionalmente menos, e renda do capital e propriedade são pouco tributadas."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-59": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A I também está certa: segurança e combate a fraudes são os argumentos de quem apoia.",
+   "B": "A II e a III também estão certas: há viés nos algoritmos e risco às liberdades.",
+   "C": "A II também está certa: bancos de dados pouco diversos levam a mais erros com certos grupos, como pessoas negras.",
+   "D": "A III também está certa: vigiar todos trata cada pessoa como suspeita e pode inibir protestos.",
+   "E": "I traz os argumentos a favor, II mostra o viés dos algoritmos e III aponta riscos à participação política e à presunção de inocência."
+  },
+  "em": "2026-12-28"
+ },
+ "v137-60": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A população chinesa parou de crescer e começou a cair em 2022. O fim da política do filho único não gerou aumento.",
+   "B": "Estados Unidos e Japão não reconhecem oficialmente Taiwan como país independente.",
+   "C": "A matriz energética chinesa ainda depende muito do carvão, e o país sofre com desertificação e falta de água.",
+   "D": "As restrições americanas aos chips e o balão derrubado em fevereiro de 2023 são exemplos do atrito entre os dois países.",
+   "E": "As disputas no Mar do Sul da China afastam esses países, que brigam por ilhas e zonas marítimas."
+  },
+  "em": "2026-12-28"
+ }
+}

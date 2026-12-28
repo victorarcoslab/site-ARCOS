@@ -34,6 +34,26 @@ Em certo ou errado, as opções são `C` e `E`, com `conteudo` vazio. Blocos: `p
 
 `publicar.cjs` interrompe a publicação se houver questão incompleta, sem conferência, sem permissão ou com gabarito diferente do catálogo.
 
+## Explicação de cada alternativa
+
+As explicações novas ficam em `comentarios/<lote>.json`, fora de `questoes/`, para sobreviver a uma nova transcrição do caderno:
+
+```
+{"v7-124": {"resposta": "C", "em": "AAAA-MM-DD", "motivos": {"A": "...", "B": "...", "C": "...", "D": "...", "E": "..."}}}
+```
+
+1. Resolva a questão sem olhar o gabarito e só depois compare. Se a resposta divergir, não escreva a explicação.
+2. Diga por que cada alternativa está errada, com o motivo específico dela, e por que a correta está certa. Veja a figura original, não só a descrição.
+3. Confira lei, norma e regimento na fonte. O que não puder ser conferido vai para `relatorios/explicacoes-pendentes.json`, com o motivo.
+
+A compilação junta as explicações aos lotes publicados e para se faltar alternativa, se houver texto repetido ou se o gabarito mudou.
+
+## Página de cada questão
+
+`ferramentas/paginas-questao.cjs` roda na compilação do Cloudflare e gera `/questao/<id>/` para cada questão conferida, mais `sitemap-questoes.xml`. O id não muda, porque é o do histórico. Questão igual em mais de um caderno tem uma página só; os outros endereços redirecionam. O visual da questão vem das regras `.qNativa` de `index.html`; a moldura fica em `pagina-questao.css`. O plano gratuito do Pages aceita 20.000 arquivos, e a compilação para em 19.500.
+
+`node testes/paginas.cjs [pasta-das-capturas]` abre as páginas em 360, 390, 768 e 1440 px, responde e confere gabarito e explicações.
+
 ## Prova nova de vestibular
 
 Provas que não estão em `examLists` entram em `provas-medicina.js` ou `provas-administracao.js`, uma por linha:

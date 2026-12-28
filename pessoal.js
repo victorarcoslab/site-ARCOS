@@ -148,7 +148,7 @@ function apTela(){
  '<div class="dgDuas"><article class="dgCartao"><h2>O que você mais estudou</h2>'+(mais.length?'<ol class="apLista">'+mais.map(a=>'<li><div class="spread"><b>'+esc(a.nome)+'</b><span>'+num(a.n)+(a.n===1?' questão':' questões')+'</span></div><i style="width:'+Math.max(2,Math.round(a.n/maior*100))+'%"></i></li>').join('')+'</ol><p class="dgDica">Pelo número de questões respondidas desde o começo.</p>':'<p>Responda suas primeiras questões e os assuntos aparecem aqui.</p>')+'</article>'+
  '<article class="dgCartao"><h2>O que você mais precisa estudar</h2>'+(reforco.length?reforco.map((r,i)=>'<div class="dgPrior apPrior"><div><b>'+esc(r.nome)+'</b><small>'+esc(r.motivo)+'</small></div><button data-reforco="'+i+'" aria-label="Treinar '+esc(r.nome)+'">Treinar</button></div>').join(''):'<p>'+(assuntos.some(a=>a.feitas>=5)?'Nenhum assunto está abaixo de 70% de acertos. Continue treinando para manter.':'Depois de 5 questões de um assunto, mostramos aqui onde você mais erra.')+'</p>'+(d?.fim?'':'<button id="apDiag">Fazer meu diagnóstico</button>'))+'</article></div>'+
  '<p class="dgDica">'+(account&&cloudKey(apChave)?'Seu tempo de estudo fica na sua conta.':'As horas ficam salvas neste navegador e não aparecem em outros aparelhos.')+'</p>'
- el('apMudar').onclick=()=>window.arcosProva?.mudar?window.arcosProva.mudar():diagnostico(true)
+ el('apMudar').onclick=()=>window.arcosProva?.mudar?window.arcosProva.mudar('minha-area'):diagnostico(true)
  if(el('apDiag'))el('apDiag').onclick=()=>diagnostico()
  for(const b of el('apCorpo').querySelectorAll('[data-reforco]'))b.onclick=()=>reforco[b.dataset.reforco].treinar()
 }

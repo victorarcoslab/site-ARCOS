@@ -38,7 +38,7 @@ const ok=(v,nome)=>{assert.ok(v,nome);passou++}
  }
  const percurso=async w=>{
   const pg=await nova(w)
-  await pg.abre('');await pg.foto('faixa');await pg.click('#dgFaixa');await pg.titulo('Vamos montar o seu plano');await pg.foto('inicio')
+  await pg.abre('#concursos');await pg.foto('faixa');await pg.click('#dgFaixa');await pg.titulo('Vamos montar o seu plano');await pg.foto('inicio')
   await pg.click('#dgIr');await pg.titulo('O que você quer conquistar?')
   await pg.segue();ok((await pg.textContent('#dgErro')).includes('Escolha um objetivo'),'exige objetivo')
   await pg.marca('objetivo','medicina');await pg.foto('objetivo');await pg.segue()

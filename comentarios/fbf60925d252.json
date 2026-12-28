@@ -1,0 +1,13 @@
+{
+ "fbf60925d252-44": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Área mais acréscimo por paciente é critério para ambientes de uso coletivo. O consultório indiferenciado tem área mínima fixa.",
+   "B": "Pelo mesmo motivo, 8,0 m² mais 0,8 m² por paciente não serve ao consultório, que atende uma pessoa por vez.",
+   "C": "6,0 m² fica abaixo do mínimo de 7,5 m², embora a dimensão de 2,5 m seja maior que a exigida.",
+   "D": "É o parâmetro da RDC nº 50/2002 da Anvisa para consultório indiferenciado: área mínima de 7,5 m² e dimensão mínima de 2,2 m.",
+   "E": "A dimensão de 2,2 m confere, mas a área mínima do consultório indiferenciado é 7,5 m². Exigir 9,0 m² vai além do parâmetro."
+  },
+  "em": "2026-12-28"
+ }
+}

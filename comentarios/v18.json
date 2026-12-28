@@ -1,0 +1,13 @@
+{
+ "v18-106": {
+  "resposta": "D",
+  "motivos": {
+   "A": "−20 dB está abaixo de qualquer ponto da curva de 0 fon. Nenhum som seria percebido em 90 Hz.",
+   "B": "0 dB é o limiar por volta de 1 000 Hz. Em frequências baixas, a curva de 0 fon sobe e exige mais intensidade.",
+   "C": "Em 30 dB a curva de 0 fon está por volta de 150 Hz. Em 90 Hz esse som ainda ficaria abaixo do limiar.",
+   "D": "O menor som audível está na curva de 0 fon. Em 90 Hz, um pouco à esquerda de 100 Hz, ela marca cerca de 40 dB.",
+   "E": "4 000 é um valor do eixo da frequência, em Hz, perto de onde o ouvido é mais sensível. Não é um nível em dB."
+  },
+  "em": "2026-12-28"
+ }
+}

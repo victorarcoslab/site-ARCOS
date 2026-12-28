@@ -1,0 +1,332 @@
+{
+ "v146-1": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto diz que o partido governa há 72 anos sem mandato dos eleitores. Não diz que derrubou uma democracia legítima.",
+   "B": "O texto liga o crescimento às escolhas do partido, mas não afirma que ele seria impossível sem os comunistas.",
+   "C": "O parágrafo 1 diz que a infraestrutura chinesa deixa as estradas e ferrovias dos Estados Unidos \"to shame\". E a China é a segunda economia do mundo.",
+   "D": "O texto fala de crescimento impressionante, mas não diz que foi o mais rápido da história.",
+   "E": "O texto diz que são os autoritários mais bem-sucedidos do mundo, e não o governo mais bem-sucedido de todos."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-2": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O partido governa há 72 anos, e não durante todos os 100 anos da sua existência.",
+   "B": "O texto fala de observadores ocidentais que previram o colapso ao longo dos anos, e não da maioria dos especialistas em 1976.",
+   "C": "O parágrafo 5 diz que os antecessores de Xi \"allowed a measure of mild dissent\" e que ele a esmagou.",
+   "D": "O texto diz que Xi puniu funcionários corruptos. Não fala em corrupção fora de controle no seu governo.",
+   "E": "O texto dá três razões para o sucesso: dureza, agilidade ideológica e melhoria de vida. \"Only\" exagera uma delas."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-3": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O parágrafo 3 diz que os líderes atuais \"show no signs at all of having any regrets\". Se houver arrependimento, está bem escondido.",
+   "B": "O texto não compara a brutalidade com a de outros governos comunistas.",
+   "C": "Essa é a opinião de Xi sobre a União Soviética, e não uma certeza do texto.",
+   "D": "O texto não diz que a vida humana vale pouco na China.",
+   "E": "O texto não cita essa frase de Mao."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-4": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto cita a falta de coragem dos líderes soviéticos, na visão de Xi. Não atribui a queda ao apego a princípios.",
+   "B": "O texto mostra que o mercado ajudou, mas a alternativa não aponta uma ironia, e \"only\" exagera.",
+   "C": "O texto não compara a importância de Xi e de Mao.",
+   "D": "As comunas de Mao, que ignoravam o mercado, destruíram a produção. A abertura ao mercado deixou milhões sem emprego. As duas causaram sofrimento.",
+   "E": "O texto não diz que o comunismo só funciona quando vira capitalismo."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-5": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O parágrafo diz que Xi mudou de rumo, com foco na ortodoxia. Não diz que ele manteve as inovações de Deng.",
+   "B": "O texto diz que os antecessores mudaram de rumo, como Deng ao adotar o capitalismo.",
+   "C": "O texto fala do estudo do pensamento de Xi, mas não de uma campanha para torná-lo a única fonte do pensamento correto.",
+   "D": "O texto fala dos expurgos sob Xi, mas não diz que eram impensáveis antes dele.",
+   "E": "Mudar de rumo é tradição no partido, como fez Deng. E a mudança de Xi é uma volta à ortodoxia e a Mao."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-6": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto diz que as famílias mais poderosas são super-ricas, mas não separa quem enriqueceu com ou sem corrupção.",
+   "B": "O parágrafo 6 diz que o partido acabou com impostos rurais e criou pensões e saúde subsidiada. Os benefícios eram modestos, \"but they were appreciated\".",
+   "C": "O texto chama a China de ditadura (\"no other dictatorship\") e diz que ela governa sem mandato dos eleitores.",
+   "D": "O texto diz que a vida melhorou apesar da corrupção, e não por causa dela.",
+   "E": "O texto liga a repressão à permanência do partido no poder, e não à defesa dos privilégios de uma elite."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-7": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A frase anterior diz que o crescimento \"must run out of steam\". \"If it did not\" quer dizer: se o crescimento não perdesse força.",
+   "B": "O sujeito da frase anterior é o crescimento econômico, e não o partido.",
+   "C": "O colapso é o que os observadores previam. O \"it\" retoma o que perderia força, o crescimento.",
+   "D": "O texto fala do crescimento que perderia força, e não do colapso da economia.",
+   "E": "A classe média só aparece depois do \"it\", como resultado do crescimento."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-8": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O parágrafo diz que o crescimento deve continuar \"for some time yet\". Não fala em supremacia duradoura.",
+   "B": "As dificuldades citadas são comuns a todo governo, e não exclusivas da China.",
+   "C": "O parágrafo não descreve o modelo de planejamento.",
+   "D": "A comparação com outros governos é um detalhe, e não o objetivo do parágrafo.",
+   "E": "O parágrafo junta a popularidade do partido, os problemas da força de trabalho e a previsão de crescimento. É uma conclusão equilibrada."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-9": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto diz que os dois têm atividade instável, sem dizer que o clima da Terra é mais instável.",
+   "B": "O texto diz que o tempo é definido por vento, água e temperatura \"for the most part\", isto é, na maior parte. Pode haver outros elementos.",
+   "C": "O texto diz que a radiação pode chegar à Terra, mas não que atinja o planeta inteiro de forma mortal a qualquer momento.",
+   "D": "O texto não compara a frequência das tempestades nos dois.",
+   "E": "O texto não liga a composição do Sol a uma tendência maior à violência."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-10": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Num ponto à mesma distância dos dois, a radiação, com a velocidade da luz, chegaria a ambos ao mesmo tempo.",
+   "B": "O texto diz que as nuvens de plasma chegam horas depois, e não arrastadas pela radiação.",
+   "C": "O texto diz que o plasma afeta o campo magnético da Terra, e não o vento, a água e a temperatura.",
+   "D": "O parágrafo 2 diz que os meteorologistas preveem a maioria dos eventos da Terra e que \"Solar events are less predictable\".",
+   "E": "O texto diz que a maioria dos eventos pode ser prevista. Não diz que não haja mais surpresas."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-11": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto diz que a distorção pode durar de 6 a 12 horas. Ela pode começar num dia e terminar no outro.",
+   "B": "O texto diz que a corrente surge em material condutor \"near the ground\". O que está no ar, longe da superfície, provavelmente não é afetado.",
+   "C": "O texto diz que a sobrecarga causa apagões. A tecnologia comum não a controla com facilidade.",
+   "D": "Para a banca não serve: a distorção é efeito direto das ondas de choque no campo magnético. Ela é o começo da cadeia que leva aos apagões, e não o fim.",
+   "E": "A tempestade geomagnética ocorre no campo magnético da Terra, e não no Sol."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-12": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O apagão foi na província de Quebec. O texto não diz que quase atingiu o país todo.",
+   "B": "O apagão de fato aconteceu e durou doze horas. Não foi só uma ameaça.",
+   "C": "A tempestade solar (evento natural extremo) derrubou a energia de toda a província por doze horas (evento técnico extremo).",
+   "D": "O texto não diz que as ondas atingiram o Canadá inteiro.",
+   "E": "O texto não fala em reação rápida de técnicos. A província ficou sem luz."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-13": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Em 1859 quase não havia rede elétrica, satélites ou GPS. O texto diz que hoje a mesma tempestade causaria \"unprecedented chaos\".",
+   "B": "O texto diz que foi a maior dos últimos 500 anos no nosso sistema solar, e não de todos os tempos.",
+   "C": "O texto fala de um clarão que iluminou o céu. Seria a noite virando dia, e não o contrário.",
+   "D": "O texto não fala em chuva de partículas radioativas no globo inteiro.",
+   "E": "O parágrafo 4 diz que a tempestade atinge alguns lugares com mais força que outros."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-14": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Os cientistas sabem mais que isso: um modelo já dá dados para cada área da Terra até 45 minutos antes.",
+   "B": "O texto fala do efeito das tempestades solares sobre o campo magnético e as redes elétricas, e não sobre o clima.",
+   "C": "O texto diz que elas são menos previsíveis, mas não que tenham menos elementos.",
+   "D": "O texto não fala do interesse dos cientistas em outras épocas.",
+   "E": "A radiação viaja à velocidade da luz, e o plasma, a \"up to 7 million miles per hour\". O \"up to\" (até) indica velocidade variável."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-15": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto fala em limitar danos, e não em garantir que não haja apagão.",
+   "B": "O texto não aponta um momento exato para começar a preparação.",
+   "C": "O texto diz que é \"impossible to predict where on Earth it will hit hardest\".",
+   "D": "O texto diz que a explosão de 1859 equivaleu a dez bilhões de bombas atômicas e foi três vezes maior que a de 1989. Dá para calcular a de 1989.",
+   "E": "O texto diz que ela pode durar de 6 a 12 horas, mas não explica como calcular a duração."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-16": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"Aquecimento global\" está no sentido próprio, o do cartaz da banca. A graça não vem daí.",
+   "B": "O sentido comum de \"pessoas polarizadas\" é o de opiniões opostas. A graça está em o personagem não usar esse sentido.",
+   "C": "A expressão \"mesmo tempo\" só liga as duas ideias. A graça não vem dela.",
+   "D": "O personagem estranha o calor junto com pessoas \"polarizadas\", como se elas viessem dos polos da Terra. O sentido esperado seria o político.",
+   "E": "O sentido literal de \"aquecimento global\" faz parte da frase, mas o humor vem do outro termo."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-17": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O autor fala do fim dos escritórios como possível e definitivo, e não passageiro.",
+   "B": "Ele cita o cinema como lembrança, mas descreve invejas, assédio e puxadas de tapete. Não há saudade.",
+   "C": "Ele aponta os problemas do escritório, e o fim dele não aparece como decepção.",
+   "D": "Ele diz \"pode ser passado\" e \"se isso acontecer\". Não afirma que a mudança não tem volta.",
+   "E": "Ele diz que o escritório \"não era um ambiente muito saudável\" e que os males dele podem virar passado. A mudança pode ser boa."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-18": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O título retoma o \"Era uma vez\" dos contos de fadas. A identificação está correta.",
+   "B": "\"Puxada de tapete\" é metáfora de traição. A identificação está correta.",
+   "C": "Chamar de \"delícias\" os males da vida corporativa é ironia. A identificação está correta.",
+   "D": "O banheiro da manada e o toalete dos executivos se opõem. A identificação está correta.",
+   "E": "É a incorreta: a frase não suaviza nada. \"Recortes de papelão\" é uma metáfora forte para pessoas sem valor."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-19": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A frase usa palavras neutras e formais, como \"atente\" e \"cenógrafo\".",
+   "B": "A frase usa vocabulário neutro, como \"assédio\" e \"avaliação\".",
+   "C": "\"Picuinhas\" e \"ataques pelas costas\" são expressões da conversa do dia a dia.",
+   "D": "\"Vivência de escritório\" é expressão neutra.",
+   "E": "A frase é descritiva. \"A perder de vista\" é comum também na escrita."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-20": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A segunda parte começa com \"e\". A oração não é assindética, e \"uma ascensorista\" não é aposto.",
+   "B": "A primeira vírgula separa orações ligadas por \"e\" com sujeitos diferentes, Lemmon e MacLaine. A segunda marca a falta do verbo \"faz\": \"MacLaine [faz] uma ascensorista\".",
+   "C": "Só a segunda vírgula marca omissão. A primeira separa duas orações.",
+   "D": "Os termos estão na ordem direta. Não há inversão.",
+   "E": "A primeira vírgula separa orações, e não o sujeito do predicado."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-21": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Oswald não queria promover a agricultura. O pau-brasil é símbolo do primeiro produto que o país exportou.",
+   "B": "O livro busca o novo e revê o passado com humor, sem saudade.",
+   "C": "O manifesto valoriza o mundo moderno e a máquina, ao lado da floresta.",
+   "D": "O pau-brasil foi o primeiro produto de exportação do país. O manifesto pede uma poesia nossa, que possa ser exportada, em vez de copiar a Europa.",
+   "E": "O manifesto não critica a cidade. Ele junta a cidade moderna e a natureza."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-22": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O bonde, que leva advogados aos escritórios, fica preso por um cavalo e uma carroça. O contraste entre o moderno e o atrasado dá o efeito do poema.",
+   "B": "Bonde e carroça são meios diferentes, mas o contraste importante é o da época que cada um representa.",
+   "C": "Há crueldade com o cavalo, mas nenhuma abnegação.",
+   "D": "O poema cita trabalhadores e advogados, e não proprietários em conflito com proletários.",
+   "E": "O poema não mostra barbárie. Mostra um país que mistura o antigo e o moderno."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-23": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O eu lírico não fala de si nem reflete sobre a cena.",
+   "B": "O poema não espalha termos para juntá-los no fim.",
+   "C": "O poema narra a cena de fora, sem comentário, em poucos versos curtos. É objetivo e sintético.",
+   "D": "O poema não defende uma tese nem apresenta provas.",
+   "E": "O poema não mistura sentidos, e a linguagem é de prosa simples, sem busca de musicalidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-24": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O acidente é só o episódio narrado. O símbolo maior é o cenário onde ele ocorre.",
+   "B": "A lei não é o centro do poema. Os advogados são só passageiros.",
+   "C": "O castigo ao cavalo não é típico da modernidade.",
+   "D": "O bonde sugere eletricidade, mas o poema não mostra eletrificação generalizada.",
+   "E": "O bonde, os escritórios e o trânsito atravancado mostram a cidade grande, tema central da literatura moderna desde Baudelaire."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-25": {
+  "resposta": "A",
+  "motivos": {
+   "A": "\"Atrelar\" vem de \"trela\", com \"a-\" e \"-ar\" juntados ao mesmo tempo. Não existem \"atrela\" (substantivo) nem \"trelar\" com esse sentido.",
+   "B": "\"Grandioso\" vem de \"grande\" e só tem sufixo.",
+   "C": "\"Impacientar\" vem de \"impaciente\", que já existia com o prefixo. Os dois não foram juntados ao mesmo tempo.",
+   "D": "\"Escritório\" não tem prefixo e sufixo juntados ao mesmo tempo.",
+   "E": "\"Advogado\" vem do latim \"advocatus\" e não foi formado por parassíntese em português."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-26": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O passeio elegante termina numa briga de galos, paixão do pai da moça. O \"vexado\" Brás vê o laço entre a família que quer subir na vida e os costumes que ela queria esconder.",
+   "B": "O texto mostra constrangimento, e não insegurança nem hostilidade geral.",
+   "C": "O texto não mostra convívio democrático. Brás e Nhã-loló ficam com vergonha da cena.",
+   "D": "O texto não discute se a briga de galos era proibida.",
+   "E": "Brás e Nhã-loló não apreciam a cena. Ela pede para ir embora."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-27": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O passeio amoroso, com sol e a moça pelo braço, é interrompido pela briga de galos, descrita com sangue e feridas.",
+   "B": "A briga de galos não é tragédia, e o passeio não é uma epopeia.",
+   "C": "Não há fluxo de consciência. Brás conta a cena com ordem e humor.",
+   "D": "Eles voltam da missa, mas o tom não é místico. É de namoro.",
+   "E": "O texto não diz que a briga de galos fosse coisa do campo. Ela ocorre no Rio, perto dos Cajueiros."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-28": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Brás desce o morro acompanhado de Nhã-loló. Não fala de solidão.",
+   "B": "Ele se sente mais jovem, mas a banca não aponta euforia: a imagem é a de tirar peso, deixando os anos pelo caminho.",
+   "C": "Ele sente vergonha pela cena, mas o tom do episódio não é de desprezo.",
+   "D": "Os anos \"vieram caindo pelo morro abaixo\", como um peso que ele larga. Chegar embaixo com \"vinte anos apenas\" é um alívio.",
+   "E": "Ele não se arrepende de nada no trecho."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-29": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Ao descer\" indica o momento, e não a causa. \"Como tinham sido\" compara.",
+   "B": "O primeiro trecho não indica objetivo, e o segundo não faz concessão.",
+   "C": "\"Ao descer\" equivale a \"quando descia\" (tempo). \"Tão lépidos como tinham sido\" compara os vinte anos de agora com os de antes.",
+   "D": "\"Como tinham sido\" vem depois de \"tão\" e compara. Não indica consequência.",
+   "E": "Não há explicação no primeiro trecho nem proporção no segundo."
+  },
+  "em": "2026-12-28"
+ },
+ "v146-30": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"Esquecer\" não traduz \"deitar fora\", e \"lhes\" não serve como objeto direto.",
+   "B": "\"Atentar\" é prestar atenção, e não jogar fora. A regência também não serve.",
+   "C": "\"Deixar de lado\" chega perto, mas o verbo pede \"os\", e não \"lhes\".",
+   "D": "\"Deitara fora\" quer dizer jogara fora, livrara-se. \"Deles me desfizera\" mantém o sentido, o tempo verbal e a regência.",
+   "E": "\"Atinar\" é perceber, e não jogar fora. O \"não\" também muda o sentido."
+  },
+  "em": "2026-12-28"
+ }
+}

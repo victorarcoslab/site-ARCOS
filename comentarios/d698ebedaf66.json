@@ -1,0 +1,12 @@
+{
+ "d698ebedaf66-26": {
+  "resposta": "C",
+  "motivos": {
+   "A": "3.000 dias superam o valor da tabela para um olho. A perda da visão dos dois olhos, por sua vez, equivale a 6.000 dias.",
+   "B": "2.400 dias não correspondem à perda da visão de um olho no quadro de dias debitados da NBR 14280.",
+   "C": "A NBR 14280 fixa 1.800 dias debitados para a perda da visão de um olho. Esse número entra no cálculo da taxa de gravidade, mesmo que o afastamento real seja menor.",
+   "D": "1.200 dias ficam abaixo do débito previsto para essa lesão e reduziriam indevidamente a taxa de gravidade."
+  },
+  "em": "2026-12-28"
+ }
+}

@@ -10,6 +10,7 @@ const servidor=http.createServer((q,r)=>{
  if(!f.startsWith(publico+path.sep)||!fs.existsSync(f)||fs.statSync(f).isDirectory())return r.writeHead(404).end()
  r.writeHead(200,{'content-type':tipos[path.extname(f)]||'application/octet-stream'}).end(fs.readFileSync(f))
 })
+const naAba=pg=>new URL(pg.url()).hash==='#minha-area'
 let passou=0
 const ok=(v,nome)=>{assert.ok(v,nome);passou++}
 ;(async()=>{
@@ -92,7 +93,9 @@ const ok=(v,nome)=>{assert.ok(v,nome);passou++}
   await pg.abre('#minha-area');ok((await pg.textContent('#apCorpo h1'))==='Medicina','abre direto pelo endereço')
   assert.deepEqual(pg.erros,[]);await pg.context().close()
  }
- const vazia=async()=>{const pg=await nova(360);await pg.abre('#minha-area');await pg.foto('vazia');await pg.click('#apMudar');await pg.waitForFunction(()=>!document.getElementById('diagnostico').hidden);assert.deepEqual(pg.erros,[]);await pg.context().close()}
+ const vazia=async()=>{const pg=await nova(360);await pg.abre('#minha-area');await pg.foto('vazia');await pg.click('#apMudar')
+  await pg.click('#pvLista [data-prova=enem]');await pg.click('[data-curso=medicina]');await pg.waitForFunction(()=>!document.getElementById('pessoal').hidden)
+  ok(naAba(pg),'volta à aba depois da escolha');ok((await pg.textContent('.dgTopo')).includes('ENEM'),'mostra a prova escolhida');assert.deepEqual(pg.erros,[]);await pg.context().close()}
  await Promise.all([relogio(),vazia(),...[360,390,768,1440].map(cheia)])
  await nav.close();servidor.close();console.log(passou+' verificações da aba pessoal OK')
 })().catch(e=>{console.error(e);process.exit(1)})

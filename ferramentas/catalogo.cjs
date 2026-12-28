@@ -16,18 +16,23 @@ function catalogo(){
  for(const [indice,temas,paginas,paginasEs,nova] of vCatalog){
   if(lotes['v'+indice])throw Error('Lote repetido: v'+indice)
   const p=nova||examLists.medicina[indice],inicio=p.inicio||1,questoes={},anuladas=[]
-  const areas=nova?[...p.areas]:Object.keys(examLists).filter(a=>examLists[a].some(x=>x.prova===p.prova)),mapeadas=new Set()
-  for(const lista of Object.values(temas))for(const faixa of lista.split(' ')){const [a,z=a]=faixa.split('-').map(Number);for(let n=a;n<=z;n++)mapeadas.add(n)}
+  const areas=nova?[...p.areas]:Object.keys(examLists).filter(a=>examLists[a].some(x=>x.prova===p.prova)),mapeadas=new Map()
+  for(const [tema,lista] of Object.entries(temas))for(const faixa of lista.split(' ')){const [a,z=a]=faixa.split('-').map(Number);for(let n=a;n<=z;n++)mapeadas.set(n,[...(mapeadas.get(n)||[]),tema])}
   for(let j=0;j<p.respostas.length;j++){
    const n=inicio+j,k=n-(p.inicioEspanhol||(indice<6?11:1))
    if(p.respostas[j]==='X'){anuladas.push(n);continue}
-   questoes[n]={resposta:p.respostas[j],pagina:paginas[j]||null,noTreino:mapeadas.has(n)}
-   if(paginasEs.length&&k>=0&&k<paginasEs.length&&p.espanhol[j]!=='X')questoes[n+'-es']={resposta:p.espanhol[j],pagina:paginasEs[k],noTreino:mapeadas.has(n)}
+   questoes[n]={resposta:p.respostas[j],pagina:paginas[j]||null,noTreino:mapeadas.has(n),temas:mapeadas.get(n)||[]}
+   if(paginasEs.length&&k>=0&&k<paginasEs.length&&p.espanhol[j]!=='X')questoes[n+'-es']={resposta:p.espanhol[j],pagina:paginasEs[k],noTreino:mapeadas.has(n),temas:mapeadas.get(n)||[]}
   }
-  lotes['v'+indice]={modalidade:'vestibular',areas,titulo:p.instituicao+' '+p.ano+' · '+p.etapa,banca:p.instituicao,ano:Number(p.ano),prova:p.prova,gabarito:p.gabarito,letras:'ABCDE'.slice(0,p.alternativas||5),questoes,anuladas}
+  const assuntos={}
+  for(const [assunto,lista] of Object.entries(temas))for(const faixa of lista.split(' ')){const [a,z=a]=faixa.split('-').map(Number);for(let n=a;n<=z;n++)(assuntos[n]??=[]).push(assunto)}
+  lotes['v'+indice]={modalidade:'vestibular',areas,assuntos,instituicao:p.instituicao,etapa:p.etapa,descricao:p.descricao,fonte:p.fonte,indice:Number(indice),nova:!!nova,inicio,respostas:p.respostas,titulo:p.instituicao+' '+p.ano+' · '+p.etapa,banca:p.instituicao,ano:Number(p.ano),prova:p.prova,gabarito:p.gabarito,letras:'ABCDE'.slice(0,p.alternativas||5),questoes,anuladas}
  }
  const vistos=new Set(),semMapa=[]
  for(const [area,lista] of Object.entries(examLists))for(const p of lista)if(!p.respostas&&!vistos.has(p.prova+p.etapa)){vistos.add(p.prova+p.etapa);semMapa.push({area,titulo:p.instituicao+' '+p.ano+' · '+p.etapa,prova:p.prova})}
- return {lotes,notas:janela.ArcosNotas,semMapa}
+ const materias=ler('vNotes').map(([id,nome,grupo,resumo])=>({id,nome,grupo,resumo}))
+ const posicao={}
+ for(const [area,lista] of Object.entries(examLists))lista.concat((janela.ArcosProvas||[]).filter(p=>p.areas.includes(area))).forEach((p,i)=>{posicao[area+' '+p.prova+' '+p.etapa]=i})
+ return {lotes,notas:janela.ArcosNotas,semMapa,materias,posicao}
 }
 module.exports={catalogo,raiz}
