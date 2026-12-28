@@ -1,0 +1,310 @@
+{
+ "4226e09a781d-41": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. As fundações especiais entram menos as diretas: 100 - 40 = 60 mil. Com 30 mil e 40 mil, são 130 mil ÷ 400 = R$ 325. Somando 1.675, dá 2.000. Depois, 2.000 × 1,02 × 1,05 × 1,10 = 2.356,20.",
+   "B": "2.591,82 é o valor certo com mais 10% aplicados de novo.",
+   "C": "2.827,44 passa em 20% do resultado da fórmula da norma.",
+   "D": "3.063,00 está cerca de 30% acima do resultado.",
+   "E": "3.298,70 está 40% acima do resultado."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-42": {
+  "resposta": "E",
+  "motivos": {
+   "A": "3 é o número de variáveis, não de dados.",
+   "B": "4 é k + 1. Falta multiplicar pelo fator do grau II.",
+   "C": "10 não resulta da regra 4 × (k + 1).",
+   "D": "12 seria 4 × 3. Falta somar 1 ao número de variáveis.",
+   "E": "Certa. No grau II são pelo menos 4 × (k + 1) dados. Com k = 3 variáveis: 4 × 4 = 16."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-43": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A nega é medida em estaca cravada com golpes, como a pré-moldada. A estaca raiz é perfurada.",
+   "B": "Isso não é tarefa do fiscal, e a camisa não é exigida em toda a extensão nesse tipo de estaca.",
+   "C": "No manual de fiscalização da SEAP, esse cuidado está entre os das estacas pré-moldadas.",
+   "D": "O comprimento que sobra dentro do bloco também aparece ali na lista das pré-moldadas.",
+   "E": "Certa. O manual da SEAP traz essa exigência para as estacas moldadas no local: encher de concreto antes de retirar os tubos e recusar bulbo de concreto seco na ponta."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-44": {
+  "resposta": "D",
+  "motivos": {
+   "A": "PEI 0 não é indicado para piso.",
+   "B": "PEI 1 serve para pisos de uso muito leve, como banheiro de casa.",
+   "C": "PEI 2 serve para tráfego leve.",
+   "D": "Certa. PEI 4 aguenta tráfego de médio a alto, que é o caso descrito.",
+   "E": "PEI 5 é para tráfego muito intenso. Serviria, mas não é o mínimo pedido."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-45": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A II também está certa: são três camadas com 25 golpes cada.",
+   "B": "A I também está certa: o ensaio mede a consistência do concreto.",
+   "C": "Certa. I e II descrevem o slump test. A III está errada porque o ensaio é bem mais rápido, de cerca de 5 minutos no total.",
+   "D": "A III erra o tempo, e a I ficou de fora.",
+   "E": "Os 20 minutos da III não são o limite do ensaio."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-46": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A ordem está invertida: o primeiro ensaio é o de compressão.",
+   "B": "O primeiro não é tração, e nenhum dos dois é flexão.",
+   "C": "O segundo não é flexão, que usa uma viga apoiada nas pontas.",
+   "D": "Certa. Em (1) o cilindro em pé é comprimido. Em (2) ele fica deitado e se rompe por tração: é a compressão diametral.",
+   "E": "Nenhuma das fotos mostra flexão."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-47": {
+  "resposta": "B",
+  "motivos": {
+   "A": "2,0 L/s é a vazão do dia de maior consumo, sem o coeficiente da hora.",
+   "B": "Certa. 172.800 L ÷ 86.400 s = 2 L/s; × 1,5 = 3 L/s. Em 600 m de rede, são 0,5 L/s a cada 100 m. Chegam ao nó 1: 3 - 0,5 = 2,5. Depois do nó 5 há 100 m: 0,5.",
+   "C": "A primeira está certa, mas depois do nó 5 restam só 100 m de rede, o que dá 0,5 L/s.",
+   "D": "3,0 L/s é a saída do reservatório. Até o nó 1, 0,5 já foi consumido.",
+   "E": "Os dois valores estão 0,5 L/s acima dos corretos."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-48": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Com essa inclinação a tensão seria de 0,25 Pa, bem abaixo de 1,0.",
+   "B": "Daria cerca de 0,38 Pa.",
+   "C": "Daria 0,5 Pa. Esse valor aparece se o raio hidráulico for tomado como D/2.",
+   "D": "Daria 0,75 Pa, ainda insuficiente.",
+   "E": "Certa. A meia seção, o raio hidráulico é D/4 = 0,125 m. A tensão é 10.000 × 0,125 × I. Para 1 Pa, I = 0,0008, ou 8 × 10⁻⁴ m/m."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-49": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Identificar serviços, materiais e especificações é conteúdo do projeto básico.",
+   "B": "Certa. A Lei 14.133 coloca no anteprojeto os parâmetros de interesse público, economia, facilidade de execução, impacto ambiental e acessibilidade.",
+   "C": "Informações sobre métodos construtivos e instalações provisórias são do projeto básico.",
+   "D": "Soluções detalhadas para evitar reformulações são exigidas no projeto básico.",
+   "E": "Subsídios para o plano de licitação e gestão também são do projeto básico."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-50": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Bens e serviços comuns são adquiridos por pregão (2), não por concorrência.",
+   "B": "A primeira definição é a de pregão, e a segunda, a de leilão, só esta última certa aqui.",
+   "C": "Certa. Pregão para bens comuns, leilão para vender ao maior lance, concorrência para obras e serviços especiais e concurso para trabalho científico.",
+   "D": "A terceira e a quarta estão trocadas: obras são por concorrência, e trabalho científico, por concurso.",
+   "E": "Concurso não serve para comprar bens comuns."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-51": {
+  "resposta": "D",
+  "motivos": {
+   "A": "R$ 25 mil é muito menor que o limite da lei.",
+   "B": "R$ 50 mil é o valor original para outros serviços e compras, não para obras.",
+   "C": "R$ 75 mil não é limite previsto nesse caso.",
+   "D": "Certa. O texto da Lei 14.133 dispensa a licitação de obras e serviços de engenharia abaixo de R$ 100 mil. Esse valor é corrigido todo ano por decreto.",
+   "E": "R$ 200 mil é o dobro do valor escrito na lei."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-52": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A II também está certa: quem conclui a obra não paga a importância segurada.",
+   "B": "A I também está certa: a seguradora assina como interveniente anuente e pode acompanhar a obra.",
+   "C": "Certa. I e II seguem o artigo 102 da Lei 14.133. A III erra porque a seguradora pode subcontratar a conclusão, no todo ou em parte.",
+   "D": "A III está errada ao permitir só a subcontratação parcial.",
+   "E": "A III contraria a lei, e a I ficou de fora."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-53": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O crédito da despesa é cláusula obrigatória, mas o memorial descritivo não está nessa lista.",
+   "B": "O reconhecimento dos direitos em rescisão administrativa era cláusula da lei antiga, a 8.666.",
+   "C": "Nenhuma das duas está na lista do artigo 92 da Lei 14.133.",
+   "D": "Os prazos são cláusula obrigatória, mas o memorial descritivo não.",
+   "E": "Certa. O artigo 92 exige os prazos de início, conclusão, entrega e recebimento e também o crédito pelo qual correrá a despesa."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-54": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Dez dias úteis é o prazo da contratação direta.",
+   "B": "Certa. No contrato que vem de licitação, a divulgação deve sair em até 20 dias úteis da assinatura.",
+   "C": "A lei não prevê 30 dias úteis para isso.",
+   "D": "O prazo é contado em dias úteis, e 10 vale para a contratação direta.",
+   "E": "O número está certo, mas são dias úteis, não corridos."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-55": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Com o fim da concessão, voltam ao poder público os bens reversíveis, direitos e privilégios, como diz o artigo 35 da Lei 8.987.",
+   "B": "A II está errada: o poder concedente assume o serviço imediatamente, sem esperar 30 dias.",
+   "C": "A III está errada: a inexecução parcial também pode levar à caducidade.",
+   "D": "A I está certa, mas a II traz um prazo que a lei não prevê.",
+   "E": "As duas têm erro: no prazo e na exigência de inexecução total."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-56": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O recebimento do objeto é ato do contrato, não o comissionamento.",
+   "B": "Custos e cronograma são do planejamento.",
+   "C": "Verificar parâmetros técnicos é fiscalização e controle de qualidade.",
+   "D": "Certa. Comissionar é pôr o que foi construído em funcionamento e testá-lo antes do uso.",
+   "E": "Aplicar penalidades é gestão do contrato."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-57": {
+  "resposta": "E",
+  "motivos": {
+   "A": "10,5% é muito baixo: o asfalto é o item mais caro por metro quadrado.",
+   "B": "24,2% está perto da parte do subleito (100 ÷ 460 = 21,7%), não do asfalto.",
+   "C": "36,6% surge quando se trata o preço do asfalto como se não fosse por m².",
+   "D": "47,8% ainda é menos da metade, e o asfalto custa 300 dos 460 reais.",
+   "E": "Certa. Por m²: asfalto 300; brita 0,20 × 150 = 30; pó 0,25 × 120 = 30; subleito 0,40 × 250 = 100. Total 460. 300 ÷ 460 = 65,2%."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-58": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A mão de obra que executa os serviços é custo direto.",
+   "B": "O veículo alugado para a obra é tratado pela banca como custo direto.",
+   "C": "O material aplicado na obra é custo direto.",
+   "D": "Certa. Os tributos sobre a receita incidem no faturamento, não em um serviço. Entram na parte indireta, no BDI.",
+   "E": "As ferramentas são usadas nos serviços e contadas como custo direto."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-59": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O caderno de encargos diz como a obra deve ser feita: métodos, materiais e critérios.",
+   "B": "Custos de mão de obra ficam no orçamento.",
+   "C": "Interferências são tratadas na compatibilização de projetos.",
+   "D": "Prazos de entrega ficam no cronograma e nos contratos de compra.",
+   "E": "A aprovação em órgãos públicos segue as regras de cada órgão, fora do caderno."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-60": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O sintético não traz só o valor global: ele lista serviços, quantidades e custos unitários.",
+   "B": "A diferença não é a fase do projeto. É o nível de detalhe.",
+   "C": "Certa. O sintético mostra quantidade e custo unitário de cada serviço. O analítico abre a composição de cada custo unitário.",
+   "D": "O sintético inclui os serviços da obra, não só a administração.",
+   "E": "Os dois são previsões. O analítico não é revisão feita durante a obra."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-62": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A segunda é falsa: a área de lazer faz parte das áreas de vivência quando há trabalhadores alojados.",
+   "B": "A banca considera a primeira falsa, porque o que não é necessário deve sair do canteiro, e não só ir para um canto mais distante.",
+   "C": "A segunda não é verdadeira: o lazer é previsto nas áreas de vivência.",
+   "D": "A segunda é falsa, e a terceira é verdadeira. Esta opção inverte as duas.",
+   "E": "Certa. Só a terceira é verdadeira: a chapa de zinco amassa com o impacto, enquanto a de fibrocimento trinca e quebra. As duas primeiras são falsas."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-63": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A I está errada: o concreto magro não leva armadura.",
+   "B": "Certa. O concreto magro tem pouco cimento e baixa resistência, porque serve só de base e regularização.",
+   "C": "A I erra ao citar armadura.",
+   "D": "I e III estão erradas: não há armadura, e ele não facilita a perda de água.",
+   "E": "A III está errada: a camada protege a sapata e evita que o solo absorva a água do concreto."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-64": {
+  "resposta": "C",
+  "motivos": {
+   "A": "10,50 MPa exigiria perda de 58%, que só ocorre com mais de 15% de vazios.",
+   "B": "12,25 MPa corresponde a uma perda de 51%, acima da lida no gráfico.",
+   "C": "Certa. Com o fator 2,5, a resistência de projeto é 25 MPa. Em 12,5% de vazios, a perda é de cerca de 45%. Restam 0,55 × 25 = 13,75 MPa.",
+   "D": "15,00 MPa seria perda de 40%, própria de cerca de 10% de vazios.",
+   "E": "17,25 MPa seria perda de 31%, com menos vazios que o informado."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-66": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O retângulo atravessado por uma linha é o símbolo do fusível.",
+   "B": "A campainha tem símbolo próprio, de forma arredondada, sem a linha atravessada.",
+   "C": "A caixa de medidor é uma caixa marcada, sem o condutor passando por dentro.",
+   "D": "A chave seccionadora é desenhada com um contato que abre.",
+   "E": "A luminária fluorescente de teto tem outro desenho, sem a linha que sai dos dois lados como condutor."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-67": {
+  "resposta": "E",
+  "motivos": {
+   "A": "0,30 m/s seria menor que a inicial. Quando o tubo estreita, a água acelera.",
+   "B": "0,45 m/s não respeita a relação entre as áreas.",
+   "C": "0,53 m/s vem de usar a razão entre os diâmetros (4/3), sem elevar ao quadrado.",
+   "D": "0,67 m/s fica abaixo do valor da conta com as áreas.",
+   "E": "Certa. A vazão é a mesma: V = 0,4 × (40/30)² = 0,4 × 1,78 = 0,71 m/s."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-68": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Uso Sustentável inclui, por exemplo, APA e reserva extrativista, onde se permite uso direto dos recursos.",
+   "B": "Certa. Estação ecológica, reserva biológica e parque nacional são Unidades de Proteção Integral na Lei 9.985/2000.",
+   "C": "\"Patrimônio Biológico Nacional\" não é categoria dessa lei.",
+   "D": "Patrimônio histórico se refere a bens culturais.",
+   "E": "\"Áreas de Uso Compartilhado\" não é um dos grupos da lei."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-69": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A terceira é falsa: preço certo e total define a empreitada por preço global.",
+   "B": "A segunda é verdadeira: melhor técnica ou conteúdo artístico é um dos critérios do RDC.",
+   "C": "Certa. Marca pode ser indicada com justificativa, melhor técnica é critério possível, e a terceira troca preço unitário por preço global.",
+   "D": "A primeira é verdadeira: a lei aceita indicar marca para padronizar o objeto.",
+   "E": "A primeira e a segunda são verdadeiras, e a terceira é falsa."
+  },
+  "em": "2026-12-28"
+ },
+ "4226e09a781d-70": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Cumprir o código de ética é dever interno da organização.",
+   "B": "Fazer as tarefas com assertividade é desempenho no trabalho.",
+   "C": "O benefício é para a sociedade, não só para os colegas.",
+   "D": "Certa. Responsabilidade social é a empresa contribuir, por vontade própria, com ações que beneficiem a sociedade.",
+   "E": "A inclusão pode ser uma dessas ações, mas o conceito não se resume a essa obrigação."
+  },
+  "em": "2026-12-28"
+ }
+}

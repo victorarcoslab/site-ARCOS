@@ -1,0 +1,310 @@
+{
+ "4e661baffe68-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O material foi usado durante janeiro, então há despesa no mês.",
+   "B": "Certa. Pelo regime de competência, a despesa segue o consumo: 4.800 ÷ 12 meses = R$ 400.",
+   "C": "R$ 500 era o gasto mensal antes da promoção. O custo do material comprado é de 400 por mês.",
+   "D": "R$ 4.800 é o que saiu do caixa. Esse valor cobre o ano inteiro.",
+   "E": "R$ 6.000 seria o gasto anual sem a promoção."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-42": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O terreno sai e entra um valor a receber igual. O ativo troca um item por outro, e o total não muda.",
+   "B": "A venda a prazo não cria dívida para a empresa, e o ativo se mantém.",
+   "C": "Não há passivo novo, e sem lucro ou prejuízo o patrimônio líquido fica igual.",
+   "D": "O ativo não diminui, porque entram R$ 50.000 a receber.",
+   "E": "Nada diminui: o terreno foi trocado por um crédito do mesmo valor."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-43": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O enunciado diz que o valor do capital social é mantido.",
+   "B": "A Reserva Legal só pode cobrir prejuízo ou aumentar o capital.",
+   "C": "Certa. A compra usa lucros guardados em reservas livres para isso, como a estatutária.",
+   "D": "Provisão é uma obrigação provável, não uma reserva para comprar ações.",
+   "E": "Ajustes de avaliação guardam variações de valor de ativos e passivos, não lucro disponível."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "69.000 desconta a perda estimada de 4.000. Ela é despesa e não entra no lucro bruto.",
+   "B": "71.000 desconta 2.000 a mais do que o custo correto.",
+   "C": "Certa. O estoque custou 50.000 + 1.000 + 3.000 = 54.000. Metade é 27.000. Lucro bruto: 100.000 - 27.000 = 73.000.",
+   "D": "74.500 deixa o seguro fora do custo.",
+   "E": "75.000 usa só o preço dos celulares, sem frete e seguro."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-46": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Intangível com vida útil indefinida não é amortizado.",
+   "B": "Reavaliar não muda o destino da amortização para outro ativo.",
+   "C": "Mercado ativo serve para medir valor. Não faz a amortização entrar em outro ativo.",
+   "D": "Certa. Se o intangível é usado para produzir, a amortização vira custo do produto e entra no valor dos estoques.",
+   "E": "O contrato define a vida útil, não onde a amortização é registrada."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-47": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Os juros têm grupo próprio na demonstração. Não ficam em outras despesas.",
+   "B": "Certa. Juros de empréstimo são despesa financeira, mesmo que o dinheiro compre computadores.",
+   "C": "Despesas operacionais são as de vendas e administração.",
+   "D": "Ajuste de conversão trata de variação de moeda em operações no exterior.",
+   "E": "Os juros incorridos afetam o resultado, mesmo quando somados à dívida."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-48": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A II também é dedução: o desconto incondicional reduz a receita de venda.",
+   "B": "Certa. Abatimentos e descontos incondicionais reduzem a receita bruta. O desconto por antecipar o pagamento é despesa financeira.",
+   "C": "A III é desconto financeiro, não dedução de vendas.",
+   "D": "A III não entra, e a I ficou de fora.",
+   "E": "A III faz a opção errar, pois depende da data do pagamento."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-49": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Há efeito: a perda estimada de 1.800 não ocorreu e precisa ser revertida.",
+   "B": "Certa. Todos pagaram, então a estimativa de perda de R$ 1.800 é revertida como receita.",
+   "C": "43.200 é o saldo líquido da conta, já reconhecido antes.",
+   "D": "45.000 é o caixa recebido. A receita dessas vendas já tinha sido registrada.",
+   "E": "46.800 soma a perda ao valor a receber, o que não faz sentido."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-50": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. No inventário periódico, o estoque só é conhecido na contagem física, feita de tempos em tempos.",
+   "B": "O método de varejo estima o custo a partir do preço de venda.",
+   "C": "O permanente atualiza o estoque a cada entrada e saída.",
+   "D": "Identificação específica é um modo de dar custo a cada unidade.",
+   "E": "PEPS também é critério de custo, não forma de controle."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-51": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Ativo monetário é dinheiro ou direito de receber valor fixo em dinheiro, como contas a receber e aplicações.",
+   "B": "Estoques não são monetários.",
+   "C": "Nem gasto com desenvolvimento nem estoque dá direito a valor fixo em dinheiro.",
+   "D": "O veículo é bem físico, portanto não monetário.",
+   "E": "Imóvel e veículo são bens físicos."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-52": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O empréstimo não é investimento permanente. É um crédito a receber.",
+   "B": "Pelo prazo caberia no circulante, mas empréstimo a coligada fora do negócio usual vai para o longo prazo.",
+   "C": "Participação em outra empresa não é imobilizado.",
+   "D": "Certa. A participação fica em Investimentos. O empréstimo a coligada, por lei, vai para o Realizável a Longo Prazo, seja qual for o vencimento.",
+   "E": "A participação permanente fica em Investimentos, não no longo prazo."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-53": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Lucro antes do imposto: 500 - 200 - 100 = 200 mil. Menos 34%, sobram 132 mil. 90% disso é 118.800.",
+   "B": "132.000 é o lucro inteiro da Verde. Falta aplicar os 90%.",
+   "C": "180.000 são 90% do lucro sem descontar os impostos.",
+   "D": "200.000 é o lucro antes do imposto, sem a participação.",
+   "E": "Houve lucro na controlada, então há receita de equivalência."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-54": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Na consolidação, o capital da controlada é eliminado contra o investimento. Fica o patrimônio da controladora: R$ 130.000.",
+   "B": "155.000 soma os dois patrimônios, sem eliminar o da controlada.",
+   "C": "165.000 não corresponde ao patrimônio de nenhuma das empresas após as eliminações.",
+   "D": "170.000 inclui valores que não são patrimônio líquido.",
+   "E": "180.000 soma os 50.000 pagos na compra, que são troca de caixa por investimento."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-55": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Comprar ações de outras empresas é atividade de investimento.",
+   "B": "Terreno para valorização também é investimento.",
+   "C": "A moto é imobilizado: atividade de investimento.",
+   "D": "Certa. O aluguel é gasto do funcionamento da empresa. Pago, mesmo adiantado, reduz o caixa operacional.",
+   "E": "Pagar o empréstimo é atividade de financiamento, qualquer que tenha sido o uso do dinheiro."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-56": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Na cisão, uma empresa se divide e passa patrimônio para outras.",
+   "B": "Na fusão, as duas deixam de existir e nasce uma nova.",
+   "C": "Na fusão reversa a relação entre comprada e compradora se inverte, o que não ocorreu.",
+   "D": "Certa. A Lilás absorveu a Violeta, que deixou de existir. Isso é incorporação.",
+   "E": "Na incorporação reversa, a controlada é que absorve a controladora."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-58": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Fiança é valor de terceiros que será devolvido: receita extraorçamentária.",
+   "B": "Emitir moeda também é tratado como ingresso extraorçamentário.",
+   "C": "Caução pertence a terceiros e volta para eles.",
+   "D": "Certa. O que o Estado ganha explorando seu patrimônio é receita patrimonial, que é orçamentária.",
+   "E": "A antecipação de receita (ARO) é ingresso extraorçamentário."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-59": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Despesa de capital não se liga ao circulante.",
+   "B": "Ativo circulante não é incorporado por despesa de capital.",
+   "C": "Certa. Segundo o MCASP, a despesa de capital mantém correlação com a incorporação de imobilizado, intangível ou investimento.",
+   "D": "O realizável a longo prazo não está nessa correlação descrita pelo manual.",
+   "E": "Inclui itens a mais: o realizável a longo prazo e o passivo."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-60": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Depósitos bancários não fazem parte da dívida fundada.",
+   "B": "Débitos de tesouraria são dívida flutuante.",
+   "C": "Serviços da dívida a pagar também estão na dívida flutuante.",
+   "D": "Restos a pagar são dívida flutuante.",
+   "E": "Certa. O artigo 98 da Lei 4.320 pede registro que mostre a posição dos empréstimos e os serviços de amortização e juros."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-61": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A lei pode mudar regras, mas não é ela que faz o dinheiro entrar, segundo o manual.",
+   "B": "Arrecadar menos reduz a disponibilidade, não aumenta.",
+   "C": "Comprar imobilizado gasta dinheiro.",
+   "D": "Pagar despesa adiantada reduz o caixa.",
+   "E": "Certa. Tomar empréstimo faz o caixa crescer, mas aumenta a dívida. O saldo melhor não indica boa gestão."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-62": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Relevância é a capacidade de influenciar os objetivos da informação.",
+   "B": "Verificabilidade é poder conferir se a informação representa bem o fato.",
+   "C": "Compreensibilidade é ser clara para o usuário.",
+   "D": "Comparabilidade é permitir ver semelhanças e diferenças.",
+   "E": "Certa. Tempestividade é chegar a tempo, antes de a informação perder a utilidade."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-63": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A II e a III também constam da lei.",
+   "B": "Falta a III: condições de realização e prêmio.",
+   "C": "Falta a II: diretrizes e formas de apresentação do trabalho.",
+   "D": "Falta a I: a qualificação exigida dos participantes.",
+   "E": "Certa. O artigo 30 da Lei 14.133 pede os três pontos no edital do concurso."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-64": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Trocar a garantia depende de acordo entre as partes.",
+   "B": "Mudar a forma de pagamento também exige acordo.",
+   "C": "Certa. A Administração pode, sozinha, mudar o valor quando aumenta ou diminui a quantidade, dentro dos limites da lei.",
+   "D": "Alterar o regime de execução depende de acordo entre as partes.",
+   "E": "O reequilíbrio econômico-financeiro é feito por acordo."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-65": {
+  "resposta": "C",
+  "motivos": {
+   "A": "37.000 não corresponde à soma dos custos fixos da fábrica.",
+   "B": "50.000 soma aluguel e salários da fábrica e esquece a depreciação.",
+   "C": "Certa. São custos fixos da fábrica: aluguel 30.000 + salários 20.000 + depreciação 5.000 = 55.000.",
+   "D": "72.000 inclui gastos do escritório, que são despesas.",
+   "E": "77.000 soma todos os gastos fixos, inclusive os do escritório."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-66": {
+  "resposta": "D",
+  "motivos": {
+   "A": "26.667 divide pela quantidade de caixas (100 de 300), não pelo gasto com matéria-prima.",
+   "B": "37.500 é menos da metade dos custos, e a caixa grande consome mais matéria-prima.",
+   "C": "40.000 divide os custos ao meio, sem usar o critério dado.",
+   "D": "Certa. Matéria-prima: grandes 100 × 20 = 2.000; pequenas 200 × 6 = 1.200. A parte da grande é 2.000 ÷ 3.200 = 62,5%. 62,5% de 80.000 = 50.000.",
+   "E": "61.538 usa só o custo por unidade (20 de 26), sem multiplicar pelas quantidades."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-67": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Colocar a equipe em outro cliente não encerra a contratação.",
+   "B": "Parar o pagamento não está na norma como fim do período.",
+   "C": "Certa. No trabalho recorrente, o período termina com o aviso de uma das partes de que a relação acabou ou com o relatório final, o que ocorrer por último.",
+   "D": "Contratar outra firma não é o marco indicado na norma.",
+   "E": "Avisar o órgão regulador ou suspender honorários não encerra o período."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-68": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Não se limita aos diretores.",
+   "B": "Não é distribuído a todos os funcionários.",
+   "C": "O público externo não recebe o relatório da auditoria interna.",
+   "D": "A norma não manda enviá-lo à entidade reguladora.",
+   "E": "Certa. Ele vai para quem pediu o trabalho ou para quem essa pessoa autorizar, com a confidencialidade preservada."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-69": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Análises feitas pelo auditor são documentação válida.",
+   "B": "Certa. É a exceção: explicação só falada não documenta o trabalho. Pode apenas esclarecer o que já está registrado.",
+   "C": "Resumos de assuntos significativos fazem parte da documentação.",
+   "D": "Memorandos também são documentação.",
+   "E": "E-mails sobre assuntos importantes podem ser documentação."
+  },
+  "em": "2026-12-28"
+ },
+ "4e661baffe68-70": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Se o colega saiu para defender a classe e as condições continuam, o novo contador deve se abster de aceitar.",
+   "B": "A norma manda não aceitar. Não impõe denúncia ao órgão regulador nesse caso.",
+   "C": "Aceitar já contraria a norma, com ou sem aviso.",
+   "D": "Avisar por escrito não resolve: o encargo não deve ser aceito.",
+   "E": "A permissão do colega não libera a aceitação."
+  },
+  "em": "2026-12-28"
+ }
+}
