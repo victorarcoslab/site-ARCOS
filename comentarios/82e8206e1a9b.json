@@ -1,0 +1,12 @@
+{
+ "82e8206e1a9b-42": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Menos gasto público reduz a demanda agregada. Com oferta positivamente inclinada, o nível de preços cai em vez de subir.",
+   "B": "O nível de preços de fato cai, mas a taxa de juros não sobe: com renda menor, diminui a demanda por moeda, e os juros recuam.",
+   "C": "O corte de gastos desloca a IS e a demanda agregada para a esquerda. A renda menor reduz os juros, e a oferta positivamente inclinada faz os preços caírem também.",
+   "D": "Juros e preços subindo juntos seria o efeito de um aumento dos gastos públicos, que desloca a IS e a demanda agregada para a direita."
+  },
+  "em": "2026-12-28"
+ }
+}

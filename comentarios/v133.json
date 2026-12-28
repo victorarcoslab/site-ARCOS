@@ -1,0 +1,662 @@
+{
+ "v133-1": {
+  "resposta": "D",
+  "motivos": {
+   "A": "12 cartas é o que cada um recebe com 5 jogadores. Com 4, sobra mais para cada um.",
+   "B": "Com 13 cartas cada, os 4 jogadores usariam só 52 das 60 cartas.",
+   "C": "Com 14 cartas cada, os 4 jogadores usariam só 56 das 60 cartas.",
+   "D": "Joana e 4 amigos são 5 jogadores: 5 · 12 = 60 cartas. Com um a menos, 60 ÷ 4 = 15 para cada um.",
+   "E": "Com 16 cartas cada, seriam necessárias 64 cartas, e o jogo tem 60."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-2": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Igualando as quantidades: −200 + 3p = 600 − 5p, então 8p = 800 e p = 100. Nesse preço, oferta e demanda são de 100 mil unidades.",
+   "B": "Com p = 120, a oferta é de 160 mil e a demanda é zero.",
+   "C": "Com p = 140, a oferta é de 220 mil, e a equação da demanda dá um número negativo.",
+   "D": "Com p = 160, a oferta é de 280 mil, e a demanda calculada é negativa.",
+   "E": "Com p = 180, a oferta é de 340 mil, e a demanda calculada é negativa."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-3": {
+  "resposta": "C",
+  "motivos": {
+   "A": "1593 é o 37º número. Resulta de subtrair 12 trinta e seis vezes, uma a mais que o necessário.",
+   "B": "De 2025 a 1597 são 428, que não é múltiplo de 12. Newton não passa por esse número.",
+   "C": "Do 1º ao 36º número são 35 passos de 12: 2025 − 35 · 12 = 2025 − 420 = 1605.",
+   "D": "1617 é o 35º número. Falta um passo.",
+   "E": "De 2025 a 1622 são 403, que não é múltiplo de 12. Newton não passa por esse número."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-4": {
+  "resposta": "E",
+  "motivos": {
+   "A": "8 é o número dos que tiraram de 8 até menos de 9 (15 − 7). Falta contar as notas 6 e 7.",
+   "B": "18 é o número dos que tiraram de 6 até menos de 7 (55 − 37). Faltam as notas 7 e 8.",
+   "C": "22 é o número dos que tiraram de 7 até menos de 8 (37 − 15). Faltam as notas 6 e 8.",
+   "D": "40 é o número dos que tiraram de 6 até menos de 8 (55 − 15). Faltam os 8 alunos entre 8 e 9.",
+   "E": "Os 55 que tiraram pelo menos 6 incluem os 7 que tiraram 9 ou mais. Tirando esses, 55 − 7 = 48."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-5": {
+  "resposta": "C",
+  "motivos": {
+   "A": "55% é a parte dos trabalhadores de B que fica em B (99 de 180). A pergunta é sobre os que vão para A.",
+   "B": "50% seriam 90 pessoas. Então 90 ficariam em B, que teria 165 trabalhadores, e não 174.",
+   "C": "De A vão para B 25% de 300 = 75. Como B tem 174 trabalhadores, 99 são de lá. Os outros 180 − 99 = 81 trabalham em A: 81/180 = 45%.",
+   "D": "40% seriam 72 pessoas. Então B teria 75 + 108 = 183 trabalhadores, e não 174.",
+   "E": "35% seriam 63 pessoas. Então B teria 75 + 117 = 192 trabalhadores, e não 174."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-6": {
+  "resposta": "D",
+  "motivos": {
+   "A": "1082 tem 2 números a mais. As divisões de 2025 por 3, 5 e 15 são exatas, sem arredondamento a fazer.",
+   "B": "1083 tem 3 números a mais. Foram retirados exatamente 945.",
+   "C": "1801 suporia a retirada de só 224 números. Só os múltiplos de 3 já são 675.",
+   "D": "Múltiplos de 3: 675. Múltiplos de 5: 405. Os de 15 (135) foram contados duas vezes. Saem 675 + 405 − 135 = 945, e restam 2025 − 945 = 1080.",
+   "E": "1804 suporia a retirada de só 221 números, menos que os 405 múltiplos de 5."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-7": {
+  "resposta": "C",
+  "motivos": {
+   "A": "13.170 fica abaixo do montante correto. A sequência com 10% ao ano é 11.000, 12.100 e 13.310.",
+   "B": "13.220 não resulta de três aumentos de 10%. No terceiro ano os juros são 1.210, somados a 12.100.",
+   "C": "O montante é 10.000 × 1,1³ = 10.000 × 1,331 = 13.310 reais.",
+   "D": "13.450 daria um fator de 1,345 em três anos. O fator correto é 1,1 × 1,1 × 1,1 = 1,331.",
+   "E": "13.530 soma juros a mais. O ganho total em três anos é de 3.310 reais."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-8": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O seno é positivo: S = √(1 − 0,36) = 0,8. A tangente é T = 0,8/(−0,6) = −4/3. Então 1/S + 1/T = 1,25 − 0,75 = 0,5.",
+   "B": "0,6 é o cosseno sem o sinal. A soma pedida é 1,25 − 0,75.",
+   "C": "0,75 é o valor de 1/T sem o sinal. Falta somar com 1/S.",
+   "D": "0,8 é o seno. A questão pede a soma dos inversos do seno e da tangente.",
+   "E": "0,9 não resulta da conta: 1/S = 1,25 e 1/T = −0,75, com soma 0,5."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-9": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A soma dos cinco é 10 115. Sem o 2021, fica 8 094 = 6 · 1 349, divisível por 6.",
+   "B": "Sem o 2022, a soma é 8 093, número ímpar, que não é divisível por 6.",
+   "C": "Sem o 2023, a soma é 8 092, cujos algarismos somam 19. Não é divisível por 3.",
+   "D": "Sem o 2024, a soma é 8 091, número ímpar, que não é divisível por 6.",
+   "E": "Sem o 2025, a soma é 8 090, cujos algarismos somam 17. Não é divisível por 3."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-10": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com X = 5, a soma é 62, que não é divisível por 7. A média não seria inteira.",
+   "B": "Os seis números somam 57. Com X = 6, a soma é 63 e a média, 9. A lista ordenada 3, 5, 5, 6, 9, 13, 22 tem o 6 no centro.",
+   "C": "Com X = 7, a soma é 64, que não é divisível por 7.",
+   "D": "Com X = 8, a soma é 65, que não é divisível por 7.",
+   "E": "Com X = 9, a soma é 66, que não é divisível por 7."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-11": {
+  "resposta": "B",
+  "motivos": {
+   "A": "48 é o número de cartas azuis. Falta subtrair as 8 verdes.",
+   "B": "Se há a amarelas, há 3a azuis e a/2 verdes: 4,5a = 72 e a = 16. São 48 azuis e 8 verdes, diferença de 40.",
+   "C": "36 é metade das cartas. Não é a diferença entre azuis e verdes.",
+   "D": "30 não corresponde às quantidades: 48 azuis menos 8 verdes são 40.",
+   "E": "24 é a soma de amarelas e verdes (16 + 8), não a diferença pedida."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-12": {
+  "resposta": "E",
+  "motivos": {
+   "A": "3/5 corresponderia a 132 grupos favoráveis em 220. São 120.",
+   "B": "1/2 corresponderia a 110 grupos em 220. São 120.",
+   "C": "4/9 de 220 não é inteiro, então não pode ser a probabilidade.",
+   "D": "7/12 de 220 não é inteiro, então não pode ser a probabilidade.",
+   "E": "A chance é o produto (10/12) · (9/11) · (8/10) = 6/11. Contando grupos, são C(10, 3)/C(12, 3) = 120/220."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-13": {
+  "resposta": "B",
+  "motivos": {
+   "A": "12 é bem menor que a soma. Só os três últimos termos, 6 + 7 + 8, já somam 21.",
+   "B": "a_n = 0,1 · 10^(n − 1) = 10^(n − 2), então b_n = n − 2. A sequência vai de −1 a 8, e a soma é (−1 + 8) · 10/2 = 35.",
+   "C": "72 é grande demais: nenhum termo passa de 8, e só o último chega a ele.",
+   "D": "102 é impossível: dez termos de no máximo 8 somam no máximo 80.",
+   "E": "132 é impossível: dez termos de no máximo 8 somam no máximo 80."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-14": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Em 650 a soma dos quadrados é 147 500, maior que a de 700, que é 140 000.",
+   "B": "A soma de quadrados é mínima na média das posições: (500 + 600 + 1000)/3 = 700. O valor da soma ali é 40 000 + 10 000 + 90 000 = 140 000.",
+   "C": "600 é a casa do meio, a mediana. Ela minimiza a soma das distâncias, e não a dos quadrados, que ali é 170 000.",
+   "D": "750 é o meio entre a primeira e a última casa. Ali a soma dos quadrados é 147 500.",
+   "E": "Em 800 a soma dos quadrados é 170 000."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-15": {
+  "resposta": "D",
+  "motivos": {
+   "A": "BE é a hipotenusa do triângulo BDE, que tem o cateto BD = 6. Ela precisa ser maior que 6.",
+   "B": "Com BE = 8, o cosseno de B seria 6/8 = 0,75, e ele vale 0,6.",
+   "C": "Com BE = 9, o cosseno de B seria 6/9 ≈ 0,67, e ele vale 0,6.",
+   "D": "A altura relativa a AB cai no seu meio, então cos B = 6/10 = 0,6. No triângulo BDE, com ângulo reto em D, cos B = 6/BE. Logo BE = 10 cm.",
+   "E": "Com BE = 7, o cosseno de B seria 6/7 ≈ 0,86, e ele vale 0,6."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-16": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Ironia é dizer o contrário do que se pensa. Os nomes não são usados com sentido oposto.",
+   "B": "Kant, Goethe e Nietzsche aparecem no lugar do som da pancada, dos goles e do espirro. Palavras que imitam sons são onomatopeias.",
+   "C": "Personificação é dar características humanas a coisas ou animais. Os nomes representam ruídos.",
+   "D": "Metáfora é a comparação implícita entre duas ideias. Aqui a relação é de som, não de semelhança de sentido.",
+   "E": "Não há afirmações que se contradizem. O jogo está no som dos nomes."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-17": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A crônica parte de um episódio do cotidiano, com tom pessoal. O texto é informativo e trata do assunto de modo geral.",
+   "B": "Uma tese traz método, dados e referências, em linguagem para especialistas. O texto é acessível ao público comum.",
+   "C": "O editorial expressa a opinião de um jornal, sem assinatura. Este é assinado por um autor.",
+   "D": "Resenha avalia uma obra, como livro ou filme. O texto não comenta nenhuma obra.",
+   "E": "O texto explica a um público amplo, com linguagem clara, o que é o cyberbullying, suas consequências para a saúde mental e o que dizem os especialistas. É divulgação do conhecimento."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-18": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"Constrangimento\" e \"humilhações\" são ideias próximas, não opostas.",
+   "B": "\"Devastadoras\" e \"irreversíveis\" se somam para mostrar a gravidade. Não se opõem.",
+   "C": "\"Não pode ser tolerada\" e \"deve ser denunciada\" vão no mesmo sentido.",
+   "D": "\"Agressores\" e \"agredidos\" são opostos: quem pratica e quem sofre a violência.",
+   "E": "\"Banalizar\" e \"achar normal\" têm sentido parecido."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-19": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Descobrir\" seria encontrar algo desconhecido. Aqui se fala da opinião sobre um comportamento.",
+   "B": "\"Conjecturar\" é supor sem certeza. A frase trata de considerar algo normal, não de supor.",
+   "C": "\"Achar normal\" quer dizer considerar, julgar normal. O verbo expressa uma avaliação.",
+   "D": "\"Realizar\" é pôr em prática. Não cabe em \"realizar normal esse comportamento\".",
+   "E": "\"Constatar\" é verificar um fato. A frase fala de um juízo que o autor condena."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-20": {
+  "resposta": "E",
+  "motivos": {
+   "A": "\"À medida que\" indica proporção, e o trecho expressa uma condição.",
+   "B": "\"Porquanto\" indica causa, e sem o \"não\" o sentido se inverte.",
+   "C": "\"Conquanto\" equivale a \"embora\" e indica concessão. A condição se perderia.",
+   "D": "\"Assim como\" indica comparação, e não condição.",
+   "E": "\"Sem que os traumas sejam abordados\" mantém a negação e a condição: se não houver tratamento, a vítima pode levar o sofrimento até a vida adulta."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-21": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"Exposição\" tem prefixo e sufixo, mas \"humilhações\" vem de \"humilhar\" só com sufixo.",
+   "B": "\"Consequências\" tem o prefixo \"con-\" e o sufixo \"-ência\". \"Irreversíveis\" tem o prefixo \"ir-\" e o sufixo \"-vel\". As duas seguem o processo de \"intervenções\".",
+   "C": "\"Rendimento\" só tem sufixo, e \"autoestima\" é formada com o elemento \"auto-\" sem sufixo.",
+   "D": "\"Afetando\" é uma forma do verbo \"afetar\", e \"profissional\" tem só sufixo.",
+   "E": "\"Desigual\" tem prefixo, mas não sufixo. \"Denunciada\" é particípio de \"denunciar\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-22": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Ele tem um escravo (Raimundo e a casa \"do senhor\"), economias modestas e móveis usados. É livre, sem fortuna, e procura viver sem depender de ninguém.",
+   "B": "O agregado vive do favor dos mais ricos. Luís Garcia paga o piano com as próprias economias e quer que a filha viva \"sem favor\".",
+   "C": "Nada no texto indica que ele tenha sido escravizado. O escravo da casa é outro personagem.",
+   "D": "Ele não busca protetor. Deseja que a filha seja \"independente\".",
+   "E": "O texto não fala em riqueza perdida. Os móveis gastos indicam uma vida modesta de longa data."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-23": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Ele não pensa em riqueza. Considera a profissão um meio de viver.",
+   "B": "Ele admite que beleza e instrução podiam não bastar \"para lhe dar casamento\". Não conta com um bom casamento.",
+   "C": "\"Que lhe poderia ele desejar, senão aquilo que a tornasse independente e lhe desse os meios de viver sem favor?\". O texto diz isso com todas as letras.",
+   "D": "Ele não busca a aprovação dos proprietários.",
+   "E": "Ele vê com bons olhos uma \"ambição inocente e modesta\" e espera que a filha não tenha outras \"de mais alto voo\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-24": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A \"dor moral\" surge quando Iaiá percebe o sacrifício do pai e a pobreza da casa. É a descoberta da fragilidade social, em uma sociedade em que o pobre livre corria o risco de viver de favor.",
+   "B": "Não há esse risco no texto: pai e filha são livres.",
+   "C": "Iaiá não sente vergonha diante dos outros. O que a entristece é o esforço do pai.",
+   "D": "Ela estuda no colégio e aprende com facilidade. A instrução não lhe falta.",
+   "E": "Ela não se compara a moças ricas. Compara o piano novo com os móveis gastos da casa."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-25": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O narrador sabe o que se passa por dentro de cada um: o pensamento que \"enraizou-se\" no pai e a causa da tristeza da menina, \"desconhecida para Luís Garcia\".",
+   "B": "O narrador não participa da história. Conta tudo em terceira pessoa.",
+   "C": "Os protagonistas são Iaiá e Luís Garcia, e nenhum deles narra.",
+   "D": "O tom é constante, sem as mudanças bruscas do narrador de Brás Cubas.",
+   "E": "Ele não se limita ao que se vê: revela pensamentos e sentimentos ocultos."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-26": {
+  "resposta": "B",
+  "motivos": {
+   "A": "As ações são descritas no sentido próprio: respondia, lia, desenhava.",
+   "B": "Não há um véu de verdade. \"Véu\" representa as lágrimas ou a tristeza que turvou os olhos de Luís Garcia.",
+   "C": "\"Travessa\" está no sentido comum de criança agitada.",
+   "D": "\"Lembrar\", \"palavras\" e \"gesto\" estão em sentido próprio.",
+   "E": "A frase relata uma confidência em sentido literal."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-27": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"Lhe era mandado\" quer dizer \"era mandado a ela\". É objeto indireto.",
+   "B": "\"Não lhe diminuía a herança\" equivale a \"não diminuía a sua herança\". O pronome indica de quem é a herança.",
+   "C": "\"Lhe foi mostrar\" quer dizer \"foi mostrar a ela\". É objeto indireto.",
+   "D": "\"Lhe poderia desejar\" quer dizer \"desejar a ela\". É objeto indireto.",
+   "E": "\"Lhe desse os meios\" quer dizer \"desse a ela os meios\". É objeto indireto."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-28": {
+  "resposta": "A",
+  "motivos": {
+   "A": "\"No fundo do mato-virgem nasceu Macunaíma, herói de nossa gente\" tem o tom solene das lendas. Já \"dandava pra ganhar vintém\" e \"guspia na cara\" têm a informalidade da crônica e da fala.",
+   "B": "O trecho não se concentra em conflitos nem tem a objetividade de uma notícia.",
+   "C": "O narrador não explora sentimentos íntimos do herói.",
+   "D": "Não há oposição entre relato realista e delírio. O fantástico aparece junto do cotidiano, com naturalidade.",
+   "E": "O trecho narra, não argumenta em defesa de uma tese."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-29": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O Primitivismo valorizava as raízes indígenas, africanas e populares como fonte de renovação da arte. Está em Macunaíma e no Pau-Brasil e na Antropofagia de Oswald.",
+   "B": "O Tropicalismo surgiu no fim dos anos 1960, com Caetano Veloso e Gilberto Gil.",
+   "C": "A defesa do meio ambiente como movimento é bem posterior aos anos 1920.",
+   "D": "Desvairismo é o nome dado por Mário à proposta de Pauliceia desvairada, de 1922. Não era partilhada com os demais.",
+   "E": "O Decadentismo é do fim do século XIX, ligado ao Simbolismo."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-30": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Alencar procurou retratar o país inteiro, com romances indianistas, regionais, urbanos e históricos. É um ponto em comum.",
+   "B": "Alencar fez do indígena um herói de origem, em O guarani e Iracema. Há afinidade.",
+   "C": "Alencar defendeu o português falado no Brasil. Mário de Andrade levou essa ideia adiante.",
+   "D": "Iracema é apresentada como \"lenda do Ceará\". O uso de mitos também aproxima os dois.",
+   "E": "O \"Ai! que preguiça!\" é próprio de Macunaíma. Os heróis de Alencar são corajosos e ativos, sem elogio à preguiça."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-31": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O autor não diz que a estupidez é mais comum. Diz que não temos defesa contra ela.",
+   "B": "O mal \"can be exposed and, if need be, prevented by the use of force\". Já com o estúpido, \"Reasons fall on deaf ears\", e os fatos são postos de lado.",
+   "C": "O texto não diz que a estupidez parece inofensiva no início.",
+   "D": "O texto diz que há estúpidos ágeis de raciocínio, mas não que sejam em geral mais inteligentes que os maldosos.",
+   "E": "O texto diz que o estúpido parte para o ataque, e não que caminha para a própria destruição."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-32": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto diz o contrário: \"in essence not an intellectual defect but a moral one\".",
+   "B": "O autor afirma que é \"perhaps less a psychological than a sociological problem\".",
+   "C": "É um defeito moral, e as pessoas \"are made stupid\" em certas circunstâncias, mais em grupo do que sozinhas. As influências sociais o reforçam.",
+   "D": "O texto nega que seja de nascença: \"not so much that stupidity is a congenital defect\".",
+   "E": "O autor não a explica por limites de raciocínio. Há pessoas brilhantes que são estúpidas."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Tem apoio: \"People who live in solitude manifest this defect less frequently than individuals in groups\".",
+   "B": "Tem apoio: há pessoas \"remarkably agile intellectually yet stupid\", e o estúpido satisfeito consigo mesmo se torna perigoso.",
+   "C": "Tem apoio: quando os fatos são inegáveis, \"they are just pushed aside as inconsequential\". A pessoa os vê, mas os despreza.",
+   "D": "Não tem apoio. O autor não compara a inteligência de estúpidos e maldosos, e diz que a estupidez não é questão de intelecto.",
+   "E": "Tem apoio: \"people are made stupid or, rather, they allow this to happen to them\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-34": {
+  "resposta": "A",
+  "motivos": {
+   "A": "90% dos assassinatos são cometidos por homens, a maioria das vítimas é homem, e os de 15 a 24 anos são os que correm mais risco de ser autores ou vítimas.",
+   "B": "\"Inevitably\" exagera. O texto fala em tendência, não em destino, e não trata só de cidades.",
+   "C": "O texto cita chimpanzés jovens, e não todos os primatas, e não diz que os homens sejam incapazes de evitar o risco.",
+   "D": "O texto mostra riscos diante de outros, mas não diz que nunca os correriam sozinhos.",
+   "E": "O texto não fala em revolta contra autoridades."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-35": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto fala em mais esposas e filhos, não em relações duradouras e boas para os dois lados.",
+   "B": "Segundo Baron-Cohen, os mais corajosos \"would have earned the highest social status\" e assim \"secured the most wives and offspring\".",
+   "C": "O texto não fala em roubar mulheres de outras tribos.",
+   "D": "\"The only way\" exagera. O texto diz que a coragem era uma vantagem, não o único caminho.",
+   "E": "O texto não relaciona o comportamento à expectativa de vida."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-36": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto cita ferimentos por socos na parede em um estudo nos Estados Unidos. Não diz que seja a principal causa no mundo.",
+   "B": "O texto não dá a principal causa de morte dessa faixa etária.",
+   "C": "\"The proportions are almost the same among young male chimpanzees\": o padrão aparece também em outra espécie.",
+   "D": "O texto não trata de canalizar o comportamento para estudos ou carreira.",
+   "E": "O texto mostra o contrário: hoje esse impulso pode levar a \"conflict, crime, and prison\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-37": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto não atribui o comportamento à mídia nem à quebra de normas.",
+   "B": "O texto não fala em falta de modelos.",
+   "C": "A explicação deles é evolutiva, não econômica ou educacional.",
+   "D": "Eles veem uma tendência, e não um impulso irresistível.",
+   "E": "Eles adotam \"an evolutionary psychological perspective\": o domínio fazia sentido biológico nas sociedades primitivas, e esse legado hoje causa conflitos."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-38": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Os criovulcões lançam vapor, gelo e moléculas orgânicas, e boa parte cai de volta na superfície. Basta recolher ali o resíduo.",
+   "B": "O oceano está sob o gelo, não na superfície. E o texto não fala em vulcões submarinos que guardam moléculas.",
+   "C": "Não há sinais confirmados de vida. O texto diz que o oceano \"may be habitable\".",
+   "D": "O texto não fala em atmosfera quente. Enceladus é uma lua gelada.",
+   "E": "O texto não menciona fósseis nem superfície rochosa."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-39": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto não fala em perfurar Enceladus. A vantagem é não precisar disso.",
+   "B": "O texto não compara a espessura do gelo. As duas luas teriam água líquida sob ele.",
+   "C": "A água de Europa também é citada como possivelmente habitável (\"As with Jupiter's moon Europa\").",
+   "D": "O texto não usa a distância da Terra como critério.",
+   "E": "\"Unlike Europa, no drilling would be required\": os criovulcões já trazem o material para a superfície."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-40": {
+  "resposta": "B",
+  "motivos": {
+   "A": "É um dos motivos: ele cita o apoio de Trump a ditadores.",
+   "B": "O texto não diz que a França sempre se considerou a verdadeira casa da estátua. Ele a chama de presente aos americanos.",
+   "C": "É um dos motivos: ele fala dos americanos que \"chosen to side with the tyrants\" e que desprezam a estátua.",
+   "D": "É um dos motivos: ele cita pesquisadores demitidos \"for demanding scientific freedom\".",
+   "E": "É um dos motivos: o texto cita \"unconstitutional detention and mass deportation\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-41": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto não trata da história das relações entre os dois países.",
+   "B": "Ele critica os valores do governo, sem falar em perda de poder.",
+   "C": "O pedido é político: critica as decisões de Trump sobre direitos, imigração e ciência.",
+   "D": "A estátua celebraria três coisas: o centenário da independência, a democracia americana e a libertação dos escravizados.",
+   "E": "O texto não diz que os dois países eram os principais defensores da democracia."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-42": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto não diz o que os políticos da época achavam do poema.",
+   "B": "O texto fala de imigrantes em geral, sem destacar os europeus.",
+   "C": "Ela descendia de imigrantes judeus, mas o poema se dirige a todos os cansados e pobres.",
+   "D": "A estátua é \"a symbol of the American dream for immigrants\", e os versos acolhem quem busca respirar em liberdade. Eles resumem essa promessa.",
+   "E": "O texto não diz que as pessoas riram do poema."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-43": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Tem apoio: os trabalhadores passaram a ser tratados \"more as resources than individuals\".",
+   "B": "Tem apoio: ele foi operário e gerente de siderúrgica, e o negócio de consultoria nasceu de seu trabalho.",
+   "C": "Tem apoio: suas ideias mudaram a indústria e se espalharam pelos Estados Unidos e pela Europa.",
+   "D": "Tem apoio: \"managers and workers were theoretically equal\".",
+   "E": "Não tem apoio. O texto não diz o que Taylor pensava do marxismo. Quem trabalhou para os soviéticos foi Walter Polakov."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-44": {
+  "resposta": "A",
+  "motivos": {
+   "A": "No início eles viam a consultoria como \"a pseudo-science aimed at squeezing the working class\". Depois a adotaram, com um consultor para o primeiro plano quinquenal.",
+   "B": "O texto não diz que eles esperavam superar os países capitalistas.",
+   "C": "O reconhecimento de Lenin é de 1918, depois da tomada do poder, e a adoção veio nos anos 1920.",
+   "D": "O texto não fala da opinião dos trabalhadores soviéticos.",
+   "E": "O texto não diz que os líderes admitiram que o plano fracassaria sem o taylorismo."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-45": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto diz que os gestores tinham direito a uma parte maior, sem afirmar que a diferença bateu recorde.",
+   "B": "O texto não fala em sindicatos.",
+   "C": "As indústrias queriam melhorar a eficiência, e \"Taylorism spawned a generation of consulting firms\".",
+   "D": "O texto diz que os soviéticos adotaram alguns métodos capitalistas, entre eles o taylorismo, sem indicar que ele levou a outros.",
+   "E": "O texto não diz que os Estados Unidos ficaram com a maior indústria do mundo por causa disso."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-46": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Trump falou no Canadá como 51º estado, mas com argumentos de comércio e segurança, e não para aumentar a oferta de mão de obra.",
+   "B": "O interesse na Groenlândia não é ambiental, e a Dinamarca é aliada dos Estados Unidos na OTAN.",
+   "C": "A ilha tem terras raras, urânio e outros minerais usados em tecnologia e defesa, além de posição estratégica no Ártico.",
+   "D": "A neutralidade do canal já está garantida por tratado de 1977. A ameaça é retomar o controle, com o argumento da influência chinesa.",
+   "E": "O Estreito de Malaca não foi fechado. A premissa é falsa."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-47": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O programa transfere renda a famílias pobres com condições, como frequência escolar e vacinação. É o principal argumento a favor: reduz a pobreza extrema.",
+   "B": "As condições são ligadas à educação e à saúde. O programa não exige emprego.",
+   "C": "Essa é a função do Cadastro Único, a base de dados usada por vários programas, e não um argumento sobre o Bolsa Família.",
+   "D": "O valor é complementar e não torna o trabalho desnecessário. Muitos beneficiários trabalham.",
+   "E": "A seleção é feita pela renda da família. Não há critério racial."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-48": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O G20 reúne as maiores economias do mundo, incluindo países ricos como Estados Unidos e Alemanha.",
+   "B": "Sul Global designa países em desenvolvimento, sobretudo da América Latina, da África e da Ásia, que atuam juntos por mudanças na ordem mundial.",
+   "C": "Soft power é a influência pela atração, como a cultura. Não é um grupo de países.",
+   "D": "Multipolaridade é a existência de vários centros de poder. O texto descreve um grupo de países.",
+   "E": "Integração regional une países vizinhos em blocos, como o Mercosul. O grupo descrito está em vários continentes."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-49": {
+  "resposta": "A",
+  "motivos": {
+   "A": "As rotas se cruzam nas terras islâmicas, da Península Arábica à Pérsia, e ligam a Europa, a África e a Ásia. O mundo islâmico era o intermediário.",
+   "B": "As caravelas são do século XV. O mapa trata de rotas entre os séculos XI e XIV.",
+   "C": "Fez fica no Marrocos, fora do Império do Mali, e o tráfico atlântico só começou no século XV.",
+   "D": "As rotas da seda não chegavam diretamente à Itália. As mercadorias passavam por portos do Oriente e por intermediários.",
+   "E": "O mapa mostra rotas de comércio, e não de peregrinação."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-50": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O sistema se apoiava no trabalho forçado, e não só em técnicas indígenas com animais de carga.",
+   "B": "O dinheiro e o crédito da metrópole não eram a base. A prata saía da América para a Europa.",
+   "C": "As grandes fazendas produziam sobretudo para o mercado externo, e não seguiam o modelo das colônias orientais.",
+   "D": "A mita inca foi adaptada para as minas, a encomienda entregava indígenas aos colonos, e africanos foram trazidos como escravizados. O trabalho compulsório era o alicerce.",
+   "E": "As metrópoles limitavam a indústria nas colônias, voltadas à exportação de metais e produtos tropicais."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-51": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Os Atos de Navegação atingiam o transporte: as mercadorias deviam chegar em navios ingleses ou do país de origem. Não proibiam simplesmente os produtos holandeses.",
+   "B": "A república de Cromwell não era democrática, e vários antigos aliados se opuseram a ele.",
+   "C": "A Igreja Anglicana não tinha bispos indicados por Roma, e Cromwell perseguiu os católicos, sobretudo na Irlanda.",
+   "D": "Ele dissolveu o Parlamento em 1653 e virou Lorde Protetor. As três coroas oferecidas na imagem sugerem um poder de rei sobre Inglaterra, Escócia e Irlanda.",
+   "E": "Os cercamentos transformavam terras comuns em propriedade privada. É o contrário do que a alternativa diz."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-52": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Há um limite: a liberdade termina quando causa dano a outros.",
+   "B": "O poder pode intervir \"para evitar danos para os outros\". A palavra \"nunca\" contraria o texto.",
+   "C": "O único motivo para interferir na liberdade de alguém é \"evitar danos para os outros\". É o princípio do dano.",
+   "D": "O texto fala de soberania sobre o próprio corpo e a própria mente, sem mencionar dinheiro.",
+   "E": "O bem moral do próprio indivíduo \"não é suficiente como autorização\" para interferir."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-53": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Metternich põe Robespierre e Napoleão no mesmo \"sistema revolucionário\". Para ele, a guerra aos castelos virou guerra às potências, e a expansão levava adiante a revolução.",
+   "B": "É o contrário: ele chama de erro tratar os acordos com a França como paz.",
+   "C": "Ele queria o equilíbrio entre as potências, e não uma Europa sob domínio francês.",
+   "D": "Para ele, \"nenhuma paz é possível com um sistema revolucionário\". Não esperava estabilidade desse regime.",
+   "E": "O Congresso de Viena restaurou monarquias, inclusive na França, com os Bourbon. Não defendeu a república."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-54": {
+  "resposta": "A",
+  "motivos": {
+   "A": "As duas primeiras são verdadeiras: 1929 derrubou a venda de café, e o choque de 1973 levou o Brasil ao Proálcool, em 1975. A terceira é falsa: em 2008 o crédito secou, houve saída de dólares, e a indústria brasileira caiu.",
+   "B": "A primeira é verdadeira: a superprodução levou à queda da Bolsa, e os Estados Unidos eram o maior comprador do café brasileiro.",
+   "C": "A segunda é verdadeira: o embargo dos países árabes da OPEP respondeu ao apoio a Israel na Guerra do Yom Kippur.",
+   "D": "A sequência está invertida: as duas primeiras são verdadeiras, e a última, falsa.",
+   "E": "A terceira é falsa: a crise de 2008 não trouxe investimentos que fizessem crescer a indústria no Brasil. A produção industrial caiu em 2009."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-55": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A I está correta, mas a II e a III também estão.",
+   "B": "Falta a III: a saída de fábricas tirou empregos de regiões ricas e gerou descontentamento.",
+   "C": "Falta a II: transporte e comunicação mais baratos permitiram dividir a produção entre países.",
+   "D": "Falta a I: a parte que exige mais mão de obra foi para onde os salários eram menores, e a gestão ficou nos países ricos.",
+   "E": "As três estão corretas. A produção foi fatiada entre países, com trabalho barato de um lado, inovação do outro e perda de empregos industriais nos países ricos."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-56": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A segunda é falsa: fertilizante nitrogenado em excesso e queima de resíduos aumentam as emissões, em vez de reduzi-las.",
+   "B": "A primeira é verdadeira: o calor excessivo prejudica o crescimento das plantas.",
+   "C": "A primeira é verdadeira: o aquecimento causa estresse térmico e reduz a produtividade. A segunda cita práticas que não são sustentáveis, e a terceira erra, pois os eventos extremos levam embora a camada fértil do solo.",
+   "D": "A segunda e a terceira são falsas. Queimar resíduos não é medida sustentável, e tempestades não melhoram o solo.",
+   "E": "A terceira é falsa: chuvas fortes causam erosão e perda de matéria orgânica, com queda no rendimento."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-57": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Está correta: petróleo e derivados passam de 46% em 2000 para 30% em 2030, uma queda de cerca de 15 pontos.",
+   "B": "Está correta: a energia nuclear quase não emite gases de efeito estufa ao gerar eletricidade, mas deixa rejeitos radioativos.",
+   "C": "Está incorreta. Houve novas usinas na Amazônia, como Santo Antônio, Jirau e Belo Monte. A oposição ambiental não impediu a construção.",
+   "D": "Está correta: a lenha caiu de 44% em 1970 para 6% em 2030, com a urbanização e o uso do gás de cozinha.",
+   "E": "Está correta: os derivados da cana aparecem com 18% em 2030, atrás só do petróleo."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-58": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Está correta: a periferia produz cultura, como o rap e o grafite, e tem participação política.",
+   "B": "Está correta: condomínios fechados e favelas podem ser vizinhos, com muros e pouca convivência.",
+   "C": "Está correta: as áreas centrais concentram serviços e poder, e os mais pobres são empurrados para longe.",
+   "D": "Está correta: ao centro compacto somaram-se áreas espalhadas, que cresceram com a chegada de migrantes do campo.",
+   "E": "Está incorreta. A urbanização extensiva se espalha na horizontal, com ocupação dispersa. O crescimento vertical é mais típico das áreas centrais valorizadas."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-59": {
+  "resposta": "E",
+  "motivos": {
+   "A": "É uma proposta de mitigação: fontes que não queimam combustíveis fósseis emitem menos gás carbônico.",
+   "B": "É uma proposta de mitigação: as plantas absorvem gás carbônico na fotossíntese.",
+   "C": "É uma proposta de mitigação: consumir menos reduz as emissões da produção e do transporte.",
+   "D": "É uma proposta de mitigação: os créditos de carbono e a taxação encarecem a poluição e incentivam a redução.",
+   "E": "É a exceção. Mudar o caminho das massas de ar não reduz a quantidade de gás carbônico, e nem existe tecnologia para isso."
+  },
+  "em": "2026-12-28"
+ },
+ "v133-60": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A criação do Mercosul é integração econômica, sem força nem sanção. E o NAFTA foi substituído por outro acordo, o que não é soft power.",
+   "B": "O Brexit foi a saída do Reino Unido da União Europeia, e não o uso da força contra outro Estado.",
+   "C": "A ordem está trocada: o \"American way of life\" é soft power, e a ação militar em Gaza é hard power.",
+   "D": "A invasão da Ucrânia é uso da força militar, hard power. A Nova Rota da Seda atrai países com investimentos e obras, o que a banca toma como soft power.",
+   "E": "As duas são hard power: a intervenção no Iraque é militar, e o bloqueio a Cuba é uma sanção econômica."
+  },
+  "em": "2026-12-28"
+ }
+}

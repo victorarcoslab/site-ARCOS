@@ -1,0 +1,332 @@
+{
+ "v138-1": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A diferença é essa, mas no sentido contrário: Beatriz gastou menos que a média e pagaria menos.",
+   "B": "O total com gorjeta é 224 · 1,1 = R$ 246,40, e cada uma pagou R$ 61,60. Beatriz pagaria 48 · 1,1 = R$ 52,80, ou seja, R$ 8,80 a menos.",
+   "C": "A despesa dela está abaixo da média de R$ 56,00, então ela não pagaria a mais.",
+   "D": "A diferença não é 7,80: 61,60 – 52,80 = 8,80.",
+   "E": "Só pagaria o mesmo valor se tivesse gastado exatamente a média, R$ 56,00."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-2": {
+  "resposta": "D",
+  "motivos": {
+   "A": "27 é o termo independente de uma das retas, e não a área.",
+   "B": "15 corresponderia a uma altura de 7,5, mas a altura é 5.",
+   "C": "12 corresponderia a uma altura de 6, mas a altura é 5.",
+   "D": "Em y = 2, as retas dão x = 1 e x = 5, base 4. As outras duas se cruzam em (4, 7), com altura 7 – 2 = 5. A área é 4·5/2 = 10.",
+   "E": "8 corresponderia a uma altura de 4, mas a altura é 5."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-3": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Em uma PA com número ímpar de termos, a média é o termo do meio, o de ordem 1011. Então 1 + 1010r = 102 e r = 0,10.",
+   "B": "Com r = 0,15, a média seria 1 + 1010 · 0,15 = 152,5.",
+   "C": "Com r = 0,20, a média seria 203, o dobro da pedida, aproximadamente.",
+   "D": "Com r = 0,25, a média seria 253,5.",
+   "E": "Com r = 0,30, a média seria 304."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-4": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Faltam 3 unidades: as distâncias são 8 e 8.",
+   "B": "Faltam 2 unidades: 8 + 8 = 16.",
+   "C": "Falta 1 unidade: d(A, B) = 8 e d(B, C) = 8.",
+   "D": "d(A, B) = |–3 – 1| + |2 – (–2)| = 4 + 4 = 8. d(B, C) = |1 – 4| + |–2 – 3| = 3 + 5 = 8. O total é 16.",
+   "E": "Há 1 unidade a mais: a soma correta é 16."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-5": {
+  "resposta": "B",
+  "motivos": {
+   "A": "18% de R$ 1.600,00 são R$ 288,00, e não os R$ 400,00 de imposto.",
+   "B": "O imposto é 20% de 2.000 = R$ 400,00, e o preço combinado era R$ 1.600,00. O acréscimo foi 400/1.600 = 25%.",
+   "C": "20% é a parte do imposto na nota. A pergunta é sobre o preço original, que é menor.",
+   "D": "27% de R$ 1.600,00 são R$ 432,00, acima dos R$ 400,00.",
+   "E": "22% de R$ 1.600,00 são R$ 352,00, abaixo dos R$ 400,00."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-6": {
+  "resposta": "E",
+  "motivos": {
+   "A": "π/3 vale cerca de 1,05, e a área sombreada vale cerca de 0,86.",
+   "B": "5π/2 é maior que a área do triângulo inteiro, que é 4.",
+   "C": "2 – π/2 é a metade do resultado: conta só uma das duas partes sombreadas.",
+   "D": "π/4 + 1 vale cerca de 1,79, mais que o dobro da área correta.",
+   "E": "A altura relativa à hipotenusa é o raio, 2. No triângulo retângulo isósceles, a hipotenusa mede 4 e a área é 4·2/2 = 4. Dentro dele fica um quarto de círculo, π·2²/4 = π. Fora do círculo sobra 4 – π."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-7": {
+  "resposta": "C",
+  "motivos": {
+   "A": "486 é o número de saquinhos que não têm duas azuis, mas parte deles é mista.",
+   "B": "Com 301 saquinhos só de amarelas, os mistos seriam 185, e as azuis seriam 1.235, e não 1.237.",
+   "C": "Os 525 saquinhos usam 1.050 azuis. Sobram 187 azuis, uma em cada saquinho misto. Então 1.011 – 525 – 187 = 299 têm duas amarelas.",
+   "D": "Com 226, os mistos seriam 260 e as azuis, 1.310.",
+   "E": "187 é o número de saquinhos mistos, com uma azul e uma amarela."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-8": {
+  "resposta": "E",
+  "motivos": {
+   "A": "24 é a diferença em reais, e não o percentual.",
+   "B": "Com 25%, o preço final seria 150 · 1,25 · 0,75 = R$ 140,63.",
+   "C": "Com 30%, o preço final seria 150 · 1,3 · 0,7 = R$ 136,50.",
+   "D": "Com 36%, o preço final seria 150 · 1,36 · 0,64 = R$ 130,56.",
+   "E": "150(1 + x)(1 – x) = 126 dá 1 – x² = 0,84, então x² = 0,16 e x = 0,4, ou 40%."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-9": {
+  "resposta": "C",
+  "motivos": {
+   "A": "125 é o número de senhas sem nenhum caractere especial, e não o das que cumprem as regras.",
+   "B": "105 deixa de contar 15 senhas válidas.",
+   "C": "Há 7³ = 343 senhas. Sem especial são 5³ = 125, sem número são 5³ = 125, e sem os dois são 3³ = 27. O resultado é 343 – 125 – 125 + 27 = 120.",
+   "D": "115 deixa de contar 5 senhas válidas.",
+   "E": "130 conta 10 senhas a mais do que as 120 que cumprem as regras."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-10": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Isso só troca t por p na mesma fórmula, sem isolar t.",
+   "B": "De p(1 + Ae^(–ct)) = 1 vem e^(–ct) = (1 – p)/(pA), e e^(ct) = pA/(1 – p). Então t = (1/c)·ln[pA/(1 – p)], que é o logaritmo dessa fração elevada a 1/c.",
+   "C": "A fração está invertida: daria o valor de t com sinal trocado.",
+   "D": "O fator 1/c multiplica o logaritmo. Dentro dele, c deveria aparecer como expoente 1/c, e não no denominador.",
+   "E": "A fração está invertida e o c está no lugar errado."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-11": {
+  "resposta": "E",
+  "motivos": {
+   "A": "10% não corresponde: o cubo maior usa 24a², contra 48a² dos cubos pequenos.",
+   "B": "20% de economia deixaria 38,4a² de material, mas o cubo maior usa 24a².",
+   "C": "30% de economia deixaria 33,6a² de material, mas o cubo maior usa 24a².",
+   "D": "40% de economia deixaria 28,8a² de material, mas o cubo maior usa 24a².",
+   "E": "O cubo maior, de aresta 2a, tem o volume de 8 pequenos. Os 8 usam 8 · 6a² = 48a², e o maior usa 6 · (2a)² = 24a². A economia é de 50%."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-12": {
+  "resposta": "D",
+  "motivos": {
+   "A": "0,667 é maior que a chance real, que passa só um pouco da metade.",
+   "B": "0,498 é menor que 0,5, mas os pares iguais empurram a chance para acima da metade.",
+   "C": "0,500 só valeria se não houvesse empates. Os 100 pares iguais também contam.",
+   "D": "São 10.000 pares. Em 100 deles x = y, e dos outros 9.900 a metade tem x < y. São 4.950 + 100 = 5.050, ou 0,505.",
+   "E": "0,655 seriam 6.550 pares, mas são 5.050."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-13": {
+  "resposta": "C",
+  "motivos": {
+   "A": "18 é metade do número correto.",
+   "B": "24 é o número de anagramas em que as duas letras M ficam juntas.",
+   "C": "Com M repetida, há 5!/2! = 60 anagramas. Com os dois M juntos, são 4! = 24. Restam 60 – 24 = 36.",
+   "D": "48 trata os dois M juntos como 2 · 4!, e ainda conta o caso que se quer excluir.",
+   "E": "60 é o total de anagramas, inclusive os que têm MM."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-14": {
+  "resposta": "B",
+  "motivos": {
+   "A": "30 minutos exigiriam 180 coincidências de 10 segundos, mas são 240.",
+   "B": "O padrão se repete a cada 360 s, o mínimo múltiplo comum de 120 e 180. Nele, o primeiro fica vermelho em 110–120, 230–240 e 350–360, e o segundo em 160–180 e 340–360. Só coincidem 10 s. Em 24 horas há 240 repetições: 2.400 s = 40 minutos.",
+   "C": "1 hora exigiria 15 segundos de coincidência em cada 6 minutos, mas são 10.",
+   "D": "70 minutos exigiriam 17,5 segundos por ciclo de 6 minutos.",
+   "E": "1 hora e meia exigiria 22,5 segundos por ciclo de 6 minutos."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-15": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Em t = 10, A está em –100 e B em 150: a distância é de cerca de 180 m.",
+   "B": "Em t = 12, a distância é de cerca de 161 m, ainda diminuindo.",
+   "C": "Em t = 18, a distância é de cerca de 112 m, ainda maior que a mínima.",
+   "D": "O quadrado da distância é (–200 + 10t)² + (200 – 5t)² = 125t² – 6.000t + 80.000. O mínimo está em t = 6.000/250 = 24 s, com distância de cerca de 89 m.",
+   "E": "Em t = 28, a distância é de 100 m e já está aumentando."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-16": {
+  "resposta": "A",
+  "motivos": {
+   "A": "V: a Ucrânia elevou os juros em 16 pontos por causa da guerra. V: a China cortou 0,10 ponto para estimular a economia. F: os Estados Unidos subiram os juros para conter a inflação alta, e não uma deflação.",
+   "B": "A segunda é verdadeira e a terceira é falsa: havia inflação nos EUA.",
+   "C": "A primeira também é verdadeira: 16 pontos é uma das maiores altas do mapa.",
+   "D": "A primeira é verdadeira, e a terceira é falsa.",
+   "E": "A terceira é falsa: não havia deflação nos EUA, e a alta dos juros fortaleceu o dólar."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-17": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A guerra agravou a fome, mas o texto mostra causas mais profundas no modo de produzir.",
+   "B": "O texto não cita perda de safras na Índia e na China. O problema vinha de antes.",
+   "C": "O texto diz que há grãos suficientes. O problema não é só de transporte.",
+   "D": "Poucos produtos, poucos países e cada vez menos grãos destinados à alimentação humana mostram um problema do próprio modelo, que a guerra apenas expôs.",
+   "E": "O texto fala do bloqueio de portos pela Rússia, e não de barreiras da OTAN."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-18": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A III também está certa: empresas e bancos podem cortar quem causa desmatamento e violência.",
+   "B": "A II está errada: o Brasil já tem Código Florestal, de 2012, e o problema é fazê-lo ser cumprido.",
+   "C": "I: unir compromissos do clima e direitos humanos amplia a proteção. III: tirar agentes de risco das cadeias de negócios pressiona contra a violência. A II propõe criar uma lei que já existe.",
+   "D": "A II está errada e a I, correta, ficou de fora.",
+   "E": "A II impede esta resposta: o Código Florestal já existe desde 2012, e antes dele houve os de 1934 e 1965."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-19": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Maria I, católica, reverteu a Reforma, perseguiu protestantes e se casou com Filipe, herdeiro da Espanha. Isso dividiu ainda mais o reino.",
+   "B": "Henrique VIII já havia concentrado poder. A tensão central no reinado de Maria foi religiosa.",
+   "C": "O Tribunal do Santo Ofício não atuava na Inglaterra, e esse não foi o motivo das turbulências.",
+   "D": "A colonização inglesa da América começou depois, e os puritanos eram opositores do catolicismo de Maria.",
+   "E": "Maria não propôs reforma social contra a nobreza e o alto clero."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-20": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O centralismo de 1824 não foi resposta a uma ameaça separatista paulista.",
+   "B": "O Primeiro Reinado foi instável, com a Confederação do Equador, a guerra na Cisplatina e a abdicação em 1831.",
+   "C": "Em 1823, D. Pedro I fechou a Constituinte e depois impôs a Carta de 1824. Afastou setores da elite que queriam limitar seu poder, a hesitação de que fala Bonifácio.",
+   "D": "O Poder Moderador concentrava força no imperador e não vem do modelo dos Estados Unidos.",
+   "E": "A Constituição de 1824 não criou o parlamentarismo. O regime parlamentar só se formou no Segundo Reinado."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-21": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A posição geográfica ajudou, mas outros países também tinham acesso ao mar. Não garantia, sozinha, o controle das rotas.",
+   "B": "Portugueses e espanhóis chegaram antes aos entrepostos comerciais.",
+   "C": "As colônias do norte da América se tornaram independentes em 1776, antes do auge do império.",
+   "D": "A força britânica veio de tecidos, ferro, carvão e finanças, e não de artigos de luxo.",
+   "E": "A Revolução Industrial deu produtos, navios e capital, e o domínio de territórios garantiu matérias-primas e mercados."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-22": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Os jovens queriam mudar a sociedade, e não apenas escolher a profissão.",
+   "B": "Os movimentos de 1968 contestaram autoridade, guerra, consumo e moral, e a contracultura deu forma a isso na música, nas roupas e nos costumes.",
+   "C": "Houve críticas ao ensino, mas não um projeto de fechar escolas religiosas.",
+   "D": "As passeatas eram dos próprios jovens rebeldes, e não contra o terrorismo de esquerda, que cresceu depois.",
+   "E": "O alvo não eram grupos neonazistas nas universidades, e sim a ordem da época."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-23": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O bipartidarismo acabou em 1979, e nos anos 1980 surgiram vários partidos, como PT, PDT e PTB.",
+   "B": "A reforma agrária ampla e a taxação de grandes fortunas não foram implementadas.",
+   "C": "Partidos como PT e PDT faziam oposição a Sarney.",
+   "D": "O regime militar acabou em 1985, a Constituição veio em 1988 e a eleição direta para presidente voltou em 1989.",
+   "E": "A Constituição de 1988 foi celebrada como marco da democracia, e não rechaçada."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-24": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A Companhia foi um dos braços da Igreja contra o protestantismo e obediente ao papa.",
+   "B": "Os jesuítas não se destacaram pela perseguição a judeus, e a Holanda era justamente um refúgio para eles.",
+   "C": "Nas missões, os jesuítas reuniam e catequizavam indígenas que os colonos queriam escravizar, o que gerou conflitos e até expulsões.",
+   "D": "As escolas jesuíticas eram religiosas. O pensamento ilustrado foi, em geral, adversário da ordem.",
+   "E": "Os jesuítas defenderam muitos indígenas, mas aceitaram a escravidão africana e tiveram escravizados."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-25": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A II e a III também estão certas: rigidez na crise e flexibilidade como saída.",
+   "B": "A III também está certa: a produção flexível foi a resposta à crise.",
+   "C": "A II também está certa: a produção em massa e a regulação do Estado ficaram rígidas demais.",
+   "D": "A I também está certa: a recessão dos anos 1970 encerrou o longo crescimento do pós-guerra.",
+   "E": "As três contam a mesma história: queda da acumulação e recessão, rigidez do modelo e superação pela flexibilização do trabalho, das cadeias e do consumo."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-26": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O neoliberalismo defende a redução, e não o aumento, da presença do Estado na economia.",
+   "B": "Quem domina são empresas transnacionais, com produção espalhada por vários países.",
+   "C": "Produção, comércio e finanças funcionam em rede acima dos países, e as fronteiras nacionais perdem força econômica.",
+   "D": "Os blocos regionais aumentam a dependência entre os membros, em vez de dar autonomia inédita.",
+   "E": "As transações financeiras formaram um mercado mundial, e não regionais."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-27": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A segunda também é verdadeira: o contêiner passa de navio a trem e caminhão sem mexer na carga.",
+   "B": "A primeira também é verdadeira: transporte articulado e barato torna o produto mais competitivo.",
+   "C": "As três são verdadeiras: transporte eficiente dá competitividade, o contêiner integra os modais e o rastreamento permite entregas na hora certa.",
+   "D": "A terceira também é verdadeira: GPS e sistemas de informação sustentam o just-in-time.",
+   "E": "A primeira e a terceira também são verdadeiras."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-28": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A II também está certa: transformar fontes renováveis em energia agrega valor à indústria.",
+   "B": "I: energia barata e limpa é uma vantagem para a economia. II: recursos renováveis e tecnologia agregam valor. A III inverte a relação: outras fontes reduzem o uso dos combustíveis fósseis.",
+   "C": "A III é falsa: energia nuclear e renováveis poupam as jazidas fósseis.",
+   "D": "A III é falsa, e a I, correta, ficou de fora.",
+   "E": "A III impede esta resposta: mais energia renovável diminui a pressão sobre petróleo, carvão e gás."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-29": {
+  "resposta": "D",
+  "motivos": {
+   "A": "É correta: estradas e ferrovias ligaram o Cerrado aos portos e abriram espaço ao agronegócio.",
+   "B": "É correta: armazéns, processamento e novas rotas criaram corredores de exportação no Brasil Central.",
+   "C": "É correta: as redes de transporte geraram novos polos e dinamismo regional.",
+   "D": "É a incorreta: o transporte rodoviário é caro para cargas pesadas, de baixo valor e longas distâncias. Ferrovias e hidrovias seriam mais eficientes.",
+   "E": "É correta: as pesquisas da Embrapa adaptaram as culturas ao Cerrado, e o transporte viabilizou o escoamento."
+  },
+  "em": "2026-12-28"
+ },
+ "v138-30": {
+  "resposta": "E",
+  "motivos": {
+   "A": "No século XVI a perda foi localizada, ligada ao pau-brasil e ao começo da cana, e não à lenha para vilas.",
+   "B": "A cana exigiu desmatar trechos do litoral nordestino, mas a frase fala das condições de cultivo e não explica a perda da floresta.",
+   "C": "No século XXI a maior parte da mata já havia sido destruída, e perder floresta não é indicador de qualidade de vida.",
+   "D": "A exportação de madeira não foi a causa principal nem sustentou a balança comercial.",
+   "E": "O café avançou derrubando mata no Vale do Paraíba e depois no Planalto Paulista. Era plantado em terra nova e, quando o solo se esgotava, seguia adiante."
+  },
+  "em": "2026-12-28"
+ }
+}

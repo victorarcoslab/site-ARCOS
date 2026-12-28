@@ -1,0 +1,13 @@
+{
+ "0f96d70c49e7-69": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O item I corresponde ao art. 200 do CTN. O item III corresponde à Súmula 446 do STJ: débito declarado e não pago permite recusar a certidão negativa ou positiva com efeito de negativa.",
+   "B": "O item I está certo, mas não é o único. A recusa da certidão no caso do item III é admitida pela Súmula 446 do STJ.",
+   "C": "O item II está errado. A presunção da dívida inscrita é relativa e pode ser afastada por prova inequívoca, conforme o art. 204, parágrafo único, do CTN.",
+   "D": "O item III está certo, mas o II não: ele nega ao contribuinte a prova inequívoca que o art. 204 do CTN expressamente admite.",
+   "E": "Para os três estarem corretos, a presunção de certeza e liquidez teria de ser absoluta. O CTN a define como relativa, o que derruba o item II."
+  },
+  "em": "2026-12-28"
+ }
+}
