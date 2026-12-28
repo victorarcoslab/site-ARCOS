@@ -8,6 +8,18 @@ for(const name of fs.readdirSync('.')){
    fs.cpSync(name,'public/'+name,{recursive:true})
 }
 fs.writeFileSync('public/questoes/indice.json',JSON.stringify({versao:1,lotes:prontas}))
+// Public settings of the account service. Never put a secret key here: this file reaches the browser.
+const cloud={
+ url:process.env.ARCOS_NUVEM_URL??'https://hkssyakotthdpwzldkyf.supabase.co',
+ key:process.env.ARCOS_NUVEM_CHAVE??'sb_publishable_cluZ0bqYryIc5vRTPClYHw_XxTP9zcd',
+ captcha:process.env.ARCOS_TURNSTILE??''
+}
+if(cloud.url.startsWith('https:')&&!cloud.captcha)throw Error('Falta a chave de site do Turnstile. O cadastro não vai ao ar sem a verificação contra robôs.')
+if(/^sb_secret_/.test(cloud.key)||cloud.key.split('.').length===3&&JSON.parse(Buffer.from(cloud.key.split('.')[1],'base64url')).role!=='anon')throw Error('ARCOS_NUVEM_CHAVE precisa ser a chave pública do Supabase.')
+if(cloud.url&&!/^https:\/\/[a-z0-9]+\.supabase\.co$|^http:\/\/localhost:\d+$/.test(cloud.url))throw Error('ARCOS_NUVEM_URL inválida.')
+require('esbuild').buildSync({entryPoints:['nuvem.js'],bundle:true,minify:true,platform:'browser',format:'iife',target:['es2022'],outfile:'public/nuvem.js',
+ define:{ARCOS_NUVEM_URL:JSON.stringify(cloud.url),ARCOS_NUVEM_CHAVE:JSON.stringify(cloud.key),ARCOS_TURNSTILE:JSON.stringify(cloud.captcha)}})
+
 const html=fs.readFileSync('public/index.html','utf8')
 for(const [,src] of html.matchAll(/<script src="\/([^"]+)"/g))fs.accessSync('public/'+src)
 
