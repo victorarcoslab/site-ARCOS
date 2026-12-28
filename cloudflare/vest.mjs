@@ -46,3 +46,20 @@ assert.equal(cleanQuestionText('C# e #tema. #####'),'C# e #tema.')
 console.log('Limpeza de enunciados e de todas as alternativas OK')
 
 assert(html.includes('return cleanQuestionText(text)'))
+
+const model=html.slice(html.indexOf('function combineVest('),html.indexOf('let betaClock='))
+const merge=html.slice(html.indexOf('function mergeHistory('),html.indexOf('function mergeCloud('))
+const {combineVest,mergeHistory}=Function(model+merge+';return {combineVest,mergeHistory}')()
+const e1={area:'medicina',time:123,id:'0-8',lang:'respostas',pick:'D',ok:1}
+const e2={...e1,time:124,area:'administracao',ok:0,pick:'B'}
+const input={events:[e1],goals:{medicina:{time:99,n:25}}}
+const other={events:[e2,e1],goals:{medicina:{time:88,n:10}}}
+const db1={q:{},log:[{i:'test',time:1,v:0,choice:'B'}],days:{},vest:input}
+const db2={q:{},log:[],days:{},vest:other}
+const merged=JSON.parse(mergeHistory(JSON.stringify(db1),JSON.stringify(db2)))
+assert.deepEqual(merged.vest.events,[e1,e2])
+assert.equal(merged.vest.goals.medicina.n,25)
+assert.equal(merged.q.test.a,1)
+assert.equal(combineVest(merged.vest,merged.vest).events.length,2)
+assert.equal(combineVest({events:[{...e1,id:'<script>'}]}).events.length,0)
+console.log('Histórico de três áreas, metas, duplicatas e conflitos OK')
