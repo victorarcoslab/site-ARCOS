@@ -20,5 +20,12 @@
  "ea7875e28938-57": "Gabarito B (F, F, V, F). A primeira e a quarta afirmativas descrevem corretamente a Teoria Y (gestão democrática, autonomia), então a sequência seria V, F, V, V, que não aparece nas alternativas. Conferir se houve anulação.",
  "ea7875e28938-60": "Gabarito A. As alternativas C, D e E também trazem afirmações aceitas sobre cultura organizacional; não há motivo seguro para dizer por que estão erradas.",
  "ea7875e28938-66": "Gabarito A. As alternativas B, C e D também descrevem corretamente o patrocinador do projeto; não há motivo seguro para dizer por que estão erradas.",
- "aad488f9a420-75": "Gabarito E. A alternativa D (os dois bens de luxo) também é impossível: a média das elasticidades-renda, ponderada pelos gastos, é igual a 1, então os dois não podem superar 1."
+ "aad488f9a420-75": "Gabarito E. A alternativa D (os dois bens de luxo) também é impossível: a média das elasticidades-renda, ponderada pelos gastos, é igual a 1, então os dois não podem superar 1.",
+ "d702b07c7396-79": "Gabarito C (análise documentária). A descrição (demora na análise, amostra reduzida) também combina com a análise de conteúdo (B); falta a fonte usada pela banca.",
+ "197513995cde-77": "Gabarito B. A afirmativa III, sobre o relé direcional, também parece correta, o que levaria à alternativa E.",
+ "197513995cde-82": "Gabarito B (3 x I1). Em ligação delta-delta sem aterramento não circula corrente de sequência zero, e a corrente de falta para a terra seria praticamente nula, o que levaria à alternativa E.",
+ "2ad454a51411-73": "Gabarito E (III, apenas). As afirmativas I e II trazem as definições usuais de integração contínua e entrega contínua.",
+ "2ad454a51411-74": "Gabarito D (F, V, F). A primeira afirmativa parece correta dentro do primeiro princípio do COBIT 5.",
+ "2ad454a51411-75": "Gabarito E. No COBIT 5 o nível 0 de capacidade se chama Incompleto; Inexistente é do COBIT 4.1, então a III parece falsa.",
+ "2ad454a51411-84": "Gabarito D (F, F, F). O antispoofing é uma das ações do MANRS, então a segunda afirmativa parece verdadeira."
 }
