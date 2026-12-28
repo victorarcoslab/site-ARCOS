@@ -132,7 +132,10 @@ window.arcosProva={
 /* Telas */
 function inicio(){
  if(!provaNaEntrada)return home()
- if(provaGuardada())minhaProva();else escolherProva()
+ const v=provaGuardada()
+ // Leva para a conta a prova que a pessoa escolheu como visitante.
+ if(v&&account&&profileStore.getItem(provaChave)==null)provaDefinir(v.id,v)
+ if(v)minhaProva();else escolherProva()
 }
 function provaAbrir(escolhendo,titulo){
  for(const d of document.querySelectorAll('dialog[open]'))d.close()
