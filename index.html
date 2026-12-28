@@ -2888,13 +2888,15 @@ function vTextOption(l){
  const ready=l.items.filter(vHasText).length
  return ready&&ready<l.items.length?'<label class="qSomente"><input type="checkbox" '+(vOnlyText?'checked':'')+' onchange="vOnlyText=this.checked"><span>Somente as '+ready+' com texto conferido</span></label>':''
 }
+// Prova nova: a questão pendente fica fora do treino. Conta as conferidas do lote.
+function vReady(p){return p.lote?ArcosQuestao.contar('v'+p.lote):0}
 function vBookStart(i,number){
  const p=examLists[examArea][i], index=p.lote??examLists.medicina.findIndex(b=>!b.lote&&b.prova===p.prova)
  const [, ,pages,spanish]=vCatalog.find(row=>row[0]===index)
  const items=Array.from(p.respostas,(answer,j)=>{
   const n=(p.inicio||1)+j,alt=n-(p.inicioEspanhol||(index<6?11:1))
   return {paper:p,index,n,j,page:pages[j],altPage:spanish[alt],language:!!spanish[alt],id:index+'-'+n}
- }).filter(q=>p.respostas[q.j]!=='X')
+ }).filter(q=>p.respostas[q.j]!=='X'&&(!vReady(p)||vHasText(q)))
  const offset=items.findIndex(q=>q.n===number)
  if(offset>0)items.push(...items.splice(0,offset))
  vSession={l:{id:'provas',title:p.instituicao+' · '+p.ano},items,at:0,hits:0,graded:false}
@@ -3298,7 +3300,7 @@ function renderExams(){
  const school=el('vestSchool').value,year=el('vestYear').value
  const cards=examLists[examArea].map((p,i)=>{
   if(school&&school!==p.instituicao||year&&year!==p.ano)return ''
-  return '<article><small>'+esc(p.ano)+' · '+esc(p.etapa)+'</small><h2>'+esc(p.instituicao)+'</h2><p>'+esc(p.descricao)+'</p><div class="vLinks">'+examLinks(p)+'</div>'+(p.respostas?'<button class="primary" onclick="vBookStart('+i+')">Resolver no site</button><button class="textlink" onclick="openExamSheet('+i+')">Usar só o cartão de respostas</button>':'')+'</article>'
+  return '<article><small>'+esc(p.ano)+' · '+esc(p.etapa)+'</small><h2>'+esc(p.instituicao)+'</h2><p>'+esc(p.descricao)+'</p><div class="vLinks">'+examLinks(p)+'</div>'+(p.respostas?'<button class="primary" onclick="vBookStart('+i+')">Resolver no site'+(vReady(p)?' · '+vReady(p)+' questões':'')+'</button><button class="textlink" onclick="openExamSheet('+i+')">Usar só o cartão de respostas</button>':'')+'</article>'
  }).filter(Boolean)
  el('vestCount').textContent=cards.length+(cards.length===1?' material':' materiais')
  el('vestCards').innerHTML=cards.join('')||'<p>Nenhuma prova nessa combinação. <button class="textlink" onclick="showExams(examArea+&quot;-provas&quot;)">Limpar filtros</button></p>'

@@ -1,18 +1,18 @@
 # Cobertura das questões em texto
 
-Gerado por `node ferramentas/cobertura.cjs`. Pronta significa enunciado, alternativas e recursos conferidos com o original, exibidos sem PDF. O total conta registros do catálogo. Entre as prontas há 8.994 questões diferentes; as demais se repetem em outro caderno.
+Gerado por `node ferramentas/cobertura.cjs`. Pronta significa enunciado, alternativas e recursos conferidos com o original, exibidos sem PDF. O total conta registros do catálogo. Entre as prontas há 10.217 questões diferentes; as demais se repetem em outro caderno.
 
 | Modalidade | Cadernos | Questões | Prontas | Pendentes |
 |---|---:|---:|---:|---:|
 | Concursos | 188 | 8.440 | 7.632 | 808 |
-| Vestibulares | 29 | 1.601 | 1.391 | 210 |
-| **Total** | 217 | 10.041 | 9.023 | 1.018 |
+| Vestibulares | 53 | 3.115 | 2.614 | 501 |
+| **Total** | 241 | 11.555 | 10.246 | 1.309 |
 
 As áreas de vestibular compartilham cadernos. Não some as linhas abaixo.
 
 | Área | Cadernos | Questões | Prontas | Pendentes |
 |---|---:|---:|---:|---:|
-| Medicina | 10 | 791 | 581 | 210 |
+| Medicina | 34 | 2.305 | 1.804 | 501 |
 | Administração | 24 | 1.255 | 1.110 | 145 |
 
 ## Concursos por fonte do caderno
@@ -50,6 +50,30 @@ As versões em inglês e espanhol contam separadamente.
 | ENEM 2025 · 2º dia · Amarelo 5 | 87 | 70 | 17 | 115, 121, 178 | 0 |
 | ENEM 2024 · 1º dia · Azul 1 | 95 | 86 | 9 | — | 0 |
 | ENEM 2024 · 2º dia · Azul 7 | 89 | 62 | 27 | 129 | 0 |
+| ENEM 2023 · 2º dia · Amarelo 5 · Natureza | 45 | 35 | 10 | — | 0 |
+| ENEM 2022 · 2º dia · Amarelo 5 · Natureza | 45 | 32 | 13 | — | 0 |
+| ENEM 2021 · Digital · 2º dia · Caderno 5 · Natureza | 45 | 39 | 6 | — | 0 |
+| ENEM 2020 · 2º dia · Amarelo 5 · Natureza | 44 | 37 | 7 | 114 | 0 |
+| ENEM 2024 · Reaplicação e PPL · 2º dia · Caderno 5 · Natureza | 45 | 36 | 9 | — | 0 |
+| ENEM 2023 · Reaplicação e PPL · 2º dia · Caderno 5 · Natureza | 45 | 37 | 8 | — | 0 |
+| ENEM 2022 · Reaplicação e PPL · 2º dia · Caderno 5 · Natureza | 45 | 36 | 9 | — | 0 |
+| ENEM 2020 · Reaplicação e PPL · 2º dia · Caderno 5 · Natureza | 44 | 38 | 6 | 135 | 0 |
+| ENEM 2020 · Digital · 2º dia · Caderno 5 · Natureza | 45 | 40 | 5 | — | 0 |
+| FUVEST · USP 2025 · 1ª fase · V1 | 90 | 81 | 9 | — | 0 |
+| FUVEST · USP 2024 · 1ª fase · V | 90 | 73 | 17 | — | 0 |
+| FUVEST · USP 2023 · 1ª fase · V | 90 | 75 | 15 | — | 0 |
+| FUVEST · USP 2020 · 1ª fase · V | 90 | 72 | 18 | — | 0 |
+| FUVEST · USP 2019 · 1ª fase · V | 90 | 59 | 31 | — | 0 |
+| FUVEST · USP 2018 · 1ª fase · V | 90 | 75 | 15 | — | 0 |
+| Unicamp 2027 · 1ª fase · Q e Y | 72 | 55 | 17 | — | 0 |
+| Unicamp 2026 · 1ª fase · Q e X | 72 | 62 | 10 | — | 0 |
+| Unicamp 2025 · 1ª fase · Q e Z | 71 | 54 | 17 | 53 | 0 |
+| Unicamp 2024 · 1ª fase · Q e Y | 72 | 58 | 14 | — | 0 |
+| Unicamp 2022 · 1ª fase · Q e X | 71 | 61 | 10 | 42 | 0 |
+| Unicamp 2021 · 1ª fase · Biológicas e Saúde · Q e Z | 71 | 56 | 15 | 48 | 0 |
+| Unicamp 2021 · 1ª fase · Exatas e Humanas · E e G | 72 | 56 | 16 | — | 0 |
+| PUC-Campinas 2027 · Medicina · Prova Geral | 50 | 43 | 7 | — | 0 |
+| PUC-Campinas 2027 · Medicina · Prova Específica | 20 | 13 | 7 | — | 0 |
 | FGV · São Paulo 2027 · Unificado 2027.1 · 18/10/2026 · Tipo 1 | 59 | 59 | 0 | 10 | 0 |
 | FGV · São Paulo 2026 · 2026.2 · Prova 1 | 58 | 58 | 0 | 19, 53 | 0 |
 | FGV · São Paulo 2025 · EAESP 2025.2 · Tipo 1 | 60 | 60 | 0 | — | 0 |
@@ -74,13 +98,14 @@ As versões em inglês e espanhol contam separadamente.
 
 | Motivo | Questões |
 |---|---:|
-| Dúvida sobre qual texto de apoio pertence à questão, ou texto de apoio com trecho incerto | 358 |
+| Dúvida sobre qual texto de apoio pertence à questão, ou texto de apoio com trecho incerto | 391 |
+| Fórmula, símbolo ou linha que não saiu fiel ao original | 311 |
 | Caderno sem acesso automático (FUVEST, dois da Quadrix) | 257 |
-| Fórmula, símbolo ou linha que não saiu fiel ao original | 164 |
-| Alternativas não identificadas, em geral porque as letras são imagens | 121 |
-| Figura cortada, ilegível ou misturada às alternativas | 63 |
+| Alternativas não identificadas, em geral porque as letras são imagens | 160 |
+| Figura cortada, ilegível ou misturada às alternativas | 128 |
 | Versão em espanhol do vestibular | 30 |
 | Questão não localizada no caderno | 25 |
+| Sem motivo registrado | 7 |
 
 ## Outras pendências
 

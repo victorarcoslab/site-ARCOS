@@ -50,6 +50,8 @@ Provas que não estão em `examLists` entram em `provas-medicina.js` ou `provas-
 
 O arquivo do lote é `questoes/v<lote>.json`. O número do lote nunca muda, porque faz parte do histórico do aluno. De 0 a 13 são do catálogo original, de 14 a 99 da frente de Medicina e de 100 a 199 da frente de Administração. Um PDF pode ter dois lotes, com questões diferentes.
 
+Lotes de Medicina já incluídos: ENEM, só Natureza (v14 a v20, v22 e v48), FUVEST 2018 a 2020 e 2023 a 2025 (v49 a v51, v53 a v55), Unicamp 2021, 2022 e 2024 a 2027 (v56 a v62) e PUC-Campinas 2027 (v64 e v65). Os números v21, v23 a v47, v52 e v63 estão reservados a provas montadas que ficaram fora do site. O tema só lista questões conferidas; as pendentes contam no gabarito da prova, mas não entram no treino.
+
 ## Teste
 
 `node publicar.cjs && PDFJS=/caminho/pdfjs-dist node testes/leitor.cjs capturas`. As amostras do teste não são questões de prova e não vão para `public/`.
