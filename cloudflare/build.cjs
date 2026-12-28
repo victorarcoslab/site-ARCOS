@@ -56,6 +56,9 @@ for (const dir of routes) {
   }
 }
 const paginas=require('../ferramentas/paginas-questao.cjs').gerar()
+// Questão igual em dois cadernos conta uma vez só nos totais por assunto.
+const indiceQuestoes=JSON.parse(read('public/questoes/indice.json'))
+out('questoes/indice.json',JSON.stringify({...indiceQuestoes,repetidas:[...new Set(paginas.desvios.map(l=>l.split('/')[2].trim()))]}))
 console.log(paginas.paginas+' páginas de questão, '+paginas.comentadas+' com explicação por alternativa')
 let arquivos=0
 for(const name of fs.readdirSync('public',{recursive:true})){
