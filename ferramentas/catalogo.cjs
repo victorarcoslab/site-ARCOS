@@ -16,13 +16,13 @@ function catalogo(){
  for(const [indice,temas,paginas,paginasEs,nova] of vCatalog){
   if(lotes['v'+indice])throw Error('Lote repetido: v'+indice)
   const p=nova||examLists.medicina[indice],inicio=p.inicio||1,questoes={},anuladas=[]
-  const areas=nova?[...p.areas]:Object.keys(examLists).filter(a=>examLists[a].some(x=>x.prova===p.prova)),mapeadas=new Set()
-  for(const lista of Object.values(temas))for(const faixa of lista.split(' ')){const [a,z=a]=faixa.split('-').map(Number);for(let n=a;n<=z;n++)mapeadas.add(n)}
+  const areas=nova?[...p.areas]:Object.keys(examLists).filter(a=>examLists[a].some(x=>x.prova===p.prova)),mapeadas=new Map()
+  for(const [tema,lista] of Object.entries(temas))for(const faixa of lista.split(' ')){const [a,z=a]=faixa.split('-').map(Number);for(let n=a;n<=z;n++)mapeadas.set(n,[...(mapeadas.get(n)||[]),tema])}
   for(let j=0;j<p.respostas.length;j++){
    const n=inicio+j,k=n-(p.inicioEspanhol||(indice<6?11:1))
    if(p.respostas[j]==='X'){anuladas.push(n);continue}
-   questoes[n]={resposta:p.respostas[j],pagina:paginas[j]||null,noTreino:mapeadas.has(n)}
-   if(paginasEs.length&&k>=0&&k<paginasEs.length&&p.espanhol[j]!=='X')questoes[n+'-es']={resposta:p.espanhol[j],pagina:paginasEs[k],noTreino:mapeadas.has(n)}
+   questoes[n]={resposta:p.respostas[j],pagina:paginas[j]||null,noTreino:mapeadas.has(n),temas:mapeadas.get(n)||[]}
+   if(paginasEs.length&&k>=0&&k<paginasEs.length&&p.espanhol[j]!=='X')questoes[n+'-es']={resposta:p.espanhol[j],pagina:paginasEs[k],noTreino:mapeadas.has(n),temas:mapeadas.get(n)||[]}
   }
   lotes['v'+indice]={modalidade:'vestibular',areas,titulo:p.instituicao+' '+p.ano+' · '+p.etapa,banca:p.instituicao,ano:Number(p.ano),prova:p.prova,gabarito:p.gabarito,letras:'ABCDE'.slice(0,p.alternativas||5),questoes,anuladas}
  }

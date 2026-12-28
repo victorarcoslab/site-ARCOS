@@ -1,0 +1,13 @@
+{
+ "v15-101": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O daltonismo está ligado aos cones, que distinguem as cores. Bastonetes mais sensíveis não o causam.",
+   "B": "A percepção de outras frequências dependeria da energia dos fótons, tarefa dos cones. Os bastonetes respondem à quantidade de fótons.",
+   "C": "Bastonetes respondem à quantidade de fótons. Se são mais sensíveis, bastam poucos fótons para gerar resposta, e o animal enxerga bem com pouca luz.",
+   "D": "É o contrário: maior sensibilidade significa precisar de menos luz para enxergar.",
+   "E": "Distinguir cores em ambiente iluminado depende dos cones. O enunciado só altera os bastonetes."
+  },
+  "em": "2026-12-28"
+ }
+}

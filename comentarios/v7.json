@@ -1,0 +1,13 @@
+{
+ "v7-124": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Uma pilha de 0,16 m exerceria 1 250 × 10 × 0,16 = 2 000 Pa, apenas um quinto do limite de 10⁴ Pa.",
+   "B": "Com 0,50 m a pressão seria 6 250 Pa. A laje ainda suportaria mais, então essa não é a altura máxima.",
+   "C": "A pressão da pilha é p = d·g·h. Com p = 10⁴ Pa, h = 10 000 ÷ (1 250 × 10) = 0,80 m. A área de 50 m² não entra na conta.",
+   "D": "Com 1,60 m a pressão seria 20 000 Pa, o dobro do que a laje suporta.",
+   "E": "8,00 m resultaria em 100 000 Pa, dez vezes o limite. É o valor de quem erra uma potência de 10."
+  },
+  "em": "2026-12-28"
+ }
+}

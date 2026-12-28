@@ -1,0 +1,24 @@
+{
+ "v151-36": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Com x desistentes, assinam 400 − x alunos e cada um paga 1 200 + 50x. A receita é 480 000 + 18 800x − 50x². Dividindo por 20, L(x) = −2,5x² + 940x + 24 000.",
+   "B": "O termo constante confere, mas os outros não. Dividir −50x² por 20 dá −2,5x², e não −5x².",
+   "C": "Sem desistentes, o lucro seria 480 000 ÷ 20 = 24 000. Aqui L(0) daria 48 000, o dobro.",
+   "D": "A receita é um produto de duas expressões com x, logo a função é do 2º grau. Esta é do 1º grau, e L(0) também está errado.",
+   "E": "L(0) = 24 000 está certo, mas falta o termo em x². Além disso, com poucas desistências o lucro aumenta, em vez de cair."
+  },
+  "em": "2026-12-28"
+ },
+ "v151-46": {
+  "resposta": "D",
+  "motivos": {
+   "A": "20 vezes considera só o fator 10 do caractere especial e um fator 2. Dobrar o alfabeto afeta as quatro letras, não uma.",
+   "B": "80 vezes usa 8 × 10. O fator das letras é 2⁴ = 16, porque são quatro posições.",
+   "C": "520 é 52 × 10, o número de opções de uma letra vezes o do caractere especial. Não é a razão entre os dois sistemas.",
+   "D": "O alfabeto passa de 26 para 52 opções em quatro posições: 2⁴ = 16. O caractere especial multiplica por 10. O total é 16 × 10 = 160 vezes.",
+   "E": "10 vezes conta apenas o caractere especial e ignora que o novo sistema também distingue maiúsculas de minúsculas."
+  },
+  "em": "2026-12-28"
+ }
+}
