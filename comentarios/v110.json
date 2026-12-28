@@ -1,0 +1,13 @@
+{
+ "v110-160": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Para ser ótimo, o menor valor teria de ser ao menos 24 mil reais. O mínimo da função é 5 mil.",
+   "B": "A faixa de 20 a 24 mil não contém o mínimo. No dia 20 a arrecadação é de apenas 5 mil.",
+   "C": "Entre 10 e 20 mil ainda está acima do mínimo. Seria preciso calcular V no vértice, que dá 5.",
+   "D": "O mínimo ocorre no vértice: x = 10 ÷ (2 × 1/4) = 20, um dia válido. V(20) = 100 − 200 + 105 = 5, que está entre 4 e 10.",
+   "E": "Péssimo exige valor abaixo de 4 mil. O menor valor, 5 mil, fica pouco acima desse limite."
+  },
+  "em": "2026-12-28"
+ }
+}

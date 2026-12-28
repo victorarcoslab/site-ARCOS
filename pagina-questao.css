@@ -1,0 +1,21 @@
+/* Moldura da página de questão. As regras .qNativa vêm de index.html na compilação. */
+:root{--ink:#143E36;--acid:#D7F8A2;--mint:#A8D6C5;--paper:#F5F4EE;--mute:#395B50;--line:#d6ded6}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:auto;max-width:820px;padding:0 5% 40px;background:var(--paper);color:var(--ink);font:16px/1.5 Arial,sans-serif}
+a{color:var(--ink)}
+:focus-visible{outline:3px solid #36806a;outline-offset:3px}
+header{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 0}
+.labLogo{display:block;width:166px;height:auto}
+.botao{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;background:var(--acid);font-weight:700;text-decoration:none}
+h1{font:normal clamp(30px,5vw,42px)/1.1 Georgia,serif;letter-spacing:-.03em;margin:12px 0 8px}
+.origem{font-size:14px;color:var(--mute)}.origem a{color:inherit}
+button.primary{border:0;border-radius:12px;background:var(--ink);color:var(--paper);font:700 16px Arial,sans-serif;cursor:pointer}
+.falta{color:#882b10;font-weight:700;font-size:15px}.falta:empty{display:none}
+.qResultado{border-radius:14px;background:var(--ink);color:var(--paper);padding:18px 20px 6px;margin:0 0 16px;scroll-margin-top:12px}
+.qResultado h2{font:normal 25px/1.2 Georgia,serif;letter-spacing:-.02em;margin:0 0 6px}
+.passos{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:22px 0}
+.passos a:not(.botao){padding:12px 0}
+footer{display:flex;flex-wrap:wrap;gap:4px 20px;border-top:1px solid var(--line);margin-top:36px;padding-top:14px;font-size:14px}
+footer a{padding:8px 0}
+.qNativa .qMotivo{display:none}.qNativa.respondida .qMotivo{display:block}

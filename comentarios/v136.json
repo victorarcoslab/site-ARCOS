@@ -1,0 +1,651 @@
+{
+ "v136-1": {
+  "resposta": "D",
+  "motivos": {
+   "A": "9^(2024) é 3^(4048), muito maior que a soma. Somar três parcelas iguais não multiplica as bases.",
+   "B": "27^(2024) seria o produto das três parcelas, e não a soma.",
+   "C": "3^(6072) resulta de somar os expoentes, o que só vale para o produto das parcelas.",
+   "D": "São três parcelas iguais: 3·3^(2024) = 3^(1 + 2024) = 3^(2025).",
+   "E": "9^(6072) mistura soma das bases e dos expoentes, operação que não vale para soma de potências."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-2": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Do 1º ao 224º soluço há 223 intervalos de 6 s: 1.338 s, ou 22 min 18 s. 13h50min mais 22min18s dá 14h12min18s.",
+   "B": "14h02min30s corresponde a 12min30s depois do início, ou 125 intervalos, e não 223.",
+   "C": "14h22min18s conta 10 minutos a mais: 13h50 mais 22 minutos é 14h12.",
+   "D": "14h12min24s conta 224 intervalos. Entre 224 soluços há 223.",
+   "E": "14h22min24s conta um intervalo a mais e ainda soma 10 minutos além do correto."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-3": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Enfermeiros no Rio: 2/3 de 3/5 = 2/5. Médicos no Rio: 3/5 de 2/5 = 6/25. Total: 10/25 + 6/25 = 16/25.",
+   "B": "9/25 é a fração dos que não moram no Rio de Janeiro.",
+   "C": "8/15 não é a soma: a conta correta dá 2/5 + 6/25 = 0,64, e 8/15 vale cerca de 0,53.",
+   "D": "4/15 vem de multiplicar 2/3 por 2/5, o que mistura a fração dos enfermeiros com a dos médicos.",
+   "E": "5/12 vale cerca de 0,42, pouco mais que os enfermeiros que moram no Rio (0,40), sem somar direito os médicos."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-4": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Em 8 dias, um drone faria 8 partes, mas o dobro da área exige 12.",
+   "B": "Em 10 dias, um drone ainda não teria coberto as 12 partes necessárias.",
+   "C": "Em 9 dias, um drone cobriria só 1,5 vez a área original.",
+   "D": "Em 7 dias, um drone cobriria pouco mais que a área original, que exige 6 dias de um drone.",
+   "E": "A área original exige 3 · 2 = 6 dias de trabalho de um drone. O dobro da área exige 12 dias com um único drone."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-5": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Em 2045, x = 85 e a reta dá –0,4: a população já estaria diminuindo.",
+   "B": "Em 2030, x = 70 e a reta ainda dá 0,2% de crescimento.",
+   "C": "Em 2040, x = 80 e a reta dá –0,2, abaixo de zero.",
+   "D": "0 = –0,04x + 3 dá x = 75. 1960 + 75 = 2035.",
+   "E": "Em 2050, x = 90 e a reta dá –0,6, abaixo de zero."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-6": {
+  "resposta": "B",
+  "motivos": {
+   "A": "38% seriam 45,6 jogos em 120, número que não é inteiro.",
+   "B": "Nas 10 primeiras rodadas foram 32 jogos com 2 ou mais gols. Nas duas seguintes, 50% de 20 = 10. São 42 em 120, ou 35%.",
+   "C": "45% seriam 54 jogos, mas foram 42.",
+   "D": "42 é o número de jogos, e não o percentual. O total agora é de 120 jogos.",
+   "E": "40% seriam 48 jogos. A média simples de 32% e 50% também não serve, porque os grupos têm tamanhos diferentes."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-7": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com 1/12 para Z, a soma das três probabilidades não daria 1: 1/5 + 2/5 + 1/12 é menor que 1.",
+   "B": "Com 7/12, a soma passaria de 1: 3/5 + 7/12.",
+   "C": "P(X) = 1/(4 + 1) = 1/5 e P(Y) = 2/(3 + 2) = 2/5. Como um dos três vence, P(Z) = 1 – 1/5 – 2/5 = 2/5.",
+   "D": "3/5 é a chance de X ou Y vencer, e não a de Z.",
+   "E": "Com 4/7, a soma também passaria de 1: 3/5 + 4/7."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-8": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com 10 a condição pode ser cumprida, mas não é o mínimo: 9 já bastam.",
+   "B": "Entre duas pessoas seguidas pode haver no máximo 2 cadeiras vazias. Cada pessoa \"ocupa\" até 3 cadeiras, então 3N ≥ 25 e N ≥ 9. Com 9 dá certo: 7 espaços de 2 cadeiras e 2 espaços de 1 cadeira.",
+   "C": "12 é o máximo de pessoas sem vizinhos em 25 cadeiras, e não o mínimo pedido.",
+   "D": "Com 7 pessoas, cobrem-se no máximo 21 cadeiras, e sobraria lugar longe de todos.",
+   "E": "Com 8 pessoas, cobrem-se no máximo 24 cadeiras, uma a menos que o necessário."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-9": {
+  "resposta": "D",
+  "motivos": {
+   "A": "40/3 soma 1/3 com 13. A soma correta das outras parcelas é 7 + 9 = 16.",
+   "B": "37/9 é menor que 9, a área que já viria só do aumento de 3 em cada lado.",
+   "C": "40/9 também é menor que 9, o que é impossível para lados maiores que 3.",
+   "D": "A soma das raízes é 7/3 e o produto, 1/3. A nova área é (a + 3)(b + 3) = ab + 3(a + b) + 9 = 1/3 + 7 + 9 = 49/3.",
+   "E": "43/9 fica abaixo de 9, e os dois novos lados são maiores que 3."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-10": {
+  "resposta": "B",
+  "motivos": {
+   "A": "√19 não vem da planificação: os lados do retângulo são 4 e 1, e 4² + 1² = 17.",
+   "B": "A linha desenhada passa por quatro faces: topo e lado do cubo de cima, topo e lado do cubo de baixo. Abertas em um plano, elas formam um retângulo de 4 por 1, e a diagonal mede √(4² + 1²) = √17. A resposta segue a linha traçada na figura. Um caminho pelas faces da frente, que passasse pela ponta da aresta comum, seria mais curto, mas não é o desenhado.",
+   "C": "√23 é maior que a diagonal do retângulo de 4 por 1 que as quatro faces formam.",
+   "D": "√29 é a diagonal de um retângulo de 5 por 2, mas as faces formam um de 4 por 1.",
+   "E": "√22 não corresponde à diagonal do retângulo planificado, que é √17."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-11": {
+  "resposta": "C",
+  "motivos": {
+   "A": "12 não respeita a relação: f(48) teria de ser 5/4 de f(60), e 5/4 de 12 é 15.",
+   "B": "25 inverte a razão: multiplica 20 por 5/4, quando se deve dividir.",
+   "C": "48 = 60/(5/4), então f(48) = (5/4)·f(60). Logo f(60) = 20·4/5 = 16.",
+   "D": "Com 32, f(48) seria 40, e não 20.",
+   "E": "Com 24, f(48) seria 30, e não 20."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-12": {
+  "resposta": "E",
+  "motivos": {
+   "A": "200 m dariam 200 cm² de base, mas a coroa circular tem cerca de 225 cm².",
+   "B": "180 m dariam 180 cm² de base, abaixo dos 225 cm² do rolo.",
+   "C": "190 m dariam 190 cm² de base, também abaixo de 225 cm².",
+   "D": "175 m dariam 175 cm² de base, bem menos do que o rolo tem.",
+   "E": "A base do papel enrolado é uma coroa de área 3·(10² – 5²) = 225 cm². Desenrolada, é um retângulo de espessura 0,01 cm: 225/0,01 = 22.500 cm = 225 m."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-13": {
+  "resposta": "E",
+  "motivos": {
+   "A": "25 é o número de casas da tabela, e não o de tabelas possíveis.",
+   "B": "1.225 não corresponde à contagem, que é o produto de duas permutações de 5.",
+   "C": "625 é 25², mas as somas das linhas e colunas são permutações, com 5! ordens cada.",
+   "D": "120 conta só as ordens das linhas. As colunas também podem ser ordenadas de 120 modos.",
+   "E": "Fixadas as somas de cada linha e coluna, a tabela fica determinada: a linha de soma 5 é toda de 1, a coluna de soma 1 fica completa, e assim por diante. São 5! ordens para as linhas e 5! para as colunas: 120·120 = 14.400."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-14": {
+  "resposta": "C",
+  "motivos": {
+   "A": "1/2 seriam 12 dos 24 sorteios, mas só 6 formam um único ciclo.",
+   "B": "2/3 seriam 16 dos 24 sorteios, muito mais que os 6 favoráveis.",
+   "C": "Há 4! = 24 sorteios possíveis. Os ciclos únicos de tamanho 4 são 3! = 6. A probabilidade é 6/24 = 1/4.",
+   "D": "4/5 nem é possível, porque 24 sorteios não se dividem em quintos inteiros.",
+   "E": "3/5 também não é possível com 24 sorteios iguais: 3/5 de 24 não é inteiro."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-15": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A curva cruza a parte negativa do eixo y quando o ângulo πt/2 vale 3π/2, ou seja, t = 3. Então y = 2³·sen(3π/2) = –8.",
+   "B": "–1 exigiria t = 0, mas aí o ponto é (1, 0), no eixo x.",
+   "C": "–4 viria de t = 2, mas nesse valor o ponto é (–4, 0), no eixo x.",
+   "D": "–16 viria de t = 4, mas nesse valor o ponto é (16, 0), no eixo x.",
+   "E": "–32 viria de t = 5, mas nesse valor o ponto é (0, 32), na parte positiva do eixo y."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-16": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Nenhum objeto ou animal age como gente: o coco apenas cai.",
+   "B": "O humor não depende de sentido figurado das palavras, e sim da referência à história de Newton.",
+   "C": "A tirinha refaz com humor a história da maçã de Newton, trocando a fruta por um coco, com um fim bem pior para o \"colega tailandês\".",
+   "D": "A tirinha não fala da própria linguagem nem dos quadrinhos.",
+   "E": "O texto e a imagem se completam: o texto anuncia um destino triste, e a imagem o mostra."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-17": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Guru não é termo da ciência, e o texto trata os cientistas em outro ponto.",
+   "B": "\"Guru\" é o mestre espiritual. O próprio texto compara esses consultores aos \"pregadores\" e cita evangelizadores e curandeiros entre os charlatões.",
+   "C": "Os intelectuais aparecem depois, sem ligação com o termo \"gurus\".",
+   "D": "Os consultores atuam nos negócios, mas a palavra \"gurus\" remete ao campo da fé.",
+   "E": "Os políticos são citados em outro trecho, e \"guru\" não vem desse campo."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-18": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Forjar é inventar ou falsificar. \"Arrogar-se\" é tomar para si uma qualidade, e \"forjam-se\" mudaria a construção.",
+   "B": "Invocar é chamar ou citar em seu favor, e não atribuir a si mesmo.",
+   "C": "Exaltar é elogiar com força. A frase fala de dizer que têm qualidades que não possuem.",
+   "D": "Simular é fingir. \"Simulam-se qualidades\" não traz a ideia de atribuir a si.",
+   "E": "\"Arrogar-se\" é atribuir a si mesmo algo, muitas vezes sem direito: \"atribuem-se qualidades que não possuem\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-19": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O trecho é direto ao chamar de charlatões e ao falar em dúvida sobre a verdade.",
+   "B": "\"Tresloucadas\" é termo forte, o contrário de um abrandamento.",
+   "C": "\"Mestres da ilusão\" suaviza a palavra \"charlatões\", que o autor vinha usando para essas pessoas.",
+   "D": "\"Frases de efeito a respeito de tudo\" é uma crítica aberta, sem suavização.",
+   "E": "O trecho apenas informa que consultores viraram celebridades, sem termo suavizado."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-20": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A causa está nas frases anteriores. \"Sendo assim\" anuncia o que se tira delas.",
+   "B": "Não há ideia de objetivo, como haveria com \"para que\".",
+   "C": "A expressão não situa a ação no tempo.",
+   "D": "\"Sendo assim\" equivale a \"portanto\": a partir do que foi dito, o autor conclui que os críticos são sucessores de Mencke.",
+   "E": "Não há contraste, como haveria com \"apesar disso\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-21": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A II também é correta: ele ouve a campainha \"dentro do sonho\" e situa o rosto no sonho.",
+   "B": "A I é correta, mas não é a única: também há sonho e realidade, reconhecimento e estranheza.",
+   "C": "A I também é correta: ele está zonzo e pode ter ido \"dormindo ao olho mágico\".",
+   "D": "A III também é correta: \"é sempre alguém conhecido mas muito difícil de reconhecer\".",
+   "E": "As três valem: ele está entre dormir e acordar, mistura a campainha ao sonho e sente que conhece e não conhece o homem à porta."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-22": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O narrador não se julga grandioso. Ele se sente vigiado e se esconde.",
+   "B": "O tom que cresce é o de ameaça, e não o de tristeza.",
+   "C": "Não há abatimento crescente, e sim desconfiança e medo.",
+   "D": "Ele passa da dúvida à certeza de que o homem o vê o tempo todo, o conhece melhor e finge ser outra pessoa.",
+   "E": "Não há alegria: ele se imagina morrendo em silêncio diante da porta."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-23": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O narrador sem rumo, desconfiado e desligado dos outros foi lido como imagem de um país desorientado, com laços sociais desfeitos, no início dos anos 1990.",
+   "B": "O romance não trata de contraste entre progresso técnico e arte.",
+   "C": "A educação não é tema do trecho nem do romance.",
+   "D": "Não há seitas nem religião na abertura do livro.",
+   "E": "O livro é de 1991, e a metáfora aponta para a desorientação geral, e não para um avanço da ultradireita."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-24": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A II é correta, mas a I e a III também são.",
+   "B": "A II também é correta: \"argamassada de sangue e esvurmando pus\" leva o texto ao repugnante.",
+   "C": "A I também é correta: o autor diz que não vai descrever os últimos momentos e, em seguida, os relata.",
+   "D": "A I é correta, mas não é a única.",
+   "E": "I: \"Forremo-nos à tarefa de descrever\", seguido da descrição. II: a trincheira de mortos e pus. III: \"Fechemos este livro\" e \"a só fragilidade da palavra humana\", que apontam para o que não se consegue dizer."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-25": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A subida é metáfora do percurso da escrita e do entendimento, e não de um morro real.",
+   "B": "Do alto, o autor vê mais longe e perde o equilíbrio: a guerra abalou as teorias e certezas que ele levava, e o sertanejo se revelou outro.",
+   "C": "A vertigem é figurada. O texto não relata desmaio.",
+   "D": "Não há impulso de se jogar no abismo, e sim uma imagem do abalo intelectual e moral.",
+   "E": "O autor denuncia o massacre como crime e não o considera um mal necessário."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-26": {
+  "resposta": "A",
+  "motivos": {
+   "A": "\"Desmanchando-lhe as casas\" equivale a \"desmanchando as suas casas\", as casas do arraial. O pronome tem valor possessivo.",
+   "B": "\"Se\" indica que não se diz quem sabia. Não há ideia de posse.",
+   "C": "\"La\" retoma \"esta página\" como objeto direto.",
+   "D": "\"Os\" retoma os soldados como objeto direto de \"salteava\".",
+   "E": "\"Nos\" faz parte do verbo pronominal \"forrar-se\", com sentido de livrar-se."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-27": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O sujeito \"cinco mil soldados\" vem depois de \"rugiam\".",
+   "B": "O sujeito \"os mortos\" vem depois de \"estavam\".",
+   "C": "O sujeito de \"resistiu\" é Canudos, citado na frase anterior e aqui oculto. Não há sujeito depois do verbo.",
+   "D": "O sujeito \"os seus últimos defensores\" vem depois de \"caíram\".",
+   "E": "O sujeito \"a narrativa de pormenores\" vem depois de \"desafiaria\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-28": {
+  "resposta": "A",
+  "motivos": {
+   "A": "\"Esta página\" e \"la\" exercem a mesma função, objeto direto de \"imaginamos\". A repetição dá realce ao termo.",
+   "B": "\"O\" é o arraial, objeto de \"destruir\", e \"lhe\" se liga a \"as casas\". Cada um tem sua função.",
+   "C": "\"Destes\" indica o grupo de que saem \"os que mais se aproximaram\", sem repetir função.",
+   "D": "Não há dois termos com a mesma função: \"se\" pertence a \"abeirar-se\".",
+   "E": "\"Exemplo único\" qualifica Canudos, sujeito oculto, sem repetir função."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-29": {
+  "resposta": "D",
+  "motivos": {
+   "A": "É sugerida: ele diz que nascer pernambucano \"é nascer ninguém\".",
+   "B": "É sugerida: a \"paisagem pouca\" não poderia \"parir vulcões de Ruibarbosas\".",
+   "C": "É sugerida: ele descreve um Rui vulcânico, mas \"Rui falava apagado\".",
+   "D": "É a que não aparece: o rádio é citado só para mostrar que não é preciso encher o peito para falar. Não há difamação pelos meios de comunicação.",
+   "E": "É sugerida: \"de tais piolhos grotescos\" veio o vício de ler e escrever como quem discursa."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-30": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O soneto é citado como o que se lê mal, \"como discurso\", e não como paixão nacional.",
+   "B": "\"Ler como discurso um soneto\", \"não poder escrever sem fala\" e falar enchendo o peito mostram um gosto exagerado pela oratória.",
+   "C": "O piano e a melodia são metáforas da fala de Rui, e o poema não acusa falta de dom musical.",
+   "D": "É o contrário: o poema critica quem não consegue \"escrever sem fala\".",
+   "E": "O piano aparece como imagem da voz de Rui, e não como mania nacional."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-31": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto diz que o juramento foi válido e não fala de cidadãos que o contestaram.",
+   "B": "Nenhum livro é exigido: valeria até uma lista telefônica.",
+   "C": "O texto não discute sucessão automática nem diz que o juramento era dispensável.",
+   "D": "Eles pensaram que o livro era a Bíblia, mas era um missal. Isso sugere que ninguém verificou o conteúdo.",
+   "E": "A Bíblia não era necessária, porque a Constituição proíbe exigência religiosa para cargo público."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-32": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O alvo é a exigência de um livro sagrado, e não toda ligação entre religião e política.",
+   "B": "Se até uma lista telefônica ou um livro de receitas serve, o juramento não depende de religião para valer.",
+   "C": "O texto não acusa as cerimônias de hipocrisia.",
+   "D": "O engano de Johnson foi sobre o livro, e o texto não critica seu conhecimento da Constituição.",
+   "E": "O texto não fala em perda de importância da Bíblia."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-33": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto não menciona a cor de Obama nem trata disso como novidade.",
+   "B": "O texto não diz que Roberts estava nervoso nem que a cerimônia foi adiada. Obama tomou posse, e o juramento foi repetido depois.",
+   "C": "O juramento foi repetido à noite, em particular, \"so that no one could say Obama was not validly inaugurated\".",
+   "D": "O texto não interpreta o gesto como político.",
+   "E": "A repetição foi por causa do erro nas palavras do juramento, e não de questão racial."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-34": {
+  "resposta": "E",
+  "motivos": {
+   "A": "\"Inevitably\" vai além do texto, que diz que o mundo ficaria provavelmente menos capaz de enfrentar crises.",
+   "B": "Ela defende reformar a OMC (\"a reformed WTO... is needed now\"), e não aceitar o sistema como o melhor possível.",
+   "C": "O texto não defende poder militar nem comércio agressivo.",
+   "D": "O texto usa os dois países como exemplo de laços comerciais, sem dizer que são os que mais trocam agressão por comércio.",
+   "E": "Ela admite \"real problems\" no sistema, mas diz que o comércio liga as duas potências e dá motivo para evitar conflito."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-35": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Competição e cooperação são ideias citadas antes, mas \"they\" retoma pessoas ou países que agiram.",
+   "B": "Os acordos não poderiam \"perceber um interesse nacional\".",
+   "C": "\"They\" retoma \"all WTO members\": cada um viu interesse nacional em reforçar o sistema de comércio.",
+   "D": "A reforma da OMC só aparece no parágrafo 4, como necessidade futura.",
+   "E": "O texto fala de todos os membros, e não só de um grupo que quer corrigir falhas."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-36": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A espiral é lembrada como algo que se evitou, e não como previsão caso a OMC não mude.",
+   "B": "A autora mostra que, com o comércio aberto e cooperativo, os choques recentes não repetiram o desastre dos anos 1930. Isso justifica sua posição.",
+   "C": "O trecho fala de depressão econômica, e não do início de guerras.",
+   "D": "A OMC não existia nos anos 1930, e a cooperação comercial é datada de 75 anos atrás.",
+   "E": "Para a autora, foi o protecionismo de cada país que agravou a crise, e não a falta dele."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-37": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A autora diz que, sem cooperação estratégica, o mundo ficará \"unlivable\", e que o comércio ajuda a enfrentar as crises.",
+   "B": "O texto não discute se guerras estimulam o desenvolvimento.",
+   "C": "Ela cita o caso dos anos 1930, mas não afirma que o desastre seja inevitável.",
+   "D": "É o contrário: o comércio dá às potências incentivo para evitar conflito.",
+   "E": "Ela reconhece que a prosperidade é desigual, mas não diz que a cooperação não possa melhorar isso."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-38": {
+  "resposta": "E",
+  "motivos": {
+   "A": "É típico: funcionários dos partidos \"frantically smear the rival candidate\".",
+   "B": "É típico: filmam momentos comoventes com eleitores na rua.",
+   "C": "É típico: contratam influenciadores.",
+   "D": "É típico: inventam slogans cativantes.",
+   "E": "É a exceção: na vida real, a questão da China costuma estar no centro da política. Só a série se limita a temas internos."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-39": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A série mostra os sacrifícios que se pedem às mulheres em nome de causas ditas importantes, e os dilemas que surgem daí.",
+   "B": "A série já mostra mulheres em papéis importantes e não pergunta se um dia os terão.",
+   "C": "A questão da China fica de fora por escolha da ficção, e não porque tenha perdido importância.",
+   "D": "Há conflito entre causa e ideais, mas o texto não compara trair um amigo com trair uma causa.",
+   "E": "O texto não imagina um governo controlado por mulheres."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-40": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto fala de um medo de dizer, e não de um plano do partido para depois da eleição.",
+   "B": "A frase trata da opinião do candidato sobre a pena de morte, e não de uma imagem sobre o poder.",
+   "C": "Não há menção a interesse econômico.",
+   "D": "Ele é contra a pena de morte, mas teme declarar isso em público e perder votos. Põe a eleição acima da sinceridade.",
+   "E": "A frase mostra um caso de silêncio, o que não basta para resumir toda a sua atuação em dissimulação."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-41": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O estudo tratou da brincadeira entre adultos, e não de como filhotes aprendem a catar piolhos.",
+   "B": "O texto não diz que os adultos não brincam com os filhotes.",
+   "C": "O texto diz que eles não têm papéis fixos nem se catam, mas não chama essa estrutura de rudimentar nem diz que isso foi descoberto no início.",
+   "D": "Eles mediram quanto e com quem os adultos brincavam porque a espécie foge do padrão: não se catam nem têm hierarquia fixa.",
+   "E": "Foi justamente uma espécie assim que eles escolheram estudar."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-42": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Não tem apoio: o texto diz que eles não se catam, mas não que a digestão e a disputa por frutas tornem isso impossível.",
+   "B": "Tem apoio: a fruta é citada como fonte de conflito e competição no grupo.",
+   "C": "Tem apoio: eles passam longos períodos em repouso para digerir a celulose das folhas.",
+   "D": "Tem apoio: a disputa pela fruta cobiçada tende a mostrar quem consegue o que quer.",
+   "E": "Tem apoio: a dieta é composta \"primarily\" de folhas, e a fruta é um reforço de energia."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-43": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto não prevê que passariam a se catar se não brincassem.",
+   "B": "\"Rapidamente\" e \"caos e violência\" exageram: o autor só diz que a brincadeira talvez mantenha o grupo unido.",
+   "C": "Se só a brincadeira permite essa aproximação amistosa, sem ela a união do grupo tenderia a se desfazer.",
+   "D": "O texto não trata da sobrevivência da espécie.",
+   "E": "A frase é só sobre os bugios, \"at least in howler monkeys\", e não sobre os primatas em geral."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-44": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A não violência era o princípio central, e não um recurso limitado: Gandhi parou a campanha quando houve violência.",
+   "B": "Ele propôs boicote a produtos britânicos e a saída dos indianos de escolas, tribunais, serviço público e polícia.",
+   "C": "Houve mortes dos dois lados em confrontos, e Gandhi viu nisso um desvio, e não uma prova de força.",
+   "D": "O texto não fala de rivais defensores da violência perto de tomar o movimento.",
+   "E": "O texto lembra a frase de Cristo como origem remota da ideia, e não como fonte direta da campanha."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-45": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto diz que King aplicou os métodos de Gandhi, e não que tomou seu lugar num movimento mundial.",
+   "B": "O texto não cita nenhuma declaração de King sobre Gandhi.",
+   "C": "As provocações vinham dos adversários, e o movimento de King teve sucesso.",
+   "D": "O texto fala de agressões e atentados, mas não diz que King escapou da morte várias vezes.",
+   "E": "Ele nasceu em 1929 e morreu em 1968. Em qualquer ano da década de 1950, tinha menos de 20 anos de vida pela frente."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-46": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A emissão seria do próprio Banco Central, e não descentralizada e privada, como a do bitcoin.",
+   "B": "O Drex foi pensado para operações por meio de bancos e outras instituições autorizadas, e não para uso direto como o Pix.",
+   "C": "O Drex é o próprio real em forma digital, com o valor garantido pelo Banco Central.",
+   "D": "Na tecnologia de registro distribuído, os dados não ficam guardados com um único participante.",
+   "E": "É a representação digital do real, emitida pelo Banco Central. As criptomoedas são privadas, e ninguém é obrigado a aceitá-las como pagamento."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-47": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A terceira também é verdadeira: Taiwan concentra a produção dos semicondutores mais avançados.",
+   "B": "A primeira é verdadeira: os microchips servem à economia, às armas e à IA. A terceira também é.",
+   "C": "As três são verdadeiras: os chips estão no centro da disputa, os EUA restringem o acesso chinês à tecnologia com aliados como o Japão, e Taiwan lidera a fabricação de semicondutores.",
+   "D": "A primeira é verdadeira: chips movem carros e celulares, guiam mísseis e treinam sistemas de IA.",
+   "E": "A segunda e a terceira também são verdadeiras: há sanções dos EUA, e Taiwan é peça estratégica."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-48": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A devolução foi uma doação negociada, e não derrota na Justiça. O texto também não fala em compra por companhias dinamarquesas.",
+   "B": "O manto não foi feito como obra de arte, e chamar de \"primitiva\" a produção indígena é um preconceito.",
+   "C": "Para os Tupinambá, é um objeto sagrado, e não um símbolo pátrio.",
+   "D": "Os indígenas consideram o manto sagrado. Sua volta fortalece a identidade e os rituais do povo Tupinambá de hoje.",
+   "E": "O manto era de uso cerimonial, e não um objeto comum do dia a dia."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-49": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Com o Edito de Tessalônica, em 380, o cristianismo virou religião oficial, e bispos passaram a exercer funções ligadas ao Estado.",
+   "B": "Constantino deu liberdade de culto aos cristãos em 313, mas não proibiu os cultos pagãos em geral.",
+   "C": "A oficialização veio no século IV, por decisão dos imperadores, e não por revoltas desde o século I.",
+   "D": "O culto aos santos se desenvolveu aos poucos e não foi condição para a oficialização.",
+   "E": "Depois da oficialização, perseguidos foram sobretudo os pagãos e os cristãos considerados hereges."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-50": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A vinda da Corte aparece como contexto. A \"decisão joanina\" do texto é a que deu ao conjunto de capitanias uma unidade política.",
+   "B": "A decisão de D. João, em 1815, elevou o Brasil a Reino Unido a Portugal e Algarves. As capitanias passaram a formar uma entidade com território definido, base do futuro país.",
+   "C": "O texto fala de uma mudança política e simbólica, e não de mapas ou de levantamento cultural.",
+   "D": "O texto não menciona a revolta pernambucana de 1817.",
+   "E": "A abertura dos portos, em 1808, foi medida comercial. O texto trata de território e identidade política."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-51": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A charge é de julho de 1934, e o Estado Novo só começou em 1937.",
+   "B": "A charge brinca com a mesma pessoa no poder, e não com a volta das oligarquias.",
+   "C": "Vargas não era comunista, e nada na charge sugere isso.",
+   "D": "O \"chefe do governo provisório\" passa o governo ao \"presidente constitucional\", e os dois são Getúlio. A graça está na troca que não muda ninguém.",
+   "E": "O revezamento entre paulistas e mineiros acabou em 1930 e não voltou em 1934."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-52": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto trata de 1914 a 1919, bem antes da ascensão do nazismo ao poder.",
+   "B": "O texto é sobre partidos alemães, e não sobre a Revolução Russa.",
+   "C": "A divisão descrita vem do voto dos créditos de guerra, em 1914, e não de planos para recuperar a economia.",
+   "D": "O SPD apoiou os créditos de guerra e virou \"partido do sistema\", o contrário de radical.",
+   "E": "O apoio do SPD à guerra dividiu a esquerda alemã e levou à Liga Espartaquista, ao USPD e ao KPD, na passagem para a república."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-53": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O feminismo busca igualdade, e não o domínio das mulheres sobre os homens.",
+   "B": "O texto liga o surgimento do feminismo à sociedade burguesa industrial e à primeira onda, que pedia direito a voto, trabalho e educação.",
+   "C": "O texto não trata os papéis de homens e mulheres como naturais. A segunda onda justamente os questiona.",
+   "D": "A terceira onda liga a dominação das mulheres a outras segregações, racial e sexual.",
+   "E": "O texto não relaciona a origem dessas discussões ao marxismo."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-54": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O apartheid separava as pessoas por raça e dava à minoria branca, de origem europeia, os direitos e o poder, com base numa suposta superioridade.",
+   "B": "Mandela não morreu em 1994: foi eleito presidente nesse ano e morreu em 2013.",
+   "C": "A divisão era por raça, e não por renda.",
+   "D": "O regime atingia toda a população negra, e não só um grupo radical.",
+   "E": "A maioria negra não votava. O regime se manteve por leis e repressão, e o plebiscito de 1992, só entre brancos, apoiou as reformas."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-55": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A III também é correta: madeira, pecuária e agricultura empresarial tornam o desmatamento lucrativo.",
+   "B": "A II é falsa: o desmatamento se concentra perto das estradas e diminui com a distância.",
+   "C": "I: as estradas abrem caminho para a ocupação irregular e a retirada de madeira. III: o lucro das atividades econômicas impulsiona o processo. A II inverte a relação com a distância.",
+   "D": "A II impede esta resposta: longe das estradas, desmata-se menos.",
+   "E": "A II é falsa, e a I, correta, ficou de fora."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-56": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A expansão da soja concentrou terras e tirou famílias do campo, em vez de fixá-las.",
+   "B": "A soja brasileira vai principalmente para a exportação, com forte presença de empresas multinacionais.",
+   "C": "O que estimula a exportação é a desvalorização do real, pois o produtor recebe mais reais por dólar.",
+   "D": "Correção do solo, fertilizantes e variedades criadas por pesquisas, como as da Embrapa, permitiram plantar soja no Cerrado com alta produtividade.",
+   "E": "A mecanização reduz a necessidade de trabalhadores, em vez de aumentar."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-57": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A forte procura externa por commodities como soja, minério de ferro, petróleo e carne, puxada pela China, trouxe ganhos expressivos ao Brasil.",
+   "B": "Os investimentos externos não vieram por medidas protecionistas para bens duráveis.",
+   "C": "O Brasil responde por parcela pequena do comércio mundial, e o volume exportado cresceu.",
+   "D": "A distância não diminuiu graças a setores de ponta. A pauta de exportação ficou mais concentrada em produtos primários.",
+   "E": "O crescimento foi irregular, com recessões como a de 2015 e 2016."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-58": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A III é falsa: fordismo e toyotismo são modelos diferentes, e o que se difunde é a produção flexível. A II, correta, ficou de fora.",
+   "B": "A III é falsa, e a I, correta, ficou de fora.",
+   "C": "I: os fluxos financeiros cresceram e ficaram mais rápidos, com efeitos desiguais. II: a oferta e a procura ficaram parecidas nos diversos países. A III erra ao fundir a técnica do fordismo com o toyotismo, que surgiu como alternativa a ele.",
+   "D": "A III impede esta resposta: a integração das cadeias produtivas se apoia na produção flexível, e não numa fusão com o fordismo.",
+   "E": "A II também é correta: a globalização comercial aproxima padrões de produção e consumo."
+  },
+  "em": "2026-12-28"
+ },
+ "v136-59": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A terceira também é verdadeira: rastrear cargas permite entregar na hora certa, base do just-in-time.",
+   "B": "As três são verdadeiras: veículos maiores e mais rápidos dão fluidez ao território, o contêiner integra navio, trem e caminhão, e o rastreamento sustenta a logística e o just-in-time.",
+   "C": "A primeira também é verdadeira: a evolução técnica aumentou a carga transportada, a velocidade e a segurança.",
+   "D": "A segunda também é verdadeira: o contêiner passa de um modal a outro sem que a carga seja manuseada.",
+   "E": "A primeira e a segunda também são verdadeiras: tonelagem maior e contêiner tornaram o transporte mais ágil e seguro."
+  },
+  "em": "2026-12-28"
+ }
+}

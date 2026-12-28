@@ -1,0 +1,13 @@
+{
+ "v114-137": {
+  "resposta": "A",
+  "motivos": {
+   "A": "As diferenças são 57, 83, 95, 120, 158, 175 e 164. A soma é 852, e 852 ÷ 7 ≈ 121,7.",
+   "B": "120,0 é a diferença de 2009, valor central da lista. A pergunta pede a média das sete diferenças, não a mediana.",
+   "C": "110,5 é a média entre a primeira diferença (57) e a última (164). Ela ignora os cinco anos intermediários.",
+   "D": "82,0 está perto da diferença de 2005 apenas. A partir de 2007 todas as diferenças são maiores que isso.",
+   "E": "65,5 se aproxima só da diferença do início do período. As diferenças crescem e chegam a passar de 150."
+  },
+  "em": "2026-12-28"
+ }
+}

@@ -24,8 +24,11 @@ for(const area of ['#medicina','#adm','#concursos'])assert(home.includes(area),a
 assert(home.includes('Arcos Lab · Cloudflare Pages'))
 assert(home.includes("const appService=['https://arcoslab.com','https://www.arcoslab.com'].includes(location.origin)?'https://arcoslab.netlify.app':''"),'Confira os domínios autorizados antes de trocar a API')
 assert(home.includes('Prévia · Progresso apenas neste navegador'))
-assert.throws(()=>readFileSync('public/_redirects'),{code:'ENOENT'})
+const desvios=readFileSync('public/_redirects','utf8').trim().split('\n').filter(Boolean)
+assert(desvios.length<=2000&&desvios.every(l=>/^\/questao\/[\w-]+\/? \/questao\/[\w-]+\/ 301$/.test(l)),'O _redirects publicado só leva questões repetidas à página principal')
 assert(JSON.parse(readFileSync('public/versao.json')).questoes>0)
 console.log('Scripts, áreas de estudo, versão e rotas OK')
 
 await import('./vest.mjs')
+await import('./paginas.mjs')
+await import('./seo.mjs')

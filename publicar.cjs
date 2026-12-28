@@ -1,12 +1,14 @@
 const fs=require('node:fs')
 fs.mkdirSync('public',{recursive:true})
-const {erros,prontas}=require('./ferramentas/validar.cjs').validar()
+const {erros,prontas,cat}=require('./ferramentas/validar.cjs').validar()
 if(erros.length)throw Error('Questões inválidas:\n'+erros.join('\n'))
 fs.rmSync('public/questoes',{recursive:true,force:true})
 for(const name of fs.readdirSync('.')){
  if(/^(?:index\.html|leitor\.html|ativar\.html|CNAME|_redirects|_headers|questao\.js|diagnostico\.js|provas-[a-z]+\.js|extrator\.js|questoes|(?:acervo|resolucoes)-[a-f0-9]+\.js|marcenaria|cc-arq-office|dicadavizinha|naokius|paraguay-house|presidente-prudente-house|ugc|white-house-apartment)$/.test(name))
    fs.cpSync(name,'public/'+name,{recursive:true})
 }
+const explicacoes=require('./ferramentas/comentarios.cjs').juntar('public/questoes',cat)
+if(explicacoes.erros.length)throw Error('Explicações inválidas:\n'+explicacoes.erros.join('\n'))
 fs.writeFileSync('public/questoes/indice.json',JSON.stringify({versao:1,lotes:prontas}))
 const html=fs.readFileSync('public/index.html','utf8')
 for(const [,src] of html.matchAll(/<script src="\/([^"]+)"/g))fs.accessSync('public/'+src)

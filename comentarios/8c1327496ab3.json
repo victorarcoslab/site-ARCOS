@@ -1,0 +1,12 @@
+{
+ "8c1327496ab3-19": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Os valores 19 e 80 estão certos, mas a função MENOR exige um segundo argumento, a posição desejada. Sem ele, a fórmula não funciona.",
+   "B": "Falta a posição na função MENOR. Além disso, 16 seria a média das cinco células e 38 a soma só de A3 e E3, não o que as fórmulas pedem.",
+   "C": "MENOR(A3:E3;1) devolve o menor valor. O ponto e vírgula em MÉDIA(A3;E3) usa só as duas células: (23 + 15) ÷ 2 = 19. Os dois-pontos em SOMA(A3:E3) somam todas: 80.",
+   "D": "A fórmula de E5 está certa, mas os resultados foram trocados. A média 16 exigiria A3:E3, e a soma 38 exigiria A3;E3."
+  },
+  "em": "2026-12-28"
+ }
+}

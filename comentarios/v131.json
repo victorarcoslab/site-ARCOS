@@ -1,0 +1,640 @@
+{
+ "v131-1": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A soma de 1 a 10 é 55. Sem o 2, daria 53, que não é quadrado perfeito.",
+   "B": "Sem o 3, daria 52, que não é quadrado perfeito.",
+   "C": "Sem o 4, daria 51, que não é quadrado perfeito.",
+   "D": "Sem o 5, daria 50, que não é quadrado perfeito.",
+   "E": "A soma de 1 a 10 é 55. Sem o 6, dá 49, que é 7². Entre 45 e 54 esse é o único quadrado perfeito."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-2": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com 68 mil, os 20% do empresário seriam 13,6 mil, e o MC ficaria com 54,4 mil.",
+   "B": "Com 69 mil, o MC ficaria com 55,2 mil depois da comissão.",
+   "C": "Com 70 mil, o MC ficaria com 56 mil depois da comissão.",
+   "D": "O MC fica com 80% do contrato: 0,8 · V = 60 000, então V = 75 000. A comissão é 15 mil, e sobram 60 mil.",
+   "E": "Com 78 mil, o MC ficaria com 62,4 mil, mais do que pediu."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-3": {
+  "resposta": "C",
+  "motivos": {
+   "A": "2 150 fica abaixo do valor certo. A soma de 1 a 100 é 5 050, e tirar duas vezes os múltiplos de 4 dá 2 450.",
+   "B": "2 300 não é o resultado: os 25 grupos de quatro números somam 2 450.",
+   "C": "De quatro em quatro termos: 2, 10, 18, ..., até 97 + 98 + 99 − 100 = 194. São 25 grupos em progressão aritmética: (2 + 194) · 25/2 = 2 450.",
+   "D": "2 500 é 50 a mais. O primeiro grupo vale 2 e o último, 194, com média 98 em 25 grupos.",
+   "E": "2 550 é 100 a mais, como se o 100 final não fosse subtraído por inteiro."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-4": {
+  "resposta": "D",
+  "motivos": {
+   "A": "As vendas não caíram: a alta de 20% sobre o valor menor superou a queda.",
+   "B": "5% vem de somar −15% com +20%. As porcentagens incidem sobre valores diferentes e não podem ser somadas.",
+   "C": "O fator final é 1,02, maior que 1. Houve aumento, não queda.",
+   "D": "Se dezembro foi 100, janeiro foi 85 e fevereiro, 85 · 1,2 = 102. O aumento foi de 2%.",
+   "E": "Para ficarem iguais, o aumento de fevereiro teria de ser de cerca de 17,6%, e foi de 20%."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-5": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A 16 m/min, em 30 minutos a cabine percorreria 480 m, menos que as duas voltas, que têm 540 m.",
+   "B": "Uma volta mede π · 90 ≈ 270 m. Duas voltas são 540 m, em 30 minutos: 540/30 = 18 m/min.",
+   "C": "A 20 m/min, a cabine percorreria 600 m em 30 minutos, mais que os 540 m das duas voltas.",
+   "D": "A 22 m/min, a cabine percorreria 660 m em 30 minutos.",
+   "E": "A 24 m/min, a cabine percorreria 720 m em 30 minutos."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-6": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Em t = 0, c₁ = 30 + 16 · cos(−π/3) = 30 + 8 = 38, e c₂ = 30 + A. Logo A = 8. Pela fórmula do cosseno da diferença, A = 16 · cos(π/3) = 8.",
+   "B": "Com A = 9, em t = 0 os modelos dariam 38 e 39, e não seriam idênticos.",
+   "C": "Com A = 10, em t = 0 os modelos dariam 38 e 40.",
+   "D": "Com A = 11, em t = 0 os modelos dariam 38 e 41.",
+   "E": "Com A = 12, em t = 0 os modelos dariam 38 e 42."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-7": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Amendoim: 160 + 0,3x = 0,34 · (400 + x), então 24 = 0,04x e x = 600 g. Castanha de caju: 30% de 400 + 20% de 600 = 120 + 120 = 240 g.",
+   "B": "250 g de caju exigiriam 650 g da segunda mistura, e o amendoim cairia para cerca de 33,8%.",
+   "C": "280 g de caju exigiriam 800 g da segunda mistura, com cerca de 33,3% de amendoim.",
+   "D": "300 g de caju exigiriam 900 g da segunda mistura, com cerca de 33,1% de amendoim.",
+   "E": "320 g de caju exigiriam 1 000 g da segunda mistura, com cerca de 32,9% de amendoim."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-8": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O triângulo é possível, mas o hexágono também: 6 · 2 = 12 cm.",
+   "B": "O quadrado de área 16 tem lado 4 cm e perímetro 16 cm. O arame tem só 12 cm.",
+   "C": "O triângulo tem hipotenusa 5 e perímetro 3 + 4 + 5 = 12 cm. O hexágono tem perímetro 6 · 2 = 12 cm. O quadrado precisaria de 16 cm.",
+   "D": "O quadrado exige 16 cm de arame, mais do que os 12 cm disponíveis. E o triângulo é possível.",
+   "E": "O quadrado não pode ser formado: seu perímetro é 4 · 4 = 16 cm."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-9": {
+  "resposta": "E",
+  "motivos": {
+   "A": "40% de descarte deixaria 240 cm² para o cone, e ele usa 180 cm².",
+   "B": "45% é a parte aproveitada (180/400), não a descartada.",
+   "C": "48% de descarte deixaria 208 cm² para o cone, mais que os 180 cm² usados.",
+   "D": "50% de descarte deixaria 200 cm² para o cone, mais que os 180 cm² usados.",
+   "E": "A geratriz é √(8² + 6²) = 10 cm, e a área lateral é π · 6 · 10 = 180 cm². A folha tem 400 cm². Sobram 220 cm², e 220/400 = 55%."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-10": {
+  "resposta": "B",
+  "motivos": {
+   "A": "100 minutos são 6 000 segundos. Os 35 bloqueios somam 6 300.",
+   "B": "O robô saiu sem esperar o 36º bloqueio, então cumpriu 35: 10 + 20 + ... + 350 = (10 + 350) · 35/2 = 6 300 segundos, ou 105 minutos.",
+   "C": "115 minutos passam até da soma dos 36 bloqueios, que é de 111 minutos.",
+   "D": "120 minutos são 7 200 segundos, mais que a soma dos 36 bloqueios, 6 660 segundos.",
+   "E": "125 minutos são 7 500 segundos, acima de qualquer soma possível com 36 erros."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-11": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com 20 espelhos ainda resta cerca de 12% da energia. Dá para colocar mais.",
+   "B": "Com 40 espelhos, pela aproximação dada, resta 10^(−1,6) ≈ 2,5% da energia, acima de 1%. Ainda cabem mais.",
+   "C": "A energia final é 0,9ⁿ. log 0,9 = 2 · 0,48 − 1 = −0,04. Para 0,9ⁿ ≥ 0,01, é preciso −0,04n ≥ −2, então n ≤ 50.",
+   "D": "Com 80 espelhos, pela aproximação dada, resta 10^(−3,2), menos de 0,1% da energia.",
+   "E": "Com 100 espelhos, pela aproximação dada, resta 10^(−4), isto é, 0,01% da energia."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-12": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com 22 anos, o grupo de alunos teria 3 pessoas e o de professores, 6,5, o que é impossível.",
+   "B": "Com 24 anos, haveria 4 alunos e 6 professores, 10 pessoas. São 11.",
+   "C": "Com n alunos, a idade é 16(n + 1) − 14n = 2n + 16. Com 11 − n professores, é 48(12 − n) − 52(11 − n) = 4n + 4. Igualando, n = 6 e a idade é 28. Confere: (84 + 28)/7 = 16 e (260 + 28)/6 = 48.",
+   "D": "Com 30 anos, haveria 7 alunos e 4,5 professores, o que é impossível.",
+   "E": "Com 32 anos, haveria 8 alunos e 4 professores, 12 pessoas. São 11."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-13": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com a = 1/4, a área abaixo da reta seria 4 + 8 · 1/4 = 6. A metade do quadrado é 8.",
+   "B": "Com a = 1/3, a área abaixo da reta seria cerca de 6,7, menos que 8.",
+   "C": "Abaixo da reta há um trapézio com bases 1 (em x = 0) e 4a + 1 (em x = 4) e altura 4. A área é (4a + 2) · 2 = 8a + 4. Igualando à metade de 16: 8a + 4 = 8 e a = 1/2. A reta passa pelo centro (2, 2).",
+   "D": "Com a = 3/4, a área abaixo da reta seria 10, mais que 8.",
+   "E": "Com a = 3/2, a reta sairia pelo topo do quadrado, e a área abaixo dela seria 13."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-14": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O total é 7! = 5 040, e os casos favoráveis são 21. 5 040/21 = 240, e não 260.",
+   "B": "As 7 letras são diferentes, com 7! = 5 040 permutações. Escolhem-se as 2 letras fora do lugar de C(7, 2) = 21 maneiras, e elas só podem estar trocadas entre si. A probabilidade é 21/5 040 = 1/240.",
+   "C": "230 não é o resultado: com 21 casos favoráveis em 5 040, a fração é 1/240.",
+   "D": "1/220 exigiria quase 23 casos favoráveis. São 21, um para cada par de letras trocadas.",
+   "E": "1/210 exigiria 24 casos favoráveis. Há só 21 pares possíveis entre 7 letras."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-15": {
+  "resposta": "E",
+  "motivos": {
+   "A": "1/10 corresponderia a 30 pares vizinhos. São 40, contando filas e colunas.",
+   "B": "3/10 corresponderia a 90 pares. Só há 40 pares de carteiras vizinhas.",
+   "C": "2/11 não é possível: o total de pares é 300, e 2/11 de 300 não é inteiro.",
+   "D": "3/16 não é possível: 3/16 de 300 pares não é inteiro.",
+   "E": "Há C(25, 2) = 300 pares de carteiras. São vizinhos 5 · 4 = 20 na horizontal e 20 na vertical, 40 ao todo. A probabilidade é 40/300 = 2/15."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-16": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"Corpo a corpo\" sugere contato direto, luta. \"Idas e vindas\" sugere avanços e recuos. Não têm o mesmo sentido.",
+   "B": "As expressões não se opõem. As duas descrevem o esforço da criação.",
+   "C": "O escritor não luta fisicamente com a obra nem se desloca. O sentido não é o literal.",
+   "D": "As duas estão em sentido figurado: \"corpo a corpo\" é a relação intensa do criador com a obra, e \"idas e vindas\" são as tentativas e os recuos do trabalho.",
+   "E": "São expressões comuns, aceitas na língua escrita. Não são marcas de linguagem informal."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-17": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"O mundo é mundo e a arte é arte\" repete termos para reforçar, sem opor ideias.",
+   "B": "\"Conflituosa\" e \"amorosa\" se opõem e são aplicadas à mesma relação. É a antítese que dá força à ideia de criação difícil e afetuosa.",
+   "C": "\"Profundo recolhimento\" é uma exigência, sem termo oposto.",
+   "D": "\"Impulso original\" e \"ideia\" caminham juntos. \"Antecede\" indica ordem, não oposição.",
+   "E": "\"Matará no berço\" é metáfora. \"Facilitadora\" explica o motivo, e não é o oposto direto de \"matar\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-18": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O trecho não diz por que a prática existe, e sim há quanto tempo.",
+   "B": "\"Desde que\" marca o início no tempo: a prática existe desde sempre. O \"e\" une duas orações com esse mesmo valor temporal.",
+   "C": "\"Desde que\" pode indicar condição com verbo no subjuntivo (\"desde que seja\"). Aqui está no indicativo e marca tempo.",
+   "D": "Finalidade diria para que a prática existe, com \"para que\". Não é o caso.",
+   "E": "Concessão exigiria um contraste, como em \"embora\". Não há oposição no trecho."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-20": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"Artificial\" vem de \"artifício\" com sufixo, sem prefixo. \"Inteligência\" também não junta prefixo e sufixo a uma palavra da língua.",
+   "B": "\"Relação\" e \"adversos\" não são formadas por prefixo e sufixo ao mesmo tempo.",
+   "C": "\"Geração\" vem de \"gerar\" com o sufixo \"-ção\". Não há prefixo.",
+   "D": "\"Recolhimento\" tem o prefixo \"re-\", o radical de \"colher\" e o sufixo \"-mento\".",
+   "E": "\"Facilitar\" e \"agilizar\" são verbos formados com sufixo a partir de \"fácil\" e \"ágil\". Não há prefixo."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-21": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Ele diz que a vida diferente não é pior, fala pouco e leva uma rotina tranquila. Mas manda refazer a casa da infância e escreve suas memórias. Os atos contradizem o desapego que declara.",
+   "B": "Apologético é o que defende ou elogia. A relação entre o que ele diz e o que faz não é de defesa.",
+   "C": "O tom é contido e distante. \"Apaixonado\" não descreve a relação entre os projetos e o desapego.",
+   "D": "Não há no trecho intenção de se vingar de alguém.",
+   "E": "Ele conserva \"alguma recordação doce e feiticeira\" e fala do passado sem rancor."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-22": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O leitor interpreta as pistas, mas não escolhe os nomes que aparecem na obra.",
+   "B": "O narrador diz \"Não alcanço a razão de tais personagens\". Se a escolha tem um sentido que ele não percebe, quem a planejou foi o autor, Machado de Assis.",
+   "C": "O editor cuida da publicação. A escolha dos nomes faz parte da criação do texto.",
+   "D": "O revisor corrige o texto pronto, sem decidir os elementos da história.",
+   "E": "O narrador afirma não saber por que aqueles bustos estão ali. A intenção não pode ser atribuída a ele."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-23": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Ele cita Fausto e os vultos romanos, cuida do jardim, lê, fala com cortesia ao leitor e se mostra em paz com a vida. São sinais que constroem a imagem de um homem culto e bondoso, que o romance leva a pôr em dúvida.",
+   "B": "Ele vive com um só criado, usa \"louça velha e mobília velha\". Nada indica que esbanje dinheiro.",
+   "C": "O trecho cita um criado, sem tratar de escravos nem de defesa da escravidão.",
+   "D": "A linguagem é simples e com tom de conversa. Ele não procura exibir palavras difíceis.",
+   "E": "Ele diz que vive bem: \"como bem e não durmo mal\". Não reclama de falta de reconhecimento."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-24": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Ele não fala em realização. Mais adiante diz que o projeto não deu o resultado que queria.",
+   "B": "Ele não se gaba da ideia, e sim hesita em contá-la.",
+   "C": "\"Vexar\" não é arrepender-se. Ele não diz que lamenta ter construído a casa.",
+   "D": "\"Um desejo tão particular que me vexa imprimi-lo\": \"vexar\" é causar vergonha. Ele confessa que sente vergonha de publicar esse desejo.",
+   "E": "Ele não reclama de não ser entendido. Diz até que construtor e pintor \"entenderam bem as indicações\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-25": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O tópico romântico trata de sentimentos que as palavras não alcançam. Aqui a dúvida é sobre como olhar e contar a história.",
+   "B": "O narrador não se mostra no controle. Ele confessa medo e dúvida: \"como escrevo?\".",
+   "C": "Os treze títulos vão de \"A culpa é minha\" a \"Ela que se arranje\" e \"Eu não posso fazer nada\". Assim como as dúvidas do narrador, mostram que ele não consegue fixar uma posição sobre a história.",
+   "D": "Os títulos não são um jogo oferecido ao leitor. Mostram a hesitação de quem narra.",
+   "E": "O Concretismo explora o espaço da página e o visual das palavras. A lista não tem esse propósito."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-26": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Sátira ridiculariza alguém ou algum costume. O tom do trecho é de angústia e reflexão.",
+   "B": "Paródia imita outra obra com humor. Não há obra imitada no trecho.",
+   "C": "Gradação é uma sequência que cresce ou diminui. Pode haver um caso isolado, mas não domina o texto.",
+   "D": "Há imagens fortes, mas o exagero não é o recurso central.",
+   "E": "O narrador fala o tempo todo do próprio ato de escrever: \"como escrevo?\", \"não é fácil escrever\", \"quando pus palavras sobre a nordestina\". É a linguagem tratando dela mesma."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-27": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Transe é perda da consciência. O narrador descreve escolhas feitas com plena consciência.",
+   "B": "Ascese é a disciplina de renúncia para se purificar. Ele quer andar \"em farrapos\", dormir pouco, não fazer a barba e \"abandonar sentimentos antigos já confortáveis\" para chegar ao nível da personagem.",
+   "C": "Ele não descreve loucura. Explica com clareza o motivo de cada sacrifício.",
+   "D": "Não há lembranças nem comportamento de criança no trecho.",
+   "E": "A hóstia é uma imagem do que não tem gosto. Ele não diz que vai aderir a uma religião."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-28": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"Eternidade\" e \"estado\" são substantivos em seu uso normal. Não mudaram de classe.",
+   "B": "\"Mais\" e \"fome\" estão em seu uso comum, e nada passou de uma classe a outra.",
+   "C": "\"Contar\" e \"fácil\" são verbo e adjetivo em função própria. Não há palavras que mudaram de classe.",
+   "D": "\"Insosso\" é adjetivo e virou substantivo em \"o insosso do mundo\". \"Não\" é advérbio e virou substantivo em \"banhar-se no não\". O artigo faz a mudança sem alterar a forma.",
+   "E": "\"Confortável\" é adjetivo, e \"não\" é advérbio, em seus usos normais. A mudança ocorre em outro trecho."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-29": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O Neoclassicismo buscava modelos na Antiguidade e valores universais, e não a origem de cada nação.",
+   "B": "O Romantismo exaltou a nação, o herói, o passado, a língua e o folclore. O século XIX, de Mazzini e da independência da Grécia e da Bélgica, confirma o período.",
+   "C": "O Modernismo é do século XX. As lutas nacionais citadas, como a da Itália e a da Grécia, são do século XIX.",
+   "D": "O Naturalismo procurava explicar o ser humano pela ciência, pelo meio e pela hereditariedade. Não exaltava heróis nacionais.",
+   "E": "O Simbolismo valorizava o mistério, a música e o mundo interior, e não a nação."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-30": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Não há repetição de ideias nem afirmações que se contradizem.",
+   "B": "Eufemismo é suavizar algo desagradável. A pergunta não suaviza nada.",
+   "C": "\"Rochamlet\", a caveira e a pose remetem a Hamlet, de Shakespeare. A dúvida \"Ser ou não ser?\" vira \"Filme ou série?\", imitação cômica de um texto famoso.",
+   "D": "Paráfrase é dizer a mesma coisa com outras palavras. Aqui o conteúdo muda para fazer graça.",
+   "E": "A caveira não fala nem age como pessoa. O humor não vem de personificação."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-31": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto trata daquele Natal. Não diz que o interesse por religião cresce em todo Natal.",
+   "B": "\"Americans' trust in clergy has hit a record low\": a confiança nos líderes religiosos chegou ao ponto mais baixo já registrado.",
+   "C": "O texto não traz dados sobre a frequência às igrejas protestantes.",
+   "D": "O texto diz que as pessoas rezam, até mais no carro do que na igreja. Não diz que a religião não tem importância para elas.",
+   "E": "O texto conta onde se reza mais, mas não diz que rezar no carro seja mais satisfatório."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-32": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O texto não fala da relação do aplicativo com o lado judaico de Jesus. Essa afirmação não tem apoio.",
+   "B": "Tem apoio: os usuários fazem perguntas \"personal and theological\", então a teologia não é o único assunto.",
+   "C": "Tem apoio: Jesus é um avatar com \"well-trimmed hipster beard\" que responde de modo amigável.",
+   "D": "Tem apoio: a quem duvida da ressurreição, ele responde \"honest doubt matters and you're not alone in it\".",
+   "E": "Tem apoio: o aplicativo sugere Caim ou Judas para uma conversa mais polêmica."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto não atribui a Spencer essa preocupação com os pastores.",
+   "B": "A crítica de Spencer é que o aplicativo se preocupa demais em dar respostas agradáveis. \"Only\" exagera, e o texto não diz que ele fala do que os usuários \"deveriam\" ouvir.",
+   "C": "O texto não diz que Spencer critica o lucro.",
+   "D": "\"He reckons the bot barely resembles biblical Jesus\": para ele, o Jesus virtual quase não se parece com o da Bíblia e nem afirma com clareza que Jesus é Deus.",
+   "E": "Quem conta que a mãe acha a inovação blasfema é o fundador, Stéphane Peter. Não é um motivo de Spencer."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-34": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O aplicativo tem cerca de 150 mil usuários em vários países. Isso não representa a maioria dos americanos.",
+   "B": "O texto diz que há perguntas pessoais e teológicas, sem informar quais são mais comuns.",
+   "C": "Peter conta a opinião da mãe, mas não diz que concorda.",
+   "D": "O recurso de Satanás não vem ativado: \"it has to be enabled in the settings and is only available to subscribers\". Falar com Jesus não exige isso.",
+   "E": "Musk falou em invocar o demônio. O Papa só alertou contra ver sabedoria em dados agregados."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-35": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Tem apoio: ela sentia que o cantor \"was force-feeding a message to me through shallow lyrics\", sem deixá-la interpretar.",
+   "B": "Tem apoio: ela chama a descoberta de \"the biggest paradigm shift I have ever experienced\".",
+   "C": "Tem apoio: \"Growing up, I hated music\". Ela não via valor na música.",
+   "D": "Tem apoio: por quase oito anos ela achou que viveria \"a life without melody\", e odiava música.",
+   "E": "Não tem apoio. Ela diz que a música pop circulava na escola pública, mas não que a escola deixou de apresentar a alta cultura."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-36": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto o chama de compositor e pianista brilhante. A fama tinha base no talento.",
+   "B": "O texto cita o visual e as apresentações, sem dizer que a aparência pesava mais que a música.",
+   "C": "A autora fala em \"brilliant Hungarian composer and piano virtuoso\" e em \"young, rugged pianist\". Reúne as três qualidades.",
+   "D": "O texto não faz essa crítica à música dele. Ao contrário, elogia o compositor.",
+   "E": "O texto não diz que ele se promovia. A comoção é atribuída ao público."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-37": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A frase anterior diz que Lisztomania tem dois sentidos: paixão por Liszt e amor insaciável pela música. Ao se dizer prova disso, ela declara os dois.",
+   "B": "Ela compara a Lisztomania à Beatlemania, mas não diz que ninguém superou Liszt.",
+   "C": "O ponto não é provar que o fenômeno existe, e sim que o duplo sentido vale para ela.",
+   "D": "Ela prefere a música clássica, mas a frase final não compara estilos de música.",
+   "E": "O texto não diz qual amor veio primeiro. A frase trata dos dois sentidos juntos."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-38": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto trata de opiniões em 29 países, e varia muito entre eles. Não diz que as mulheres estão perdendo a independência em toda parte.",
+   "B": "O estudo não acompanha mulheres solteiras ao longo da vida.",
+   "C": "O texto fala de um estudo, e não de vários, e não trata de casais idosos.",
+   "D": "O texto não relaciona a vida sexual com o desejo de controle.",
+   "E": "A professora Chung diz que as redes sociais tiveram \"huge role\" na mudança de atitudes. Se elas alimentam a ideia de obediência, sem elas poderia haver algum efeito positivo para as mulheres casadas."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-39": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"Going in the wrong direction\" mostra preocupação com a tendência, não declara que o movimento fracassou.",
+   "B": "O grupo comenta \"the statistics\", os números do estudo, e diz em poucas palavras como os vê.",
+   "C": "O grupo não critica as mulheres que se casam.",
+   "D": "O grupo aceita os dados e tira deles uma conclusão. Não põe em dúvida os números.",
+   "E": "O grupo não lamenta ter convencido poucas mulheres. A frase é sobre os resultados da pesquisa."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-40": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto diz que os homens da geração Z se sentem ignorados pelos políticos, mas não explica por que isso ocorre.",
+   "B": "O texto mede opiniões, e não o comportamento das esposas nem os motivos dele.",
+   "C": "A professora Chung explica: os jovens têm menos oportunidades que as gerações anteriores e buscam ideias conservadoras para manter o poder que viram pais e avôs terem.",
+   "D": "O texto não trata de religião.",
+   "E": "O texto mostra que os números variam entre os países, mas não explica o motivo."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-41": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto diz que a grande maioria dos idosos não tem problema cognitivo. Não fala em viver bem com demência.",
+   "B": "O texto não trata de reverter a demência.",
+   "C": "O texto não diz que idosos se acham doentes sem estar. Fala da crença da população em geral.",
+   "D": "Os profissionais também se enganam, mas o texto não diz que são eles que espalham a informação errada.",
+   "E": "Mesmo entre os profissionais de saúde, 65% acreditavam, de forma errada, que a demência é parte normal do envelhecimento."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-42": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A frase não fala em controlar doenças, e sim em quando o estereótipo é verdadeiro.",
+   "B": "\"That\" retoma o estereótipo do idoso dependente e com problema cognitivo. Lachs admite que ele às vezes corresponde à realidade, mas não na grande maioria dos casos.",
+   "C": "O texto não relaciona dependência e problema cognitivo como causa e efeito.",
+   "D": "Também não trata do efeito inverso, de um problema cognitivo sobre a dependência.",
+   "E": "A frase não compara a sabedoria popular com a ciência."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-43": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A frase trata de como a pessoa se sente. Os especialistas falam do modo como as pesquisas são feitas.",
+   "B": "A frase fala de cuidar da saúde. Não explica a diferença entre estereótipo e realidade.",
+   "C": "Quem procura só declínio encontra declínio. As pesquisas olhavam \"exclusively for decline\", e não a possibilidade de melhora, e por isso não a viam.",
+   "D": "A frase repete um preconceito contra idosos, e não a explicação dos especialistas.",
+   "E": "A frase é otimista quanto a envelhecer, mas não explica por que as pesquisas alimentam o estereótipo."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-44": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Houve tantos atentados que as pessoas evitavam estar perto dele. Só compravam ingresso para a ópera com a garantia de que ele não iria.",
+   "B": "O texto não fala em duas facções diferentes no mesmo dia.",
+   "C": "O texto não trata dos efeitos do fim da servidão na economia.",
+   "D": "O público evitava a ópera por medo, mas a expressão se refere ao perigo que o czar atraía, não à falência de teatros.",
+   "E": "O texto não diz o que ele pensava sobre a própria popularidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-45": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto não diz que faltavam guardas. Um guarda cossaco foi ferido pela primeira bomba.",
+   "B": "O texto fala em \"the assassins\", sem citar duas facções.",
+   "C": "O texto não menciona a família nem alguém que o tenha traído.",
+   "D": "Ele saiu ileso da primeira bomba, mas mandou parar a carruagem e \"went to comfort the wounded man\". Foi então que a segunda bomba o atingiu.",
+   "E": "O texto não diz que era a primeira vez que se usavam bombas."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-46": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O bloqueio reduz a oferta de petróleo, e é por isso que o preço sobe. O que caiu não foi a procura.",
+   "B": "A China tem reservas de energia, sobretudo carvão, além de produzir petróleo. Não é um país sem reservas.",
+   "C": "A falta de energia encarece a produção e ameaça empregos. Não leva a indústria a absorver mais trabalhadores.",
+   "D": "O Brasil exporta petróleo bruto, mas importa derivados, como o diesel. Não é autossuficiente em refino e sente a alta.",
+   "E": "O barril tem preço internacional. Quando ele sobe, encarecem o combustível, o frete e os produtos no Brasil, mesmo sem o país comprar petróleo que passa por Ormuz."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-47": {
+  "resposta": "D",
+  "motivos": {
+   "A": "É um objetivo: evitar que conteúdos falsos feitos por IA tirem a confiança do debate público.",
+   "B": "É um objetivo: impedir que sistemas automatizados interfiram na formação do voto.",
+   "C": "É um objetivo: dar regras ao ambiente digital, onde a desinformação ganha alcance com a IA.",
+   "D": "Não é objetivo. As resoluções limitam o uso de IA e responsabilizam as plataformas. Não procuram ampliar o alcance das campanhas com essa tecnologia.",
+   "E": "É um pressuposto das normas: os algoritmos influenciam o debate e exploram emoções como medo e indignação."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-48": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Misoginia é a aversão ou o ódio às mulheres, como descreve o trecho I. Violência de gênero é a agressão a alguém em função do gênero, como no trecho II.",
+   "B": "Feminicídio é o assassinato de mulher por ser mulher, e o trecho I fala de aversão. Assédio sexual é só uma das formas de violência do trecho II.",
+   "C": "Machismo é próximo, mas \"aversão ou ódio às mulheres\" define a misoginia. Relacionamento tóxico não corresponde a \"toda e qualquer agressão\" por gênero.",
+   "D": "Sororidade é a solidariedade entre mulheres, o contrário do trecho I.",
+   "E": "Homofobia é a aversão a homossexuais. O trecho II trata de violência em função do gênero, que atinge sobretudo as mulheres."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-49": {
+  "resposta": "B",
+  "motivos": {
+   "A": "É exemplo de teocracia: o faraó era tido como divino e reunia o poder civil e o religioso.",
+   "B": "Não é exemplo correto. Em Roma, o culto era dirigido sobretudo a imperadores já mortos, e o governo se baseava em leis e instituições civis. Os sacerdotes não submetiam o imperador a leis sagradas.",
+   "C": "É exemplo com base teocrática: o imperador bizantino era visto como representante de Deus e interferia na Igreja.",
+   "D": "É exemplo: os papas medievais defenderam a superioridade do poder espiritual sobre imperadores e governos.",
+   "E": "É exemplo atual: no Irã, o Líder Supremo e o Conselho dos Guardiões submetem as leis aos princípios islâmicos."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-50": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com as duas coroas unidas, a linha de Tordesilhas perdeu força, e os luso-brasileiros avançaram além dela. O limite não foi mantido na prática.",
+   "B": "O Estado do Maranhão foi criado em 1621, com governo separado do Estado do Brasil, para defender o norte dos estrangeiros e explorar a região.",
+   "C": "O litoral açucareiro continuou sendo o centro da colônia. A invasão holandesa se deveu ao interesse no açúcar e à guerra da Holanda com a Espanha.",
+   "D": "Os conflitos da Espanha com a Holanda prejudicaram o comércio do açúcar, com ataques e a ocupação do Nordeste. O monopólio não saiu reforçado.",
+   "E": "A escravização de indígenas continuou, com exceções como a \"guerra justa\" e as expedições bandeirantes. Não houve o fim da prática."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-51": {
+  "resposta": "C",
+  "motivos": {
+   "A": "É a ideia de contrato e soberania popular, de autores posteriores. Bodin põe a soberania no príncipe.",
+   "B": "Bodin diz que o soberano não está \"submetido ao império de outro\". As assembleias não limitam seu poder de legislar.",
+   "C": "O soberano pode \"dar lei aos súditos\" e não se submete às leis de outra pessoa. É o poder de legislar sem depender de outra autoridade política, limitado só pelas leis de Deus e da natureza.",
+   "D": "É o contrário do trecho: \"o príncipe absoluto está isento da autoridade das leis\".",
+   "E": "A divisão de poderes é ideia de Montesquieu, no século XVIII. Bodin defende o poder concentrado."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-52": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A I está correta, mas a II também: em 1961 o parlamentarismo reduziu os poderes de João Goulart.",
+   "B": "A I e a II estão corretas: no Império, o Poder Moderador permitia ao imperador escolher os gabinetes, e em 1961 parte das atribuições do presidente passou ao primeiro-ministro. A III é falsa.",
+   "C": "A III é falsa: no Império era o imperador quem definia o gabinete, por isso se fala em \"parlamentarismo às avessas\".",
+   "D": "A III é falsa e a I, correta. O modelo brasileiro não seguiu o inglês, em que o gabinete depende da maioria do Parlamento.",
+   "E": "A III não está correta: nos dois períodos o funcionamento foi diferente do modelo inglês, sem plena autonomia do Legislativo."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-54": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A abertura foi lenta. Em 1982 houve eleição direta para governador, não para presidente, e Tancredo foi eleito em 1985 por um colégio eleitoral.",
+   "B": "O processo foi conduzido pelo governo militar. E a repressão não acabou em 1979, como mostra o atentado do Riocentro, em 1981.",
+   "C": "O governo quis uma abertura \"lenta, gradual e segura\", mantendo o controle, enquanto greves, a campanha pela anistia e a CNBB pressionavam por mais.",
+   "D": "É o contrário: a reforma de 1979 acabou com o bipartidarismo e permitiu novos partidos, como PT e PDT.",
+   "E": "O AI-5 já havia sido extinto no fim do governo Geisel, com efeito a partir de janeiro de 1979. Não foi reduzido por reforma no governo Figueiredo."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-55": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A I está correta, mas a II e a III também estão.",
+   "B": "Falta a III: tempestades e inundações destroem colheitas e estruturas, como estradas e armazéns.",
+   "C": "Falta a II: a mudança no regime de chuvas traz secas longas e chuvas fortes que causam erosão.",
+   "D": "Falta a I: o calor em excesso causa estresse nas plantas e reduz a produtividade.",
+   "E": "As três estão corretas. Calor, chuvas irregulares e eventos extremos prejudicam a planta, o solo e a infraestrutura."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-56": {
+  "resposta": "C",
+  "motivos": {
+   "A": "É símbolo da cidade global: ela concentra informação, finanças, consultoria e outros serviços avançados.",
+   "B": "É símbolo da cidade global: ela é um ponto de conexão dos fluxos de dados, pessoas e capitais.",
+   "C": "É a exceção. A produção de bens duráveis saiu em boa parte dessas cidades para lugares de custo menor. Elas se destacam pelo comando e pelos serviços.",
+   "D": "É símbolo da cidade global: sede de grandes empresas e de profissionais especializados.",
+   "E": "É símbolo da cidade global: museus, universidades e arquitetura inovadora fazem parte de sua influência."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-57": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A I está correta, mas a II também: a privatização das telecomunicações ampliou as redes e a circulação de informações.",
+   "B": "A I e a II estão corretas: houve obras de transporte e armazenagem, ainda com gargalos, e expansão das telecomunicações. A III é falsa, porque as exportações cresceram.",
+   "C": "A III é falsa: apesar dos problemas de logística, a circulação de mercadorias e as exportações aumentaram.",
+   "D": "A III é falsa e a I, correta. As deficiências encarecem o transporte, mas não reduziram o volume exportado.",
+   "E": "A III não está correta. O próprio enunciado fala em crescimento das exportações."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-58": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A I é falsa: os Estados Unidos não têm déficit com o Brasil. As trocas entre os dois são quase equilibradas, com leve vantagem americana em 2024.",
+   "B": "A I é falsa, e a III está correta. O déficit com o Brasil não explica as tarifas.",
+   "C": "A I é falsa, e a II está correta: a China é o maior comprador, sobretudo de soja, carne, petróleo e minério de ferro.",
+   "D": "A II e a III estão corretas: a China compra perto de 30% do que o Brasil exporta, e o acordo com a União Europeia abre mercado ao agro, com exigências de origem e ambientais. A I é falsa.",
+   "E": "A I não está correta. O comércio com o Brasil não gera o déficit americano nem ameaça o dólar."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-59": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A floresta devolve muita água à atmosfera pela evapotranspiração. Os ventos levam essa umidade para o Centro-Oeste, o Sudeste, o Sul e países vizinhos: são os \"rios voadores\".",
+   "B": "As folhas largas aumentam a evapotranspiração, mas isso favorece as chuvas de convecção, em vez de impedi-las.",
+   "C": "Lixiviação é a perda de nutrientes levados pela água. Os solos de terra firme são em geral pobres, e a fertilidade vem da matéria orgânica da própria floresta.",
+   "D": "Na fotossíntese a floresta absorve gás carbônico, não o libera. E \"pulmão do mundo\" é uma ideia imprecisa, pois ela consome quase todo o oxigênio que produz.",
+   "E": "A floresta não é uniforme: tem mata de igapó, de várzea e de terra firme. E árvores da mesma espécie costumam ficar distantes umas das outras."
+  },
+  "em": "2026-12-28"
+ },
+ "v131-60": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Está correta: as terras baratas do Cerrado atraíram agricultores do Sul e investimentos.",
+   "B": "Está correta: a calagem corrigiu a acidez do solo, e os fertilizantes, com destaque para o fósforo, supriram a falta de nutrientes.",
+   "C": "Está correta: a Embrapa desenvolveu variedades de soja para as baixas latitudes, onde os dias variam pouco de duração.",
+   "D": "Está correta: as estações bem definidas e o relevo plano favoreceram o planejamento e as máquinas.",
+   "E": "Está incorreta. O crédito serviu para expandir a produção com máquinas e insumos, e não exigia em troca técnicas para proteger o lençol freático. O uso intenso de insumos trouxe risco de contaminação."
+  },
+  "em": "2026-12-28"
+ }
+}
