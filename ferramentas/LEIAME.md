@@ -100,3 +100,11 @@ O que a revisão decidiu fica em `transcrever/dados/`:
 - `ajustes.json`, por lote: `apoio` confirma (`ok`) ou descarta (`fora`) um texto sem faixa de questões, `pendente` segura uma questão, `libera` aceita um aviso já olhado, `tira_inicio` remove o número de página colado no texto.
 - `vistas.json`: divergências do OCR já olhadas no original. Uma divergência nova deixa a questão pendente.
 - `vocab.json`: palavras dos cadernos, usadas para desfazer hífen de fim de linha.
+
+## Simulado de sábado
+
+`node ferramentas/simulados.cjs [semanas]` acrescenta sábados a `simulado/semanas.json` (o padrão são 26 à frente). Rode quando a montagem avisar que restam menos de 5. Sábado já gravado nunca muda, para que todos façam a mesma prova. Só entram questões reais com texto conferido, e uma questão só volta depois que as outras do grupo já saíram.
+
+`simulado/cortes.json` guarda as notas de corte oficiais, com órgão, ano e endereço da fonte. Atualize a cada edição, só com o documento da banca. Sem corte publicado, a tela diz isso em vez de estimar. A tabela do Enem foi calculada com os microdados de 2024 do Inep: nota mediana e faixa de 80% dos participantes para cada proporção de acertos, por área.
+
+`node publicar.cjs && node testes/simulado.cjs [pasta]` testa em quatro larguras. O ranking semanal está em `ranking/`, bloqueado e fora do site.
