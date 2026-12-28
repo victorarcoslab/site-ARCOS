@@ -3,7 +3,8 @@
     "000001.json",
     "000002.json",
     "000003.json",
-    "000004.json"
+    "000004.json",
+    "000005.json"
   ],
   "ids": [
     "inep-enem-2024-regular-d2-azul7-137",
@@ -35,7 +36,17 @@
     "inep-enem-2024-regular-d2-azul7-164",
     "inep-enem-2024-regular-d2-azul7-165",
     "inep-enem-2024-regular-d2-azul7-166",
-    "inep-enem-2024-regular-d2-azul7-167"
+    "inep-enem-2024-regular-d2-azul7-167",
+    "inep-enem-2024-regular-d2-azul7-168",
+    "inep-enem-2024-regular-d2-azul7-170",
+    "inep-enem-2024-regular-d2-azul7-171",
+    "inep-enem-2024-regular-d2-azul7-172",
+    "inep-enem-2024-regular-d2-azul7-173",
+    "inep-enem-2024-regular-d2-azul7-174",
+    "inep-enem-2024-regular-d2-azul7-175",
+    "inep-enem-2024-regular-d2-azul7-176",
+    "inep-enem-2024-regular-d2-azul7-177",
+    "inep-enem-2024-regular-d2-azul7-178"
   ],
   "pendencias": [
     {
@@ -110,6 +121,68 @@
         }
       ],
       "motivo": "Base do percentual de lucro não explicitada. O gabarito oficial D usa margem de 60% sobre vendas. Com acréscimo de 60% sobre o custo, a margem seria 60/160 e o consumo médio seria R$ 83,20. Aguardar esclarecimento oficial antes de liberar para treino."
+    },
+    {
+      "ano": 2024,
+      "edicao": "2024",
+      "banca": "Inep",
+      "instituicao": "Enem",
+      "etapa": "Aplicação regular · 2º dia",
+      "caderno": "7 azul",
+      "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+      "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+      "paginaGabarito": 1,
+      "compartilhada": true,
+      "formato": "múltipla escolha",
+      "status": "pendente",
+      "conferidoEm": "2026-12-28",
+      "id": "inep-enem-2024-regular-d2-azul7-169",
+      "area": "administracao",
+      "numero": 169,
+      "pagina": 27,
+      "disciplina": "Matemática",
+      "assunto": "Probabilidade",
+      "subassunto": "Probabilidade sem reposição",
+      "comentarios": {},
+      "idCanonico": "inep-enem-2024-regular-d2-mt-cifra-cesar-tentativas",
+      "areasCompativeis": [
+        "administracao",
+        "medicina"
+      ],
+      "areaConhecimento": "Matemática e suas Tecnologias",
+      "idioma": "pt-BR",
+      "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+      "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=27",
+      "equivalencias": [
+        {
+          "id": "inep-enem-2024-regular-d2-amarelo5-149",
+          "caderno": "5 amarelo",
+          "numero": 149,
+          "pagina": 21,
+          "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+          "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+          "paginaGabarito": 1
+        },
+        {
+          "id": "inep-enem-2024-regular-d2-cinza6-149",
+          "caderno": "6 cinza",
+          "numero": 149,
+          "pagina": 21,
+          "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+          "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+          "paginaGabarito": 1
+        },
+        {
+          "id": "inep-enem-2024-regular-d2-verde8-171",
+          "caderno": "8 verde",
+          "numero": 171,
+          "pagina": 27,
+          "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+          "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+          "paginaGabarito": 1
+        }
+      ],
+      "motivo": "Sem comentários editoriais sobre a descoberta do padrão de uma cifra. Manter fora do treino em todas as cores."
     }
   ],
   "idsCanonicos": {
@@ -142,7 +215,17 @@
     "inep-enem-2024-regular-d2-azul7-164": "inep-enem-2024-regular-d2-mt-hospital-postos-circuncentro",
     "inep-enem-2024-regular-d2-azul7-165": "inep-enem-2024-regular-d2-mt-semaforos-vermelhos-independentes",
     "inep-enem-2024-regular-d2-azul7-166": "inep-enem-2024-regular-d2-mt-densidade-demografica-subregiao",
-    "inep-enem-2024-regular-d2-azul7-167": "inep-enem-2024-regular-d2-mt-celulares-diagonais-numeros-mistos"
+    "inep-enem-2024-regular-d2-azul7-167": "inep-enem-2024-regular-d2-mt-celulares-diagonais-numeros-mistos",
+    "inep-enem-2024-regular-d2-azul7-168": "inep-enem-2024-regular-d2-mt-amortecedores-amplitude-por-piso",
+    "inep-enem-2024-regular-d2-azul7-170": "inep-enem-2024-regular-d2-mt-terremotos-razao-energias-richter",
+    "inep-enem-2024-regular-d2-azul7-171": "inep-enem-2024-regular-d2-mt-jardim-poligonos-perimetro-fixo",
+    "inep-enem-2024-regular-d2-azul7-172": "inep-enem-2024-regular-d2-mt-terminais-onibus-cameras-encontro",
+    "inep-enem-2024-regular-d2-azul7-173": "inep-enem-2024-regular-d2-mt-sorteio-funcionarios-setores-faixas",
+    "inep-enem-2024-regular-d2-azul7-174": "inep-enem-2024-regular-d2-mt-trajetoria-personagem-projecao-base",
+    "inep-enem-2024-regular-d2-azul7-175": "inep-enem-2024-regular-d2-mt-embalagens-suco-cilindros-folha",
+    "inep-enem-2024-regular-d2-azul7-176": "inep-enem-2024-regular-d2-mt-receita-industria-tendencia-2026",
+    "inep-enem-2024-regular-d2-azul7-177": "inep-enem-2024-regular-d2-mt-mochilas-custo-fixo-variavel",
+    "inep-enem-2024-regular-d2-azul7-178": "inep-enem-2024-regular-d2-mt-umidade-seis-meses-mediana"
   },
   "equivalencias": {
     "inep-enem-2024-regular-d2-amarelo5-164": "inep-enem-2024-regular-d2-azul7-137",
@@ -234,7 +317,37 @@
     "inep-enem-2024-regular-d2-verde8-175": "inep-enem-2024-regular-d2-azul7-166",
     "inep-enem-2024-regular-d2-amarelo5-142": "inep-enem-2024-regular-d2-azul7-167",
     "inep-enem-2024-regular-d2-cinza6-153": "inep-enem-2024-regular-d2-azul7-167",
-    "inep-enem-2024-regular-d2-verde8-176": "inep-enem-2024-regular-d2-azul7-167"
+    "inep-enem-2024-regular-d2-verde8-176": "inep-enem-2024-regular-d2-azul7-167",
+    "inep-enem-2024-regular-d2-amarelo5-146": "inep-enem-2024-regular-d2-azul7-168",
+    "inep-enem-2024-regular-d2-cinza6-161": "inep-enem-2024-regular-d2-azul7-168",
+    "inep-enem-2024-regular-d2-verde8-173": "inep-enem-2024-regular-d2-azul7-168",
+    "inep-enem-2024-regular-d2-amarelo5-150": "inep-enem-2024-regular-d2-azul7-170",
+    "inep-enem-2024-regular-d2-cinza6-150": "inep-enem-2024-regular-d2-azul7-170",
+    "inep-enem-2024-regular-d2-verde8-172": "inep-enem-2024-regular-d2-azul7-170",
+    "inep-enem-2024-regular-d2-amarelo5-147": "inep-enem-2024-regular-d2-azul7-171",
+    "inep-enem-2024-regular-d2-cinza6-144": "inep-enem-2024-regular-d2-azul7-171",
+    "inep-enem-2024-regular-d2-verde8-169": "inep-enem-2024-regular-d2-azul7-171",
+    "inep-enem-2024-regular-d2-amarelo5-148": "inep-enem-2024-regular-d2-azul7-172",
+    "inep-enem-2024-regular-d2-cinza6-145": "inep-enem-2024-regular-d2-azul7-172",
+    "inep-enem-2024-regular-d2-verde8-170": "inep-enem-2024-regular-d2-azul7-172",
+    "inep-enem-2024-regular-d2-amarelo5-161": "inep-enem-2024-regular-d2-azul7-173",
+    "inep-enem-2024-regular-d2-cinza6-142": "inep-enem-2024-regular-d2-azul7-173",
+    "inep-enem-2024-regular-d2-verde8-167": "inep-enem-2024-regular-d2-azul7-173",
+    "inep-enem-2024-regular-d2-amarelo5-162": "inep-enem-2024-regular-d2-azul7-174",
+    "inep-enem-2024-regular-d2-cinza6-143": "inep-enem-2024-regular-d2-azul7-174",
+    "inep-enem-2024-regular-d2-verde8-168": "inep-enem-2024-regular-d2-azul7-174",
+    "inep-enem-2024-regular-d2-amarelo5-151": "inep-enem-2024-regular-d2-azul7-175",
+    "inep-enem-2024-regular-d2-cinza6-136": "inep-enem-2024-regular-d2-azul7-175",
+    "inep-enem-2024-regular-d2-verde8-165": "inep-enem-2024-regular-d2-azul7-175",
+    "inep-enem-2024-regular-d2-amarelo5-152": "inep-enem-2024-regular-d2-azul7-176",
+    "inep-enem-2024-regular-d2-cinza6-137": "inep-enem-2024-regular-d2-azul7-176",
+    "inep-enem-2024-regular-d2-verde8-166": "inep-enem-2024-regular-d2-azul7-176",
+    "inep-enem-2024-regular-d2-amarelo5-136": "inep-enem-2024-regular-d2-azul7-177",
+    "inep-enem-2024-regular-d2-cinza6-138": "inep-enem-2024-regular-d2-azul7-177",
+    "inep-enem-2024-regular-d2-verde8-161": "inep-enem-2024-regular-d2-azul7-177",
+    "inep-enem-2024-regular-d2-amarelo5-137": "inep-enem-2024-regular-d2-azul7-178",
+    "inep-enem-2024-regular-d2-cinza6-139": "inep-enem-2024-regular-d2-azul7-178",
+    "inep-enem-2024-regular-d2-verde8-162": "inep-enem-2024-regular-d2-azul7-178"
   },
   "retomada": {
     "ano": 2024,
@@ -244,8 +357,8 @@
     "caderno": "7 azul",
     "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
     "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
-    "ultimaQuestao": 167,
-    "proximaQuestao": 168,
+    "ultimaQuestao": 178,
+    "proximaQuestao": 179,
     "fimBloco": 180,
     "intervalosAnterioresSemRegistro": [
       [
@@ -253,8 +366,8 @@
         136
       ]
     ],
-    "observacao": "Continuar Matemática da 168 à 180 e recuperar a 136. Manter a 143 e equivalentes fora do treino enquanto persistir a ambiguidade sobre a base do lucro. Reservar Ciências da Natureza para Medicina.",
-    "proximaPagina": 26,
+    "observacao": "Concluir Matemática com 179 e 180 e recuperar a 136. Manter 143 e 169 e suas equivalentes fora do treino. Reservar Ciências da Natureza para Medicina. Em seguida, avançar para a FUVEST.",
+    "proximaPagina": 31,
     "proximoCaderno": {
       "instituicao": "USP",
       "banca": "FUVEST",
@@ -286,6 +399,18 @@
       "fontesVisuaisComplementares": [
         "https://curso-objetivo.br/vestibular/resolucao-comentada/enem/2024/2dia/enem2024_2dia_prova_azul.pdf",
         "https://s3.glbimg.com/v1/AUTH_8b29beb0cbe247a296f902be2fe084b6/2024/links/links-enem-gabarito/2o-dia-prova-azul.pdf"
+      ]
+    },
+    {
+      "data": "2026-12-28",
+      "caderno": "7 azul",
+      "etapa": "Aplicação regular · 2º dia",
+      "edicao": "2024",
+      "fonte": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+      "resultado": "Gabaritos vigentes do Inep nos cadernos 5, 6, 7 e 8 conferidos. Sem alteração nas respostas de 137 a 167. A 143 continua pendente. Incluídas 168 e 170 a 178 com equivalências nas outras três cores. A 169 permanece fora do treino por falta de comentários. Conferência visual das páginas 26, 27 e 31 do azul e da numeração do verde complementada com cópias do g1.",
+      "fontesVisuaisComplementares": [
+        "https://s3.glbimg.com/v1/AUTH_8b29beb0cbe247a296f902be2fe084b6/2024/links/links-enem-gabarito/2o-dia-prova-azul.pdf",
+        "https://s3.glbimg.com/v1/AUTH_8b29beb0cbe247a296f902be2fe084b6/2024/links/links-enem-gabarito/2o-dia-prova-verde.pdf"
       ]
     }
   ]
