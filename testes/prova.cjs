@@ -93,6 +93,8 @@ const ok=(v,nome)=>{assert.ok(v,nome);passou++}
   ok(r.ids===r.n,'códigos únicos');ok(r.todas,'toda prova tem questão');ok(r.texto,'só questão com texto conferido');ok(r.semRepetir,'sem repetição na prova');ok(r.invalida===false&&r.nulo===null,'código desconhecido não grava')
   await pg.evaluate(()=>localStorage.setItem('arcosProva','{"versao":1,"id":"sumiu","objetivo":"medicina"}'));await pg.abre('');await pg.titulo(pergunta);ok(true,'prova que saiu do catálogo volta à escolha')
   await pg.evaluate(()=>{provaDefinir('enem',{objetivo:'outro',curso:'<b>Direito</b>'});minhaProva()});ok(await pg.locator('.pvTopo p b').count()===0,'texto digitado não vira código')
+  // Visitante que cria a conta mantém a prova, e ela passa a ser gravada no perfil da conta.
+  ok(await pg.evaluate(()=>{account={id:'teste',user:'teste',values:{}};try{inicio();return el('provaCorpo').querySelector('h1').textContent==='ENEM'&&JSON.parse(profileStore.getItem('arcosProva')).curso==='<b>Direito</b>'}finally{account=null}}),'escolha do visitante segue para a conta')
   assert.deepEqual(pg.erros,[]);await pg.context().close()
  }
  await Promise.all([...[360,390,768,1440].map(percurso),dados()])
