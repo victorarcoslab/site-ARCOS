@@ -1,4 +1,389 @@
 {
+ "v134-1": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com 10 tratores, em uma hora seriam arados 10 hectares. Faltariam 2.",
+   "B": "Três tratores aram 6 hectares em 2 horas, então cada um ara 1 hectare por hora. Para 12 hectares em uma hora, são 12 tratores.",
+   "C": "Com 9 tratores, em uma hora seriam arados só 9 hectares.",
+   "D": "Com 15 tratores, seriam arados 15 hectares em uma hora, mais que o necessário.",
+   "E": "Com 16 tratores, seriam arados 16 hectares em uma hora, mais que o necessário."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-2": {
+  "resposta": "A",
+  "motivos": {
+   "A": "7,7 · 8 000 = 61 600 quilobits. A 56 por segundo, são 61 600/56 = 1 100 segundos, ou 18 minutos e 20 segundos.",
+   "B": "15min30s são 930 segundos, o suficiente para baixar só cerca de 6,5 megabytes.",
+   "C": "16min15s são 975 segundos, o suficiente para baixar só cerca de 6,8 megabytes.",
+   "D": "17min30s são 1 050 segundos, o suficiente para baixar 7,35 megabytes.",
+   "E": "19min40s são 1 180 segundos, tempo para baixar cerca de 8,3 megabytes."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-3": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com raio 3√3, a área seria 3 · 27 = 81 cm², e o quadrado tem 144 cm².",
+   "B": "Com raio 2√6, a área seria 3 · 24 = 72 cm², metade da necessária.",
+   "C": "Com raio 5√3, a área seria 3 · 75 = 225 cm², maior que a do quadrado.",
+   "D": "A espessura e a quantidade de massa são as mesmas, então as áreas são iguais: 3r² = 12² = 144, r² = 48 e r = 4√3 cm.",
+   "E": "Com raio 5√2, a área seria 3 · 50 = 150 cm², um pouco maior que 144."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-4": {
+  "resposta": "E",
+  "motivos": {
+   "A": "66 não corresponde às faixas cinza, que medem 40 e 48.",
+   "B": "6 vem de somar e subtrair os lados. É preciso usar as áreas.",
+   "C": "48 é só a faixa cinza de fora (169 − 121). Falta a de dentro.",
+   "D": "36 fica abaixo até da faixa cinza de dentro, que mede 40.",
+   "E": "A faixa de dentro mede 7² − 3² = 40, e a de fora, 13² − 11² = 48. A soma é 88."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-5": {
+  "resposta": "D",
+  "motivos": {
+   "A": "−8 seria negativo, mas 25² é maior que 9², então o resultado é positivo.",
+   "B": "212 não resulta da operação: 25² − 9² = 625 − 81.",
+   "C": "16 é 25 − 9. Falta elevar os números ao quadrado antes de subtrair.",
+   "D": "3 # (−2) = 5² = 25, e 1 # 4 = (−3)² = 9. Então 25 & 9 = 25² − 9² = 625 − 81 = 544.",
+   "E": "O resultado só seria zero se os dois valores fossem iguais, e são 25 e 9."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-6": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com diferença de 780, a pizza pesaria 1 010 e a manteiga, 230. A pizza não pesaria 5,2 vezes a manteiga.",
+   "B": "Com diferença de 920, a pizza pesaria 1 080 e a manteiga, 160, razão de 6,75, e não 5,2.",
+   "C": "Com diferença de 640, a pizza pesaria 940 e a manteiga, 300, razão de cerca de 3,1.",
+   "D": "p/3 + 5m/2 = 3p/4 + m/3. Multiplicando por 12: 4p + 30m = 9p + 4m, então 5p = 26m e p = 5,2m. Como p + m = 1 240, m = 200 e p = 1 040. A diferença é 840.",
+   "E": "Com diferença de 720, a pizza pesaria 980 e a manteiga, 260, razão de cerca de 3,8."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-7": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Com 10 ml de A e 11 de B, o ciano seria 9,6 ml, cerca de 45,7%, acima de 40%.",
+   "B": "Com 12 ml de A e 9 de B, o ciano seria 9 ml, cerca de 42,9%.",
+   "C": "Com 9 ml de A e 12 de B, o ciano seria 9,9 ml, cerca de 47,1%.",
+   "D": "Com 16 ml de A e 5 de B, o ciano seria 7,8 ml, cerca de 37,1%, abaixo de 40%.",
+   "E": "0,3a + 0,6(21 − a) = 0,4 · 21 = 8,4. Então 12,6 − 0,3a = 8,4 e a = 14 ml."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-8": {
+  "resposta": "C",
+  "motivos": {
+   "A": "1/2 é menor que a chance de parar já no segundo salto, que é 2/3.",
+   "B": "2/3 é a chance de parar em dois saltos. Ele ainda pode voltar ao centro e parar no quarto.",
+   "C": "O 1º salto leva a um quadradinho do meio de um lado. Dali, 2 dos 3 vizinhos são cantos: chance 2/3. Se voltar ao centro (1/3), ele sai de novo e tem 2/3 no 4º salto. Total: 2/3 + (1/3) · (2/3) = 8/9.",
+   "D": "5/9 é menor que a chance de parar em dois saltos, 2/3.",
+   "E": "7/9 não resulta da soma 6/9 + 2/9, que é 8/9."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-9": {
+  "resposta": "A",
+  "motivos": {
+   "A": "No triângulo retângulo, o quadrado da altura é o produto das partes da hipotenusa: h² = 9 · 4 = 36, então h = 6 cm.",
+   "B": "Com h = 4√2, h² seria 32, e o produto das partes é 36.",
+   "C": "Com h = 2√3, h² seria 12, e o produto das partes é 36.",
+   "D": "Com h = 5, h² seria 25. O 5 vem de subtrair 9 − 4.",
+   "E": "Com h = √6, h² seria 6, e o produto das partes é 36."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-10": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Os termos são 2, 1, 1/2, 1/4... e a soma deles se aproxima de 4, sem chegar a 7.",
+   "B": "P_n é uma soma geométrica infinita: (1/2ⁿ)/(1 − 1/2) = 2/2ⁿ. Então S = 2 + 1 + 1/2 + 1/4 + ... = 2/(1 − 1/2) = 4.",
+   "C": "5 passa do limite: 2 + 1 + 1/2 + 1/4 + ... nunca ultrapassa 4.",
+   "D": "6 passa do limite da soma, que é 4.",
+   "E": "8 seria o dobro do valor. Cada soma infinita de razão 1/2 dobra o primeiro termo: 1 vira 2, e 2 vira 4."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-11": {
+  "resposta": "C",
+  "motivos": {
+   "A": "800/12² não é inteiro, então 12 não pode ser o terceiro termo.",
+   "B": "800/30² é menor que 1. O segundo termo não seria inteiro.",
+   "C": "Sejam b o segundo termo e c o terceiro. O quarto é bc, e o quinto, bc² = 800. Com c = 20, b = 2 e o primeiro termo é 10: 10, 2, 20, 40, 800.",
+   "D": "800/15² não é inteiro, então 15 não pode ser o terceiro termo.",
+   "E": "800/24² não é inteiro, então 24 não pode ser o terceiro termo."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-12": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Com 45° de inclinação, a escada avança na horizontal o mesmo que sobe: 26 m. Cada volta mede 2π · 2 ≈ 12,57 m. São 26/12,57 ≈ 2,07, ou seja, 2 voltas completas.",
+   "B": "3 voltas exigiriam cerca de 37,7 m de percurso horizontal, e são só 26 m.",
+   "C": "1 volta usaria só 12,57 m. Ainda cabe mais uma.",
+   "D": "5 voltas exigiriam cerca de 62,8 m de percurso horizontal.",
+   "E": "4 voltas exigiriam cerca de 50,3 m de percurso horizontal."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-13": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com m = 3, P estaria a √18 de A e a √34 de A'. Na rotação, as distâncias são iguais.",
+   "B": "Com m = 6, P estaria a √45 de A e a √13 de A'.",
+   "C": "O centro da rotação fica à mesma distância dos dois pontos: 9 + m² = 9 + (8 − m)². Então m = 8 − m e m = 4.",
+   "D": "Com m = 5, P estaria a √34 de A e a √18 de A'.",
+   "E": "Com m = 8, P estaria a √73 de A e a 3 de A'."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-14": {
+  "resposta": "E",
+  "motivos": {
+   "A": "1/3 de 64 não é inteiro, então não pode ser a probabilidade.",
+   "B": "4/15 de 64 não é inteiro, então não pode ser a probabilidade.",
+   "C": "3/7 de 64 não é inteiro, então não pode ser a probabilidade.",
+   "D": "7/16 corresponderia a 28 funções injetivas. São 24.",
+   "E": "Há 4³ = 64 funções. Para ser injetiva, cada elemento de A vai para um elemento diferente: 4 · 3 · 2 = 24. A probabilidade é 24/64 = 3/8."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-15": {
+  "resposta": "B",
+  "motivos": {
+   "A": "36 m é a distância entre Ana e Beatriz, e também o raio da circunferência. Carlos pode ficar mais longe.",
+   "B": "Os pontos que enxergam AB sob 30° estão em uma circunferência de diâmetro 36/sen 30° = 72 m. O ponto mais distante de Ana está na outra ponta do diâmetro, a 72 m.",
+   "C": "36√3 ≈ 62 m é a distância quando o ângulo em Ana é reto. Ainda não é a máxima.",
+   "D": "72√3 ≈ 125 m passa do diâmetro da circunferência, 72 m.",
+   "E": "108 m passa do diâmetro da circunferência, 72 m."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-16": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Não há palavra com dois sentidos. A graça vem da diferença entre as duas atividades.",
+   "B": "Nada é repetido. A resposta do professor traz uma informação inesperada.",
+   "C": "Não há aumento gradual. Há uma passagem brusca de um assunto grandioso para um miúdo.",
+   "D": "Paradoxo é uma contradição lógica. Passar da astrofísica para a crase é inesperado, mas não é contraditório.",
+   "E": "O professor desvendou \"grandes mistérios da astrofísica\" e agora gasta 15 anos com a crase. A distância entre os dois temas sugere, com humor, que a crase é ainda mais difícil."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-17": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A oração \"que por 30 anos desvendou...\" vem entre vírgulas e acrescenta informação sobre alguém já identificado. Não é restritiva.",
+   "B": "A oração do primeiro quadrinho é subordinada a \"o professor Popp\". Não é a principal.",
+   "C": "\"Que por 30 anos desvendou grandes mistérios\" explica quem é o professor Popp: é adjetiva explicativa. \"Professor\", no segundo quadrinho, é o chamamento, isto é, o vocativo.",
+   "D": "\"Professor\" não é o sujeito. O sujeito de \"tem se dedicado\" é \"o senhor\", subentendido.",
+   "E": "\"Professor\" não explica outro termo. Ele chama o interlocutor, então é vocativo, e não aposto."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-18": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Ela destaca a comunicação face a face, a cultura da empresa, a segurança e as ideias que surgem no corredor. São pontos a favor do presencial.",
+   "B": "Ela não é pessimista: prevê \"um equilíbrio entre o virtual e o físico\".",
+   "C": "Ela reconhece vantagens do trabalho remoto, mas dedica a maior parte do texto aos problemas dele.",
+   "D": "Ela diz que o futuro \"pode não ser totalmente remoto\", e não que a volta integral seja inevitável.",
+   "E": "Ela defende a combinação das duas formas, e não a escolha de uma só."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-19": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A III está certa, mas a II também: \"nuance\" e \"matiz\" são sinônimos.",
+   "B": "\"Aclamado\" quer dizer elogiado com entusiasmo. \"Recebido\" é neutro e não mantém o sentido.",
+   "C": "A I está errada, pois \"aclamado\" é mais que \"recebido\".",
+   "D": "\"Nuance\" é uma diferença sutil, o mesmo que \"matiz\". \"Tangível\" é o que se pode tocar ou perceber com clareza, o mesmo que \"palpável\".",
+   "E": "A II está certa, mas a III também: \"tangível\" e \"palpável\" são sinônimos."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-20": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"A maré parece estar mudando\" é figurado: a maré representa a tendência.",
+   "B": "\"Espinha dorsal\" é figurado: representa o que sustenta a organização.",
+   "C": "\"Coração e alma\" e \"diluída\" são figurados: tratam a empresa como um ser vivo.",
+   "D": "A frase é uma pergunta direta, com palavras em sentido próprio. \"Pausa\" e \"revertendo\" descrevem o que as empresas fazem.",
+   "E": "\"Faísca criativa\" é figurado: a faísca representa a ideia que surge."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-21": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O sujeito de \"conseguem\" é \"elas\". Não é uma oração.",
+   "B": "O sujeito de \"pode se perder\" é \"a sensação de pertencer\", com núcleo no substantivo \"sensação\".",
+   "C": "O que \"é essencial\"? \"Oferecer opções\". A oração com o verbo no infinitivo é o sujeito de \"é\".",
+   "D": "O sujeito de \"pode residir\" é \"a resposta\", um termo simples.",
+   "E": "\"Se adaptar e evoluir\" é predicativo: diz o que a chave será. O sujeito é \"a chave\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-22": {
+  "resposta": "A",
+  "motivos": {
+   "A": "\"Vais encontrar o mundo\", diz o pai ao deixá-lo no colégio. O Ateneu é uma pequena versão da sociedade, um mundo em miniatura.",
+   "B": "O pai não compara o colégio a uma prisão, e a frase fala de mundo, não de falta de liberdade.",
+   "C": "O aviso não apresenta o colégio como problema nem o mundo como solução.",
+   "D": "O pai não opõe ensino e ignorância. Fala em \"coragem para a luta\".",
+   "E": "O aviso não trata de cumprir ou quebrar deveres."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-23": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O narrador não compara a velocidade do tempo na infância e na vida adulta.",
+   "B": "\"A atualidade é a mesma em todas as datas\", mas os desejos variam e as aspirações se transformam. O tempo muda e, no fundo, não muda.",
+   "C": "Ele não vê o futuro como salvação. Fala em \"base fantástica de esperanças\".",
+   "D": "O tempo não resolve nada para ele: as decepções vêm de longe e continuam.",
+   "E": "O futuro não aparece como radioso. A ideia é que passado e presente se equivalem."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-24": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A cartola, a casaca e as roupas do menino indicam uma família de posses.",
+   "B": "As roupas e o portão situam a cena no século XIX.",
+   "C": "Os dois estão diante do portão, tocando a campainha. É o momento de passagem de um mundo a outro.",
+   "D": "Vê-se um homem adulto e um menino.",
+   "E": "O desenho mostra só o portão, com um pilar e um vaso de plantas. O interior do colégio não aparece, e nada lembra uma prisão."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-25": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O narrador reflete longamente sobre a memória. Não é irracional.",
+   "B": "O subtítulo fala em saudades, mas ele as chama de \"saudade hipócrita\" e diz que os \"felizes tempos\" são eufemismo. A relação com o passado é dupla.",
+   "C": "Não há otimismo: ele fala em decepções que vêm de longe.",
+   "D": "O trecho não trata de política nem de ideias republicanas.",
+   "E": "O texto é subjetivo e cheio de imagens, distante do método científico."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-26": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Concessão equivaleria a \"embora considere bem\", com ideia contrária ao que vem depois. Não é o caso.",
+   "B": "A reflexão não é a causa de a atualidade ser a mesma. Ela é o modo de chegar a essa percepção.",
+   "C": "A consequência seria o resultado de um fato anterior. A oração vem como ponto de partida.",
+   "D": "Finalidade indicaria um objetivo, com \"para\". Não há isso.",
+   "E": "\"Bem considerando\" equivale a \"se considerarmos bem\". É a condição para perceber que a atualidade é sempre a mesma."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-27": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"Encontrarás\" mantém a fala direta, em segunda pessoa.",
+   "B": "\"Vai encontrar\" está no presente. No discurso indireto com \"disse\", o presente passa ao pretérito imperfeito.",
+   "C": "\"Fosse encontrar\" é subjuntivo, usado para pedidos ou hipóteses. O pai faz uma afirmação.",
+   "D": "O presente \"vais\" passa a \"ia\", e a segunda pessoa vira primeira: \"Meu pai disse-me que eu ia encontrar o mundo\".",
+   "E": "\"Encontraste\" indica ação terminada e segunda pessoa. O aviso é sobre o que viria."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-28": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Onomatopeia imita sons. \"Pedra\" e \"caminho\" não imitam nenhum ruído.",
+   "B": "\"Tinha uma pedra\" e \"no meio do caminho\" voltam várias vezes, em ordens diferentes. A repetição faz o leitor tropeçar no mesmo obstáculo.",
+   "C": "O poema não imita outra obra com riso nem inverte papéis, como na carnavalização.",
+   "D": "A pedra não fala nem age como gente. Está parada no caminho.",
+   "E": "Não há ideias opostas em série. Há a mesma ideia repetida."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-29": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O poema experimenta com repetição, sintaxe e vocabulário simples. Esse direito permanente à pesquisa estética foi apontado por Mário de Andrade como conquista do Modernismo.",
+   "B": "A \"pedra\" pode ser lida como metáfora do obstáculo. A linguagem figurada não foi rejeitada.",
+   "C": "A Antropofagia propõe devorar a cultura estrangeira e recriá-la. O poema não trata disso.",
+   "D": "O poema tem tom grave (\"retinas tão fatigadas\"). Não é uma piada.",
+   "E": "Os versos brancos existiam muito antes do Modernismo."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-30": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"No meio do caminho\" lembra o começo da Divina comédia, de Dante, \"Nel mezzo del cammin\". Não há recusa da tradição.",
+   "B": "A escrita automática registra o que vem à mente, sem controle. O poema é muito calculado.",
+   "C": "\"Tinha uma pedra\", no sentido de \"havia\", e \"nunca me esquecerei que\", sem o \"de\", fogem da norma culta escrita. O poeta usa a língua falada de propósito.",
+   "D": "A pedra funciona como metáfora dos obstáculos da vida.",
+   "E": "A visão está presente: \"retinas tão fatigadas\" e a imagem da pedra."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-31": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A frase fala das mulheres brancas do Sul, e não do que pensavam os do Norte.",
+   "B": "Redpath achava que elas de fato não sabiam, não que fingissem.",
+   "C": "A frase explica o apoio das mulheres à escravidão, e não quando ela acabaria.",
+   "D": "O texto não diz que os historiadores mudaram de ideia por causa de Redpath. Eles concordaram com ele.",
+   "E": "\"That was how James Redpath explained white southern women's support for slavery\": elas apoiariam por não conhecer os horrores."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-32": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto não fala em permissão para assistir a leilões.",
+   "B": "Elas participaram de 30% das negociações. Não eram o maior grupo.",
+   "C": "Os relatos de viajantes já descreviam mulheres dando lances, mas só há pouco foram encontrados por Jones-Rogers. Até então, prevalecia a visão de Redpath.",
+   "D": "As mulheres iam bem vestidas, mas para comprar. O texto não diz que o leilão virava festa.",
+   "E": "68% é a soma indevida de 30% e 38%. O segundo número se refere só às vendas de mulheres escravizadas."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-33": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto não diz que elas escondiam o interesse econômico atrás de uma ideologia política.",
+   "B": "As leis atingiam as mulheres casadas. O texto não diz que nenhuma mulher do Sul podia ter outros bens.",
+   "C": "O texto não faz essa comparação sobre quem não tinha escravos.",
+   "D": "O texto não diz que mulheres ricas evitavam casar.",
+   "E": "Como a lei tirava os bens das casadas, mas abria exceção para escravos, a escravidão era para elas \"their ticket to economic freedom\". Os homens não dependiam disso, então as razões eram diferentes."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-34": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Os escravizados eram a propriedade que elas podiam manter e usar para lucrar. Com a abolição, perderam essa fonte de independência, que só recuperaram décadas depois.",
+   "B": "A liberdade de que o texto fala é econômica, não a folga do trabalho doméstico.",
+   "C": "O texto não diz que se igualavam aos homens. As leis continuavam a limitá-las.",
+   "D": "O texto não trata de liberdade moral.",
+   "E": "É verdade que oprimiam outras pessoas, mas a frase fala da liberdade que ganharam com isso."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-35": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O autor não diz que os russos foram treinados para esconder os desejos. Diz que muitos querem coisas diferentes.",
+   "B": "O problema apontado é achar que os dois povos são iguais nos desejos, e não \"separados, mas iguais\".",
+   "C": "O autor não fala da história da Rússia nem diz que os russos não entendem a liberdade.",
+   "D": "Os americanos tendem a \"mirror-image\" os russos, ou seja, a supor que eles querem o mesmo. O autor duvida disso.",
+   "E": "O texto não trata da disputa por poder no mundo."
+  },
+  "em": "2026-12-28"
+ },
  "v134-36": {
   "resposta": "A",
   "motivos": {
@@ -7,6 +392,259 @@
    "C": "O tom é de decepção com a diferença de visões (“depressing”). O texto não fala em medo nem em desconfiança.",
    "D": "Ele constata que muitos russos “just try to get by”. Descreve o comportamento, sem condená-los por não seguir valores americanos.",
    "E": "O texto diz o contrário de “never”: muitos buscam sua dose de autonomia “in some other, more limited way”."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-37": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto diz que muitas pessoas participarão de um júri, não a maioria.",
+   "B": "Os \"assizes\" surgiram para resolver disputas de terra e herança: doze homens diziam quem era \"the rightful owner or heir\".",
+   "C": "O julgamento por provações era usado para suspeitos de crimes, e não para disputas de herança.",
+   "D": "Depois de 1215, os \"assizes\" foram adaptados para decidir culpa e inocência.",
+   "E": "Eram homens do lugar que conheciam a disputa, e não especialistas nomeados pelo rei."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-38": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Quem afundava era considerado inocente. O texto não diz que essas pessoas costumavam se afogar.",
+   "B": "O texto não diz por quanto tempo a água ficaria abençoada.",
+   "C": "O método supunha que Deus protegia o inocente, mas o texto não mede a fé de quem o defendia.",
+   "D": "Quando a Igreja proibiu o clero de participar, \"the decision delegitimized the procedure\". Sem o padre para abençoar a água, o ritual perdia o sentido.",
+   "E": "Os painéis foram adaptados porque o outro método acabou, e não para fugir da extinção."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-39": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Não tem apoio. Em 1215 a Igreja proibiu o clero de participar das provações. O texto não diz que ela combatia o júri.",
+   "B": "Tem apoio: quem boiava era considerado culpado, e muitos crimes eram punidos com a morte.",
+   "C": "Tem apoio: os doze homens deviam chegar \"already knowing the facts of the case\".",
+   "D": "Tem apoio: na Inglaterra, os casos são hoje julgados mais por juízes sozinhos.",
+   "E": "Tem apoio: o método supunha que Deus protegia os inocentes, com a participação do padre."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-40": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Schrank não foi pago. Era \"deranged\", isto é, perturbado.",
+   "B": "Ele acreditava que o fantasma do presidente McKinley o havia mandado matar Roosevelt.",
+   "C": "O atentado ocorreu quando Roosevelt chegava a um evento à noite. A cidade não poderia ter acordado com a notícia naquela manhã.",
+   "D": "O texto não fala em conspiração. Schrank agiu sozinho.",
+   "E": "O tiro acertou o peito. O que segurou a bala foi o estojo de óculos e o discurso dobrado."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-41": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Tem apoio: Martin desarmou Schrank quando ele ia atirar pela segunda vez.",
+   "B": "Tem apoio: ele gritou para que não ferissem Schrank e mandou a polícia protegê-lo.",
+   "C": "Tem apoio: ele recusou o hospital porque não tossia sangue, sinal de que o pulmão não fora atingido.",
+   "D": "Tem apoio: ele avaliou com conhecimento de anatomia que podia falar.",
+   "E": "Não tem apoio. Os médicos decidiram não retirar a bala por ser mais perigoso. O texto não fala em tentativas de extração."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-42": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto não diz que todos se surpreenderam nem que ele se preocupou mais com Schrank do que consigo.",
+   "B": "O texto não fala de sorte.",
+   "C": "Ele subiu ao palco, mostrou a camisa com sangue e disse que \"it takes more than that to kill a bull moose\", o símbolo do seu partido. Transformou o tiro em propaganda.",
+   "D": "O conhecimento o ajudou a decidir falar, mas o que o salvou foi o estojo de óculos e o maço de papéis.",
+   "E": "Ele disse que a bala não o incomodava mais do que se estivesse no bolso do colete. Não fala em dor."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-43": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Tem apoio: os deuses inundam a Mesopotâmia para acabar com os humanos, como se só houvesse gente ali.",
+   "B": "É a que tem menos apoio. O texto diz que os deuses fizeram as pessoas de argila para trabalhar, e não à sua imagem, ideia que vem do Gênesis.",
+   "C": "Tem apoio: os humanos foram feitos para poupar os deuses menores do trabalho pesado.",
+   "D": "Tem apoio: os humanos saíram teimosos e irritantes, o que mostra um projeto mal feito.",
+   "E": "Tem apoio: Hea teve pena dos humanos e avisou Adrakhasis."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Tem apoio: fizeram pessoas a partir da argila.",
+   "B": "Tem apoio: criaram os humanos para livrar os deuses menores do trabalho penoso.",
+   "C": "O texto diz que a história foi registrada antes de o livro do Gênesis ser escrito. Não compara a idade das duas religiões.",
+   "D": "Tem apoio: Hea agiu contra a decisão dos outros, e no fim todos aceitaram Adrakhasis e lhe deram a imortalidade.",
+   "E": "Tem apoio: eles não previram os problemas que os humanos causariam nem perceberam a ajuda de Hea."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-45": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto não diz que foi a primeira vez que um deus falou com um humano.",
+   "B": "O texto não diz que Adrakhasis era o líder nem o mais rico.",
+   "C": "Ele não agiu sozinho: foi Hea quem o avisou e mandou construir o barco.",
+   "D": "Depois da enchente, ele soltou \"all his animals to repopulate the world\". Se foi preciso repovoar, os outros animais haviam morrido.",
+   "E": "Ele recebeu a imortalidade. O texto não diz que virou um deus."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-46": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A I está correta: a China é o maior comprador de commodities brasileiras desde 2009, e se ela cresce menos, compra menos. A II e a III têm erros.",
+   "B": "A II simplifica: a desindustrialização tem várias causas, como câmbio, juros e custos internos. A III também erra ao ligar a rota da seda aos BRICS.",
+   "C": "A III é falsa: a Nova Rota da Seda não foi criada para ligar a China aos membros do BRICS. Ela reúne muitos países, e o Brasil não aderiu a ela.",
+   "D": "A II é falsa: a concorrência chinesa pesa, mas não explica sozinha o processo.",
+   "E": "A II e a III não estão corretas, então só a I pode ser aceita."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-47": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A I é falsa: o Brasil cobrou a divulgação das atas, e não reagiu às críticas de Maduro às urnas brasileiras.",
+   "B": "A I é falsa. O motivo da posição brasileira foi a falta de transparência na apuração.",
+   "C": "A I é falsa, e a II e a III estão corretas.",
+   "D": "A II e a III estão corretas: a União Europeia não reconheceu o resultado sem os registros e criticou a repressão, e nove países latino-americanos pediram, em nota conjunta, a revisão e a publicação das atas.",
+   "E": "A I é falsa. O governo brasileiro pediu as atas antes de se posicionar."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Grande sertão: veredas foi publicado em 1956, e não em 1881.",
+   "B": "O encontro marcado, de Fernando Sabino, é também de 1956.",
+   "C": "Memórias póstumas de Brás Cubas saiu em livro em 1881. O vídeo de uma leitora americana, em maio de 2024, levou a obra ao topo das vendas.",
+   "D": "Os sertões foi publicado em 1902.",
+   "E": "Vidas secas foi publicado em 1938."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-49": {
+  "resposta": "D",
+  "motivos": {
+   "A": "As mulheres não podiam ocupar cargos nas magistraturas romanas.",
+   "B": "Havia sacerdotisas, como as vestais, mas os principais cargos religiosos eram dos homens, e também no cristianismo.",
+   "C": "As mulheres romanas livres eram cidadãs, mas não votavam nas assembleias.",
+   "D": "O pater familias tinha autoridade legal sobre a mulher, os filhos e os escravos, o que em sua forma mais antiga chegava ao direito de vida e morte.",
+   "E": "Algumas mulheres tiveram negócios, mas não controlavam as rotas de abastecimento do Mediterrâneo."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-50": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Os palestinos não patrocinaram a imigração judaica, eles se opuseram a ela. E o mandato sobre a Palestina era só britânico.",
+   "B": "O Livro Branco de 1939 limitou a imigração e a compra de terras por judeus. Grupos como o Irgun e o Lehi responderam com atentados contra os britânicos.",
+   "C": "No fim dos anos 1930 os árabes ainda eram ampla maioria na Palestina.",
+   "D": "A partilha não pacificou a região. A rejeição árabe e a criação de Israel levaram à guerra de 1948.",
+   "E": "Houve voluntários dos dois grupos no exército britânico, mas a Brigada Judaica era formada por judeus. Não houve uma luta conjunta que marcasse o período."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-51": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A Idade Média tinha comércio, com feiras, cidades e rotas no Mediterrâneo. Não houve ausência de atividade comercial.",
+   "B": "O mundo medieval também produziu saberes, como as universidades e o moinho. A ideia de estagnação é um preconceito.",
+   "C": "A conquista foi violenta, com guerras, escravização e conversão forçada. Não foi humanista.",
+   "D": "As navegações ibéricas foram conduzidas pelas coroas, com apoio da nobreza e do clero. Não houve revolução burguesa.",
+   "E": "As navegações ligaram a Europa, a África, a América e a Ásia. As histórias de povos antes separados passaram a se cruzar, o que inicia uma história mundial."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-52": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O trabalho era sobretudo de escravizados, mas havia homens livres em funções especializadas, como o mestre de açúcar e o feitor.",
+   "B": "O açúcar era produzido no próprio engenho, no campo. A cidade servia ao comércio e à administração.",
+   "C": "Os indígenas foram a principal mão de obra dos primeiros engenhos, no século XVI.",
+   "D": "As moendas também eram movidas por água e por animais, como bois e cavalos.",
+   "E": "Os engenhos ficavam sobretudo no litoral, perto dos portos. O avanço para o interior se deveu mais ao gado e à mineração."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-53": {
+  "resposta": "E",
+  "motivos": {
+   "A": "D. Pedro I dissolveu a Assembleia em novembro de 1823. A Constituição foi outorgada por ele em 1824.",
+   "B": "A disputa entre oligarquias de São Paulo e Minas é da Primeira República, décadas depois.",
+   "C": "Montesquieu propôs três poderes. O quarto, moderador, veio das ideias de Benjamin Constant.",
+   "D": "O Poder Moderador não favorecia o Nordeste. A região se revoltou contra a Constituição na Confederação do Equador, em 1824.",
+   "E": "O Poder Moderador, exclusivo do imperador, permitia dissolver a Câmara, escolher senadores e nomear ministros. Concentrava a autoridade e enfraquecia as elites das províncias."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-54": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Em 1974 a oposição, o MDB, venceu a maioria das disputas para o Senado. Não foi derrotada.",
+   "B": "A reação mais forte foi o ato ecumênico na Catedral da Sé, em São Paulo. Não houve grandes manifestações em várias capitais.",
+   "C": "As medidas são reais, mas os grupos guerrilheiros já haviam sido destruídos até meados dos anos 1970.",
+   "D": "A partir de 1977 os estudantes voltaram às ruas, a UNE foi reconstruída em 1979, e a campanha pela anistia levou à lei daquele ano.",
+   "E": "As greves do ABC tinham como motivo os salários, corroídos pela inflação. PCB e PCdoB estavam na ilegalidade havia décadas."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-56": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Falta a II: a vida voltada para a produção e o consumo ignorou que os recursos naturais acabam.",
+   "B": "A I está correta, mas não é a única: a II e a III também estão.",
+   "C": "Falta a III: a crise ambiental resulta do modo como a técnica foi usada sobre a natureza.",
+   "D": "Falta a I: a confiança na ciência levou à crença de que a natureza podia ser dominada.",
+   "E": "As três estão corretas. A crença no domínio da natureza, a vida voltada ao consumo e os efeitos ambientais da técnica formam uma sequência."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-57": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Está incorreta. A agricultura empresarial concentra terras. Os assentamentos vieram de políticas de colonização e reforma agrária, e não da expansão das grandes empresas.",
+   "B": "Está correta: os projetos de migração levaram gente à região e aumentaram a pressão sobre a floresta.",
+   "C": "Está correta: os incentivos fiscais estimularam a criação de gado em grandes áreas desmatadas.",
+   "D": "Está correta: rodovias como a Transamazônica abriram caminho para a ocupação e a derrubada.",
+   "E": "Está correta: o arco do desmatamento é a faixa em que a agropecuária avança sobre a floresta."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-58": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Muda para melhor: valorizar o uso, e não a compra, reduz o consumo de recursos.",
+   "B": "Muda para melhor: o transporte coletivo reduz o número de carros e as emissões.",
+   "C": "É a exceção. Uma política natalista aumenta a população, e com ela o consumo de recursos e a pressão sobre a natureza.",
+   "D": "Muda para melhor: fontes limpas reduzem o efeito estufa.",
+   "E": "Muda para melhor: produtos duráveis geram menos lixo e menos produção."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-59": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A queda da natalidade freia o crescimento das metrópoles, não o acelera.",
+   "B": "As cidades de regiões que recebiam migrantes, como as do Centro-Oeste, cresceram mais depressa que as metrópoles, cujo ritmo diminuiu desde os anos 1980.",
+   "C": "As periferias cresceram mais que os centros, mas isso não trouxe melhora automática dos indicadores sociais. Faltaram serviços e infraestrutura.",
+   "D": "As cidades médias cresceram mais que as metrópoles e atraíram empresas.",
+   "E": "Metrópoles como São Paulo e Rio de Janeiro passaram a crescer menos que a média do país, com queda da migração."
+  },
+  "em": "2026-12-28"
+ },
+ "v134-60": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Os investimentos se concentraram no litoral, nas Zonas Econômicas Especiais. O interior ficou para trás.",
+   "B": "A China exportava mais do que importava e acumulou dólares, usados em reservas e em novos investimentos.",
+   "C": "A terra não virou propriedade individual. As famílias passaram a ter o direito de uso, e as exportações cresceram pela indústria.",
+   "D": "Os preços baixos vinham dos salários baixos, e a produção era voltada para a exportação.",
+   "E": "A abertura fez o contrário: atraiu capital estrangeiro com incentivos fiscais nas zonas especiais."
   },
   "em": "2026-12-28"
  }
