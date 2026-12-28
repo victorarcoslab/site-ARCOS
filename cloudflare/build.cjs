@@ -14,6 +14,13 @@ for (const line of read('_redirects').trim().split(/\r?\n/)) {
   catalog[path] = url.href
 }
 const html = read('public/index.html')
+const vestPapers=JSON.parse(html.split('const examLists=')[1].split('\n')[0]).medicina
+for(const [i,p] of vestPapers.entries()){
+ if(!p.respostas)continue
+ const url=new URL(p.prova)
+ assert(url.protocol==='https:' && !url.username && !url.password && !url.port && url.pathname.endsWith('.pdf'))
+ catalog['/cadernos/vest-'+i+'.pdf']=i===0?[url.href,'https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf']:url.href
+}
 const bank = read('public/'+html.match(/src="\/(acervo-[a-f0-9]+\.js)"/)[1])
 const {books,topics} = JSON.parse(bank.slice(bank.indexOf('{'),bank.lastIndexOf('}')+1))
 for (const book of books) assert(catalog['/cadernos/'+book.id+'.pdf'], 'Caderno ausente: '+book.id)

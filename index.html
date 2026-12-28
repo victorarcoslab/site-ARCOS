@@ -428,7 +428,29 @@ button.primary:hover:not(:disabled),header .actions .primary:hover{background:va
 #vTopics .vOpts .good{background:var(--acid);color:var(--ink);border-color:#31734e}
 #vTopics .vOpts .bad{background:#ffe2d6;color:#882b10;border-color:#ba4a24}
 #vTopics .vOpts button:disabled{opacity:1}
-#vTopics iframe{width:100%;height:58vh;border:1px solid var(--line);border-radius:12px;margin-top:12px}
+#vTopics .vNative{max-width:820px;margin-inline:auto}
+#vTopics .vNative h2{margin:22px 0 6px}
+#vTopics .vMeta,#vTopics .vOriginal{color:#51665e;font-size:14px;line-height:1.5}
+#vTopics .vOriginal{display:inline-block;margin-top:20px;text-underline-offset:4px}
+#vTopics .vBody{margin:22px 0 0;border-top:1px solid var(--line);padding-top:18px;font:400 17px/1.7 system-ui,sans-serif;color:#20372f}
+#vTopics .vBody p{margin:0 0 16px;font:inherit;color:inherit;max-width:none;white-space:pre-line}
+#vTopics .vBody aside{border-left:3px solid #7fa889;padding:14px 19px 1px;background:#f5f7f2;margin-bottom:20px}
+#vTopics .vBody h3{font:650 16px/1.4 system-ui,sans-serif;margin:24px 0 12px}
+#vTopics .vBody canvas{width:100%;height:auto;display:block;max-width:680px;margin:0 auto}
+#vTopics .vBody .vOpts{display:grid;gap:10px}
+#vTopics .vBody .vOpts button{width:100%;height:auto;display:flex;align-items:flex-start;text-align:left;gap:14px;color:var(--ink);font:400 16px/1.55 system-ui,sans-serif;padding:15px;border:1px solid #cedbd3;border-radius:14px;background:#fff;white-space:normal}
+#vTopics .vBody .vOpts button span{flex:1;min-width:0;padding:3px 0}
+#vTopics .vBody .vOpts button b{display:grid;place-items:center;flex:0 0 32px;height:32px;font:650 15px system-ui;border-radius:50%;background:#ecf2ee;color:var(--ink)}
+#vTopics .vBody button:is(:focus-visible,:hover):enabled{border-color:#26604b;box-shadow:0 0 0 1px #26604b}
+#vTopics .vBody .vOpts .good{border-color:#47835f;background:#eef9e4}
+#vTopics .vBody .vOpts .good b{color:white;background:#22604c}
+#vTopics .vBody .vOpts .bad{background:#fff3eb;border-color:#c56646}
+#vTopics .vBody .vOpts .bad b{background:#9d411f;color:white}
+#vTopics .vBody .vShort{display:flex;gap:7px}
+#vTopics .vBody .vShort button{width:auto;padding:5px}
+#vTopics .vFile{cursor:pointer;text-decoration:underline;font-size:15px}
+@media(max-width:540px){#vTopics .vBody .vOpts:not(.vShort) button{padding:11px;gap:10px}#vTopics .vBody{font-size:16px}#vTopics .vBody .vShort button{padding:3px}}
+
 #vTopics .vRunActions{justify-content:space-between;margin-top:14px}
 #vTopics .vRunActions button{margin:0}
 #vTopics select{max-width:100%;margin:8px 0}
@@ -2486,26 +2508,259 @@ function vLesson(l){
  const sources=[...new Set(l.items.map(q=>q.paper))].map(p=>outLink(p.instituicao+' '+p.ano+' · '+p.etapa,p.prova)).join('')
  el('vTopics').innerHTML='<article class="lessonArticle"><button class="textlink" onclick="vGo(&quot;temas&quot;)">← Todos os assuntos</button><h2>'+esc(l.title)+'</h2><p>'+esc(l.lead)+'</p><small>'+seen+' de '+l.items.length+' respondidas · '+l.count+' cadernos</small>'+go+'<h3>'+esc(l.sub)+'</h3><p>'+esc(l.body)+'</p><div class="exemplo"><b>Exemplo</b><br>'+esc(l.example)+'</div><div class="alerta"><b>Atenção na prova</b><br>'+esc(l.trap)+'</div><h3>Cadernos oficiais</h3><div class="refs">'+sources+'</div>'+go+'</article>'
 }
+function vBookStart(i){
+ const p=examLists[examArea][i], index=examLists.medicina.findIndex(b=>b.prova===p.prova)
+ const [, ,pages,spanish]=vCatalog.find(row=>row[0]===index)
+ const items=Array.from(p.respostas,(answer,j)=>{
+  const n=(p.inicio||1)+j,alt=index<6?n-11:n-1
+  return {paper:p,index,n,j,page:pages[j],altPage:spanish[alt],language:!!spanish[alt],id:index+'-'+n}
+ }).filter(q=>p.respostas[q.j]!=='X')
+ vSession={l:{id:'provas',title:p.instituicao+' · '+p.ano},items,at:0,hits:0,graded:false}
+ el('vBooks').hidden=true;el('vTopics').hidden=false
+ vQuestion()
+}
+function vJump(k){
+ const s=vSession
+ if(s.graded||k<0||k>=s.items.length)return
+ const item=s.items.splice(k,1)[0]
+ s.items.splice(s.at,0,item)
+ vQuestion()
+}
 function vStart(id){
  const l=vIndex().find(l=>l.id===id)
  const items=l.items.slice().sort((a,b)=>Number(vSeen(a))-Number(vSeen(b))||(vCache[a.id]?.ok||0)-(vCache[b.id]?.ok||0))
  vSession={l,items,at:0,hits:0,graded:false}
  vQuestion()
 }
+// Coordinates in PDF points. Keep each column in reading order.
+function vestLines(items,w,h,page,index){
+ const words=items.filter(x=>x.str?.trim()).map(x=>({x:x.transform[4],y:h-x.transform[5],s:x.str.trim().replace(/\u00ad/g,''),size:x.height||10,end:x.transform[4]+x.width})).filter(x=>x.y>h*.042&&x.y<h*.961&&x.x>=0&&x.x<w)
+ const wide=words.filter(x=>x.x<w*.42&&x.end>w*.56&&x.s.length>10).length
+ const columns=index<=3||(!wide&&index<6&&words.some(x=>x.x>=w*.49&&x.x<w*.62&&/^(?:quest|[a-e]\)|\([a-e]\))/i.test(x.s)))
+ const out=[]
+ for(let c=0;c<(columns?2:1);c++){
+  const col=words.filter(x=>!columns||Number(x.x>=w*.496)===c).sort((a,b)=>a.y-b.y)
+  const rows=[]
+  for(const word of col){
+   let r=rows.at(-1)
+   if(!r||word.y-r.y>Math.max(2,word.size*.28)){r={page,c,w,h,y:word.y,x:word.x,left:columns?c*w/2:0,right:columns?(c+1)*w/2:w,words:[]};rows.push(r)}
+   r.words.push(word)
+  }
+  for(const r of rows){
+   r.words.sort((a,b)=>a.x-b.x)
+   r.x=r.words[0].x;r.size=Math.max(...r.words.map(x=>x.size))
+   r.s=r.words.map((x,i)=>((i&&x.x-r.words[i-1].end>1.1)?' ':'')+x.s).join('').replace(/\s+/g,' ').trim()
+   if(/Concurso Vestibular FUVEST|^Vestibular de Medicina|^LC\s*[\-–]|^CH\s*[\-–]|^CN\s*[\-–]|^MT\s*[\-–]|^CADERNO \d+|^Página \d+ de /i.test(r.s))continue
+   const label=r.s.replace(/\s/g,'').match(/^(?:quest[aã]o(?:n[º°.]?)?)?0*(\d{1,3})[.):-]?$/i)
+   if(label&&(r.x-r.left<w*.18||/quest/i.test(r.s))&&(/quest/i.test(r.s)||index<=3&&r.size>=8))r.n=Number(label[1])
+   out.push(r)
+  }
+ }
+ return out
+}
+function vestSplit(rows,n,count,pg){
+ const letters='ABCDE'.slice(0,count)
+ const start=rows.findIndex(r=>r.n===n&&(!pg||r.page===pg))
+ if(start<0)return null
+ const first=rows[start]
+ let end=rows.findIndex((r,i)=>i>start&&(r.n===n+1||/^.{0,35}para (?:responder )?[aà]s quest[oõ]es/i.test(r.s)))
+ if(end<0)end=rows.length
+ const section=rows.slice(start+1,end)
+ const marks=[]
+ for(let j=0;j<section.length;j++){
+  const r=section[j],m=r.s.match(/^(?:\(\s*([a-e])\s*\)|([a-e])\)|([A-E])(?:\s+|$))\s*/i)
+  if(!m||r.x-r.left>r.w*.19)continue
+  const key=(m[1]||m[2]||m[3]).toUpperCase()
+  if(m[3]&&m[3]!==key)continue
+  if(key==='A'&&marks.length===1&&(!m[3]||r.words[0]?.s==='A'||!marks[0].punct&&r.s.startsWith('A ')))marks.length=0
+  if(m[3]&&marks[0]?.punct)continue
+  if(key!==letters[marks.length])continue
+  marks.push({j,skip:m[0].length,punct:!m[3]})
+  if(marks.length===count)break
+ }
+ const support=rows.findLastIndex((r,i)=>i<start&&/para (?:responder )?[aà]s quest[oõ]es/i.test(r.s))
+ let intro=[]
+ if(support>=0){
+  const nums=rows[support].s.match(/\d+/g)?.map(Number)||[]
+  if(n>=nums[0]&&n<=nums.at(-1)){
+   const stop=rows.findIndex((r,i)=>i>support&&r.n===nums[0])
+   if(stop>support)intro=rows.slice(support,stop)
+  }
+ }
+ const boundary=rows[end]
+ const blocks=[]
+ function fragment(from,until){
+  const parts=[]
+  for(const r of rows.slice(from,until)){
+   let last=parts.at(-1)
+   if(!last||last.page!==r.page||last.c!==r.c){last={page:r.page,c:r.c,left:r.left,right:r.right,top:r.y-r.size-3,bottom:r.h*.955,lines:[]};parts.push(last)}
+   last.lines.push(r)
+  }
+  const next=rows[until],last=parts.at(-1)
+  if(last&&next&&next.page===last.page&&next.c===last.c)last.bottom=next.y-next.size-4
+  return parts
+ }
+ if(marks.length!==count){
+  if(!boundary||!section.length)return null
+  return {first,intro,scan:fragment(start,end)}
+ }
+ const prompt=section.slice(0,marks[0].j)
+ for(const [i,m] of marks.entries()){
+  const until=marks[i+1]?.j??section.length
+  const lines=section.slice(m.j,until)
+  const text=[lines[0].s.slice(m.skip),...lines.slice(1).map(r=>r.s)].join(' ').trim()
+  blocks.push({text,parts:fragment(start+1+m.j,start+1+until)})
+ }
+ return {first,intro,prompt,parts:fragment(start,start+1+marks[0].j),blocks}
+}
+
+const vDocs=new Map()
+async function vLoad(index){
+ if(vDocs.has(index))return vDocs.get(index)
+ const job=(async()=>{
+  const lib=await (pdfLib??=import(pdfBase+'pdf.min.mjs'))
+  lib.GlobalWorkerOptions.workerSrc=pdfBase+'pdf.worker.min.mjs'
+  const p=examLists.medicina[index]
+  for(const url of ['/cadernos/vest-'+index+'.pdf',p.prova,...(index===0?['https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf']:[])]){
+   try{
+    const res=await fetch(url,{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(22000)})
+    if(!res.ok||res.headers.get('content-type')?.includes('text/html'))continue
+    const data=new Uint8Array(await res.arrayBuffer())
+    if(!new TextDecoder().decode(data.slice(0,900)).includes('%PDF-'))continue
+    return {pdf:await lib.getDocument({data,isEvalSupported:false}).promise,pages:new Map()}
+   }catch{}
+  }
+  throw Error('Fonte indisponível')
+ })()
+ vDocs.set(index,job)
+ if(vDocs.size>2)vDocs.delete(vDocs.keys().next().value)
+ try{return await job}catch(e){vDocs.delete(index);throw e}
+}
+async function vReadQuestion(q,pg,doc){
+ const {index,n,paper}=q,count=paper.alternativas||5
+ const get=async num=>{
+  if(num<1||num>doc.pdf.numPages)return []
+  if(!doc.pages.has(num)){
+   const page=await doc.pdf.getPage(num),v=page.getViewport({scale:1}),list=await page.getTextContent()
+   doc.pages.set(num,vestLines(list.items,v.width,v.height,num,index))
+  }
+  return doc.pages.get(num)
+ }
+ let page=pg
+ if(!page){
+  for(let k=2;k<=doc.pdf.numPages;k++){
+   const lines=await get(k)
+   if(lines.some(r=>r.n===n)){page=k;break}
+  }
+ }
+ if(!page)return null
+ const around=await Promise.all([page-1,page,page+1].map(get))
+ let rows=around.flat()
+ // The second language starts a new numbering sequence in the same booklet.
+ const cut=rows.findIndex((r,i)=>i>=around[0].length+around[1].length&&r.n&&r.n<=n&&/quest/i.test(r.s))
+ if(cut>0)rows=rows.slice(0,cut)
+ const lastOnPage=n===(paper.inicio||1)+paper.respostas.length-1||q.language&&(n===5||n===20)
+ if(lastOnPage)rows=around.slice(0,2).flat()
+ const result=vestSplit(rows,n,count,page)
+ if(result)result.page=page
+ return result
+}
+function vTextLines(lines){
+ const paragraphs=[]
+ for(let i=0;i<lines.length;i++){
+  const r=lines[i],last=lines[i-1]
+  if(!last||r.y-last.y>r.size*1.63||/^(?:Disponível em|Fonte:|Texto [IVX]+$|Considerando|Com base|De acordo|Assinale|Segundo o texto)/i.test(r.s)||r.size<last.size*.8||r.size>last.size*1.22)paragraphs.push([])
+  paragraphs.at(-1).push(r.s)
+ }
+ return paragraphs.map(p=>'<p>'+esc(p.join(' '))+'</p>').join('')
+}
+function vVisual(parts){
+ return parts.some(part=>{
+  const a=part.lines
+  return a.some((r,i)=>i&&r.y-a[i-1].y>34||/[∫√∑∏≠≤≥]|�|[\uE000-\uF8FF]/.test(r.s)||r.words.some(w=>w.size<r.size*.68))||part.bottom-a.at(-1).y>38&&part.bottom<part.lines[0].h*.95
+ })
+}
+async function vPictures(host,parts,doc,title){
+ for(const part of parts){
+  if(!host.isConnected)return
+  const page=await doc.pdf.getPage(part.page),scale=2.25,view=page.getViewport({scale})
+  const left=part.left+(part.left?1:10),top=Math.max(0,part.top),width=part.right-left-3,height=Math.max(15,part.bottom-top)
+  const c=document.createElement('canvas')
+  c.width=Math.ceil(width*scale);c.height=Math.ceil(height*scale)
+  c.setAttribute('role','img');c.setAttribute('aria-label',title)
+  await page.render({canvasContext:c.getContext('2d'),viewport:view,transform:[1,0,0,1,-left*scale,-top*scale]}).promise
+  host.appendChild(c)
+ }
+}
+async function vFill(host,q,pg,doc){
+ const url=host.querySelector('.vOriginal')
+ const body=host.querySelector('.vBody')
+ try{
+  doc=doc||await vLoad(q.index)
+  const data=await vReadQuestion(q,pg,doc)
+  if(!host.isConnected)return
+  if(!data)throw Error('Separação indisponível')
+  url.href=q.paper.prova+'#page='+data.page
+  body.innerHTML=''
+  const count=q.paper.alternativas||5
+  const letters='ABCDE'.slice(0,count)
+  if(data.intro.length)body.innerHTML='<aside>'+vTextLines(data.intro)+'</aside>'
+  if(data.scan)await vPictures(body,data.scan,doc,'Enunciado e alternativas da questão '+q.n)
+  else{
+   const visual=vVisual(data.parts)||!data.prompt.length
+   if(visual)await vPictures(body,data.parts,doc,'Enunciado original com elementos gráficos da questão '+q.n)
+   else body.insertAdjacentHTML('beforeend',vTextLines(data.prompt))
+  }
+  const list=document.createElement('div')
+  list.className='vOpts'+(data.scan?' vShort':'')
+  body.insertAdjacentHTML('beforeend','<h3>Marque sua resposta</h3>')
+  body.appendChild(list)
+  for(const [i,a] of Array.from(letters).entries()){
+   const b=document.createElement('button')
+   b.type='button';b.dataset.choice=a;b.disabled=true
+   b.innerHTML='<b>'+a+'</b>'
+   list.append(b)
+   if(!data.scan){
+    const option=data.blocks[i],span=document.createElement('span')
+    b.append(span)
+    if(!option.text||vVisual(option.parts))await vPictures(span,option.parts,doc,'Alternativa '+a)
+    else span.textContent=option.text
+   }
+   b.onclick=()=>{if(host.isConnected)vGrade(a)}
+  }
+  for(const b of list.children)b.disabled=false
+  body.setAttribute('aria-busy','false')
+ }catch(e){
+  if(!host.isConnected)return
+  body.setAttribute('aria-busy','false')
+  body.innerHTML='<p>Não foi possível separar esta questão com segurança. Tente novamente ou selecione o caderno original no seu dispositivo.</p><button type="button" class="shortbtn">Tentar novamente</button> <label class="vFile">Selecionar PDF<input type="file" accept="application/pdf" hidden></label>'
+  body.querySelector('button').onclick=()=>vQuestion()
+  body.querySelector('input').onchange=async ev=>{
+   const file=ev.target.files[0];if(!file)return
+   try{
+    const lib=await (pdfLib??=import(pdfBase+'pdf.min.mjs'))
+    lib.GlobalWorkerOptions.workerSrc=pdfBase+'pdf.worker.min.mjs'
+    const local={pdf:await lib.getDocument({data:new Uint8Array(await file.arrayBuffer()),isEvalSupported:false}).promise,pages:new Map()}
+    vDocs.set(q.index,Promise.resolve(local))
+    await vFill(host,q,pg,local)
+   }catch{body.querySelector('p').textContent='Não foi possível ler esse arquivo.'}
+  }
+ }
+}
+
 function vQuestion(){
  const s=vSession,q=s.items[s.at],p=q.paper
  s.graded=false
  const page=q.language&&vLang==='espanhol'?q.altPage:q.page
  const url=p.prova+(page?'#page='+page:'')
  const lang=q.language?'<select aria-label="Língua estrangeira" onchange="vLang=this.value;vQuestion()"><option value="respostas">Inglês</option><option value="espanhol" '+(vLang==='espanhol'?'selected':'')+'>Espanhol</option></select>':''
- el('vTopics').innerHTML='<article class="lessonArticle"><button class="textlink" onclick="vDisplay(vSession.l.id)">← Voltar à revisão</button><small>'+esc(s.l.title)+' · '+(s.at+1)+' de '+s.items.length+'</small><progress max="'+s.items.length+'" value="'+s.at+'"></progress><h2>Questão '+q.n+'</h2><p>'+esc(p.instituicao+' '+p.ano+' · '+p.etapa)+(page?' · Página '+page+' do PDF':'')+'</p>'+lang+'<div><a class="vPdf" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">Abrir questão no caderno ↗</a></div><details><summary>Ver PDF aqui</summary></details><h3>Marque sua resposta</h3><div class="vOpts">'+Array.from('ABCDE'.slice(0,p.alternativas||5),a=>'<button onclick="vGrade(this.textContent)">'+a+'</button>').join('')+'</div><div class="vResult" role="status"></div><div class="vRunActions"><span>Acertos no treino · '+s.hits+'</span><button class="primary" id="vContinue" hidden onclick="vNext()">Próxima →</button></div></article>'
- const details=el('vTopics').querySelector('details')
- details.ontoggle=()=>{if(details.open&&!details.querySelector('iframe'))details.insertAdjacentHTML('beforeend','<iframe loading="lazy" title="Caderno oficial" src="'+esc(url)+'"></iframe>')}
+ el('vTopics').innerHTML='<article class="lessonArticle vNative"><button class="textlink" onclick="vDisplay(vSession.l.id)">← '+(s.l.id==='provas'?'Voltar às provas':'Voltar à revisão')+'</button><small>'+esc(s.l.title)+' · '+(s.at+1)+' de '+s.items.length+'</small><progress max="'+s.items.length+'" value="'+s.at+'"></progress><h2>Questão '+q.n+'</h2><div class="vMeta">'+esc(p.instituicao+' · '+p.ano+' · '+p.etapa)+'</div>'+lang+(s.l.id==='provas'?'<select aria-label="Ir para questão" onchange="vJump(Number(this.value))">'+s.items.map((v,k)=>k<s.at?'':'<option value="'+k+'">Questão '+v.n+'</option>').join('')+'</select>':'')+'<div class="vBody" aria-busy="true"><p role="status">Carregando enunciado e alternativas…</p></div><div class="vResult" role="status"></div><div class="vRunActions"><span>Acertos no treino · '+s.hits+'</span><button class="primary" id="vContinue" hidden onclick="vNext()">Próxima →</button></div><a class="vOriginal" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">Consultar prova original ↗</a></article>'
+ vFill(el('vTopics').querySelector('.vNative'),q,page)
  el('vTopics').scrollIntoView({block:'start'})
 }
 function vGrade(letter){
  const s=vSession
- if(!s||s.graded)return
+ if(!s||s.graded||!s.items[s.at])return
  const q=s.items[s.at],p=q.paper,answer=p[q.language?vLang:'respostas'][q.j],ok=answer===letter
  s.graded=true;if(ok)s.hits++
  vCache[q.id]={ok:Number(ok)}
@@ -2513,10 +2768,10 @@ function vGrade(letter){
  const box=el('vTopics')
  for(const b of box.querySelectorAll('.vOpts button')){
   b.disabled=true
-  if(b.textContent===answer)b.className='good'
-  else if(b.textContent===letter)b.className='bad'
+  if(b.dataset.choice===answer)b.className='good'
+  else if(b.dataset.choice===letter)b.className='bad'
  }
- const lang=box.querySelector('select');if(lang)lang.disabled=true
+ for(const select of box.querySelectorAll('select'))select.disabled=true
  box.querySelector('.vResult').innerHTML=(ok?'Correta!':'Você marcou '+letter+'. Resposta correta: '+answer+'.')+' '+outLink('Conferir gabarito',p.gabarito)+(vSaved?'':' · Progresso não salvo.')
  box.querySelector('.vRunActions span').textContent='Acertos no treino · '+s.hits
  el('vContinue').hidden=false
@@ -2556,7 +2811,7 @@ function renderExams(){
  const school=el('vestSchool').value,year=el('vestYear').value
  const cards=examLists[examArea].map((p,i)=>{
   if(school&&school!==p.instituicao||year&&year!==p.ano)return ''
-  return '<article><small>'+esc(p.ano)+' · '+esc(p.etapa)+'</small><h2>'+esc(p.instituicao)+'</h2><p>'+esc(p.descricao)+'</p><div class="vLinks">'+examLinks(p)+'</div>'+(p.respostas?'<button class="primary" onclick="openExamSheet('+i+')">Responder · '+p.respostas.length+' questões</button>':'')+'</article>'
+  return '<article><small>'+esc(p.ano)+' · '+esc(p.etapa)+'</small><h2>'+esc(p.instituicao)+'</h2><p>'+esc(p.descricao)+'</p><div class="vLinks">'+examLinks(p)+'</div>'+(p.respostas?'<button class="primary" onclick="vBookStart('+i+')">Resolver no site</button><button class="textlink" onclick="openExamSheet('+i+')">Usar só o cartão de respostas</button>':'')+'</article>'
  }).filter(Boolean)
  el('vestCount').textContent=cards.length+(cards.length===1?' material':' materiais')
  el('vestCards').innerHTML=cards.join('')||'<p>Nenhuma prova nessa combinação. <button class="textlink" onclick="showExams(examArea+&quot;-provas&quot;)">Limpar filtros</button></p>'

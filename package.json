@@ -6,8 +6,7 @@
     "@netlify/database": "latest",
     "@netlify/functions": "latest",
     "@netlify/identity": "latest",
-    "esbuild": "^0.25.12",
-    "pdfjs-dist": "4.10.38"
+    "esbuild": "^0.25.12"
   },
   "scripts": {
     "build": "node cloudflare/build.cjs",
