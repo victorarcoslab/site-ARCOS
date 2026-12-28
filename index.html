@@ -2512,13 +2512,15 @@ function vLesson(l){
  const sources=[...new Set(l.items.map(q=>q.paper))].map(p=>outLink(p.instituicao+' '+p.ano+' · '+p.etapa,p.prova)).join('')
  el('vTopics').innerHTML='<article class="lessonArticle"><button class="textlink" onclick="vGo(&quot;temas&quot;)">← Todos os assuntos</button><h2>'+esc(l.title)+'</h2><p>'+esc(l.lead)+'</p><small>'+seen+' de '+l.items.length+' respondidas · '+l.count+' cadernos</small>'+go+'<h3>'+esc(l.sub)+'</h3><p>'+esc(l.body)+'</p><div class="exemplo"><b>Exemplo</b><br>'+esc(l.example)+'</div><div class="alerta"><b>Atenção na prova</b><br>'+esc(l.trap)+'</div><h3>Cadernos oficiais</h3><div class="refs">'+sources+'</div>'+go+'</article>'
 }
-function vBookStart(i){
+function vBookStart(i,number){
  const p=examLists[examArea][i], index=examLists.medicina.findIndex(b=>b.prova===p.prova)
  const [, ,pages,spanish]=vCatalog.find(row=>row[0]===index)
  const items=Array.from(p.respostas,(answer,j)=>{
   const n=(p.inicio||1)+j,alt=index<6?n-11:n-1
   return {paper:p,index,n,j,page:pages[j],altPage:spanish[alt],language:!!spanish[alt],id:index+'-'+n}
  }).filter(q=>p.respostas[q.j]!=='X')
+ const offset=items.findIndex(q=>q.n===number)
+ if(offset>0)items.push(...items.splice(0,offset))
  vSession={l:{id:'provas',title:p.instituicao+' · '+p.ano},items,at:0,hits:0,graded:false}
  el('vBooks').hidden=true;el('vTopics').hidden=false
  vQuestion()
@@ -2526,8 +2528,8 @@ function vBookStart(i){
 function vJump(k){
  const s=vSession
  if(s.graded||k<0||k>=s.items.length)return
- const item=s.items.splice(k,1)[0]
- s.items.splice(s.at,0,item)
+ if(s.l.id==='provas')s.items.push(...s.items.splice(s.at,k-s.at))
+ else s.items.splice(s.at,0,s.items.splice(k,1)[0])
  vQuestion()
 }
 function vStart(id){
@@ -2820,7 +2822,7 @@ function vNext(){
 }
 
 function showExams(path){
- const [area,part='temas']=path.split('-')
+ const [area,part='temas',paperId,questionNumber]=path.split('-')
  if(examArea!==area||part==='temas')vFilter='Todos'
  vRead()
  examArea=area
@@ -2835,6 +2837,10 @@ function showExams(path){
   el(id).onchange=renderExams
  }
  vDisplay(part)
+ if(part==='provas'&&/^\d+$/.test(paperId)&&/^\d+$/.test(questionNumber)){
+  const exam=examLists[area][Number(paperId)]
+  if(exam?.respostas&&/^[ABCDE]$/.test(exam.respostas[Number(questionNumber)-(exam.inicio||1)]||''))vBookStart(Number(paperId),Number(questionNumber))
+ }
  if(part!=='temas'&&location.protocol!=='file:')history.replaceState(null,'',location.pathname+location.search+'#'+path)
 }
 function examLinks(p){

@@ -20,3 +20,8 @@ assert(html.includes("copy.innerHTML=vTextLines(data.prompt)"))
 assert(!html.includes('Ver PDF aqui'))
 assert(html.includes('b.dataset.choice===answer')&&html.includes('vBookStart('))
 console.log('Questões nativas OK: colunas, continuação, quatro e cinco alternativas, idioma e limites')
+
+const jump=html.slice(html.indexOf('function vJump('),html.indexOf('// Coordinates in PDF points.'))
+const session={l:{id:'provas'},items:[1,2,3,4,5,6,7,8,9,10],at:0,graded:false}
+Function('vSession','vQuestion',jump+';vJump(7)')(session,()=>{})
+assert.deepEqual(session.items,[8,9,10,1,2,3,4,5,6,7])
