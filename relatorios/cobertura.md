@@ -1,19 +1,19 @@
 # Cobertura das questões em texto
 
-Gerado por `node ferramentas/cobertura.cjs`. Pronta significa enunciado, alternativas e recursos conferidos com o original, exibidos sem PDF. O total conta registros do catálogo. Entre as prontas há 10.217 questões diferentes; as demais se repetem em outro caderno.
+Gerado por `node ferramentas/cobertura.cjs`. Pronta significa enunciado, alternativas e recursos conferidos com o original, exibidos sem PDF. O total conta registros do catálogo. Entre as prontas há 10.277 questões diferentes; as demais se repetem em outro caderno.
 
 | Modalidade | Cadernos | Questões | Prontas | Pendentes |
 |---|---:|---:|---:|---:|
 | Concursos | 188 | 8.440 | 7.632 | 808 |
-| Vestibulares | 53 | 3.115 | 2.614 | 501 |
-| **Total** | 241 | 11.555 | 10.246 | 1.309 |
+| Vestibulares | 54 | 3.175 | 2.674 | 501 |
+| **Total** | 242 | 11.615 | 10.306 | 1.309 |
 
 As áreas de vestibular compartilham cadernos. Não some as linhas abaixo.
 
 | Área | Cadernos | Questões | Prontas | Pendentes |
 |---|---:|---:|---:|---:|
 | Medicina | 34 | 2.305 | 1.804 | 501 |
-| Administração | 24 | 1.255 | 1.110 | 145 |
+| Administração | 25 | 1.315 | 1.170 | 145 |
 
 ## Concursos por fonte do caderno
 
@@ -77,6 +77,7 @@ As versões em inglês e espanhol contam separadamente.
 | FGV · São Paulo 2027 · Unificado 2027.1 · 18/10/2026 · Tipo 1 | 59 | 59 | 0 | 10 | 0 |
 | FGV · São Paulo 2026 · 2026.2 · Prova 1 | 58 | 58 | 0 | 19, 53 | 0 |
 | FGV · São Paulo 2025 · EAESP 2025.2 · Tipo 1 | 60 | 60 | 0 | — | 0 |
+| FGV · São Paulo 2025 · Unificado 2025.1 · 14/11/2024 · Tipo 1 | 60 | 60 | 0 | — | 0 |
 | FGV · São Paulo 2024 · EAESP 2024.2 · 09/06/2024 · Prova A | 60 | 60 | 0 | — | 0 |
 | FGV · São Paulo 2024 · Unificado 2024.1 · 15/11/2023 · Prova A | 59 | 59 | 0 | 60 | 0 |
 | FGV · São Paulo 2023 · EAESP 2023.2 · 04/06/2023 · Prova A | 60 | 60 | 0 | — | 0 |
