@@ -4,6 +4,7 @@ const raiz=path.join(__dirname,'..')
 function catalogo(){
  const html=fs.readFileSync(path.join(raiz,'index.html'),'utf8'),janela={}
  for(const [,src] of html.matchAll(/<script src="\/((?:acervo|resolucoes)-[a-f0-9]+\.js)"/g))vm.runInNewContext(fs.readFileSync(path.join(raiz,src),'utf8'),{window:janela})
+ for(const [,src] of html.matchAll(/<script src="\/(provas-[a-z]+\.js)"/g))vm.runInNewContext(fs.readFileSync(path.join(raiz,src),'utf8'),{window:janela})
  const ler=nome=>JSON.parse(html.match(new RegExp('^const '+nome+'=(.*)$','m'))[1])
  const examLists=ler('examLists'),vCatalog=ler('vCatalog'),lotes={}
  for(const b of janela.ArcosData.books){
@@ -11,12 +12,14 @@ function catalogo(){
   for(const [n,resposta,pagina,tema,,apoio] of b.rows)questoes[n]={resposta,pagina,tema:janela.ArcosData.topics[tema],apoio:apoio||null}
   lotes[b.id]={modalidade:'concurso',titulo:b.board+' '+b.year+' · '+b.title,banca:b.board,ano:b.year,prova:b.url,gabarito:b.keyUrl,letras:b.letters,questoes}
  }
- for(const [indice,temas,paginas,paginasEs] of vCatalog){
-  const p=examLists.medicina[indice],inicio=p.inicio||1,questoes={},anuladas=[]
-  const areas=Object.keys(examLists).filter(a=>examLists[a].some(x=>x.prova===p.prova)),mapeadas=new Set()
+ for(const p of janela.ArcosProvas||[])vCatalog.push([p.lote,p.temas,p.paginas,p.paginasEspanhol||[],p])
+ for(const [indice,temas,paginas,paginasEs,nova] of vCatalog){
+  if(lotes['v'+indice])throw Error('Lote repetido: v'+indice)
+  const p=nova||examLists.medicina[indice],inicio=p.inicio||1,questoes={},anuladas=[]
+  const areas=nova?[...p.areas]:Object.keys(examLists).filter(a=>examLists[a].some(x=>x.prova===p.prova)),mapeadas=new Set()
   for(const lista of Object.values(temas))for(const faixa of lista.split(' ')){const [a,z=a]=faixa.split('-').map(Number);for(let n=a;n<=z;n++)mapeadas.add(n)}
   for(let j=0;j<p.respostas.length;j++){
-   const n=inicio+j,k=indice<6?n-11:n-1
+   const n=inicio+j,k=n-(p.inicioEspanhol||(indice<6?11:1))
    if(p.respostas[j]==='X'){anuladas.push(n);continue}
    questoes[n]={resposta:p.respostas[j],pagina:paginas[j]||null,noTreino:mapeadas.has(n)}
    if(paginasEs.length&&k>=0&&k<paginasEs.length&&p.espanhol[j]!=='X')questoes[n+'-es']={resposta:p.espanhol[j],pagina:paginasEs[k],noTreino:mapeadas.has(n)}

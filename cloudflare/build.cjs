@@ -21,6 +21,15 @@ for(const [i,p] of vestPapers.entries()){
  assert(url.protocol==='https:' && !url.username && !url.password && !url.port && url.pathname.endsWith('.pdf'))
  catalog['/cadernos/vest-'+i+'.pdf']=i===0?[url.href,'https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf']:url.href
 }
+// Provas acrescentadas em provas-*.js usam o número do lote no caminho do caderno.
+const addedPapers={}
+for(const [,src] of html.matchAll(/<script src="\/(provas-[a-z]+\.js)"/g))require('node:vm').runInNewContext(read('public/'+src),{window:addedPapers})
+for(const p of addedPapers.ArcosProvas||[]){
+ const url=new URL(p.prova),path='/cadernos/vest-'+p.lote+'.pdf'
+ assert(Number.isInteger(p.lote) && p.lote>13 && !catalog[path],'Lote inválido ou repetido: '+p.lote)
+ assert(url.protocol==='https:' && !url.username && !url.password && !url.port)
+ if(url.pathname.toLowerCase().endsWith('.pdf'))catalog[path]=url.href
+}
 const bank = read('public/'+html.match(/src="\/(acervo-[a-f0-9]+\.js)"/)[1])
 const {books,topics} = JSON.parse(bank.slice(bank.indexOf('{'),bank.lastIndexOf('}')+1))
 for (const book of books) assert(catalog['/cadernos/'+book.id+'.pdf'], 'Caderno ausente: '+book.id)
@@ -79,6 +88,7 @@ const page = (html.slice(0,start)+html.slice(end)).replace("appService?[b.url]:[
 assert(page.includes("for(const url of (['/cadernos/"))
 const rev=process.env.CF_PAGES_COMMIT_SHA || 'local'
 assert(/^(?:local|[a-f0-9]{40})$/.test(rev))
-out('versao.json',JSON.stringify({versao:rev.slice(0,12),questoes:seen.size,cadernos:books.length}))
+const checked=Object.values(JSON.parse(read('public/questoes/indice.json')).lotes).reduce((n,x)=>n+x.length,0)
+out('versao.json',JSON.stringify({versao:rev.slice(0,12),questoes:seen.size,emTexto:checked,cadernos:books.length}))
 out('index.html',page.replace('<title>','<meta name="generator" content="Arcos Lab · Cloudflare Pages"><title>'))
 console.log(books.length+' cadernos validados')
