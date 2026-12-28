@@ -154,6 +154,8 @@ async function throttle(db,bucket,max){
  const {rows}=await db.query("INSERT INTO arcos_tentativas(alvo,vence,n) VALUES ($1,now()+interval '10 minutes',1) ON CONFLICT(alvo) DO UPDATE SET n=CASE WHEN arcos_tentativas.vence<now() THEN 1 ELSE arcos_tentativas.n+1 END, vence=CASE WHEN arcos_tentativas.vence<now() THEN now()+interval '10 minutes' ELSE arcos_tentativas.vence END RETURNING n",[hash(bucket)])
  return rows[0].n>max
 }
+// Read by the page to decide which options it may offer.
+const recursos=['email']
 const badProof='Seu link não é mais válido. Peça outro.'
 const boundEmail='Este e-mail já está vinculado. Entre com seu usuário ou e-mail e a senha.'
 const unavailable='O envio de confirmações está indisponível agora. Tente de novo em alguns minutos.'
@@ -339,7 +341,7 @@ async function handle(req,ctx){
   const action=input?.action
   if(!['register','login','reset','logout','load','save','captcha','email','proof','forgot','newpass'].includes(action))return send(400,'Ação inválida.')
   const raw=(req.headers.get('Cookie')||'').match(/(?:^|;\s*)__Host-arcos_estudo=([A-Za-z0-9_-]{43})(?=;|$)/)?.[1]
-  if(!raw&&action==='load')return send(200,{user:null})
+  if(!raw&&action==='load')return send(200,{user:null,recursos})
   const key=hash(raw||''),db=getDatabase().pool
   const ip=ctx.ip||'local'
   if(action==='captcha'){
@@ -365,7 +367,7 @@ async function handle(req,ctx){
   }
   if(action==='load'){
    const row=(await db.query(userQuery,[key])).rows[0]
-   return row?send(200,profile(row)):send(200,{user:null},'')
+   return row?send(200,{...profile(row),recursos}):send(200,{user:null,recursos},'')
   }
   const {values,id,version}=input
   if(!Number.isSafeInteger(version)||version<0||typeof id!=='string'||!values||Array.isArray(values)||typeof values!=='object')return send(400,'Dados inválidos.')
