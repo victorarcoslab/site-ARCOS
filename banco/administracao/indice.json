@@ -4,7 +4,8 @@
     "000002.json",
     "000003.json",
     "000004.json",
-    "000005.json"
+    "000005.json",
+    "000006.json"
   ],
   "ids": [
     "inep-enem-2024-regular-d2-azul7-137",
@@ -46,7 +47,17 @@
     "inep-enem-2024-regular-d2-azul7-175",
     "inep-enem-2024-regular-d2-azul7-176",
     "inep-enem-2024-regular-d2-azul7-177",
-    "inep-enem-2024-regular-d2-azul7-178"
+    "inep-enem-2024-regular-d2-azul7-178",
+    "inep-enem-2024-regular-d2-azul7-179",
+    "inep-enem-2024-regular-d2-azul7-180",
+    "inep-enem-2024-regular-d2-azul7-136",
+    "fuvest-usp-2027-f1-v1-01",
+    "fuvest-usp-2027-f1-v1-02",
+    "fuvest-usp-2027-f1-v1-03",
+    "fuvest-usp-2027-f1-v1-04",
+    "fuvest-usp-2027-f1-v1-05",
+    "fuvest-usp-2027-f1-v1-06",
+    "fuvest-usp-2027-f1-v1-07"
   ],
   "pendencias": [
     {
@@ -225,7 +236,17 @@
     "inep-enem-2024-regular-d2-azul7-175": "inep-enem-2024-regular-d2-mt-embalagens-suco-cilindros-folha",
     "inep-enem-2024-regular-d2-azul7-176": "inep-enem-2024-regular-d2-mt-receita-industria-tendencia-2026",
     "inep-enem-2024-regular-d2-azul7-177": "inep-enem-2024-regular-d2-mt-mochilas-custo-fixo-variavel",
-    "inep-enem-2024-regular-d2-azul7-178": "inep-enem-2024-regular-d2-mt-umidade-seis-meses-mediana"
+    "inep-enem-2024-regular-d2-azul7-178": "inep-enem-2024-regular-d2-mt-umidade-seis-meses-mediana",
+    "inep-enem-2024-regular-d2-azul7-179": "inep-enem-2024-regular-d2-mt-engenheiros-rateio-horas",
+    "inep-enem-2024-regular-d2-azul7-180": "inep-enem-2024-regular-d2-mt-equipe-medica-cardiologistas",
+    "inep-enem-2024-regular-d2-azul7-136": "inep-enem-2024-regular-d2-mt-hemacias-ampliacao-minima",
+    "fuvest-usp-2027-f1-v1-01": "fuvest-usp-2027-f1-imperativo-voce",
+    "fuvest-usp-2027-f1-v1-02": "fuvest-usp-2027-f1-variacao-pronominal",
+    "fuvest-usp-2027-f1-v1-03": "fuvest-usp-2027-f1-agostinho-drummond-memoria",
+    "fuvest-usp-2027-f1-v1-04": "fuvest-usp-2027-f1-fotografia-vestigio-simulacao",
+    "fuvest-usp-2027-f1-v1-05": "fuvest-usp-2027-f1-gullar-exilio-cotidiano",
+    "fuvest-usp-2027-f1-v1-06": "fuvest-usp-2027-f1-gullar-exilio-adjetivo",
+    "fuvest-usp-2027-f1-v1-07": "fuvest-usp-2027-f1-modernismo-cultura-nacional"
   },
   "equivalencias": {
     "inep-enem-2024-regular-d2-amarelo5-164": "inep-enem-2024-regular-d2-azul7-137",
@@ -347,27 +368,53 @@
     "inep-enem-2024-regular-d2-verde8-161": "inep-enem-2024-regular-d2-azul7-177",
     "inep-enem-2024-regular-d2-amarelo5-137": "inep-enem-2024-regular-d2-azul7-178",
     "inep-enem-2024-regular-d2-cinza6-139": "inep-enem-2024-regular-d2-azul7-178",
-    "inep-enem-2024-regular-d2-verde8-162": "inep-enem-2024-regular-d2-azul7-178"
+    "inep-enem-2024-regular-d2-verde8-162": "inep-enem-2024-regular-d2-azul7-178",
+    "inep-enem-2024-regular-d2-amarelo5-138": "inep-enem-2024-regular-d2-azul7-179",
+    "inep-enem-2024-regular-d2-cinza6-140": "inep-enem-2024-regular-d2-azul7-179",
+    "inep-enem-2024-regular-d2-verde8-163": "inep-enem-2024-regular-d2-azul7-179",
+    "inep-enem-2024-regular-d2-amarelo5-139": "inep-enem-2024-regular-d2-azul7-180",
+    "inep-enem-2024-regular-d2-cinza6-141": "inep-enem-2024-regular-d2-azul7-180",
+    "inep-enem-2024-regular-d2-verde8-164": "inep-enem-2024-regular-d2-azul7-180",
+    "inep-enem-2024-regular-d2-amarelo5-163": "inep-enem-2024-regular-d2-azul7-136",
+    "inep-enem-2024-regular-d2-cinza6-146": "inep-enem-2024-regular-d2-azul7-136",
+    "inep-enem-2024-regular-d2-verde8-154": "inep-enem-2024-regular-d2-azul7-136",
+    "fuvest-usp-2027-f1-v2-61": "fuvest-usp-2027-f1-v1-01",
+    "fuvest-usp-2027-f1-v3-44": "fuvest-usp-2027-f1-v1-01",
+    "fuvest-usp-2027-f1-v4-23": "fuvest-usp-2027-f1-v1-01",
+    "fuvest-usp-2027-f1-v2-62": "fuvest-usp-2027-f1-v1-02",
+    "fuvest-usp-2027-f1-v3-45": "fuvest-usp-2027-f1-v1-02",
+    "fuvest-usp-2027-f1-v4-24": "fuvest-usp-2027-f1-v1-02",
+    "fuvest-usp-2027-f1-v2-63": "fuvest-usp-2027-f1-v1-03",
+    "fuvest-usp-2027-f1-v3-46": "fuvest-usp-2027-f1-v1-03",
+    "fuvest-usp-2027-f1-v4-25": "fuvest-usp-2027-f1-v1-03",
+    "fuvest-usp-2027-f1-v2-64": "fuvest-usp-2027-f1-v1-04",
+    "fuvest-usp-2027-f1-v3-47": "fuvest-usp-2027-f1-v1-04",
+    "fuvest-usp-2027-f1-v4-26": "fuvest-usp-2027-f1-v1-04",
+    "fuvest-usp-2027-f1-v2-65": "fuvest-usp-2027-f1-v1-05",
+    "fuvest-usp-2027-f1-v3-48": "fuvest-usp-2027-f1-v1-05",
+    "fuvest-usp-2027-f1-v4-27": "fuvest-usp-2027-f1-v1-05",
+    "fuvest-usp-2027-f1-v2-66": "fuvest-usp-2027-f1-v1-06",
+    "fuvest-usp-2027-f1-v3-49": "fuvest-usp-2027-f1-v1-06",
+    "fuvest-usp-2027-f1-v4-28": "fuvest-usp-2027-f1-v1-06",
+    "fuvest-usp-2027-f1-v2-67": "fuvest-usp-2027-f1-v1-07",
+    "fuvest-usp-2027-f1-v3-50": "fuvest-usp-2027-f1-v1-07",
+    "fuvest-usp-2027-f1-v4-29": "fuvest-usp-2027-f1-v1-07"
   },
   "retomada": {
-    "ano": 2024,
-    "edicao": "2024",
-    "instituicao": "Enem",
-    "etapa": "Aplicação regular · 2º dia",
-    "caderno": "7 azul",
-    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
-    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
-    "ultimaQuestao": 178,
-    "proximaQuestao": 179,
-    "fimBloco": 180,
-    "intervalosAnterioresSemRegistro": [
-      [
-        136,
-        136
-      ]
-    ],
-    "observacao": "Concluir Matemática com 179 e 180 e recuperar a 136. Manter 143 e 169 e suas equivalentes fora do treino. Reservar Ciências da Natureza para Medicina. Em seguida, avançar para a FUVEST.",
-    "proximaPagina": 31,
+    "ano": 2026,
+    "edicao": "2027",
+    "instituicao": "USP",
+    "banca": "FUVEST",
+    "etapa": "1ª fase",
+    "caderno": "V1",
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "ultimaQuestao": 7,
+    "proximaQuestao": 8,
+    "proximaPagina": 4,
+    "fimBloco": 80,
+    "intervalosAnterioresSemRegistro": [],
+    "observacao": "Continuar a V1 na questão 8. Usar a página 2 do gabarito retificado para as equivalências. Reservar Ciências da Natureza para Medicina. ENEM 2024 regular, Matemática encerrada com 143 e 169 fora do treino.",
     "proximoCaderno": {
       "instituicao": "USP",
       "banca": "FUVEST",
@@ -377,7 +424,7 @@
       "caderno": "V1",
       "prova": "https://www.fuvest.br/fuvest2026-fase1-prova-V1.pdf",
       "acervoOficial": "https://www.fuvest.br/acervo-vestibular-2026/",
-      "observacao": "Caderno localizado, sem itens importados. Consultar o gabarito retificado em 26/11/2025 e revisar novas retificações e correspondências entre versões antes da inclusão."
+      "observacao": "Retomar desde a questão 1. O acervo indica retificação em 26/11/2025, mas o gabarito retificado da edição 2026 não pôde ser consultado em 29/12/2026. Nenhum item dessa prova foi importado."
     }
   },
   "revisoes": [
@@ -411,6 +458,31 @@
       "fontesVisuaisComplementares": [
         "https://s3.glbimg.com/v1/AUTH_8b29beb0cbe247a296f902be2fe084b6/2024/links/links-enem-gabarito/2o-dia-prova-azul.pdf",
         "https://s3.glbimg.com/v1/AUTH_8b29beb0cbe247a296f902be2fe084b6/2024/links/links-enem-gabarito/2o-dia-prova-verde.pdf"
+      ]
+    },
+    {
+      "data": "2026-12-29",
+      "caderno": "7 azul",
+      "etapa": "Aplicação regular · 2º dia",
+      "edicao": "2024",
+      "fonte": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+      "resultado": "Matemática do ENEM regular de 2024 concluída nas quatro cores. Conferidas as respostas anteriores, sem mudança. Incluídas 179, 180 e 136 do azul. Das 45 questões, 43 estão conferidas. A 143 segue pendente por ambiguidade e a 169 por falta de comentários. Ciências da Natureza reservadas a Medicina.",
+      "fontesVisuaisComplementares": [
+        "https://s3.glbimg.com/v1/AUTH_8b29beb0cbe247a296f902be2fe084b6/2024/links/links-enem-gabarito/2o-dia-prova-azul.pdf",
+        "https://s3.glbimg.com/v1/AUTH_8b29beb0cbe247a296f902be2fe084b6/2024/links/links-enem-gabarito/2o-dia-prova-amarela.pdf",
+        "https://s3.glbimg.com/v1/AUTH_8b29beb0cbe247a296f902be2fe084b6/2024/links/links-enem-gabarito/2o-dia-prova-cinza.pdf",
+        "https://s3.glbimg.com/v1/AUTH_8b29beb0cbe247a296f902be2fe084b6/2024/links/links-enem-gabarito/2o-dia-prova-verde.pdf"
+      ]
+    },
+    {
+      "data": "2026-12-29",
+      "caderno": "V1",
+      "etapa": "1ª fase",
+      "edicao": "2027",
+      "fonte": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+      "resultado": "Questões 1 a 7 da V1 conferidas com a retificação de 04/11/2026 e a tabela de correspondência da página 2. Imagens da questão 4 verificadas também na cópia da página 3 da V1.",
+      "fontesVisuaisComplementares": [
+        "https://www.vestibulandoweb.com.br/wp-content/uploads/2026/11/PROVA-2027-V1.pdf"
       ]
     }
   ]

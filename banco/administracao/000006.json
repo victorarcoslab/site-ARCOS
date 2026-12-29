@@ -1,0 +1,722 @@
+[
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "id": "inep-enem-2024-regular-d2-azul7-179",
+    "area": "administracao",
+    "numero": 179,
+    "pagina": 31,
+    "disciplina": "Matemática",
+    "assunto": "Razão e proporção",
+    "subassunto": "Rateio diretamente proporcional às horas trabalhadas",
+    "correta": "C",
+    "comentarios": {
+      "A": "R$ 1.000 é a diferença entre os engenheiros I e II, que trabalharam 22 e 20 horas. O menor pagamento é o do III, com 15 horas.",
+      "B": "R$ 1.500 equivalem a 3 horas de serviço. Essa é a diferença entre as jornadas diárias extremas, de 5,5 e 2,5 horas. Cada engenheiro trabalhou um número diferente de dias.",
+      "C": "Os pagamentos somam 0,40 × 71.250 = R$ 28.500. Os totais individuais são 4 × 5,5 = 22 h, 5 × 4 = 20 h e 6 × 2,5 = 15 h. Cada uma das 57 horas vale R$ 500. A maior diferença é (22 − 15) × 500 = R$ 3.500.",
+      "D": "A R$ 500 por hora, R$ 3.800 exigiriam uma diferença de 7,6 h. Mesmo comparando os extremos, o intervalo chega só a 7 h.",
+      "E": "Dividir os 60% restantes do contrato pelas 57 horas daria R$ 750 por hora e R$ 5.250 de diferença. A parcela destinada aos engenheiros é de 40%."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-mt-engenheiros-rateio-horas",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Matemática e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=31",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-138",
+        "caderno": "5 amarelo",
+        "numero": 138,
+        "pagina": 16,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-140",
+        "caderno": "6 cinza",
+        "numero": 140,
+        "pagina": 17,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-163",
+        "caderno": "8 verde",
+        "numero": 163,
+        "pagina": 23,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "C"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "id": "inep-enem-2024-regular-d2-azul7-180",
+    "area": "administracao",
+    "numero": 180,
+    "pagina": 31,
+    "disciplina": "Matemática",
+    "assunto": "Análise combinatória",
+    "subassunto": "Combinações com restrição de quantidade mínima",
+    "correta": "E",
+    "comentarios": {
+      "A": "Os dois quocientes de fatoriais contam escolhas ordenadas de três cardiologistas e dois neurologistas. Cada equipe dessa composição aparece 3! × 2! vezes e as demais composições ficam de fora.",
+      "B": "O produto de 35 por 15 conta 525 equipes com exatamente três cardiologistas. Também são permitidas equipes com quatro ou cinco.",
+      "C": "Somar 35, 15 e 5 não combina os integrantes das duas especialidades. Por exemplo, para cada trio de cardiologistas há 15 duplas possíveis de neurologistas. O termo que escolhe uma pessoa entre cinco não representa uma das especialidades.",
+      "D": "Os princípios de contagem foram invertidos. Em cada composição, as escolhas das duas especialidades ocorrem juntas. Já as três composições são mutuamente exclusivas, por isso seus totais devem ser somados.",
+      "E": "Como a ordem dos médicos é irrelevante, usamos combinações. Com três, quatro ou cinco cardiologistas, temos C(7,3) × C(6,2) + C(7,4) × C(6,1) + C(7,5) × C(6,0) = 525 + 210 + 21 = 756 equipes. Há uma única maneira de não escolher neurologistas."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-mt-equipe-medica-cardiologistas",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Matemática e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=31",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-139",
+        "caderno": "5 amarelo",
+        "numero": 139,
+        "pagina": 16,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-141",
+        "caderno": "6 cinza",
+        "numero": 141,
+        "pagina": 17,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-164",
+        "caderno": "8 verde",
+        "numero": 164,
+        "pagina": 23,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "E"
+      }
+    ]
+  },
+  {
+    "ano": 2024,
+    "edicao": "2024",
+    "banca": "Inep",
+    "instituicao": "Enem",
+    "etapa": "Aplicação regular · 2º dia",
+    "caderno": "7 azul",
+    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+    "paginaGabarito": 1,
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "id": "inep-enem-2024-regular-d2-azul7-136",
+    "area": "administracao",
+    "numero": 136,
+    "pagina": 16,
+    "disciplina": "Matemática",
+    "assunto": "Grandezas e medidas",
+    "subassunto": "Conversão de unidades e produto de fatores de ampliação",
+    "correta": "A",
+    "comentarios": {
+      "A": "O limite de 100 µm equivale a 0,1 mm. Com a ocular, a imagem mede 0,007 × 10 = 0,07 mm. O fator da objetiva deve ser pelo menos 0,1/0,07 = 10/7, cerca de 1,429. O menor fator disponível que atende ao limite é 2, da lente I.",
+      "B": "A lente II produz uma imagem de 0,07 × 10 = 0,7 mm. A imagem fica visível, mas a lente I já atinge o limite com ampliação menor.",
+      "C": "Com a lente III, a imagem chega a 0,07 × 15 = 1,05 mm. Escolher a maior ampliação disponível contraria o critério de buscar a menor suficiente.",
+      "D": "A lente IV eleva o tamanho aparente a 0,07 × 1,1 = 0,077 mm, ou 77 µm. Ainda faltam 23 µm para atingir o limite.",
+      "E": "A lente V dá 0,07 × 1,4 = 0,098 mm, ou 98 µm. Arredondar o fator mínimo para 1,4 antes de comparar as lentes deixaria a imagem 2 µm abaixo do necessário."
+    },
+    "idCanonico": "inep-enem-2024-regular-d2-mt-hemacias-ampliacao-minima",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Matemática e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "Inep · Enem 2024 · aplicação regular impressa de 10/11/2024 · caderno e gabarito oficiais",
+    "referenciaOriginal": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf#page=16",
+    "equivalencias": [
+      {
+        "id": "inep-enem-2024-regular-d2-amarelo5-163",
+        "caderno": "5 amarelo",
+        "numero": 163,
+        "pagina": 27,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD5.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-cinza6-146",
+        "caderno": "6 cinza",
+        "numero": 146,
+        "pagina": 20,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD6.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      },
+      {
+        "id": "inep-enem-2024-regular-d2-verde8-154",
+        "caderno": "8 verde",
+        "numero": 154,
+        "pagina": 21,
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD8.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf",
+        "paginaGabarito": 1,
+        "correta": "A"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-01",
+    "caderno": "V1",
+    "numero": 1,
+    "pagina": 2,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "E",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "Língua Portuguesa",
+    "assunto": "Morfologia verbal",
+    "subassunto": "Imperativo e concordância com você",
+    "comentarios": {
+      "A": "Os dois convites empregam formas afirmativas de segunda pessoa do singular. Para dirigir ambos a você na norma-padrão, as formas seriam volte e venha.",
+      "B": "O chamado introduzido pela interjeição usa olha, imperativo afirmativo de tu. Para você, a forma esperada é olhe. A pergunta que precede o chamado não muda essa flexão.",
+      "C": "As três ordens seguem a flexão de tu. Mantendo o tratamento por você, seria preciso empregar olhe, dê e venha.",
+      "D": "A ordem de partir usa vai, forma afirmativa de tu. O tratamento por você, explícito na oração condicional, pede vá.",
+      "E": "No imperativo negativo, usam-se as formas do presente do subjuntivo. O pronome você designa o interlocutor e exige a flexão de terceira pessoa do singular. Para o verbo ir, a forma correspondente é vá."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-imperativo-voce",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Linguagens",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=2",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-61",
+        "caderno": "V2",
+        "numero": 61,
+        "pagina": 25,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "E"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-44",
+        "caderno": "V3",
+        "numero": 44,
+        "pagina": 18,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "E"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-23",
+        "caderno": "V4",
+        "numero": 23,
+        "pagina": 10,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "E"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-02",
+    "caderno": "V1",
+    "numero": 2,
+    "pagina": 2,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "A",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "Língua Portuguesa",
+    "assunto": "Sociolinguística",
+    "subassunto": "Variação no tratamento do interlocutor e na concordância",
+    "comentarios": {
+      "A": "Um falante pode tratar a mesma pessoa por você e retomá-la com te. Essa combinação mostra que os pronomes e as flexões podem mudar em ritmos diferentes. A frequência de cada uso varia conforme a região, o grupo e a situação de fala.",
+      "B": "Tu também ocorre em conversas informais. Em algumas variedades brasileiras, aparece com verbo na terceira pessoa, o que contraria as duas restrições propostas.",
+      "C": "A liberdade de criação pode explicar uma escolha do compositor. Ela não explica por que a mesma combinação ocorre em conversas cotidianas, nem estabelece uma regra da norma-padrão.",
+      "D": "A prosódia diz respeito ao ritmo, à entonação e ao acento. A escolha de pronomes e das respectivas flexões é uma questão morfossintática.",
+      "E": "Compartilhar uma flexão entre mais de um pronome reduz algumas distinções. Isso não permite concluir que os verbos se tornem invariáveis. Formas como falo, fala e falamos continuam distintas."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-variacao-pronominal",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Linguagens",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=2",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-62",
+        "caderno": "V2",
+        "numero": 62,
+        "pagina": 25,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "A"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-45",
+        "caderno": "V3",
+        "numero": 45,
+        "pagina": 18,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "A"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-24",
+        "caderno": "V4",
+        "numero": 24,
+        "pagina": 10,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "A"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-03",
+    "caderno": "V1",
+    "numero": 3,
+    "pagina": 2,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "D",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "Filosofia",
+    "assunto": "Filosofia do tempo",
+    "subassunto": "Memória e percepção em Agostinho e na poesia de Drummond",
+    "comentarios": {
+      "A": "A distinção entre presença mental e presença física é coerente com Agostinho. O sujeito pode recordar o objeto sem tê-lo diante dos olhos. A pergunta pede a leitura incompatível.",
+      "B": "Conservar hoje a lembrança de um encontro anterior exemplifica o presente do passado. Essa interpretação explica por que a cena retorna no poema.",
+      "C": "A afirmação de que o episódio jamais será esquecido projeta a lembrança no futuro. O fato ocorreu antes, é lembrado agora e o sujeito antecipa que continuará a lembrá-lo. As três perspectivas são compatíveis.",
+      "D": "Esta é a leitura incompatível. O que persiste é a lembrança do encontro. A repetição dos versos não comprova que o objeto físico tenha atravessado o tempo sem alteração. Agostinho situa a recordação na mente.",
+      "E": "A ausência do objeto no campo de visão atual é compatível com a força da recordação. Na distinção de Agostinho, lembrar um acontecimento é diferente de percebê-lo diretamente."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-agostinho-drummond-memoria",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Ciências Humanas",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=2",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-63",
+        "caderno": "V2",
+        "numero": 63,
+        "pagina": 25,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "D"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-46",
+        "caderno": "V3",
+        "numero": 46,
+        "pagina": 18,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "D"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-25",
+        "caderno": "V4",
+        "numero": 25,
+        "pagina": 10,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "D"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-04",
+    "caderno": "V1",
+    "numero": 4,
+    "pagina": 3,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "C",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "Artes",
+    "assunto": "Leitura de imagens",
+    "subassunto": "Vestígio fotográfico e simulação digital da presença",
+    "comentarios": {
+      "A": "A aparente vitalidade das duas mulheres não comprova que elas tenham participado juntas da cena. Classificar as duas imagens como registros de acontecimentos efetivos apaga essa diferença.",
+      "B": "A luz refletida pelos corpos deixa um vestígio mesmo quando as pessoas já morreram. Na peça publicitária, a ausência de um corpo diante da câmera tampouco prova que o encontro ocorreu.",
+      "C": "Na foto de família, a organização da pose pressupõe corpos presentes diante da câmera. Na publicidade, a composição digital permite mostrar mãe e filha interagindo sem que tenham vivido juntas aquele instante. A técnica muda o modo de tornar presente quem morreu.",
+      "D": "Uma montagem digital também pode ser estática. O movimento não determina se houve um encontro real diante da câmera, distinção central para interpretar as duas cenas.",
+      "E": "Posar altera a disposição das pessoas, mas preserva a relação física entre a cena e a luz registrada. Uma síntese convincente pode parecer real sem documentar um acontecimento."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-fotografia-vestigio-simulacao",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Linguagens",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=3",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-64",
+        "caderno": "V2",
+        "numero": 64,
+        "pagina": 26,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "C"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-47",
+        "caderno": "V3",
+        "numero": 47,
+        "pagina": 19,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "C"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-26",
+        "caderno": "V4",
+        "numero": 26,
+        "pagina": 11,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "C"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-05",
+    "caderno": "V1",
+    "numero": 5,
+    "pagina": 3,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "C",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "Literatura",
+    "assunto": "Poesia brasileira",
+    "subassunto": "Exílio e perda do cotidiano em Ferreira Gullar",
+    "comentarios": {
+      "A": "As árvores e as aves pertencem à casa evocada em Ipanema. O poema não descreve um segundo lugar de clima e paisagem semelhantes que permita essa comparação.",
+      "B": "A familiaridade dos móveis e dos cheiros aproxima o sujeito da casa pela memória. Não há sinal de repulsa aos odores ou de preocupação com a conservação dos objetos.",
+      "C": "O título situa o sujeito longe de casa. Na passagem de um possessivo de terceira pessoa para outro de primeira, os que ficaram passam a viver também a vida que caberia a quem partiu. É essa privação que dá força ao lamento.",
+      "D": "A precisão das imagens e a evocação dos cheiros mostram que a memória sensorial permanece ativa. O afastamento impede a participação no cotidiano, sem apagar as lembranças.",
+      "E": "Os outros continuam associados à casa lembrada. A distância entre quem fala e quem vive ali é justamente o que torna dolorosa a cena. Uma reunião no exílio desfaria essa separação."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-gullar-exilio-cotidiano",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Linguagens",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=3",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-65",
+        "caderno": "V2",
+        "numero": 65,
+        "pagina": 26,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "C"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-48",
+        "caderno": "V3",
+        "numero": 48,
+        "pagina": 19,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "C"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-27",
+        "caderno": "V4",
+        "numero": 27,
+        "pagina": 11,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "C"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-06",
+    "caderno": "V1",
+    "numero": 6,
+    "pagina": 3,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "E",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "Língua Portuguesa",
+    "assunto": "Estilística",
+    "subassunto": "Posição do adjetivo e efeito afetivo na poesia",
+    "comentarios": {
+      "A": "A repetição aproxima os versos pelo som, mas a mudança do substantivo qualificado altera a experiência sugerida. Ler apenas semelhança deixa sem explicação o deslocamento do adjetivo.",
+      "B": "No início, a associação incomum de calor e sombra sugere acolhimento entre objetos familiares. Interpretar o calor como incômodo nas duas passagens elimina esse valor afetivo.",
+      "C": "A sombra já aparece dentro da casa lembrada. Não há base para atribuí-la exclusivamente a um presente desconhecido e reservar as tardes quentes ao passado.",
+      "D": "O contraste se apoia na distância da casa e na impossibilidade de viver ali. Nenhuma das duas posições do adjetivo introduz uma oposição entre vida e morte.",
+      "E": "Primeiro, o calor qualifica a sombra e dá ao abrigo familiar uma conotação de aconchego. Depois da referência à vida que os outros vivem em seu lugar, o calor passa a qualificar a tarde. A sombra perde esse atributo afetivo, acentuando a distância de quem está no exílio."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-gullar-exilio-adjetivo",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Linguagens",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=3",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-66",
+        "caderno": "V2",
+        "numero": 66,
+        "pagina": 26,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "E"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-49",
+        "caderno": "V3",
+        "numero": 49,
+        "pagina": 19,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "E"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-28",
+        "caderno": "V4",
+        "numero": 28,
+        "pagina": 11,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "E"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-07",
+    "caderno": "V1",
+    "numero": 7,
+    "pagina": 4,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "E",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "História",
+    "assunto": "Brasil republicano",
+    "subassunto": "Modernismo, cultura popular e projeto nacional",
+    "comentarios": {
+      "A": "O vínculo dos modernistas com o PRP e o PD até 1930 mostra que a inovação artística podia coexistir com a política oligárquica. O texto não atribui a esses intelectuais uma ruptura institucional.",
+      "B": "Quem buscava referências populares eram os intelectuais. Procurar elementos para uma obra cultural é uma ação diferente de atender a reivindicações políticas da população.",
+      "C": "O autor discute a possibilidade de conciliar renovação cultural e reforma social. Transformar uma possibilidade em revolução consumada e apontar sua causa principal extrapola o texto.",
+      "D": "A construção de uma cultura nacional já orientava a pesquisa modernista nos anos 1920. Depois de 1930, a articulação entre modernização e projeto nacional tornou-se ainda mais explícita.",
+      "E": "Os intelectuais procuravam nas manifestações populares elementos que julgavam autênticos e pretendiam reuni-los numa interpretação do Brasil. Essa mediação intelectual explica o lugar da valorização nacional no modernismo descrito pelo autor."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-modernismo-cultura-nacional",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Ciências Humanas",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=4",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-67",
+        "caderno": "V2",
+        "numero": 67,
+        "pagina": 27,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "E"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-50",
+        "caderno": "V3",
+        "numero": 50,
+        "pagina": 20,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "E"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-29",
+        "caderno": "V4",
+        "numero": 29,
+        "pagina": 12,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "E"
+      }
+    ]
+  }
+]
