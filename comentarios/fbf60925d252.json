@@ -1,4 +1,411 @@
 {
+ "fbf60925d252-1": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O que cresceu na pandemia foi o hábito de cultivar plantas; o texto não diz que os casos aumentaram.",
+   "B": "Certa. O texto recomenda conhecer as espécies venenosas, saber identificá-las e conhecer as reações que causam.",
+   "C": "Errada. O texto não explica que as crianças são mais atingidas por causa da idade e do tamanho.",
+   "D": "Errada. As plantas \"podem\" ser tóxicas; o texto não diz que todas são sempre.",
+   "E": "Errada. Os níveis classificam as plantas, não os pacientes, e o texto fala em cinco graus."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-2": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. \"Apesar de\" indica contraste, não soma.",
+   "B": "Errada. \"Malgrado\" quer dizer \"apesar de\".",
+   "C": "Errada. \"A exceção de\" exclui algo, e a frase acrescenta.",
+   "D": "Errada. \"Salvo\" também exclui.",
+   "E": "Certa. \"Ademais de\" soma uma informação, como \"além de\"."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-3": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O ponto e vírgula pode vir antes de \"mas\" quando se quer marcar mais o contraste.",
+   "B": "Errada. O ponto de \"etc.\" já serve como ponto final; não se usam dois.",
+   "C": "Errada. Com a vírgula, a oração viraria explicativa, e o sentido mudaria.",
+   "D": "Errada. Os dois pontos anunciam a lista que vem depois e estão corretos.",
+   "E": "Errada. Não se separa com vírgula o sujeito \"conhecer quais são as reações\" do restante."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-4": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O \"que\" retoma \"plantas\": é pronome relativo, não conjunção.",
+   "B": "Certa. \"Indo de flores a ervas\" é oração reduzida de gerúndio e caracteriza as espécies.",
+   "C": "Errada. O \"se\" é pronome ligado ao verbo \"agravar\"; não indica condição.",
+   "D": "Errada. \"Próximo\" é adjetivo e caracteriza \"centro\".",
+   "E": "Errada. É o contrário: \"podem\" é auxiliar, e \"fazer\" é o principal."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-5": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Faltam os acentos em \"síndrome\" e \"fármaco\".",
+   "B": "Errada. \"Pessonha\" está errada: o certo é \"peçonha\".",
+   "C": "Certa. Todas estão certas: \"peçonha\", \"fármaco\", \"orgânico\", \"infecção\" e \"sintomático\".",
+   "D": "Errada. O certo é \"infecção\", \"sintomático\" e \"antídoto\".",
+   "E": "Errada. Faltam os acentos em \"orgânico\", \"botânica\" e \"sintomático\"."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-6": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. \"De cultivar plantas\" completa o nome \"hábito\", não um verbo.",
+   "B": "Errada. \"O hábito\" é o núcleo do sujeito.",
+   "C": "Errada. \"Cultivar\" pede objeto direto: \"plantas\".",
+   "D": "Certa. \"Cresceu\" tem sentido completo; \"durante os meses\" só indica tempo.",
+   "E": "Errada. \"Em jardins\" indica lugar: é adjunto adverbial."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-7": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. \"Ambientes\" e \"pratos\" não precisam concordar com \"plantas\"; são outros nomes.",
+   "B": "Errada. \"Tóxicas\" concorda com \"plantas\", e \"químicas\" ali é adjetivo.",
+   "C": "Certa. \"Bonitos\" concorda com \"ambientes\", e \"aromáticos\" concorda com \"pratos\": masculino plural.",
+   "D": "Errada. \"Químicas\" e \"tóxicas\" são adjetivos, não substantivos.",
+   "E": "Errada. \"Pessoas\" e \"animais\" não dependem do número de \"plantas\"."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-8": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Na primeira, \"resposta\" é o que se faz diante do acidente; na segunda, é a reação do corpo.",
+   "B": "Certa. As três palavras são usadas no texto para tratar do mesmo perigo.",
+   "C": "Errada. O acidente inclui também o contato com a pele e as mucosas, não só a ingestão.",
+   "D": "Errada. O texto não explica a origem do nome da planta.",
+   "E": "Errada. \"Químicas\" não quer dizer \"venenosas\"."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-9": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. \"Pessoa\" tem o dígrafo \"ss\", e não encontro consonantal.",
+   "B": "Errada. \"Diarreia\" não tem tritongo: há hiato em \"di-a\" e ditongo em \"rei\".",
+   "C": "Errada. \"Pandemia\" termina em hiato (\"mi-a\"), não em ditongo.",
+   "D": "Errada. Em \"primeiro\" há ditongo (\"ei\"), não hiato.",
+   "E": "Certa. \"Agropecuária\" tem \"gr\" e vogais em sílabas separadas; \"atendimento\" tem \"en\"; \"grau\" tem o ditongo \"au\"."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-10": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Segundo afirma a Fundação\" quer dizer \"conforme afirma\": é oração conformativa.",
+   "B": "Errada. O sujeito de \"ocasionam\" é o \"que\", que retoma \"espécies\"; é simples.",
+   "C": "Errada. \"Que causam\" caracteriza as plantas: é oração adjetiva.",
+   "D": "Errada. \"E requer\" soma uma informação: é aditiva.",
+   "E": "Errada. Não há ideia de consequência; \"conhecer\" é o sujeito da oração."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-11": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. 1/3 seriam 3 dos 9 triângulos, e há 7 pintados.",
+   "B": "Errada. 4/9 deixaria de contar três triângulos pintados.",
+   "C": "Errada. 2/3 seriam 6 triângulos, mas são 7.",
+   "D": "Errada. 2/9 é a parte branca.",
+   "E": "Certa. A figura tem 9 triângulos iguais: 7 estão pintados e 2 são brancos."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-12": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. De cada 50, 30 não são técnicos: 30 ÷ 50 = 60%.",
+   "B": "Errada. 10% seriam só 5 pessoas em 50.",
+   "C": "Errada. 80% seriam 40 pessoas em 50.",
+   "D": "Errada. 20 é a quantidade de técnicos, não uma porcentagem.",
+   "E": "Errada. 40% é a taxa dos que são técnicos."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-13": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. 16 é o número dos que trabalham só de manhã.",
+   "B": "Errada. 45 é o número dos que trabalham só à tarde.",
+   "C": "Errada. 13 é o número dos que trabalham só à noite.",
+   "D": "Certa. Tirando os 13 da noite, sobram 94. Como 49 + 78 = 127, os que estão nos dois turnos são 127 − 94 = 33.",
+   "E": "Errada. 94 é o total de quem trabalha de manhã ou à tarde."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-14": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Abel vem antes de Beatriz, então ela não pode ser a primeira.",
+   "B": "Errada. Saulo é o último: vem depois de Abel e de Valter.",
+   "C": "Certa. Beatriz só pode ser a segunda, com Abel em primeiro. Como Saulo vem depois de Valter, Valter é o terceiro.",
+   "D": "Errada. Abel é o primeiro.",
+   "E": "Errada. Saulo vem depois de Abel e de Valter, então não é o primeiro."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-15": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Não há relação garantida entre essas somas.",
+   "B": "Errada. As letras foram misturadas; só vale g + b com d + e.",
+   "C": "Errada. Isso exigiria g = e, o que não foi dito.",
+   "D": "Certa. As duas somas são iguais a \"m\", então são iguais entre si.",
+   "E": "Errada. Isso exigiria b = e, o que não foi dito."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-16": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O DHCP distribui endereços IP na rede.",
+   "B": "Certa. FTP quer dizer protocolo de transferência de arquivos.",
+   "C": "Errada. O DNS traduz nomes de sites em endereços IP.",
+   "D": "Errada. O ARP descobre o endereço físico a partir do IP.",
+   "E": "Errada. A IETF é a entidade que publica os padrões da internet, não um protocolo."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-17": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Postfix é servidor de e-mail.",
+   "B": "Errada. Sendmail também é servidor de e-mail.",
+   "C": "Certa. O proxy é o computador intermediário entre o navegador e o site.",
+   "D": "Errada. NAS é um aparelho para guardar arquivos na rede.",
+   "E": "Errada. Samba compartilha arquivos e impressoras entre sistemas diferentes."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-18": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. \".arj\" é arquivo compactado.",
+   "B": "Errada. \".jsp\" é página de internet feita em Java.",
+   "C": "Errada. \".nvw\" não é um formato de áudio ou vídeo aceito pelo programa.",
+   "D": "Certa. \".asf\" é um formato de áudio e vídeo da própria Microsoft.",
+   "E": "Errada. \".fdb\" é arquivo de banco de dados."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-20": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. COS devolve o cosseno de um ângulo, em radianos.",
+   "B": "Errada. COSECH é a cossecante hiperbólica.",
+   "C": "Errada. COT é a cotangente.",
+   "D": "Errada. COVAR é a covariância.",
+   "E": "Errada. CORREL é a correlação entre dois conjuntos de dados."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-21": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. 5% é o limite a partir do qual o piso inclinado passa a ser rampa.",
+   "B": "Errada. 6,5% não é o máximo aceito em reforma.",
+   "C": "Errada. 8,33% é o máximo para obras novas, mas o caso é de reforma.",
+   "D": "Errada. 10% é aceito em reforma para desníveis de até 0,20 m, mas não é o maior valor.",
+   "E": "Certa. Em reformas, quando não há outra solução, a NBR 9050 aceita até 12,5% para desníveis muito pequenos, de até 0,075 m."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-22": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Um círculo de 1,20 m não permite a manobra.",
+   "B": "Errada. O círculo de 1,50 m é para o giro de 360°, exigido em obra nova; aqui é uma adaptação.",
+   "C": "Errada. 1,20 × 1,20 m serve só para virar 90°.",
+   "D": "Certa. Para a adaptação, a banca adota o espaço de 1,20 × 1,50 m, que permite girar 180°.",
+   "E": "Errada. 1,50 × 1,50 m passa do mínimo pedido."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-23": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a exceção: a regularização fundiária é outro instrumento, e não medida típica da operação consorciada.",
+   "B": "Errada. O art. 32 do Estatuto da Cidade prevê alterar normas edilícias.",
+   "C": "Errada. O art. 32 prevê regularizar construções e reformas.",
+   "D": "Errada. O art. 32 prevê mudar índices de uso e ocupação do solo.",
+   "E": "Errada. O art. 32 prevê mudar características do parcelamento."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-27": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Zona especial é a que tem regras próprias, por valor ambiental, histórico ou social.",
+   "B": "Errada. Na zona não adensável, não se busca aumentar a ocupação.",
+   "C": "Errada. Na prioritária, a infraestrutura permite uma ocupação mais intensa, não moderada.",
+   "D": "Errada. A restrição adicional limita a construção, em vez de permitir mais.",
+   "E": "Certa. A zona adensável não prioritária permite um aumento moderado, com índice até 2,0."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-28": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A III é falsa: os elementos que controlam a luz evitam calor e ofuscamento.",
+   "B": "Certa. A luz natural ajuda na recuperação (I), pátios levam luz ao interior (II) e, para a banca, o sol deve ser a principal fonte de luz (IV).",
+   "C": "Errada. A III está errada ao dispensar brises e cortinas, e falta a I.",
+   "D": "Errada. A I e a II estão corretas.",
+   "E": "Errada. A II e a IV são aceitas pela banca; só a III está incorreta."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-29": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 30 dB é nível de local muito silencioso, abaixo do limite adotado.",
+   "B": "Certa. Para consultas e atendimentos, a banca adota 45 dB como máximo, valor de conforto da NBR 10152 para esses ambientes.",
+   "C": "Errada. 65 dB já atrapalha a conversa entre médico e paciente.",
+   "D": "Errada. 75 dB é ruído de rua movimentada.",
+   "E": "Errada. 90 dB chega a exigir proteção para os ouvidos."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 420 × 594 mm é o A2 comum.",
+   "B": "Errada. 297 × 841 mm combina o lado do A3, e não do A2.",
+   "C": "Certa. Junta o lado menor do A2 (420 mm) com o lado maior do A1 (841 mm).",
+   "D": "Errada. 420 × 1189 mm usa o lado maior do A0; é o A2.0.",
+   "E": "Errada. 594 × 841 mm é o A1."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-32": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O traço a 45° é uma opção; também se usam setas.",
+   "B": "Errada. A linha de cota é estreita, e a de contorno é larga.",
+   "C": "Certa. A linha auxiliar passa um pouco da linha de cota.",
+   "D": "Errada. A cota não fica abaixo da linha.",
+   "E": "Errada. A linha de cota continua inteira, mesmo que o elemento seja interrompido."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. 1,90 m não chega às cinco unidades de passagem necessárias.",
+   "B": "Errada. 2,20 m são só quatro unidades de 0,55 m.",
+   "C": "Errada. 2,35 m não completa cinco unidades.",
+   "D": "Certa. 150 ÷ 30 = 5 unidades de passagem; cada uma tem 0,55 m: 5 × 0,55 = 2,75 m.",
+   "E": "Errada. 3,00 m passa do que o cálculo pede."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-34": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. 1,20 m não deixa duas macas passarem.",
+   "B": "Errada. 1,50 m ainda é estreito para o cruzamento de macas.",
+   "C": "Errada. 1,80 m fica abaixo do mínimo da norma.",
+   "D": "Certa. A NBR 9077 pede 2,20 m para a passagem de macas em hospitais.",
+   "E": "Errada. 2,50 m passa do mínimo exigido."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-35": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O efeito chaminé usa a subida do ar quente, com saída no alto.",
+   "B": "Errada. A ventilação forçada usa ventiladores.",
+   "C": "Certa. Com aberturas em lados opostos, o vento atravessa o ambiente: é a ventilação cruzada.",
+   "D": "Errada. O termo técnico é \"ventilação cruzada\", não \"circulação\".",
+   "E": "Errada. \"Ascendente\" é o ar que sobe, não o que atravessa."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-36": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. F3 liga o OSNAP, que prende o cursor a pontos.",
+   "B": "Errada. F7 liga a grade.",
+   "C": "Certa. F8 liga e desliga o ORTHO, que prende o desenho na horizontal e na vertical.",
+   "D": "Errada. F10 liga o rastreamento polar.",
+   "E": "Errada. F11 liga o rastreamento de objetos."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-37": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Clip serve para recortar uma imagem já inserida.",
+   "B": "Errada. Import não é o caminho para imagens JPG.",
+   "C": "Errada. Block insere blocos de desenho, não imagens.",
+   "D": "Errada. Import também não insere PNG.",
+   "E": "Certa. Na aba Insert, o comando Attach anexa a imagem ao desenho."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-38": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Classificar põe o texto em ordem alfabética, numérica ou de data.",
+   "B": "Errada. Trocar maiúsculas e minúsculas é outro comando.",
+   "C": "Errada. Contar palavras é a \"Contagem de palavras\".",
+   "D": "Errada. O recurso muda a ordem do próprio texto; não cria cópia.",
+   "E": "Errada. Comparar textos é o recurso \"Comparar\"."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-39": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O valor fica abaixo da conta do triângulo de corte, que dá 196,87 m³.",
+   "B": "Certa. O terreno desce 3 m em 35 m. Cortando em 1,5 m, sobra um triângulo de 17,5 m por 1,5 m: 17,5 × 1,5 ÷ 2 × 15 ≈ 196,87 m³ de corte, e o mesmo de aterro.",
+   "C": "Errada. O valor não corresponde à área do triângulo vezes a largura.",
+   "D": "Errada. 393,75 m³ é a soma do corte com o aterro.",
+   "E": "Errada. 787,50 m³ é o volume de todo o triângulo de 3 m de altura, sem dividir em corte e aterro."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-41": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. \"Anteprojeto\" não é uma das etapas usadas na RDC 50.",
+   "B": "Errada. O projeto legal serve para a aprovação nos órgãos.",
+   "C": "Certa. O projeto básico de arquitetura serve de base para os projetos de estrutura e instalações.",
+   "D": "Errada. O executivo já detalha tudo para a obra, com os complementares compatibilizados.",
+   "E": "Errada. O estudo preliminar só define a ideia geral."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-42": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A II é falsa: pedem-se a representação gráfica do projeto básico e o relatório técnico, e não o estudo de viabilidade.",
+   "B": "Certa. A vigilância sanitária local avalia o projeto (I) e depois confere no local se a obra seguiu o aprovado (III).",
+   "C": "Errada. A IV é falsa: a equipe precisa de profissional do sistema Confea/Crea.",
+   "D": "Errada. A II e a IV não correspondem à RDC 50.",
+   "E": "Errada. A II acrescenta um estudo de viabilidade que não é exigido."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-43": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Ensino e pesquisa tratam da formação de profissionais.",
+   "B": "Errada. O atendimento imediato é o de urgência e emergência.",
+   "C": "Errada. Apoio ao diagnóstico são exames e terapias, como raio X.",
+   "D": "Errada. A internação é para quem fica no hospital.",
+   "E": "Certa. Pequenos procedimentos com anestesia local são feitos no ambulatório, e a pessoa volta para casa."
+  },
+  "em": "2026-12-29"
+ },
  "fbf60925d252-44": {
   "resposta": "D",
   "motivos": {
@@ -9,5 +416,115 @@
    "E": "A dimensão de 2,2 m confere, mas a área mínima do consultório indiferenciado é 7,5 m². Exigir 9,0 m² vai além do parâmetro."
   },
   "em": "2026-12-28"
+ },
+ "fbf60925d252-46": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Só a primeira é falsa: criar o partido envolve, sim, criatividade.",
+   "B": "Errada. A primeira é falsa, e a segunda é verdadeira: desenhar e criar andam juntos.",
+   "C": "Errada. A terceira é verdadeira: o partido mostra ao cliente a ideia do edifício.",
+   "D": "Errada. A primeira é falsa, e a última é verdadeira.",
+   "E": "Errada. A última é verdadeira: o partido liga a ideia à estrutura e aos materiais."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-47": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Excepcionais são as muito raras, como explosões e choques.",
+   "B": "Certa. Uso, vento e água mudam com o tempo e agem direto na estrutura.",
+   "C": "Errada. Variáveis indiretas são, por exemplo, as mudanças de temperatura.",
+   "D": "Errada. Permanentes diretas são o peso próprio e o dos elementos fixos.",
+   "E": "Errada. Permanentes indiretas são deformações como a retração do concreto."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-48": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A resistência de cálculo é o fcd.",
+   "B": "Errada. Não é um coeficiente; é uma resistência, medida em MPa.",
+   "C": "Errada. A resistência à tração é indicada por fctk.",
+   "D": "Errada. O coeficiente de ponderação é o gama c.",
+   "E": "Certa. Fck é a resistência característica à compressão, usada para especificar o concreto."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-49": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Hoje convivem muitas linhas e soluções, sem uma escola única.",
+   "B": "Errada. Função e ecologia são importantes, mas não definem sozinhas o período.",
+   "C": "Errada. O formalismo é só uma das linhas atuais.",
+   "D": "Errada. A vegetação tropical em grande escala marca o modernismo, como em Burle Marx.",
+   "E": "Errada. O jardim contemplativo e simbólico lembra o ecletismo e outras fases."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-50": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. 0,8 m é quase a altura da mesa, não o limite do alcance.",
+   "B": "Errada. 1,0 m é confortável, mas ainda não é o máximo.",
+   "C": "Errada. 1,1 m também fica abaixo do limite.",
+   "D": "Certa. Sentada, a pessoa alcança com conforto até cerca de 1,2 m.",
+   "E": "Errada. A 1,5 m, a pessoa sentada teria de se esticar ou levantar."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-51": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A frase mistura a regra das vias com infraestrutura e cita arborização, que esse item da lei não traz.",
+   "B": "Errada. A lei não manda copiar a largura das vias vizinhas.",
+   "C": "Certa. É o art. 4º, IV, da Lei 6.766/1979: ligar-se às vias oficiais e harmonizar-se com a topografia local.",
+   "D": "Errada. O requisito das vias não é formado por drenagem e rede elétrica.",
+   "E": "Errada. A faixa não edificável é ao longo das rodovias; o loteamento não se sobrepõe a elas."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-52": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Essa soma com o lucro é o preço.",
+   "B": "Errada. Essa taxa é o BDI.",
+   "C": "Errada. O gasto para produzir é o custo.",
+   "D": "Errada. O valor final pago pelo contratante é o preço.",
+   "E": "Certa. Despesa é o gasto para manter a empresa e obter receitas, sem relação direta com a produção."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-53": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Cantaria é a construção com pedras cortadas.",
+   "B": "Certa. O enxaimel tem estrutura de madeira encaixada e aparente, preenchida com outros materiais. É comum no sul do país.",
+   "C": "Errada. A taipa de mão usa uma trama de varas coberta de barro.",
+   "D": "Errada. Pau a pique é outro nome da taipa de mão.",
+   "E": "Errada. A taipa de pilão é barro socado dentro de formas."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-54": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O preto indica a parte que fica como está.",
+   "B": "Errada. O azul costuma ser usado para outros elementos, não para demolição.",
+   "C": "Errada. O verde também não é a cor de demolição.",
+   "D": "Errada. O vermelho indica a parte a construir.",
+   "E": "Certa. Por convenção, o amarelo indica o que será demolido."
+  },
+  "em": "2026-12-29"
+ },
+ "fbf60925d252-57": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Luz da direita faz a mão do aluno destro criar sombra no caderno, e o eixo menor ilumina mal.",
+   "B": "Errada. O eixo maior está certo, mas a luz deve vir da esquerda.",
+   "C": "Errada. A esquerda está certa, mas no eixo menor a luz não alcança toda a sala.",
+   "D": "Certa. A luz da esquerda evita sombra na escrita da maioria, e as janelas no lado maior iluminam a sala toda.",
+   "E": "Errada. Luz vinda de trás faz sombra do próprio aluno e reflexo no quadro."
+  },
+  "em": "2026-12-29"
  }
 }
