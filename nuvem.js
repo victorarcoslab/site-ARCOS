@@ -117,8 +117,8 @@ const actions={
   return {quotas:(await rest('rpc/guardar_cotas',{body:{p_cotas:quotas,p_autorizo:agreed}})).cotas}
  },
  // Nothing calls these two while the subscription (PR 14) and the result by e-mail (PR 15) are turned off.
- async premium({acao}){
-  return edge('assinatura',{acao},60000,'Serviço de pagamento indisponível.')
+ async premium(dados){
+  return edge('assinatura',dados,60000,'Serviço de pagamento indisponível.')
  },
  async resultado(dados){
   return edge('resultado-diagnostica',dados,20000,'Não foi possível enviar agora.')
