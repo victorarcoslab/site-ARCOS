@@ -63,6 +63,7 @@ const as=(dia,hora)=>new Date(dia+'T'+hora+':00-03:00')
   // 68 de 80 = 85%; em 30 questões, 25,5, ou seja, 26.
   ok(corte.includes('68 de 80')&&corte.includes('26 de 30')&&corte.includes('Faltaram 6'),'compara com o corte da FUVEST: '+corte.slice(0,400))
   await pg.selectOption('#smCursoSel','502');ok((await pg.textContent('#smCorte')).includes('53 de 80')&&(await pg.textContent('#smCorte')).includes('No corte'),'troca o curso')
+  await pg.evaluate(()=>minhaArea());ok((await pg.textContent('#apCorpo')).includes('você acertou 20 de 30'),'resultado em Minha área');await pg.evaluate(s=>{simulado();smResultado(s,'fuvest')},primeira)
   assert.deepEqual(await pg.evaluate(()=>{const {corte,...u}=ArcosSimulado.ultimo();return [u,corte.corte]}),[{semana:primeira,prova:'fuvest',codigo:'fuvest-medicina',acertos:20,total:30,treino:false},53])
   ok(await pg.evaluate(()=>vState().events.length===24&&vState().events.filter(e=>e.ok).length===20),'entra no histórico comum uma vez')
   await pg.click('[data-q="22"]');await pg.waitForSelector('.qOpcao.certa');ok(await pg.locator('.qOpcao.errada').count()===1,'mostra o erro');await pg.foto('correcao')

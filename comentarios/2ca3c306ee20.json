@@ -1,0 +1,629 @@
+{
+ "2ca3c306ee20-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Inovar só com recursos internos é inovação fechada. O modelo reverso se define por partir da demanda do mercado.",
+   "B": "Avanços técnicos feitos em redes dentro e fora da empresa são próprios da inovação aberta.",
+   "C": "Certa. No demand pull, a ideia vem da necessidade do cliente, captada pelo marketing, e o P&D a transforma em produto.",
+   "D": "Sem ponto de partida definido, com troca entre mercado e pesquisa, é o modelo interativo.",
+   "E": "Começar no P&D e só depois levar ao mercado é o modelo linear tradicional, chamado technology push."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-32": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Os ultraprocessados duram mais, mas trazem prejuízos à saúde. Falta a responsabilidade social.",
+   "B": "A vigilância massiva ameaça a privacidade e as liberdades. Não é exemplo de uso ético.",
+   "C": "Certa. A IA separa melhor os resíduos, aumenta a reciclagem e reduz o dano ambiental. Ciência e tecnologia servem à sociedade.",
+   "D": "Lançar tecnologia ainda imatura em carros pode pôr pessoas em risco.",
+   "E": "Trocar trabalhadores por máquinas só pelo lucro ignora o impacto social."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-34": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A reflexividade diz que os princípios do programa também valem para a própria sociologia. Não fala de um fim em si mesmo.",
+   "B": "Conectividade não é um dos quatro princípios, que são causalidade, imparcialidade, simetria e reflexividade.",
+   "C": "A imparcialidade manda explicar tanto o que é tido por verdadeiro quanto o que é tido por falso. Não limita a explicação a fatores técnicos.",
+   "D": "Certa. Pela simetria, o mesmo tipo de causa explica crenças verdadeiras e falsas. Não se pode explicar o acerto pela razão e o erro pela sociedade.",
+   "E": "A causalidade busca as condições que produzem as crenças. Não é uma regra sobre qual conhecimento é válido."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-35": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A igualdade de gênero em políticas pertence à área que trata do ambiente de políticas para a ciência aberta.",
+   "B": "Certa. A primeira área busca um entendimento comum da ciência aberta. Entre as ações listadas nela está incentivar o multilinguismo na prática e nas publicações científicas.",
+   "C": "Mecanismos de financiamento pertencem à área de cooperação internacional.",
+   "D": "Infraestruturas compartilhadas pertencem à área de investimento em infraestrutura e serviços.",
+   "E": "Sistemas de monitoramento e informação com base na comunidade também se ligam à infraestrutura, e não ao entendimento do conceito."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-36": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A assistência ao participante está ligada à pesquisa com intervenção e aos danos dela. A alternativa a prevê justamente para os casos sem intervenção.",
+   "B": "A lei não manda guardar material em biorrepositório particular no exterior. O uso com fim comercial do material humano é vedado.",
+   "C": "É o contrário: a lei garante a privacidade e o sigilo dos dados do participante.",
+   "D": "Certa. A lei põe os direitos, a dignidade, a segurança e o bem-estar do participante acima dos interesses da ciência e da sociedade.",
+   "E": "Essa exigência de composição dos grupos, com a ressalva sobre prejuízo ao andamento, não é uma das garantias éticas da lei."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-37": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O comitê só pode pedir documentos que tenham relação com a pesquisa analisada.",
+   "B": "Certa. O art. 14 da lei prevê recurso, em primeira instância, no prazo de 30 dias úteis, ao próprio comitê que emitiu o parecer.",
+   "C": "Na pesquisa com mais de um centro, a análise é feita por um só comitê. Não há assembleia com todos.",
+   "D": "O prazo para o parecer é de até 30 dias úteis depois da aceitação dos documentos, e não 120.",
+   "E": "A guarda dos documentos é obrigatória, mas não nesses termos de 10 anos e só em meio digital."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-38": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O preprint é o artigo divulgado antes da revisão por pares. Ele circula mais rápido e recebe comentários de muitos leitores.",
+   "B": "Datificação é transformar aspectos da vida em dados. Mostrar as etapas do experimento em tempo real é a ideia do caderno aberto de laboratório.",
+   "C": "Publicações curtas com uma só observação são as micropublicações. As líquidas são as que podem ser atualizadas continuamente.",
+   "D": "O scholarly skywriting é o debate aberto e rápido entre pesquisadores pela rede, e não uma revisão por pares selecionados.",
+   "E": "Artigos que descrevem conjuntos de dados são os data papers, e não as micropublicações."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-39": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Na teoria ator-rede, os atores são humanos e não humanos, como máquinas e objetos. Não são só os cientistas.",
+   "B": "O determinismo tecnológico diz o inverso: é a tecnologia que determina a sociedade.",
+   "C": "Democratizar a ciência é abrir as prioridades à participação da sociedade, e não deixá-las só com os cientistas.",
+   "D": "Para Kuhn, a ciência avança por rupturas, com a troca de paradigmas. Não é um processo linear e cumulativo.",
+   "E": "Certa. Para a SCOT, a tecnologia é moldada pela disputa entre grupos sociais, em cada contexto. Ela não segue um caminho próprio e inevitável."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-40": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Oportunidade tecnológica e apropriabilidade são características diferentes de cada setor. Uma não determina a outra.",
+   "B": "Contam muito também os laços informais e a confiança. O grau de formalização não basta.",
+   "C": "O aprendizado interativo é central nessa abordagem, e não secundário.",
+   "D": "Sistemas de inovação já supõem a troca entre vários atores. Não defendem a inovação fechada.",
+   "E": "Certa. Escolhas passadas, instituições e investimentos que não se recuperam prendem o país a uma tecnologia, mesmo quando há opção melhor. É a dependência da trajetória."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-41": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A resistência é mais forte no início, quando o novo paradigma ainda disputa espaço com o antigo.",
+   "B": "O declínio e a queda dos retornos marcam a maturidade, no fim do ciclo.",
+   "C": "Certa. No frenesi, o capital financeiro corre para as novas tecnologias e se afasta da produção real. Surgem especulação e bolhas, que terminam em crise.",
+   "D": "O frenesi é instável. O equilíbrio vem depois do ponto de virada.",
+   "E": "A consolidação institucional e a difusão ampla são da fase de sinergia, posterior à crise."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-42": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Deixar de fora os saberes tradicionais é um problema de currículo. Não é o centro do conceito.",
+   "B": "Adotar tecnologia de fora de forma passiva é um efeito da brecha, e não a sua essência.",
+   "C": "A falta de recursos digitais é brecha de acesso. O conceito vai além do acesso.",
+   "D": "O equipamento parado também é questão de uso e de infraestrutura.",
+   "E": "Certa. A brecha de aprendizagem é ter contato com a tecnologia, mas não conseguir usá-la para gerar conhecimento próprio."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-43": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O MCTI formula a política nacional da área e coordena o sistema.",
+   "B": "Criar as leis que regulam a área cabe ao Poder Legislativo. O Executivo formula e executa as políticas.",
+   "C": "Quem domina os instrumentos que viabilizam as decisões são as agências de fomento. Os operadores executam a pesquisa e a inovação.",
+   "D": "As cláusulas de PD&I vêm das agências reguladoras, como a ANP e a Aneel, e não das agências de fomento.",
+   "E": "Esse fundo, o Funttel, é ligado ao Ministério das Comunicações, e não ao MDIC."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-44": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A Lei da Inovação lista essa tarefa entre as competências do NIT: acompanhar os pedidos e a manutenção dos títulos de propriedade intelectual.",
+   "B": "Financiar a ciência é papel das agências de fomento, como a Finep e o CNPq.",
+   "C": "O orçamento anual cabe à administração da instituição.",
+   "D": "O controle ético e ambiental cabe a comitês próprios e a órgãos ambientais.",
+   "E": "Executar pesquisa é tarefa dos laboratórios e pesquisadores. O NIT cuida da gestão da inovação."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-45": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O programa Solidariedade Acadêmica não se resume a modernizar laboratórios de instituições com pouco dinheiro. A descrição não corresponde a ele.",
+   "B": "Esse edital da CAPES, de 2022, tratava da vulnerabilidade social causada por emergências climáticas, como enchentes e secas. O foco não era o racismo.",
+   "C": "O Pós-Doutorado Estratégico apoia programas de pós-graduação considerados estratégicos. Não foi feito para a Indústria 4.0.",
+   "D": "Certa. O programa financia equipamentos de pequeno e médio porte para as instituições da Amazônia Legal e, com isso, apoia a formação de pessoal na região.",
+   "E": "Pesquisar recursos do mar não é desenvolver indústria naval nem projetar poder militar."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-46": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O PIBITI não se restringe a universidades públicas nem exige que o bolsista comprove hipossuficiência.",
+   "B": "Certa. No MAI/DAI, estudantes de mestrado e doutorado fazem a pesquisa em projetos de interesse de empresas, em parceria com as instituições de pesquisa.",
+   "C": "A descrição não corresponde a um programa do CNPq com esse nome. O programa conhecido é o dos Institutos Nacionais, os INCTs, que atuam em todo o país.",
+   "D": "O RHAE põe pesquisadores dentro de empresas. Não era parceria com a Defesa.",
+   "E": "O Inova Talentos leva profissionais a projetos de inovação em empresas no Brasil. Não dá bolsas no exterior com recursos do FAT."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-47": {
+  "resposta": "C",
+  "motivos": {
+   "A": "No investimento, a Finep entra como sócia da empresa. Júlio procura prazo de pagamento e juros, ou seja, um empréstimo.",
+   "B": "A subvenção é dinheiro que não se devolve. Não há juros nem prazo de pagamento.",
+   "C": "Certa. A empresa quer um empréstimo de valor alto, R$ 40 milhões. O crédito reembolsável contratado diretamente com a Finep atende a isso.",
+   "D": "O recurso não reembolsável não tem devolução, ao contrário do que ele busca.",
+   "E": "O descentralizado passa por bancos e agentes parceiros e atende empresas menores e valores mais baixos."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-48": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O triângulo só tem três vértices: governo, estrutura produtiva e infraestrutura científico-tecnológica. Não existe vértice regulador.",
+   "B": "O sistema educacional que forma pesquisadores fica na infraestrutura científico-tecnológica, e não no governo.",
+   "C": "\"Estrutura de fomento\" não é um dos vértices do modelo.",
+   "D": "Certa. A estrutura produtiva é o conjunto de setores que fornece os bens e serviços de que a sociedade precisa.",
+   "E": "Executar políticas públicas é papel do governo. A infraestrutura científico-tecnológica reúne ensino, laboratórios e pesquisa."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-49": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Os NITs vieram com a Lei de Inovação de 2004. A lei de 2016 apenas ampliou seu papel.",
+   "B": "A lei de 2016 mexeu em regras de importação para pesquisa. Não foi ela que tratou dessa isenção de IPI.",
+   "C": "A subvenção econômica já estava na Lei de Inovação, de 2004.",
+   "D": "Os principais benefícios fiscais para P&D vieram da Lei do Bem, de 2005.",
+   "E": "Certa. A lei de 2016 permite que a instituição compartilhe laboratórios, equipamentos e instalações com empresas, com contrapartida financeira ou não financeira."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-50": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A subvenção com recursos do FNDCT é executada pela Finep. O BNDES não divide essa tarefa.",
+   "B": "Certa. O fundo apoia empresas com recursos que não voltam, a subvenção, e também paga parte dos juros dos empréstimos para inovação, a equalização.",
+   "C": "Os dois fundos transversais têm fontes próprias em lei. O Verde Amarelo, por exemplo, recebe parte da Cide.",
+   "D": "Aporte de capital com participação na empresa não é recurso não reembolsável. É outra modalidade.",
+   "E": "A Lei Complementar nº 177/2021 proibiu contingenciar os recursos do FNDCT. O sentido foi o contrário."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-52": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A política vale para todo o país. Não dá prioridade às instituições dessas regiões.",
+   "B": "Participação acionária é papel de instituições como o BNDES. A Embrapii apoia projetos com recursos não reembolsáveis.",
+   "C": "A política se organiza em missões. O apoio às micro e pequenas empresas não é um de quatro eixos estruturantes.",
+   "D": "Certa. A política usa o FNDCT, pela Finep, para financiar pesquisa em áreas estratégicas, como semicondutores e energia limpa.",
+   "E": "Não há essa previsão de juros para parques tecnológicos em zonas de exportação."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-53": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Os manuais medem bem P&D e inovação nas empresas, mas captam pouco os efeitos sociais e ambientais. É a crítica mais atual.",
+   "B": "As patentes estão entre os indicadores mais usados. Elas não são ignoradas.",
+   "C": "O Manual de Oslo mede a cooperação entre empresas e universidades.",
+   "D": "O Manual de Frascati separa os gastos por fonte de recursos, inclusive o governo.",
+   "E": "Publicações científicas são um indicador tradicional, e sua ligação com a tecnologia é bastante estudada."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-54": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Um dos eixos da estratégia nacional é a CT&I para o desenvolvimento social, que inclui tecnologias sociais e assistivas.",
+   "B": "A Nova Indústria Brasil se organiza em missões, como saúde, agroindústria e transformação digital. O ODS 13 não é a meta que a estrutura.",
+   "C": "O monitoramento não se limita à economia. Ele também considera aspectos sociais e ambientais.",
+   "D": "A Lei do Bem dá incentivos à inovação de qualquer setor. Não tem critério próprio para energia renovável.",
+   "E": "O FNDCT não tem essa regra de 85% ligada a metas de sustentabilidade."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-55": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Estados e municípios também participam, com secretarias e fundações de amparo à pesquisa. A gestão não é só federal.",
+   "B": "Os estados têm autonomia, mas se articulam com as diretrizes nacionais.",
+   "C": "Certa. O ministério coordena, as agências de fomento financiam, e os estados e municípios adaptam as ações à sua realidade.",
+   "D": "O sistema é mantido principalmente com recursos nacionais, e não internacionais.",
+   "E": "O setor público tem papel central no financiamento. A base não é privada nem estrangeira."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-56": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O ODS 9 fala de indústria inclusiva e sustentável. Unir inovação com inclusão social e territorial ataca as desigualdades e o dano ambiental.",
+   "B": "Importar tecnologia mantém a dependência externa, um dos problemas citados no enunciado.",
+   "C": "Subsidiar grandes grupos busca crescimento, mas não garante inclusão nem sustentabilidade.",
+   "D": "Modernizar só os setores lucrativos mantém o modelo que exclui.",
+   "E": "Exportar matéria-prima com menos regras reforça a baixa agregação de valor."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-57": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Se tudo é padronizado e tem pouca variação, não é preciso tratar a incerteza com o PERT.",
+   "B": "Certa. O PERT estima prazos com cenários otimista, provável e pessimista. O CPM mostra o caminho crítico e as folgas. Juntos, tratam prazo e incerteza.",
+   "C": "Registrar responsáveis é função de uma matriz de responsabilidades, como a RACI.",
+   "D": "Acompanhar o fluxo de demandas é próprio do Kanban.",
+   "E": "Sprints curtos com entregas parciais são do Scrum."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-58": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Modelos industriais padronizados servem a tarefas repetidas. Projetos de CT&I são únicos.",
+   "B": "Certa. Como o resultado é incerto, é preciso testar várias vezes, rever metas e se adaptar.",
+   "C": "A novidade do projeto dificulta copiar metas do mercado. A adaptação necessária é alta.",
+   "D": "Escopo e prazo rígidos não combinam com a incerteza da pesquisa.",
+   "E": "Equipes e recursos podem mudar ao longo do projeto. Não dá para evitar toda mudança."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-59": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Reduzir custos sem inovar agora não atende ao programa, que quer inovação, eficiência e segurança.",
+   "B": "Certa. O programa busca eficiência energética e segurança veicular. O projeto alinhado enfrenta esses desafios e leva a pesquisa até a indústria.",
+   "C": "Só as metas comerciais da empresa não garantem o interesse público.",
+   "D": "O número de patentes não mostra se o projeto atendeu às prioridades do país.",
+   "E": "Comprar máquinas moderniza a fábrica, mas não é pesquisa nem inovação."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-60": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Tecnologia nova sem ligação com as prioridades pode não gerar solução útil.",
+   "B": "A pesquisa fundamental é importante, mas sozinha não leva o conhecimento até o uso.",
+   "C": "Certa. A inovação exige ligar pesquisa, desenvolvimento, testes e difusão, tudo guiado pelos objetivos da organização.",
+   "D": "Copiar práticas do mercado limita a capacidade de criar soluções próprias.",
+   "E": "Implantar rápido e barato o que já existe não estrutura um processo de inovação."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-61": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Projetos de CT&I são pouco padronizados. E a alternativa descreve uma facilidade, e não uma dificuldade.",
+   "B": "O enunciado diz o contrário: cumprir a parte técnica e financeira não basta.",
+   "C": "As exigências contábeis existem, mas não dispensam avaliar os efeitos qualitativos.",
+   "D": "Muitos resultados não são fáceis de medir, principalmente os de longo prazo.",
+   "E": "Certa. É difícil organizar o que se aprendeu, acompanhar efeitos que demoram a aparecer e fazer a instituição usar esse aprendizado."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-62": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Uma hipótese que não se confirma é normal em pesquisa. Não invalida todo o projeto.",
+   "B": "Manter o plano original ignora o que se descobriu. Mudar só o cronograma não resolve.",
+   "C": "O gráfico de Gantt mostra atividades no tempo. Ele não redefine orçamento nem maturidade tecnológica.",
+   "D": "Certa. Trabalhar em etapas curtas permite testar novas hipóteses e corrigir o plano logo, sem abandonar o objetivo principal.",
+   "E": "Transferir o projeto tira do instituto a pesquisa que ele se comprometeu a fazer."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-63": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Trocar por uma versão menos inovadora sacrifica a excelência científica.",
+   "B": "Ceder parte da propriedade intelectual fere os acordos já firmados.",
+   "C": "Divulgar resultados parciais e adiar a solução não entrega o que foi combinado.",
+   "D": "Os prazos são inflexíveis por causa dos acordos. Pedir mais tempo sem negociar com os parceiros não serve.",
+   "E": "Certa. Reunir universidade, empresa e financiador permite decidir juntos sobre escopo, marcos, custos e a nova técnica, respeitando os interesses de todos."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-64": {
+  "resposta": "D",
+  "motivos": {
+   "A": "No TRL 9, a tecnologia já opera de verdade. Aqui ela ainda está em validação.",
+   "B": "O TRL 7 exige protótipo em ambiente operacional real, o que não ocorreu.",
+   "C": "O TRL 6 exige demonstração em ambiente relevante. Os testes simulados foram só iniciais e ficaram em 70% da meta.",
+   "D": "Certa. O protótipo funciona no laboratório, em condições controladas. Isso corresponde ao TRL 4, e os testes simulados iniciais ainda não garantem o nível seguinte.",
+   "E": "O TRL 2 é só o conceito. Aqui já existe protótipo funcionando."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-65": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O Scrum depende do retorno constante dos usuários. Não o elimina.",
+   "B": "Solução genérica não atende bem necessidades específicas. A interação continua importante.",
+   "C": "A análise de redes sociais ajuda, mas não substitui ouvir os usuários diretamente.",
+   "D": "Pesquisas tradicionais não resolvem a falta de ferramentas nem criam cocriação.",
+   "E": "Certa. O usuário quer algo só seu, e a empresa precisa produzir em escala. Plataformas abertas com produção em módulos conciliam as duas coisas."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-66": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As inovações radicais são da fase fluida, anterior.",
+   "B": "Uma gestão que não se adapta ao mercado falha justamente quando a fase muda.",
+   "C": "Certa. Na fase transicional surge o design dominante. Convém firmar parcerias para padronizá-lo e melhorar a eficiência da tecnologia.",
+   "D": "Reduzir o P&D e focar só na produção em escala é próprio da fase específica, a última.",
+   "E": "Manter a estrutura toda flexível é próprio da fase inicial. Agora é preciso mais organização."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-67": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A CC0 abre mão dos direitos. Ela não exige citar o autor.",
+   "B": "Certa. A licença Creative Commons Atribuição, a CC BY, permite usar, modificar e distribuir, desde que se dê crédito ao autor.",
+   "C": "Esse nome não corresponde à licença descrita, que pede atribuição ao autor original.",
+   "D": "A dedicação ao domínio público não exige atribuição.",
+   "E": "A ODbL pede atribuição, mas também exige que bases derivadas sejam compartilhadas na mesma licença. O enunciado não traz essa condição."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-68": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Essa não é a propriedade do endereço do recurso. Localização trata de lugar geográfico.",
+   "B": "Certa. No padrão DCAT, accessURL indica o endereço da web que dá acesso à distribuição do conjunto de dados, como o CSV ou o XLSX.",
+   "C": "landingPage é a página de apresentação do conjunto de dados, e não o endereço da distribuição.",
+   "D": "contactPoint traz o contato de quem responde pelos dados.",
+   "E": "endpointURL é o endereço de um serviço de dados, como uma API."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-69": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A API permite que um programa envie o CEP e receba UF, cidade e bairro de forma automática.",
+   "B": "A VPN cria uma conexão segura entre redes. Não consulta dados de um cadastro.",
+   "C": "VoIP é a transmissão de voz pela internet.",
+   "D": "HDFS é um sistema para guardar arquivos muito grandes em várias máquinas.",
+   "E": "NoSQL é um tipo de banco de dados, e não uma interface de consulta entre sistemas."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-70": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O sensor capta o que acontece no ambiente, como a passagem de uma criança pelo portão, e gera o dado com a hora.",
+   "B": "O buzzer emite som. Ele avisa, mas não capta informação.",
+   "C": "O atuador executa uma ação, como abrir uma catraca.",
+   "D": "O gateway liga os dispositivos à rede. Ele transmite os dados que o sensor captou.",
+   "E": "Streaming é o envio contínuo de dados. Não é um componente que os capta."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-71": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A aplicação é o uso do modelo já pronto.",
+   "B": "A inferência é quando o modelo gera respostas. Os padrões já foram aprendidos antes.",
+   "C": "Alucinação é um erro, uma resposta inventada. Não é uma fase do ciclo.",
+   "D": "A implantação coloca o modelo em uso. O ajuste dos padrões vem antes.",
+   "E": "Certa. No treinamento o modelo aprende os padrões dos dados e é ajustado. É aí que a supervisão humana corrige vieses."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-72": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Explicabilidade é poder mostrar como o algoritmo chegou ao resultado: entradas, saídas e o peso de cada parte.",
+   "B": "Hiperparâmetros são configurações do treinamento. Não explicam o resultado ao público.",
+   "C": "Aprendizado profundo é uma técnica, conhecida até por ser difícil de explicar.",
+   "D": "Modelos largos de linguagem são um tipo de IA, e não um requisito ético.",
+   "E": "Processamento de linguagem natural é uma área da IA, e não um requisito ético."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-73": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O CISC cuida da segurança cibernética dos órgãos do governo.",
+   "B": "A Conta GOV.BR identifica o cidadão no acesso aos serviços. Não troca dados entre sistemas.",
+   "C": "A Agenda serve para marcar atendimentos ou compromissos.",
+   "D": "Certa. O Conecta GOV.BR integra os sistemas do governo para que os dados sejam trocados automaticamente, sem pedir de novo ao cidadão.",
+   "E": "O protocolo serve para enviar e acompanhar documentos e pedidos."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-74": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A variável ordinal é uma categoria com ordem, como baixo, médio e alto.",
+   "B": "Certa. A quantidade de atendimentos é uma contagem, com números inteiros: 0, 1, 2, 3. Isso é variável discreta.",
+   "C": "A variável nominal é uma categoria sem ordem, como o tipo de atendimento.",
+   "D": "A variável contínua aceita qualquer valor em um intervalo, como tempo ou peso.",
+   "E": "A variável categórica separa em grupos. Aqui o que existe é um número."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-75": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O Capacita GOV.BR oferece cursos a servidores. Não é fonte de dados sobre educação pública.",
+   "B": "A Infovia Brasília é uma rede de fibra óptica. Não reúne indicadores escolares.",
+   "C": "Certa. O Portal Brasileiro de Dados Abertos reúne dados sobre educação, e o Power BI permite calcular as métricas e montar os painéis.",
+   "D": "Reconhecer entidades nomeadas é achar nomes em textos. Não serve para acompanhar ingressos e egressos.",
+   "E": "O eMAG é um modelo para tornar sites acessíveis. Não mede o acesso dos alunos às escolas."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-76": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O switch liga equipamentos em uma rede local. Não hospeda sistemas.",
+   "B": "O firewall protege a rede. Não oferece computação sob demanda.",
+   "C": "O storage só guarda dados. Ele não oferece os serviços nem cresce como a nuvem.",
+   "D": "A chave criptográfica protege dados, mas não os hospeda.",
+   "E": "Certa. A nuvem comunitária é exclusiva de um grupo de órgãos com requisitos em comum e cresce conforme a necessidade."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-77": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Prever alagamentos e indicar rotas em tempo real exige atualização rápida. O atraso é, sim, relevante.",
+   "B": "O gêmeo digital pode usar vários tipos de IA. E há modelos supervisionados que lidam bem com séries temporais.",
+   "C": "Certa. Cada sensor mede em um ritmo e formato. É preciso alinhar o tempo e o significado dos dados para que o modelo os use de forma coerente.",
+   "D": "Os sensores alimentam os modelos, mas não os substituem. Simular cenários é a razão de existir do gêmeo digital.",
+   "E": "O sistema usa satélites, estações e câmeras. Ele depende de troca com sistemas externos."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-78": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O Transformer usa, sim, codificação posicional. Sem ela, não saberia a ordem das palavras.",
+   "B": "Certa. Cada cabeça de atenção observa um tipo de relação entre os tokens, em sua própria projeção. A codificação posicional informa a ordem.",
+   "C": "O modelo original tem uma camada feed-forward em cada bloco. Ela não foi retirada.",
+   "D": "Os escores são divididos pela raiz da dimensão das keys, e não multiplicados. Isso evita valores muito altos na softmax.",
+   "E": "Encoder e decoder são pilhas de blocos repetidos, com estrutura parecida."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-79": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A suposição metodológica trata de como o pesquisador vê o método, e não de uma previsão a ser testada.",
+   "B": "A suposição teórica é aceita como ponto de partida. Não é posta à prova no estudo.",
+   "C": "A discussão teórica interpreta os resultados à luz de outros autores.",
+   "D": "A conclusão vem no fim, depois dos testes.",
+   "E": "Certa. A hipótese afirma uma relação entre variáveis, apoiada na teoria, e pode ser confirmada ou não."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-80": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Na observação participante, o pesquisador se envolve com o grupo. A objetividade total não é a vantagem dela.",
+   "B": "O pesquisador não controla o comportamento das pessoas. Ele acompanha a vida como ela é.",
+   "C": "Certa. A convivência cria confiança. Assim, temas delicados surgem de forma natural, sem perguntas diretas.",
+   "D": "Transcrever e digitalizar são tarefas técnicas, sem ligação com a observação participante.",
+   "E": "O registro é direto, em primeira mão. Informação filtrada pela opinião das pessoas é típica da entrevista."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-81": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O survey aplica questionários a muitas pessoas. Aqui há várias fontes sobre uma só organização.",
+   "B": "A etnografia pede convivência longa com o grupo. O tempo do estudo é delimitado.",
+   "C": "Na pesquisa-ação, os participantes intervêm para mudar a situação. Aqui o fim é construir conhecimento.",
+   "D": "Certa. O estudo de casos investiga um caso concreto, em tempo delimitado, com várias fontes: documentos, entrevistas e observação.",
+   "E": "A pesquisa narrativa se concentra nas histórias de vida contadas pelas pessoas."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-82": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A justificativa precisa de base na literatura, e não só na experiência pessoal.",
+   "B": "O problema não deve nascer da opinião do pesquisador. Precisa partir do que já se sabe.",
+   "C": "O cronograma depende do que será feito. Vem depois de definir o estudo.",
+   "D": "A metodologia depende do problema e da teoria. Não pode ser o primeiro passo.",
+   "E": "Certa. O levantamento bibliográfico mostra o que já foi estudado e dá a base teórica. As outras partes do projeto saem daí."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-83": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O survey pode complementar, mas não é o que justifica a escolha entre os dois desenhos.",
+   "B": "O experimento gera dados quantitativos, e não qualitativos. E seria difícil sortear quem recebe a política.",
+   "C": "O quase experimento se caracteriza justamente por não ter atribuição aleatória dos grupos.",
+   "D": "Certa. A política já atinge certos grupos, que não podem ser sorteados. O quase experimento compara esses grupos predefinidos.",
+   "E": "No experimento os grupos são formados por sorteio, e não predefinidos."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-84": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O ano que sai é o do início. Pela ABNT, ele fica no final, depois da editora.",
+   "B": "O negrito vai só no título, e não no subtítulo. E o ano que sobra é o do início.",
+   "C": "O negrito está certo, mas o ano deve ficar no final, e não no início.",
+   "D": "Certa. Pela ABNT, se destaca só o título, \"Qualitative data analysis\", e não o subtítulo. O ano aparece uma vez, no final.",
+   "E": "O ano está certo, mas o subtítulo \"an introduction\" não leva destaque."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-86": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A escala Likert é de questionário, e não de entrevista episódica.",
+   "B": "A triangulação é possível, mas não é obrigatória nessa entrevista.",
+   "C": "Ela precisa de um entrevistador que conduza a conversa. Não é autoaplicada.",
+   "D": "Certa. A entrevista episódica une o relato de situações vividas a perguntas sobre conceitos. Assim mostra como um grupo representa um tema.",
+   "E": "Ela gera dados qualitativos, e não índices e indicadores."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-87": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As atividades descritas são de ação com outros atores. Não há pesquisa tradicional nem reflexão sobre o próprio papel.",
+   "B": "O papel de agente de mudança aparece, mas não há atividade de pesquisa tradicional no relato.",
+   "C": "Certa. Eles atuaram junto aos formuladores de políticas para mudar a realidade e organizaram o webinar, o evento e a sessão em que os atores aprenderam juntos.",
+   "D": "O relato não mostra os pesquisadores refletindo sobre a própria posição.",
+   "E": "O papel de facilitador aparece, mas falta o de agente de mudança, que está nas contribuições para as políticas públicas."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-88": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O estudo aumenta o conhecimento sobre as larvas, sem uso prático imediato: é básico. E mede e compara características: é descritivo.",
+   "B": "O estudo sugere que o hospedeiro influencia o tamanho, mas não testa as causas. Seu centro é descrever.",
+   "C": "Não há solução de um problema prático nem explicação testada de causas.",
+   "D": "A pesquisa exploratória é um primeiro contato com o tema. Aqui há medidas precisas e comparação.",
+   "E": "Não busca aplicação prática, e o trabalho vai além da exploração inicial."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-89": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Na exploratória sequencial, a parte qualitativa vem antes e orienta a quantitativa. Aqui uma não dependeu da outra.",
+   "B": "Na explanatória sequencial, a parte qualitativa explica os números obtidos antes. Isso não foi descrito.",
+   "C": "A transformativa parte de uma visão de justiça social ou de mudança. E não houve sequência.",
+   "D": "Certa. O estudo de caso e o survey correram de forma independente, e os resultados foram reunidos de forma complementar. É a triangulação convergente.",
+   "E": "A reunião foi convergente, mas não havia uma perspectiva transformativa guiando o estudo."
+  },
+  "em": "2026-12-28"
+ },
+ "2ca3c306ee20-90": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Combinar resultados numéricos de vários estudos é a metanálise.",
+   "B": "Certa. A revisão de escopo mapeia o que existe sobre um tema: quanto se publicou, de que tipo e onde há lacunas. Serve bem a um tema em crescimento.",
+   "C": "Responder a pergunta muito específica, com avaliação rigorosa, é a revisão sistemática clássica.",
+   "D": "A revisão de escopo não costuma avaliar a qualidade das evidências. O foco é o mapeamento.",
+   "E": "Confirmar a prática com base em evidências é papel da revisão sistemática de eficácia."
+  },
+  "em": "2026-12-28"
+ }
+}

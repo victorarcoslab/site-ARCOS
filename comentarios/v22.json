@@ -1,0 +1,420 @@
+{
+ "v22-91": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Hábitat é o lugar onde ela vive. O texto não descreve o lugar.",
+   "B": "Ecótopo é o conjunto de condições físicas do ambiente, como solo e clima.",
+   "C": "Ela come frutos e também animais. Ocupa mais de um nível trófico, e não um só.",
+   "D": "O que ela come e como se alimenta mostra o papel dela no ambiente. Isso faz parte do nicho ecológico.",
+   "E": "Ecossistema inclui todos os seres e o ambiente, e não uma só espécie."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-95": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Difração é o contorno de obstáculos. Não diminui o ruído.",
+   "B": "Reflexão é a volta do som ao bater numa superfície.",
+   "C": "Refração é a mudança de velocidade ao trocar de meio.",
+   "D": "As duas ondas têm fases opostas. Ao se somarem, uma anula a outra: é a interferência destrutiva.",
+   "E": "O efeito Doppler muda a frequência quando há movimento entre fonte e ouvinte."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-97": {
+  "resposta": "C",
+  "motivos": {
+   "A": "38 km/h não sai desses dados. O carro foi medido a 90 km/h.",
+   "B": "65 km/h exigiria um carro medido a 72 km/h.",
+   "C": "0,50 m em 0,020 s são 25 m/s, ou 90 km/h. Menos a tolerância de 7, dá 83 km/h.",
+   "D": "90 km/h é a velocidade medida. Falta descontar a tolerância.",
+   "E": "97 km/h soma a tolerância. Ela deve ser descontada."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-98": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com 4 pneus, cada um faria 20 000 N/0,06 m² ≈ 3,3 · 10⁵ Pa. Passa do limite.",
+   "B": "Com 6 pneus, a pressão seria de 2,2 · 10⁵ Pa. Ainda passa do limite de 2 · 10⁵.",
+   "C": "O peso é 80 000 N. Cada pneu aguenta 2 · 10⁵ · 0,06 = 12 000 N. 80 000/12 000 ≈ 6,7, e como são pares, 8 pneus.",
+   "D": "10 pneus servem, mas não é o menor número.",
+   "E": "12 pneus é o máximo do caminhão. Bastam 8."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-99": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Eles produzem oxigênio na própria água, pela fotossíntese. Não o trazem do ar.",
+   "B": "A temperatura da água depende do sol e do clima.",
+   "C": "O papel fundamental não é competir com algas tóxicas. Algumas delas até fazem parte do fitoplâncton.",
+   "D": "Quem decompõe matéria orgânica são bactérias e fungos.",
+   "E": "O fitoplâncton faz fotossíntese e serve de alimento ao zooplâncton. Dele depende toda a cadeia aquática."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-100": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A chuva ácida vem de óxidos de enxofre e nitrogênio.",
+   "B": "A inversão térmica é um fenômeno do clima, com ar frio preso perto do chão.",
+   "C": "Na alta atmosfera, o cloro dos CFCs destrói o ozônio, que nos protege do ultravioleta. O Protocolo de Montreal trata disso.",
+   "D": "Os CFCs também aquecem o planeta, mas o alvo do protocolo é a camada de ozônio.",
+   "E": "Ilhas de calor vêm do asfalto e do concreto das cidades."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-101": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O limite é 0,030 · 8 000 = 240 g de fosfato. Por dia entram 1,36 g de tripolifosfato, que geram 1,36 · 285/253 ≈ 1,53 g de fosfato. São perto de 157 dias.",
+   "B": "177 trata o tripolifosfato como se já fosse fosfato: 240/1,36.",
+   "C": "444 dias dariam quase três vezes o limite. Falta contar que cada íon gera 3 fosfatos.",
+   "D": "Em 1 258 dias entrariam quase 2 kg de fosfato, muito acima dos 240 g.",
+   "E": "Em 1 596 dias a massa seria cerca de dez vezes o limite."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-102": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Só casos raros e graves atingem o cérebro. Não é o quadro comum.",
+   "B": "Diarreia explosiva é típica de cólera, e não de malária.",
+   "C": "A malária dá febres que vão e voltam, com cansaço e dor de cabeça. A pessoa não consegue trabalhar.",
+   "D": "A malária não destrói as defesas. E o contato com o doente não transmite a doença.",
+   "E": "Ela é causada por protozoário e passa pela picada de mosquito, e não de pessoa a pessoa."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-103": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Saída de frio\" não existe na física. O que ocorre é entrada de calor.",
+   "B": "Também fala em saída de frio. E o espaço atrás serve para o calor sair, e não para isolar.",
+   "C": "Com a porta fechada, entra menos calor. O espaço entre os alimentos deixa o ar circular, e o espaço atrás deixa o dissipador soltar calor.",
+   "D": "A primeira e a terceira estão certas, mas o frio não se transmite. O que circula é o ar.",
+   "E": "O dissipador precisa trocar calor com o ambiente. Isolá-lo atrapalharia."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-104": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A barragem transforma rio corrente em lago. Os peixes de água corrente diminuem e outros se multiplicam.",
+   "B": "A usina usa a força da água e não solta substâncias nela.",
+   "C": "O primeiro efeito não é o CO2. É a mudança do rio em lago.",
+   "D": "Esses gases vão para o ar e afetam o clima, e não a mistura de peixes de imediato.",
+   "E": "A pressão nas margens não é o que troca umas espécies por outras."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-105": {
+  "resposta": "B",
+  "motivos": {
+   "A": "1 m é pouco. A distância depende do quadrado da velocidade.",
+   "B": "De 60 km/h a parada leva v²/2a = 27,8 m. De 50 km/h, 19,3 m. A diferença é 8,5 m, perto de 9.",
+   "C": "15 m é bem mais que a diferença entre 27,8 e 19,3.",
+   "D": "19 m é a distância de frenagem a 50 km/h, e não a redução.",
+   "E": "38 m é mais do que a frenagem inteira a 60 km/h."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-106": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Diluir espalha o contaminante em mais água. Ele continua lá.",
+   "B": "Na adsorção o contaminante só fica preso à superfície do solo.",
+   "C": "Dispersão leva o contaminante para uma área maior.",
+   "D": "Na volatilização ele passa para o ar.",
+   "E": "Na biodegradação, microrganismos quebram o contaminante e o transformam em outras substâncias."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-107": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A coleta dá renda, mas não resolve o desemprego. E não é esse o interesse da fábrica.",
+   "B": "O motivo das fábricas é o custo, e não a facilidade ou a rapidez.",
+   "C": "O alumínio reciclado tem a mesma qualidade do novo, e não melhor.",
+   "D": "A reciclagem não cobre tudo. Ainda é preciso comprar matéria-prima.",
+   "E": "Derreter latas gasta muito menos que tirar alumínio da bauxita. A fábrica paga menos pela matéria-prima."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-108": {
+  "resposta": "A",
+  "motivos": {
+   "A": "No aterro o solo é impermeabilizado e o chorume é tratado. No lixão ele escorre para a terra e a água.",
+   "B": "O aterro enterra o lixo. Reaproveitar matéria orgânica é tarefa da compostagem.",
+   "C": "O lixão quase não tem custo de construção. É só lixo jogado a céu aberto.",
+   "D": "Nos lixões há catadores separando material. O problema é a contaminação.",
+   "E": "A área fica contaminada por anos e não pode ser plantada logo."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-109": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Aqui o cálcio reage com água e libera H2, gás inflamável. Não há ácido sendo neutralizado.",
+   "B": "O CaO é básico, pouco solúvel e neutraliza o ácido. Só forma CaSO4 e água, sem subproduto danoso.",
+   "C": "O CaCO3 neutraliza, mas libera CO2, gás de efeito estufa. O texto pede uma reação sem subproduto danoso.",
+   "D": "O CaSO4 não é base. O H+ aparece nos produtos, então a acidez continua.",
+   "E": "Não há ácido entre os reagentes, e ainda se libera CO2."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-110": {
+  "resposta": "D",
+  "motivos": {
+   "A": "90 g é a massa de carbono queimada, e não a de gás.",
+   "B": "210 g seria a massa de CO, da queima incompleta de 90 g de carbono.",
+   "C": "233,3 g seria a massa de CO com 100 g de carbono puro.",
+   "D": "São 90 g de carbono. Cada 12 g formam 44 g de CO2: 90 · 44/12 = 330 g.",
+   "E": "366,7 g supõe que os 100 g são todos de carbono. O antracito tem 90%."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-111": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A força normal menor não encurta o salto. Quem puxa de volta ao chão é a gravidade.",
+   "B": "O salto é mais alto e dura mais. Com isso vai mais longe, e não mais perto.",
+   "C": "Mesmo com igual velocidade de saída, a gravidade menor aumenta o alcance.",
+   "D": "O alcance é inversamente proporcional à gravidade. Com um sexto dela, o salto vai cerca de seis vezes mais longe.",
+   "E": "A falta de ar ajuda muito pouco num salto. O fator principal é a gravidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-113": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Na expansão adiabática não entra calor.",
+   "B": "Também não sai calor. O gás esfria por realizar trabalho.",
+   "C": "Se a energia interna não variasse, a temperatura também não mudaria.",
+   "D": "\"Entrada de frio\" não existe, e a energia interna diminui.",
+   "E": "Sem troca de calor, o gás usa a própria energia interna para se expandir. Ela diminui e a temperatura cai."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-114": {
+  "resposta": "A",
+  "motivos": {
+   "A": "No gráfico, o pico com catalase é mais baixo. Com menos energia de ativação, a reação é mais rápida.",
+   "B": "O catalisador acelera a reação, mas não aumenta a quantidade final de produtos.",
+   "C": "Os níveis inicial e final são os mesmos nas duas curvas. A entalpia não muda.",
+   "D": "O oxigênio é formado na reação, e não consumido.",
+   "E": "Ela facilita a quebra do H2O2 e sai igual. Não é gasta como reagente."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-115": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Reciclar papel evita cortar árvores, mas não retira mais carbono do ar.",
+   "B": "A floresta madura guarda carbono, mas absorve quase o mesmo que libera.",
+   "C": "Árvores novas estão em crescimento e retiram muito carbono do ar para formar madeira.",
+   "D": "Evitar queimadas impede novas emissões. Não aumenta a retirada de carbono.",
+   "E": "Trocar a madeira por outro material não faz as plantas absorverem mais."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-116": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Polinizadores não afastam os herbívoros.",
+   "B": "Plantas podem até competir pelos mesmos insetos.",
+   "C": "O inseto leva pólen de uma planta a outra. A fecundação cruzada mistura genes e aumenta a variabilidade.",
+   "D": "Com transporte preciso, a planta pode até produzir menos pólen.",
+   "E": "A independência da água vem do tubo polínico, e não dos insetos."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-117": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Fotorreceptores percebem luz, e não campo magnético.",
+   "B": "Mecanorreceptores percebem vibração e pressão da água.",
+   "C": "Os tubarões têm órgãos que sentem campos elétricos fracos, como os das presas. O campo magnético na água atrapalha esse sentido.",
+   "D": "Termorreceptores percebem temperatura.",
+   "E": "Quimiorreceptores percebem cheiros e gostos."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-118": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Na ferrugem o ferro perde elétrons. Ele é oxidado, e não reduzido.",
+   "B": "Quem enferruja é o ferro, e não o carbono.",
+   "C": "O sal não dissolve a tinta. Ele age onde o metal está exposto.",
+   "D": "O sal dissolvido solta íons na água. Ela conduz melhor a corrente, e a troca de elétrons da ferrugem fica mais rápida.",
+   "E": "Menos oxigênio atrasaria a ferrugem."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-119": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O óleo quase não evapora a 170 °C, e isso não encharcaria o alimento.",
+   "B": "Muitas unidades congeladas de uma vez esfriam o óleo. A superfície não seca depressa, não fica crocante e absorve óleo.",
+   "C": "Com desidratação elas ficariam crocantes. Faltou justamente isso.",
+   "D": "O empanamento é o que fica crocante quando o óleo está quente.",
+   "E": "Frango tem proteína, e o empanado tem carboidrato."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-120": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Difração é o espalhamento da onda ao passar por fendas.",
+   "B": "Dispersão é a separação da luz em cores.",
+   "C": "Reflexão é a volta da luz. Nos óculos a luz atravessa a lente.",
+   "D": "Refração é a mudança de velocidade e direção ao trocar de meio.",
+   "E": "Cada lente deixa passar só uma direção de vibração. Isso é polarização, e cada olho recebe uma imagem."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-122": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O OH de álcool é uma base muito fraca.",
+   "B": "Os anéis aromáticos não recebem H+ com facilidade.",
+   "C": "As metilas não têm par de elétrons livre para receber o próton.",
+   "D": "O nitrogênio da amina tem um par de elétrons livre e é o ponto mais básico. Recebe o H+ e forma um sal solúvel.",
+   "E": "O oxigênio do éter é bem menos básico que o nitrogênio."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-123": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Com DNA próprio, a organela pode se duplicar por conta própria, como faz uma bactéria.",
+   "B": "Ribossomos fazem proteínas. Sozinhos não permitem a multiplicação.",
+   "C": "A membrana dupla é sinal da origem, mas não faz a organela se dividir.",
+   "D": "O código genético é praticamente o mesmo dos outros seres.",
+   "E": "Reparar o DNA conserva a informação, mas não multiplica a organela."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-124": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Cádmio com sulfeto e zinco com hidroxila formam sólidos insolúveis. É o que o texto descreve.",
+   "B": "O Pb(OH)2 serve, mas o Na2S é solúvel e o sódio não é metal pesado.",
+   "C": "O Ni(OH)2 serve, mas o outro composto tem grupos etil, que o texto não cita.",
+   "D": "Sulfato de cádmio e acetato de chumbo são solúveis em água. Não ficariam retidos como precipitado.",
+   "E": "O acetato de cálcio é solúvel, e o cálcio não é metal pesado."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-125": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O petróleo é uma mistura de hidrocarbonetos, como o octano. É o alimento dessas bactérias.",
+   "B": "Pesticidas têm outras estruturas, com cloro ou fósforo. O texto só fala de hidrocarbonetos.",
+   "C": "A radiação não é eliminada por bactérias.",
+   "D": "O texto trata de moléculas como o octano, em solo ou água, e não de gases tóxicos em geral.",
+   "E": "Metais são elementos. Não podem ser quebrados para dar energia."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-126": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O açúcar é molecular. Não tem íons.",
+   "B": "Nenhuma ligação covalente nova se forma. O açúcar continua sendo açúcar.",
+   "C": "Íon-dipolo ocorre com sais dissolvidos, e o açúcar não forma íons.",
+   "D": "A sacarose tem oito grupos OH. Eles fazem ligações de hidrogênio com a água.",
+   "E": "Interações hidrofóbicas ocorrem entre partes apolares. O açúcar é muito polar."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-127": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Ligação covalente é dentro da molécula. Evaporar é separar moléculas umas das outras.",
+   "B": "Só têm carbono e hidrogênio, são apolares e não se misturam à água.",
+   "C": "Ser volátil não é ser instável. A molécula evapora inteira.",
+   "D": "A superfície de contato muda a rapidez da evaporação, e não a natureza volátil do óleo.",
+   "E": "São hidrocarbonetos apolares, unidos por forças fracas. As moléculas se separam e evaporam com facilidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-128": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O íon cálcio não muda o pH de modo importante. E aumentar a acidez seria o contrário do desejado.",
+   "B": "O amônio de fato libera H+, mas o solo já está ácido demais.",
+   "C": "O íon sódio não reage com a água.",
+   "D": "O sulfato vem de um ácido forte e quase não altera o pH.",
+   "E": "O carbonato reage com a água e forma OH−. O pH sobe de 4,6 para a faixa ideal."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-129": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Na restinga as plantas precisam poupar água. A cutícula seria grossa.",
+   "B": "Aerênquima guarda ar e ajuda a boiar. Cutícula fina, poucos vasos e estômatos em cima da folha são de planta que flutua.",
+   "C": "Plantas do cerrado têm em geral cutícula grossa e raízes fundas.",
+   "D": "Plantas de floresta precisam de vasos bem desenvolvidos e têm mais estômatos na face de baixo.",
+   "E": "Sobre rocha falta água. A planta teria cutícula grossa."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-130": {
+  "resposta": "E",
+  "motivos": {
+   "A": "226 é a massa antes de qualquer emissão.",
+   "B": "224 desconta só 2. Cada partícula alfa tem massa 4.",
+   "C": "222 é o resultado de uma só emissão.",
+   "D": "220 não é possível, pois a massa cai de 4 em 4.",
+   "E": "Cada partícula alfa tem 2 prótons e 2 nêutrons: massa 4. Duas emissões tiram 8: 226 − 8 = 218."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-131": {
+  "resposta": "C",
+  "motivos": {
+   "A": "10 W é a potência para elevar 1 kg por segundo a só 1 m.",
+   "B": "50 W elevariam a água a só 5 m com essa vazão.",
+   "C": "São 3 600 kg em 3 600 s, ou 1 kg por segundo. A potência é 1 · 10 · 30 = 300 W.",
+   "D": "3,6 · 10⁴ é o peso da água em newtons, sem a altura e sem o tempo.",
+   "E": "1,1 · 10⁶ é a energia gasta em uma hora, em joules. Falta dividir pelo tempo."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-132": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Aqui o nitrogênio está ligado a dois carbonos. É amina secundária, e a cadeia não é homogênea.",
+   "B": "Já é uma amida de cadeia aberta e tem ligação dupla. Falta o ácido carboxílico.",
+   "C": "Tem uma ligação dupla. A cadeia deveria ser saturada.",
+   "D": "Tem cinco carbonos em linha, saturados, com NH2 numa ponta e CO2H na outra. Ao perder água, fecha o anel.",
+   "E": "A cadeia tem uma ramificação CH3. Deveria ser normal."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-133": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O zinco tem o menor potencial, −0,76 V, abaixo do ferro. Ele se oxida primeiro e poupa o aço.",
+   "B": "O cobre tem potencial maior que o do ferro. O ferro é que se oxidaria.",
+   "C": "O níquel, com −0,25 V, é menos reativo que o ferro.",
+   "D": "O cádmio, com −0,40 V, fica um pouco acima do ferro. Não serve de sacrifício.",
+   "E": "O mercúrio tem o maior potencial da lista. É o que menos se oxida."
+  },
+  "em": "2026-12-28"
+ },
+ "v22-134": {
+  "resposta": "C",
+  "motivos": {
+   "A": "1/200 valeria se cada lâmpada estivesse sozinha em paralelo. Aí as outras não apagariam.",
+   "B": "1/100 valeria com ramos de 2 lâmpadas. Ao tirar uma, só outra apagaria.",
+   "C": "Uma lâmpada apaga outras nove: são 10 em série por ramo. 200/10 = 20 ramos iguais, e cada um leva 1/20 da corrente.",
+   "D": "1/10 confunde as lâmpadas do ramo com o número de ramos.",
+   "E": "1 valeria se todas estivessem em série. Aí todas apagariam."
+  },
+  "em": "2026-12-28"
+ }
+}

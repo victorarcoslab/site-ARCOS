@@ -64,7 +64,7 @@ const ok=(v,nome)=>{assert.ok(v,nome);passou++}
   await pg.click('#pvMaterias [data-i="0"]');await pg.waitForSelector('#vTopics .qOpcao')
   await pg.abre('');await pg.click('#pvCadernos [data-i="0"]');await pg.waitForSelector('#vTopics .qOpcao');ok(await pg.evaluate(()=>new Set(vSession.items.map(q=>q.index)).size===1&&vSession.items.length>10),'caderno inteiro')
   // Áreas continuam acessíveis.
-  await pg.click('#areaMenu a[href="#medicina"]');await pg.waitForFunction(()=>!el('vest').hidden&&location.hash==='#medicina');ok(await pg.isVisible('#vModes'),'área de vestibular completa')
+  await pg.click('#areaMenu a[href="#medicina"]');await pg.waitForFunction(()=>!el('vest').hidden&&!el('vest').dataset.prova&&location.hash==='#medicina');ok(await pg.isVisible('#vModes'),'área de vestibular completa')
   await pg.click('#areaMenu a[href="#concursos"]');await pg.waitForFunction(()=>!el('welcome').hidden);await pg.abre(await pg.hash());ok(await pg.isVisible('#welcome'),'concursos sobrevive ao recarregar')
   await pg.click('header >> text=Início');await pg.titulo('FUVEST (USP)')
   // Concurso do catálogo.

@@ -1,0 +1,387 @@
+{
+ "d702b07c7396-51": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Adquirir documentos é uma etapa própria, que vem depois de eles já estarem registrados.",
+   "B": "Disseminar é fazer a informação chegar ao usuário, etapa mais adiante no ciclo.",
+   "C": "Certa. Registrar é fixar o conhecimento em um suporte, e hoje os suportes são variados: papel, imagem, som, meio digital.",
+   "D": "Organizar é a etapa que trata os documentos já reunidos, para que possam ser achados.",
+   "E": "Produzir conhecimento é o começo do ciclo. O registro vem em seguida, para fixar o que foi produzido."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-52": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A II e a III também estão certas. A rede trouxe muito mais do que a busca federada.",
+   "B": "Ficou de fora a III: preservação digital e arquitetura da informação também entraram no campo.",
+   "C": "Ficou de fora a II: coleta de metadados e inteligência coletiva são típicas do trabalho em rede.",
+   "D": "Ficou de fora a I: a busca em vários sistemas ao mesmo tempo é um dos novos serviços.",
+   "E": "Certa. Os três itens são temas que o ambiente em rede trouxe para a Bibliografia."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-53": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Responder pelas informações fornecidas é um cuidado com o usuário e com o próprio trabalho, e não com a categoria.",
+   "B": "Não criticar sem provas é uma regra da relação com os colegas.",
+   "C": "Respeitar a propriedade intelectual protege os autores das obras, e não a categoria.",
+   "D": "Respeitar as atividades dos colegas é dever para com cada colega, e não para com a categoria como um todo.",
+   "E": "Certa. Categoria é a profissão em conjunto. Zelar pelo prestígio e pela dignidade profissional protege a imagem de todos os bibliotecários."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-54": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A designação geral de material avisa logo após o título que o item não é um livro comum, como em [gravação de som] ou [mapa].",
+   "B": "A designação identifica a classe do material, e não a relação entre suportes de uma mesma expressão.",
+   "C": "Itens secundários em um mesmo suporte são tratados em outras áreas, como a de notas.",
+   "D": "Materiais editados à parte são descritos como material adicional.",
+   "E": "Medidas e extensão ficam na descrição física, e não na designação geral."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-55": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. As mudanças foram tão grandes que surgiu uma nova obra. A entrada principal vai para quem é responsável por ela.",
+   "B": "Manter a entrada original só cabe quando a obra continua sendo essencialmente a mesma.",
+   "C": "O autor original não responde mais pela obra, que teve a estrutura mudada e o conteúdo ampliado.",
+   "D": "Há um responsável conhecido pela nova obra. A entrada pelo título não se justifica.",
+   "E": "Continua tratando como obra do autor original, quando se trata de uma obra nova."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-56": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A II e a III também estão certas.",
+   "B": "Falta a III: o RDA parte das tarefas do usuário e liga obras, expressões e manifestações.",
+   "C": "Falta a I: o RDA foi pensado para o ambiente digital, em substituição ao AACR2.",
+   "D": "Falta a I e a II, que também descrevem o padrão.",
+   "E": "Certa. O RDA nasceu para o mundo digital, cobre todo tipo de conteúdo e mídia e se apoia nos modelos que separam obra, expressão e manifestação."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-57": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Ligar arquivos e recuperar dados é função de formatos e sistemas, e não a definição de recurso.",
+   "B": "Localizar títulos é função do catálogo. O recurso é aquilo que o catálogo descreve.",
+   "C": "Certa. Pode ser um livro (tangível) ou um site (intangível), em um só meio ou em vários combinados.",
+   "D": "Transmitir dados de catalogação é papel de um formato de intercâmbio, como o MARC.",
+   "E": "Um número que identifica conteúdo digital é um identificador, como o DOI."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-58": {
+  "resposta": "D",
+  "motivos": {
+   "A": "978 só indica que o produto é um livro, dentro do sistema de códigos de barras.",
+   "B": "O 8 final serve para conferir se o número foi digitado certo.",
+   "C": "O 13 identifica aquele título específico entre os publicados pela Câmara.",
+   "D": "Certa. O registrante é o editor. O número 66432 pertence à Câmara Municipal de São Paulo.",
+   "E": "O 85 indica o grupo do Brasil, e não a editora."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-59": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Assuntos centrais não é o nome dado a essa combinação de classes diferentes.",
+   "B": "Certa. O assunto complexo junta conceitos de duas ou mais classes básicas, como \"estatística para médicos\".",
+   "C": "\"Compósitos\" não é o termo usado nessa teoria para tal combinação.",
+   "D": "No assunto composto, as facetas são de uma mesma classe básica, e não de classes diversas.",
+   "E": "Assuntos periféricos não descrevem a união de classes diferentes."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-60": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A base é o conjunto de sinais disponíveis no sistema, como os dez algarismos na CDD, e não o código de um assunto.",
+   "B": "Classificação bibliográfica é o sistema inteiro, ou a atividade de classificar.",
+   "C": "Cadeia é a sequência de divisões do geral ao específico.",
+   "D": "Certa. Cada assunto recebe um código próprio, como 981 para História do Brasil na CDD. Esse código é o símbolo de classificação.",
+   "E": "A subdivisão padrão acrescenta uma forma ou aspecto, como dicionário ou história. É só uma parte do código."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-61": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Assunto é o tema de que o documento trata.",
+   "B": "Classe é o grupo de coisas que têm algo em comum.",
+   "C": "Conceito é a ideia em si, e não a palavra que a expressa.",
+   "D": "Faceta é um conjunto de classes formado por uma só característica de divisão.",
+   "E": "Certa. O termo é a palavra ou expressão que dá nome à ideia dentro do sistema."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-62": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Notação longa não é o motivo da subdivisão paralela. O recurso aproveita uma divisão já pronta.",
+   "B": "Conferir o índice nas tabelas é um cuidado de uso, e não um modo de criar classificação.",
+   "C": "O recuo mostra hierarquia na página, sem relação com copiar subdivisões de outra parte.",
+   "D": "Entradas adicionais não criam subdivisões paralelas.",
+   "E": "Certa. Uma parte da tabela é dividida do mesmo jeito que outra. As subdivisões ficam iguais, ou paralelas, às da parte de referência."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-63": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O número é o do autor estudado, para que a bibliografia fique junto das obras dele na estante. A inicial do bibliógrafo vem depois, para diferenciar.",
+   "B": "A parte inicial está certa, mas o final deve trazer a inicial de quem fez a bibliografia, e não a do título.",
+   "C": "Usar o número do bibliógrafo afastaria a obra dos livros do autor estudado.",
+   "D": "O número do título só é usado quando a entrada é pelo título.",
+   "E": "O número deve ser o do autor arrolado, e não o do título."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-66": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A primeira descrição fala de precisão do termo, que é especificidade (III), e não exaustividade (I).",
+   "B": "A primeira não é exaustividade, que se refere à quantidade de conceitos.",
+   "C": "A primeira não é consistência, que depende da comparação entre indexações.",
+   "D": "Certa. Precisão do termo: especificidade (III). Quantidade de conceitos: exaustividade (I). Grau de concordância: consistência (II).",
+   "E": "As duas últimas foram trocadas: quantidade é exaustividade (I), e concordância é consistência (II)."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-67": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. As categorias (personalidade, matéria, energia, espaço e tempo) servem para decompor o assunto do documento e pôr as partes em ordem.",
+   "B": "A sequência das ideias isoladas é dada pela ordem de citação, montada depois da análise por categorias.",
+   "C": "Formar renques e cadeias é etapa da construção das classes, e não a finalidade das categorias.",
+   "D": "A categoria não é um guia que leva o classificador à área do conhecimento.",
+   "E": "Relações de gênero e espécie ou de todo e parte aparecem nas hierarquias, dentro de cada faceta."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-68": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Automática diz quem faz (o computador), e não de onde vêm os termos.",
+   "B": "A derivada tira os termos do próprio documento.",
+   "C": "Manual diz que uma pessoa faz, sem dizer de onde vêm os termos.",
+   "D": "Certa. Na atribuição, os termos vêm de fora do documento, em geral de um vocabulário controlado, como um tesauro.",
+   "E": "Extração é o mesmo que derivação: usa palavras que estão no documento."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-69": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Juntar duas ou mais categorias forma o índice geral.",
+   "B": "A ordem por data é do índice cronológico, que trata do arranjo, e não do enfoque.",
+   "C": "Certa. O índice especial traz um só tipo de entrada: só autores, ou só assuntos, por exemplo.",
+   "D": "A ordem por classes é a do índice sistemático, outra vez uma questão de arranjo.",
+   "E": "Número ou letra e número é também um tipo de arranjo."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-70": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O abstract é o resumo em inglês, de um parágrafo.",
+   "B": "\"Comentado\" não é o nome do resumo pedido por congressos com essa extensão.",
+   "C": "O resumo crítico, ou resenha, analisa e avalia uma obra.",
+   "D": "Certa. O resumo expandido tem de duas a cinco páginas e traz introdução, método, resultados e referências, para apresentação em eventos.",
+   "E": "O informativo resume objetivo, método e conclusões em um parágrafo."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-71": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Falta a IV, que também faz parte da definição de norma.",
+   "B": "Certa. A norma nasce de consenso, serve de referência sem ser obrigatória por si só e busca a melhor ordenação possível.",
+   "C": "A III está errada e ficou de fora a II, que está certa.",
+   "D": "A III está errada: a norma traz características mínimas, e não máximas.",
+   "E": "A III é justamente a falsa, pela troca de \"mínimas\" por \"máximas\"."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-72": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. As notas são informações extras no fim da referência, escritas em português e sem negrito, itálico ou outro destaque.",
+   "B": "Não se escreve a palavra \"nota:\" antes da informação.",
+   "C": "A nota é feita por quem monta a referência. Não é uma transcrição da obra.",
+   "D": "O uso do português não depende de o texto estar nessa língua.",
+   "E": "Os colchetes servem para dados que não constam da obra, como uma data provável, e não para notas."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-73": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O destaque foi parar no título do artigo. Em artigo de revista, destaca-se o título da revista. Além disso, o volume vem antes do número.",
+   "B": "A editora não entra em artigo de periódico, e o volume e o número devem vir logo depois do local.",
+   "C": "Não se usa \"In:\" para artigo de periódico, e o destaque deve ficar na revista.",
+   "D": "Certa. Autor, título do artigo sem destaque, título do periódico em destaque, local, volume, número, páginas e data.",
+   "E": "A referência começa pelo autor do artigo, e não pela revista."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-74": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A norma não deixa a escolha por conta da indicação do autor.",
+   "B": "O sumário lista seções, e não palavras padronizadas para busca.",
+   "C": "Certa. No vocabulário controlado, cada ideia tem um só termo. Assim, trabalhos sobre o mesmo tema são achados com a mesma palavra.",
+   "D": "Uma palavra muito repetida nem sempre representa bem o conteúdo.",
+   "E": "O resumo não serve de lista de termos. A preferência é por um vocabulário padronizado."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-75": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A ordem é indicativo, título e só depois a página. O número da seção não fica ao lado do da página.",
+   "B": "Certa. Os números das seções ficam alinhados à esquerda, como em 1, 1.1 e 1.2.",
+   "C": "À direita ficam os números das páginas.",
+   "D": "O indicativo vem antes do título, e não depois.",
+   "E": "O destaque do sumário deve ser o mesmo usado no texto, sem uma apresentação especial para o número."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-77": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A segunda também é verdadeira: a citação no texto da norma é o que torna a outra uma referência normativa.",
+   "B": "A primeira é verdadeira: a NBR 6034 consta das referências normativas da NBR 10518.",
+   "C": "Nenhuma das duas é falsa.",
+   "D": "Certa. Quando uma norma cita outra de modo que o conteúdo passa a ser requisito, a citada é referência normativa. Por isso a segunda explica a primeira.",
+   "E": "A segunda explica, sim, a primeira: é a própria razão de existir da referência normativa."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-78": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Avaliar a qualidade é importante, mas o centro do marketing de relacionamento é o vínculo com o cliente.",
+   "B": "Conquistar é só o começo. O relacionamento quer manter o cliente.",
+   "C": "Certa. A ideia é criar um laço duradouro, em que o cliente e a unidade de informação ganham.",
+   "D": "Criar produtos sem parar é foco no produto, e não no relacionamento.",
+   "E": "O serviço de referência é um dos serviços. Não define esse tipo de marketing."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-80": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a exceção. Para ampliar o alcance, é preciso conhecer quem ainda não usa a unidade, os usuários potenciais.",
+   "B": "Melhorar os serviços depende de ouvir quem já os usa.",
+   "C": "As metas respondem ao que os usuários atuais esperam.",
+   "D": "O treinamento atende às dificuldades de quem já frequenta a unidade.",
+   "E": "As necessidades não atendidas aparecem quando se estuda quem usa e não encontra o que procura."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-81": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. As normas se ligam umas às outras: uma altera, revoga ou regulamenta a outra. Por isso é preciso ver o conjunto e a vigência de cada uma.",
+   "B": "Trata da escolha de recursos para a biblioteca, e não da influência entre as fontes.",
+   "C": "O fluxo do processo e a hierarquia dos tribunais ajudam, mas não tratam da relação entre as normas.",
+   "D": "Também se refere aos órgãos da Justiça, e não à ligação entre as fontes.",
+   "E": "Montar uma boa busca é uma habilidade geral, sem relação com a influência entre as fontes."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-82": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Usabilidade é a facilidade de uso, e não a troca de dados entre sistemas.",
+   "B": "Remissões melhores ajudam a navegar dentro da base, sem permitir o reuso dos dados.",
+   "C": "Certa. Interoperar é permitir que os dados sejam lidos, combinados e reutilizados fora da base de origem. Isso exige formatos abertos.",
+   "D": "Privacidade é um cuidado necessário, mas não define interoperabilidade.",
+   "E": "Atualizar os sistemas de organização é manutenção da base, e não troca de dados."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-83": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A web semântica é posterior. O MARC foi criado para trocar registros de catálogo entre bibliotecas.",
+   "B": "Certa. Com um padrão único, cada país descreve suas obras e todos aproveitam os registros. É o ideal do Controle Bibliográfico Universal.",
+   "C": "A OCLC usa o MARC, mas o formato não foi feito para expandir essa organização.",
+   "D": "O RDA surgiu depois e trata do conteúdo da descrição. O MARC é o formato que carrega os dados.",
+   "E": "O FRBR é um modelo conceitual, e não algo que o MARC padronize."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-84": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O registro só pode ter uma entrada principal. Se ela é o título uniforme (130), não haverá 100, 110 nem 111, que são as outras formas de entrada principal.",
+   "B": "O título abreviado e o título-chave podem existir junto com o 130. Eles não são entrada principal.",
+   "C": "O campo 245, do título, é obrigatório em qualquer registro.",
+   "D": "O conflito do 130 é com os campos de entrada principal, da faixa 1XX, e não com esses.",
+   "E": "Os campos 246 e 247 trazem variações do título e podem aparecer."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-85": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Analisar o ambiente é olhar forças, fraquezas, oportunidades e ameaças.",
+   "B": "Certa. O mandato é o que a instituição está obrigada a fazer por leis e normas, como contribuir para a memória do Município.",
+   "C": "A missão diz a razão de existir da unidade, e parte do mandato. Não é a lista de obrigações estabelecidas.",
+   "D": "As propostas são as ações planejadas para o futuro.",
+   "E": "Questões estratégicas são os problemas centrais a enfrentar."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-86": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Conservação preventiva é o conjunto de cuidados com o acervo, e não uma qualidade do material.",
+   "B": "Estabilidade dimensional é só não encolher nem esticar.",
+   "C": "Certa. \"Qualidade arquivística\" indica material resistente, durável e quimicamente inofensivo, como papel sem ácido.",
+   "D": "Resistência química cobre só uma parte. O enunciado pede também proteção e apoio físicos.",
+   "E": "Restauro crítico é uma forma de intervir em obras danificadas."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-87": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A III é falsa: um arquivo que ninguém consegue abrir não está preservado.",
+   "B": "Guardar a mídia não basta, porque o formato e o programa ficam ultrapassados. E faltou a II, o acesso contínuo.",
+   "C": "A I e a III tratam o digital como se fosse objeto físico.",
+   "D": "Certa. Preservar é manter o conteúdo acessível (II) e cuidar para que os sistemas de acesso continuem funcionando (IV).",
+   "E": "A III é falsa, pois separa a preservação da possibilidade de uso."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-88": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A I é falsa: a política existe para dar transparência aos critérios, e não para escondê-los.",
+   "B": "A I é falsa, e ficou de fora a II.",
+   "C": "A II está certa, mas a III e a IV também.",
+   "D": "Certa. O documento mostra que há critérios, mantém a regra quando a equipe muda e dá apoio para resistir a pressões.",
+   "E": "Falta a II: a comunidade precisa saber que a seleção não é aleatória."
+  },
+  "em": "2026-12-28"
+ },
+ "d702b07c7396-89": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Se o usuário consegue chegar ao serviço e usá-lo, há qualidade. É medida desse tipo.",
+   "B": "Cobrir bem os temas de interesse é sinal de qualidade do acervo.",
+   "C": "Certa. É a exceção. O índice de penetração mede quantas pessoas da comunidade usam a unidade. É medida de alcance, e não de qualidade.",
+   "D": "Ter material útil ao público é medida de qualidade.",
+   "E": "A rapidez no atendimento é medida de qualidade do serviço."
+  },
+  "em": "2026-12-28"
+ }
+}

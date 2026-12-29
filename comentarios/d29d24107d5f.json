@@ -1,0 +1,420 @@
+{
+ "d29d24107d5f-51": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O CPC 27 trata desse caso: itens comprados por segurança, que não geram ganho direto, são ativo imobilizado, porque permitem que os outros ativos continuem dando resultado.",
+   "B": "Investimentos são participações em outras empresas ou bens fora da atividade. As grades são usadas no restaurante.",
+   "C": "Realizável a longo prazo reúne valores a receber depois de um ano. As grades não são um direito a receber.",
+   "D": "As grades duram vários anos. O gasto vai para o resultado aos poucos, pela depreciação, e não todo de uma vez.",
+   "E": "A compra não é despesa eventual. O bem fica na empresa e continua útil, por isso é ativo."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-52": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A comissão existe por causa do empréstimo. É custo de captar dinheiro, e não gasto de administração.",
+   "B": "O prazo está certo, mas a natureza não: o custo é financeiro.",
+   "C": "A data do pagamento não importa. Pelo regime de competência, o custo acompanha o empréstimo.",
+   "D": "Reconhecer tudo na captação ignora que o custo se refere aos cinco anos de uso do dinheiro.",
+   "E": "Certa. A comissão é custo de transação: reduz o valor do empréstimo no passivo e vai para o resultado como despesa financeira ao longo dos cinco anos."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-53": {
+  "resposta": "B",
+  "motivos": {
+   "A": "26,40% é a margem líquida: inclui a receita financeira e desconta os 34% de tributos.",
+   "B": "Certa. O lucro da atividade é 500.000 − 200.000 − 50.000 − 70.000 = 180.000. Dividido por 500.000, dá 36%.",
+   "C": "40% inclui os R$ 20.000 de receita financeira, que não vêm da operação.",
+   "D": "60% é a margem bruta, que desconta só o custo das mercadorias.",
+   "E": "A margem não pode ser tão alta: só o custo das mercadorias já consome 40% das vendas."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-54": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A primeira é falsa: itens monetários já estão no valor de hoje e não são atualizados.",
+   "B": "A primeira é falsa e a segunda é verdadeira. As duas foram trocadas.",
+   "C": "A primeira é falsa, e a terceira é verdadeira.",
+   "D": "Certa. Dinheiro e contas a receber não são corrigidos, porque já estão na moeda do fim do período. As outras duas frases seguem o CPC 42.",
+   "E": "A segunda é verdadeira: se o valor corrigido passar do recuperável, precisa ser reduzido."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-55": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A participação de X em Y é eliminada contra o patrimônio de Y. Do contrário, haveria contagem dupla.",
+   "B": "O que uma deve à outra some na consolidação, porque o grupo não deve a si mesmo.",
+   "C": "Certa. X tem 80%, e os outros 20% de Y são de terceiros. Essa parte aparece no balanço consolidado como participação dos não controladores.",
+   "D": "Lucro de negócio entre as duas que ainda não se realizou com terceiros é eliminado.",
+   "E": "O aumento do ativo criado por negócio interno também é eliminado, por não ser ganho real do grupo."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-56": {
+  "resposta": "B",
+  "motivos": {
+   "A": "R$ 150.000 soma só aluguel e juros. Faltam os dividendos e a equivalência.",
+   "B": "Certa. Entram aluguel (100.000), juros (50.000) e dividendos (36.000), menos a perda de equivalência patrimonial (25.000): 161.000.",
+   "C": "R$ 186.000 deixa de descontar os R$ 25.000 da equivalência, que é negativa.",
+   "D": "R$ 194.000 soma aos 186.000 o ganho com os computadores (8.000), que não é valor recebido em transferência, e ignora a equivalência.",
+   "E": "R$ 206.000 inclui a venda dos computadores, que entra nas receitas, e ignora a equivalência."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-57": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Agir com diligência e seguir os padrões técnicos é competência profissional e devido zelo.",
+   "B": "Cumprir as leis e não desacreditar a profissão é comportamento profissional.",
+   "C": "Certa. Ser objetivo é não deixar que viés, conflito de interesses ou pressão de outros mudem o julgamento.",
+   "D": "Evitar atividades que manchem a reputação também é comportamento profissional.",
+   "E": "Manter conhecimento e habilidade atualizados é competência profissional."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-58": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Interesse financeiro: interesse próprio (1). Defender o cliente: defesa (3). Pressões: intimidação (4). Avaliar trabalho que ele mesmo fez: autorrevisão (2).",
+   "B": "A segunda descrição é de defender o cliente (3), e não de rever o próprio trabalho (2).",
+   "C": "A segunda não fala de pressão (4), e sim de tomar o lado do cliente (3).",
+   "D": "A primeira fala de interesse financeiro, que é a ameaça 1, e não a autorrevisão (2).",
+   "E": "Autorrevisão (2) é a última descrição, e não a primeira."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-59": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Desconto comercial é prática normal de mercado. A venda continua sendo uma troca de valores equivalentes.",
+   "B": "Vender a prazo só adia o pagamento. A contraprestação existe.",
+   "C": "Desconto por quantidade não muda a natureza da venda, porque o preço ainda reflete o mercado.",
+   "D": "Certa. Se o preço é subsidiado, bem abaixo do valor justo, quem compra não entrega valor equivalente. É como receber parte do bem de graça.",
+   "E": "O abatimento por defeito no transporte só ajusta o preço. A venda continua tendo contraprestação."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-60": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A dívida saiu do passivo sem que o Município pagasse nada. Com menos passivo, o patrimônio líquido aumenta, e se registra uma receita.",
+   "B": "O empréstimo não foi despesa quando entrou, então não há despesa a reverter.",
+   "C": "O perdão não é contribuição dos proprietários por si só, e, de todo modo, não reduziria o patrimônio.",
+   "D": "O passivo deixa mesmo de ser reconhecido, mas isso aumenta o patrimônio, e não o diminui.",
+   "E": "Não surge despesa para compensar. O efeito é só de ganho."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-61": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As visitas ainda não aconteceram em janeiro. Não se pode reconhecer essa parte antes.",
+   "B": "Os livros foram entregues de uma vez em janeiro. A receita deles não se espalha pelo ano.",
+   "C": "Certa. As 11 visitas valem R$ 110.000, reconhecidos conforme ocorrem, R$ 10.000 por mês. Os livros valem o resto: 300.000 − 110.000 = 190.000, em janeiro.",
+   "D": "Os R$ 110.000 são receita ainda não ganha. Não se reconhece tudo para ir descontando depois.",
+   "E": "O valor das visitas fica como obrigação a cumprir, e não como conta que retifica uma receita já lançada."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-62": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Provisão exige obrigação presente, por fato passado. Em 2023 a lei ainda não valia, e os gastos são futuros e podem ser evitados.",
+   "B": "Não há obrigação em 2023 que justifique nem parte do valor.",
+   "C": "Esse valor não corresponde a nenhuma obrigação existente em 31/12/2023.",
+   "D": "Os R$ 200.000 são gastos de 2024, para funcionar dentro da lei. Serão despesas daquele ano.",
+   "E": "Nem a soma dos gastos, que seria de R$ 240.000, poderia ser provisionada. Palestras são só um plano da escola."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-63": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Falta a LDO. A Constituição pede compatibilidade com as duas leis.",
+   "B": "A Lei de Responsabilidade Fiscal não aparece nessa regra da Constituição.",
+   "C": "Falta o plano plurianual.",
+   "D": "Certa. É o que diz o art. 166, § 3º, I: as emendas devem ser compatíveis com o plano plurianual e com a lei de diretrizes orçamentárias.",
+   "E": "A LDO está certa, mas a outra lei exigida é o plano plurianual."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-64": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Devolver uma receita recebida a mais não é gastar. Por isso não se registra como despesa orçamentária.",
+   "B": "Continua errado tratar como despesa, mesmo sem exigir autorização.",
+   "C": "Também não é despesa extraorçamentária: a receita foi orçamentária e é ela que diminui.",
+   "D": "A dedução está certa, mas não é preciso autorização no orçamento para devolver o que não pertence ao ente.",
+   "E": "Certa. A restituição é lançada como dedução da receita, o que mostra a arrecadação real, e dispensa autorização orçamentária."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-67": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Marcas e serviços de saúde não estão entre as exceções. Para eles, o mínimo é de 2%.",
+   "B": "Certa. A LC 116/2003, no art. 8º-A, fixa o mínimo de 2%, mas abre exceção para construção civil, reformas e transporte coletivo municipal de passageiros.",
+   "C": "Andaimes, medicina e biomedicina seguem o mínimo de 2%.",
+   "D": "Acupuntura e odontologia são serviços de saúde, sem exceção na lei.",
+   "E": "Saúde e instrumentação cirúrgica também não podem ter alíquota abaixo de 2%."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-68": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A Constituição (art. 150, § 1º) dispensa dos noventa dias a mudança da base de cálculo do IPVA. Basta respeitar o ano seguinte.",
+   "B": "O IPVA pode, mas o ITCMD precisa esperar noventa dias, e de 20 de novembro a 1º de janeiro não há esse prazo.",
+   "C": "O IPVA é a exceção: a base de cálculo dele não segue a anterioridade nonagesimal.",
+   "D": "O ICMS precisa respeitar os noventa dias, que não se completam até 1º de janeiro.",
+   "E": "ITCMD e ICMS seguem, sim, a anterioridade nonagesimal."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-69": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A Constituição, no art. 167, XI, proíbe usar a contribuição dos trabalhadores em outra coisa que não os benefícios do regime geral de previdência.",
+   "B": "A contribuição sobre o lucro financia a seguridade toda: saúde, previdência e assistência.",
+   "C": "A contribuição sobre a folha também só pode pagar benefícios previdenciários, pela mesma regra.",
+   "D": "Nem todas: as contribuições sobre a folha e as dos trabalhadores são reservadas à previdência.",
+   "E": "A COFINS-Importação financia a seguridade social como um todo, e não só a saúde."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-70": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O IPVA está certo, mas o ITCMD não é repartido com os Municípios.",
+   "B": "A contribuição de iluminação pública é do próprio Município.",
+   "C": "O ITR é imposto da União, e não do Estado.",
+   "D": "O ICMS está certo, mas o ITCMD fica todo com o Estado.",
+   "E": "Certa. O art. 158 da Constituição dá aos Municípios metade do IPVA dos veículos licenciados ali e um quarto do ICMS."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-71": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Só poder fazer o que a lei autoriza é o princípio da legalidade.",
+   "B": "Proibir assunto estranho à receita e à despesa é o princípio da exclusividade.",
+   "C": "Registrar pelo valor total, sem deduções, é o princípio do orçamento bruto.",
+   "D": "Certa. Pela unidade, cada ente tem um só orçamento, sem orçamentos paralelos.",
+   "E": "Orçamento único é a unidade. A universalidade exige que ele contenha todas as receitas e despesas."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-72": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A não afetação (1) é a última definição, a que proíbe vincular impostos.",
+   "B": "A primeira definição não fala de vinculação de impostos, e sim de divulgação.",
+   "C": "Troca as duas primeiras: informar sobre arrecadação e execução é transparência (2), e divulgar o orçamento ao público é publicidade (4).",
+   "D": "Certa. Divulgar a arrecadação e a execução: transparência (2). Divulgar o orçamento: publicidade (4). Evitar orçamentos paralelos: totalidade (3). Proibir vinculação: não afetação (1).",
+   "E": "A segunda definição trata de divulgação, e não de totalidade (3)."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-73": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Os propósitos são os objetivos a alcançar, e não o instrumento para chegar a eles.",
+   "B": "Certa. Os programas juntam as ações e os recursos em torno de um objetivo. São eles que integram os esforços do governo.",
+   "C": "Os custos medem os meios necessários para obter os resultados.",
+   "D": "Os resultados são o que se mede no fim, para ver se deu certo.",
+   "E": "Os recursos são os meios usados nos programas, sem integrar nada por si."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-74": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A emenda não pode aumentar a despesa total. Precisa indicar de onde sai o dinheiro.",
+   "B": "Pessoal, serviço da dívida e transferências são justamente as dotações que não podem ser anuladas.",
+   "C": "O erro é o \"ou\": a emenda precisa ser compatível com o plano plurianual e também com a LDO.",
+   "D": "O erro é \"incluídas\": essas dotações são excluídas da possibilidade de anulação.",
+   "E": "Certa. É a regra do art. 166, § 3º, II, da Constituição: anular outras despesas, menos as de pessoal, dívida e transferências constitucionais."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-75": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A primeira já é falsa: quem consolida a proposta é o Executivo, que a envia ao Legislativo.",
+   "B": "A primeira inverte os Poderes, por isso não é verdadeira.",
+   "C": "A terceira também é falsa: as metas avaliadas são as do plano plurianual, como diz o art. 74 da Constituição, e não as da LOA.",
+   "D": "A segunda é falsa: empenho, liquidação e pagamento são estágios da despesa, e não da receita.",
+   "E": "Certa. Cada frase tem uma troca: Legislativo por Executivo na primeira, receita por despesa na segunda e LOA por plano plurianual na terceira."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-76": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A primeira é verdadeira: é a regra do art. 42 da Lei de Responsabilidade Fiscal.",
+   "B": "A primeira é verdadeira, e a terceira é o oposto dela.",
+   "C": "Certa. Só a primeira vale. O registro é por exercício e por credor, e não por devedor. E o que existe é proibição, nunca obrigação.",
+   "D": "A segunda é falsa: quem tem a receber é credor (Lei 4.320/1964, art. 92, parágrafo único).",
+   "E": "A terceira contradiz a primeira. As duas não podem ser verdadeiras juntas."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-77": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A III é falsa: cada unidade de auditoria define como organiza e guarda seus papéis.",
+   "B": "A I é falsa: os papéis devem mostrar quem fez e quem revisou.",
+   "C": "A III atribui à Secretaria Federal uma tarefa que é de cada unidade.",
+   "D": "A II está certa, mas a I não. Impessoalidade não significa esconder o responsável.",
+   "E": "Certa. Só a II é verdadeira: a revisão confere se o trabalho seguiu o que foi planejado e se as conclusões têm apoio."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-78": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"Recomendação interna\" não é o nome do documento. A recomendação costuma constar do relatório.",
+   "B": "Orientação técnica tem função consultiva, de esclarecer como agir.",
+   "C": "O achado é o fato encontrado na auditoria, e não o documento que o comunica.",
+   "D": "Certa. A nota de auditoria trata de falhas formais ou de pouco valor, que ficam fora do relatório, mas precisam ser corrigidas.",
+   "E": "Determinação é ordem de órgão de controle externo, como o TCU."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-79": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A equipe toda deve participar do planejamento, para que todos entendam o trabalho.",
+   "B": "Objetivos e escopo são definidos no planejamento, antes da execução.",
+   "C": "Certa. Antes de testar, o auditor precisa conhecer o objeto: como funciona, quais os riscos e os controles.",
+   "D": "O programa de trabalho é aprovado em cada auditoria, e não junto com o plano anual.",
+   "E": "Mapear o processo ajuda muito no planejamento, pois mostra onde estão os riscos."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-80": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Só a I está correta: o art. 75 da Lei 4.320/1964 inclui legalidade, fidelidade funcional e cumprimento dos programas de trabalho.",
+   "B": "A III é falsa: a verificação prévia, concomitante e subsequente está no capítulo do controle interno (art. 77).",
+   "C": "A II e a III trocam os controles entre si, por isso as duas são falsas.",
+   "D": "A II é falsa: verificar a probidade e o cumprimento da lei orçamentária é objetivo do controle externo, do Legislativo (art. 81).",
+   "E": "A I está certa, mas a II atribui ao controle interno um objetivo do controle externo."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-81": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O auditor deve documentar como tratou a informação que contraria a sua conclusão.",
+   "B": "Certa. Em caso excepcional, ele pode deixar de cumprir um requisito, desde que registre o motivo e o procedimento alternativo que atingiu a mesma finalidade.",
+   "C": "Pode, sim, em situações excepcionais. Nesse caso, precisa documentar o que fez e por quê.",
+   "D": "Essa é a definição de arquivo de auditoria: as pastas onde fica guardada a documentação.",
+   "E": "Acrescentar é permitido, com registro do motivo e do responsável. O proibido é apagar ou descartar antes do prazo."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-82": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A III é falsa: as normas exigem registrar os julgamentos profissionais significativos.",
+   "B": "A I e a III são falsas.",
+   "C": "A III é o contrário do que a norma determina.",
+   "D": "Certa. Só a II é verdadeira. O ceticismo é uma atitude, difícil de registrar, mas os papéis podem mostrar que ele foi exercido.",
+   "E": "A I é falsa: a explicação verbal sozinha não serve de documentação. Ela só ajuda a esclarecer o que está escrito."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-83": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Isso define os testes substantivos. Os de observância verificam se os controles funcionam na prática.",
+   "B": "Essa é a definição de informação adequada. A suficiente é a factual e convincente, que levaria outra pessoa à mesma conclusão.",
+   "C": "Dar suporte às conclusões é próprio da informação relevante, e ajudar a atingir metas, da informação útil.",
+   "D": "Certa. Se a irregularidade não pode esperar, o auditor emite relatório parcial para a administração agir logo.",
+   "E": "A norma fala em segurança razoável. Segurança máxima não é possível em auditoria."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-84": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Essa é a definição de relatório de gestão, e não de processo de contas.",
+   "B": "Extinção, fusão e desestatização geram processo de contas extraordinárias. A tomada de contas especial é outra coisa.",
+   "C": "Os serviços sociais autônomos também prestam contas, pois recebem recursos públicos.",
+   "D": "Os relatórios de gestão são anuais, e não semestrais.",
+   "E": "Certa. A cada ano o TCU escolhe, por decisão normativa, quais unidades terão as contas julgadas e define peças, forma e prazos."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-85": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Três parcelas de R$ 438,54 valem hoje cerca de R$ 991,44, menos que o preço à vista.",
+   "B": "Certa. A taxa é de 10% ao mês. Como a primeira parcela vence em dois meses, a dívida vira 993 × 1,1 = 1.092,30. Dividida em três parcelas mensais a 10%, dá R$ 439,23.",
+   "C": "Parcelas de R$ 440,16 valeriam hoje cerca de R$ 995,10, acima de R$ 993,00.",
+   "D": "Parcelas de R$ 441,60 valeriam hoje cerca de R$ 998,36.",
+   "E": "Parcelas de R$ 442,52 valeriam hoje cerca de R$ 1.000,44."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-86": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Valor de face: 53,20 ÷ 0,0038 = 14.000. Juros: 1,2% × 50/30 = 2%, ou 280. IOF 2: 0,0041% × 50 dias = 28,70. Líquido: 14.000 − 280 − 53,20 − 28,70 − 78,10 = 13.560.",
+   "B": "Os descontos somam R$ 440,00. Aqui seriam R$ 420,00.",
+   "C": "Daria descontos de R$ 400,00, como se parte das tarifas não fosse cobrada.",
+   "D": "Daria descontos de R$ 390,00, menos que os R$ 440,00 calculados.",
+   "E": "Daria descontos de R$ 370,00. Só os juros e a TAC já somam R$ 358,10, sem contar o IOF."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-87": {
+  "resposta": "E",
+  "motivos": {
+   "A": "R$ 3.000,00 suporia juros de R$ 3.720,00 no primeiro ano, mas eles são de R$ 3.520,00.",
+   "B": "Suporia juros de R$ 3.670,00, acima dos R$ 3.520,00 devidos.",
+   "C": "Suporia juros de R$ 3.620,00, acima dos devidos.",
+   "D": "Suporia juros de R$ 3.570,00, ainda acima dos devidos.",
+   "E": "Certa. O empréstimo é 6.720 × (1 − 1/2,1) ÷ 0,16 = 22.000. Os juros do primeiro ano são 3.520, e a amortização é 6.720 − 3.520 = 3.200."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-88": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Em 2 meses, a dívida seria 1,2² = 1,44 vez a original.",
+   "B": "Em 3 meses, seria 1,2³ = 1,728 vez, ainda menos que o dobro.",
+   "C": "Certa. 240% ao ano são 20% ao mês. Em 4 meses, 1,2⁴ = 2,0736, o primeiro valor acima do dobro.",
+   "D": "Em 5 meses já é 2,49 vezes. O dobro foi passado um mês antes.",
+   "E": "Em 6 meses já é quase o triplo do valor original."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-89": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com R$ 30.000,00, o valor de P seria menor e a TIR ficaria abaixo de 20%.",
+   "B": "Um VPL de R$ 31.000,00 exigiria P de R$ 129.800, que não dá TIR de 20%.",
+   "C": "Um VPL de R$ 32.000,00 exigiria P de R$ 130.900, diferente do valor correto.",
+   "D": "Certa. Com a TIR de 20%: 231.000 = P/1,2 + 121.000, então P = 132.000. A 10%: 120.000 + 144.000 − 231.000 = 33.000.",
+   "E": "Um VPL de R$ 34.000,00 exigiria P de R$ 133.100, acima do correto."
+  },
+  "em": "2026-12-28"
+ },
+ "d29d24107d5f-90": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Com até R$ 13.600,00, a 3ª prestação no SAC seria de no máximo R$ 2.901,33.",
+   "B": "Com até R$ 14.000,00, a 3ª prestação no SAC seria de no máximo R$ 2.986,67.",
+   "C": "Com até R$ 14.400,00, seria de no máximo R$ 3.072,00.",
+   "D": "Com até R$ 14.800,00, seria de no máximo R$ 3.157,33, ainda abaixo de R$ 3.200,00.",
+   "E": "Certa. No SAC, a 3ª prestação é D/6 mais 7% dos 4/6 que faltam: 0,21333 × D = 3.200, então D = 15.000. Na Price a prestação seria 3.150, e a média dá os 3.175 do sistema misto."
+  },
+  "em": "2026-12-28"
+ }
+}

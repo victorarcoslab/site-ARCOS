@@ -101,6 +101,8 @@ O que a revisão decidiu fica em `transcrever/dados/`:
 - `vistas.json`: divergências do OCR já olhadas no original. Uma divergência nova deixa a questão pendente.
 - `vocab.json`: palavras dos cadernos, usadas para desfazer hífen de fim de linha.
 
+`node testes/gratis.cjs [capturas]` percorre a prova diagnóstica, as 5 questões do dia e o limite. `node testes/email-diagnostica.mjs` testa o e-mail do resultado com serviços simulados, sem enviar nada.
+
 ## Simulado de sábado
 
 `node ferramentas/simulados.cjs [semanas]` acrescenta sábados a `simulado/semanas.json` (o padrão são 26 à frente). Rode quando a montagem avisar que restam menos de 5. Sábado já gravado nunca muda, para que todos façam a mesma prova. Só entram questões reais com texto conferido, e uma questão só volta depois que as outras do grupo já saíram.

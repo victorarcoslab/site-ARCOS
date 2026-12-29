@@ -292,6 +292,11 @@ function smFaixa(){
  const s=smSabado(),f=smLer().feitos[s+'|'+p.simulado],hoje=smEhHoje(s)
  return '<button class="smFaixa" onclick="simulado()"><span><b>'+(hoje?(f?.fim?'Simulado de hoje entregue':f?'Continuar o simulado de hoje':'O simulado de sábado é hoje'):'Simulado de sábado, '+smData(s))+'</b><small>'+(f?.fim?f.acertos+' de '+f.total+' acertos':'As mesmas questões para todos, com comparação à nota de corte quando ela é divulgada')+'</small></span><span aria-hidden="true">→</span></button>'
 }
+/* Cartão de Minha área: o próximo simulado e o último resultado. */
+function smCartaoPessoal(){
+ const faixa=smFaixa(),u=ArcosSimulado.ultimo()
+ return faixa&&'<article class="dgCartao"><h2>Simulado de sábado</h2>'+(u?'<p>No simulado de '+smData(u.semana)+', você acertou <b>'+u.acertos+' de '+u.total+'</b>.'+(u.corte?' Na mesma proporção, a referência de '+u.corte.ano+' ('+esc(u.corte.nome)+') pede '+smPrecisa(u.corte.corte,u.corte.de,u.total)+'.':'')+'</p>':'')+faixa+'</article>'
+}
 window.ArcosSimulado={
  abrir:()=>simulado(),
  /* Último simulado entregue da prova escolhida: {semana, prova, codigo, acertos, total, treino, corte} ou null. */

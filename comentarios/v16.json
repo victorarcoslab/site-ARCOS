@@ -1,0 +1,431 @@
+{
+ "v16-91": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Os pais são portadores e não têm a doença. Dois Aa têm filho aa com chance de 1 em 4: é recessivo.",
+   "B": "Se fosse dominante, um portador teria a doença, e a chance seria de 3 em 4.",
+   "C": "Na codominância os dois alelos aparecem juntos, e os pais mostrariam algum efeito.",
+   "D": "A doença está associada a um só gene do cromossomo 10, e não a vários.",
+   "E": "O texto não fala em vários alelos. A proporção de 1 em 4 indica dois alelos com recessividade."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-92": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O relógio pede até 1,5 V. Uma só pilha de lítio-iodo já passa disso.",
+   "B": "O celular usa cerca de 3,6 V, a tensão de uma pilha sozinha.",
+   "C": "A câmera pede cerca de 7,6 V. Duas pilhas dariam 7,18 V.",
+   "D": "Cada pilha dá 0,54 − (−3,05) = 3,59 V. Três em série dão 10,77 V, dentro da faixa de 10,5 a 10,9.",
+   "E": "O notebook precisa de quase 20 V. Seriam necessárias mais pilhas."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-93": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A mudança na dissociação da água é mínima e não altera a flutuação.",
+   "B": "Com o aquecimento, a densidade diminui, e não aumenta.",
+   "C": "Aquecidos, água e álcool se dilatam. A densidade cai, o alcoolômetro afunda mais e a leitura precisa de correção.",
+   "D": "A quantidade de álcool é a mesma. O que muda é a leitura.",
+   "E": "A mistura não muda de composição. A mudança é física, no volume."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-94": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O anel tem ligações duplas, mas elas estão fora da cadeia principal.",
+   "B": "A dupla é do C=O, fora da cadeia. Não há duplas de carbono alternadas ao longo dela.",
+   "C": "Há uma dupla na cadeia, mas separada da seguinte por mais de uma ligação simples. Não é conjugada.",
+   "D": "A unidade −CH=CH− repetida alterna dupla e simples por toda a cadeia. É a conjugação que o texto pede.",
+   "E": "Um carbono com quatro ligações simples quebra a sequência de duplas."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-95": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As preguiças comiam os frutos. A produção de flores não dependia delas.",
+   "B": "O texto fala de plantas menos abundantes, e não menores.",
+   "C": "As preguiças-gigantes comiam frutos e levavam as sementes para longe. Sem elas, as plantas se espalharam menos.",
+   "D": "O número de sementes por fruto depende da planta, e não do animal que o come.",
+   "E": "O hábitat não sumiu. Faltou quem levasse a semente até ele."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-96": {
+  "resposta": "D",
+  "motivos": {
+   "A": "0,005 h são 18 segundos. O valor surge de erro de unidade.",
+   "B": "0,125 h não bate com os 22 kWh gastos.",
+   "C": "2,5 h forneceriam só 11 kWh, metade do necessário.",
+   "D": "O carro gastou 110/5 = 22 kWh. O carregador fornece 220 · 20 = 4 400 W, ou 4,4 kW. 22/4,4 = 5 horas.",
+   "E": "8,0 h dariam 35 kWh, mais do que foi gasto."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-97": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O tecido triploide fica na semente e alimenta o embrião, e não o fruto.",
+   "B": "A segunda fecundação forma o endosperma, tecido triploide que guarda alimento para o embrião.",
+   "C": "O revestimento da semente vem dos tegumentos do óvulo, que são diploides.",
+   "D": "O megagametófito já existe antes da fecundação.",
+   "E": "Vasos condutores se formam depois, a partir do embrião, que é diploide."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-98": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O kiwi é um benzoato, derivado do ácido benzoico, com anel aromático.",
+   "B": "O acetato vem do ácido etanoico, e o acetato de isoamila só tem ligações simples entre carbonos. É a banana.",
+   "C": "O acetato de benzila vem do ácido etanoico, mas tem anel aromático, que é insaturado.",
+   "D": "O propanoato tem cadeia saturada, mas vem do ácido propanoico.",
+   "E": "O antranilato vem de outro ácido e tem anel aromático."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-99": {
+  "resposta": "B",
+  "motivos": {
+   "A": "30 batimentos por minuto significariam 2 s entre os picos.",
+   "B": "Entre dois picos há 5 quadrados de 0,2 s, ou 1 s. É um batimento por segundo: 60 por minuto.",
+   "C": "100 por minuto exigiriam picos a cada 0,6 s, três quadrados.",
+   "D": "120 por minuto exigiriam picos a cada 0,5 s.",
+   "E": "180 por minuto exigiriam menos de dois quadrados entre os picos."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-100": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O tempo de incubação não mede há quanto tempo o vírus convive com a espécie.",
+   "B": "A dengue é a resposta, mas pela baixa letalidade, e não pela incubação curta.",
+   "C": "Matar muito não é eficiência. O vírus perde o hospedeiro de que depende.",
+   "D": "O lugar dos surtos não prova convivência antiga. O ebola costuma circular em outros animais.",
+   "E": "Matando menos, o vírus se espalha mais. A letalidade abaixo de 1% indica longa adaptação entre vírus e humanos."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-101": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A caixa de gordura só separa a gordura da pia e da cozinha.",
+   "B": "A caixa de passagem apenas reúne o esgoto.",
+   "C": "No tanque séptico o esgoto fica em repouso por mais tempo. Os sólidos descem e formam o lodo.",
+   "D": "No filtro biológico, bactérias consomem a matéria orgânica que restou.",
+   "E": "Na cisterna a água recebe cloro, para desinfetar."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-102": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A floração depende de outros sinais, como a luz e outros hormônios.",
+   "B": "A auxina em geral inibe as gemas laterais.",
+   "C": "O tamanho das folhas não é o efeito buscado na base da estaca.",
+   "D": "A auxina aplicada na base do caule estimula raízes que nascem do próprio caule. Sem elas, a estaca não pega.",
+   "E": "Compostos energéticos vêm da fotossíntese, e não da auxina."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-103": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Isômeros ópticos têm a mesma ligação entre os átomos e diferem como imagens no espelho. Aqui as ligações mudam.",
+   "B": "Os grupos funcionais continuam os mesmos. O que muda é o esqueleto.",
+   "C": "Na figura, parte da cadeia da bilirrubina se fecha e forma um novo anel na lumirrubina. Cadeia aberta e fechada: isômeros de cadeia.",
+   "D": "Não se trata de um grupo mudar de lugar na mesma cadeia. Surge um anel novo.",
+   "E": "O isômero geométrico manteria os mesmos anéis. A lumirrubina desenhada tem um anel a mais."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-104": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Quem chega a 100 km/h antes é a versão a álcool: 12,9 s contra 13,4 s.",
+   "B": "Velocidade máxima não define a potência na arrancada. Conta a energia ganha por segundo.",
+   "C": "As duas ganham a mesma energia cinética até 100 km/h. A versão a álcool faz isso em menos tempo e tem mais potência.",
+   "D": "A variação de velocidade é igual, mas os tempos não. A potência depende do tempo.",
+   "E": "Mais tempo para a mesma energia significa potência menor."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-106": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A AFC trabalha em meio básico, com hidróxido de potássio.",
+   "B": "A MSFC opera de 600 a 1 000 °C, quente demais para um carro.",
+   "C": "A PEM opera de 60 a 100 °C, tem eletrólito polimérico sólido e reações com H+. Cumpre as três condições.",
+   "D": "A PAFC é ácida, mas usa ácido líquido e trabalha perto de 200 °C.",
+   "E": "A SOFC usa óxido sólido e temperaturas de até 1 000 °C."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-107": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O vapor está à temperatura do ar, menor que a do corpo.",
+   "B": "O suor refresca ao evaporar. Com o ar já cheio de vapor, evapora pouco e a sensação de calor aumenta.",
+   "C": "A umidade não faz a pele absorver mais radiação.",
+   "D": "O ar já é mau condutor. A diferença nos dias úmidos está na evaporação.",
+   "E": "A pele está mais quente que o ar. O vapor não se condensa sobre ela."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-108": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O composto I tem grupo ureia, que não reage como ácido com a base nesse teste.",
+   "B": "O composto II tem nitrogênios que agem mais como base. Não é o ácido procurado.",
+   "C": "O composto III tem dois grupos OH ligados ao anel benzênico. São fenóis, que são ácidos e reagem com NaOH.",
+   "D": "O composto IV não tem hidrogênio de caráter ácido como o de um fenol.",
+   "E": "O composto V tem éteres e silício, sem grupo ácido."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-109": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Etanol se faz com açúcares, como os da cana, e não com dejetos.",
+   "B": "Bactérias digerem os dejetos sem oxigênio e liberam biogás, rico em metano.",
+   "C": "O butano vem do petróleo e do gás natural.",
+   "D": "O metanol costuma ser feito de gás natural ou madeira.",
+   "E": "O biodiesel é feito de óleos e gorduras."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-110": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O adulto voa e não vive na água do criadouro. Quem come ali é a larva.",
+   "B": "Os ovos não se alimentam. A curcumina age depois de ingerida.",
+   "C": "A larva morre antes, pelo dano no intestino. O alvo não é a metamorfose em si.",
+   "D": "A larva ingere a curcumina com a água. Com a luz, o intestino dela é destruído e ela não se desenvolve.",
+   "E": "Repelir seria afastar a fêmea adulta. Aqui se mata a larva."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-111": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O calor do Sol atravessa o vácuo por irradiação. O ar aquecido pela cidade sobe e leva o calor à brisa: convecção.",
+   "B": "A primeira está certa, mas da cidade para a brisa quem leva o calor é o ar em movimento.",
+   "C": "Não há matéria entre o Sol e a Terra para haver condução.",
+   "D": "Convecção precisa de um fluido, e entre o Sol e a cidade há vácuo.",
+   "E": "O segundo mecanismo é convecção, mas o do Sol não pode ser."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-112": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A folha amassada tem o mesmo peso da esticada e cai mais rápido. O peso não explica.",
+   "B": "O ar freia mais a folha aberta e a rolha. É ele que explica os dois casos.",
+   "C": "A massa da folha não muda ao ser amassada.",
+   "D": "Densidade não é o que age na queda. O que atua é a força do ar sobre o corpo.",
+   "E": "A gravidade é a mesma para todos os corpos no mesmo lugar."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-113": {
+  "resposta": "C",
+  "motivos": {
+   "A": "16 L aparece ao multiplicar 20 kg por 0,80. O certo é dividir pela densidade.",
+   "B": "20 é a massa de etanol em quilogramas, e não o volume.",
+   "C": "50 kg de glicose dariam 25 kg de etanol. Com 80%, são 20 kg. 20/0,80 = 25 L.",
+   "D": "64 L resulta de contas que usam a massa de glicose como se fosse toda de etanol.",
+   "E": "100 L é quatro vezes o volume real."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-114": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O cerne é o xilema mais velho, duro e resistente a fungos e insetos. A espécie 1 é a única com muito cerne.",
+   "B": "A espécie 2 tem muito alburno, parte mais macia e úmida, e nenhum cerne.",
+   "C": "A espécie 3 tem muito floema e nenhum cerne. O floema não dá madeira.",
+   "D": "A espécie 4 tem muita casca e floema, mas nenhum cerne.",
+   "E": "A espécie 5 tem só um pouco de cerne, bem menos que a 1."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-115": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O caroteno é amarelo-alaranjado. As cores opostas ao amarelo e ao laranja no disco são o violeta e o azul, que ele absorve.",
+   "B": "Quem absorve do azul ao verde, segundo o texto, é a antocianina, que parece vermelho-alaranjada.",
+   "C": "Se absorvesse o amarelo, ele não pareceria amarelo.",
+   "D": "Essa é a cor que o caroteno reflete, e não a que absorve.",
+   "E": "Absorver laranja e vermelho deixaria a folha azulada ou esverdeada."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-117": {
+  "resposta": "C",
+  "motivos": {
+   "A": "R1 é maior que R2 e que R3: 312/9 ≈ 34,7, contra 11,8 e 27.",
+   "B": "R3 é menor que R1: 54/2 = 27, contra 34,7.",
+   "C": "A resistência é proporcional a comprimento/área: R2 ≈ 11,8; R3 = 27; R1 ≈ 34,7; R4 = 106.",
+   "D": "O fio 4 tem a menor área e 106 de razão. É a maior resistência, e não a menor.",
+   "E": "Essa ordem segue quase o inverso. R4 é a maior, e R2, a menor."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-118": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A fotossíntese produz matéria orgânica. Não a quebra.",
+   "B": "A fermentação quebra compostos orgânicos com pouco ganho de energia e deixa subprodutos como o etanol, que serve de combustível.",
+   "C": "A quimiossíntese também produz matéria orgânica, a partir de compostos inorgânicos.",
+   "D": "A respiração aeróbica rende muita energia e termina em CO2 e água, que não são combustíveis.",
+   "E": "A fosforilação oxidativa é parte da respiração, de alto rendimento."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-119": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A massa total pode estar certa mesmo com mais amido no lugar do princípio ativo.",
+   "B": "A densidade não informa quanto há de cada componente.",
+   "C": "O papel mostra que há ácido, mas não a quantidade.",
+   "D": "A fusão indica pureza de modo geral, e o comprimido já é uma mistura.",
+   "E": "O NaOH reage com o grupo COOH do ácido. O volume gasto mostra quanto ácido havia: 40% do previsto."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-120": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Esponjas filtram a água e estão perto da base da cadeia.",
+   "B": "Os golfinhos estão no topo dessa cadeia. Os tóxicos se somam a cada nível, e neles ficam mais concentrados.",
+   "C": "O fitoplâncton é a base, com a menor concentração.",
+   "D": "Peixes herbívoros estão só um nível acima das algas.",
+   "E": "As algas são produtoras, também na base."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-122": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Os bairros vizinhos ajudariam, mas o material da escola continuaria sem destino.",
+   "B": "O material separado precisa ser recolhido e levado à reciclagem. Sem parceria, a separação não serve.",
+   "C": "Visitar o aterro ensina, mas a sensibilização já está no plano.",
+   "D": "Divulgar não dá destino ao material.",
+   "E": "Receber mais material de fora aumentaria o problema sem haver quem o leve."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-123": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Transgenia insere genes de outra espécie. O caso pede evitar cruzar parentes.",
+   "B": "Terapia gênica trataria animais doentes, e não a causa.",
+   "C": "Vacina de DNA previne infecções. Aqui o problema é a consanguinidade.",
+   "D": "Clonar repetiria os mesmos genes.",
+   "E": "O mapeamento mostra quem é parente e quem tem genes de doença. Com isso se separam os animais."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-124": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Na etapa I o cobre vai de 0 a +2. Ele se oxida.",
+   "B": "Na etapa II o cobre continua +2, só troca de par.",
+   "C": "O aquecimento retira água do hidróxido. O cobre segue +2 no CuO.",
+   "D": "CuO com ácido forma CuSO4, e o cobre continua +2.",
+   "E": "Na etapa V o cobre passa de +2 a 0, com elétrons do zinco. Isso é redução."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-125": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A ponte participa de funções como a respiração, e não desse reflexo.",
+   "B": "O reflexo patelar é coordenado na medula. A resposta sai dali, antes de o cérebro perceber.",
+   "C": "O cerebelo cuida do equilíbrio e da coordenação de movimentos.",
+   "D": "O hipotálamo regula fome, sede e temperatura.",
+   "E": "A neuro-hipófise libera hormônios, como a ocitocina."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-129": {
+  "resposta": "A",
+  "motivos": {
+   "A": "35 anos são 7 meias-vidas de 5 anos. 500/2⁷ = 500/128 ≈ 3,9 g.",
+   "B": "31,2 g corresponde a 4 meias-vidas, 20 anos.",
+   "C": "62,5 g é o que resta em 15 anos.",
+   "D": "125,0 g é o que resta em 10 anos.",
+   "E": "250,0 g é o que resta em 5 anos, uma só meia-vida."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-130": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Sem o G do códon 3, a leitura se desloca e nenhum códon de parada aparece no trecho.",
+   "B": "CAA vira UAA, que é parada. A tradução termina já no códon 4, com três aminoácidos.",
+   "C": "AGU vira ACU, que ainda codifica um aminoácido. O tamanho não muda.",
+   "D": "UAG vira UGG, que não é parada. A proteína pode ficar maior.",
+   "E": "Sem UG, o códon 5 passa a ser UAG, parada. A proteína fica com quatro aminoácidos, um a mais que na alternativa certa."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-131": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Redução é ganho de elétrons. Não é o que faz o sabão.",
+   "B": "Epoxidação cria anéis com oxigênio nas ligações duplas.",
+   "C": "Substituição é nome genérico. A reação do óleo com soda tem nome próprio.",
+   "D": "Esterificação forma ésteres. Aqui um éster é quebrado.",
+   "E": "O óleo é um éster. Com a soda cáustica, forma sabão e glicerol: é a saponificação."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-132": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Nas aves o sangue passa duas vezes pelo coração. No feto, quase todo o sangue pula o pulmão.",
+   "B": "O metabolismo do feto não é lento. A explicação não está aí.",
+   "C": "A separação dos ventrículos existe, mas os átrios do feto se comunicam. O sangue se mistura.",
+   "D": "Pelo forame oval, o sangue vai do átrio direito ao esquerdo sem passar pelos pulmões. Passa uma só vez pelo coração, como nos peixes.",
+   "E": "Não há separação no tempo entre sangue venoso e arterial no feto."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-133": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O ácido fosfórico baixaria ainda mais o pH, que já está em 4,3.",
+   "B": "O sulfato de cálcio é quase neutro. Não corrige a acidez.",
+   "C": "O óxido de alumínio quase não se dissolve e levaria alumínio, nocivo às plantas.",
+   "D": "O cloreto de ferro(II) deixa a solução mais ácida e acrescenta cloreto.",
+   "E": "O KOH é base e sobe o pH. E ainda repõe potássio, que está em 3,5 quando deveria ser 6,0."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-134": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A barra curta vibra com frequência maior. E o som no ar tem a mesma velocidade.",
+   "B": "A velocidade está certa, mas a barra curta soa mais aguda, e não mais grave.",
+   "C": "As duas relações estão erradas: f1 é maior, e as velocidades são iguais.",
+   "D": "A barra menor tem frequência fundamental maior. O som das duas viaja no mesmo ar, com a mesma velocidade.",
+   "E": "A frequência está certa, mas a velocidade depende do meio, que é o mesmo."
+  },
+  "em": "2026-12-28"
+ },
+ "v16-135": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Polvo, peixe e serpente têm ancestrais muito distantes. A semelhança não veio daí.",
+   "B": "As mutações não precisam ser parecidas. O que importa é o resultado ter sido selecionado.",
+   "C": "O polvo não aprende o disfarce por observação para passá-lo aos filhos.",
+   "D": "Convergência é quando espécies vivem de modo parecido e ficam parecidas. Aqui o polvo imita outros animais, o que é mimetismo.",
+   "E": "Os polvos que se pareciam com animais perigosos ou pouco atraentes eram menos caçados. Sobreviveram e deixaram mais filhotes."
+  },
+  "em": "2026-12-28"
+ }
+}

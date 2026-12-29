@@ -1,4 +1,389 @@
 {
+ "v1-2": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Troca a cariopse pelo aquênio logo na primeira linha: no milho, o pericarpo é fundido ao tegumento, o que define a cariopse (3), não o aquênio (4).",
+   "B": "A primeira linha está certa, mas o tomate é uma baga (1), carnosa e sem caroço, e não uma drupa (2).",
+   "C": "Começa com drupa (2) para o milho, que é um fruto seco. Drupa é carnosa e tem caroço, como o pêssego.",
+   "D": "Milho é cariopse (3), tomate é baga (1), os frutinhos do morango são aquênios (4) e o pêssego é drupa (2).",
+   "E": "Inverte cariopse e aquênio e ainda chama o tomate, que é carnoso, de cariopse, um fruto seco."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-3": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Os lisossomos guardam enzimas para a digestão dentro da própria célula. As que vão para o intestino saem em vesículas de secreção vindas do complexo golgiense.",
+   "B": "O retículo liso não tem ribossomos e produz lipídios. Enzimas digestivas são proteínas, feitas no retículo rugoso.",
+   "C": "Ribossomos livres fazem proteínas que ficam na célula. As proteínas de exportação não saem por canais, e sim por exocitose de vesículas.",
+   "D": "Os peroxissomos degradam peróxido de hidrogênio e ácidos graxos. Quem processa e empacota as proteínas de secreção é o complexo golgiense.",
+   "E": "É o caminho das proteínas de exportação: ribossomos do retículo rugoso, depois complexo golgiense, vesículas e liberação para fora da célula."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-4": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Daria 1/16 se Ana tivesse 1/4 de chance de ser portadora, mas a chance dela é 2/3, pois já se sabe que ela não é afetada.",
+   "B": "Ana é Aa com chance 2/3 (é irmã de afetado e não é afetada). Bruno é Aa com chance 1/2. O filho é aa em 1/4 dos casos: 2/3 × 1/2 × 1/4 = 1/12.",
+   "C": "1/8 seria 1/2 × 1/4, ou seja, só a chance de Bruno. Faltou multiplicar pelos 2/3 de Ana.",
+   "D": "1/6 seria 2/3 × 1/4, ou seja, só a chance de Ana. Faltou multiplicar pelo 1/2 de Bruno.",
+   "E": "1/4 só valeria se fosse certo que os dois são portadores (Aa), e isso não se sabe."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-5": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Está correta, por isso não é a resposta: a vacina traz antígenos e o próprio corpo produz a defesa específica (imunização ativa).",
+   "B": "Está correta: o soro já leva os anticorpos prontos, por isso age depressa.",
+   "C": "Está correta: no reforço, as células de memória respondem mais rápido e com mais anticorpos.",
+   "D": "É a incorreta: os anticorpos do soro são recebidos prontos e logo são degradados. Não formam células de memória, e a proteção é passageira.",
+   "E": "Está correta: injeta-se o veneno em doses controladas em animais, como o cavalo, e depois se retiram os anticorpos do sangue deles."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-6": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Na anáfase, as cromátides-irmãs se separam e são puxadas para os polos opostos da célula.",
+   "B": "Isso descreve a prófase, o começo da mitose.",
+   "C": "Isso descreve a metáfase, quando os cromossomos ficam alinhados no meio da célula.",
+   "D": "Isso descreve a telófase, quando os dois núcleos se refazem.",
+   "E": "Isso ocorre na fase S da interfase, antes de a mitose começar."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-7": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Atribui à hepatite B (2) a via fecal-oral, que é a da hepatite A.",
+   "B": "Atribui à hepatite C (3) a via fecal-oral e a vacina, mas não existe vacina contra a hepatite C.",
+   "C": "Fecal-oral, com vacina: hepatite A (1). Sangue e sexo, com vacina: hepatite B (2). Sangue, sem vacina: hepatite C (3).",
+   "D": "Acerta a hepatite A, mas troca B e C. A descrição do meio cita vacina, que só existe para a B.",
+   "E": "Inverte A e B. Água e alimentos contaminados transmitem a hepatite A, não a B."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-8": {
+  "resposta": "D",
+  "motivos": {
+   "A": "4% seria 20% × 20%, mas a proporção do gameta ab é 40%, não 20%.",
+   "B": "8% não sai do cálculo correto: é preciso multiplicar os 40% de ab de um pai pelos 40% de ab do outro.",
+   "C": "10% é a proporção de cada gameta recombinante (Ab ou aB), não a de filhos aabb.",
+   "D": "O cruzamento com aabb mostra que AaBb forma 40% de gametas ab. Para nascer aabb são precisos dois deles: 0,40 × 0,40 = 0,16, ou 16%.",
+   "E": "20% é a soma dos dois tipos recombinantes (10% + 10%), e não a chance de unir dois gametas ab."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-9": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O nome científico é o mesmo em qualquer língua, justamente para ser universal. Não se traduz.",
+   "B": "É a regra: gênero com inicial maiúscula e epíteto específico com minúscula, como em Homo sapiens.",
+   "C": "Está trocado: o itálico é usado no texto impresso e o sublinhado na escrita à mão.",
+   "D": "O nome da espécie tem dois termos, o gênero e o epíteto específico. A família não faz parte dele.",
+   "E": "Na primeira vez o gênero é escrito por inteiro. A abreviação, como H. sapiens, vem depois."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-10": {
+  "resposta": "E",
+  "motivos": {
+   "A": "No equilíbrio, as partículas continuam se movendo. Só que passam na mesma quantidade nos dois sentidos.",
+   "B": "O transporte ativo gasta energia para levar o soluto do meio menos concentrado para o mais concentrado, contra o gradiente.",
+   "C": "Na osmose, quem atravessa a membrana é a água (o solvente), não os solutos.",
+   "D": "Na plasmólise a célula perde água, e a membrana se afasta da parede. A parede não se rompe.",
+   "E": "A água entra por osmose, a célula incha e a parede celular segura o aumento. Essa é a célula túrgida."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-11": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Exigiria força resultante de 40 N (40 × 1). A resultante é 120 − 40 = 80 N.",
+   "B": "Força resultante: 120 − 40 = 80 N. Aceleração: 80 ÷ 40 = 2,0 m/s².",
+   "C": "É 120 ÷ 40, conta que esquece de descontar os 40 N de resistência.",
+   "D": "É 160 ÷ 40, conta que soma a resistência em vez de subtrair. Ela atua no sentido contrário.",
+   "E": "Exigiria resultante de 200 N, maior até do que a força aplicada pelo funcionário."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-12": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Esse calor aqueceria os 200 g em apenas 10 °C, e a água subiu 30 °C.",
+   "B": "4,0 × 10³ é 200 × 20, conta que usa a temperatura inicial no lugar da variação.",
+   "C": "Q = m·c·ΔT = 200 × 1,0 × (50 − 20) = 6.000 cal = 6,0 × 10³ cal.",
+   "D": "Seria um aquecimento de 40 °C, mas de 20 °C a 50 °C são 30 °C.",
+   "E": "1,0 × 10⁴ é 200 × 50, conta que usa a temperatura final no lugar da variação."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-13": {
+  "resposta": "D",
+  "motivos": {
+   "A": "2 Ω é 12 ÷ 6, a tensão dividida pela potência. Isso não é a resistência.",
+   "B": "Com 6 Ω em 12 V, a corrente seria 2 A, e a da luminária é 0,5 A.",
+   "C": "Com 12 Ω em 12 V, a corrente seria 1 A, o dobro da corrente da luminária.",
+   "D": "A corrente da luminária é i = P/U = 6/12 = 0,5 A. Então R = U/i = 12/0,5 = 24 Ω.",
+   "E": "72 Ω é 12 × 6, produto de tensão e potência, que não dá resistência."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-14": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com f = 15 cm e o objeto a 30 cm, a imagem sairia a 30 cm e do mesmo tamanho, e não com o dobro.",
+   "B": "Imagem com o dobro da altura: di = 2·do. Como do + di = 90, do = 30 cm e di = 60 cm. 1/f = 1/30 + 1/60 = 1/20, logo f = 20 cm.",
+   "C": "30 cm é a distância do objeto à lente. Se fosse o foco, não se formaria imagem no anteparo.",
+   "D": "Com f = 40 cm, o objeto a 30 cm ficaria entre o foco e a lente, e a imagem seria virtual, sem projeção.",
+   "E": "45 cm é a metade de 90 cm, o que só dá a posição da lente se objeto e imagem tivessem o mesmo tamanho."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-15": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Na colisão: 1·8 = 4·v, então v = 2 m/s. Na rampa: v²/2 = g·h + μ·g·cos θ·(h/sen θ), ou 2 = 10h + 2,5·0,8·h/0,6 = 13,33h. Logo h = 0,15 m.",
+   "B": "0,20 m é a altura sem atrito (2 = 10h). O atrito da rampa consome parte da energia e reduz a subida.",
+   "C": "0,25 m é o valor da distância percorrida ao longo da rampa (0,15/0,60), e não a altura vertical.",
+   "D": "0,30 m exigiria mais energia do que o conjunto tem: só a parte gravitacional pediria 3 J por kg, e há 2 J por kg.",
+   "E": "0,40 m exigiria 4 J por kg, o dobro da energia que sobra depois da colisão."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-16": {
+  "resposta": "A",
+  "motivos": {
+   "A": "KOH é uma base forte e KCl é um sal neutro. Não há par ácido fraco e base conjugada, então não é tampão.",
+   "B": "É tampão: HCO₃⁻ e CO₃²⁻ formam um par ácido-base conjugado fraco.",
+   "C": "É tampão: o ácido benzoico é fraco, e o benzoato é a sua base conjugada.",
+   "D": "É tampão: ácido acético (fraco) com o seu sal, que fornece o íon acetato.",
+   "E": "É tampão: a amônia é uma base fraca, e o amônio (NH₄⁺) é o seu ácido conjugado."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-17": {
+  "resposta": "C",
+  "motivos": {
+   "A": "0,900 g é a massa de sal em 100 mL de solução. Em 10,0 g há cerca de 0,09 g.",
+   "B": "Os 4,500 g estão certos, mas 500,0 mL têm massa de 500,0 × 1,005 = 502,5 g, porque a densidade não é 1.",
+   "C": "0,900% (m/v) são 0,900 g em 100 mL, então 4,500 g em 500 mL. Massa total: 500,0 × 1,005 = 502,5 g.",
+   "D": "Com 0,900 g em 500 mL, a solução teria 0,18%, e não 0,900%.",
+   "E": "Em 1,00 mL há 0,00900 g. O valor de 0,900 g é para 100 mL."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-18": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Aminoácidos têm um grupo amina e um grupo ácido carboxílico no mesmo esqueleto. Aqui há ésteres e um fosfato.",
+   "B": "Há um glicerol (três carbonos) com dois ácidos graxos e um grupo fosfato ligado à colina: é um glicerofosfolipídio.",
+   "C": "Esteroides têm quatro anéis de carbono unidos, como o colesterol. Essa molécula não tem anéis.",
+   "D": "Lipoproteínas são conjuntos de lipídios com proteínas, e na figura não aparece nenhuma proteína.",
+   "E": "Triacilgliceróis têm três ácidos graxos no glicerol. Aqui são dois, pois o terceiro carbono leva o fosfato."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-21": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Está correta, por isso não é a resposta: o açúcar foi o primeiro grande negócio da colônia, a partir do século XVI.",
+   "B": "Está correta: a colônia existia para abastecer o comércio europeu com açúcar, ouro e outros produtos.",
+   "C": "Está correta: as sesmarias deram origem a grandes propriedades, os latifúndios.",
+   "D": "É a incorreta: Portugal enfrentou franceses no Rio de Janeiro e no Maranhão, holandeses no Nordeste e disputas com a Espanha no Sul.",
+   "E": "Está correta: o trabalho escravizado, de indígenas e depois de africanos, sustentou a economia colonial."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-22": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O encilhamento, de Rui Barbosa, queria estimular a indústria com crédito e emissão de moeda, mas gerou especulação, inflação e quebra de empresas.",
+   "B": "Houve muitos conflitos: Canudos, Contestado, Revolta da Vacina, Revolta da Chibata e o tenentismo.",
+   "C": "Os governos não criaram ações de inclusão para a população negra recém-liberta, que ficou sem terra e sem apoio.",
+   "D": "O poder federal ficou concentrado nas oligarquias de poucos estados, sobretudo São Paulo e Minas Gerais.",
+   "E": "Os dois primeiros presidentes foram militares: Deodoro da Fonseca e Floriano Peixoto."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-23": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Nega a primeira afirmação, que é verdadeira, e aceita a segunda e a terceira, que são falsas.",
+   "B": "Verdadeira a primeira (leis trabalhistas com censura e perseguição) e a quarta (Constituição de 1937, a \"Polaca\"). Falsas a aproximação com os comunistas, que foram perseguidos, e o \"período inicial\", que foi o Governo Provisório de 1930.",
+   "C": "A primeira também é verdadeira: a CLT, de 1943, conviveu com censura e prisões políticas.",
+   "D": "Aceita a segunda, que é falsa: o Partido Comunista Brasileiro era ilegal e seus membros foram presos.",
+   "E": "Nega a quarta, que é verdadeira: a Constituição de 1937 centralizou o poder e teve inspiração em regimes autoritários europeus."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-24": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Cassar mandatos foi poder dado por atos institucionais, como o AI-1 e o AI-5, não pela Lei da Anistia.",
+   "B": "A eleição direta para presidente só voltou em 1989, depois da Constituição de 1988.",
+   "C": "O AI-5 é de dezembro de 1968, onze anos antes da Lei da Anistia, que é de 1979.",
+   "D": "O pluripartidarismo voltou por outra lei, a reforma partidária do fim de 1979.",
+   "E": "A Lei nº 6.683, de 1979, perdoou crimes políticos e conexos cometidos entre setembro de 1961 e agosto de 1979."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-25": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As reformas de base foram a bandeira do governo João Goulart (1961-1964).",
+   "B": "O Plano de Metas é do governo Juscelino Kubitschek (1956-1961).",
+   "C": "A Constituição de 1946 trouxe de volta liberdades democráticas, mas o governo, alinhado aos Estados Unidos, cassou o registro do PCB em 1947 e interveio em sindicatos.",
+   "D": "A Petrobras foi criada em 1953, no segundo governo de Getúlio Vargas.",
+   "E": "Foi o contrário: Dutra rompeu relações com a União Soviética em 1947."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-26": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A bacia chega também a Mato Grosso, que fica no Centro-Oeste.",
+   "B": "A região guarda cerca de 80% da água superficial do Brasil, embora tenha poucos habitantes.",
+   "C": "A densidade é bem menor do que a média nacional: a região é uma das menos povoadas do país.",
+   "D": "A maior parte da área ainda tem vegetação nativa. Apenas 10% seria um quadro de quase destruição.",
+   "E": "No médio e no baixo curso, o Amazonas é um rio de planície, com pouca inclinação e navegável."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-27": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A Groenlândia não é independente e fica na América do Norte, não na Europa.",
+   "B": "Acerta a localização, mas o território não pertence ao Canadá, e sim ao Reino da Dinamarca.",
+   "C": "Ela pertence ao Reino da Dinamarca e tem governo próprio, com autonomia ampliada em 2009.",
+   "D": "Fica mesmo na América do Norte, mas não é um país independente.",
+   "E": "O vínculo atual é com a Dinamarca, não com a Noruega."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-28": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Transumância é o deslocamento de rebanhos e pastores entre pastagens conforme a estação.",
+   "B": "Migração pendular é a ida e volta diária, como morar em uma cidade e trabalhar em outra.",
+   "C": "Migração sazonal é temporária e depende da época do ano, como a de quem trabalha na colheita.",
+   "D": "Nômades não têm moradia fixa e mudam sempre de lugar. Não é a ida do campo para a cidade.",
+   "E": "Êxodo rural é a saída da população do campo para viver na cidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-29": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A Amazônia tem floresta densa e alta, não vegetação rasteira com troncos tortos.",
+   "B": "A Caatinga é do semiárido, com plantas adaptadas à seca, como os cactos. Não é conhecida como fonte de nascentes.",
+   "C": "A Mata Atlântica é uma floresta úmida, com árvores altas e próximas umas das outras.",
+   "D": "Troncos retorcidos, raízes profundas, muitas nascentes e avanço da soja e do gado são marcas do Cerrado.",
+   "E": "O Pantanal é uma planície alagável em apenas dois estados, e o texto fala em mais de dez."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-30": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O sionismo, organizado por Theodor Herzl no fim do século XIX, defendia um Estado judeu na Palestina, criado em 1948.",
+   "B": "Judaísmo é a religião e a cultura do povo judeu, com milhares de anos. Não é o movimento político do século XIX.",
+   "C": "Cabalismo vem da Cabala, a tradição mística judaica, sem projeto de Estado.",
+   "D": "Islamismo é a religião fundada por Maomé no século VII.",
+   "E": "O pan-arabismo defendia a união dos povos árabes, e foi contrário à criação de Israel."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-31": {
+  "resposta": "A",
+  "motivos": {
+   "A": "\"Abaixadas\" e \"permeáveis\" dão qualidades a \"as barreiras do seu cérebro\" e concordam com o núcleo \"barreiras\".",
+   "B": "\"Muros\" é masculino, e \"abaixadas\" está no feminino. As palavras se referem às barreiras.",
+   "C": "\"Novas ideias, novas perspectivas\" é aquilo que entra. Permeáveis são as barreiras, não as ideias.",
+   "D": "Advérbio não varia. \"Abaixadas\" está no feminino plural porque é um adjetivo que concorda com \"barreiras\".",
+   "E": "Não há ideia de tempo nessas palavras. Quem indica o tempo na frase é \"sempre\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-32": {
+  "resposta": "E",
+  "motivos": {
+   "A": "\"Rápido\" qualifica o substantivo \"desempenho\". É adjetivo.",
+   "B": "\"Rápido\" qualifica \"o desenrolar\", ligado pelo verbo ser. É adjetivo.",
+   "C": "\"Rápido\" qualifica \"o cágado\", ligado pelo verbo ser. É adjetivo.",
+   "D": "\"Rápido\" dá uma qualidade ao sujeito \"eu\", ligado pelo verbo estar. É adjetivo.",
+   "E": "\"Vir rápido\" é vir depressa: a palavra modifica o verbo \"vir\" e indica modo. É advérbio."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A função fática testa ou mantém o contato, como em \"alô, está me ouvindo?\". Não é isso que a fala faz.",
+   "B": "A fala é uma reflexão sobre a dúvida, sem dados objetivos sobre o mundo.",
+   "C": "O destaque não está no ritmo nem no som das palavras.",
+   "D": "O personagem fala da \"última tirinha\" dentro de uma tirinha. A linguagem fala dela mesma: é metalinguagem.",
+   "E": "Não há pedido, ordem ou tentativa de convencer o outro personagem."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-34": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Tem valor de adjetivo, mas \"dança\" e \"canto\" são, aqui, nomes de coisas (substantivos), não verbos.",
+   "B": "\"De dança-canto\" caracteriza o substantivo \"movimento\", como um adjetivo, e junta dois substantivos: dança e canto.",
+   "C": "A formação está certa, mas a locução se liga ao substantivo \"movimento\". Advérbio se ligaria a um verbo.",
+   "D": "Erra nas duas partes: a locução qualifica um substantivo, e \"dança\" e \"canto\" são substantivos.",
+   "E": "A locução não indica ação conjugada, e \"dança\" e \"canto\" não vêm de adjetivos."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-35": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Se o obstáculo reter\" está errado: \"reter\" segue \"ter\", e o certo é \"retiver\".",
+   "B": "\"Quando convir\" está errado: \"convir\" segue \"vir\", e o certo é \"convier\".",
+   "C": "Se retiver, quando convier, se reouvermos, quando vierem, se decompuser: todas são formas do futuro do subjuntivo.",
+   "D": "\"Reavermos\" está errado: \"reaver\" segue \"haver\", e o certo é \"reouvermos\". \"Decompor\" deveria ser \"decompuser\".",
+   "E": "Erra \"reter\" (retiver), \"convir\" (convier) e \"decompor\" (decompuser)."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-36": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"O cortiço\" é a obra mais conhecida do Naturalismo brasileiro, e o retrato feio e cru do velho nada tem de romântico.",
+   "B": "A comparação com abutre, os dentes gastos e a palavra \"parasita\" mostram o grotesco e o animalesco, marcas do Naturalismo.",
+   "C": "O Barroco é dos séculos XVII e XVIII e trata de conflitos como corpo e alma. O livro é de 1890.",
+   "D": "O Modernismo só começa em 1922, mais de trinta anos depois da obra.",
+   "E": "O Parnasianismo é um movimento da poesia, voltado para a forma perfeita e a beleza, longe dessa descrição."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-37": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"Órfã\" está certo, mas a linguagem é direta, e a obra de 1920 é anterior ao Modernismo de 1922.",
+   "B": "Negrinha não é rica: é uma órfã pobre, criada na casa de quem a maltrata.",
+   "C": "A menina é brasileira, filha de uma mulher escravizada, e não europeia.",
+   "D": "A menina é órfã, a linguagem é objetiva e irônica, e a obra faz parte do Pré-Modernismo.",
+   "E": "A menina não é rica, e o Simbolismo é um movimento de poesia mística, do fim do século XIX."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-38": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O trecho fala de perda e saudade, não de esperança ou de um amor idealizado.",
+   "B": "O filho e o esposo aparecem como ausência e lembrança. O trecho é sensível e pessoal, não objetivo.",
+   "C": "Não há denúncia de desigualdade ou violência. É a dor íntima de uma mulher que deixa a casa.",
+   "D": "Não há culto a heróis nem à pátria. Biblos é lembrada com carinho, como lugar da infância.",
+   "E": "Zana lembra a infância, chora pelo filho e sente cheiros e sombras da casa: memória, saudade e perda, com linguagem dos sentidos."
+  },
+  "em": "2026-12-28"
+ },
  "v1-39": {
   "resposta": "C",
   "motivos": {
@@ -7,6 +392,83 @@
    "C": "São 14 versos em dois quartetos e dois tercetos, forma de soneto, mas com versos de tamanhos variados e sem rimas fixas. É o uso moderno de uma forma antiga.",
    "D": "O poema não se organiza por rimas internas, e o ritmo solto dos versos não sustenta a ideia de aprisionamento.",
    "E": "O texto está disposto em versos e estrofes, não em parágrafos. Por isso não é prosa poética."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-40": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Paronomásia é o jogo com palavras de som parecido e sentido diferente: Abelardo I pede \"a vela\", e Abelardo II entende \"a vala\".",
+   "B": "\"Velinha\" é só o diminutivo de \"vela\", com o mesmo sentido. Não há jogo entre palavras diferentes.",
+   "C": "\"Rei da Vela\" repete a palavra \"vela\". É o apelido do personagem, não uma troca de sons.",
+   "D": "Há contraste entre o sebo barato e o ouro, mas as expressões não têm som parecido.",
+   "E": "Morte e vida formam uma oposição de ideias (antítese), não de sons."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Diz o contrário: quem prefere dinheiro se sente mais à vontade com ele. O \"not\" inverte o sentido.",
+   "B": "O texto diz que o dinheiro \"is easier to use\". A pessoa valoriza a simplicidade de pagar sem celular.",
+   "C": "O texto diz que o celular serve para comida, transporte e compras on-line, não só para a internet.",
+   "D": "O texto não fala em mudar a forma de pagar conforme o produto.",
+   "E": "O texto não diz que o celular é necessário. Diz que há quem prefira não usá-lo."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-42": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O texto diz que ler \"can be a relaxing activity at the end of the day\". \"Unwind\" quer dizer relaxar.",
+   "B": "Diz o contrário do texto, que apresenta a leitura como uma forma de relaxar à noite.",
+   "C": "O texto compara livro e celular só para a hora de dormir, não para as tarefas do dia a dia.",
+   "D": "O texto não diz que as pessoas evitam ler durante o dia nem que estão ocupadas.",
+   "E": "O texto não fala em trabalho nem em preparar a manhã seguinte."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-43": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto diz que os destinos famosos \"continue to attract millions of visitors\".",
+   "B": "O texto não fala em preço. A razão dada é outra.",
+   "C": "É o contrário: esses viajantes querem conhecer \"local food, traditions, and everyday life\".",
+   "D": "O texto diz: \"One reason is the desire for a more authentic experience\".",
+   "E": "Não há menção a governos obrigando ninguém. É uma escolha dos viajantes."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Os modelos não ignoram os eventos extremos. Eles os analisam, mas um de cada vez.",
+   "B": "O texto diz que o preço dos alimentos pode subir, e não que os modelos o consideram fixo.",
+   "C": "O texto diz que os modelos \"examine these threats separately\", e que vários riscos podem acontecer ao mesmo tempo, com efeito maior.",
+   "D": "O transporte é só um dos exemplos de dano. O tema é a produção agrícola.",
+   "E": "As empresas continuam usando modelos. O problema é o tipo de modelo."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-45": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O texto separa as duas coisas: a IA pode valer muito no longo prazo \"even if some investors fail to see adequate returns in the short term\".",
+   "B": "O autor diz que ferrovias, eletricidade e internet transformaram a economia. Não chama o investimento de irracional.",
+   "C": "O autor usa o passado como alerta (\"cautionary comparison\"), não como garantia de lucro imediato.",
+   "D": "O texto não pede que o desenvolvimento da IA pare. Só pergunta se o retorno virá a tempo.",
+   "E": "O texto diz que os benefícios dessas inovações \"did not necessarily appear immediately\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v1-50": {
+  "resposta": "B",
+  "motivos": {
+   "A": "100 aparece quando se subtraem de 210 também os 10 com outros sintomas, que não têm dor de garganta.",
+   "B": "Só garganta: 210 − (70 + 50 − 20) = 210 − 100 = 110. Os 20 com os três sintomas estão nos dois grupos e só podem sair uma vez.",
+   "C": "130 seria subtrair só 80 pacientes, mas 100 têm dor de garganta com mais algum sintoma.",
+   "D": "140 é 210 − 70, conta que tira só a congestão nasal e esquece a artralgia.",
+   "E": "160 é 210 − 50, conta que tira só a artralgia e esquece a congestão nasal."
   },
   "em": "2026-12-28"
  }

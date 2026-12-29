@@ -1,0 +1,464 @@
+{
+ "v2-2": {
+  "resposta": "D",
+  "motivos": {
+   "A": "1/4 é só a chance de ser menina com visão normal. Falta multiplicar pela chance do tipo O.",
+   "B": "1/8 seria 1/2 × 1/4, a chance de ser menina do tipo O, sem exigir a visão normal.",
+   "C": "1/10 não aparece nesses cruzamentos, em que as chances são frações com 2, 4, 8 ou 16.",
+   "D": "Pais XᵈY e XᴰXᵈ: menina de visão normal (XᴰXᵈ) = 1/4. Pais Iᴬi e Iᴮi: tipo O (ii) = 1/4. Total: 1/4 × 1/4 = 1/16.",
+   "E": "1/32 divide por 2 mais uma vez. A chance de ser menina já está contada no 1/4."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-3": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A circulação dos anfíbios é dupla e incompleta: o sangue passa duas vezes pelo coração e se mistura no ventrículo único.",
+   "B": "Nos répteis não crocodilianos, o septo de Sabatier é incompleto e o ventrículo é só parcialmente dividido.",
+   "C": "Anelídeos (minhoca), cefalópodes (lula e polvo) e vertebrados têm o sangue sempre dentro de vasos: circulação fechada.",
+   "D": "Os peixes têm circulação simples e coração com um átrio e um ventrículo.",
+   "E": "Anfíbios são vertebrados e têm circulação fechada. Entre os moluscos, os cefalópodes também."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-4": {
+  "resposta": "A",
+  "motivos": {
+   "A": "As células do sangue, inclusive os linfócitos, nascem na medula óssea vermelha.",
+   "B": "No timo os linfócitos T amadurecem, mas eles são produzidos na medula óssea.",
+   "C": "Nos linfonodos os linfócitos ficam e são ativados. A produção principal é na medula.",
+   "D": "A hipófise é uma glândula que produz hormônios, não células do sangue.",
+   "E": "As tonsilas têm linfócitos que defendem a garganta, mas não são o principal local onde eles se formam."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-5": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A segunda é falsa: o gametângio masculino é o anterídio. O arquegônio é o feminino.",
+   "B": "A terceira é falsa: o gametângio feminino é o arquegônio, que produz a oosfera.",
+   "C": "Nega a primeira, que é verdadeira: nos musgos, a parte verde e duradoura é o gametófito.",
+   "D": "O gametófito é dominante (V), os nomes dos gametângios foram trocados (F e F) e o esporófito vive preso ao gametófito e se nutre dele (V).",
+   "E": "A primeira é verdadeira e a terceira é falsa, o contrário do que diz esta sequência."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-6": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Os soros ficam na folha do esporófito (2n) e neles a meiose forma esporos haploides (n).",
+   "B": "O gametófito (prótalo) é haploide e nasce da germinação do esporo, não do zigoto.",
+   "C": "A fecundação ocorre no arquegônio, onde está a oosfera. O anterídio produz os anterozoides.",
+   "D": "Os gametas são feitos no gametófito, por mitose. A meiose serve para formar esporos.",
+   "E": "A fase dominante das samambaias é o esporófito. E quem tem flagelos são os anterozoides, não os esporos."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-7": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O ácido abscísico mantém a semente dormente. A giberelina é que estimula a germinação: os dois se opõem.",
+   "B": "Com falta de água, o ácido abscísico aumenta nas células-guarda, elas perdem água e o estômato fecha.",
+   "C": "A auxina se acumula no lado sombreado e alonga as células dali. Por isso o caule se curva para a luz.",
+   "D": "A dominância apical é mantida pela auxina. O etileno amadurece frutos, e a citocinina favorece as gemas laterais.",
+   "E": "As citocininas são feitas principalmente nas raízes e estimulam a divisão celular."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-8": {
+  "resposta": "D",
+  "motivos": {
+   "A": "20.000 kJ é o que chega aos consumidores primários (10% de 200.000).",
+   "B": "2.000 kJ é o que chega aos consumidores secundários.",
+   "C": "200 kJ é o que chega aos consumidores terciários. A pergunta é o que eles passam adiante.",
+   "D": "200.000 → 20.000 (primários) → 2.000 (secundários) → 200 (terciários) → 20 kJ disponíveis para o nível seguinte.",
+   "E": "2 kJ seria mais um nível depois do que foi pedido."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-9": {
+  "resposta": "C",
+  "motivos": {
+   "A": "No comensalismo só um ganha e o outro não é afetado. Aqui os dois ganham.",
+   "B": "No amensalismo uma espécie prejudica a outra sem ganhar nada. Aqui não há prejuízo.",
+   "C": "A planta ganha água e nutrientes, e o fungo ganha alimento: os dois se beneficiam, o que é mutualismo.",
+   "D": "No parasitismo o fungo prejudicaria a planta, mas as micorrizas a ajudam a crescer.",
+   "E": "Aposematismo é a coloração de alerta de animais tóxicos. Não é uma interação de troca."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-10": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A afirmação I está certa, mas a II e a III também estão.",
+   "B": "Falta a III: a decomposição do basalto forma mesmo o Latossolo Vermelho, a \"terra roxa\".",
+   "C": "Falta a I: Maringá fica na área de Mata Atlântica.",
+   "D": "Além da III, as afirmações sobre o bioma e sobre a floresta também estão certas.",
+   "E": "Maringá está na Mata Atlântica, com floresta estacional semidecidual, sobre solo vindo do basalto. As três estão certas."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-11": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Em um fluido em equilíbrio, a pressão só é igual em pontos de mesma altura. Mais abaixo, ela é maior.",
+   "B": "A pressão no braço abaixado sobe, não desce. A Lei de Stevin trata da coluna de líquido, não da energia cinética.",
+   "C": "Com o braço abaixado, soma-se a pressão da coluna de sangue entre o coração e o ponto medido: Δp = d·g·h.",
+   "D": "O resultado seria maior, mas não por causa da densidade, que quase não muda. O que muda é a altura da coluna.",
+   "E": "A gravidade aumenta a pressão nos pontos mais baixos. O valor medido seria maior."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-12": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O soro está mais frio do que o ambiente. Ele ganha calor, não perde.",
+   "B": "O plástico dificulta um pouco, mas não impede a troca de calor.",
+   "C": "Líquidos absorvem calor espontaneamente quando estão mais frios do que o que os cerca.",
+   "D": "O calor passa do mais quente para o mais frio, ou seja, do ambiente para o soro. E nada levaria os dois a 0 °C.",
+   "E": "O calor vai do ambiente (25 °C) para o soro (10 °C) até as temperaturas se igualarem."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-13": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Em equilíbrio, a soma das forças é igual a zero.",
+   "B": "Para o braço não girar, o torque do bíceps tem de ser igual e contrário ao dos pesos do objeto e do antebraço.",
+   "C": "O bíceps se prende perto do cotovelo, com braço de força pequeno. Por isso faz força maior do que o peso do objeto.",
+   "D": "O ponto de apoio é a articulação do cotovelo. Na mão fica a carga.",
+   "E": "Em repouso a altura não muda, então a energia potencial também não muda."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-14": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A objetiva forma uma imagem real e invertida, porém maior do que o objeto.",
+   "B": "A objetiva dá uma imagem real, invertida e maior, e a ocular a amplia como uma lupa. O resultado é virtual, invertido e ampliado.",
+   "C": "As lentes funcionam por refração, o desvio da luz ao mudar de meio. Reflexão total é outro fenômeno.",
+   "D": "As duas lentes são convergentes, como diz o enunciado. A ocular funciona como lupa.",
+   "E": "A imagem intermediária fica entre o foco e a ocular, e a imagem final é virtual."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-16": {
+  "resposta": "A",
+  "motivos": {
+   "A": "v = k·C = 0,05 × 0,60 = 0,03 mol·L⁻¹·min⁻¹. Meia-vida = ln 2/k = 0,70/0,05 = 14 min.",
+   "B": "0,42 é 0,60 × 0,70, que não é a velocidade. E 0,70/0,05 dá 14 min, não 20.",
+   "C": "0,60 é a concentração inicial. Falta multiplicá-la pela constante 0,05.",
+   "D": "A velocidade é 0,05 × 0,60 = 0,03, não 0,15, e a meia-vida é 14 min, não 10.",
+   "E": "Nem 0,14 nem 42 saem das fórmulas: v = 0,05 × 0,60 e t = 0,70/0,05."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-18": {
+  "resposta": "C",
+  "motivos": {
+   "A": "56 mg é o dobro da massa de ferro. Esse número lembra a massa molar do ferro, não a massa do sal.",
+   "B": "112 mg é 4 × 28, mas o sal pesa 278/56, cerca de 5 vezes a massa do ferro.",
+   "C": "28 mg de Fe ÷ 56 = 0,5 mmol. Cada mol do sal tem 1 mol de Fe, então 0,5 × 278 = 139 mg.",
+   "D": "232 mg forneceria cerca de 47 mg de ferro, muito acima dos 28 mg pedidos.",
+   "E": "85 mg forneceria só cerca de 17 mg de ferro."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-19": {
+  "resposta": "A",
+  "motivos": {
+   "A": "0,250 L × 0,25 mol/L = 0,0625 mol de CaCl₂. Cada um libera 2 Cl⁻: 0,125 mol × 35,5 ≈ 4,4 g.",
+   "B": "2,7 g não corresponde a 0,125 mol de cloreto, que pesa cerca de 4,4 g.",
+   "C": "1,5 g é menos até do que a massa de cloreto se houvesse só um Cl⁻ por fórmula (2,2 g).",
+   "D": "6,3 g exigiria quase três íons cloreto por fórmula, e o CaCl₂ tem dois.",
+   "E": "5,8 g corresponde a cerca de 0,16 mol de cloreto, acima do 0,125 mol existente."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-20": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A III e a IV também estão certas: a pressão depende do total de mols e cai quando o volume cresce.",
+   "B": "Faltam a I (densidade de 5,33 g/L) e a IV (dobrar o volume reduz a pressão à metade).",
+   "C": "Falta a II: V/n = RT/P = 0,082 × 300/4,1 = 6,0 L/mol.",
+   "D": "Falta a I: d = PM/RT = 4,1 × 32/(0,082 × 300) ≈ 5,33 g/L.",
+   "E": "d ≈ 5,33 g/L, volume molar = 6,0 L/mol, o dobro de mols dá o dobro de pressão, e o dobro de volume dá metade da pressão. Todas certas."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-21": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A independência do Haiti nasceu de uma revolta de escravizados, com Toussaint L'Ouverture como grande líder. Foi única na América.",
+   "B": "Os padres Hidalgo e Morelos lideraram a independência do México.",
+   "C": "Houve guerra longa e violenta contra as tropas da França, até 1804.",
+   "D": "Simón Bolívar liderou a independência na América do Sul espanhola, não no Haiti.",
+   "E": "Foi o contrário: começou entre os escravizados, a base da sociedade, e contra a elite colonial."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-22": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O Plano Cohen serviu de pretexto para o Estado Novo, em 1937. Em 1951, Vargas chegou pelo voto.",
+   "B": "A campanha \"O petróleo é nosso\" levou à criação da Petrobras, em 1953.",
+   "C": "Não houve impeachment. O governo terminou com o suicídio de Vargas, em agosto de 1954.",
+   "D": "O DIP é do Estado Novo, criado em 1939 e extinto em 1945.",
+   "E": "Fechar o Congresso e nomear interventores foi no Estado Novo (1937-1945), não no governo eleito de 1951."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-23": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Está correta, por isso não é a resposta: o Ato Adicional de 1834 criou as Assembleias Provinciais.",
+   "B": "Está correta: houve Cabanagem, Farroupilha, Sabinada, Balaiada e a Revolta dos Malês.",
+   "C": "Está correta: a Guarda Nacional foi criada em 1831 e ficou nas mãos dos grandes proprietários.",
+   "D": "Está correta: o Golpe da Maioridade, em 1840, levou D. Pedro II ao trono aos 14 anos.",
+   "E": "É a incorreta: Feijó governou só de 1835 a 1837. Antes houve regências trinas e, depois, Araújo Lima. E as províncias ganharam autonomia em 1834."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-24": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Sindicatos e operários apoiavam Jango e foram perseguidos depois do golpe.",
+   "B": "Os Estados Unidos apoiaram os golpistas e prepararam a Operação Brother Sam.",
+   "C": "A UNE defendia Jango e suas reformas. Sua sede foi incendiada no dia do golpe.",
+   "D": "Empresários, parte da Igreja, da imprensa e da classe média agiram contra Jango, como nas Marchas da Família com Deus pela Liberdade.",
+   "E": "As duas revoltas, de 1956 e de 1959, foram contra o governo de Juscelino Kubitschek."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-25": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Está correta, por isso não é a resposta: os holandeses tomaram Salvador em 1624 e foram expulsos em 1625.",
+   "B": "Está correta: Recife, em Pernambuco, foi o centro do governo holandês, com Maurício de Nassau.",
+   "C": "Está correta: os holandeses queriam controlar o açúcar, do qual foram afastados pela União Ibérica.",
+   "D": "É a incorreta: o domínio durou 24 anos, de 1630 a 1654.",
+   "E": "Está correta: no Recife holandês houve tolerância religiosa e foi aberta a primeira sinagoga das Américas."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-26": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O BRICS é um grupo de cooperação entre países de vários continentes, sem moeda única.",
+   "B": "No Mercosul cada país usa a sua moeda, como o real e o peso.",
+   "C": "Na CEI, de antigas repúblicas soviéticas, não há moeda única.",
+   "D": "A maioria dos países da União Europeia usa o euro.",
+   "E": "No USMCA, Estados Unidos, México e Canadá mantêm cada um a sua moeda."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-27": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Na Região Norte a maior parte da população também vive em cidades, como Manaus e Belém.",
+   "B": "No Sul predomina a população branca, resultado da imigração europeia que a própria frase cita.",
+   "C": "A definição está certa: municípios vizinhos que planejam juntos serviços de interesse comum. A banca considera corretos também os números citados.",
+   "D": "A região menos povoada é a Norte, que tem a menor densidade demográfica.",
+   "E": "A Região Norte tem a menor densidade do país. A maior é a do Sudeste."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-28": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Perto da linha do equador, com calor e chuva quase o ano todo: é o clima equatorial.",
+   "B": "O semiárido tem pouca chuva e fica no interior do Nordeste, na área da Caatinga.",
+   "C": "O tropical de altitude aparece nas serras do Sudeste, com temperaturas mais baixas.",
+   "D": "O clima árido é o dos desertos, quase sem chuva. O contrário da Amazônia.",
+   "E": "O mediterrâneo tem verão seco e inverno chuvoso, como no sul da Europa."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-29": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A ONU nasceu em 1945 e cuida da paz e da cooperação entre os países, não do sistema monetário.",
+   "B": "O Banco Mundial também veio de Bretton Woods, mas financia a reconstrução e projetos de desenvolvimento.",
+   "C": "A OTAN é uma aliança militar, criada em 1949.",
+   "D": "A OMC cuida das regras do comércio e só começou em 1995.",
+   "E": "O FMI foi criado em Bretton Woods para dar estabilidade às moedas, e empresta a países em crise."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-30": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Nos polos a luz do Sol chega muito inclinada. Não há altas temperaturas, e chove pouco.",
+   "B": "Faz muito frio, e o ar gelado guarda pouco vapor, por isso há pouca precipitação, quase toda em neve.",
+   "C": "O ar polar tem pouca umidade, e a amplitude ao longo do ano é grande, por causa dos longos dias e noites.",
+   "D": "O verão polar é curto e frio. Não chega a ser quente.",
+   "E": "Os invernos são muito rigorosos, e a precipitação é pequena."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-31": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"Maleável\" é o contrário de \"incisivo\", e \"dúvida\" não tem relação com \"reverberação\".",
+   "B": "Um posicionamento \"incisivo\" é firme, direto. \"Reverberação\" é o eco, a repercussão na realidade.",
+   "C": "\"Propagação\" se aproxima de \"reverberação\", mas \"duvidoso\" é o oposto de \"incisivo\".",
+   "D": "\"Indeciso\" é o contrário de \"incisivo\", e \"pensamento\" não quer dizer \"reverberação\".",
+   "E": "\"Decidido\" serve para \"incisivo\", mas \"anulação\" é o contrário de \"reverberação\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-32": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"Lento\" qualifica o sujeito \"eu\". É adjetivo.",
+   "B": "\"Espresso\" indica o tipo de café. É adjetivo ligado a \"café\".",
+   "C": "\"Impressão\" é um substantivo, objeto do verbo \"ter\".",
+   "D": "\"Fizeram muito rápido\" diz como fizeram a prova. A palavra modifica o verbo e indica modo.",
+   "E": "\"Melodiosas\" qualifica \"notas\" e concorda com ela. É adjetivo."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-33": {
+  "resposta": "A",
+  "motivos": {
+   "A": "\"Quando você se propuser\", \"tiver\" e \"refizer\" estão no futuro do subjuntivo, como a frase pede.",
+   "B": "\"Se propor\" deveria ser \"se propuser\", e \"refazer\" deveria ser \"refizer\".",
+   "C": "\"Pôr\" deveria ser \"puser\", e \"ter\" deveria ser \"tiver\". Só \"compuser\" está certo.",
+   "D": "\"Puser\" está certo, mas \"ter\" deveria ser \"tiver\" e \"compor\" deveria ser \"compuser\".",
+   "E": "\"Vir para o nosso lado\" usa o verbo \"vir\", que pede \"vier\", e \"fazer\" deveria ser \"fizer\". Só \"detiver\" está certo."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-35": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Idéias\" perdeu o acento com o Acordo Ortográfico. Hoje se escreve \"ideias\".",
+   "B": "Falta o acento em \"distâncias\", paroxítona terminada em ditongo.",
+   "C": "\"Exceção\", \"concedida\" e \"transatlântico\" (proparoxítona) estão escritas de acordo com a regra.",
+   "D": "\"Vôos\" perdeu o acento. Hoje se escreve \"voos\".",
+   "E": "Falta o acento em \"gás\", monossílabo tônico terminado em \"as\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-36": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O poema fala de uma cidadezinha do interior, não de uma cidade grande e agitada.",
+   "B": "É o contrário: tudo \"vai devagar\".",
+   "C": "Não há sinal de urbanização. O lugar tem bananeiras, laranjeiras e burros na rua.",
+   "D": "Homem, cachorro e burro andam devagar, sem dinamismo.",
+   "E": "A repetição de \"vai devagar\" imita os dias sempre iguais, a rotina parada do lugar."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-37": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O autor está certo, mas \"O cortiço\" não idealiza ninguém. Isso é marca do Romantismo.",
+   "B": "\"Bucólica\" é a vida calma do campo. O livro mostra um cortiço cheio de gente no Rio de Janeiro.",
+   "C": "Aluísio Azevedo escreveu a obra mais típica do Naturalismo brasileiro, com personagens grotescos e movidos pelo instinto.",
+   "D": "Álvares de Azevedo é um poeta romântico, morto em 1852. O livro é de 1890.",
+   "E": "O autor está errado, e o Parnasianismo é um movimento de poesia, não de romances."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-38": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A abolição tirou o chicote (\"azorrague\") de D. Inácia, mas não a vontade de bater. Ela batia em Negrinha para se aliviar.",
+   "B": "D. Inácia não é bondosa: guarda a menina \"como remédio para os frenesis\", ou seja, para bater nela.",
+   "C": "A postura não mudou. O texto diz que a abolição \"não lhe tirou da alma a gana\".",
+   "D": "Negrinha não se rebela. Ela é a vítima dos \"cocres bem fincados\".",
+   "E": "Quem maltrata é D. Inácia, e a vítima é Negrinha. A alternativa troca as duas."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-39": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Não há expressão de sentimentos de um eu lírico, e sim um diálogo entre personagens.",
+   "B": "Há nomes antes das falas e indicações de cena entre parênteses. É texto feito para o palco.",
+   "C": "Não existe narrador. A cena anda só pelas falas e pelas indicações de cena.",
+   "D": "Não há herói nem grandes aventuras. É uma sátira em um escritório de empréstimos.",
+   "E": "O cliente conta um pouco da sua vida, mas isso é uma fala da peça, não um livro de memórias."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-40": {
+  "resposta": "D",
+  "motivos": {
+   "A": "É primeira pessoa, mas o narrador fala de dúvida e sofrimento, não de saudade da infância.",
+   "B": "\"Eu não sabia nada de mim\" mostra primeira pessoa, e a vida contada não é agradável.",
+   "C": "O narrador olha para o passado, em busca da sua origem. Não faz planos para o futuro.",
+   "D": "\"Eu não sabia nada de mim\": o narrador junta lembranças e o que observa em Domingas para reconstruir a sua origem.",
+   "E": "O conteúdo está certo, mas a narração é em primeira pessoa, como mostram \"eu\", \"meu\" e \"minha\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"Because\" indica causa, e dormir cedo não explica o cansaço.",
+   "B": "Estudou muito, \"so\" (então) passou na prova. O conector indica consequência.",
+   "C": "Em inglês não se usa \"although\" e \"but\" juntos. Basta um deles.",
+   "D": "\"And\" soma ideias. Para o contraste entre gostar e não jogar, o certo é \"but\".",
+   "E": "\"Or\" indica alternativa. Para a consequência, o certo é \"so we ate dinner\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-42": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O sujeito aparece duas vezes (\"Sarah she\"), e faltou o \"s\" em \"goes\".",
+   "B": "Como sujeito se usa \"He\", não \"Him\".",
+   "C": "\"They\" é pronome de sujeito e combina com \"are studying\".",
+   "D": "Depois de preposição se usa \"me\": \"to me\", não \"to I\".",
+   "E": "Como sujeito se usa \"She\", e o verbo leva \"s\": \"She likes\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-43": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"Is watching\" é presente contínuo, com \"now\".",
+   "B": "\"Play... every weekend\" é presente simples, um hábito.",
+   "C": "\"Am doing\" é presente contínuo, com \"now\".",
+   "D": "\"Visited\" é passado simples, e \"last Sunday\" confirma o tempo.",
+   "E": "\"Will travel\" é futuro, com \"tomorrow\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-44": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O texto diz que o restaurante preenche uma lacuna: \"a step up from street vendors, but not as pricey as the white tablecloth restaurants\".",
+   "B": "O rolex mais caro custa cerca de US$ 5,50. Não é um lugar só de comida cara.",
+   "C": "O texto não diz que o restaurante faz mal aos vendedores de rua nem que isso explique o sucesso.",
+   "D": "São só duas unidades, uma em Kampala e outra em Entebbe.",
+   "E": "As entregas cobrem Kampala, Entebbe e tudo o que há entre elas."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-45": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O restaurante fica no meio-termo de preço, não é de luxo. E isso não explica o jogo de palavras.",
+   "B": "Ninguém conserta relógios no texto. O nome brinca com a marca, mas o negócio é comida.",
+   "C": "A entrega é só um serviço do restaurante, não a origem do nome.",
+   "D": "O rolex é uma comida de rua barata, não um café da manhã caro.",
+   "E": "\"Rolex\" lembra a marca de relógios e também \"rolled eggs\", os ovos enrolados na chapati."
+  },
+  "em": "2026-12-28"
+ },
+ "v2-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "10 é o número de alunos que não foram ao passeio.",
+   "B": "30 somaria 30 + 45 = 75 e esqueceria os 10 alunos que não foram.",
+   "C": "Foram ao passeio 75 − 10 = 65 alunos. Tirando os 45 que viram o B, sobram 20 que viram só o A.",
+   "D": "55 é 75 − 20 e inclui alunos que viram só o filme B.",
+   "E": "25 é o número dos que viram só o filme B (45 − 20)."
+  },
+  "em": "2026-12-28"
+ }
+}

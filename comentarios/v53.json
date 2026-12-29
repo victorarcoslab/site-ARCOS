@@ -1,0 +1,794 @@
+{
+ "v53-1": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O café fica abaixo de 100 °C, muito menos que os 186 °C necessários para fundir a sacarose.",
+   "B": "O vapor condensa, mas a sacarose é muito solúvel em água, então as gotas não são de água pura.",
+   "C": "A sacarose não evapora do café. Ela já está no algodão-doce, e é a água que evapora.",
+   "D": "Certa. O vapor de água sobe, condensa no algodão-doce, dissolve a sacarose e pinga como solução doce.",
+   "E": "O vapor não vaporiza a sacarose. Ele a dissolve, e a mistura cai na forma líquida."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-3": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto não fala em radioatividade, e estabilizar o núcleo não é o papel do laser. A dificuldade está na ligação entre os átomos.",
+   "B": "O raio do Na é menor que o do Cs, porque o Cs tem mais camadas. E raio maior significa energia de ionização menor, não maior.",
+   "C": "Tirar um nêutron não forma cátion. Cátion se forma pela perda de elétron.",
+   "D": "CsNa e NaCs seriam a mesma molécula: mudar a ordem dos símbolos não muda a substância.",
+   "E": "Certa. Os dois são metais alcalinos, tendem a perder um elétron e virar cátions. Por isso não formariam a molécula espontaneamente."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-7": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A série tem oito decaimentos alfa. Cada um produz um núcleo de hélio, então são oito átomos de He, e não um.",
+   "B": "Certa. Entre 238U e 234U há um decaimento alfa, e entre 234U e 230Th também há um. Os dois trechos geram a mesma quantidade de He.",
+   "C": "Em mais 4,5 bilhões de anos decai só metade do urânio que restou, ou seja, um quarto do inicial. O He passa a 1,5 vez o atual, não ao dobro.",
+   "D": "De 214Pb a 214Po há apenas dois decaimentos beta, que não produzem He.",
+   "E": "O 206Pb é o fim da série e é estável. O He é produzido antes de chegar a ele."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-9": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Na passagem de biliverdina a bilirrubina, uma ligação dupla da ponte central recebe hidrogênio. Ganhar hidrogênio é sofrer redução.",
+   "B": "A biliverdina não tem ferro, que é o átomo ao qual o O₂ se liga na hemoglobina. O oxigênio dela faz parte da própria molécula.",
+   "C": "O grupo heme não tem amida. Ele tem ácidos carboxílicos e nitrogênios nos anéis.",
+   "D": "Os C=O formados nas pontas da biliverdina estão ligados a nitrogênio, então são de amida, e não de cetona.",
+   "E": "Isômeros têm a mesma fórmula molecular. Aqui muda a composição: o heme tem ferro, e as outras duas não."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-10": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O produto não pode ter C=O sobrando com metila no carbono da dupla C=N. Quem reage é a carbonila, e ela está ligada a CH₂ dos dois lados.",
+   "B": "Certa. O C=O da cetona vira C=N, mantendo os dois grupos vizinhos: CH₂–CH₃ de um lado e CH₂–C(CH₃)=CH₂ do outro.",
+   "C": "Aqui a carbonila continua intacta e o C=N aparece em outro ponto da cadeia. A reação ocorre no C=O.",
+   "D": "Neste desenho a cadeia se prende ao grupo NO₂. Quem reage é o grupo NH–NH₂, e a carbonila não poderia sobrar.",
+   "E": "A cadeia também aparece presa ao NO₂, e o grupo NH–NH₂ ficou sem reagir. Falta a ligação C=N."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-11": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Nas montanhas a pressão atmosférica é baixa, não alta.",
+   "B": "A parte mais baixa da montanha tem pressão maior, e não menor, o que dificulta a sublimação.",
+   "C": "O sol aquece e não solidifica o alimento. O processo pede congelar primeiro e sublimar depois.",
+   "D": "Certa. O frio congelava a água dos alimentos, e a baixa pressão das grandes altitudes favorecia a passagem direta de sólido a vapor.",
+   "E": "Aumentar a pressão afasta a água da região de sublimação, que no gráfico fica nas pressões baixas."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-13": {
+  "resposta": "E",
+  "motivos": {
+   "A": "0,120 é só o trecho A–C–F: 0,2 · 0,6. Faltam os caminhos por B.",
+   "B": "0,216 é só o caminho A–B–D–F: 0,8 · 0,9 · 0,3. Faltam os que passam por C.",
+   "C": "0,264 soma 0,216 com 0,048, do caminho A–B–C–F, e esquece o caminho A–C–F.",
+   "D": "0,336 soma 0,216 com 0,120 e esquece o caminho A–B–C–F, que vale 0,048.",
+   "E": "Certa. São três caminhos: A–B–D–F (0,216), A–B–C–F (0,8 · 0,1 · 0,6 = 0,048) e A–C–F (0,120). A soma é 0,384."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-14": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com ganho real de 50%, o salário nominal seria 2 · 1,5 = 3 vezes o inicial, e ele chegou a 4 vezes.",
+   "B": "Certa. O salário ficou 4 vezes maior e os preços, 2 vezes. O poder de compra é 4 ÷ 2 = 2 vezes o inicial, aumento real de 100%.",
+   "C": "150% daria 2 · 2,5 = 5 vezes o salário inicial, mais do que as 4 vezes ocorridas.",
+   "D": "200% vem de subtrair 300 − 100. Porcentagens acumuladas se comparam por divisão, não por subtração.",
+   "E": "250% daria 2 · 3,5 = 7 vezes o salário inicial, muito acima das 4 vezes."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-17": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O diâmetro é a diagonal do paralelepípedo: √(7² + 4² + 4²) = √81 = 9 cm.",
+   "B": "10² = 100, mas a soma dos quadrados das medidas é 49 + 16 + 16 = 81.",
+   "C": "11 cm é a soma 7 + 4. A diagonal vem da raiz da soma dos quadrados.",
+   "D": "12² = 144, bem acima de 81. Uma esfera desse tamanho não seria a menor.",
+   "E": "15 cm é a soma das três medidas, 7 + 4 + 4, e não a diagonal."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-18": {
+  "resposta": "C",
+  "motivos": {
+   "A": "R$ 2.000,00 é a arrecadação sem desconto: 10 · 200. Reduzir o preço faz esse valor subir.",
+   "B": "R$ 3.200,00 é o que se obtém a R$ 8,00, com 400 combos. Ainda dá para arrecadar mais.",
+   "C": "Certa. Com redução de x reais, a arrecadação é (10 − x)(200 + 100x), máxima em x = 4. São 6 · 600 = R$ 3.600,00.",
+   "D": "Para chegar a R$ 4.000,00 seria preciso passar do vértice da parábola, que vale 3.600.",
+   "E": "R$ 4.800,00 também supera o máximo da função, que é 3.600. Nenhum preço dá esse valor."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-19": {
+  "resposta": "C",
+  "motivos": {
+   "A": "19 é menor que E(23). Como 23 é primo, todos os números de 1 a 22 servem.",
+   "B": "20 é o valor de E(25), pois se excluem os múltiplos de 5. Mas E(23) é maior.",
+   "C": "Certa. 23 é primo, então E(23) = 22. Os outros dão menos: E(20) = 8, E(21) = 12, E(22) = 10, E(24) = 8 e E(25) = 20.",
+   "D": "24 seria E(25) se 25 fosse primo. Como 5, 10, 15 e 20 têm divisor comum com 25, sobram 20.",
+   "E": "E(n) conta números menores que n, então nunca chega a n. Para n até 25, 25 é impossível."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-20": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Desenvolvendo, o termo em x² é 3(b − a), logo b − a = 1. O termo em x é 3(a² − b²) = −3(a + b) = −9, logo a + b = 3.",
+   "B": "Com soma 5, o coeficiente de x seria −3 · 5 = −15, e ele é −9.",
+   "C": "Com soma 6, o coeficiente de x seria −18, o dobro do que aparece.",
+   "D": "9 é o módulo do coeficiente de x. Falta dividir por 3, já que −3(a + b) = −9.",
+   "E": "Com soma 12, o coeficiente de x seria −36, bem diferente de −9."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-21": {
+  "resposta": "D",
+  "motivos": {
+   "A": "26 é o total de Lisboa e Roma juntas. A pergunta é sobre Paris e Roma.",
+   "B": "Só Paris já tem 52 passagens, então o total com Roma não pode ser 38.",
+   "C": "42 é menor que as 52 passagens de Paris, portanto não serve.",
+   "D": "Certa. Paris é o dobro dos outros dois: 52, e os outros somam 26. Com Roma = L/2 + 2, vem L = 16 e Roma = 10. Paris e Roma: 52 + 10 = 62.",
+   "E": "68 é a soma de Paris com Lisboa: 52 + 16. A pergunta pede Roma, que tem 10."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-22": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Há pontos: as retas y = x e y = −x, equidistantes dos eixos, tocam a curva.",
+   "B": "No primeiro quadrante há dois pontos, e não um. A reta y = x corta a curva em x = 2 + √3 e x = 2 − √3.",
+   "C": "Falta o ponto da reta y = −x, que é (−1, 1), no segundo quadrante.",
+   "D": "Certa. Com y = x, 2x² − 8x + 2 = 0 dá dois pontos no primeiro quadrante. Com y = −x, 2x² + 4x + 2 = 0 dá só (−1, 1), no segundo.",
+   "E": "A reta y = −x é tangente à curva, então dá um só ponto no segundo quadrante, e não dois."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-23": {
+  "resposta": "D",
+  "motivos": {
+   "A": "15 mm fica abaixo até do total do Setor Sul, que é 7 + 9 = 16 mm.",
+   "B": "17 mm está quase no valor do Sul (16 mm), mas o Norte tem três vezes a área e puxa a média para cima.",
+   "C": "22 mm é a média simples de 16 e 28. Ela ignora que as áreas são diferentes.",
+   "D": "Certa. Sul: 16 mm em 10 km². Norte: 28 mm em 30 km². Média ponderada: (16 · 10 + 28 · 30) ÷ 40 = 1000 ÷ 40 = 25 mm.",
+   "E": "28 mm é o total só do Setor Norte. Falta considerar o Sul, onde choveu menos."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-25": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto fala que a maioria das vozes é feminina, mas não trata disso como efeito dos estereótipos, e sim como origem deles.",
+   "B": "Certa. O texto diz que as assistentes respondem com submissão e flerte até a ofensas. Isso reforça a ideia de que as mulheres toleram mau tratamento.",
+   "C": "A influência descrita é negativa: a ONU fala em preconceitos de gênero prejudiciais.",
+   "D": "O texto não menciona vendas nem personalização de robôs.",
+   "E": "A reportagem não diz que os estereótipos levam a buscar formas de refletir problemas sociais. Ela critica o reforço desses problemas."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-26": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. “I’d Blush if I Could” é a resposta que a Siri dá a uma ofensa sexista, ou seja, uma resposta pronta para insultos.",
+   "B": "O título não mostra seleção de temas sensíveis. Ele mostra que o sistema responde ao insulto de forma leve.",
+   "C": "O texto não fala em usuários conservadores nem em preocupação dos fabricantes com eles.",
+   "D": "Não há perda de controle: a resposta foi programada pela empresa.",
+   "E": "A Unesco não pede sistemas integrados de voz. O título denuncia o modo de responder ao abuso."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-27": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto não cita convenções internacionais que regulem essas tecnologias.",
+   "B": "Corat pede atenção do mundo todo, e não monitoramento por multinacionais dirigidas por mulheres.",
+   "C": "Sincronizar dispositivos em escala mundial não aparece na fala de Corat.",
+   "D": "A fala não trata de atualização nem de desempenho.",
+   "E": "Certa. Corat diz que é preciso prestar mais atenção a como, quando e se a IA recebe gênero, e a quem faz isso. É avaliar vieses na criação."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-28": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A palavra “never” se repete, mas a repetição sozinha não cria o duplo sentido da piada.",
+   "B": "Certa. “Buy her flowers” pode ser comprar flores para ela ou comprar as flores dela. O marido entende que ela vende flores.",
+   "C": "“Your wife says” só introduz a queixa da esposa. Não há graça nesse trecho.",
+   "D": "“To be honest” não traz contradição. O marido apenas começa uma resposta sincera e equivocada.",
+   "E": "“Is that true?” é a pergunta que abre espaço para a resposta, mas o humor vem do mal-entendido sobre as flores."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-29": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto cita 500 trilhões de moléculas para gravar dados, e não para pesquisa médica.",
+   "B": "O assunto é guardar informação digital, e não ampliar o uso em genética.",
+   "C": "O texto diz que o DNA precisa ficar mais barato, mas aponta que ele pode ser a solução. Não afirma que continuará inviável.",
+   "D": "O que falta, segundo o texto, é baratear a leitura, a escrita e o empacotamento, e não adaptar o DNA para essas funções.",
+   "E": "Certa. O texto diz que o DNA pode ser a resposta para o excesso de informação, por guardar muito mais dados em pouco espaço."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-30": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Os 160 zettabytes por ano são previstos para 2025, ou seja, poucos anos após o texto, de 2018.",
+   "B": "Certa. O texto prevê que o volume de dados consumirá todo o silício próprio para microchips até 2040, pouco mais de 20 anos depois de 2018.",
+   "C": "A densidade do DNA já é alta hoje. O texto não diz que ela vai crescer.",
+   "D": "O texto não prevê aumento do custo de gravação. Diz que o DNA precisa ficar mais barato.",
+   "E": "Os 10.000 anos se referem à durabilidade do DNA, e não a uma previsão para daqui a 20 anos."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Há a ideia de explosão no fim, mas as imagens centrais são de secar, infeccionar e apodrecer, e não de inimizade.",
+   "B": "O poema não expressa remorso nem compaixão. Ele pergunta o que ocorre com o sonho adiado.",
+   "C": "Certa. O sonho seca como passa, infecciona como ferida, fede como carne podre e talvez exploda: são imagens de deterioração e destruição.",
+   "D": "Não há empatia nem complacência. As imagens são duras e incômodas.",
+   "E": "O peso que cede até lembra passividade, mas é uma só imagem, e nada no poema fala em prisão."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-33": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O contraste entre fantasia e mundo existe, mas é só o ponto de partida. O que transforma é o que o leitor faz ao voltar ao real.",
+   "B": "O autor diz o contrário: falta ao texto literário a referência imediata da linguagem corrente.",
+   "C": "Certa. Ao voltar da leitura, o leitor redescobre o real, “sentindo-o e pensando-o de maneira diferente e nova”. É uma atitude reflexiva.",
+   "D": "A literatura, para ele, aclara o real, e não anestesia o leitor.",
+   "E": "O leitor se afasta do mundo por um tempo, mas retorna a ele com a experiência ampliada."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-34": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Luís da Silva escreve e lê ficção. Ele não a rejeita por ser jornalista.",
+   "B": "Ele não busca narrativas épicas. Diz que precisava de um romance fantástico, mas que isso já não o comove.",
+   "C": "O motivo não é indiferença ao sentimento. Ele está tomado por ciúme, mágoa e rancor.",
+   "D": "Ele não é um militante engajado, e a militância não explica o desinteresse por histórias leves.",
+   "E": "Certa. O narrador vive preso à frustração e ao ressentimento. Histórias fáceis não alcançam quem está mergulhado nesse fracasso."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-35": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O ambiente sufocante e sujo do romance traduz as tensões sociais e pessoais da época, sem suavizar nada para agradar ao leitor.",
+   "B": "O romance é um solilóquio, ou seja, a expressão individual do narrador ocupa tudo. Ela não é eliminada.",
+   "C": "“Desagradável” e “abafado” não indicam riso. O livro não tem tom de sátira.",
+   "D": "Não há equilíbrio entre o sujeito e o mundo. O próprio autor fala em solilóquio doido e enervante.",
+   "E": "As imagens de sujeira não são exaltadas. Elas compõem o clima opressivo da história."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-36": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O carro é o sujeito de “furou”, mas não furou o pneu de propósito nem praticou a ação: o pneu dele é que furou.",
+   "B": "O verbo “bater” aqui também se refere ao carro, mas nele o carro é mesmo quem se move e atinge o meio-fio.",
+   "C": "O refém é agente: foi ele quem chamou a população.",
+   "D": "Quem tentou linchar foi a população, que pratica a ação.",
+   "E": "O major é quem afirma, portanto é agente do verbo."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-37": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O poema fala da memória de uma palavra dentro de outra, e não da memória como faculdade humana.",
+   "B": "O “talvez” indica hipótese, e não hesitação. O eu lírico joga com o som das palavras.",
+   "C": "“Amora” e “amargo” são tratadas como palavras, pelo som que contêm. Não são metáforas do sentimento, nem o poema é romântico.",
+   "D": "Certa. “Amor” ecoa em “amora” e a adoça. “Amar” ecoa em “amargo” e o torna mais acerbo. Sons parecidos criam uma tensão inesperada.",
+   "E": "O poema foge do uso corrente: dá às palavras sentidos que nascem do som."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-38": {
+  "resposta": "D",
+  "motivos": {
+   "A": "No poema, “a palavra amora” e “a palavra amargo” são nomes de palavras. A classe gramatical usual não é o que o poema trata.",
+   "B": "É o contrário: sem a memória de “amar”, a palavra “amargo” seria menos acerba.",
+   "C": "“Corpo” está em sentido figurado: é o corpo da palavra, isto é, sua forma.",
+   "D": "Certa. O poema diz que “amora” seria menos doce se não trouxesse a memória da palavra “amor”. Logo, “amor” aumenta a doçura.",
+   "E": "“Amor” adoça e “amar” torna mais amargo. Os efeitos são opostos, então não são intercambiáveis."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-39": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A planta é uma imagem. Ler só como defesa da natureza deixa de lado o sentido humano do poema.",
+   "B": "O exército representa a força que oprime. O poema não ataca as forças armadas em si, mas mostra a força de quem resiste.",
+   "C": "Direitos humanos é um tema amplo demais. O poema trata do frágil que desgasta o forte.",
+   "D": "Certa. A planta pisada parece fraca, mas a bota é que fica mais frágil. É a imagem de civis que resistem ao poder armado.",
+   "E": "A planta em repouso não é criticada. É justamente ela que enfraquece a bota."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-40": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Esse ditado fala de entender com poucas palavras, e não de força e fragilidade.",
+   "B": "Certa. Nos dois casos, o que parece fraco vence o que parece forte: a água fura a pedra, e a planta desgasta a bota.",
+   "C": "Esse ditado trata de castigo na mesma moeda. A planta não ataca nem se vinga.",
+   "D": "Aqui a ideia é de alternância de sorte. No poema, os papéis não se trocam em outro dia.",
+   "E": "O ditado diz que um só não basta. No poema, uma única planta já fragiliza a bota."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-41": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Não é uma conclusão tirada do que veio antes. É o dado que justifica a afirmação.",
+   "B": "Concessão traria uma ideia contrária que não impede a principal. Aqui o trecho confirma a frase.",
+   "C": "Certa. O que vem depois dos dois-pontos explica por que nem na comparação com outros robôs os bots são os culpados: o alcance foi igual.",
+   "D": "O trecho não contradiz a frase anterior. Ele a sustenta com um dado.",
+   "E": "Não há hipótese nem condição. O texto relata um resultado do estudo."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-42": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O tom é bem-humorado e afetuoso, não de antipatia. “Bobo de fazenda” descreve o tipo físico.",
+   "B": "Certa. O retrato junta sangue aimoré, “caburé” (mestiço) e feições chamadas de mongóis. Essa mistura combina com a mescla de culturas de Sagarana.",
+   "C": "“Caburé insalubre” descreve a aparência. O livro não segue o determinismo biológico.",
+   "D": "No fim do conto, Manuel Fulô vence a luta contra Targino, em vez de ser derrotado.",
+   "E": "Os “olhinhos de viés” descrevem o formato dos olhos. O sorriso manhoso até sugere esperteza, e não ingenuidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-43": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A frase só diz que ela não procurava explicar tudo. Não nomeia o que era incompreendido.",
+   "B": "Certa. A incompreensão de fundo era sobre si mesma: ela “não tinha consciência de mim” e por isso não sabia explicar o que vivia.",
+   "C": "O isolamento no recreio é um dos fatos que ela não entendia, e não a incompreensão em si.",
+   "D": "Esforçar-se para não ser notada é consequência do incômodo, e não sua definição.",
+   "E": "A vergonha de levantar a mão é um exemplo. A causa era não ter consciência da própria condição."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-44": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A leitora é chamada de indiscreta, mas o narrador não limita a hipocrisia a ela.",
+   "B": "Sofia age com falsa bondade, mas não é a única. As amigas e a imprensa participam do mesmo jogo.",
+   "C": "Quincas Borba é o filósofo do Humanitismo. O trecho trata de Sofia e do meio social dela.",
+   "D": "A imprensa do trecho faz elogios exagerados, como “estrelas de primeira grandeza”. Ela não evita a eloquência vazia.",
+   "E": "Certa. A hipocrisia aparece em Sofia, nas comissárias e na imprensa. No romance, o cinismo é a arma de quem vence na sociedade."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-45": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. “Posto que” tem valor de concessão, igual a “embora” ou “apesar de”: o nome a lisonjeava, mas não a alegrou.",
+   "B": "“Antes a lisonjeou” indica correção ou troca de uma ideia por outra, e não concessão.",
+   "C": "“Porque” indicaria causa. No texto, o elogio não é a razão da falta de alegria.",
+   "D": "“A fim de” indica finalidade, e não há objetivo expresso nesse trecho.",
+   "E": "“Tanto quanto” compara intensidades. O texto opõe duas reações."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-46": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Nada nos textos permite ligar as duas reflexões a uma visão católica e mineira comum, sobretudo no poema de Drummond.",
+   "B": "As respostas não esclarecem. A avó diz que tudo é mistério, e o fantasma soma “um mistério mais alto”.",
+   "C": "Certa. A menina quer saber o que aconteceu na morte de Bela. O poeta pergunta pelo sentido do vínculo que resta após a perda.",
+   "D": "A menina pergunta como a alma saiu sem sofrimento, e não para onde foi. E o poeta não critica o ceticismo.",
+   "E": "As duas respostas mantêm o mistério, mas a do fantasma, “Amar, depois de perder”, não vem de crença popular."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-47": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Só o soneto de Gregório brinca com o próprio processo de escrever. O samba não faz isso.",
+   "B": "Nenhum dos dois se diz inferior de verdade. O “eu fico um rei” de Gregório é irônico.",
+   "C": "Certa. O soneto conta os versos e não acha o que louvar. O samba fala do “tipo que não tem tipo”. Os dois zombam de alguém sem nada de especial.",
+   "D": "Não há sublime escondido. O que os textos mostram é o vazio do retratado.",
+   "E": "Os retratados não são gênios. São figuras vazias e vaidosas."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto fala em mortes em escala global, e não só em áreas pobres.",
+   "B": "O autor não diz que as cepas surgem apenas em países que rejeitam acordos.",
+   "C": "Certa. Resistência a antibióticos é um problema mundial, e a solução pede ações coordenadas. Governos isolacionistas dificultam essa adesão.",
+   "D": "O texto não aponta o comércio internacional como responsável nem fala de vacinação.",
+   "E": "O autor não diz que a pesquisa é só nacional. Ele defende justamente o esforço multinacional."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-49": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Fungos pluricelulares produzem muitos esporos haploides e leves, que se espalham pelo ar e germinam em novos lugares.",
+   "B": "A reprodução assexuada gera descendentes geneticamente iguais, salvo mutações, e não diferentes.",
+   "C": "O zigoto é diploide, pois resulta da união de duas células haploides.",
+   "D": "Os fungos não se espalham por adultos diploides encapsulados. A dispersão é feita por esporos.",
+   "E": "Fungos são heterótrofos em todas as fases. Eles dependem de alimento externo."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-52": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. I é a parede celular, de celulose (glicídeo). II é a membrana, com lipídeos. III é o vacúolo, com água. IV é o núcleo, com ácido nucleico.",
+   "B": "A parede da célula vegetal é formada por celulose, que é glicídeo, e não proteína. E a membrana não é de glicídeo.",
+   "C": "A camada externa não é lipídica, e o vacúolo guarda sobretudo água.",
+   "D": "Aqui o vacúolo aparece com ácido nucleico e o núcleo com água, quando é o contrário.",
+   "E": "III é o vacúolo, cheio de água, e IV é o núcleo, que guarda o DNA. A alternativa troca os dois."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-53": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Homens e mulheres afetados existem também em heranças que não são ligadas ao X.",
+   "B": "Certa. Os homens afetados passam a doença a todas as filhas e a nenhum filho. O pai dá o X às filhas e o Y aos filhos.",
+   "C": "Aparecer em todas as gerações indica herança dominante, mas não diz se o gene está no X.",
+   "D": "A mulher afetada passar a filhos e filhas também ocorre em doença dominante fora do X.",
+   "E": "Ter um genitor afetado sugere dominância, mas não prova ligação ao X."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-54": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Células do sangue, como as hemácias maduras, não têm muitas mitocôndrias, e o fígado não é o melhor exemplo da célula 2.",
+   "B": "O osso não é exemplo típico de célula com tantas mitocôndrias.",
+   "C": "Certa. A célula 1, cheia de mitocôndrias, gasta muita energia, como a do músculo. A célula 2, com muitas vesículas, é secretora, como a do pâncreas.",
+   "D": "O músculo cardíaco combina com a célula 1, mas a célula do osso não é exemplo típico de secreção por tantas vesículas.",
+   "E": "O pâncreas corresponde à célula 2, secretora, e não à célula 1."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-55": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Adenina tem de ser igual a timina, ou seja, 32, e não 68.",
+   "B": "Citosina e guanina formam pares, então têm a mesma quantidade. Aqui aparecem 68 e 32.",
+   "C": "Certa. São 200 bases. Com 32 timinas há 32 adeninas. Sobram 136, divididas em 68 citosinas e 68 guaninas.",
+   "D": "18 vem de considerar só 100 bases. Cem pares são 200 bases, e a adenina deve ser 32.",
+   "E": "Citosina e guanina precisam ser iguais, e a soma com as 32 timinas precisa dar 200 bases."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-56": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Plástico polui, mas não é a causa principal da falta de oxigênio nesses rios.",
+   "B": "Pontes e dragagens alteram o rio, mas não explicam a alta carga de poluentes.",
+   "C": "A água mais quente dissolve menos oxigênio, mas esse efeito é pequeno perto do esgoto.",
+   "D": "Certa. O esgoto traz matéria orgânica, e as bactérias que a decompõem consomem o oxigênio. Com poluentes e pouco oxigênio, sobram poucas espécies.",
+   "E": "A estiagem concentra poluentes, mas eles vêm do esgoto lançado sem tratamento."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-57": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O transplante muda as células do sangue, e não os gametas. A mutação não passa aos filhos.",
+   "B": "Certa. As novas células-tronco vêm do doador e originam células do sangue com CCR5 alterado, ao qual o HIV não se liga.",
+   "C": "A terapia não causou mutação nas células do paciente. Ela trouxe células que já tinham a mutação.",
+   "D": "Não surgiram alelos novos no paciente. Os alelos mutantes já estavam nas células do doador.",
+   "E": "As pessoas resistentes têm duas cópias mutadas, o que indica alelo recessivo, e não dominante."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-58": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Luzia não foi comprada por D. Pedro II. Foi achada no século XX, e o Museu Nacional foi criado em 1818, antes da República.",
+   "B": "Certa. Luzia foi achada na década de 1970, em Lagoa Santa, Minas Gerais. Seus traços levaram a questionar a ideia de uma só onda migratória.",
+   "C": "Os estudos não comprovaram vinda direta da África. A semelhança de traços foi interpretada de outras formas.",
+   "D": "Luzia vem de Minas Gerais, e não da Serra da Capivara, no Piauí.",
+   "E": "Ela pertencia ao acervo do Museu Nacional, no Rio de Janeiro, como diz o texto."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-59": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A peste matou cerca de um terço da população europeia. Faltaram trabalhadores, e a produção caiu.",
+   "B": "A doença veio do Oriente e entrou pelos portos, mas se espalhou por quase toda a Europa.",
+   "C": "A causa foi uma bactéria. A fome apenas enfraqueceu a população.",
+   "D": "A peste não foi contida pela economia. As rotas de comércio e as cidades ajudaram a espalhá-la.",
+   "E": "A Segunda Cruzada foi no século XII, cerca de duzentos anos antes da peste."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-60": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O Saara continuou árido. As rotas eram percorridas por caravanas de camelos, e não por estradas construídas.",
+   "B": "O Cairo não construiu essas rotas nem unificou todo o norte da África.",
+   "C": "O mapa mostra rotas ativas ligadas ao Cairo e a Trípoli, e não decadência do comércio.",
+   "D": "Certa. As rotas chegam à África Ocidental, ao sudoeste do Saara, de onde saía o ouro levado aos portos do Mediterrâneo.",
+   "E": "A capital de Songai era Gao, e o império não ia do Atlântico ao mar Vermelho."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-61": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Na República oligárquica, o Estado tratava a questão operária sobretudo com repressão. Não atuava como mediador.",
+   "B": "Certa. A Constituição de 1934 reconheceu os sindicatos e previu direitos trabalhistas, como salário mínimo e jornada de oito horas.",
+   "C": "A CLT não garantiu o direito de greve, que a Carta de 1937 proibia. E o salário mínimo já era de antes de 1943.",
+   "D": "O sindicato único servia ao controle do Estado, e a filiação não era obrigatória para todos.",
+   "E": "A carteira registrava o trabalhador e dava acesso a direitos. O controle dos sindicatos vinha de outras regras."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-62": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As navegações ibéricas usaram técnicas novas, como a navegação pelos astros e as cartas portulanas, e não a cosmografia medieval.",
+   "B": "O mapa mostra a Terra como globo planificado. Não há tentativa de defender a Terra plana.",
+   "C": "Certa. O mapa reúne relatos de viagem, rotas conhecidas e cálculos de distância, projetando o globo em uma superfície plana.",
+   "D": "As dimensões reais do Pacífico ainda não eram conhecidas, e Colombo nem chegou a navegar por ele.",
+   "E": "A viagem dependeu da experiência náutica, e não de informações geográficas da Bíblia."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-63": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Os holandeses queriam o açúcar e o tráfico de escravizados. Por isso atacaram o Nordeste e também Angola.",
+   "B": "O objetivo era comercial, da Companhia das Índias Ocidentais, e não criar colônias de povoamento.",
+   "C": "As minas de ouro só foram achadas no fim do século XVII, depois da expulsão dos holandeses, em 1654.",
+   "D": "O alvo principal foi a região mais rica e explorada, o Nordeste açucareiro. O Maranhão foi ocupado por pouco tempo.",
+   "E": "O interesse central não era a prata espanhola, e sim o açúcar da América portuguesa."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-64": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto cita um deus da guerra e compara o dilúvio a exércitos. Não é uma sociedade pacífica.",
+   "B": "O texto cita vários deuses, então não é monoteísta. E a Mesopotâmia não era democrática.",
+   "C": "Havia muitos deuses, e o poder era dos reis, não de uma federação.",
+   "D": "O caráter guerreiro está certo, mas o texto mostra politeísmo, e não havia federalismo.",
+   "E": "Certa. Diques e barragens lembram a agricultura irrigada. Há um deus da guerra, vários deuses, e o poder se concentrava nos reis."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-65": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A música é dessa época, mas o tom é de crítica e deboche. Não expressa esperança na implantação da democracia.",
+   "B": "Em 1984 a Nova República ainda não havia começado, e o bipartidarismo já tinha acabado em 1979.",
+   "C": "Certa. Os versos recusam as “manhas do jogo sujo” e o comportamento imposto, com ironia, no fim da ditadura.",
+   "D": "A canção critica o que os jovens aprenderam sob a ditadura. Não há visão positiva do regime.",
+   "E": "A letra não fala em criar universidades públicas nem apresenta uma pauta de reivindicação."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-66": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Os regimes cooperavam para perseguir opositores, mas tinham interesses próprios. O texto mostra que os vizinhos resistiram à liderança do Brasil.",
+   "B": "O Brasil não criticou a operação em público. As ações eram secretas.",
+   "C": "A cooperação existiu de fato, e os Estados Unidos tinham conhecimento dela.",
+   "D": "O Paraguai participou, mas não era o líder. A articulação inicial partiu do Chile.",
+   "E": "A operação foi além da troca de informações: incluiu sequestros, tortura e assassinatos."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-67": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O regime parlamentar não surgiu no início do século XIX. Ele se firmou ao longo do XVIII, depois da Revolução Gloriosa.",
+   "B": "Certa. Depois das guerras civis e revoluções do século XVII, as elites passaram a disputar o poder no Parlamento, por debate e alternância.",
+   "C": "A República de Cromwell foi em meados do século XVII, e não trouxe o fim das turbulências.",
+   "D": "O Ato de Tolerância é de 1689 e não incluía os católicos. Não foi obra do fim do século XVIII.",
+   "E": "O voto universal não existia no século XVIII. O direito de votar ficou restrito a poucos por muito tempo."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-68": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A alternativa só fala do que é comum às duas e mostra otimismo. O autor destaca o medo e a dificuldade de controlar a informação.",
+   "B": "A exclusão não acabou. Ainda há pessoas sem acesso à leitura e à internet.",
+   "C": "Certa. O medo da informação sem controle continua. O que muda é o meio, e o efeito depende de quem domina e usa a tecnologia.",
+   "D": "O controle da internet não se limita à pornografia. Há regras sobre dados, crimes e conteúdo falso.",
+   "E": "A tipografia mudou muito a circulação dos livros, e o digital não eliminou a fala nem o impresso."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-70": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. h = E/f. Energia é kg·m²/s² e frequência é 1/s. Dividindo, fica kg·m²/s.",
+   "B": "O metro ao quadrado vem da energia e fica no numerador, e não no denominador.",
+   "C": "O quilograma está no numerador da energia, então não pode aparecer dividindo.",
+   "D": "Falta o metro ao quadrado, e o segundo deve ficar no denominador.",
+   "E": "kg·m²/s³ é a unidade de potência, energia dividida por tempo. Aqui se divide pela frequência."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-72": {
+  "resposta": "D",
+  "motivos": {
+   "A": "51 m/s é a velocidade no nervo ciático: 1,02 m em 20 ms. A pergunta pede o trajeto inteiro e a medula.",
+   "B": "51 m/s não é a média dos pés ao cérebro, que é 1,70 m em 30 ms.",
+   "C": "O primeiro valor está certo, mas na medula são 0,68 m em 10 ms, o que dá 68 m/s.",
+   "D": "Certa. Do pé ao cérebro: 1,70 ÷ 0,030 ≈ 57 m/s. Da base do tronco ao cérebro: (1,70 − 1,02) ÷ 0,010 = 68 m/s.",
+   "E": "68 m/s vale só para o trecho da medula. No trajeto todo a média é 57 m/s."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-73": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A temperatura importa: quanto mais quente, mais rápidas as moléculas e mais gás escapa. A afirmação I é falsa.",
+   "B": "O nitrogênio tem massa maior que o hidrogênio. Na mesma temperatura suas moléculas são mais lentas e escapam menos. A II é falsa.",
+   "C": "Certa. Com a mesma temperatura, as moléculas têm velocidades parecidas. Se a velocidade de escape é maior, menos moléculas escapam. Só a III é correta.",
+   "D": "I e II são falsas: a primeira ignora a temperatura e a segunda inverte o papel da massa.",
+   "E": "A III é correta, mas a I não, porque a temperatura também define quanto gás fica retido."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-75": {
+  "resposta": "D",
+  "motivos": {
+   "A": "No circuito 1, os dois resistores em série somam R/2 + R/2 = R. A corrente é V/(R + L), exatamente o limite, e a lâmpada não queima.",
+   "B": "O 2 queima, mas o 3 também: nele a lâmpada está em série com só um resistor de R/2.",
+   "C": "O 1 não queima, pois a corrente é igual ao limite e não maior.",
+   "D": "Certa. No 2, os resistores em paralelo dão R/4, e a corrente é V/(R/4 + L). No 3, o ramo da lâmpada tem V/(R/2 + L). As duas passam do limite.",
+   "E": "O circuito 1 fica no limite, V/(R + L), e a lâmpada só queima se a corrente for superior a ele."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-76": {
+  "resposta": "D",
+  "motivos": {
+   "A": "50 km exigiria resolução de cerca de 10⁻¹⁹ rad, muito além do que o gráfico mostra.",
+   "B": "5 × 10⁴ km exigiria 10⁻¹⁶ rad, abaixo do menor valor do gráfico.",
+   "C": "5 × 10⁷ km exigiria 10⁻¹³ rad, que no gráfico pede diâmetro perto de 10⁷ km.",
+   "D": "Certa. Para 12.700 km, cerca de 10⁴ km, o gráfico dá resolução perto de 10⁻¹⁰ rad. O tamanho é 10⁻¹⁰ · 5 × 10²⁰ = 5 × 10¹⁰ km.",
+   "E": "5 × 10¹³ km exigiria 10⁻⁷ rad, resolução de um telescópio bem menor que a Terra."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-79": {
+  "resposta": "C",
+  "motivos": {
+   "A": "250 K são −23 °C. No frio a haste encolhe e o período diminui, então P₂ é menor que P₁.",
+   "B": "P₃ não pode ser igual a P₁. A temperatura é a mesma (32 °F = 0 °C), mas a gravidade da Lua é seis vezes menor.",
+   "C": "Certa. A 250 K a haste é mais curta, e P₂ < P₁. Na Lua a gravidade é menor, e P₃ é cerca de 2,4 vezes P₁, o maior de todos.",
+   "D": "A ordem está invertida. Gravidade menor aumenta o período, então P₃ é o maior.",
+   "E": "P₂ é o menor dos três, e não igual ao da Lua."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-80": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A I está certa, mas a II também: o ar quente que sobe depressa gera instabilidade.",
+   "B": "A II está certa, mas a I também: o ar frio, mais denso, levanta o ar quente e forma nuvens de chuva.",
+   "C": "Certa. I e II descrevem a frente fria: o ar frio empurra o quente para cima, e isso forma nuvens, instabilidade e chuva.",
+   "D": "A III é falsa. O encontro de massas de ar traz instabilidade, e não estabilidade.",
+   "E": "A II é correta, mas a III não, pois a chuva forte de junho de 2016 mostra o tempo instável."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-81": {
+  "resposta": "E",
+  "motivos": {
+   "A": "É o contrário: os dias mais longos e com mais insolação são no hemisfério em que é verão.",
+   "B": "No Hemisfério Norte o solstício de verão é em junho, e não em dezembro.",
+   "C": "As zonas climáticas dependem da latitude, e os polos recebem menos radiação, não mais.",
+   "D": "As datas estão trocadas: no Hemisfério Sul a primavera começa em setembro, e no Norte o outono também.",
+   "E": "Certa. Como a Terra é curva, os raios chegam quase retos no Equador e inclinados nos polos. Isso cria zonas climáticas."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-82": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O mapa não mostra o avanço pelo Vale do Ribeira em 2017, e a doença que mata macacos não é a chikungunya.",
+   "B": "O vírus passou por São José do Rio Preto, mas a dengue não é a doença ligada à morte de macacos.",
+   "C": "O avanço principal veio de Minas Gerais, e não do Ribeira. E a doença não é a zika.",
+   "D": "Certa. A rota até dezembro de 2017 vem de Minas Gerais e chega à região de Campinas. A doença que mata macacos e serve de alerta é a febre amarela.",
+   "E": "O litoral era rota prevista para 2018, e a gripe não tem esse ciclo com macacos."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-83": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Deslocar as pessoas não recupera o solo nem reduz a desertificação.",
+   "B": "Cultivar encostas aumenta a erosão e agrava a degradação.",
+   "C": "Eucalipto é exótico e consome muita água. O recomendado é usar espécies nativas.",
+   "D": "Certa. Prevenir a degradação e recuperar as terras com espécies nativas protege o solo e retém água.",
+   "E": "Fossas tratam de saneamento. Não combatem a perda de solo e vegetação."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-84": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O mapa da área mostra que a maior extensão é da agricultura não familiar. E a exportação vem sobretudo dela.",
+   "B": "Certa. A agricultura familiar tem mais estabelecimentos e menos área, e se destaca nos alimentos consumidos no país.",
+   "C": "A agricultura não familiar é a base do agronegócio, e não uma barreira a ele.",
+   "D": "O maior número de estabelecimentos é da agricultura familiar, como mostra o primeiro mapa.",
+   "E": "A concentração continua: poucos estabelecimentos não familiares ocupam a maior parte da terra."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-85": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto não liga a internet ao déficit dos Estados Unidos. Ele trata de vigilância e poder.",
+   "B": "A dívida pública não é explicada pelo custo de tratar dados, e o texto não diz isso.",
+   "C": "É o contrário: os prédios que concentram as conexões são fixos e dão vantagem aos Estados Unidos.",
+   "D": "No mapa, a África tem linhas finas. A integração é desigual, e não completa.",
+   "E": "Certa. Os “hotéis de telecomunicação” são pontos fixos que atraem os fluxos. Por estarem nos Estados Unidos, dão ao país posição de destaque."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-86": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A população atingida é, em sua maioria, nativa da região. Não é essa a razão das mortes.",
+   "B": "O litoral de Moçambique é de planície, o que facilita inundações. A alternativa descreve planalto.",
+   "C": "Ciclones tropicais se formam sobre oceanos quentes, e não por causa de rios e florestas.",
+   "D": "Ciclones precisam de águas quentes. Água mais fria que o normal enfraqueceria o fenômeno.",
+   "E": "Certa. A pobreza, as moradias frágeis e a pouca capacidade de socorro do poder público aumentam as mortes, mesmo em um ciclone de categoria 2."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-87": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Há presença de fundos de investimento, mas o texto não fala em indústrias.",
+   "B": "Certa. O aluguel sobe, moradores são trocados por pessoas de maior renda (gentrificação), e os mais pobres vão para longe (segregação).",
+   "C": "Conurbação é a junção física de cidades. O texto trata de aluguel e despejo em uma só cidade.",
+   "D": "A segregação aparece no texto, mas a industrialização não.",
+   "E": "A gentrificação está certa, mas não há união de cidades vizinhas no texto."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-89": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Estradas de terra cortam a encosta e concentram a água. Elas aumentam o risco, e não o reduzem.",
+   "B": "A fertilidade do solo não é o que faz a encosta deslizar. O deslizamento depende do relevo, da água e da ocupação, e não só da ação humana.",
+   "C": "Certa. O solo desliza sobre a rocha, e isso é mais fácil em terreno inclinado e com muita chuva.",
+   "D": "Deslizamentos são comuns em serras tropicais e ajudam a moldar o relevo.",
+   "E": "Com a chuva, o solo encharcado fica mais pesado, e não mais leve. E o risco é maior nas encostas inclinadas."
+  },
+  "em": "2026-12-28"
+ },
+ "v53-90": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A base do vulcão fica na zona equatorial, quente e úmida. A sequência começa com floresta tropical, e não temperada.",
+   "B": "A floresta tropical é a primeira faixa, com palmeiras e folhas largas, e a tundra vem antes da rocha.",
+   "C": "A temperada vem antes das coníferas, porque estas suportam mais frio e ficam mais acima.",
+   "D": "Certa. Subindo, esfria: palmeiras (tropical), árvores variadas (temperada), coníferas, campos (tundra), rocha e, no topo, neve.",
+   "E": "A floresta temperada não pode ficar acima da tundra, onde o frio já não permite árvores."
+  },
+  "em": "2026-12-28"
+ }
+}

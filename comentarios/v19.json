@@ -1,0 +1,409 @@
+{
+ "v19-91": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Na transformação isocórica o volume não muda. Comprimir é diminuir o volume.",
+   "B": "A compressão é tão rápida que quase não há troca de calor. O trabalho feito sobre o ar vira energia interna, e ele esquenta.",
+   "C": "Isotérmica quer dizer temperatura constante. O ar sai mais quente.",
+   "D": "Os gases do escape ficam na outra câmara. Eles só giram o eixo.",
+   "E": "O motor não é a fonte direta. O ar já sai quente da própria compressão."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-92": {
+  "resposta": "B",
+  "motivos": {
+   "A": "36 L não dá para guardar a energia: seriam só 25,2 kWh.",
+   "B": "O etanol fornece 40 · 6 300 · 0,30 = 75 600 Wh de movimento. O motor elétrico rende 90%, então são 84 000 Wh. Divididos por 700, dão 120 L.",
+   "C": "360 L é a conta sem levar em conta as eficiências: 252 000/700.",
+   "D": "400 L não corresponde à energia usada no movimento.",
+   "E": "1 080 L multiplica por três em vez de dividir. O motor elétrico precisa de menos energia, e não de mais."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-94": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto fala de decompositores, e não de microrganismos que causam doenças.",
+   "B": "Os nutrientes alimentam as algas e os decompositores, e não os peixes diretamente.",
+   "C": "Os nutrientes dissolvidos não mudam a densidade a ponto de atrapalhar o nado.",
+   "D": "Os decompositores gastam o oxigênio da água. Os peixes sobem para buscar o gás perto do ar.",
+   "E": "Falta de luz não faria os peixes ficarem com a boca na superfície."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-95": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As pessoas adoecem. Não há resistência natural geral ao vírus.",
+   "B": "O corpo produz anticorpos contra o sorotipo que pegou. A resposta existe.",
+   "C": "São quatro sorotipos. A vacina precisa proteger contra todos, pois a segunda infecção por outro tipo pode ser mais grave.",
+   "D": "O obstáculo está entre os sorotipos da própria dengue, e não em outros vírus.",
+   "E": "Depois da primeira infecção há anticorpos, como o texto informa."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-96": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Mais oxigênio na etapa 1 formaria mais NO.",
+   "B": "Mais NO2 na etapa 3 também gera mais NO junto com o ácido.",
+   "C": "Mais amônia produz mais NO.",
+   "D": "Na etapa 2 o oxigênio reage com o NO e o transforma em NO2. Com mais oxigênio, sobra menos NO.",
+   "E": "A etapa 1 é exotérmica. Mais calor desloca o equilíbrio, mas a perda de rendimento não reaproveita o NO formado."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-97": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Positivo com positivo e negativo com negativo é ligação em paralelo. A tensão fica em 1,5 V.",
+   "B": "O positivo de uma vai ao negativo da outra, e as pontas livres vão aos terminais. É a ligação em série: 3 V.",
+   "C": "Os polos opostos estão ligados dos dois lados. As pilhas entram em curto entre si.",
+   "D": "Uma pilha está invertida e as pontas estão ligadas em pares. As pilhas também ficam em curto.",
+   "E": "Negativo com negativo: uma pilha anula a outra e a tensão é zero."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-98": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Filamento curto tem menos resistência. Com a mesma tensão, passa mais corrente, e P = U²/R é maior.",
+   "B": "Mais resistência com a mesma tensão significa menos potência e menos brilho.",
+   "C": "A resistividade é do material, o tungstênio. Não muda com o comprimento.",
+   "D": "O filamento curto deixa passar mais corrente, e não menos.",
+   "E": "O comprimento não altera a resistividade. E o filamento comprido brilha menos."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-101": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A velocidade é 2 · 10⁸ m/s. No par trançado: 2 · 10⁸/56 000 ≈ 3,6 · 10³ m. No 5G: 2 · 10⁸/10¹⁰ = 2 · 10⁻² m.",
+   "B": "8,6 · 10⁻² usa a frequência da onda, 3,5 GHz, e a velocidade da luz. O tamanho do bit depende da taxa de 10 Gbps.",
+   "C": "Os dois valores estão errados. No par trançado, o bit tem quilômetros.",
+   "D": "O primeiro valor é pequeno demais, e o segundo usa a frequência no lugar da taxa de dados.",
+   "E": "5,4 · 10⁻¹ não corresponde a 56 kbps, e 3,0 · 10⁻² usa a velocidade da luz sem o fator 2/3."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-102": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Raios X refletidos continuam invisíveis, com qualquer polarização.",
+   "B": "Se os raios X só atravessam, nada fica visível.",
+   "C": "A placa absorve a energia dos raios X e devolve parte dela como luz visível, que o olho enxerga.",
+   "D": "O ultravioleta também é invisível para o ser humano.",
+   "E": "O infravermelho também não é visto pelo olho humano."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-103": {
+  "resposta": "C",
+  "motivos": {
+   "A": "100 A é a entrada já com o desconto da eficiência, e o inversor recebe a potência inteira.",
+   "B": "A saída de 10 A está certa. Na entrada, faltou usar os 1 500 W inteiros.",
+   "C": "São 15 · 150 · 8 = 18 000 Wh por dia, usados em 12 h: 1 500 W. Entrada: 1 500/12 = 125 A. Saída: 1 200 W/120 V = 10 A.",
+   "D": "12,5 A na saída supõe um inversor sem perdas. Ele aproveita só 80%.",
+   "E": "1 500 é a potência em watts. Faltou dividir pela tensão."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-104": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Não existe esse tipo de transplante para tratar sífilis.",
+   "B": "O tratamento é da mãe. Sem a bactéria no sangue dela, o feto fica protegido.",
+   "C": "O exame acompanha a doença, mas sozinho não a trata.",
+   "D": "A bactéria passa do sangue da mãe ao feto pela placenta. Tratar cedo a elimina antes de isso acontecer.",
+   "E": "Depois do nascimento seria tarde para evitar a contaminação na gravidez."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-105": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Quanto mais alto, menor a pressão do ar. O gás se expande e o volume do balão aumenta.",
+   "B": "A pressão de fora diminui, e a de dentro acompanha.",
+   "C": "A massa é a mesma e o volume cresce. A densidade cai.",
+   "D": "O ar fica mais frio com a altitude na região onde o balão sobe.",
+   "E": "A massa molar é própria do hélio. Não muda."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-107": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Isso é fixação do nitrogênio do ar. O esgoto já traz o nitrogênio.",
+   "B": "Transformar nitrato em N2 é desnitrificação, que ocorre dentro da espuma.",
+   "C": "Formar amônio a partir da matéria orgânica é amonificação, e não nitrificação.",
+   "D": "Capturar N2 e fazer amônia é fixação biológica.",
+   "E": "Do lado de fora há oxigênio. As bactérias o usam para levar a amônia a nitrito e depois a nitrato: é a nitrificação."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-108": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Os satélites são \"altamente refletores\". À noite, lá no alto, ainda recebem sol e brilham mais que muitas estrelas.",
+   "B": "Eles não produzem essa luz. Só refletem a do Sol.",
+   "C": "Refratar seria a luz atravessá-los e desviar. Eles são opacos.",
+   "D": "De dia as estrelas já não são vistas. O problema é à noite.",
+   "E": "A luz de estrela barrada por eles é mínima. O que incomoda é o brilho deles."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-109": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A adrenalina contrai vasos e acelera o coração. A pressão sobe.",
+   "B": "A adrenalina aumenta os batimentos.",
+   "C": "Ela relaxa os brônquios, para entrar mais ar.",
+   "D": "Ela reduz a atividade do sistema digestório.",
+   "E": "Por ser um hormônio catabólico, ela quebra o glicogênio do fígado e libera glicose no sangue."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-110": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Plantar espécies nativas recompõe o hábitat perdido e dá abrigo e alimento à fauna.",
+   "B": "Cruzar parentes diminui a variedade genética.",
+   "C": "O cativeiro protege poucos animais e não devolve o hábitat.",
+   "D": "Fragmentos isolados perdem espécies com o tempo.",
+   "E": "Espécies com o mesmo nicho competem entre si, e algumas podem sumir."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-111": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A fragmentação é o que reduziu a variedade. No fragmento 2 quase todos são A3A3.",
+   "B": "Barreiras impedem a troca de genes e pioram o quadro.",
+   "C": "Ligar os fragmentos permite que os animais cruzem com outros grupos. Na área contínua a variedade é bem maior.",
+   "D": "Com menos dispersão, cada grupo ficaria mais isolado.",
+   "E": "Cruzar parentes aumenta os homozigotos e reduz a variedade."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-112": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A glicose a planta já produz na fotossíntese.",
+   "B": "Aminoácidos viriam da quebra de proteínas, com outra enzima, a protease.",
+   "C": "A fosfatase solta o fosfato das moléculas dos vermes. O fosfato é um sal mineral, que falta no solo pobre.",
+   "D": "Fosfolipídeos são moléculas grandes. A enzima retira o fosfato delas.",
+   "E": "Ácidos nucleicos também são grandes demais. O que se aproveita é o fosfato."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-113": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Estancar hemorragia depende da coagulação, e não de glóbulos vermelhos.",
+   "B": "As células-tronco da própria pessoa geram, no laboratório, glóbulos vermelhos do tipo dela. Quem tem sangue raro deixa de depender de doador.",
+   "C": "O avanço é dispensar o doador. A célula vem da própria pessoa, e não de outra.",
+   "D": "O que se injeta são glóbulos vermelhos já formados, e não células-tronco.",
+   "E": "O texto trata de repor glóbulos vermelhos. Não fala em impedir que doenças apareçam."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-114": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O cultivo orgânico usa resíduos como adubo e evita químicos. Isso conserva a fertilidade do solo.",
+   "B": "Os resíduos são aproveitados, e não eliminados.",
+   "C": "O texto diz que a conversão pode durar até três anos.",
+   "D": "O texto liga o cultivo ao bom estado nutricional do produto. Não há perda.",
+   "E": "O texto alerta para o \"risco de contaminação\" nessas fases."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-115": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Solo rico em nutrientes não causa desertificação.",
+   "B": "Um lençol de água extenso ajudaria a evitar o problema.",
+   "C": "As chuvas ali são poucas e irregulares. E a agricultura continua avançando.",
+   "D": "O texto diz que 59% da vegetação já foi modificada. O problema é grande.",
+   "E": "As plantas nativas protegem o solo do sol, do vento e da erosão. Sem elas, ele se degrada."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-116": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O gene está no cromossomo 7, e não no X.",
+   "B": "Se fosse no Y, só homens teriam a condição.",
+   "C": "O gene não está no X. E pais sem a condição têm filhos com ela, o que indica recessivo.",
+   "D": "O cromossomo 7 é autossomo e atinge os dois sexos. Pais sem a condição têm filhos com ela: é recessiva.",
+   "E": "Se fosse dominante, um dos pais também teria a condição."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-117": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O sêmen continua saindo. Só não leva espermatozoides.",
+   "B": "Os testículos continuam produzindo espermatozoides, que são reabsorvidos.",
+   "C": "Os hormônios vão pelo sangue. O corte dos canais não os afeta.",
+   "D": "O canal deferente leva os espermatozoides até a uretra. Cortado, eles não chegam ao sêmen.",
+   "E": "As glândulas que formam o sêmen continuam funcionando igual."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-118": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O núcleo continua comandando a célula nos dois cultivos.",
+   "B": "Lisossomos fazem digestão dentro da célula. Não dependem desse processo.",
+   "C": "Sem oxigênio, a glicose é só fermentada, no citosol. A mitocôndria, que faz a respiração, não participa, e a energia é pouca.",
+   "D": "O complexo de Golgi cuida de secreção. Não define o rendimento da glicose.",
+   "E": "O retículo produz proteínas e lipídios e segue ativo."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-119": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Se o hospedeiro for comido, a larva morre junto. Ela não está livre de predadores.",
+   "B": "A larva não se reproduz. Só o adulto faz isso.",
+   "C": "A larva vive dentro do hospedeiro e se alimenta dele até completar o desenvolvimento.",
+   "D": "Ela mesma pode ser atacada por outros parasitas.",
+   "E": "Nem todo hospedeiro mantém a temperatura fixa. Um inseto, por exemplo, não mantém."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-120": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O sulfonato é a parte que atrai a água, e não a gordura.",
+   "B": "A ponta de sulfonato se liga à água, e a cauda de dodecilbenzeno, à gordura. É essa dupla que remove a sujeira.",
+   "C": "O grupo sulfonato tem carga e atrai água. Não é lipofílico.",
+   "D": "O Na+ só tem afinidade com a água.",
+   "E": "O dodecilbenzeno é todo de carbono e hidrogênio. Só tem afinidade com gordura."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-121": {
+  "resposta": "D",
+  "motivos": {
+   "A": "378 kg é a massa de Al2O3 puro. A bauxita só tem metade disso.",
+   "B": "400 kg supõe que metade da bauxita é alumínio puro. O alumínio está no óxido.",
+   "C": "637 kg de bauxita dariam cerca de 169 kg de alumínio.",
+   "D": "Em 102 g de Al2O3 há 54 g de Al. Para 200 kg são 378 kg de óxido, e como ele é 50% da bauxita, 756 kg.",
+   "E": "1 512 kg é o dobro do necessário."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-122": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Minérios não se renovam. Foi o que esgotou a jazida.",
+   "B": "A lavra abre crateras e retira a mata, e processar o minério gasta muita energia.",
+   "C": "O caso mostra que a empresa lucrou, enquanto a população ficou sem retorno.",
+   "D": "O mercúrio é usado no garimpo de ouro. Não é regra na extração de minérios.",
+   "E": "A demanda era alta: foram 22 milhões de toneladas."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-123": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto diz o contrário: a radiação pode retardar a maturação.",
+   "B": "O processo \"não aumenta o nível de radioatividade\" dos alimentos.",
+   "C": "O texto fala em alimentos \"já embalados ou a granel\".",
+   "D": "A radiação mata insetos, bactérias e fungos. Não deixa o alimento mais sensível.",
+   "E": "Sem os microrganismos que estragam a comida, ela dura mais tempo."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-124": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A energia é gerada perto de onde é usada. Percorre menos fio e se perde menos em calor.",
+   "B": "O sol e o vento não seguem o horário de maior consumo.",
+   "C": "A rede continua necessária. Ela supre a falta e recebe o excedente.",
+   "D": "A geração é eólica ou solar, e não termoelétrica.",
+   "E": "Depender menos de grandes parques não é o ganho técnico. O ganho está no transporte da energia."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-128": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O KNO3 é um sal neutro. Não baixa o pH.",
+   "B": "O CaCO3 é usado para corrigir solo ácido. Aqui o solo é alcalino.",
+   "C": "O Na3PO4 é básico e subiria ainda mais o pH.",
+   "D": "O sulfato de alumínio baixa o pH, mas acrescenta alumínio, que é nocivo.",
+   "E": "O amônio deixa o solo mais ácido e ainda fornece nitrogênio, um nutriente."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-129": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com 15 cal/g, 0,5 g liberaria só 7,5 cal.",
+   "B": "120 é o calor recebido pela água. Falta dividir pela massa do alimento.",
+   "C": "160 cal/g dariam 80 cal, e a água só subiria 20 °C.",
+   "D": "A água recebeu 4 · 1 · 30 = 120 cal. Dividido por 0,5 g, dá 240 cal/g.",
+   "E": "400 cal/g dariam 200 cal, e a água subiria 50 °C."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-130": {
+  "resposta": "D",
+  "motivos": {
+   "A": "105 W é só a parte usada para esfriar o líquido, 21% do total.",
+   "B": "120 W não bate: 21% disso seriam só 25 W.",
+   "C": "315 W é três vezes a potência útil. A útil é 21% do total, cerca de um quinto.",
+   "D": "O calor é 700 · 1 · 15 = 10 500 cal, ou 44 100 J. Em 420 s são 105 W. Como isso é 21%, o total é 500 W.",
+   "E": "1 500 W teria 315 W úteis e resfriaria as latas em pouco mais de 2 minutos."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-131": {
+  "resposta": "D",
+  "motivos": {
+   "A": "As moléculas não se unem em cadeia. Cada uma só se abre.",
+   "B": "A estrutura 1 não tem grupo enol. O que se abre é o anel com oxigênio.",
+   "C": "A lente escurece por absorver luz visível, e não por polarizá-la.",
+   "D": "O anel com o grupo éter se abre e o carbono passa a formar uma carbonila, C=O. A nova molécula absorve luz visível.",
+   "E": "A molécula muda de forma, mas o escurecimento vem de absorver luz, e não de espalhá-la."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-132": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A variação não é constante. A frequência é multiplicada por 2 a cada oitava.",
+   "B": "A cada oitava a frequência dobra: f = 440 · 2ⁿ. É crescimento exponencial.",
+   "C": "De 440 a 880 a variação é de 440 Hz. Os 110 Hz só valem entre −2 e −1.",
+   "D": "De −2 a 0 a frequência sobe: 110, 220, 440.",
+   "E": "A função é sempre crescente, também abaixo do Lá de referência."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-133": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O hexano só tem ligações C―C e C―H. Queima com facilidade.",
+   "B": "O canfeno tem muitas ligações C―H e é inflamável.",
+   "C": "O benzeno tem seis ligações C―H e pega fogo com facilidade.",
+   "D": "O iso-octano faz parte da gasolina. É muito inflamável.",
+   "E": "O tricloroetileno tem três cloros e uma só ligação C―H. Por isso não pega fogo com facilidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v19-135": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O etanol é o próprio combustível. A pergunta pede outra substância.",
+   "B": "A glicose é consumida pela levedura e não é gás.",
+   "C": "O ácido lático fica dissolvido no líquido.",
+   "D": "O ácido pirúvico é uma etapa da fermentação e fica em solução.",
+   "E": "A fermentação libera CO2, que é gás. Num sistema fechado ele se acumula e aumenta a pressão."
+  },
+  "em": "2026-12-28"
+ }
+}

@@ -1,0 +1,490 @@
+{
+ "f5c768358bb8-51": {
+  "resposta": "E",
+  "motivos": {
+   "C": "A NR-13 não manda evitar caldeira em ambiente fechado. Ela permite a instalação em casa de caldeiras, desde que se cumpram exigências como ventilação permanente, saídas livres e iluminação de emergência.",
+   "E": "Certa. O item está errado porque transforma um cuidado em proibição. O risco em ambiente fechado é controlado pelos requisitos da norma, e não pela recusa do local."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-53": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Não há essa proibição. A buzina protege quem circula perto da máquina, e um letreiro sozinho pode não ser visto por quem está de costas.",
+   "E": "Certa. O item inverte a regra: a NR-11 exige que os equipamentos de transporte motorizados tenham sinal de advertência sonora, a buzina."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-54": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NR-11 manda indicar em lugar visível a carga máxima de trabalho permitida. Assim, o operador sabe o limite antes de levantar o peso.",
+   "E": "A exigência existe e é da própria NR-11. Sem a indicação no equipamento, o risco de sobrecarga e queda da carga seria maior."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-55": {
+  "resposta": "E",
+  "motivos": {
+   "C": "A largura de cinquenta centímetros está certa, mas o tamanho do vão importa. Quanto mais longo ele é, mais a prancha cede sob o peso.",
+   "E": "Certa. O erro está em \"independentemente da extensão do vão\". A NR-11 proíbe o transporte manual de sacos em pranchas sobre vãos superiores a um metro."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-57": {
+  "resposta": "E",
+  "motivos": {
+   "C": "\"Exclusivamente\" e \"internacionais\" tornam o item falso. No Brasil, existem normas técnicas próprias para aterramento.",
+   "E": "Certa. A NR-10 manda seguir a regulamentação brasileira e, só na falta dela, as normas internacionais vigentes."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-58": {
+  "resposta": "E",
+  "motivos": {
+   "C": "A norma não abre exceção para adornos sem metal. Eles também podem enroscar, derreter ou pegar fogo.",
+   "E": "Certa. A NR-10 proíbe o uso de adornos pessoais nos trabalhos com instalações elétricas ou perto delas, seja qual for o material."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-59": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A classificação no GHS começa por reunir os dados relevantes sobre os perigos. Depois eles são analisados e comparados com os critérios de cada classe.",
+   "E": "Sem os dados sobre a substância não haveria o que classificar. Por isso essa etapa faz mesmo parte do processo."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-60": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O pictograma junta um símbolo, como a chama ou a caveira, a elementos gráficos, como a borda vermelha e o fundo branco, para avisar de um perigo específico.",
+   "E": "A definição do item é a do próprio GHS. O símbolo sozinho não é o pictograma: a borda e o fundo também fazem parte dele."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-61": {
+  "resposta": "E",
+  "motivos": {
+   "C": "A palavra \"exclusivamente\" limita demais. Um vazamento, por exemplo, pode não ferir ninguém e ainda assim destruir equipamentos e poluir.",
+   "E": "Certa. A APR considera os riscos para as pessoas, mas também para as instalações, os equipamentos e o meio ambiente."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-62": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Reduzir o risco resolve, sim, quando não é possível eliminá-lo. É o que fazem barreiras, alarmes e procedimentos.",
+   "E": "Certa. A APR busca eliminar, reduzir ou controlar os riscos. Exigir a eliminação completa não corresponde à técnica."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-64": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Na APR, para cada perigo levantam-se as causas, as possíveis consequências se o controle falhar e as medidas de prevenção.",
+   "E": "Sem conhecer as consequências não se avalia a gravidade do risco. A etapa é indispensável, e o item está correto."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-65": {
+  "resposta": "E",
+  "motivos": {
+   "C": "\"Exclusivamente\" derruba o item. O nome já fala em perigos e em operabilidade, ou seja, também em problemas de operação.",
+   "E": "Certa. O HazOp identifica perigos e problemas operacionais e gera recomendações de mudança no projeto e nos procedimentos."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-66": {
+  "resposta": "E",
+  "motivos": {
+   "C": "É o contrário: sem as palavras-guia o método perde sua marca principal. Os diagramas servem de base para a análise.",
+   "E": "Certa. O HazOp usa palavras-guia, como \"não\", \"mais\", \"menos\" e \"reverso\", combinadas com vazão, pressão e temperatura para encontrar desvios."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-67": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Trinta minutos por semana não bastariam para examinar cada trecho de uma planta. O método não fixa esse limite.",
+   "E": "Certa. O HazOp costuma exigir várias reuniões, planejadas conforme o tamanho e a complexidade do processo."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-68": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O raciocínio é causa, desvio, consequência. Exemplo: a bomba para (causa), falta vazão (desvio) e o reator superaquece (consequência).",
+   "E": "Os dois conceitos foram dados na ordem certa: a causa vem antes do desvio e a consequência vem depois. Não há troca entre eles."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-69": {
+  "resposta": "E",
+  "motivos": {
+   "C": "A equipe tem independência técnica no que faz, mas isso não a livra de avaliação. O serviço existe dentro da organização e responde por resultados.",
+   "E": "Certa. O SESMT não é um órgão com autonomia administrativa que dispense controle: a norma prevê a avaliação do seu funcionamento."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-70": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NR-4 proíbe que o profissional do SESMT exerça outras atividades na empresa no horário em que atua no serviço. A dedicação evita que a prevenção fique em segundo plano.",
+   "E": "A vedação existe na NR-4. Se ele pudesse acumular tarefas nesse horário, o serviço de segurança funcionaria só no papel."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-71": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NR-5 inclui entre as atribuições da CIPA elaborar e acompanhar um plano de trabalho que permita a ação preventiva em segurança e saúde.",
+   "E": "O item repete uma atribuição prevista na NR-5. Não se trata de tarefa exclusiva do SESMT, que pode apoiar a comissão."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-72": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Pela NR-4 vigente na época da prova, cabia ao SESMT esclarecer e conscientizar os empregadores sobre acidentes e doenças do trabalho, estimulando a prevenção.",
+   "E": "O trabalho do SESMT não se dirige só aos empregados. O empregador também precisa ser orientado, porque é quem decide sobre as medidas."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-73": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Os dois dados estão trocados: nem o prazo é de dois anos nem a reeleição é proibida.",
+   "E": "Certa. O mandato dos eleitos da CIPA dura um ano, e a NR-5 permite uma reeleição."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-74": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Equipamento crítico é aquele cuja falha pode causar um acidente ou quase acidente, ou contribuir muito para ele. É a definição do regulamento da ANP.",
+   "E": "A definição não exagera ao citar o elemento estrutural: a queda de uma estrutura também pode levar a um acidente operacional."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-75": {
+  "resposta": "E",
+  "motivos": {
+   "C": "O prazo não é fixo. O próprio regulamento permite prorrogar o ciclo, desde que a ANP aceite a justificativa técnica.",
+   "E": "Certa. O regulamento fixa o ciclo máximo em dois anos, e ele pode ser estendido até três, a critério da ANP. O item erra no prazo e ao dizer que não pode mudar."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-76": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O regulamento separa as práticas em três grupos: liderança, pessoal e gestão; instalações e tecnologia; e práticas operacionais. Análise de riscos e integridade mecânica estão no segundo.",
+   "E": "As duas práticas tratam das condições da instalação e dos equipamentos, e não de liderança nem de procedimentos de operação. O grupo indicado está correto."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-77": {
+  "resposta": "E",
+  "motivos": {
+   "C": "O argumento financeiro não vale: operar com um sistema crítico falhando expõe pessoas e ambiente a um acidente grave.",
+   "E": "Certa. Quando falta um sistema crítico, reduzir ou limitar a produção é uma das medidas temporárias que podem ser adotadas até o conserto."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-78": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A documentação de segurança operacional entregue à ANP inclui a matriz de correlação e a descrição da unidade marítima, entre outros documentos.",
+   "E": "Os dois documentos fazem parte do que a ANP recebe: um mostra como a empresa atende ao regulamento, e o outro descreve a instalação."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-79": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. João ficou 10 dias sem poder trabalhar e depois voltou às atividades normais. A incapacidade foi total, porque o impediu de trabalhar, e temporária, porque passou.",
+   "E": "Não houve sequela nem redução da capacidade, então não é incapacidade permanente. E ele não trabalhou nesses dias, então não foi parcial."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-80": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Pedro se feriu no pátio da empresa, durante o serviço, e precisou se afastar. São os elementos do acidente do trabalho da Lei 8.213/1991.",
+   "E": "O ferimento ser leve não muda a conclusão. Houve lesão, em serviço, com redução temporária da capacidade para o trabalho."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-81": {
+  "resposta": "E",
+  "motivos": {
+   "C": "A conta passa de 200. Só os 106 dias já computados dariam cerca de 221 por milhão de horas.",
+   "E": "Certa. São 106 + 10 de João + 4 de Pedro = 120 dias. A taxa é 120 × 1.000.000 ÷ 480.000 = 250, acima de 200."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-82": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Metade de 10 seria 5 dias, mas do acidente, em 22 de novembro, até o dia 26, Pedro perdeu 4 dias.",
+   "E": "Certa. Os dias perdidos são contados a partir do dia seguinte ao do acidente: de 23 a 26 são 4 dias. João ficou 10, mais que o dobro."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-83": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A taxa de frequência é o número de acidentes por milhão de horas trabalhadas: 360 × 1.000.000 ÷ 480.000 = 750.",
+   "E": "O item fala da taxa de acidentes, e por isso entram os 360. Usar só os 40 com afastamento daria cerca de 83, que é outra taxa."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-84": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A Lei 8.213/1991, no art. 22, manda comunicar o acidente à Previdência até o primeiro dia útil seguinte. Só em caso de morte a comunicação é imediata.",
+   "E": "O pouco tempo de afastamento não dispensa a comunicação. E, como não houve morte, vale o prazo do primeiro dia útil."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-85": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Acidente impessoal é aquele que se caracteriza sem depender de haver alguém ferido, como a quebra de uma peça. Aqui há uma pessoa lesionada.",
+   "E": "Certa. A queda atingiu o pedreiro e causou lesão, então é acidente pessoal. A quebra do degrau, por si só, é que seria o acidente impessoal."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-86": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Na solda, o metal derrete, vira vapor e esfria no ar, formando partículas sólidas muito finas. Isso são os fumos metálicos.",
+   "E": "Não são poeiras, que surgem de cortar ou moer um sólido, nem névoas, que são gotículas líquidas. Fumos é o nome certo."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-87": {
+  "resposta": "E",
+  "motivos": {
+   "C": "As duas são gotículas líquidas no ar, mas se formam de modos diferentes. A semelhança do resultado não iguala o processo.",
+   "E": "Certa. A névoa vem da ruptura mecânica de um líquido, como num spray. A neblina vem da condensação de um vapor que esfria."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-88": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NR-6 separa as peças pelo agente: PFF1 para poeiras e névoas; PFF2 para poeiras, névoas e fumos; PFF3 também para radionuclídeos.",
+   "E": "Quem marcou errado pode ter pensado só na eficiência do filtro, que também muda entre elas. Mas a norma relaciona cada peça aos agentes contra os quais protege."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-89": {
+  "resposta": "E",
+  "motivos": {
+   "C": "O empregado não compra o EPI nem escolhe quando usar. Se fosse assim, a proteção dependeria do bolso e da vontade de cada um.",
+   "E": "Certa. A empresa deve fornecer o EPI adequado de graça e exigir o uso. O empregado deve usá-lo sempre que houver o risco."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-91": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O PPEOB exige levantar as situações em que pode haver concentração elevada de benzeno, com dados qualitativos (onde e como ocorre) e quantitativos (quanto).",
+   "E": "Ter só um tipo de dado deixaria a avaliação incompleta. Incluir os dois é justamente o que a norma pede."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-92": {
+  "resposta": "E",
+  "motivos": {
+   "C": "A média das amostras é 35 ppm, abaixo de 40, mas a média não serve para valor teto. O limite vale para cada instante.",
+   "E": "Certa. Valor teto não pode ser ultrapassado em momento algum da jornada. A amostra 5 mediu 43 ppm, acima dos 40 permitidos."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-93": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O triângulo do fogo reúne combustível, comburente e calor. O plástico é o que queima, o oxigênio do ar é o comburente e a fagulha dá o calor.",
+   "E": "O líquido derramado também é combustível, mas isso não tira do plástico esse papel: foi ele que alimentou o incêndio no depósito."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-94": {
+  "resposta": "E",
+  "motivos": {
+   "C": "A classe B é a dos líquidos e gases inflamáveis, como o combustível derramado. Os fardos são sólidos.",
+   "E": "Certa. Plástico em fardos é material sólido, que queima em superfície e profundidade e deixa resíduos. É fogo de classe A."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-95": {
+  "resposta": "E",
+  "motivos": {
+   "C": "A luz não aciona o sprinkler. Se fosse assim, uma lâmpada forte ou o sol bastariam para dispará-lo.",
+   "E": "Certa. O sprinkler é acionado pelo calor: numa certa temperatura, a ampola de vidro ou a liga metálica se rompe e a água sai."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-96": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Abafar é cortar o oxigênio, como fazem a espuma ou uma tampa. Jato compacto de água não cobre o fogo desse modo.",
+   "E": "Certa. A água em jato compacto tira o calor do material que queima. O método é o resfriamento."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-97": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O texto cita hidrantes e sprinklers, que ficam instalados na edificação, com tubulação própria. Isso é sistema fixo.",
+   "E": "Os extintores portáteis e sobre rodas são equipamentos móveis, mas a empresa não tinha só eles. Os sprinklers e os hidrantes mostram o sistema fixo."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-98": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O tamanho da brigada depende do risco do local. Os possíveis danos às pessoas, ao patrimônio e ao meio ambiente entram nessa conta.",
+   "E": "Pensar só no número de empregados deixaria de fora plantas pequenas com grande potencial de dano. Por isso a análise ambiental também conta."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-99": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Conhecer a planta ajuda, mas não ensina a combater o fogo nem a prestar primeiros socorros.",
+   "E": "Certa. Ser voluntário não basta: o brigadista precisa fazer o curso de formação, com parte teórica e prática, e se reciclar."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-100": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A massagem cardíaca com ventilação é a manobra central do suporte básico de vida, que mantém a pessoa viva até o atendimento hospitalar.",
+   "E": "Ser feita por equipe médica não a torna suporte avançado. Este envolve recursos como intubação e medicamentos."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-102": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Em salas que exigem esforço intelectual e atenção constante, a NR-17 trata do conforto: ruído, temperatura, velocidade e umidade do ar.",
+   "E": "A análise de projetos exige concentração, e é nesse tipo de sala que os parâmetros de conforto se aplicam. O item está correto."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-103": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Para a NR-17, a organização do trabalho inclui o modo operatório, o ritmo e o conteúdo das tarefas, que devem ser ajustados às características psicofisiológicas das pessoas.",
+   "E": "O item segue a lógica da ergonomia: é o trabalho que se adapta às pessoas, e não o contrário."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-104": {
+  "resposta": "E",
+  "motivos": {
+   "C": "A sobrecarga não deixa de existir por atingir só alguns trabalhadores. A análise serve para corrigir cada situação encontrada.",
+   "E": "Certa. Havendo sobrecarga muscular estática, a NR-17 prevê medidas como pausas para descanso, que permitem recuperar a musculatura."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-105": {
+  "resposta": "E",
+  "motivos": {
+   "C": "O assento não atrapalha a produção, pois é usado nas pausas. Ficar o tempo todo de pé é que causa dano.",
+   "E": "Certa. Para trabalhos feitos de pé, a NR-17 manda colocar assentos com encosto para descanso, em local onde todos possam usá-los nas pausas."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-106": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Uma pessoa cansada ou ansiosa erra mais. Isso mostra que o físico, o afetivo e o cognitivo se influenciam.",
+   "E": "Certa. A ergonomia analisa o trabalhador por inteiro. Os aspectos cognitivos, físicos e afetivos são interligados e devem ser vistos em conjunto."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-107": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Dados de acidentes e doenças mostram onde o trabalho está adoecendo as pessoas. São um motivo para fazer a análise ergonômica e descobrir as causas.",
+   "E": "O item não diz que essa é a única situação que leva à análise. Diz só que ela deve começar diante desses dados, o que está certo."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-108": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A PNSST atribui ao Ministério da Saúde apoiar estudos e pesquisas em saúde do trabalhador, ligados à vigilância dos ambientes e à assistência.",
+   "E": "O tema envolve trabalho, mas a doença e a assistência são da área da saúde. Por isso a tarefa cabe a esse ministério."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-109": {
+  "resposta": "E",
+  "motivos": {
+   "C": "A primeira parte está certa, mas a exceção não faz sentido: a OIT é justamente o organismo que produz as convenções sobre trabalho.",
+   "E": "Certa. O erro está em \"excluindo-se a OIT\". A PNSST manda acompanhar os acordos e convenções internacionais, em especial os da OIT."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-113": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O decreto do P2R2 lista princípios do direito ambiental, entre eles o da prevenção e o da reparação, ao lado da precaução e do poluidor-pagador.",
+   "E": "Os dois se completam: a prevenção evita o dano, e a reparação cuida do dano que não pôde ser evitado. Ambos estão no plano."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-114": {
+  "resposta": "E",
+  "motivos": {
+   "C": "As empresas participam, mas não sozinhas. Um plano nacional criado por decreto não poderia ficar só na mão delas.",
+   "E": "Certa. O erro está em \"especificamente pelas empresas\". O P2R2 é executado de forma integrada pelos governos federal, estaduais e municipais e pela sociedade civil."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-115": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Incêndio florestal é um dos usos mais conhecidos: o sistema nasceu nos Estados Unidos para organizar o combate a esse tipo de fogo.",
+   "E": "Certa. O SCI serve para qualquer incidente, inclusive incêndio florestal. Ele existe justamente para coordenar vários órgãos ao mesmo tempo."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-116": {
+  "resposta": "E",
+  "motivos": {
+   "C": "A descrição de somar e retirar posições é verdadeira, mas pertence a outro princípio. O nome é que está trocado.",
+   "E": "Certa. Expandir e contrair a estrutura é a organização modular. Alcance de controle é o número de pessoas que um responsável consegue supervisionar, em geral de 3 a 7."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-117": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. No SCI, recurso é o pessoal ou equipamento pronto para uso no incidente. Ele é classificado pelo tipo ou classe, para que se peça exatamente o necessário.",
+   "E": "Os recursos não são só equipamentos: equipes também contam. E a classificação faz parte do manejo dos recursos no sistema."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-118": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Todo incidente, grande ou pequeno, tem uma função de comando. A banca considerou certa a ideia de um só Comandante, que evita ordens contraditórias.",
+   "E": "O tamanho do incidente muda o número de funções abertas, mas não dispensa o comando. Mesmo no menor caso, alguém responde por ele."
+  },
+  "em": "2026-12-28"
+ },
+ "f5c768358bb8-120": {
+  "resposta": "E",
+  "motivos": {
+   "C": "O documento reúne dados de monitorização, mas não é feito por grupo. Cada trabalhador precisa do seu para pedir direitos no INSS.",
+   "E": "Certa. O PPP é individual: conta a história de trabalho de cada empregado. O erro está em \"por cada grupo de trabalhadores\"."
+  },
+  "em": "2026-12-28"
+ }
+}
