@@ -1,4 +1,49 @@
 {
+"v49-1": {
+"tema": "hum",
+"assunto": "Arte indígena e resistência cultural",
+"dificuldade": "Média"
+},
+"v49-2": {
+"tema": "geo",
+"assunto": "Garimpo e contaminação por mercúrio",
+"dificuldade": "Fácil"
+},
+"v49-3": {
+"tema": "ling",
+"assunto": "Leitura de charge e ordem das palavras",
+"dificuldade": "Média"
+},
+"v49-4": {
+"tema": "his",
+"assunto": "Ocupação do território colonial",
+"dificuldade": "Fácil"
+},
+"v49-5": {
+"tema": "lit",
+"assunto": "Milton Hatoum: Dois irmãos",
+"dificuldade": "Média"
+},
+"v49-6": {
+"tema": "ling",
+"assunto": "Leitura de charge",
+"dificuldade": "Média"
+},
+"v49-7": {
+"tema": "hum",
+"assunto": "Lógica e falácias",
+"dificuldade": "Média"
+},
+"v49-8": {
+"tema": "his",
+"assunto": "Império Bizantino e iconoclastia",
+"dificuldade": "Média"
+},
+"v49-9": {
+"tema": "soc",
+"assunto": "Mídia digital e mídia de massa",
+"dificuldade": "Fácil"
+},
 "v49-10": {
 "tema": "ling",
 "assunto": "Interpretação de texto",
@@ -104,9 +149,19 @@
 "assunto": "Fragmentação de habitat e endogamia",
 "dificuldade": "Média"
 },
+"v49-31": {
+"tema": "eco",
+"assunto": "Mutualismo e perda de habitat",
+"dificuldade": "Fácil"
+},
 "v49-32": {
 "tema": "fis",
 "assunto": "Interferência em películas finas",
+"dificuldade": "Média"
+},
+"v49-33": {
+"tema": "fis",
+"assunto": "Movimento uniformemente variado",
 "dificuldade": "Média"
 },
 "v49-34": {
@@ -164,44 +219,9 @@
 "assunto": "Filosofia do tempo: Agostinho",
 "dificuldade": "Média"
 },
-"v49-2": {
-"tema": "geo",
-"assunto": "Garimpo e contaminação por mercúrio",
-"dificuldade": "Fácil"
-},
-"v49-3": {
-"tema": "ling",
-"assunto": "Leitura de charge e ordem das palavras",
-"dificuldade": "Média"
-},
-"v49-4": {
-"tema": "his",
-"assunto": "Ocupação do território colonial",
-"dificuldade": "Fácil"
-},
-"v49-5": {
-"tema": "lit",
-"assunto": "Milton Hatoum: Dois irmãos",
-"dificuldade": "Média"
-},
-"v49-6": {
-"tema": "ling",
-"assunto": "Leitura de charge",
-"dificuldade": "Média"
-},
-"v49-7": {
-"tema": "hum",
-"assunto": "Lógica e falácias",
-"dificuldade": "Média"
-},
-"v49-8": {
-"tema": "his",
-"assunto": "Império Bizantino e iconoclastia",
-"dificuldade": "Média"
-},
-"v49-9": {
-"tema": "soc",
-"assunto": "Mídia digital e mídia de massa",
+"v49-45": {
+"tema": "mat",
+"assunto": "Média aritmética",
 "dificuldade": "Fácil"
 },
 "v49-46": {
@@ -264,10 +284,20 @@
 "assunto": "Processos endotérmicos e exotérmicos",
 "dificuldade": "Média"
 },
+"v49-58": {
+"tema": "qui",
+"assunto": "Produto de solubilidade",
+"dificuldade": "Média"
+},
 "v49-59": {
 "tema": "fis",
 "assunto": "Dilatação térmica",
 "dificuldade": "Média"
+},
+"v49-60": {
+"tema": "qui",
+"assunto": "Corrosão do ferro",
+"dificuldade": "Fácil"
 },
 "v49-61": {
 "tema": "fis",
@@ -282,6 +312,11 @@
 "v49-63": {
 "tema": "qui",
 "assunto": "Combustíveis renováveis e ciclo do carbono",
+"dificuldade": "Média"
+},
+"v49-64": {
+"tema": "qui",
+"assunto": "Estequiometria e densidade",
 "dificuldade": "Média"
 },
 "v49-65": {
@@ -302,6 +337,11 @@
 "v49-68": {
 "tema": "geo",
 "assunto": "Leitura de gráfico: ciência e PIB",
+"dificuldade": "Média"
+},
+"v49-69": {
+"tema": "mat",
+"assunto": "Função modular",
 "dificuldade": "Média"
 },
 "v49-70": {
@@ -332,6 +372,11 @@
 "v49-75": {
 "tema": "geom",
 "assunto": "Volume do tronco de cone",
+"dificuldade": "Média"
+},
+"v49-76": {
+"tema": "geom",
+"assunto": "Volume e área lateral do cilindro",
 "dificuldade": "Média"
 },
 "v49-77": {

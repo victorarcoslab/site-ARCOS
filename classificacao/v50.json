@@ -1,4 +1,49 @@
 {
+"v50-1": {
+"tema": "ling",
+"assunto": "Figuras de linguagem: metáfora",
+"dificuldade": "Fácil"
+},
+"v50-2": {
+"tema": "ling",
+"assunto": "Interpretação de poema",
+"dificuldade": "Fácil"
+},
+"v50-3": {
+"tema": "his",
+"assunto": "Arte contemporânea e representação de negros",
+"dificuldade": "Média"
+},
+"v50-4": {
+"tema": "ing",
+"assunto": "Anúncio publicitário",
+"dificuldade": "Média"
+},
+"v50-5": {
+"tema": "ing",
+"assunto": "Vocabulário em contexto",
+"dificuldade": "Fácil"
+},
+"v50-6": {
+"tema": "his",
+"assunto": "Sociedade açucareira",
+"dificuldade": "Média"
+},
+"v50-7": {
+"tema": "his",
+"assunto": "Lei dos Sexagenários em charge",
+"dificuldade": "Média"
+},
+"v50-8": {
+"tema": "soc",
+"assunto": "Raça como construção social",
+"dificuldade": "Média"
+},
+"v50-9": {
+"tema": "his",
+"assunto": "África do Sul após o apartheid",
+"dificuldade": "Média"
+},
 "v50-10": {
 "tema": "soc",
 "assunto": "Antonio Candido: direito à literatura",
@@ -14,6 +59,11 @@
 "assunto": "Interpretação de texto",
 "dificuldade": "Média"
 },
+"v50-13": {
+"tema": "mat",
+"assunto": "Matrizes e redes",
+"dificuldade": "Difícil"
+},
 "v50-14": {
 "tema": "gen",
 "assunto": "Heredogramas e herança ligada ao X",
@@ -24,6 +74,11 @@
 "assunto": "Milton Hatoum: Dois irmãos",
 "dificuldade": "Fácil"
 },
+"v50-16": {
+"tema": "lit",
+"assunto": "Milton Hatoum: Dois irmãos",
+"dificuldade": "Média"
+},
 "v50-17": {
 "tema": "gen",
 "assunto": "Mutação e radiação",
@@ -32,6 +87,11 @@
 "v50-18": {
 "tema": "gen",
 "assunto": "Biotecnologia e transgenia",
+"dificuldade": "Média"
+},
+"v50-19": {
+"tema": "qui",
+"assunto": "Vitaminas e solubilidade",
 "dificuldade": "Média"
 },
 "v50-20": {
@@ -64,6 +124,16 @@
 "assunto": "Espectro atômico do sódio",
 "dificuldade": "Difícil"
 },
+"v50-26": {
+"tema": "fis",
+"assunto": "Comprimento de onda e cor",
+"dificuldade": "Média"
+},
+"v50-27": {
+"tema": "fis",
+"assunto": "Empuxo e densidade",
+"dificuldade": "Fácil"
+},
 "v50-28": {
 "tema": "qui",
 "assunto": "Combustão completa e incompleta",
@@ -78,6 +148,21 @@
 "tema": "qui",
 "assunto": "Estequiometria e volume de gás",
 "dificuldade": "Fácil"
+},
+"v50-31": {
+"tema": "geom",
+"assunto": "Volume do cilindro e segmento circular",
+"dificuldade": "Difícil"
+},
+"v50-32": {
+"tema": "saude",
+"assunto": "Saneamento, vacinação e doenças",
+"dificuldade": "Média"
+},
+"v50-33": {
+"tema": "fin",
+"assunto": "Porcentagem e custo",
+"dificuldade": "Média"
 },
 "v50-34": {
 "tema": "dados",
@@ -139,51 +224,6 @@
 "assunto": "Crise de 1929",
 "dificuldade": "Fácil"
 },
-"v50-1": {
-"tema": "ling",
-"assunto": "Figuras de linguagem: metáfora",
-"dificuldade": "Fácil"
-},
-"v50-2": {
-"tema": "ling",
-"assunto": "Interpretação de poema",
-"dificuldade": "Fácil"
-},
-"v50-3": {
-"tema": "his",
-"assunto": "Arte contemporânea e representação de negros",
-"dificuldade": "Média"
-},
-"v50-4": {
-"tema": "ing",
-"assunto": "Anúncio publicitário",
-"dificuldade": "Média"
-},
-"v50-5": {
-"tema": "ing",
-"assunto": "Vocabulário em contexto",
-"dificuldade": "Fácil"
-},
-"v50-6": {
-"tema": "his",
-"assunto": "Sociedade açucareira",
-"dificuldade": "Média"
-},
-"v50-7": {
-"tema": "his",
-"assunto": "Lei dos Sexagenários em charge",
-"dificuldade": "Média"
-},
-"v50-8": {
-"tema": "soc",
-"assunto": "Raça como construção social",
-"dificuldade": "Média"
-},
-"v50-9": {
-"tema": "his",
-"assunto": "África do Sul após o apartheid",
-"dificuldade": "Média"
-},
 "v50-46": {
 "tema": "geo",
 "assunto": "Cafeicultura e ferrovias",
@@ -198,6 +238,21 @@
 "tema": "geom",
 "assunto": "Empacotamento em volume",
 "dificuldade": "Difícil"
+},
+"v50-49": {
+"tema": "geom",
+"assunto": "Trigonometria no triângulo retângulo",
+"dificuldade": "Média"
+},
+"v50-50": {
+"tema": "fis",
+"assunto": "Gráfico de posição por tempo",
+"dificuldade": "Fácil"
+},
+"v50-51": {
+"tema": "fis",
+"assunto": "Conservação da energia",
+"dificuldade": "Fácil"
 },
 "v50-52": {
 "tema": "soc",
@@ -229,10 +284,20 @@
 "assunto": "Associação de resistores",
 "dificuldade": "Média"
 },
+"v50-58": {
+"tema": "qui",
+"assunto": "Potencial de redução",
+"dificuldade": "Média"
+},
 "v50-59": {
 "tema": "mat",
 "assunto": "Função exponencial e inversa",
 "dificuldade": "Média"
+},
+"v50-60": {
+"tema": "mat",
+"assunto": "Sistema linear e retas",
+"dificuldade": "Fácil"
 },
 "v50-61": {
 "tema": "geo",
@@ -243,6 +308,11 @@
 "tema": "geo",
 "assunto": "Domínios morfoclimáticos",
 "dificuldade": "Fácil"
+},
+"v50-63": {
+"tema": "mat",
+"assunto": "Progressão geométrica e logaritmo",
+"dificuldade": "Difícil"
 },
 "v50-64": {
 "tema": "geo",
@@ -277,6 +347,21 @@
 "v50-70": {
 "tema": "geo",
 "assunto": "Correntes marítimas",
+"dificuldade": "Média"
+},
+"v50-71": {
+"tema": "fis",
+"assunto": "Equilíbrio térmico",
+"dificuldade": "Média"
+},
+"v50-72": {
+"tema": "fis",
+"assunto": "Máquina térmica e diagrama pV",
+"dificuldade": "Média"
+},
+"v50-73": {
+"tema": "fis",
+"assunto": "Ondas estacionárias",
 "dificuldade": "Média"
 },
 "v50-74": {

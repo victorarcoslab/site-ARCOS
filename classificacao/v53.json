@@ -1,4 +1,49 @@
 {
+"v53-1": {
+"tema": "qui",
+"assunto": "Condensação e solubilidade",
+"dificuldade": "Média"
+},
+"v53-2": {
+"tema": "qui",
+"assunto": "Entalpia de vaporização e potência",
+"dificuldade": "Média"
+},
+"v53-3": {
+"tema": "qui",
+"assunto": "Tabela periódica: metais alcalinos",
+"dificuldade": "Média"
+},
+"v53-4": {
+"tema": "qui",
+"assunto": "Polaridade e solubilidade",
+"dificuldade": "Fácil"
+},
+"v53-5": {
+"tema": "qui",
+"assunto": "Intermediário de reação",
+"dificuldade": "Fácil"
+},
+"v53-6": {
+"tema": "qui",
+"assunto": "Diluição e constante de Avogadro",
+"dificuldade": "Média"
+},
+"v53-7": {
+"tema": "qui",
+"assunto": "Decaimento radioativo",
+"dificuldade": "Difícil"
+},
+"v53-8": {
+"tema": "fis",
+"assunto": "Conservação da quantidade de movimento",
+"dificuldade": "Média"
+},
+"v53-9": {
+"tema": "qui",
+"assunto": "Oxirredução em compostos orgânicos",
+"dificuldade": "Média"
+},
 "v53-10": {
 "tema": "qui",
 "assunto": "Reações orgânicas de carbonilas",
@@ -7,6 +52,11 @@
 "v53-11": {
 "tema": "qui",
 "assunto": "Mudança de estado: liofilização",
+"dificuldade": "Média"
+},
+"v53-12": {
+"tema": "prob",
+"assunto": "Probabilidade e pH",
 "dificuldade": "Média"
 },
 "v53-13": {
@@ -18,6 +68,16 @@
 "tema": "fin",
 "assunto": "Porcentagem e inflação",
 "dificuldade": "Média"
+},
+"v53-15": {
+"tema": "mat",
+"assunto": "Progressão aritmética e comprimento da circunferência",
+"dificuldade": "Média"
+},
+"v53-16": {
+"tema": "geom",
+"assunto": "Área do paralelogramo",
+"dificuldade": "Fácil"
 },
 "v53-17": {
 "tema": "geom",
@@ -54,6 +114,11 @@
 "assunto": "Média ponderada",
 "dificuldade": "Média"
 },
+"v53-24": {
+"tema": "mat",
+"assunto": "Equações e distância na reta",
+"dificuldade": "Média"
+},
 "v53-25": {
 "tema": "ing",
 "assunto": "Interpretação de texto",
@@ -87,6 +152,11 @@
 "v53-31": {
 "tema": "ing",
 "assunto": "Interpretação de poema",
+"dificuldade": "Média"
+},
+"v53-32": {
+"tema": "lit",
+"assunto": "Drummond: Claro enigma",
 "dificuldade": "Média"
 },
 "v53-33": {
@@ -154,30 +224,35 @@
 "assunto": "Valor das conjunções: concessão",
 "dificuldade": "Média"
 },
-"v53-1": {
-"tema": "qui",
-"assunto": "Condensação e solubilidade",
+"v53-46": {
+"tema": "lit",
+"assunto": "Drummond: Claro enigma",
 "dificuldade": "Média"
 },
-"v53-3": {
-"tema": "qui",
-"assunto": "Tabela periódica: metais alcalinos",
+"v53-47": {
+"tema": "lit",
+"assunto": "Gregório de Matos e Noel Rosa",
 "dificuldade": "Média"
 },
-"v53-7": {
-"tema": "qui",
-"assunto": "Decaimento radioativo",
-"dificuldade": "Difícil"
-},
-"v53-9": {
-"tema": "qui",
-"assunto": "Oxirredução em compostos orgânicos",
+"v53-48": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
 "dificuldade": "Média"
 },
 "v53-49": {
 "tema": "bio",
 "assunto": "Reprodução dos fungos",
 "dificuldade": "Fácil"
+},
+"v53-50": {
+"tema": "eco",
+"assunto": "Desmatamento e queimada",
+"dificuldade": "Média"
+},
+"v53-51": {
+"tema": "bio",
+"assunto": "Crescimento de insetos",
+"dificuldade": "Média"
 },
 "v53-52": {
 "tema": "bio",
@@ -199,9 +274,19 @@
 "assunto": "Pareamento de bases do DNA",
 "dificuldade": "Fácil"
 },
+"v53-56": {
+"tema": "eco",
+"assunto": "Poluição dos rios e oxigênio dissolvido",
+"dificuldade": "Fácil"
+},
 "v53-57": {
 "tema": "saude",
 "assunto": "Células-tronco e resistência ao HIV",
+"dificuldade": "Média"
+},
+"v53-58": {
+"tema": "his",
+"assunto": "Povoamento da América e Luzia",
 "dificuldade": "Média"
 },
 "v53-59": {
@@ -209,9 +294,19 @@
 "assunto": "Peste Negra",
 "dificuldade": "Fácil"
 },
+"v53-60": {
+"tema": "his",
+"assunto": "Rotas comerciais medievais",
+"dificuldade": "Média"
+},
 "v53-61": {
 "tema": "his",
 "assunto": "Questão trabalhista no Brasil",
+"dificuldade": "Média"
+},
+"v53-62": {
+"tema": "his",
+"assunto": "Cartografia das navegações",
 "dificuldade": "Média"
 },
 "v53-63": {
@@ -223,76 +318,6 @@
 "tema": "his",
 "assunto": "Mesopotâmia",
 "dificuldade": "Fácil"
-},
-"v53-70": {
-"tema": "fis",
-"assunto": "Análise dimensional",
-"dificuldade": "Fácil"
-},
-"v53-73": {
-"tema": "fis",
-"assunto": "Velocidade de escape e atmosfera",
-"dificuldade": "Média"
-},
-"v53-75": {
-"tema": "ele",
-"assunto": "Associação de resistores",
-"dificuldade": "Difícil"
-},
-"v53-76": {
-"tema": "fis",
-"assunto": "Resolução angular e ordem de grandeza",
-"dificuldade": "Difícil"
-},
-"v53-85": {
-"tema": "geo",
-"assunto": "Redes de telecomunicação e geopolítica",
-"dificuldade": "Média"
-},
-"v53-86": {
-"tema": "geo",
-"assunto": "Desastres e vulnerabilidade social",
-"dificuldade": "Fácil"
-},
-"v53-87": {
-"tema": "geo",
-"assunto": "Gentrificação e segregação",
-"dificuldade": "Fácil"
-},
-"v53-46": {
-"tema": "lit",
-"assunto": "Drummond: Claro enigma",
-"dificuldade": "Média"
-},
-"v53-47": {
-"tema": "lit",
-"assunto": "Gregório de Matos e Noel Rosa",
-"dificuldade": "Média"
-},
-"v53-48": {
-"tema": "ing",
-"assunto": "Interpretação de texto",
-"dificuldade": "Média"
-},
-"v53-56": {
-"tema": "eco",
-"assunto": "Poluição dos rios e oxigênio dissolvido",
-"dificuldade": "Fácil"
-},
-"v53-58": {
-"tema": "his",
-"assunto": "Povoamento da América e Luzia",
-"dificuldade": "Média"
-},
-"v53-60": {
-"tema": "his",
-"assunto": "Rotas comerciais medievais",
-"dificuldade": "Média"
-},
-"v53-62": {
-"tema": "his",
-"assunto": "Cartografia das navegações",
-"dificuldade": "Média"
 },
 "v53-65": {
 "tema": "his",
@@ -314,10 +339,55 @@
 "assunto": "Revolução do impresso e revolução eletrônica",
 "dificuldade": "Média"
 },
+"v53-69": {
+"tema": "fis",
+"assunto": "Gravitação e órbita circular",
+"dificuldade": "Difícil"
+},
+"v53-70": {
+"tema": "fis",
+"assunto": "Análise dimensional",
+"dificuldade": "Fácil"
+},
+"v53-71": {
+"tema": "fis",
+"assunto": "Ondas e logaritmo",
+"dificuldade": "Média"
+},
 "v53-72": {
 "tema": "fis",
 "assunto": "Velocidade média",
 "dificuldade": "Média"
+},
+"v53-73": {
+"tema": "fis",
+"assunto": "Velocidade de escape e atmosfera",
+"dificuldade": "Média"
+},
+"v53-74": {
+"tema": "fis",
+"assunto": "Conservação da energia e elástico",
+"dificuldade": "Média"
+},
+"v53-75": {
+"tema": "ele",
+"assunto": "Associação de resistores",
+"dificuldade": "Difícil"
+},
+"v53-76": {
+"tema": "fis",
+"assunto": "Resolução angular e ordem de grandeza",
+"dificuldade": "Difícil"
+},
+"v53-77": {
+"tema": "ele",
+"assunto": "Campo do solenoide e força magnética",
+"dificuldade": "Média"
+},
+"v53-78": {
+"tema": "fis",
+"assunto": "Lançamento horizontal",
+"dificuldade": "Fácil"
 },
 "v53-79": {
 "tema": "fis",
@@ -348,6 +418,26 @@
 "tema": "geo",
 "assunto": "Agricultura familiar e agronegócio",
 "dificuldade": "Fácil"
+},
+"v53-85": {
+"tema": "geo",
+"assunto": "Redes de telecomunicação e geopolítica",
+"dificuldade": "Média"
+},
+"v53-86": {
+"tema": "geo",
+"assunto": "Desastres e vulnerabilidade social",
+"dificuldade": "Fácil"
+},
+"v53-87": {
+"tema": "geo",
+"assunto": "Gentrificação e segregação",
+"dificuldade": "Fácil"
+},
+"v53-88": {
+"tema": "geo",
+"assunto": "Diplomacia brasileira e Oriente Médio",
+"dificuldade": "Média"
 },
 "v53-89": {
 "tema": "geo",

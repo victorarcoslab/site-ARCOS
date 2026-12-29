@@ -1,8 +1,63 @@
 {
+"v54-1": {
+"tema": "his",
+"assunto": "Arqueologia e carbono-14",
+"dificuldade": "Média"
+},
+"v54-2": {
+"tema": "geo",
+"assunto": "Neoliberalismo",
+"dificuldade": "Média"
+},
+"v54-3": {
+"tema": "geo",
+"assunto": "Climas e agentes do relevo",
+"dificuldade": "Média"
+},
+"v54-4": {
+"tema": "geo",
+"assunto": "Inversão térmica",
+"dificuldade": "Fácil"
+},
+"v54-5": {
+"tema": "geo",
+"assunto": "Refugiados",
+"dificuldade": "Fácil"
+},
+"v54-6": {
+"tema": "geo",
+"assunto": "Deriva continental",
+"dificuldade": "Fácil"
+},
+"v54-7": {
+"tema": "geo",
+"assunto": "Desperdício de alimentos e fome",
+"dificuldade": "Fácil"
+},
+"v54-8": {
+"tema": "geo",
+"assunto": "Exportações brasileiras",
+"dificuldade": "Média"
+},
+"v54-9": {
+"tema": "geo",
+"assunto": "Clima e gráfico de temperaturas",
+"dificuldade": "Média"
+},
 "v54-10": {
 "tema": "geo",
 "assunto": "Escritórios e centralidades em São Paulo",
 "dificuldade": "Média"
+},
+"v54-11": {
+"tema": "geo",
+"assunto": "Relevo do litoral paulista",
+"dificuldade": "Fácil"
+},
+"v54-12": {
+"tema": "geo",
+"assunto": "Gradiente térmico e chuva orográfica",
+"dificuldade": "Difícil"
 },
 "v54-13": {
 "tema": "fis",
@@ -14,55 +69,20 @@
 "assunto": "Leitura de gráfico e proporção",
 "dificuldade": "Média"
 },
-"v54-37": {
-"tema": "qui",
-"assunto": "Cinética química",
-"dificuldade": "Média"
-},
 "v54-15": {
 "tema": "fis",
 "assunto": "Movimento circular e frequência",
 "dificuldade": "Difícil"
 },
-"v54-22": {
+"v54-16": {
 "tema": "fis",
-"assunto": "Primeira lei da termodinâmica",
+"assunto": "Energia mecânica e trabalho do peso",
 "dificuldade": "Média"
 },
-"v54-38": {
-"tema": "qui",
-"assunto": "Pilhas e número de oxidação",
+"v54-17": {
+"tema": "fis",
+"assunto": "Colisão inelástica e conservação da energia",
 "dificuldade": "Média"
-},
-"v54-45": {
-"tema": "qui",
-"assunto": "Gases e estrutura da semente",
-"dificuldade": "Difícil"
-},
-"v54-25": {
-"tema": "eco",
-"assunto": "Cadeias alimentares",
-"dificuldade": "Fácil"
-},
-"v54-33": {
-"tema": "gen",
-"assunto": "Heredograma e probabilidade",
-"dificuldade": "Difícil"
-},
-"v54-43": {
-"tema": "qui",
-"assunto": "Estados físicos da matéria",
-"dificuldade": "Fácil"
-},
-"v54-24": {
-"tema": "ele",
-"assunto": "Potência elétrica do chuveiro",
-"dificuldade": "Média"
-},
-"v54-28": {
-"tema": "bio",
-"assunto": "Grupos de plantas",
-"dificuldade": "Fácil"
 },
 "v54-18": {
 "tema": "ele",
@@ -74,109 +94,144 @@
 "assunto": "Lentes convergentes",
 "dificuldade": "Fácil"
 },
+"v54-20": {
+"tema": "ele",
+"assunto": "Potência elétrica e resistência interna",
+"dificuldade": "Média"
+},
+"v54-21": {
+"tema": "fis",
+"assunto": "Calorimetria e mudança de estado",
+"dificuldade": "Média"
+},
+"v54-22": {
+"tema": "fis",
+"assunto": "Primeira lei da termodinâmica",
+"dificuldade": "Média"
+},
+"v54-23": {
+"tema": "fis",
+"assunto": "Lente plano-convexa",
+"dificuldade": "Média"
+},
+"v54-24": {
+"tema": "ele",
+"assunto": "Potência elétrica do chuveiro",
+"dificuldade": "Média"
+},
+"v54-25": {
+"tema": "eco",
+"assunto": "Cadeias alimentares",
+"dificuldade": "Fácil"
+},
+"v54-26": {
+"tema": "eco",
+"assunto": "Biomas brasileiros",
+"dificuldade": "Média"
+},
+"v54-27": {
+"tema": "eco",
+"assunto": "Efeito estufa",
+"dificuldade": "Média"
+},
+"v54-28": {
+"tema": "bio",
+"assunto": "Grupos de plantas",
+"dificuldade": "Fácil"
+},
 "v54-29": {
 "tema": "saude",
 "assunto": "Esquistossomose",
 "dificuldade": "Fácil"
+},
+"v54-30": {
+"tema": "bio",
+"assunto": "Hormônios da gravidez",
+"dificuldade": "Média"
 },
 "v54-31": {
 "tema": "qui",
 "assunto": "Acidificação dos oceanos",
 "dificuldade": "Fácil"
 },
-"v54-6": {
-"tema": "geo",
-"assunto": "Deriva continental",
-"dificuldade": "Fácil"
+"v54-32": {
+"tema": "bio",
+"assunto": "Cladograma dos cordados",
+"dificuldade": "Difícil"
 },
-"v54-2": {
-"tema": "geo",
-"assunto": "Neoliberalismo",
+"v54-33": {
+"tema": "gen",
+"assunto": "Heredograma e probabilidade",
+"dificuldade": "Difícil"
+},
+"v54-34": {
+"tema": "saude",
+"assunto": "Vacinas e imunidade ativa",
 "dificuldade": "Média"
 },
-"v54-4": {
-"tema": "geo",
-"assunto": "Inversão térmica",
+"v54-35": {
+"tema": "qui",
+"assunto": "Íon hidrônio",
 "dificuldade": "Fácil"
 },
-"v54-1": {
-"tema": "his",
-"assunto": "Arqueologia e carbono-14",
+"v54-36": {
+"tema": "qui",
+"assunto": "Densidade",
 "dificuldade": "Média"
 },
-"v54-8": {
-"tema": "geo",
-"assunto": "Exportações brasileiras",
+"v54-37": {
+"tema": "qui",
+"assunto": "Cinética química",
 "dificuldade": "Média"
 },
-"v54-5": {
-"tema": "geo",
-"assunto": "Refugiados",
+"v54-38": {
+"tema": "qui",
+"assunto": "Pilhas e número de oxidação",
+"dificuldade": "Média"
+},
+"v54-39": {
+"tema": "qui",
+"assunto": "Peptídeos e sequência de aminoácidos",
+"dificuldade": "Difícil"
+},
+"v54-40": {
+"tema": "qui",
+"assunto": "Solubilidade e separação de misturas",
+"dificuldade": "Média"
+},
+"v54-41": {
+"tema": "qui",
+"assunto": "Forças intermoleculares e ponto de ebulição",
+"dificuldade": "Média"
+},
+"v54-42": {
+"tema": "qui",
+"assunto": "Estequiometria",
+"dificuldade": "Média"
+},
+"v54-43": {
+"tema": "qui",
+"assunto": "Estados físicos da matéria",
 "dificuldade": "Fácil"
 },
-"v54-7": {
-"tema": "geo",
-"assunto": "Desperdício de alimentos e fome",
-"dificuldade": "Fácil"
+"v54-44": {
+"tema": "qui",
+"assunto": "Polímeros e monômeros",
+"dificuldade": "Difícil"
 },
-"v54-50": {
+"v54-45": {
+"tema": "qui",
+"assunto": "Gases e estrutura da semente",
+"dificuldade": "Difícil"
+},
+"v54-46": {
 "tema": "mat",
-"assunto": "Progressão geométrica e ordem de grandeza",
-"dificuldade": "Média"
-},
-"v54-89": {
-"tema": "his",
-"assunto": "Guerra do Paraguai",
-"dificuldade": "Média"
-},
-"v54-57": {
-"tema": "ling",
-"assunto": "Ambiguidade em cartum",
+"assunto": "Sistema de equações",
 "dificuldade": "Fácil"
 },
-"v54-61": {
-"tema": "ling",
-"assunto": "Vocabulário em contexto",
-"dificuldade": "Média"
-},
-"v54-67": {
-"tema": "ling",
-"assunto": "Valor dos advérbios",
-"dificuldade": "Média"
-},
-"v54-77": {
-"tema": "ing",
-"assunto": "Referência no texto",
-"dificuldade": "Média"
-},
-"v54-83": {
-"tema": "his",
-"assunto": "Revolução Cultural Chinesa",
-"dificuldade": "Média"
-},
-"v54-90": {
-"tema": "his",
-"assunto": "Autodeterminação dos povos e Primeira Guerra",
-"dificuldade": "Média"
-},
-"v54-70": {
-"tema": "lit",
-"assunto": "Guimarães Rosa: Sagarana",
-"dificuldade": "Média"
-},
-"v54-88": {
-"tema": "his",
-"assunto": "Fim do apartheid",
-"dificuldade": "Fácil"
-},
-"v54-76": {
-"tema": "ing",
-"assunto": "Interpretação de texto",
-"dificuldade": "Média"
-},
-"v54-75": {
-"tema": "ing",
-"assunto": "Interpretação de texto",
+"v54-47": {
+"tema": "mat",
+"assunto": "Função composta",
 "dificuldade": "Média"
 },
 "v54-48": {
@@ -184,54 +239,59 @@
 "assunto": "Função quadrática",
 "dificuldade": "Média"
 },
-"v54-84": {
-"tema": "his",
-"assunto": "Ditadura militar: crise e abertura",
-"dificuldade": "Média"
-},
-"v54-85": {
-"tema": "his",
-"assunto": "Revolução Industrial e cercamentos",
+"v54-49": {
+"tema": "dados",
+"assunto": "Interpretação de gráfico de linhas",
 "dificuldade": "Fácil"
 },
-"v54-81": {
-"tema": "his",
-"assunto": "Mulheres na Idade Média",
-"dificuldade": "Fácil"
-},
-"v54-66": {
-"tema": "lit",
-"assunto": "José de Alencar e a língua brasileira",
-"dificuldade": "Média"
-},
-"v54-62": {
-"tema": "ling",
-"assunto": "Pressupostos em anúncio",
-"dificuldade": "Fácil"
-},
-"v54-71": {
-"tema": "lit",
-"assunto": "Machado de Assis: Memórias póstumas de Brás Cubas",
-"dificuldade": "Média"
-},
-"v54-74": {
-"tema": "ing",
-"assunto": "Sentido de expressão no contexto",
-"dificuldade": "Média"
-},
-"v54-86": {
-"tema": "his",
-"assunto": "Alegoria da República",
-"dificuldade": "Média"
-},
-"v54-46": {
+"v54-50": {
 "tema": "mat",
-"assunto": "Sistema de equações",
+"assunto": "Progressão geométrica e ordem de grandeza",
+"dificuldade": "Média"
+},
+"v54-51": {
+"tema": "geom",
+"assunto": "Volume e soma de progressão aritmética",
+"dificuldade": "Média"
+},
+"v54-52": {
+"tema": "geom",
+"assunto": "Área do trapézio e Pitágoras",
+"dificuldade": "Média"
+},
+"v54-53": {
+"tema": "mat",
+"assunto": "Logaritmos",
+"dificuldade": "Média"
+},
+"v54-54": {
+"tema": "geom",
+"assunto": "Comprimento de arco e rotação",
+"dificuldade": "Difícil"
+},
+"v54-55": {
+"tema": "prob",
+"assunto": "Probabilidade e contagem",
+"dificuldade": "Média"
+},
+"v54-56": {
+"tema": "dados",
+"assunto": "Correlação entre índices",
+"dificuldade": "Média"
+},
+"v54-57": {
+"tema": "ling",
+"assunto": "Ambiguidade em cartum",
 "dificuldade": "Fácil"
 },
-"v54-65": {
-"tema": "lit",
-"assunto": "Eça de Queirós: A relíquia",
+"v54-58": {
+"tema": "ling",
+"assunto": "Interpretação de texto",
+"dificuldade": "Média"
+},
+"v54-59": {
+"tema": "ling",
+"assunto": "Sujeito oculto",
 "dificuldade": "Média"
 },
 "v54-60": {
@@ -239,39 +299,14 @@
 "assunto": "Neologismos e interpretação de texto",
 "dificuldade": "Fácil"
 },
-"v54-72": {
-"tema": "lit",
-"assunto": "Machado de Assis: Memórias póstumas de Brás Cubas",
+"v54-61": {
+"tema": "ling",
+"assunto": "Vocabulário em contexto",
 "dificuldade": "Média"
 },
-"v54-80": {
-"tema": "his",
-"assunto": "Arquitetura e expansão romana",
-"dificuldade": "Fácil"
-},
-"v54-82": {
-"tema": "his",
-"assunto": "Lasar Segall e refugiados",
-"dificuldade": "Média"
-},
-"v54-73": {
-"tema": "ing",
-"assunto": "Interpretação de texto",
-"dificuldade": "Média"
-},
-"v54-79": {
-"tema": "ing",
-"assunto": "Política imigratória dos Estados Unidos",
-"dificuldade": "Média"
-},
-"v54-87": {
-"tema": "his",
-"assunto": "Independência dos Estados Unidos e Revolução Francesa",
-"dificuldade": "Média"
-},
-"v54-78": {
-"tema": "ing",
-"assunto": "Localização de informação",
+"v54-62": {
+"tema": "ling",
+"assunto": "Pressupostos em anúncio",
 "dificuldade": "Fácil"
 },
 "v54-63": {
@@ -284,14 +319,134 @@
 "assunto": "Machado de Assis e Graciliano Ramos na crítica",
 "dificuldade": "Média"
 },
-"v54-58": {
+"v54-65": {
+"tema": "lit",
+"assunto": "Eça de Queirós: A relíquia",
+"dificuldade": "Média"
+},
+"v54-66": {
+"tema": "lit",
+"assunto": "José de Alencar e a língua brasileira",
+"dificuldade": "Média"
+},
+"v54-67": {
 "tema": "ling",
+"assunto": "Valor dos advérbios",
+"dificuldade": "Média"
+},
+"v54-68": {
+"tema": "lit",
+"assunto": "Drummond e Fernando Pessoa",
+"dificuldade": "Difícil"
+},
+"v54-69": {
+"tema": "lit",
+"assunto": "Oxímoro",
+"dificuldade": "Média"
+},
+"v54-70": {
+"tema": "lit",
+"assunto": "Guimarães Rosa: Sagarana",
+"dificuldade": "Média"
+},
+"v54-71": {
+"tema": "lit",
+"assunto": "Machado de Assis: Memórias póstumas de Brás Cubas",
+"dificuldade": "Média"
+},
+"v54-72": {
+"tema": "lit",
+"assunto": "Machado de Assis: Memórias póstumas de Brás Cubas",
+"dificuldade": "Média"
+},
+"v54-73": {
+"tema": "ing",
 "assunto": "Interpretação de texto",
 "dificuldade": "Média"
 },
-"v54-59": {
-"tema": "ling",
-"assunto": "Sujeito oculto",
+"v54-74": {
+"tema": "ing",
+"assunto": "Sentido de expressão no contexto",
+"dificuldade": "Média"
+},
+"v54-75": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
+"dificuldade": "Média"
+},
+"v54-76": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
+"dificuldade": "Média"
+},
+"v54-77": {
+"tema": "ing",
+"assunto": "Referência no texto",
+"dificuldade": "Média"
+},
+"v54-78": {
+"tema": "ing",
+"assunto": "Localização de informação",
+"dificuldade": "Fácil"
+},
+"v54-79": {
+"tema": "ing",
+"assunto": "Política imigratória dos Estados Unidos",
+"dificuldade": "Média"
+},
+"v54-80": {
+"tema": "his",
+"assunto": "Arquitetura e expansão romana",
+"dificuldade": "Fácil"
+},
+"v54-81": {
+"tema": "his",
+"assunto": "Mulheres na Idade Média",
+"dificuldade": "Fácil"
+},
+"v54-82": {
+"tema": "his",
+"assunto": "Lasar Segall e refugiados",
+"dificuldade": "Média"
+},
+"v54-83": {
+"tema": "his",
+"assunto": "Revolução Cultural Chinesa",
+"dificuldade": "Média"
+},
+"v54-84": {
+"tema": "his",
+"assunto": "Ditadura militar: crise e abertura",
+"dificuldade": "Média"
+},
+"v54-85": {
+"tema": "his",
+"assunto": "Revolução Industrial e cercamentos",
+"dificuldade": "Fácil"
+},
+"v54-86": {
+"tema": "his",
+"assunto": "Alegoria da República",
+"dificuldade": "Média"
+},
+"v54-87": {
+"tema": "his",
+"assunto": "Independência dos Estados Unidos e Revolução Francesa",
+"dificuldade": "Média"
+},
+"v54-88": {
+"tema": "his",
+"assunto": "Fim do apartheid",
+"dificuldade": "Fácil"
+},
+"v54-89": {
+"tema": "his",
+"assunto": "Guerra do Paraguai",
+"dificuldade": "Média"
+},
+"v54-90": {
+"tema": "his",
+"assunto": "Autodeterminação dos povos e Primeira Guerra",
 "dificuldade": "Média"
 }
 }
