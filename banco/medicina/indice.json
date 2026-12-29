@@ -4,7 +4,8 @@
     "000002.json",
     "000003.json",
     "000004.json",
-    "000005.json"
+    "000005.json",
+    "000006.json"
   ],
   "ids": [
     "inep-enem-2024-regular-d2-azul7-115",
@@ -46,7 +47,17 @@
     "inep-enem-2024-regular-d2-azul7-107",
     "inep-enem-2024-regular-d2-azul7-108",
     "inep-enem-2024-regular-d2-azul7-109",
-    "inep-enem-2024-regular-d2-azul7-110"
+    "inep-enem-2024-regular-d2-azul7-110",
+    "inep-enem-2024-regular-d2-azul7-111",
+    "inep-enem-2024-regular-d2-azul7-112",
+    "inep-enem-2024-regular-d2-azul7-113",
+    "inep-enem-2024-regular-d2-azul7-114",
+    "fuvest-usp-2026-f2-d2-b01",
+    "fuvest-usp-2026-f2-d2-b02",
+    "fuvest-usp-2026-f2-d2-b03",
+    "fuvest-usp-2026-f2-d2-f01",
+    "fuvest-usp-2026-f2-d2-f02",
+    "fuvest-usp-2026-f2-d2-f03"
   ],
   "pendencias": [
     {
@@ -128,36 +139,23 @@
     }
   ],
   "retomada": {
-    "ano": 2024,
-    "edicao": "2024",
-    "instituicao": "Enem",
-    "etapa": "Aplicação regular · 2º dia",
-    "caderno": "7 azul",
-    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
-    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
-    "ultimaQuestao": 110,
-    "proximaQuestao": 111,
-    "fimBloco": 114,
-    "intervalosAnterioresSemRegistro": [
-      [
-        111,
-        114
-      ]
-    ],
-    "observacao": "Concluir as questões 111 a 114 do azul. Os intervalos 91 a 110 e 115 a 135 foram conferidos nas quatro cores, com a 129 anulada fora do treino. As demais disciplinas comuns ficam com Administração. Depois, priorizar Biologia da FUVEST e alternar com Unicamp, Unesp, UERJ e outros vestibulares.",
-    "proximaPagina": 7,
-    "proximoCaderno": {
-      "instituicao": "USP",
-      "banca": "FUVEST",
-      "ano": 2025,
-      "edicao": "2026",
-      "etapa": "2ª fase · 2º dia",
-      "disciplina": "Biologia",
-      "inicioBloco": "B01",
-      "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-prova.pdf",
-      "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-respostas-esperadas-biologia.pdf",
-      "observacao": "Prova e respostas esperadas localizadas. Nenhum item importado. Conferir a seleção da carreira, os subitens discursivos e eventuais retificações antes de incluir."
-    }
+    "ano": 2025,
+    "edicao": "2026",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "2ª fase · 2º dia",
+    "caderno": "B-W · compilação oficial das disciplinas específicas",
+    "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-prova.pdf",
+    "carreira": "111 Medicina",
+    "fonteCarreira": "https://www.fuvest.br/wp-content/uploads/fuvest2026_guia-carreiras.pdf#page=9",
+    "disciplina": "Química",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-respostas-esperadas-quimica.pdf",
+    "ultimaQuestao": "F03",
+    "proximaQuestao": "Q01",
+    "fimBloco": "Q03",
+    "intervalosAnterioresSemRegistro": [],
+    "observacao": "Conferir Q01 a Q03. A carreira 111 recebe as três primeiras questões de cada disciplina B-F-G-Q. B01–B03 e F01–F03 já cadastradas. Reservar Geografia comum para Administração, sinalizando o uso em Medicina quando pertinente. ENEM regular 2024, Natureza, concluído com a anulada fora do treino. Depois de Química, priorizar o caderno de Ciências Biológicas e Saúde da Unicamp e alternar com Unesp, UERJ e outros vestibulares.",
+    "proximaPagina": 38
   },
   "idsCanonicos": {
     "inep-enem-2024-regular-d2-azul7-115": "inep-enem-2024-regular-d2-cn-ameba-citocalasina",
@@ -199,7 +197,17 @@
     "inep-enem-2024-regular-d2-azul7-107": "inep-enem-2024-regular-d2-cn-nitrito-acido-gastrico",
     "inep-enem-2024-regular-d2-azul7-108": "inep-enem-2024-regular-d2-cn-agrofloresta-sucessao-ecologica",
     "inep-enem-2024-regular-d2-azul7-109": "inep-enem-2024-regular-d2-cn-fibras-brancas-salto-altura",
-    "inep-enem-2024-regular-d2-azul7-110": "inep-enem-2024-regular-d2-cn-falsa-coral-mimetismo-batesiano"
+    "inep-enem-2024-regular-d2-azul7-110": "inep-enem-2024-regular-d2-cn-falsa-coral-mimetismo-batesiano",
+    "inep-enem-2024-regular-d2-azul7-111": "inep-enem-2024-regular-d2-cn-crustaceos-ecdise",
+    "inep-enem-2024-regular-d2-azul7-112": "inep-enem-2024-regular-d2-cn-daltonismo-heredograma-x",
+    "inep-enem-2024-regular-d2-azul7-113": "inep-enem-2024-regular-d2-cn-nitrificacao-oxidacao-carbono",
+    "inep-enem-2024-regular-d2-azul7-114": "inep-enem-2024-regular-d2-cn-combustao-emissoes-razao-ar-combustivel",
+    "fuvest-usp-2026-f2-d2-b01": "fuvest-usp-2026-f2-d2-ectotermia-aquecimento-oceanos",
+    "fuvest-usp-2026-f2-d2-b02": "fuvest-usp-2026-f2-d2-hidrocarbonetos-membranas-detoxificacao",
+    "fuvest-usp-2026-f2-d2-b03": "fuvest-usp-2026-f2-d2-pesqueira-chuvas-milho-caatinga",
+    "fuvest-usp-2026-f2-d2-f01": "fuvest-usp-2026-f2-d2-pipoca-arrasto-velocidade-terminal",
+    "fuvest-usp-2026-f2-d2-f02": "fuvest-usp-2026-f2-d2-particula-alfa-alcance-campo-eletrico",
+    "fuvest-usp-2026-f2-d2-f03": "fuvest-usp-2026-f2-d2-stirling-conversao-energia-solar"
   },
   "equivalencias": {
     "inep-enem-2024-regular-d2-amarelo5-91": "inep-enem-2024-regular-d2-azul7-115",
@@ -321,7 +329,19 @@
     "inep-enem-2024-regular-d2-verde8-98": "inep-enem-2024-regular-d2-azul7-109",
     "inep-enem-2024-regular-d2-amarelo5-133": "inep-enem-2024-regular-d2-azul7-110",
     "inep-enem-2024-regular-d2-cinza6-105": "inep-enem-2024-regular-d2-azul7-110",
-    "inep-enem-2024-regular-d2-verde8-91": "inep-enem-2024-regular-d2-azul7-110"
+    "inep-enem-2024-regular-d2-verde8-91": "inep-enem-2024-regular-d2-azul7-110",
+    "inep-enem-2024-regular-d2-amarelo5-134": "inep-enem-2024-regular-d2-azul7-111",
+    "inep-enem-2024-regular-d2-cinza6-106": "inep-enem-2024-regular-d2-azul7-111",
+    "inep-enem-2024-regular-d2-verde8-92": "inep-enem-2024-regular-d2-azul7-111",
+    "inep-enem-2024-regular-d2-amarelo5-135": "inep-enem-2024-regular-d2-azul7-112",
+    "inep-enem-2024-regular-d2-cinza6-107": "inep-enem-2024-regular-d2-azul7-112",
+    "inep-enem-2024-regular-d2-verde8-93": "inep-enem-2024-regular-d2-azul7-112",
+    "inep-enem-2024-regular-d2-amarelo5-122": "inep-enem-2024-regular-d2-azul7-113",
+    "inep-enem-2024-regular-d2-cinza6-124": "inep-enem-2024-regular-d2-azul7-113",
+    "inep-enem-2024-regular-d2-verde8-103": "inep-enem-2024-regular-d2-azul7-113",
+    "inep-enem-2024-regular-d2-amarelo5-123": "inep-enem-2024-regular-d2-azul7-114",
+    "inep-enem-2024-regular-d2-cinza6-125": "inep-enem-2024-regular-d2-azul7-114",
+    "inep-enem-2024-regular-d2-verde8-104": "inep-enem-2024-regular-d2-azul7-114"
   },
   "revisoes": {
     "inep-enem-2024-regular-d2-cn-115-135": {
@@ -359,6 +379,29 @@
       ],
       "paginaGabarito": 1,
       "observacao": "Conferidos os itens 101 a 110 do azul e as correspondências nas três outras cores. Figuras de acústica, aquecimento solar e arboviroses na página 5 e fotos de serpentes na página 7 do azul. Rechecadas as respostas dos 30 itens anteriores nas quatro cores, sem alterações. Permanece anulada a questão 129 azul, 102 amarela, 100 cinza e 124 verde."
+    },
+    "inep-enem-2024-regular-d2-cn-111-114": {
+      "conferidoEm": "2026-12-28",
+      "fonte": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2024",
+      "gabaritos": [
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf"
+      ],
+      "paginaGabarito": 1,
+      "observacao": "Correspondências do azul 111–114, na ordem: amarelo 134, 135, 122, 123, cinza 106, 107, 124, 125 e verde 92, 93, 103, 104. Os quatro gabaritos mantêm as respostas dos 40 registros anteriores. Bloco 91–135 completo com 44 questões válidas e uma anulada (129 azul, 102 amarela, 100 cinza, 124 verde). As demais disciplinas comuns ficam com Administração."
+    },
+    "fuvest-usp-2026-f2-d2-b01-b03-f01-f03": {
+      "conferidoEm": "2026-12-28",
+      "fonte": "https://www.fuvest.br/acervo-vestibular-2026/",
+      "fonteCarreira": "https://www.fuvest.br/wp-content/uploads/fuvest2026_guia-carreiras.pdf#page=9",
+      "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-prova.pdf",
+      "gabaritos": [
+        "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-respostas-esperadas-biologia.pdf",
+        "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-respostas-esperadas-fisica.pdf"
+      ],
+      "observacao": "O Guia de Carreiras, p. 9, indica B-F-G-Q para Medicina (111). A capa da compilação determina as três primeiras questões de cada disciplina para essa combinação. B01 e B02 na p. 3, B03 na p. 5, F01 e F02 na p. 10 e F03 na p. 12. Respostas esperadas de 15/12/2025 nas páginas 2 a 4 de cada disciplina. O acervo oficial não indica retificação dessas respostas. A retificação dos gabaritos de 26/11/2025 refere-se à primeira fase."
     }
   }
 }
