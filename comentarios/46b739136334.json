@@ -231,6 +231,38 @@
   },
   "em": "2026-12-29"
  },
+ "46b739136334-82": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "C": "Certa. Na planta há cinco pontos de luz em círculo (B, C, D, E e F), dois em retângulo (A e G) e um quadro. Os dois interruptores do ponto C, pintados de preto, são os paralelos. As demais contagens também batem com a tabela.",
+   "E": "Errada. Conferindo símbolo por símbolo, nenhuma quantidade diverge. O erro comum é contar os interruptores paralelos do dormitório como simples."
+  }
+ },
+ "46b739136334-83": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "C": "Errada. A maioria dos nomes está certa, mas dois estão trocados: o 2 e o 6.",
+   "E": "Certa. O item é falso. O 6 recebe a água que desce do extravasor (5), então é a tubulação de limpeza, que vai para o descarte. O 2 é a saída para o consumo."
+  }
+ },
+ "46b739136334-84": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "C": "Certa. A boia fecha a entrada quando a caixa enche. Se ela falhar, a água que sobra sai pelo extravasor, que fica acima do nível normal.",
+   "E": "Errada. O nome popular, a posição e a função estão corretos. Quem controla a entrada é a boia, e o item diz isso."
+  }
+ },
+ "46b739136334-85": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "C": "Certa. Na simbologia tradicional de projetos elétricos, o triângulo é a tomada. Dentro de um quadrado, indica que ela fica no piso.",
+   "E": "Errada. Sem o quadrado, o triângulo seria uma tomada de parede. É o quadrado que muda o sentido para piso."
+  }
+ },
  "46b739136334-86": {
   "resposta": "C",
   "motivos": {

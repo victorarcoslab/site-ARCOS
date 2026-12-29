@@ -29,6 +29,11 @@
 "assunto": "Organização discursiva",
 "dificuldade": "Média"
 },
+"91ef6cf5b7fa-7": {
+"tema": "Português",
+"assunto": "Tipos de argumento",
+"dificuldade": "Fácil"
+},
 "91ef6cf5b7fa-8": {
 "tema": "Português",
 "assunto": "Organização discursiva",
@@ -159,6 +164,16 @@
 "assunto": "Lógica proposicional e quantificadores",
 "dificuldade": "Média"
 },
+"91ef6cf5b7fa-34": {
+"tema": "Matemática",
+"assunto": "Conjuntos",
+"dificuldade": "Média"
+},
+"91ef6cf5b7fa-35": {
+"tema": "Matemática",
+"assunto": "Sequências e plano cartesiano",
+"dificuldade": "Média"
+},
 "91ef6cf5b7fa-36": {
 "tema": "Raciocínio lógico e matemático",
 "assunto": "Estatística",
@@ -209,6 +224,11 @@
 "assunto": "Proporcionalidade e medidas",
 "dificuldade": "Média"
 },
+"91ef6cf5b7fa-46": {
+"tema": "Matemática",
+"assunto": "Polígonos regulares",
+"dificuldade": "Média"
+},
 "91ef6cf5b7fa-47": {
 "tema": "Raciocínio lógico e matemático",
 "assunto": "Contagem",
@@ -218,6 +238,11 @@
 "tema": "Raciocínio lógico e matemático",
 "assunto": "Probabilidade",
 "dificuldade": "Fácil"
+},
+"91ef6cf5b7fa-49": {
+"tema": "Raciocínio lógico",
+"assunto": "Verdades e mentiras",
+"dificuldade": "Média"
 },
 "91ef6cf5b7fa-50": {
 "tema": "Raciocínio lógico e matemático",

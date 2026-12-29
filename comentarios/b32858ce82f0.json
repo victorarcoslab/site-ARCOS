@@ -519,6 +519,16 @@
   },
   "em": "2026-12-29"
  },
+ "b32858ce82f0-57": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. São as medidas na escala 1:200, quatro vezes menores.",
+   "B": "Errada. São as medidas na escala 1:100, em que cada metro vira 1 cm.",
+   "C": "Errada. Soma 5 a cada lado. A escala divide as medidas, e não soma.",
+   "D": "Certa. Na escala 1:50, cada metro vira 2 cm (100 cm ÷ 50). Então 8 m viram 16 cm, e 15 m viram 30 cm."
+  }
+ },
  "b32858ce82f0-58": {
   "resposta": "C",
   "motivos": {

@@ -384,6 +384,17 @@
   },
   "em": "2026-12-28"
  },
+ "84cd04d89c4c-38": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. Os valores estão trocados. E ela se contradiz: escolhe X, mas dá a X o VPL menor.",
+   "B": "Certa. Trazendo cada ano ao presente com 20%, X soma 761.040,38 e Y soma 785.390,95. Tirando os investimentos de 550 mil e 600 mil, o VPL de X é 211.040,38, e o de Y, 185.390,95. O maior é o de X.",
+   "C": "Errada. Troca os VPL das duas alternativas e por isso escolhe Y.",
+   "D": "Errada. Os valores não saem da conta. E ela escolhe Y mesmo dando a Y o VPL menor.",
+   "E": "Errada. Os valores não saem da conta. O VPL de Y é 185.390,95, menor que o de X."
+  }
+ },
  "84cd04d89c4c-39": {
   "resposta": "A",
   "motivos": {

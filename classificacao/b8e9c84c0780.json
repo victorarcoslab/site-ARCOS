@@ -349,6 +349,21 @@
 "assunto": "Aprovação na vigilância sanitária",
 "dificuldade": "Difícil"
 },
+"b8e9c84c0780-77": {
+"tema": "Legislação",
+"assunto": "Aprovação na vigilância sanitária",
+"dificuldade": "Difícil"
+},
+"b8e9c84c0780-78": {
+"tema": "Legislação",
+"assunto": "Aprovação na vigilância sanitária",
+"dificuldade": "Média"
+},
+"b8e9c84c0780-79": {
+"tema": "Legislação",
+"assunto": "Aprovação na vigilância sanitária",
+"dificuldade": "Difícil"
+},
 "b8e9c84c0780-80": {
 "tema": "Prova de arquiteto",
 "assunto": "Aprovação na vigilância sanitária",
@@ -433,5 +448,15 @@
 "tema": "Prova de arquiteto",
 "assunto": "Plano Diretor de Maringá",
 "dificuldade": "Fácil"
+},
+"b8e9c84c0780-99": {
+"tema": "Legislação municipal",
+"assunto": "Plano Diretor de Maringá",
+"dificuldade": "Difícil"
+},
+"b8e9c84c0780-100": {
+"tema": "Legislação municipal",
+"assunto": "Uso do solo em Maringá",
+"dificuldade": "Difícil"
 }
 }

@@ -111,6 +111,22 @@
   },
   "em": "2026-12-29"
  },
+ "f102939aa20f-65": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "C": "Errada. A proibição existe como regra, mas \"em nenhuma hipótese ou condição\" vai além da lei.",
+   "E": "Certa. O item é falso. O art. 17 da Lei 6.766 traz duas exceções: a caducidade da licença e a desistência do loteador, atendidas as condições da lei."
+  }
+ },
+ "f102939aa20f-66": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "C": "Errada. Só a figura 1 é linear, e só a figura 4 segue uma malha.",
+   "E": "Certa. O item é falso. A figura 2 é radial: os braços saem de um centro. A 3 é centralizada, a 4 é em malha e a 5 é aglomerada, com blocos diferentes reunidos."
+  }
+ },
  "f102939aa20f-67": {
   "resposta": "C",
   "motivos": {

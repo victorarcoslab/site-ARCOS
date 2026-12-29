@@ -1,0 +1,79 @@
+{
+"79bbfcd8f1a3-11": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Errada. O 24/25 não aparece em nenhuma das sequências. Os fatores são 25/27 e 18/20.",
+"B": "Errada. Todos os termos são menores que 1, então o produto não pode passar de 1.",
+"C": "Certa. Em A, os numeradores sobem de 4 em 4: o 7º termo é 25/27. Em B, sobem de 2 em 2: o 9º é 18/20 = 9/10. O produto é (25 · 9)/(27 · 10) = 5/6.",
+"D": "Errada. O resultado é maior que 1, mas o produto de duas frações menores que 1 é sempre menor que 1.",
+"E": "Errada. Os dois termos estão perto de 0,9, então o produto fica perto de 0,83, e não de 0,6."
+}
+},
+"79bbfcd8f1a3-13": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "Errada. São 556 minutos. A soma dos cinco dias dá 630.",
+"B": "Errada. São 680 minutos, 50 a mais que o total.",
+"C": "Errada. São 654 minutos. Provavelmente há erro em uma das reduções.",
+"D": "Errada. São 702 minutos. O tempo cai 18 minutos por dia, e a soma não chega a tanto.",
+"E": "Certa. O primeiro dia tem 162 minutos. Depois vêm 144, 126, 108 e 90, sempre 18 a menos. A soma é 630 minutos, ou 10 horas e 30 minutos."
+}
+},
+"79bbfcd8f1a3-14": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Errada. A I é verdadeira e Ana não é advogada, então Clarice tem de ser cantora.",
+"B": "Certa. A III é falsa, então Ana não é advogada. Pela IV, Elaine é estilista. Como a II é falsa e Elaine é estilista, quem falha é a outra parte: Beatriz não é bancária.",
+"C": "Errada. Um \"ou\" só é falso quando as duas partes são falsas. Pela III, Ana não é advogada.",
+"D": "Errada. A III é falsa, então Débora também não é dentista.",
+"E": "Errada. Pela IV, como Ana não é advogada, Elaine é estilista."
+}
+},
+"79bbfcd8f1a3-15": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Errada. A parte de A que está dentro de C também está em B. Esses elementos são de três conjuntos.",
+"B": "Errada. É o contrário: A e D não têm nenhum elemento em comum.",
+"C": "Certa. D está inteiro dentro de B. Então todo elemento de D que não é de C é de B, e a frase com \"A ou B\" é verdadeira.",
+"D": "Errada. Há uma parte de B que fica fora de A, de C e de D.",
+"E": "Errada. Há elementos de C que não estão em A nem em D: a parte central de C."
+}
+},
+"79bbfcd8f1a3-16": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Errada. Só o segundo mês já rendeu mais de 16%.",
+"B": "Errada. O 21,5 lembra a metade de 43, mas a conta certa multiplica os dois aumentos.",
+"C": "Errada. É o dobro do rendimento do primeiro mês. O segundo mês teve outra taxa.",
+"D": "Certa. Depois do primeiro mês, o valor é 43/40 do inicial. Depois do segundo, é (43/40) · (50/43) = 50/40 = 1,25. O ganho total é de 25%.",
+"E": "Errada. É só o rendimento do primeiro mês: 3/40 = 7,5%."
+}
+},
+"79bbfcd8f1a3-20": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Errada. Nem o amigo mais velho, de 28 anos, chega a 42,5%: ele recebe cerca de 38,9%.",
+"B": "Errada. Seria preciso ter quase metade da soma das idades. 27 é bem menos que isso.",
+"C": "Errada. 33,3% seria a parte de cada um se dividissem igualmente.",
+"D": "Certa. A soma das idades é 17 + 27 + 28 = 72. A parte dele é 27/72 = 3/8 = 37,5%.",
+"E": "Errada. Para dar 35%, a idade teria de ser cerca de 25 anos."
+}
+},
+"79bbfcd8f1a3-60": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Em I, forças opostas e próximas tendem a cortar a peça: cisalhamento. Em II, a carga no meio curva a barra: flexão. Em III, as forças apertam: compressão. Em IV, esticam: tração.",
+"B": "Errada. I e II estão certos, mas III e IV estão trocados. Setas para dentro apertam a peça.",
+"C": "Errada. A barra II está apoiada nas pontas e curva com a carga, o que é flexão, e não compressão.",
+"D": "Errada. A flexão está na II, com dois apoios. E em III as setas apontam para dentro, o que não é tração.",
+"E": "Errada. Nenhuma está no lugar certo. Compressão, por exemplo, é a III."
+}
+}
+}

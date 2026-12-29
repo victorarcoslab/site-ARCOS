@@ -49,10 +49,35 @@
 "assunto": "Concordância",
 "dificuldade": "Difícil"
 },
+"79bbfcd8f1a3-11": {
+"tema": "Matemática",
+"assunto": "Sequências numéricas",
+"dificuldade": "Fácil"
+},
 "79bbfcd8f1a3-12": {
 "tema": "Matemática",
 "assunto": "Razão e proporção",
 "dificuldade": "Média"
+},
+"79bbfcd8f1a3-13": {
+"tema": "Matemática",
+"assunto": "Frações e tempo",
+"dificuldade": "Média"
+},
+"79bbfcd8f1a3-14": {
+"tema": "Raciocínio lógico",
+"assunto": "Conectivos lógicos",
+"dificuldade": "Média"
+},
+"79bbfcd8f1a3-15": {
+"tema": "Raciocínio lógico",
+"assunto": "Diagramas de conjuntos",
+"dificuldade": "Fácil"
+},
+"79bbfcd8f1a3-16": {
+"tema": "Matemática",
+"assunto": "Porcentagem e aumentos sucessivos",
+"dificuldade": "Fácil"
 },
 "79bbfcd8f1a3-17": {
 "tema": "Matemática",
@@ -67,6 +92,11 @@
 "79bbfcd8f1a3-19": {
 "tema": "Lógica",
 "assunto": "Condicional",
+"dificuldade": "Fácil"
+},
+"79bbfcd8f1a3-20": {
+"tema": "Matemática",
+"assunto": "Divisão proporcional",
 "dificuldade": "Fácil"
 },
 "79bbfcd8f1a3-21": {
@@ -253,6 +283,11 @@
 "tema": "Estruturas",
 "assunto": "Tipologias estruturais",
 "dificuldade": "Difícil"
+},
+"79bbfcd8f1a3-60": {
+"tema": "Arquitetura e urbanismo",
+"assunto": "Esforços em estruturas",
+"dificuldade": "Fácil"
 },
 "79bbfcd8f1a3-61": {
 "tema": "Geoprocessamento",

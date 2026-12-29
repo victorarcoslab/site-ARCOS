@@ -87,6 +87,14 @@
   },
   "em": "2026-12-29"
  },
+ "82b66572d02c-63": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "C": "Certa. O valor da cota fica paralelo à linha de cota, um pouco acima dela e perto do meio. Assim, ninguém confunde a que linha ele pertence.",
+   "E": "Errada. A posição descrita é a da norma. Colocar o número abaixo ou na ponta da linha é que fugiria da regra."
+  }
+ },
  "82b66572d02c-64": {
   "resposta": "E",
   "motivos": {
@@ -166,6 +174,14 @@
    "E": "Errada. A irregularidade do loteador não impede a ação da prefeitura. A lei a autoriza a agir."
   },
   "em": "2026-12-29"
+ },
+ "82b66572d02c-75": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "C": "Errada. O item fica muito perto do texto da lei, mas troca duas palavras: \"vias existentes\" por \"hierarquia viária\" e \"divisão\" por \"união ou divisão\".",
+   "E": "Certa. O item é falso. O art. 10 da Lei 6.766 pede a indicação das vias existentes e dos loteamentos próximos, do tipo de uso predominante e da divisão de lotes pretendida. Unir lotes não é desmembrar: é remembrar."
+  }
  },
  "82b66572d02c-76": {
   "resposta": "C",

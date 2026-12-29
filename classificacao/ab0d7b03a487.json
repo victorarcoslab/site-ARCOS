@@ -99,6 +99,11 @@
 "assunto": "Verdades e mentiras",
 "dificuldade": "Média"
 },
+"ab0d7b03a487-21": {
+"tema": "Matemática",
+"assunto": "Pitágoras e razão entre lados",
+"dificuldade": "Média"
+},
 "ab0d7b03a487-22": {
 "tema": "Raciocínio lógico e matemática",
 "assunto": "Contrapositiva",
@@ -108,6 +113,16 @@
 "tema": "Raciocínio lógico e matemática",
 "assunto": "Combinatória",
 "dificuldade": "Média"
+},
+"ab0d7b03a487-24": {
+"tema": "Matemática",
+"assunto": "Circunferência no plano cartesiano",
+"dificuldade": "Média"
+},
+"ab0d7b03a487-25": {
+"tema": "Matemática",
+"assunto": "Probabilidade",
+"dificuldade": "Fácil"
 },
 "ab0d7b03a487-26": {
 "tema": "Informática",
@@ -127,6 +142,11 @@
 "ab0d7b03a487-29": {
 "tema": "Informática",
 "assunto": "Planilhas do Google",
+"dificuldade": "Média"
+},
+"ab0d7b03a487-30": {
+"tema": "Informática",
+"assunto": "Atalhos do Google Docs",
 "dificuldade": "Média"
 },
 "ab0d7b03a487-31": {
