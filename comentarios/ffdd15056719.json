@@ -1,0 +1,302 @@
+{
+ "ffdd15056719-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Erupções na pele aparecem na dengue comum, e disfagia não é sinal de alarme.",
+   "B": "Errada. Constipação, disfagia e gânglios no pescoço não indicam agravamento da dengue.",
+   "C": "Certa. Dor forte na barriga, vômitos sem parar, líquido acumulado, sangramento e sonolência pedem atenção rápida.",
+   "D": "Errada. O alarme é a queda de pressão ao levantar, e não a hipertensão. Constipação também não entra."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-32": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A terciária atua em quem já tem a doença, para evitar complicações como cegueira e problemas nos rins.",
+   "B": "Errada. Educar para hábitos saudáveis, antes da doença, é prevenção primária.",
+   "C": "Errada. Achar quem tem diabetes sem saber é prevenção secundária.",
+   "D": "Errada. Cuidar de quem tem alto risco, mas não tem a doença, é prevenção primária."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-33": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Três doses é o esquema de outra vacina, como a da hepatite B.",
+   "B": "Certa. Uma dose basta. Só quem tomou antes dos cinco anos precisa de reforço.",
+   "C": "Errada. Duas doses em 30 dias não é o esquema da febre amarela.",
+   "D": "Errada. Não há reforço a cada cinco anos."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-34": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Casos de dengue, chagas crônica, hepatites e HIV têm notificação semanal.",
+   "B": "Errada. Esquistossomose e hanseníase também são de notificação semanal.",
+   "C": "Errada. Sífilis congênita e tuberculose são informadas por semana.",
+   "D": "Certa. Acidente de trabalho, morte por dengue, febre amarela e malária fora da Amazônia são de aviso em 24 horas."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-35": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O contato com as áreas próximas ao paciente pede higiene depois, não antes.",
+   "B": "Certa. Completa os cinco momentos: antes do procedimento asséptico e depois de tocar no que está perto do paciente.",
+   "C": "Errada. As duas ordens estão trocadas.",
+   "D": "Errada. No procedimento asséptico, a mão deve estar limpa antes de começar."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-36": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Quem testa a retirada do ar é o Bowie-Dick, um teste específico.",
+   "B": "Errada. Nenhum indicador químico dá certeza de esterilidade. O biológico é o mais próximo disso.",
+   "C": "Certa. A fita muda de cor e mostra se o pacote passou ou não pela autoclave.",
+   "D": "Errada. O estado da máquina é visto na qualificação e na manutenção, não por essa fita."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-37": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O Grupo C é o dos rejeitos radioativos, com o símbolo de radiação.",
+   "B": "Errada. Substância química e frases de risco são do Grupo B.",
+   "C": "Errada. O símbolo de risco biológico é do Grupo A.",
+   "D": "Errada. Perfurocortantes, como agulhas, são do Grupo E."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-38": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Esses valores estão abaixo do limite de 140 por 90, e a posição não é a recomendada.",
+   "B": "Errada. Os valores indicam hipertensão, mas a medida é feita com a pessoa sentada.",
+   "C": "Certa. A partir de 140 por 90 já é hipertensão, medida com a pessoa sentada e em repouso.",
+   "D": "Errada. A posição está certa, mas 120-139 por 80-89 ainda não é hipertensão."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-39": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O encontro vivido e dialogado é da teoria humanística de Paterson e Zderad.",
+   "B": "Errada. Participação e escolhas com o outro lembram a teoria de Rosemarie Parse.",
+   "C": "Errada. Cuidar do ambiente, com ar, luz e limpeza, é a teoria de Florence Nightingale.",
+   "D": "Certa. Roy vê a pessoa como um ser que se adapta. A enfermagem age sobre os estímulos."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-40": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. 1 g são 1.000 mg em 10 mL, ou 100 mg por mL. Para 750 mg, usam-se 7,5 mL.",
+   "B": "Errada. 5,5 mL dariam só 550 mg.",
+   "C": "Errada. Com 4,5 mL, a dose seria de 450 mg.",
+   "D": "Errada. 3,5 mL têm 350 mg, menos da metade do prescrito."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-41": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A vacina protege contra os quatro sorotipos, não um só, e não é inativada.",
+   "B": "Errada. Não é bivalente, e o intervalo não é de um mês.",
+   "C": "Errada. Faltou um sorotipo, e o esquema não tem três doses.",
+   "D": "Certa. No SUS, em 2024, eram duas doses, com três meses de intervalo, para 10 a 14 anos."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-42": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Arritmia ventricular é mais ligada à alteração do potássio.",
+   "B": "Errada. Fadiga e cãibras combinam, mas a arritmia aponta para o potássio.",
+   "C": "Errada. Queda de pressão e desidratação vêm da perda de líquido, não da falta de sódio em si.",
+   "D": "Certa. Pouco sódio no sangue afeta nervos e músculos: confusão, apreensão, cansaço e cãibras."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-43": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Não dá para planejar antes de fazer o diagnóstico.",
+   "B": "Errada. A avaliação fecha o processo. Aqui ela vem logo após a coleta.",
+   "C": "Certa. Coletar, diagnosticar, planejar, agir e avaliar: cada passo depende do anterior.",
+   "D": "Errada. Começa pela ação, sem saber o problema da pessoa."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-44": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Os valores são baixos demais para um adulto.",
+   "B": "Certa. O deltoide é pequeno e recebe até 1 mL. Os músculos maiores aceitam até 4 mL.",
+   "C": "Errada. O vasto lateral é um músculo grande e aguenta mais que 2 mL.",
+   "D": "Errada. O dorso-glúteo aparece com só 2 mL, menos do que suporta."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-45": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Emergência com atendimento imediato é a cor vermelha.",
+   "B": "Errada. Pouco urgente é a cor verde.",
+   "C": "Certa. Laranja é muito urgente: o atendimento deve sair em poucos minutos.",
+   "D": "Errada. Urgente, com condições de esperar um pouco, é a cor amarela."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-46": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Resultado é o efeito no paciente: sua melhora, seu comportamento e sua satisfação.",
+   "B": "Errada. Custo e desperdício de material se ligam à estrutura e ao uso dos recursos.",
+   "C": "Errada. Julgar como o cuidado foi feito é avaliar o processo.",
+   "D": "Errada. Ter recursos suficientes é avaliar a estrutura."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-47": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Ensino, diretrizes e currículo definem a educação na saúde, da formação profissional.",
+   "B": "Errada. Somar informações técnicas em cursos formais é educação continuada.",
+   "C": "Errada. Dar autonomia à população para cuidar de si é educação popular em saúde.",
+   "D": "Certa. A permanente parte do trabalho do dia a dia e faz a equipe aprender com ele."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-48": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Imperícia é falta de conhecimento ou técnica. Ele sabia fazer o curativo.",
+   "B": "Certa. Ele viu o risco e agiu mesmo assim, sem luvas. É uma ação precipitada.",
+   "C": "Errada. Negligência é deixar de fazer o que devia. Aqui a banca destacou o ato arriscado.",
+   "D": "Errada. Insubordinação é desobedecer a uma ordem do chefe, o que o caso não conta."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-49": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Telos\" quer dizer fim. Essa escola olha a finalidade e os objetivos das ações.",
+   "B": "Errada. A finalidade está certa, mas crença religiosa não define a teleologia.",
+   "C": "Errada. Os objetivos entram, mas o sagrado não faz parte do conceito.",
+   "D": "Errada. Trata só de religião. A palavra é \"teleológica\", e não \"teológica\"."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-50": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Observar sinais e preparar o paciente pode ser feito por outros da equipe.",
+   "B": "Errada. Cuidar de vacinas também é tarefa de técnicos e auxiliares.",
+   "C": "Certa. Prescrever a assistência e cuidar de paciente grave com risco de vida são só do enfermeiro.",
+   "D": "Errada. Ações de prevenção de acidentes são feitas pela equipe, sem exclusividade."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-51": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A fêmea do Anopheles passa o Plasmodium, que ataca o fígado e o sangue.",
+   "B": "Errada. Mosquito-palha e Leishmania causam a leishmaniose.",
+   "C": "Errada. O Aedes está ligado a dengue, zika e chikungunya.",
+   "D": "Errada. O Culex transmite outras doenças, como a filariose, e malária não é causada por vírus."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-52": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A urgência é para casos agudos, não o caminho preferido de entrada.",
+   "B": "Errada. O especialista vem por encaminhamento.",
+   "C": "Errada. O hospital atende o que a atenção básica não resolve.",
+   "D": "Certa. A saúde da família é a porta preferencial do SUS, perto de onde a pessoa mora."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-53": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A visita na primeira semana ajuda a amamentar, ainda mais se mãe e bebê não foram à unidade.",
+   "B": "Errada. O bebê que saiu da UTI precisa de atenção mais cedo, nos primeiros dias.",
+   "C": "Errada. Na segunda semana já pode ser tarde para resolver problemas da amamentação.",
+   "D": "Errada. A orientação fala da primeira semana para todos, com cuidado antecipado nos casos de risco."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-54": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Programa e guia para cuidadores são ações práticas, não diretrizes da política.",
+   "B": "Certa. Envelhecer com saúde e ter cuidado integral abrem a lista de diretrizes.",
+   "C": "Errada. O acesso a medicamentos não aparece como diretriz com essas palavras.",
+   "D": "Errada. A caderneta é uma ferramenta usada para aplicar a política."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-55": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Ultrassom não é o exame de rastreio do colo do útero.",
+   "B": "Errada. A idade se aproxima, mas o exame está errado.",
+   "C": "Errada. A cada seis meses é demais, e a faixa etária começa aos 25 anos.",
+   "D": "Certa. O papanicolau é anual e passa a ser de três em três anos após dois resultados normais."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-56": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Atender a grupos específicos é um dos objetivos específicos.",
+   "B": "Certa. O objetivo geral é melhorar a saúde dos homens e reduzir doenças e mortes.",
+   "C": "Errada. Fazer os homens verem o serviço como seu espaço é parte da estratégia, não o objetivo geral.",
+   "D": "Errada. Organizar e qualificar a atenção está entre os objetivos específicos."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-57": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Integrar as políticas e promover direitos civis são diretrizes, não princípios.",
+   "B": "Errada. Quase tudo ali é diretriz do art. 6º.",
+   "C": "Certa. Convivência familiar, valorização da vida, atendimento humanizado e respeito às diferenças são os princípios.",
+   "D": "Errada. Participar do monitoramento e do controle social são diretrizes."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-58": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Garantir universalidade e integralidade é um objetivo da política, não um componente.",
+   "B": "Certa. Completa os componentes: estratégias de promoção da qualidade de vida e redes locais e regionais.",
+   "C": "Errada. As duas partes citadas são objetivos da política.",
+   "D": "Errada. As estratégias de promoção estão certas, mas os projetos para calamidades são outro objetivo."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-59": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A descrição, com tempo limitado e foco nas relações, é da terapia de família.",
+   "B": "Errada. Relaxamento intenso e consciência aumentada descrevem a hipnoterapia.",
+   "C": "Errada. Várias pessoas partilhando problemas parecidos é terapia de grupo.",
+   "D": "Certa. A constelação familiar diz buscar a origem do problema em vínculos da família. É assim que a política a define."
+  },
+  "em": "2026-12-29"
+ },
+ "ffdd15056719-60": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A lei lista melhorar a vida de quem tem câncer e reduzir mortes e incapacidade.",
+   "B": "Errada. Reconhecer o câncer como doença crônica é um princípio da lei.",
+   "C": "Errada. O atendimento por vários profissionais aparece entre os princípios e diretrizes.",
+   "D": "Errada. Organizar e monitorar serviços são formas de executar a política, não os seus objetivos."
+  },
+  "em": "2026-12-29"
+ }
+}

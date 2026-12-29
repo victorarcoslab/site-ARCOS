@@ -1,0 +1,554 @@
+{
+ "91bd2f1fe421-51": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A conclusão da perícia é parte obrigatória do laudo. O item troca \"deverá\" por \"poderá\" logo nela.",
+   "E": "Certa. O item é falso: o laudo deve trazer a conclusão, o nome do perito e o registro no conselho. O sigilo sobre a doença, com as exceções citadas, está correto."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-52": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. É o perito que escolhe a modalidade de avaliação. Se achar que precisa ver a pessoa, pode optar pela perícia presencial.",
+   "E": "Errada. A telessaúde e a análise documental são opções, não prendem o perito. Ele pode passar para a avaliação presencial."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-53": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O órgão central do sistema de pessoal não fica só no papel de propor normas sobre os exames periódicos.",
+   "E": "Certa. O item é falso: pelo Decreto 6.856/2009, cabe ao órgão central expedir as normas complementares sobre os exames, e não apenas propor."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-54": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O limite da perícia por um só perito não é de três meses.",
+   "E": "Certa. O item é falso: a perícia singular vale para licenças de até 120 dias em 12 meses, contados do primeiro dia de afastamento. Acima disso, é junta oficial."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-55": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Afastamentos curtos, abaixo de 15 dias, podem dispensar a perícia. Para isso, o servidor envia o atestado médico ou odontológico pelo sistema digital do governo.",
+   "E": "Errada. A dispensa existe, mas não é automática: ela depende justamente do envio do atestado, como o item afirma."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-56": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O regulamento dos exames periódicos dá essa tarefa à Secretaria de Recursos Humanos e limita o acesso ao servidor, a quem ele autorizar e ao profissional de saúde responsável.",
+   "E": "Errada. Dados de saúde são sigilosos, e o item traz corretamente quem cuida das regras e quem pode ver as informações."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-57": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Com dois cargos federais acumulados de forma legal, faz-se um só conjunto de exames, guiado pelo cargo que expõe a pessoa a mais riscos.",
+   "E": "Errada. Usar o cargo de maior risco é o critério do regulamento, porque assim nenhum perigo relevante fica de fora."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-58": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O foco dos exames periódicos não são as doenças em geral que a pessoa já tinha ou pegou na vida.",
+   "E": "Certa. O item é falso: o objetivo é preservar a saúde do servidor diante dos riscos do ambiente de trabalho e das doenças ocupacionais ou profissionais."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-59": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O art. 206-A da Lei 8.112 permite prestar os exames diretamente, por convênio ou por contrato administrativo.",
+   "E": "Errada. O contrato administrativo está entre as formas previstas na lei, ao lado da prestação direta e dos convênios."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-60": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O servidor pode se recusar. A recusa precisa ficar registrada, escrita por ele ou reduzida a termo pelo órgão.",
+   "E": "Errada. O exame não é imposto à força. O que a norma exige é o registro formal da recusa."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-61": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O prazo de 12 meses é longo demais para quem trabalha com radiação.",
+   "E": "Certa. O item é falso: quem opera raios X ou substâncias radioativas faz exames complementares a cada seis meses."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-62": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A telessaúde não foi liberada para todos os tipos de perícia.",
+   "E": "Certa. O item é falso: a portaria permite telessaúde em licenças de saúde de até 120 dias. Casos com indício de acidente em serviço ou doença ocupacional exigem avaliação presencial."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-63": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Não se somam licenças de tipos diferentes para chegar ao limite de 120 dias.",
+   "E": "Certa. O item é falso: a portaria manda somar os períodos dentro da mesma espécie. Licença para a própria saúde e licença por doença na família têm contas separadas."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-64": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. \"Singular\" quer dizer um só: a perícia é feita por um médico ou por um cirurgião-dentista.",
+   "E": "Errada. A avaliação por mais de um profissional tem outro nome: junta oficial."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-65": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Seis meses passa do limite da perícia feita por um só perito.",
+   "E": "Certa. O item é falso: o prazo é de até 120 dias em 12 meses. Acima disso, a avaliação é por junta oficial."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-66": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O adicional só pode ser pago com base em laudo técnico, que mostra o agente, a exposição e a razão do pagamento.",
+   "E": "Errada. Sem laudo não há como provar o risco. A instrução normativa exige esse documento."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-67": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Quem é reintegrado volta como se nunca tivesse saído. O tempo afastado conta para a aposentadoria, mesmo com a contribuição recolhida só no pagamento do precatório.",
+   "E": "Errada. A reintegração tem efeito retroativo, então o atraso no recolhimento não apaga o tempo de serviço e de carreira."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-68": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Quem se aposentou por incapacidade permanente foi considerado sem condições de trabalhar.",
+   "E": "Certa. O item é falso: receber provento por incapacidade e, ao mesmo tempo, remuneração de trabalho é incompatível com o motivo dessa aposentadoria."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-69": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A carga horária mínima informada está errada.",
+   "E": "Certa. O item é falso: o mínimo é de 12 horas semanais junto às fontes de irradiação, e não 20. As outras exigências estão corretas."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-70": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Averbar é apenas anotar. Isso não resolve a acumulação proibida.",
+   "E": "Certa. O item é falso: se os cargos não são acumuláveis, o aposentado precisa renunciar aos proventos para assumir o novo cargo."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-71": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Esses adicionais e a gratificação compensam um risco. Não se somam entre si e acabam quando a exposição acaba.",
+   "E": "Errada. Nenhum deles é permanente nem pode ser pago junto com outro. É isso que o item diz."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-72": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O eixo de promoção, prevenção e acompanhamento do SIASS não abrange campanhas em qualquer lugar.",
+   "E": "Certa. O item é falso para a banca: essas ações, no SIASS, são voltadas ao servidor e às relações no ambiente de trabalho. O erro está em incluir campanhas de fora dele."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-73": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. É a finalidade do SIASS: juntar assistência, perícia, promoção, prevenção e acompanhamento da saúde dos servidores federais.",
+   "E": "Errada. O item repete o objetivo do decreto que criou o subsistema, com as áreas e os órgãos certos."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-74": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O anexo de calor da NR-09 permite usar a ferramenta da Fundacentro para estimar o IBUTG ao ar livre, quando não há fonte artificial de calor.",
+   "E": "Errada. A medição em campo não é o único caminho nesse caso. A própria NR-09 aceita a estimativa."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-75": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A luva é um EPI. Ela não mede a vibração nem dispensa a avaliação.",
+   "E": "Certa. O item é falso: a exposição precisa ser avaliada mesmo com uso de EPI, para saber se passa do nível de ação ou do limite."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-76": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. aren = are × √(T/8) = 8 × √(2/8) = 8 × 0,5 = 4 m/s². O limite para mãos e braços é 5 m/s².",
+   "E": "Errada. O cálculo dá mesmo 4 m/s², abaixo do limite de 5. Atenção: passa do nível de ação, que é 2,5 m/s²."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-77": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A unidade está certa, mas a parte do corpo não.",
+   "E": "Certa. O item é falso: o VDVR é usado para vibração de corpo inteiro. Para mãos e braços usa-se a aren, em m/s²."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-78": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. São as três finalidades do item 9.4.2 da NR-09: comprovar o controle, dimensionar a exposição e apoiar as medidas de prevenção.",
+   "E": "Errada. A NR-09 não pede medição sem propósito. Ela é feita quando necessária e para esses três fins."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-79": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Falta o teto. Pela frase, até valores acima do limite entrariam na região de incerteza.",
+   "E": "Certa. O item é falso: passar da metade do limite marca o nível de ação. A região de incerteza é uma faixa mais estreita, próxima do limite e ainda abaixo dele."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-80": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. 500 W × 28.800 s (8 h) = 14,4 MJ. Metade virou trabalho, e a outra metade, 7,2 MJ, virou calor.",
+   "E": "Errada. A conta confirma o valor: energia é potência vezes tempo, e metade de 14,4 MJ é 7,2 MJ."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-81": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A média nunca pode ser maior que o maior valor, e aqui o maior é 25 °C.",
+   "E": "Certa. O item é falso: (25 × 2 + 20 × 6) ÷ 8 = 170 ÷ 8 = 21,25 °C."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-82": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A escala é logarítmica. Cada 3 dB a mais dobra, em boa aproximação, a intensidade: 10^0,3 ≈ 2.",
+   "E": "Errada. A diferença de 3 dB parece pequena, mas em decibéis ela equivale a dobrar a intensidade do som."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-83": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Agentes físicos são formas de energia, como ruído, calor e vibração.",
+   "E": "Certa. O item é falso: poeira com sílica é agente químico, mesmo quando nasce de um processo mecânico como a trituração."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-84": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Somam-se as frações C/T, tempo exposto sobre tempo permitido. Se o total passa de 1, o limite foi ultrapassado e cabe insalubridade.",
+   "E": "Errada. Com níveis diferentes no dia, não basta olhar cada um sozinho. A NR-15 usa a soma das frações, com limite igual a 1."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-85": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O uniforme comum já é a roupa de referência da tabela.",
+   "E": "Certa. O item é falso: para uniforme de tecido simples o acréscimo é zero. Só roupas mais pesadas ou impermeáveis somam graus ao IBUTG."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-86": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O trabalhador guarda e conserva o EPI, mas não é o único responsável.",
+   "E": "Certa. O item é falso: cabe à empresa fornecer o EPI em bom estado, fazer a higienização e a manutenção e trocar o que estragou."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-87": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. É o item 22.22.9 da NR-22: no mínimo 19% de oxigênio em volume onde há pessoas.",
+   "E": "Errada. O valor está certo para mineração. Não confunda com os 19,5% usados em espaços confinados pela NR-33."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-88": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Segurança depois de acidente grave não depende de sobrar dinheiro.",
+   "E": "Certa. O item é falso: acidente obriga a rever a avaliação de riscos e as medidas de prevenção. A norma não coloca viabilidade econômica como condição."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-89": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. É a definição do glossário da NR-22: encarregado de fogo, autorizado e com carteira emitida pela autoridade policial estadual.",
+   "E": "Errada. O item reproduz o glossário da norma, inclusive a exigência da carteira."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-91": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A NR-22 não cria uma equipe fixa de três pessoas com esses papéis.",
+   "E": "Certa. O item é falso: nas atividades mais perigosas, a norma pede equipes de, no mínimo, dois trabalhadores."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-92": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O porte pequeno, sozinho, não libera a empresa do PGR.",
+   "E": "Certa. O item é falso: MEI está dispensado, mas ME e EPP só ficam livres se tiverem grau de risco 1 ou 2 e não houver exposição a agentes físicos, químicos ou biológicos."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-93": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O respirador diminui o que a pessoa inala, mas a poeira continua no ar.",
+   "E": "Certa. O item é falso: primeiro vêm as medidas coletivas, como umidificar, ventilar e captar a poeira. EPI é complemento e não elimina o risco."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-94": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Gasolina e etanol não podem mover motores no subsolo.",
+   "E": "Certa. O item é falso: a NR-22 só aceita motores de combustão interna a óleo diesel no subsolo, e ainda com condições de ventilação e controle."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-95": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Certificado ISO é voluntário. O PGR é obrigação legal e continua valendo.",
+   "E": "Errada. A certificação pode ajudar a montar o programa, mas não substitui o gerenciamento de riscos exigido pelas normas."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-96": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A ergonomia não se limita a carga mental alta ou esforço repetitivo.",
+   "E": "Certa. O item é falso: a NR-17 vale para todas as situações de trabalho e olha também postura, peso, mobiliário, ambiente e organização."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-97": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. EPI não reduz o peso que a coluna suporta.",
+   "E": "Certa. O item é falso: 60 kg é o teto da CLT para o homem, e nenhum equipamento de proteção libera passar dele."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-98": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A norma inclui a superintendência, porque quem supervisiona também fica na área de risco.",
+   "E": "Certa. O item é falso: a NR-16 lista operação, manutenção e superintendência ligadas a embarcações e vagões-tanques como atividades perigosas com inflamáveis."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-99": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O tanque vazio sem desgaseificar ainda guarda vapores que podem explodir. Por isso o serviço é perigoso.",
+   "E": "Errada. O risco não some quando o líquido acaba. A NR-16 trata igual a viatura cheia e a vazia não desgaseificada."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-100": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O art. 195 da CLT reserva essa perícia ao médico do trabalho ou ao engenheiro do trabalho registrados.",
+   "E": "Errada. Outros profissionais não podem fazer essa caracterização. A lei aceita só esses dois."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-101": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NR-16 considera perigosas as atividades com explosivos sujeitos a agentes de fora, como calor, umidade, faíscas e choques.",
+   "E": "Errada. Calor e umidade podem tornar o explosivo instável. Eles estão citados na própria norma."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-102": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A lista de doenças não é fechada. Se ficar provada a ligação direta com as condições do trabalho, a Previdência deve reconhecer o caso.",
+   "E": "Errada. O art. 20, § 2º, da Lei 8.213 abre essa exceção para doenças fora da lista."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-103": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A definição de doença do trabalho está boa, mas o final estraga o item.",
+   "E": "Certa. O item é falso: a Lei 8.213 exclui a doença que não produz incapacidade para o trabalho."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-104": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Quem mora em região com a doença pode pegá-la fora do serviço. Só vira doença do trabalho se a exposição vier diretamente da atividade.",
+   "E": "Errada. A lei exclui a doença endêmica como regra e abre exatamente a exceção que o item cita."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-105": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O fato de o culpado ser um terceiro não tira a proteção do trabalhador.",
+   "E": "Certa. O item é falso: ato de terrorismo sofrido no local e horário de trabalho é equiparado a acidente do trabalho."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-106": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O módulo mede 0,80 m por 1,20 m. A área é 0,80 × 1,20 = 0,96 m².",
+   "E": "Errada. A área confere, e a NBR 9050 inclui cadeira motorizada ou não."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-107": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A pessoa em cadeira de rodas precisa de um lugar seguro para esperar o resgate, reservado e sinalizado.",
+   "E": "Errada. Sem essa área, quem usa cadeira ficaria no meio do fluxo da escada. A NBR 9050 pede o espaço demarcado."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-108": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O valor passou do que a norma pede.",
+   "E": "Certa. O item é falso: a NBR 9050 exige que o assento para pessoa obesa suporte 250 kg."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-109": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Um ano é tempo demais para placas expostas a sol, chuva e produtos químicos.",
+   "E": "Certa. O item é falso: a vistoria dessa sinalização deve ser feita a cada seis meses."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-110": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. No piso, a faixa não fica nas laterais, perto dos batentes.",
+   "E": "Certa. O item é falso: no piso, a sinalização complementar fica centralizada em relação à largura da rota de saída."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-111": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A categoria existe e é básica, mas a função descrita não é a dela.",
+   "E": "Certa. O item é falso: a sinalização de orientação e salvamento mostra as rotas de saída e como usá-las. Quem indica equipamentos é outra categoria."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-112": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A complementar reforça a básica com faixas de cor e mensagens, por exemplo para marcar pilares, degraus e outros obstáculos na rota.",
+   "E": "Errada. Indicar obstáculos e riscos no caminho de saída é um dos usos típicos da sinalização complementar."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-113": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O modelo de permissão da NR-33 só aceita inflamáveis abaixo de 10% do LIE. Ao chegar a 10%, a atmosfera já é de risco.",
+   "E": "Errada. Não se espera chegar perto da explosão. O corte de 10% dá margem de segurança."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-114": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NR-33 aceita de 19,5% a 23% de oxigênio, desde que a causa da alteração seja conhecida e controlada.",
+   "E": "Errada. O excesso de oxigênio é mesmo perigoso, porque facilita o fogo, mas a norma tolera até 23% nessa condição."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-115": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O vigia pode cuidar de mais de um espaço, mas o número de pessoas dentro está errado.",
+   "E": "Certa. O item é falso: a NR-33 limita a dois trabalhadores no interior de cada espaço confinado."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-116": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O aparelho comum de quatro gases mede oxigênio, inflamáveis, monóxido de carbono e gás sulfídrico (H₂S).",
+   "E": "Errada. O H₂S é um dos gases básicos desse aparelho, porque é muito tóxico e comum em esgotos e tanques."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-117": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Não basta uma impressão sobre o ar. É preciso número.",
+   "E": "Certa. O item é falso: a NR-33 pede avaliação quantitativa da atmosfera imediatamente antes da entrada."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-118": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Não se corrige a permissão em andamento para colocar outro vigia.",
+   "E": "Certa. O item é falso: a NR-33 manda encerrar a PET quando entra um vigia que não estava relacionado nela."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-119": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Poeira combustível no ar, acima do limite inferior de explosividade, pode explodir com uma faísca.",
+   "E": "Errada. Não são só gases que explodem. Poeiras de grãos, carvão e metais também formam atmosfera de risco."
+  },
+  "em": "2026-12-29"
+ },
+ "91bd2f1fe421-120": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O item inverte os dois instrumentos de controle.",
+   "E": "Certa. O item é falso: no espaço não perturbado, com seus riscos próprios, o controle se guia pela permissão de entrada (PET). Quando a atividade muda o ambiente, entra a análise preliminar de risco."
+  },
+  "em": "2026-12-29"
+ }
+}

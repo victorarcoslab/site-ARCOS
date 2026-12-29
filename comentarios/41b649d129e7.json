@@ -1,0 +1,302 @@
+{
+ "41b649d129e7-31": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. 2³² endereços são 4.294.967.296 bytes, ou 4 GB.",
+   "B": "Errada. 8 GB pediria 33 bits.",
+   "C": "Errada. 16 GB pediria 34 bits.",
+   "D": "Errada. 32 GB pediria 35 bits. A paginação em níveis não muda o total."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-32": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A RAM é mais lenta que a cache e que os registradores.",
+   "B": "Errada. A cache é muito rápida, mas fica em segundo lugar.",
+   "C": "Certa. Os registradores ficam dentro do processador, onde a conta acontece.",
+   "D": "Errada. O SSD é o mais lento da lista."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Call é uma chamada de função.",
+   "B": "Errada. Trap é um desvio gerado por um programa para o sistema.",
+   "C": "Errada. Driver é o software que controla o dispositivo.",
+   "D": "Certa. DMA é acesso direto à memória: o processador fica livre durante a transferência."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-34": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Striping é dividir os dados, como no RAID 0.",
+   "B": "Certa. Mirroring é espelhar: os dois discos guardam a mesma coisa.",
+   "C": "Errada. O nome lembra deduplicação, que elimina cópias.",
+   "D": "Errada. Splitting não é o termo do RAID 1."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-35": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O X.500 é o padrão de diretórios. O LDAP nasceu como versão leve para acessá-lo.",
+   "B": "Errada. Não é o padrão que o LDAP usa.",
+   "C": "Errada. Esse número não corresponde ao modelo de diretórios.",
+   "D": "Errada. Também é outro documento, sem ligação com o LDAP."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-36": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O NTLM é mais antigo e fica como reserva.",
+   "B": "Errada. O MS-CHAP é usado em conexões discadas e VPN.",
+   "C": "Certa. O Kerberos é o padrão do domínio e trabalha com tíquetes.",
+   "D": "Errada. O PPTP cria VPN, e não é protocolo de autenticação."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-37": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O NFS vem do mundo Unix.",
+   "B": "Errada. SAN é uma rede de armazenamento.",
+   "C": "Errada. O TCP só transporta os dados.",
+   "D": "Certa. O CIFS é uma versão do SMB feita pela Microsoft."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-38": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 8 TB é menos que o limite.",
+   "B": "Certa. Com blocos de 4 KB, um arquivo pode ter até 16 TB.",
+   "C": "Errada. 32 TB passa do máximo com o bloco padrão.",
+   "D": "Errada. 64 TB também passa do limite de um arquivo."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-39": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Não é o nome da biblioteca de captura.",
+   "B": "Errada. O ipfw é um firewall do FreeBSD.",
+   "C": "Certa. A pcap é a mesma usada pelo tcpdump e pelo Wireshark.",
+   "D": "Errada. O ipq era um modo ligado ao iptables, não o padrão."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-40": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O BitLocker cifra o disco com AES, de 128 ou 256 bits.",
+   "B": "Errada. O 3DES é antigo e lento.",
+   "C": "Errada. O Blowfish não é usado pelo BitLocker.",
+   "D": "Errada. O IDEA também não."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-41": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O LILO é um carregador antigo do Linux.",
+   "B": "Errada. GUID é um identificador, usado em tabelas de partição.",
+   "C": "Errada. O MBR é o esquema antigo, sem verificação de assinatura.",
+   "D": "Certa. A UEFI confere a assinatura do carregador antes de iniciar o sistema."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-42": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O \"o\" é de outros, e o \"s\" é um bit especial.",
+   "B": "Certa. u é o dono, g é o grupo, e +x dá permissão de execução.",
+   "C": "Errada. O \"a\" vale para todos, inclusive outros usuários.",
+   "D": "Errada. O \"s\" liga o setuid e o setgid. O pedido era execução."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-43": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O NGFW olha várias camadas e tipos de tráfego.",
+   "B": "Errada. O UTM reúne muitas funções em um aparelho.",
+   "C": "Certa. O WAF protege aplicações web filtrando o HTTP.",
+   "D": "Errada. O DBF protege bancos de dados."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-44": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O NAC verifica o aparelho e só libera quem segue a política.",
+   "B": "Errada. O NIDS observa o tráfego e avisa sobre ataques.",
+   "C": "Errada. O HIPS protege uma máquina só.",
+   "D": "Errada. O IPS bloqueia ataques, mas não decide quem entra na rede."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-45": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O filtro de pacotes só olha endereços e portas.",
+   "B": "Certa. O firewall de aplicação entende o conteúdo, como o tipo de anexo do e-mail.",
+   "C": "Errada. O proxy fica no meio da conexão, como intermediário. A definição pedida é a do firewall de aplicação.",
+   "D": "Errada. A VPN cria um túnel cifrado entre redes."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-46": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O DES é antigo e não é usado no Wi-Fi.",
+   "B": "Errada. O RC4 é do WEP e do WPA.",
+   "C": "Errada. O RSA é de chave pública, e o tráfego Wi-Fi usa cifra simétrica.",
+   "D": "Certa. O WPA2 usa AES, com o protocolo CCMP."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-47": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Backup garante disponibilidade, e não sigilo.",
+   "B": "Errada. Hash não esconde a informação.",
+   "C": "Certa. Cifrar dá sigilo, backup dá disponibilidade, hash mostra alteração e assinatura impede negar a autoria.",
+   "D": "Errada. A assinatura está ligada à irretratabilidade, que é o último item."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-48": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O protocolo não mantém o serviço no ar.",
+   "B": "Certa. Os dados vão cifrados, e qualquer mudança no caminho é percebida.",
+   "C": "Errada. Autenticidade existe, mas o TLS não impede alguém de negar o que enviou.",
+   "D": "Errada. O sigilo está certo, mas a disponibilidade não."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O DES é simétrico, mas o RSA não.",
+   "B": "Errada. Diffie-Hellman é de chave pública.",
+   "C": "Certa. RC2 e Blowfish usam a mesma chave para cifrar e decifrar.",
+   "D": "Errada. O IDEA é simétrico, mas o DSA serve para assinar com par de chaves."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-50": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O vírus precisa que alguém execute o arquivo infectado.",
+   "B": "Errada. O adware mostra propagandas.",
+   "C": "Errada. O ransomware sequestra os dados e cobra resgate.",
+   "D": "Certa. O worm se espalha sozinho pela rede."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-51": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O evento é um incidente. A prática organiza o registro, a resposta e o retorno do serviço.",
+   "B": "Errada. Disponibilidade cuida de manter o serviço no ar.",
+   "C": "Errada. Problemas investiga a causa de incidentes que se repetem.",
+   "D": "Errada. Ativos controla os bens de TI."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-52": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O plano de incidentes trata da resposta imediata.",
+   "B": "Errada. O de riscos age antes, avaliando ameaças.",
+   "C": "Certa. O plano de continuidade mantém o essencial funcionando, até em outro lugar.",
+   "D": "Errada. Gerenciar serviços é a rotina, não a crise."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-53": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Nesse ataque, são manipulados objetos do PHP no servidor.",
+   "B": "Certa. No XSS, o script colocado no site roda no navegador da vítima.",
+   "C": "Errada. O SQL Injection mira o banco de dados.",
+   "D": "Errada. No CSRF, a vítima faz uma ação sem querer, usando sua sessão aberta."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-54": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O titular é a pessoa dona dos dados.",
+   "B": "Certa. O controlador decide por que e como os dados são tratados.",
+   "C": "Errada. O operador trata os dados em nome do controlador.",
+   "D": "Errada. O encarregado é o canal com os titulares e a autoridade nacional."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-55": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Diretrizes gerais e controles são da 27002.",
+   "B": "Errada. Medidas e métricas são da 27004.",
+   "C": "Errada. Orientar a implantação do sistema é da 27003.",
+   "D": "Certa. A 27005 trata da gestão de riscos."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-56": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Dois meses é pouco para a lei.",
+   "B": "Errada. A lei não prevê quatro meses.",
+   "C": "Certa. São seis meses para o registro de acesso a aplicações.",
+   "D": "Errada. Um ano é o prazo do provedor de conexão, para outro tipo de registro."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-57": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O custodiante guarda a informação e aplica os controles definidos.",
+   "B": "Errada. O proprietário classifica a informação e decide a proteção.",
+   "C": "Errada. O usuário só usa, seguindo as regras.",
+   "D": "Errada. Consumidor não é o papel responsável pela proteção."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-58": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Crítica fala da gravidade, não de ser desconhecida.",
+   "B": "Certa. No dia zero, o fabricante ainda não teve tempo de corrigir.",
+   "C": "Errada. Sistêmica não é o termo para falha sem correção.",
+   "D": "Errada. Transiente quer dizer passageira."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-59": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A AC emite e revoga os certificados.",
+   "B": "Errada. O PSS só oferece infraestrutura.",
+   "C": "Errada. O PSBio cuida dos dados biométricos.",
+   "D": "Certa. A AR atende a pessoa, confere a identidade e envia o pedido à AC."
+  },
+  "em": "2026-12-29"
+ },
+ "41b649d129e7-60": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O NNTP é de grupos de notícias.",
+   "B": "Errada. O NTLM só autentica no Windows, sem a gestão central de acesso à rede.",
+   "C": "Certa. O RADIUS centraliza autenticação, autorização e registro de uso.",
+   "D": "Errada. O MGCP controla equipamentos de voz."
+  },
+  "em": "2026-12-29"
+ }
+}

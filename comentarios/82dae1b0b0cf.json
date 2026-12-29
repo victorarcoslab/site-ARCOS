@@ -1,0 +1,458 @@
+{
+ "82dae1b0b0cf-52": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O dispositivo residual protege contra fuga de corrente e choque, não contra curto-circuito.",
+   "E": "Certa. O item é falso: o disjuntor continua necessário, porque é ele que corta sobrecarga e curto-circuito."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-53": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O DPS classe I fica na entrada da instalação e segura os surtos mais fortes. As classes II e III vão ficando mais perto dos aparelhos.",
+   "E": "Errada. A ordem é essa mesmo: número menor, posição mais distante do equipamento sensível. A classe III é a que fica junto dele."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-54": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A função 32 é a direcional de potência. Com geração própria, ela evita que energia seja mandada para a rede sem autorização.",
+   "E": "Errada. Consumidor com gerador pode inverter o fluxo de potência. A função 32 com temporização trata exatamente disso."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-55": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Com a curva à direita, o consumidor demoraria mais que o alimentador para desligar.",
+   "E": "Certa. O item é falso: a curva do consumidor deve ficar à esquerda e abaixo, para atuar primeiro e não derrubar os outros clientes do alimentador."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-56": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A carga se divide na razão inversa das impedâncias. O de menor impedância pega mais carga e pode passar do nominal.",
+   "E": "Errada. Potências iguais não garantem divisão igual. Se as impedâncias percentuais diferem, um sobrecarrega e o outro sobra."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-57": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Potências diferentes, sozinhas, não criam corrente circulante.",
+   "E": "Certa. O item é falso: ela surge quando as relações de transformação são diferentes. Com relações e impedâncias percentuais iguais, cada um assume carga proporcional à sua potência."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-58": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Muitas pás dão força para arrancar, mas o rotor gira devagar e extrai menos energia do vento. Por isso os geradores usam três pás.",
+   "E": "Errada. Torque alto na partida não é o mesmo que eficiência. Rotores de muitas pás servem mais para bombear água."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-59": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Mais coletores em série não aumentam a eficiência.",
+   "E": "Certa. O item é falso: a água chega cada vez mais quente ao coletor seguinte, perde mais calor para o ar e a eficiência cai."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-60": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Com inversor, o ventilador gira só o necessário. A potência cai com o cubo da rotação, então a economia é grande.",
+   "E": "Errada. Sem controle, o motor roda sempre no máximo e o ar é estrangulado. Variar a velocidade gasta menos."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-61": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O rotor em gaiola não tem fonte própria. O campo dele é induzido pelo estator, que é magnetizado pela rede.",
+   "E": "Errada. Esse gerador não tem excitação separada, como o síncrono. Ele tira da rede a corrente que o magnetiza."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-62": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O regulador de velocidade mexe na potência ativa e na frequência, não na tensão.",
+   "E": "Certa. O item é falso: a queda de tensão nos terminais se corrige pela excitação, por meio do regulador de tensão."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-63": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Se o alimentador principal cai, a chave passa a carga para o reserva sem precisar de operador.",
+   "E": "Errada. A troca automática de fonte após a perda do alimentador é a razão de existir dessa chave."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-64": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Na spot network vários alimentadores ligam-se ao mesmo barramento. O protetor abre quando a corrente volta em direção ao alimentador com defeito.",
+   "E": "Errada. Sem ele, os alimentadores bons mandariam corrente para o curto pelo barramento de baixa tensão."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-65": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Em cabos enterrados, o solo dificulta ou ajuda a saída do calor. Isso muda a corrente que o cabo suporta.",
+   "E": "Errada. A NBR 5410 tem fator de correção para solo com resistividade térmica diferente da de referência."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-66": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O item descreve outro fator, ligado à quantidade de circuitos.",
+   "E": "Certa. O item é falso: o fator de temperatura corrige o calor do ambiente ou do solo. Vários condutores juntos pedem o fator de agrupamento."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-67": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A borracha EPR suporta temperatura maior, até 90 °C em serviço, e tem melhor desempenho em média tensão que o PVC.",
+   "E": "Errada. O PVC suporta menos calor, em geral 70 °C, e tem perdas maiores na isolação quando a tensão sobe."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-71": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. No disjuntor e meio há dois barramentos e três disjuntores para cada dois circuitos. São mais equipamentos e mais espaço.",
+   "E": "Errada. O disjuntor simples a quatro chaves usa um só disjuntor por circuito, e por isso ocupa área menor."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-72": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O desequilíbrio entre geração e consumo aparece em outra grandeza.",
+   "E": "Certa. O item é falso: ele provoca variação de frequência. A flutuação de tensão aleatória e repetitiva vem de cargas variáveis, como fornos a arco."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-75": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Se os trabalhadores enxergam menos que o normal, a tarefa pede mais luz. A norma permite subir pelo menos um nível na escala.",
+   "E": "Errada. Os valores da tabela supõem visão normal. Fora dessa condição, o aumento é justamente o recomendado."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-76": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Um fator baixo indica instalação que suja e perde luz demais.",
+   "E": "Certa. O item é falso: o projeto deve buscar fator de manutenção de pelo menos 0,70, com luminárias e limpeza adequadas."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-77": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. \"Esta\" é a preditiva, que usa medições para prever falhas. \"Aquela\" é a preventiva, que segue prazos, como os do fabricante.",
+   "E": "Errada. Os dois conceitos estão corretos. O cuidado é com os pronomes: \"esta\" retoma a última citada, a preditiva."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-78": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Ambientes com o mesmo uso e o mesmo horário podem ser atendidos juntos por um condicionador. Isso é a zona térmica.",
+   "E": "Errada. Identificar as zonas vem antes do cálculo. Misturar regimes de uso diferentes levaria a erro na capacidade."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-79": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Sensores e controles desligam luz e ar quando não são necessários. A conta de energia cai.",
+   "E": "Errada. Iluminação e climatização estão entre os maiores gastos de um prédio, e a automação atua bem nos dois."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-80": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O ar de renovação entra quente e úmido e precisa ser resfriado e seco.",
+   "E": "Certa. O item é falso: esse ar traz carga sensível, da temperatura, e carga latente, da umidade. Ambas entram no cálculo."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-81": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O programa se apoia nos documentos da obra e também no que acontece no uso, como as reclamações dos moradores.",
+   "E": "Errada. Todas as fontes citadas ajudam a planejar. Ignorar os usuários deixaria problemas reais de fora."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-83": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O nível de ruído citado não é o que obriga o sinal luminoso.",
+   "E": "Certa. O item é falso: a exigência de avisador visual junto com o sonoro começa em ruído acima de 105 dB(A), e não 85."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-84": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. No sistema analógico, a central lê o valor de cada detector o tempo todo e decide quando alarmar. O nível pode ser ajustado nela.",
+   "E": "Errada. O detector que decide sozinho, com nível fixo, é o do sistema convencional. O analógico funciona como o item descreve."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-85": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A classe A fecha um laço e volta à central. Na classe B não há retorno: se o fio abre, o que vem depois do corte para.",
+   "E": "Errada. A diferença entre as classes é exatamente o retorno do circuito, e o item a apresenta na ordem certa."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-86": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A palavra \"obrigatoriamente\" vai além do que a norma diz.",
+   "E": "Certa. O item é falso: a NBR 17240 recomenda experiência comprovada de quem planeja o sistema. É recomendação, não exigência."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-87": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Se o fabricante já informa a potência absorvida, as perdas já estão contadas.",
+   "E": "Certa. O item é falso: rendimento e fator de potência só entram quando o dado é a potência fornecida pelo equipamento, como a potência no eixo de um motor."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-88": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NBR 5419 aceita partes metálicas da própria construção como descidas, desde que haja continuidade elétrica.",
+   "E": "Errada. Não é preciso instalar cabos em todos os casos. Pilares metálicos e armaduras contínuas são componentes naturais do SPDA."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-89": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Borracha natural não é a forma de isolar eletricamente um estabilizador.",
+   "E": "Certa. O item é falso: a separação elétrica vem de transformador com enrolamentos isolados e de materiais próprios. A borracha natural envelhece e resseca com o calor."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-90": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Em TN, TT e IT, a primeira letra fala da alimentação e a segunda, das massas, sempre em relação à terra.",
+   "E": "Errada. A ordem está certa. Exemplo: em TT, a alimentação e as massas têm ligação direta com a terra, em eletrodos separados."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-91": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Nenhum sistema impede o raio de cair.",
+   "E": "Certa. O item é falso: o SPDA capta a descarga e a leva para a terra com segurança, para reduzir danos e riscos às pessoas."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-92": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NBR 5410 pede inspeção visual e ensaios antes do uso, e de novo quando a instalação é ampliada ou reformada.",
+   "E": "Errada. Uma reforma pode criar defeitos novos. Por isso a verificação se repete."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-93": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Caminho curto e reto tem menos indutância. A tensão ao longo da descida cai e o risco de centelha diminui.",
+   "E": "Errada. Descidas longas ou com curvas aumentam a tensão entre pontos próximos e favorecem o centelhamento."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-94": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Projeto executivo não é o documento que nasce dos estudos técnicos preliminares para caracterizar o objeto.",
+   "E": "Certa. O item é falso: essa definição é do termo de referência ou projeto básico. O executivo vem depois e detalha a execução."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-95": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. É a definição da ANEEL: potência que a distribuidora deve deixar disponível no ponto de conexão, em kW, paga mesmo sem uso total.",
+   "E": "Errada. Não confunda com a demanda medida, que é a verificada no uso. A contratada é a fixada em contrato."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-96": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. \"Físico\" é o avanço da obra, \"financeiro\" é o gasto, e o cronograma distribui os dois por períodos.",
+   "E": "Errada. Sem qualquer um dos três dados, não dá para comparar o previsto com o executado."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-97": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A ordem está invertida.",
+   "E": "Certa. O item é falso: a NR-10 manda priorizar a proteção coletiva, como desenergizar e isolar. O EPI entra quando ela não basta."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-98": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NR-10 proíbe trabalhar sozinho em instalação energizada de alta tensão.",
+   "E": "Errada. Em um acidente, quem está só não tem socorro. Por isso o acompanhamento é obrigatório."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-99": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A norma não espera a instalação ficar pronta.",
+   "E": "Certa. O item é falso: a NR-10 cobre geração, transmissão, distribuição e consumo, desde o projeto e a construção até a operação e a manutenção."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-100": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Participar da CIPA não dá habilitação técnica.",
+   "E": "Certa. O item é falso: os documentos do prontuário devem ser elaborados por profissional legalmente habilitado."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-102": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O AutoCAD comum desenha, mas não dimensiona cabos sozinho.",
+   "E": "Certa. O item é falso: esse cálculo depende de programa ou complemento próprio de projeto elétrico."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-104": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O IFC é um formato aberto. Um modelo feito em um programa BIM pode ser lido em outro.",
+   "E": "Errada. Sem um formato comum, cada fabricante ficaria preso ao seu arquivo. O IFC foi criado para evitar isso."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-109": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Cor demais confunde e cansa.",
+   "E": "Certa. O item é falso: a NR-26 e as normas de cores pedem uso reduzido, para não causar distração, confusão e fadiga."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-110": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A proteção coletiva não vem depois.",
+   "E": "Certa. O item é falso: a NR-12 segue esta ordem: proteção coletiva, medidas administrativas ou de organização do trabalho e, por último, proteção individual."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-111": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Manobrar subestação expõe a pessoa ao sistema elétrico de potência, o que dá direito à periculosidade.",
+   "E": "Errada. O risco é de choque e arco elétrico de grande energia. A NR-16 inclui essas manobras."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-112": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Uma máquina que liga sozinha quando a energia volta pode esmagar alguém.",
+   "E": "Certa. O item é falso: a NR-12 exige que os comandos impeçam o funcionamento automático ao serem energizados."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-113": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A punição não é automática por qualquer atraso parcial.",
+   "E": "Certa. O item é falso: penalizar exige atraso injustificado, processo e defesa. Se o atraso foi recuperado e a obra saiu no prazo, a sanção não é um dever certo."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-114": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. \"Quase pronto\" não pode ser medido nem pago.",
+   "E": "Certa. O item é falso: só se paga serviço executado e conferido. Pagar antes, com promessa de comprovar depois, é antecipação irregular."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-115": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Mais ou menos do que já existe na planilha é mudança de quantidade. Item novo, por ajuste do projeto, é mudança qualitativa.",
+   "E": "Errada. O item separa corretamente os dois tipos de aditivo unilateral previstos na lei de licitações."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-116": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O item novo não passou pelo primeiro ano do contrato, então não carrega aquele reajuste de forma automática.",
+   "E": "Certa. O item é falso: o preço do item incluído é definido na data do aditivo, respeitando o desconto da proposta. O reajuste segue a data-base desse preço."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-117": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Se o defeito é conhecido desde o fim da obra, ele não é redibitório.",
+   "E": "Certa. O item é falso: vício redibitório é o defeito oculto, que torna a coisa imprópria para o uso ou reduz seu valor."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-118": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Aumentar ou facilitar o uso é a marca de outro tipo de benfeitoria.",
+   "E": "Certa. O item é falso: essa é a benfeitoria útil. A voluptuária serve só para lazer, luxo ou beleza."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-119": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Na avaliação de imóveis, benfeitoria é o que foi incorporado ao solo de forma permanente. Isso inclui a construção e suas instalações.",
+   "E": "Errada. As instalações elétricas e hidráulicas não podem ser tiradas sem dano, então fazem parte das benfeitorias."
+  },
+  "em": "2026-12-29"
+ },
+ "82dae1b0b0cf-120": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. \"Prescindir\" é dispensar, e a perícia não dispensa esse registro.",
+   "E": "Certa. O item é falso: perícia de engenharia é atividade técnica de profissional habilitado e precisa de ART."
+  },
+  "em": "2026-12-29"
+ }
+}

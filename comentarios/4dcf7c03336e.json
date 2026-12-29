@@ -1,0 +1,629 @@
+{
+ "4dcf7c03336e-1": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O trecho compara dois momentos, mas não conta a história da profissão em fases.",
+   "B": "Errada. Não se explica como os meirinhos trabalhavam no dia a dia.",
+   "C": "Errada. A frase sobre \"sombra caricata\" indica queda, mas o texto não descreve como ela aconteceu.",
+   "D": "Errada. Não há regras de conduta no trecho.",
+   "E": "Certa. O texto mostra o lugar deles na sociedade: gente temida, respeitada e importante na cadeia judiciária."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-2": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O texto não diz que eles tinham temor e respeito por si mesmos.",
+   "B": "Errada. Para a banca, o respeito não é algo natural que a sociedade entrega; é a classe que o impõe.",
+   "C": "Certa. \"Temível\" e \"respeitável\" mostram quem impõe temor e respeito; \"temida\" e \"respeitada\" mostram que isso acontecia de fato.",
+   "D": "Errada. O narrador descreve a classe, não o que ela pensava de si.",
+   "E": "Errada. Eles já eram temidos e respeitados; não estavam pedindo isso."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-3": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A II é falsa: a relatora usa argumentos jurídicos, não sua vivência pessoal.",
+   "B": "Errada. A II é falsa, e a III, para a banca, não é função conativa, pois não há apelo direto ao leitor.",
+   "C": "Errada. A IV é aceita pela banca, mas a III não: a frase faz parte da explicação técnica.",
+   "D": "Certa. A língua é usada para falar da própria língua (I), e o texto informa sobre o vocabulário técnico (IV).",
+   "E": "Errada. A IV é aceita, mas a II atribui à relatora uma emoção que não aparece."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-4": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Um acórdão circula na Justiça, onde a linguagem formal é a mais usada.",
+   "B": "Errada. O formal é o mais comum, mas não o \"único\" legítimo.",
+   "C": "Errada. O motivo é o ambiente jurídico, não o tema do julgamento.",
+   "D": "Errada. Texto formal não precisa de palavras eruditas para ser claro.",
+   "E": "Errada. Não existe um nível melhor para \"qualquer texto\"; depende da situação."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-5": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A I é falsa: \"como disse o ministro\" indica conformidade, não comparação.",
+   "B": "Certa. \"Penitenciária da qual dois presos fugiram\" mantém o sentido (II), e a oração sobre a experiência do interventor justifica a escolha (III).",
+   "C": "Errada. A IV é falsa: \"é que\" introduz predicativo, \"acredita que\" introduz objeto direto.",
+   "D": "Errada. A III está certa, mas a I troca conformidade por comparação.",
+   "E": "Errada. A II está certa, mas as orações do terceiro parágrafo não têm a mesma função."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-6": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O \"que\" fica perto de \"interventor\" e dá a entender que foi ele quem afastou a direção.",
+   "B": "Errada. A frase faz parecer que Lewandowski dirigiu a penitenciária de Catanduvas.",
+   "C": "Errada. O \"afastando-se\" deixa sem dizer quem afastou a direção.",
+   "D": "Errada. A frase dá a entender que ele dirigiu Catanduvas como interventor.",
+   "E": "Certa. Mantém quem fez cada coisa: Carlos dirigiu Catanduvas; Lewandowski o nomeou e afastou a direção."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-7": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Piripiri não é região intermediária, e Corrente e Bom Jesus formam uma só.",
+   "B": "Certa. São seis: Teresina, Parnaíba, Picos, São Raimundo Nonato, Corrente – Bom Jesus e Floriano.",
+   "C": "Errada. Não existem regiões que juntem Teresina com essas outras cidades.",
+   "D": "Errada. Faltam Picos, Floriano, São Raimundo Nonato e Bom Jesus.",
+   "E": "Errada. O estado não é dividido só em duas regiões."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-8": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O valor de 20,18 não é o do Censo 2022, que registrou 12,99 hab/km².",
+   "B": "Errada. O Piauí está entre os estados pouco povoados, longe do topo.",
+   "C": "Errada. O número do Piauí está errado, e ele não se iguala ao do Maranhão.",
+   "D": "Certa. São 12,99 hab/km², a menor do Nordeste, com a população concentrada em cidades como Teresina.",
+   "E": "Errada. 57,89 é muito maior do que o valor real do estado."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-9": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O Médio-Baixo Parnaíba está sobre a bacia sedimentar, e não em terrenos pré-cambrianos.",
+   "B": "Errada. As planícies costeiras têm depósitos recentes, do Quaternário, não paleozoicos.",
+   "C": "Errada. As depressões periféricas ficam no sudeste do estado, em terrenos cristalinos.",
+   "D": "Errada. Os chapadões do Alto-Médio Parnaíba ficam no sul do estado.",
+   "E": "Certa. O planalto oriental fica no contato com o Ceará, onde está, por exemplo, a serra da Ibiapaba."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-10": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A ametista é um quartzo roxo usado em joias, e o principal depósito do estado fica em Batalha.",
+   "B": "Errada. O que predomina no estado são os minerais não metálicos, como calcário, argila e opala.",
+   "C": "Errada. Os garimpos numerosos e conhecidos do norte do estado são de opala, não de titânio.",
+   "D": "Errada. Calcário, argila e areia são abundantes no Piauí e não ocorrem só no sul.",
+   "E": "Errada. Gilbués e Bom Jesus ficam em área sedimentar, ruim para pedreira de granito."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-11": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O Poti nasce no Ceará e corre por boa parte dele; é um rio federal, pois passa por dois estados.",
+   "B": "Errada. A maior parte no Piauí está sobre a bacia sedimentar, não só no cristalino.",
+   "C": "Certa. A bacia sai do semiárido, a leste, e chega a uma área mais úmida, a oeste, perto de Teresina.",
+   "D": "Errada. A transição entre biomas aumenta a variedade de espécies.",
+   "E": "Errada. Os terraços aparecem mais no baixo curso, e a nascente está em terreno cristalino."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-12": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A I exclui as mudanças climáticas, e a II erra ao dizer que Gilbués é parecido com os outros núcleos.",
+   "B": "Errada. A III está certa, mas a I é falsa ao excluir os efeitos do clima.",
+   "C": "Errada. A II é falsa: Gilbués fica no Cerrado, em solo sedimentar, diferente dos núcleos da Caatinga.",
+   "D": "Errada. A IV está certa, mas a II não.",
+   "E": "Certa. A erosão natural forte com a ação humana (III) e o garimpo de diamantes (IV) agravaram o problema."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-13": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O PPA é de médio prazo, e é ele que orienta a LDO e a LOA.",
+   "B": "Errada. O PPA começa no segundo ano de governo e vai até o fim do primeiro ano do governo seguinte.",
+   "C": "Certa. É o que diz a Constituição (art. 165, § 1º): diretrizes, objetivos e metas para despesas de capital e programas de duração continuada.",
+   "D": "Errada. A iniciativa do PPA é do Poder Executivo.",
+   "E": "Errada. Só o investimento que passa de um exercício precisa estar no PPA, não qualquer despesa."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-14": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O setor público tem outra finalidade, por isso o modelo precisa de ajustes.",
+   "B": "Errada. O foco no setor público é o cidadão, não só o orçamento interno.",
+   "C": "Errada. A ferramenta continua a mesma, apenas adaptada.",
+   "D": "Errada. O BSC é estratégico, não só operacional, e pode ser usado com o planejamento.",
+   "E": "Certa. No governo, a perspectiva da sociedade ou do cidadão ganha destaque, porque o objetivo não é o lucro."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-15": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Startup é um tipo de empresa nascente, não um método de gestão da mudança.",
+   "B": "Errada. A resistência aparece também nas empresas privadas.",
+   "C": "Certa. Toda mudança encontra resistência, e quem resiste pode apontar problemas que o plano não viu.",
+   "D": "Errada. No descongelamento se prepara a mudança; a consolidação ocorre no recongelamento, não na movimentação.",
+   "E": "Errada. Inovar pede participação, não decisões centralizadas."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-16": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A I é falsa: a gestão por competências busca, sim, resultados.",
+   "B": "Certa. Ela alinha pessoas e objetivos (II), alcança todos os níveis (III) e apoia o desenvolvimento do servidor (IV).",
+   "C": "Errada. Inclui a I e deixa de fora a II, que descreve bem o método.",
+   "D": "Errada. A I a reduz à satisfação pessoal, e falta a III.",
+   "E": "Errada. A I contraria a definição do próprio enunciado, que fala em alcançar os objetivos da instituição."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-19": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. É possível fixar itens no histórico.",
+   "B": "Errada. Os itens podem ser sincronizados com outro aparelho ligado à mesma conta.",
+   "C": "Errada. Com Windows + V também se gerencia: dá para fixar, excluir e limpar.",
+   "D": "Certa. O atalho está certo, e o menu permite colar e fixar os itens mais usados.",
+   "E": "Errada. O Windows 10 tem esse histórico; basta ativá-lo."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-20": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A I é falsa: o Copilot não faz parte do PowerPoint 2019.",
+   "B": "Certa. Dá para gravar voz e gestos de tinta (II) e criar apresentação que roda sozinha ou vira vídeo (III).",
+   "C": "Errada. A IV é falsa: o Designer é recurso do Microsoft 365, por assinatura.",
+   "D": "Errada. A III está certa, mas a I trata de um recurso que não existe nessa versão.",
+   "E": "Errada. A II está certa, mas o Designer não vem no PowerPoint 2019."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-21": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Com ordem judicial, a entrada só pode ser durante o dia; e faltam o desastre e o socorro.",
+   "B": "Errada. O trânsito em julgado é exigido só para dissolver a associação, não para suspender.",
+   "C": "Certa. É o art. 5º, XVI: reunião pacífica, sem armas, sem autorização, com aviso prévio.",
+   "D": "Errada. O acesso à informação é assegurado a todos.",
+   "E": "Errada. O racismo é punido com reclusão, nos termos da lei, e também é imprescritível."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-22": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A I é falsa, porque a proibição é expressa no texto, e a II mistura direito social com individual.",
+   "B": "Errada. A II é falsa: a greve é direito social (art. 9º).",
+   "C": "Certa. A III é o art. 5º, XXV (uso de propriedade em perigo público), e a IV é o art. 5º, XXIX (inventos e marcas).",
+   "D": "Errada. A III está certa, mas a I diz \"tácita\", e a vedação é expressa.",
+   "E": "Errada. A IV está certa, mas a greve não é direito individual."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-23": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É o art. 19, I: o Estado é laico, mas pode colaborar com religiões no interesse público, na forma da lei.",
+   "B": "Errada. Explorar os serviços de telecomunicações é competência só da União.",
+   "C": "Errada. O ordenamento do solo urbano é competência dos municípios.",
+   "D": "Errada. A regra citada é a dos estados; municípios mudam por lei estadual, depois de plebiscito.",
+   "E": "Errada. Os estados e o Distrito Federal também participam do resultado."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-24": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Cada legislatura dura quatro anos.",
+   "B": "Errada. Cada estado e o Distrito Federal elegem três senadores.",
+   "C": "Errada. Essa competência é exclusiva do Congresso e não passa por sanção.",
+   "D": "Certa. É o art. 51, I: a Câmara autoriza o processo por dois terços dos membros.",
+   "E": "Errada. O Senado elege só dois dos membros do Conselho da República; a Câmara elege outros dois."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-25": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A Constituição proíbe os juízes de receber esses auxílios, salvo exceções da lei.",
+   "B": "Errada. A vitaliciedade vem depois de dois anos de exercício.",
+   "C": "Certa. É o art. 93, IX: julgamentos públicos e decisões fundamentadas, com limite de presença para proteger a intimidade.",
+   "D": "Errada. Basta a maioria absoluta do tribunal ou do CNJ.",
+   "E": "Errada. O juiz pode exercer uma função de magistério."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-26": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a incorreta: membros da AGU não têm vitaliciedade, que é de juízes e do Ministério Público.",
+   "B": "Errada. Está na Constituição: o Advogado-Geral é de livre nomeação, com mais de 35 anos.",
+   "C": "Errada. Está na Constituição: é a regra dos procuradores dos estados e do DF.",
+   "D": "Errada. Está na Constituição: a dívida ativa tributária cabe à Procuradoria da Fazenda Nacional.",
+   "E": "Errada. A banca aceita como correta: a garantia desses membros é a estabilidade."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-27": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A escolha é por maioria absoluta do Senado, e é admitida uma recondução.",
+   "B": "Certa. É o art. 129, V, da Constituição.",
+   "C": "Errada. O mandato do Procurador-Geral da República é de dois anos.",
+   "D": "Errada. Cabe ao Ministério Público defender interesses sociais e individuais indisponíveis; a orientação jurídica é da Defensoria.",
+   "E": "Errada. Unidade, indivisibilidade e independência são princípios, não garantias; e a residência pode ser dispensada pelo chefe."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-28": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A soberania é exercida também pelo voto e pela iniciativa popular, nos termos da lei.",
+   "B": "Errada. Entre 16 e 18 anos, o voto é facultativo.",
+   "C": "Errada. A distribuição deve ser por, pelo menos, cinco estados.",
+   "D": "Errada. O naturalizado pode ser senador; só não pode presidir o Senado.",
+   "E": "Certa. É o art. 14, § 6º: chefes do Executivo renunciam até seis meses antes para concorrer a outros cargos."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-29": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Pedro quis a morte, então não é culpa.",
+   "B": "Errada. Omissão própria é para quem não tem dever especial; o bombeiro tem.",
+   "C": "Errada. Quem tem o dever de salvar e não salva responde pelo resultado.",
+   "D": "Certa. O bombeiro tem o dever legal de agir (art. 13, § 2º) e quis a morte: homicídio doloso por omissão imprópria, ou comissivo por omissão.",
+   "E": "Errada. O dolo é direto, já que ele tinha a intenção de matar."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-30": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O furto não existe na forma culposa.",
+   "B": "Certa. José pensou que a mala era sua. O engano sobre esse fato afasta o dolo: é erro de tipo (art. 20).",
+   "C": "Errada. Erro de proibição é não saber que a conduta é proibida, e não é esse o engano.",
+   "D": "Errada. Erro na execução é atingir pessoa diferente da pretendida.",
+   "E": "Errada. O fato nem chega a ser crime, então não se discute punibilidade."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Na desistência voluntária não há tentativa: a pessoa responde só pelo que já fez.",
+   "B": "Errada. Esse limite é do arrependimento posterior, não do eficaz.",
+   "C": "Certa. É o art. 18, parágrafo único: a regra é o dolo; a culpa só pune quando a lei diz.",
+   "D": "Errada. No crime impossível, a tentativa não é punida.",
+   "E": "Errada. Se o erro vem de culpa e há crime culposo, não há isenção de pena."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-32": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. José não combinou nem quis o estupro; não responde por ele.",
+   "B": "Errada. Ele não participou do estupro, que foi decisão só de Arthur.",
+   "C": "Errada. O furto não é simples, porque houve arrombamento e duas pessoas agindo juntas.",
+   "D": "Errada. A associação criminosa exige três ou mais pessoas, para cometer vários crimes.",
+   "E": "Certa. José quis participar do furto combinado, com rompimento de obstáculo e concurso de pessoas. Responde só por ele (art. 29, § 2º)."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-33": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Faltam a IV e a VI, que também estão na lei.",
+   "B": "Errada. Falta a VI: pena de até 4 anos permite começar no regime aberto.",
+   "C": "Errada. Falta a I, a definição do regime fechado.",
+   "D": "Errada. Faltam a II e a III, com as definições do semiaberto e do aberto.",
+   "E": "Certa. Os seis itens repetem o art. 33, §§ 1º e 2º, do Código Penal."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-34": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Está na lei: é o homicídio privilegiado (art. 121, § 1º).",
+   "B": "Errada. Está na lei: o homicídio de menor de 14 anos é qualificado desde 2022.",
+   "C": "Errada. Está na lei: a pena pode ir até o dobro quando o crime ocorre pela internet. Se você passa por um momento difícil, o CVV atende de graça pelo 188.",
+   "D": "Errada. Está na lei, com a mudança de 2024: a pena dobra para líder ou administrador do grupo.",
+   "E": "Certa. É a incorreta: a descrição é do perigo de contágio venéreo (art. 130). O de moléstia grave (art. 131) exige a intenção de transmitir."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-35": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Faltam a I, a IV e a VI, que também estão corretas.",
+   "B": "Errada. Falta a I: é a definição de bullying incluída pela Lei 14.811/2024.",
+   "C": "Errada. Inclui a III, que é falsa, e deixa de fora a II.",
+   "D": "Certa. Só a III erra: ela descreve o constrangimento ilegal. Na extorsão, a pessoa busca vantagem econômica indevida.",
+   "E": "Errada. A III é falsa, e faltam a I, a V e a VI."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-36": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A I é advocacia administrativa, e a II é corrupção passiva.",
+   "B": "Errada. A II é falsa: quem pede vantagem no cargo comete corrupção passiva.",
+   "C": "Errada. A IV é falsa: a violência contra quem ajuda o policial também é resistência.",
+   "D": "Certa. Só a III: deixar de agir por interesse ou sentimento pessoal é prevaricação.",
+   "E": "Errada. A V descreve a comunicação falsa de crime; na denunciação caluniosa, acusa-se alguém que se sabe inocente."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-37": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Na empresa pública federal, a causa vai à Justiça Federal, o capital é todo público e a forma jurídica é livre; na sociedade de economia mista, tudo isso muda.",
+   "B": "Errada. A economia mista junta capital público e privado.",
+   "C": "Errada. As duas podem exercer atividade econômica, então isso não as diferencia.",
+   "D": "Errada. Esse capital só com dinheiro público é o da empresa pública.",
+   "E": "Errada. As sociedades de economia mista são julgadas, em regra, na Justiça Estadual."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-39": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O poder de polícia também previne, com licenças e fiscalização.",
+   "B": "Errada. Limitar direitos em razão do interesse público é o poder de polícia; o regulamentar detalha as leis.",
+   "C": "Errada. Chamar para si a decisão do subordinado (avocar) é do poder hierárquico.",
+   "D": "Certa. O poder de polícia equilibra a liberdade de cada um e o interesse de todos.",
+   "E": "Errada. Ao saber da infração, a Administração é obrigada a apurar."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-40": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O CNJ controla a atuação administrativa do Judiciário, e não toda a Administração.",
+   "B": "Errada. A CGU é órgão de controle interno do Executivo federal.",
+   "C": "Certa. É o que diz a Constituição (arts. 70 e 71): o Congresso controla com ajuda do TCU, que presta as informações pedidas.",
+   "D": "Errada. O STF julga questões constitucionais; não é o fiscal das contas.",
+   "E": "Errada. O Ministério Público fiscaliza, mas não é o único nem o titular do controle externo."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Não há contrato de trabalho entre Mário e a Administração.",
+   "B": "Certa. Mesário é um particular convocado para ajudar o Estado por um tempo, sem vínculo.",
+   "C": "Errada. Agente político é quem ocupa cargo como o de prefeito ou deputado.",
+   "D": "Errada. O serviço não é pago por subsídio.",
+   "E": "Errada. A função de confiança é só para servidor de cargo efetivo."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-42": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A lei manda tratar os licitantes de forma igual, não diferenciada.",
+   "B": "Errada. A licitação busca evitar sobrepreço e superfaturamento, sem exceção pela qualidade.",
+   "C": "Certa. É o art. 11, I, da Lei 14.133: a proposta mais vantajosa, inclusive no ciclo de vida do objeto.",
+   "D": "Errada. Escolher proposta ruim contraria o objetivo da licitação.",
+   "E": "Errada. A lei não busca limitar estrangeiros; ela fala em justa competição e desenvolvimento sustentável."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-43": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Está no Código: é o art. 4º, sobre a polícia judiciária.",
+   "B": "Errada. Está no Código: é o art. 7º, sobre a reprodução simulada dos fatos.",
+   "C": "Errada. Está no Código: é o art. 16.",
+   "D": "Errada. Está no Código: é o art. 17.",
+   "E": "Certa. É a incorreta: o art. 18 diz arquivamento \"pela autoridade judiciária\", e não pelo Ministério Público."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-44": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Os prazos estão trocados, e o texto se contradiz ao falar em preso solto.",
+   "B": "Certa. É o art. 10 do Código: 10 dias para quem está preso, 30 dias para quem está solto.",
+   "C": "Errada. Inverte os prazos do preso e do solto.",
+   "D": "Errada. Para o preso, o prazo do Código é de 10 dias, não 15.",
+   "E": "Errada. O Código diz \"deverá\", e o prazo conta do dia em que a ordem é executada, não determinada."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-45": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Quem vela pela indivisibilidade é o Ministério Público, não a autoridade policial.",
+   "B": "Certa. É o art. 49: a renúncia em relação a um dos autores vale para todos.",
+   "C": "Errada. O art. 50 diz o contrário: a renúncia do representante não tira o direito do menor que completou 18 anos.",
+   "D": "Errada. O perdão não vale para quem o recusa.",
+   "E": "Errada. O Código fala em menor de 21 anos, e não de 24."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-46": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Está no Código: é o art. 70.",
+   "B": "Errada. Está no Código: é o art. 70, § 1º.",
+   "C": "Certa. É a incorreta: a distribuição só decide quando há mais de um juiz competente (art. 75).",
+   "D": "Errada. Está no Código: é o art. 70, § 3º.",
+   "E": "Errada. Está no Código: é o art. 71."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-47": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Está no Código: é o art. 155.",
+   "B": "Errada. Está no Código: é o art. 157.",
+   "C": "Errada. Está no Código: é o art. 158-A, § 3º.",
+   "D": "Errada. Está no Código: é o art. 158-A, sobre a cadeia de custódia.",
+   "E": "Certa. É a incorreta: sem perito oficial, o exame é feito por duas pessoas idôneas, e não uma (art. 159, § 1º)."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-48": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O art. 647 exclui os casos de punição disciplinar.",
+   "B": "Certa. É o art. 651: o processo continua, se não entrar em conflito com os fundamentos da decisão.",
+   "C": "Errada. Quando há nulidade, o processo é renovado (art. 652).",
+   "D": "Errada. As peças são enviadas ao Ministério Público, não à autoridade policial.",
+   "E": "Errada. Pode ser pedido em favor próprio ou de outra pessoa."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-49": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. É a prisão que deve respeitar as crenças do recluso, não o contrário.",
+   "B": "Errada. A tortura é proibida sempre, sem exceção.",
+   "C": "Errada. A regra fala em oferecer os programas conforme a necessidade de cada um, sem torná-los obrigatórios.",
+   "D": "Errada. O regime deve reduzir as diferenças entre a prisão e a vida em liberdade.",
+   "E": "Certa. As Regras de Mandela protegem a segurança de reclusos, funcionários, prestadores de serviço e visitantes."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-50": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É o art. 5º, II: só a lei pode obrigar alguém a fazer ou deixar de fazer algo.",
+   "B": "Errada. A Constituição proíbe o anonimato.",
+   "C": "Errada. A expressão é livre sem censura nem licença.",
+   "D": "Errada. A associação de caráter paramilitar é proibida.",
+   "E": "Errada. Para dissolver uma associação, é preciso decisão transitada em julgado."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-51": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A lei não dá ao Conselho essa tarefa, muito menos quanto à herança do preso.",
+   "B": "Certa. É o art. 64, V, da Lei de Execução Penal.",
+   "C": "Errada. Declarar extinta a punibilidade é do juiz da execução.",
+   "D": "Errada. O Conselho tem sede na capital do país, definida pela lei.",
+   "E": "Errada. Esse incidente é julgado pelo juiz, a pedido do Ministério Público e de outros legitimados."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-52": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É o art. 81, II: o Conselho da Comunidade entrevista presos.",
+   "B": "Errada. Os relatórios são mensais, não anuais.",
+   "C": "Errada. Os recursos são para ajudar o preso ou internado, não a família.",
+   "D": "Errada. As visitas são, no mínimo, mensais.",
+   "E": "Errada. Inspecionar estabelecimentos e serviços penais é tarefa do Conselho Penitenciário."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-53": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Essa é a definição de discriminação racial, não de desigualdade.",
+   "B": "Errada. Essa é a definição de desigualdade racial.",
+   "C": "Errada. A lei compara mulheres negras com os demais segmentos sociais, não só com mulheres brancas.",
+   "D": "Certa. É o art. 1º, IV: quem se declara preto ou pardo, pelo critério do IBGE, ou usa definição parecida.",
+   "E": "Errada. Essa é a definição de ações afirmativas."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-54": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É o art. 1º da Lei 9.296/1996.",
+   "B": "Errada. Só cabe quando o crime é punido com reclusão.",
+   "C": "Errada. A lei também permite que o juiz determine de ofício.",
+   "D": "Errada. Em caso excepcional, o pedido pode ser verbal.",
+   "E": "Errada. O juiz decide em até 24 horas."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-55": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. É abuso de autoridade, pelo art. 13 da lei.",
+   "B": "Errada. É abuso de autoridade, pelo art. 15.",
+   "C": "Errada. É abuso de autoridade, pelo art. 18.",
+   "D": "Certa. Essa conduta é crime de tortura, da Lei 9.455/1997, e não abuso de autoridade.",
+   "E": "Errada. É abuso de autoridade, pelo art. 20."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-56": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A assistência à saúde é preventiva e curativa.",
+   "B": "Errada. A assistência jurídica do Estado é para quem não tem recursos para pagar advogado.",
+   "C": "Errada. Cumprir trabalho, tarefas e ordens é dever do condenado.",
+   "D": "Certa. É o art. 39, VII: indenizar a vítima ou seus sucessores.",
+   "E": "Errada. O diretor pode suspender ou restringir a visita, com ato motivado."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-57": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A lei pede quitação militar e eleitoral, mas não trabalhista.",
+   "B": "Certa. Escolaridade exigida pelo cargo e idade mínima de 18 anos estão entre os requisitos.",
+   "C": "Errada. Não há exceção para menor de 18 anos assistido.",
+   "D": "Errada. A escolaridade depende do cargo; não há exigência geral de ensino médio.",
+   "E": "Errada. Não existe a quitação com obrigações trabalhistas."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-58": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A nomeação é forma de provimento.",
+   "B": "Errada. A promoção é forma de provimento.",
+   "C": "Certa. É a exceção: a posse é a aceitação do cargo por quem já foi nomeado.",
+   "D": "Errada. A readaptação é forma de provimento.",
+   "E": "Errada. O aproveitamento é forma de provimento."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-59": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A lei diz \"poderá\", e não \"deverá\": essa licença depende da Administração.",
+   "B": "Errada. O período citado e a remuneração não seguem a regra, e \"cargo efetivo\" não é cargo de eleição.",
+   "C": "Errada. A banca não aceita: essa licença-prêmio não vale do jeito descrito.",
+   "D": "Certa. A licença para tratar a saúde depende de perícia oficial e mantém a remuneração.",
+   "E": "Errada. Quem está em comissão ou em estágio probatório não tem direito a todas as licenças."
+  },
+  "em": "2026-12-29"
+ },
+ "4dcf7c03336e-60": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O delegado-geral comanda só a Polícia Civil.",
+   "B": "Certa. As polícias e os bombeiros são subordinados ao Governador, como também prevê o art. 144, § 6º, da Constituição Federal.",
+   "C": "Errada. O comandante dirige só a sua corporação.",
+   "D": "Errada. Secretário não é o chefe previsto na Constituição para esses órgãos.",
+   "E": "Errada. O secretário coordena a área, mas a subordinação prevista é ao Governador."
+  },
+  "em": "2026-12-29"
+ }
+}

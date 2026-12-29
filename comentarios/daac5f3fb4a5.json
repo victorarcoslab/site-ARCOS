@@ -1,0 +1,302 @@
+{
+ "daac5f3fb4a5-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Windows + S abre a pesquisa.",
+   "B": "Errada. Windows + E abre o Explorador de Arquivos.",
+   "C": "Certa. O R vem de \"Run\", que é executar em inglês.",
+   "D": "Errada. Windows + L bloqueia a tela."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-32": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. As contas ficam em Contas, na parte de outros usuários.",
+   "B": "Errada. Acessibilidade tem recursos como lupa e narrador.",
+   "C": "Errada. Personalização muda cores, temas e papel de parede.",
+   "D": "Errada. Privacidade e segurança cuida de permissões e proteção, não de criar contas."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A janela anônima não bloqueia vírus nem golpes.",
+   "B": "Errada. É o contrário: ela evita guardar dados de login depois que é fechada.",
+   "C": "Errada. O provedor e a rede da empresa ainda podem ver os sites visitados.",
+   "D": "Certa. Ao fechar a janela, histórico, cookies e dados digitados não ficam no computador."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-34": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. São extensões de imagem.",
+   "B": "Errada. São arquivos do PowerPoint.",
+   "C": "Certa. MP4, AVI e WMV são formatos de vídeo.",
+   "D": "Errada. São arquivos de texto."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-35": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Criar símbolos próprios era tarefa de outro programa, o editor de caracteres particulares.",
+   "B": "Errada. Ele mostra alguns códigos, mas não cria atalhos.",
+   "C": "Errada. Contar caracteres é função do Word.",
+   "D": "Certa. Ele mostra todos os símbolos da fonte e permite copiá-los para o texto."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-36": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Relatório dinâmico é coisa de planilha, como a tabela dinâmica.",
+   "B": "Certa. A mala direta pega nomes e endereços de uma lista e preenche cada etiqueta.",
+   "C": "Errada. Formulário on-line é feito em outras ferramentas.",
+   "D": "Errada. Brochura elaborada é trabalho de diagramação."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-37": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Sem firewall, o computador fica mais exposto.",
+   "B": "Certa. O HTTPS cifra os dados entre você e o site.",
+   "C": "Errada. Um download automático pode trazer programa malicioso.",
+   "D": "Errada. As atualizações corrigem falhas de segurança."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-38": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Há muitos webmails gratuitos, como o Gmail.",
+   "B": "Errada. Pode até ser usado junto com o Outlook, mas não é isso que o define.",
+   "C": "Errada. Nenhum serviço está livre de ataques.",
+   "D": "Certa. Basta um navegador e a internet. Não é preciso instalar nada."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-39": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Alterar cores muda só a aparência.",
+   "B": "Certa. Essa opção troca, por exemplo, colunas por pizza.",
+   "C": "Errada. Mover gráfico leva o gráfico para outra planilha.",
+   "D": "Errada. Adicionar elemento inclui título, legenda e rótulos."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-40": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Inserir serve para imagens, tabelas e cabeçalhos.",
+   "B": "Errada. Layout cuida de margens e orientação da página.",
+   "C": "Certa. Na Página inicial está o grupo Fonte, com tipo, tamanho e cor.",
+   "D": "Errada. Exibir muda o modo de ver o documento."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-41": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Favoritos guarda um endereço para depois.",
+   "B": "Errada. Início leva à página inicial configurada.",
+   "C": "Errada. Recarregar abre de novo a mesma página.",
+   "D": "Certa. Voltar retorna à página anterior da sequência visitada."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-42": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O HTTPS não procura nem remove vírus.",
+   "B": "Errada. Ele não foi feito para dar velocidade às imagens.",
+   "C": "Certa. A criptografia impede que alguém no caminho leia os dados.",
+   "D": "Errada. Guardar arquivos na hospedagem não tem relação com o protocolo."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-43": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Em Configurações, a lista fica na categoria Aplicativos.",
+   "B": "Errada. Sistema traz tela, som, energia e armazenamento.",
+   "C": "Errada. Personalização muda o visual do Windows.",
+   "D": "Errada. Contas reúne usuários e formas de entrar."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-44": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Cookies de terceiros são justamente o que facilita o rastreio.",
+   "B": "Certa. Entre as opções, é a única que limita o rastreio: por padrão, barra cookies de terceiros e apaga os dados ao fechar.",
+   "C": "Errada. Notificações deixam o site enviar avisos e não protegem dados.",
+   "D": "Errada. Sem o bloqueio, surgem mais janelas indesejadas."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-45": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Mesmo que a senha seja roubada, o golpista ainda precisa do segundo código.",
+   "B": "Errada. Sem o filtro, chegam mais mensagens falsas.",
+   "C": "Errada. Um script pode rodar código malicioso.",
+   "D": "Errada. A assinatura digital ajuda a confirmar quem enviou."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-46": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Essa pasta não existe no Windows.",
+   "B": "Certa. Ao abrir a impressora, aparece a fila com os documentos em espera.",
+   "C": "Errada. Não há um programa com esse nome no Windows.",
+   "D": "Errada. A fila fica no computador, não em um site."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-47": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. .docx é documento do Word.",
+   "B": "Errada. .pdf é um documento pronto para leitura. Pode ter imagens, mas não é formato de foto.",
+   "C": "Errada. .mp3 é arquivo de som.",
+   "D": "Certa. .jpg é o formato mais comum de fotos."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Ctrl + C copia.",
+   "B": "Errada. Ctrl + V cola.",
+   "C": "Certa. Ctrl + M cria um novo slide.",
+   "D": "Errada. Ctrl + B salva ou põe negrito, conforme o idioma do programa."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-49": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O dono guarda o código e os direitos. O usuário recebe só a licença de uso.",
+   "B": "Errada. Partilhar mudanças é regra de algumas licenças de software livre.",
+   "C": "Errada. Muitos são pagos, e ser grátis não é o que os define.",
+   "D": "Errada. Todo programa pode ter falhas."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-50": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Ninguém ajusta o navegador para ter mais golpes e vírus.",
+   "B": "Errada. O objetivo é que ele funcione bem, não pior.",
+   "C": "Errada. Boas configurações aumentam a segurança.",
+   "D": "Certa. Cada pessoa ajusta privacidade, página inicial e outros itens como prefere."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-51": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Um só programa faz tudo, do texto ao PDF, sem depender de outros.",
+   "B": "Errada. Precisa de ferramentas extras para efeitos e para o PDF, o que reduz a integração.",
+   "C": "Errada. São vários programas separados, o oposto do que se pede.",
+   "D": "Errada. Ser on-line não resolve: ainda faltam recursos e um programa para o PDF."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-52": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Norton, McAfee e Avast são antivírus.",
+   "B": "Certa. Os três juntam e reduzem arquivos em um pacote.",
+   "C": "Errada. São sistemas operacionais.",
+   "D": "Errada. São programas para escrever código."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-53": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Compactar não muda a aparência do documento.",
+   "B": "Errada. Um zip danificado pode ficar difícil de recuperar.",
+   "C": "Certa. Arquivo menor ocupa menos espaço e é enviado mais rápido.",
+   "D": "Errada. Compactar e extrair usam o processador."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-54": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. São programas simples que já vêm com o Windows.",
+   "B": "Errada. Eles são da Microsoft, não são software livre, e têm poucos recursos.",
+   "C": "Errada. São proprietários, mas têm telas simples e servem para qualquer usuário.",
+   "D": "Errada. Existem há muitas versões e funcionam sem internet."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-55": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. São os aplicativos mais conhecidos do Microsoft Office.",
+   "B": "Errada. TextMaker e PlanMaker são do SoftMaker Office.",
+   "C": "Errada. Docs, Sheets e Slides são do Google.",
+   "D": "Errada. Writer, Presentation e Spreadsheets são nomes do WPS Office."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-56": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Para a mediana, a função é MED.",
+   "B": "Errada. Contar números é com CONT.NÚM.",
+   "C": "Errada. A média é feita com MÉDIA.",
+   "D": "Certa. Moda é o valor que mais se repete."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-57": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A função reinstala o sistema e pergunta se você quer manter seus arquivos.",
+   "B": "Errada. Limpar temporários é tarefa da limpeza de disco.",
+   "C": "Errada. Criar imagem do sistema é fazer backup, outra ferramenta.",
+   "D": "Errada. Arquivos da lixeira são recuperados na própria Lixeira."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-58": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Sistema e Segurança trata de firewall, energia e backup.",
+   "B": "Errada. Rede e Internet cuida das conexões.",
+   "C": "Certa. A impressora é um hardware e fica em Dispositivos e Impressoras, nessa categoria.",
+   "D": "Errada. Programas serve para desinstalar aplicativos."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-59": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Opções da Internet ajusta o navegador e a segurança de sites.",
+   "B": "Errada. O Gerenciador de Dispositivos cuida dos drivers e fica em Hardware e Sons.",
+   "C": "Certa. Ela mostra as redes ativas e permite configurar Wi-Fi e cabo.",
+   "D": "Errada. O firewall filtra o que entra e sai, mas não conecta a redes."
+  },
+  "em": "2026-12-29"
+ },
+ "daac5f3fb4a5-60": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Exibir controla zoom e modos de visualização.",
+   "B": "Certa. O pincel fica na Página Inicial, junto de copiar e colar.",
+   "C": "Errada. Inserir traz gráficos, tabelas e imagens.",
+   "D": "Errada. Layout da Página cuida de margens e impressão."
+  },
+  "em": "2026-12-29"
+ }
+}

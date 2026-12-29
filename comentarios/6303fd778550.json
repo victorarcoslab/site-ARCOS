@@ -1,0 +1,365 @@
+{
+ "6303fd778550-12": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Sobram mais pessoas: só 32 são formadas em administração ou economia.",
+   "B": "Certa. 23 + 17 − 8 = 32 pessoas têm uma das duas formações. 50 − 32 = 18 são de outras áreas.",
+   "C": "Errada. 50 − 23 − 17 − 8 = 2 desconta os 8 mais uma vez, e eles já estão nos dois grupos.",
+   "D": "Errada. O cálculo dá 18, e não 13.",
+   "E": "Errada. 8 é o número de pessoas com as duas formações."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-13": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. 0,99 é a chance de dar certo.",
+   "B": "Errada. 0,1 é 10%, e a chance é de 1%.",
+   "C": "Errada. 1 é 100%, ou seja, certeza.",
+   "D": "Errada. 0,001 é 0,1%, dez vezes menos.",
+   "E": "Certa. 100% − 99% = 1%, que é 0,01."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-15": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Um acriano arquiteto não torna todos os brasileiros arquitetos.",
+   "B": "Errada. Todo acriano é brasileiro, mas o contrário não vale.",
+   "C": "Certa. Existe pelo menos um acriano, e todo acriano é brasileiro. Logo, algum acriano é brasileiro.",
+   "D": "Errada. O acriano arquiteto é brasileiro. Então há brasileiro arquiteto.",
+   "E": "Errada. Contraria a frase \"todo acriano é brasileiro\"."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-16": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A janela Propriedades mostra tipo, local, tamanho e as datas de criação, modificação e acesso.",
+   "B": "Errada. Para editar, abre-se o arquivo em um programa.",
+   "C": "Errada. Se o arquivo está no disco, ainda não foi excluído.",
+   "D": "Errada. O Windows não oferece essa opção em Propriedades.",
+   "E": "Errada. Excluir é outra opção do menu do botão direito."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-19": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Monitorar a pessoa é o que faz um programa espião (spyware).",
+   "B": "Errada. Essa é a descrição de vírus.",
+   "C": "Errada. Lixeira é uma pasta do e-mail, e não uma ameaça.",
+   "D": "Errada. Programa controlado de longe é um bot.",
+   "E": "Certa. Spam é o e-mail não pedido, enviado a muita gente."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-22": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O CAU é uma autarquia, e a Secretaria é parte do próprio Estado.",
+   "B": "Errada. A Secretaria é da administração direta, e o Banco do Brasil, da indireta.",
+   "C": "Certa. CAU: autarquia, indireta. Secretaria: direta. Banco do Brasil: sociedade de economia mista, indireta. Ministério: direta.",
+   "D": "Errada. O CAU tem personalidade própria. É da administração indireta.",
+   "E": "Errada. Todas as classificações estão trocadas."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-23": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Discricionariedade e motivação não são elementos do ato.",
+   "B": "Errada. Tipicidade e imperatividade são atributos, e não elementos.",
+   "C": "Errada. Todos são atributos do ato.",
+   "D": "Errada. Mistura atributos com elementos.",
+   "E": "Certa. São os cinco elementos: competência, finalidade, forma, motivo e objeto."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-24": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Está no art. 3º, inciso III, da Constituição.",
+   "B": "Errada. Construir casas é política pública, e não um dos objetivos do art. 3º.",
+   "C": "Errada. A Constituição prevê a reforma agrária.",
+   "D": "Errada. Pagar juros não é objetivo da República.",
+   "E": "Errada. O intercâmbio cultural não está na lista do art. 3º."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-25": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Duplo grau de jurisdição é princípio do processo judicial.",
+   "B": "Errada. Juiz de paz é uma função, e não um princípio.",
+   "C": "Errada. Concorrência é uma modalidade de licitação.",
+   "D": "Certa. A moralidade está no art. 37, com legalidade, impessoalidade, publicidade e eficiência.",
+   "E": "Errada. Especificidade não está no art. 37."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-26": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Obra não se contratava por pregão, e o valor permitia convite.",
+   "B": "Certa. É o art. 22, § 3º, da Lei nº 8.666/1993, a lei da época: no mínimo três, cadastrados ou não.",
+   "C": "Errada. Os convidados podiam ser cadastrados ou não.",
+   "D": "Errada. A regra das 24 horas valia para os já cadastrados que não foram convidados.",
+   "E": "Errada. O prazo era mínimo, de cinco dias úteis, e não máximo."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-27": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A adjudicação dá preferência ao vencedor, mas não obriga a contratar.",
+   "B": "Errada. Desistir por interesse público é revogação. Anulação é por ilegalidade.",
+   "C": "Errada. Essa ideia é da publicidade.",
+   "D": "Errada. Também se liga à publicidade e ao controle popular.",
+   "E": "Certa. Se houver contrato, o objeto só pode ir para quem venceu."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-28": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Quem escolhe a forma de garantia é o contratado.",
+   "B": "Errada. A garantia tem de estar prevista desde o edital.",
+   "C": "Certa. O art. 56 da Lei nº 8.666/1993 só permite exigir a garantia se ela estiver no instrumento convocatório.",
+   "D": "Errada. O contratado também pode usar títulos públicos, seguro-garantia ou fiança bancária.",
+   "E": "Errada. O limite era de 5%, e de até 10% em contratos grandes e complexos."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-29": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Pedir papel repetido ou sem ligação com o caso é excesso de burocracia. Só atrasa.",
+   "B": "Errada. Arquivar documentos é necessário para achar e provar.",
+   "C": "Errada. Registrar por onde o documento passou ajuda no controle.",
+   "D": "Errada. Definir quem pode emitir documentos dá segurança.",
+   "E": "Errada. Conferir se o documento é verdadeiro é cuidado normal, e não um defeito."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-31": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Decisão de longo prazo é nível estratégico.",
+   "B": "Certa. Processo operacional é o trabalho do dia a dia, que se repete.",
+   "C": "Errada. Órgão público não vive de especulação financeira.",
+   "D": "Errada. Atividade com início e fim marcados é projeto.",
+   "E": "Errada. Medir desempenho é avaliação, e não a operação em si."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-32": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A lista está no art. 2º da Lei nº 12.378/2010.",
+   "B": "Errada. A lei não obriga o arquiteto a ir à obra todo dia.",
+   "C": "Errada. Ajuda financeira a colegas não é atividade da profissão.",
+   "D": "Errada. O arquiteto não é subordinado ao engenheiro.",
+   "E": "Errada. Transportar material não é atividade do arquiteto."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-33": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Metrologia e compliance não estão na lista da lei.",
+   "B": "Errada. A lei não cita essa atribuição.",
+   "C": "Errada. A lei fala em elaborar orçamento, sem ligar isso ao menor preço.",
+   "D": "Errada. Comprar materiais não é atribuição da lei.",
+   "E": "Certa. O art. 2º cita o estudo de viabilidade técnica e ambiental."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-34": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Fazer contrato com engenheiro não é atividade listada na lei.",
+   "B": "Errada. A lei não prevê essa prestação mensal.",
+   "C": "Certa. O art. 2º cita a produção e a divulgação técnica especializada.",
+   "D": "Errada. Intercâmbio com o Mercosul não está na lista.",
+   "E": "Errada. Esse envio de dados também não está na lista."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-35": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O parágrafo único do art. 2º cita a arquitetura paisagística com essas palavras.",
+   "B": "Errada. Mecatrônica e agroindústria são de outras profissões.",
+   "C": "Errada. Redes são da área de informática.",
+   "D": "Errada. Não é um dos campos de atuação listados.",
+   "E": "Errada. A lei cita sistemas construtivos e topografia, mas não \"sistemas cartográficos\"."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-36": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Logística não é campo da arquitetura.",
+   "B": "Errada. Arquitetura de software é da informática, apesar do nome.",
+   "C": "Errada. Orçamento é uma atividade, e não uma área de atuação da lista.",
+   "D": "Certa. É o campo do meio ambiente, no parágrafo único do art. 2º da lei.",
+   "E": "Errada. Arquitetura organizacional é tema de administração."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-37": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. As atividades do art. 2º valem também para o patrimônio histórico.",
+   "B": "Certa. Treinamento, ensino, pesquisa e extensão estão no art. 2º.",
+   "C": "Errada. As atividades valem também para a topografia.",
+   "D": "Errada. Quem especifica as áreas privativas é o CAU/BR, por resolução.",
+   "E": "Errada. As atividades valem também para a arquitetura de interiores."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-38": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A lei dá essa obrigação ao CAU/BR.",
+   "B": "Errada. O cadastro é nacional e cabe ao CAU/BR.",
+   "C": "Errada. O cadastro abrange todas as escolas, e não só as federais.",
+   "D": "Certa. É o art. 4º da Lei nº 12.378/2010.",
+   "E": "Errada. Ele cadastra os currículos. Quem os organiza são as escolas."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-39": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O registro não é facultativo, e vale no país todo.",
+   "B": "Certa. O art. 5º exige o registro, e ele vale em todo o território nacional.",
+   "C": "Errada. O registro não se limita ao estado.",
+   "D": "Errada. É obrigatório, e não se limita ao município.",
+   "E": "Errada. É obrigatório, mas vale no Brasil inteiro."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-40": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Esquecer a carteira não torna ilegal o exercício de quem é registrado.",
+   "B": "Errada. Superfaturar é ilícito, mas não é o exercício ilegal da profissão.",
+   "C": "Certa. É o art. 7º da lei: fazer atos privativos sem registro no CAU.",
+   "D": "Errada. Autorizar obra em área pública não é o que a lei define como exercício ilegal.",
+   "E": "Errada. Indicar profissionais não é exercício ilegal."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-41": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O art. 17 da lei manda seguir o Código de Ética e Disciplina do CAU/BR.",
+   "B": "Errada. As questões éticas são julgadas pelos CAUs.",
+   "C": "Errada. O Ministério Público estadual não faz fiscalização ética da profissão.",
+   "D": "Errada. O Ministério Público Federal também não faz.",
+   "E": "Errada. A Justiça Federal julga processos. Ela não fiscaliza a ética profissional."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-42": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Fazer o registro é cumprir a lei. Infração é não fazer.",
+   "B": "Errada. O arquiteto não tem o dever de auxiliar o engenheiro.",
+   "C": "Errada. Observar as normas é dever. Infração é deixar de observar.",
+   "D": "Certa. O art. 18 proíbe passar atividade privativa a quem não é arquiteto.",
+   "E": "Errada. Não está na lista. O arquiteto não deve obedecer a tudo, como a uma ordem ilegal."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-43": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Prisão é pena criminal.",
+   "B": "Certa. O art. 19 prevê advertência, suspensão, cancelamento do registro e multa.",
+   "C": "Errada. Interdição não está entre as sanções do art. 19.",
+   "D": "Errada. Detenção também é pena criminal.",
+   "E": "Errada. Delação é meio de obter prova em processo criminal."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-44": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Empresa pública explora atividade econômica ou presta serviço. Não é conselho.",
+   "B": "Errada. Sociedade de economia mista tem ações e capital privado.",
+   "C": "Errada. Organização social é entidade privada com contrato de gestão.",
+   "D": "Errada. Os conselhos são de direito público.",
+   "E": "Certa. O art. 24 da lei diz que são autarquias com personalidade de direito público."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-45": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Não existe comissão judiciária no CAU/BR.",
+   "B": "Errada. O colegiado das entidades é consultivo, e não deliberativo.",
+   "C": "Certa. O Conselho Diretor é órgão deliberativo do CAU/BR, ao lado do Plenário.",
+   "D": "Errada. Esse conselho não faz parte da estrutura.",
+   "E": "Errada. Secretaria de obras é órgão de governo, e não do conselho."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-46": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O Regimento Geral prevê a ouvidoria como órgão que os CAUs dos estados podem ter.",
+   "B": "Errada. A corregedoria não é o órgão previsto nesse ponto.",
+   "C": "Errada. O conselho não tem autoridade judiciária.",
+   "D": "Errada. A tesouraria não é o órgão citado no regimento.",
+   "E": "Errada. Relações públicas também não é o órgão citado."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-47": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. São três anos, e uma recondução é permitida.",
+   "B": "Errada. O prazo não é de cinco anos.",
+   "C": "Certa. O art. 36 da lei fixa três anos, com uma só recondução.",
+   "D": "Errada. O prazo não é de dois anos.",
+   "E": "Errada. Nem o prazo nem a proibição estão certos."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-48": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Não é receita prevista na lei do CAU.",
+   "B": "Errada. Também não é receita do conselho.",
+   "C": "Errada. Verba para catástrofes vai para a defesa civil.",
+   "D": "Errada. A LDO é uma lei de orçamento, e não um recurso.",
+   "E": "Certa. Os CAUs vivem de anuidades, taxas, multas e contribuições dos profissionais."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-49": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. São autarquias e devem prestar contas ao TCU.",
+   "B": "Certa. Os presidentes prestam contas todo ano ao Tribunal de Contas da União.",
+   "C": "Errada. A lei prevê emprego pela CLT, e não o regime de servidores do estado.",
+   "D": "Errada. A função de conselheiro não é remunerada.",
+   "E": "Errada. A contribuição é anual, e há casos de isenção ou redução."
+  },
+  "em": "2026-12-29"
+ },
+ "6303fd778550-50": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Os CAUs dos estados participam da definição das estratégias nacionais.",
+   "B": "Errada. Eles devem dar ao CAU/BR acesso para consulta aos sistemas.",
+   "C": "Errada. O envio não é semanal.",
+   "D": "Certa. Plano e orçamento anuais são feitos por projeto e atividade, conforme o que o Plenário do CAU/BR aprova.",
+   "E": "Errada. A banca não aceitou essa data como a prevista na norma."
+  },
+  "em": "2026-12-29"
+ }
+}

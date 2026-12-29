@@ -1,4 +1,144 @@
 {
+ "ecb93cf26afe-24": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A II se aplica ao servidor, mas a I não. Na política do IFSP, o bloqueio do acesso não é a medida prevista para o servidor.",
+   "B": "Errada. A cópia para a chefia está certa. O bloqueio das permissões, porém, não aparece na regra do servidor.",
+   "C": "Certa. A política diz que o servidor será notificado formalmente do descumprimento das normas, com cópia para a chefia imediata.",
+   "D": "Errada. Inclui a I. O bloqueio de permissões aparece em outra regra da política, separada da que trata do servidor."
+  },
+  "em": "2026-12-29"
+ },
+ "ecb93cf26afe-26": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O assentamento começa pelos cantos. Eles servem de guia para esticar a linha e preencher o meio da parede.",
+   "B": "Errada. O escantilhão marca o nível das fiadas e também ajuda a manter o prumo da parede.",
+   "C": "Errada. Vergas e contravergas distribuem as cargas nos vãos e, por isso, evitam trincas. A alternativa diz o contrário.",
+   "D": "Certa. Encunhar é fechar o espaço entre a última fiada e a viga. A espuma expansiva é um dos materiais que podem ser usados."
+  },
+  "em": "2026-12-29"
+ },
+ "ecb93cf26afe-27": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A I está errada: a estaca toda enterrada dispensa tratamento especial quando se desconta a espessura de compensação da corrosão.",
+   "B": "Errada. II e IV estão certas, mas a I exige um tratamento que a norma dispensa.",
+   "C": "Certa. É preciso cuidar da instabilidade na argila mole, proteger a parte desenterrada e fazer emendas que resistam ao manuseio, à cravação e ao uso.",
+   "D": "Errada. Nem todas valem. A I contraria a norma ao pedir tratamento mesmo com o desconto da espessura."
+  },
+  "em": "2026-12-29"
+ },
+ "ecb93cf26afe-28": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A conta não chega a 31%. Em maio só entram a parte feita de cada serviço: 4% + 12% + 2,25%.",
+   "B": "Errada. 39% é a soma de 4 + 20 + 15, como se os três serviços estivessem prontos. Dois deles foram feitos só em parte.",
+   "C": "Certa. Some a parte feita de cada um: 100% de 4 = 4, 60% de 20 = 12 e 15% de 15 = 2,25. O total é 18,25%.",
+   "D": "Errada. O valor passa 2,5 pontos do correto. Confira: 60% de 20 é 12 e 15% de 15 é 2,25."
+  },
+  "em": "2026-12-29"
+ },
+ "ecb93cf26afe-30": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A primeira é falsa, pois o martelo tem 65 kg e cai de 75 cm. As outras três são verdadeiras.",
+   "B": "Errada. A última afirmativa é verdadeira: o N é o número de golpes dos 30 cm finais, depois dos 15 cm iniciais.",
+   "C": "Errada. A primeira troca os números: são 65 kg e 75 cm, não 75 kg e 65 cm. E a segunda é verdadeira.",
+   "D": "Errada. A terceira é verdadeira: as amostras colhidas mostram os tipos de solo e a que profundidade aparecem."
+  },
+  "em": "2026-12-29"
+ },
+ "ecb93cf26afe-31": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Um lado de 1,5 m daria 2,25 m². A sapata só precisa de 1,44 m².",
+   "B": "Certa. Carga majorada: 288 × 1,5 = 432 kN. Área: 432 ÷ 300 = 1,44 m². O lado é a raiz de 1,44, ou seja, 1,2 m.",
+   "C": "Errada. Com 1,0 m de lado, a tensão seria de 432 kN/m², acima dos 300 kN/m² que o solo aguenta.",
+   "D": "Errada. Com 0,9 m, a área seria só 0,81 m². Ela não basta nem para a carga sem majoração, que pede 0,96 m²."
+  },
+  "em": "2026-12-29"
+ },
+ "ecb93cf26afe-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A III está errada: identificar e sinalizar os equipamentos é obrigatório.",
+   "B": "Errada. A II está certa, mas a III torna facultativo o que a NR 20 exige.",
+   "C": "Errada. A I está certa, mas a III não. As normas internacionais só entram quando faltam as nacionais.",
+   "D": "Certa. A I e a II repetem a NR 20: seguir o projeto e as normas na construção e documentar as inspeções e os testes."
+  },
+  "em": "2026-12-29"
+ },
+ "ecb93cf26afe-35": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A I está certa, mas vesículas e empolamento costumam vir da própria mistura, como cal que se hidrata tarde ou impurezas na areia. O impermeabilizante não corrige isso.",
+   "B": "Certa. Com menos água no revestimento, há menos umidade para os fungos e menos variação de volume por molhagem e secagem, que ajuda a abrir fissuras.",
+   "C": "Errada. Falta a I, que é o caso mais claro: fungo precisa de umidade. E a II está ligada aos materiais da argamassa.",
+   "D": "Errada. A banca não aceita a II, porque vesículas e empolamento têm origem principal na cal e nas impurezas da areia."
+  },
+  "em": "2026-12-29"
+ },
+ "ecb93cf26afe-37": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A I descreve bem a eflorescência, os sais levados pela água até a superfície. A II descreve bem a saponificação, a reação da base alcalina com a resina.",
+   "B": "Errada. A III descreve outro problema. Quando a pintura se esfarela junto com partes do reboco, o nome é desagregamento.",
+   "C": "Errada. A II está certa, mas a III não. No descascamento, a película de tinta se solta da superfície, sem esfarelar o reboco.",
+   "D": "Errada. A III troca os nomes: chama de descascamento o que é desagregamento."
+  },
+  "em": "2026-12-29"
+ },
+ "ecb93cf26afe-38": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Para laje de cobertura que não está em balanço, o mínimo é 7 cm.",
+   "B": "Errada. Para laje de piso que não está em balanço, o mínimo é 8 cm.",
+   "C": "Errada. Para laje em balanço, o mínimo é 10 cm. Os 12 cm valem para lajes que recebem veículos de mais de 30 kN.",
+   "D": "Certa. A NBR 6118:2014 pede no mínimo 16 cm para laje lisa, que se apoia direto nos pilares, sem capitel."
+  },
+  "em": "2026-12-29"
+ },
+ "ecb93cf26afe-39": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 0,61 mm é um quarto do valor certo. Isso acontece quando se usa o diâmetro no lugar do raio no cálculo da área.",
+   "B": "Certa. Área: 3,14 × 15² = 706,5 mm². Deslocamento: (230.000 × 1.500) ÷ (706,5 × 200.000) = 2,44 mm.",
+   "C": "Errada. 18,31 mm é cerca de 7,5 vezes o valor certo. Confira as unidades: força em N, comprimento em mm e E em N/mm².",
+   "D": "Errada. 36,62 mm é 15 vezes o valor certo. Isso ocorre ao esquecer de elevar o raio de 15 mm ao quadrado."
+  },
+  "em": "2026-12-29"
+ },
+ "ecb93cf26afe-40": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A III está certa, mas a II não: para o lavatório residencial o mínimo é DN 40.",
+   "B": "Errada. A IV está certa, mas a II exige DN 50 onde a norma aceita DN 40.",
+   "C": "Certa. A tabela da norma pede DN 40 para chuveiro residencial, DN 50 para pia de cozinha e DN 40 para tanque.",
+   "D": "Errada. A II impede marcar todas. O ramal do lavatório pode ter DN 40."
+  },
+  "em": "2026-12-29"
+ },
+ "ecb93cf26afe-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 81 kN/m é o resultado sem dividir por 2. A pressão do solo cresce com a altura e forma um triângulo.",
+   "B": "Certa. Empuxo = ½ × 0,45 × 20 × 3² = 40,5 kN/m. É a área do triângulo de pressões.",
+   "C": "Errada. 27 é o valor de 0,45 × 20 × 3, a pressão na base do muro, em kN/m². Falta calcular a área do triângulo.",
+   "D": "Errada. 13,5 aparece quando se usa 3 no lugar de 3². A altura entra ao quadrado na fórmula."
+  },
+  "em": "2026-12-29"
+ },
+ "ecb93cf26afe-43": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A ordem está invertida. O sulfato de alumínio da I serve para juntar a sujeira, não para matar micro-organismos.",
+   "B": "Errada. A I não fala em filtro, e sim em sulfato de alumínio. E a III, com areia e cascalho, é filtragem, não desinfecção.",
+   "C": "Errada. A I é a formação dos flocos, não a decantação. O cloro e o ozônio da IV indicam desinfecção.",
+   "D": "Certa. Sulfato de alumínio forma flocos, as partículas pesadas descem ao fundo, as camadas de areia filtram e o cloro desinfeta. Na II, a agitação intensa não combina com decantação, mas o depósito no fundo a identifica."
+  },
+  "em": "2026-12-29"
+ },
  "ecb93cf26afe-44": {
   "resposta": "A",
   "motivos": {
@@ -8,5 +148,35 @@
    "D": "Com 13,5 m a diferença sobe para 1 m acima da média, o que exigiria trazer ainda mais solo de fora."
   },
   "em": "2026-12-28"
+ },
+ "ecb93cf26afe-46": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A armadura deve permitir lançar e adensar bem o concreto (I). Os diâmetros de curvatura de 10, 15 e 18 vezes a barra são os da norma (III).",
+   "B": "Errada. A II diz que os espaços devem permitir segregação e vazios. A norma quer impedir esses defeitos.",
+   "C": "Errada. A IV manda diminuir o diâmetro da curvatura. O certo é aumentar, para aliviar a tensão no concreto.",
+   "D": "Errada. A II e a IV invertem o que a norma pede. Só a III está certa nesse grupo."
+  },
+  "em": "2026-12-29"
+ },
+ "ecb93cf26afe-48": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. I e II estão certas, mas a III também está: 22 + 2 + 0,57 + 0,65 = 25,22 m.",
+   "B": "Errada. Falta a I. Na sucção: 1,7 + 2,0 de tubo + 1,3 da curva + 23,7 da válvula de pé = 28,7 m. Vezes 0,020, dá 0,57 m.",
+   "C": "Errada. Falta a II. No recalque: 22 + 1,3 de tubo + 7,1 + 0,8 + 1,3 das conexões = 32,5 m. Vezes 0,020, dá 0,65 m.",
+   "D": "Certa. As perdas são 0,57 m e 0,65 m. Somadas ao desnível de 24 m, dão a altura manométrica de 25,22 m."
+  },
+  "em": "2026-12-29"
+ },
+ "ecb93cf26afe-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Os valores batem, mas a barra AD tem linhas retas. Com carga distribuída, o diagrama é uma curva.",
+   "B": "Errada. A curva está certa, mas o momento chega a zero em D na barra horizontal. No canto do pórtico, as duas barras têm o mesmo valor: 60 kN.m.",
+   "C": "Certa. Em B a reação horizontal é 60 − 10 = 50 kN. Em C: 50 × 2 = 100. Em D: 50 × 6 − 60 × 4 = 60. Em AD, a carga distribuída gera uma curva, com 195 no meio.",
+   "D": "Errada. A barra AD aparece com linhas retas, próprias de força concentrada. Além disso, o trecho vertical foi desenhado do lado errado."
+  },
+  "em": "2026-12-29"
  }
 }

@@ -1,0 +1,302 @@
+{
+ "e3999fc3acf7-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O valor é metade do correto.",
+   "B": "Errada. É só um quarto do momento real.",
+   "C": "Certa. A distância horizontal é 0,6 × cos 60° = 0,3 m. O momento é 900 × 0,3 = 270 N.m.",
+   "D": "Errada. 900 × 0,6 só valeria se a força fosse perpendicular à barra."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-32": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Dois é menos até que no plano, em que já são três.",
+   "B": "Certa. São três deslocamentos e três giros, um para cada eixo.",
+   "C": "Errada. Nove passaria do número de movimentos possíveis de um corpo rígido.",
+   "D": "Errada. Doze conta cada movimento nos dois sentidos, mas isso não cria novos graus."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-33": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. 1000 × 9,81 × 15 = 147.150 Pa. Somando 101.000 da atmosfera, dá 248.150 Pa.",
+   "B": "Errada. É só a pressão da água. Faltou a atmosfera.",
+   "C": "Errada. Usa g = 10 e também esquece a pressão atmosférica.",
+   "D": "Errada. Seria a pressão da água a 100 metros, não a 15."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-34": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Transformar todo o calor em trabalho é o que a segunda lei proíbe.",
+   "B": "Errada. O calor não vai sozinho do frio para o quente. A geladeira precisa de energia.",
+   "C": "Errada. Nenhuma máquina térmica chega a 100% de eficiência.",
+   "D": "Certa. Sempre sobra calor que vai para uma fonte mais fria."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-35": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A convecção depende de um fluido em movimento.",
+   "B": "Errada. A condução precisa de matéria em contato.",
+   "C": "Certa. A irradiação é por ondas eletromagnéticas. É assim que o calor do Sol chega aqui.",
+   "D": "Errada. Difusão é o espalhamento de partículas, e no vácuo não há nenhuma."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-36": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. As duas aquecem o material, mas sem derreter tudo.",
+   "B": "Errada. A usinagem corta, e o forjamento a frio deforma. Nenhum funde a peça.",
+   "C": "Errada. A laminação a quente trabalha abaixo da fusão.",
+   "D": "Certa. Na fundição o metal vira líquido. Na soldagem comum, a região da junta também derrete."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-37": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A sobrecarga acontece quando a carga passa do limite de uma vez.",
+   "B": "Certa. Cargas que se repetem fazem uma trinca crescer, mesmo com tensão baixa.",
+   "C": "Errada. Desgaste é a perda de material por atrito.",
+   "D": "Errada. Corrosão é ataque químico do ambiente."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-38": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O ensaio Knoop usa uma ponta de diamante alongada e mede a marca deixada.",
+   "B": "Errada. O ensaio se chama Rockwell. Rockefeller é sobrenome famoso.",
+   "C": "Errada. Poisson é um coeficiente que liga deformações.",
+   "D": "Errada. Young é o módulo de elasticidade, que mede rigidez."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-39": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Com módulo 2, o diâmetro seria de 48 mm.",
+   "B": "Errada. O módulo não pode ser maior que o diâmetro da engrenagem.",
+   "C": "Certa. Módulo é diâmetro dividido pelos dentes: 120 ÷ 24 = 5 mm.",
+   "D": "Errada. A vírgula está no lugar errado: o resultado é dez vezes menor."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-40": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Uma polia de 3 metros faria a máquina girar muito mais rápido.",
+   "B": "Errada. É a conta invertida: 300 × 1500 ÷ 600.",
+   "C": "Errada. Com 200 mm, a máquina giraria a 1000 RPM.",
+   "D": "Certa. 1500 × d = 600 × 300. Logo, d = 120 mm."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-41": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O trabalho útil é 80.000 × 50 = 4.000.000 J. Com 50% de eficiência, gasta-se o dobro.",
+   "B": "Errada. Esse seria o gasto se não houvesse perdas.",
+   "C": "Errada. O valor é menor que o próprio trabalho útil.",
+   "D": "Errada. Dividiu por dois em vez de multiplicar."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-42": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O pistão prende o ar e o comprime. É de deslocamento positivo.",
+   "B": "Errada. Os lóbulos carregam porções fechadas de fluido.",
+   "C": "Certa. No ventilador, o ar passa sem parar pelas pás e recebe energia delas.",
+   "D": "Errada. O diafragma empurra o fluido em pulsos, volume por volume."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-43": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O acumulador guarda ar quando sobra e devolve quando falta, e assim a pressão fica estável.",
+   "B": "Errada. Limpar o ar é trabalho do filtro.",
+   "C": "Errada. Quem aumenta a pressão é o compressor.",
+   "D": "Errada. Ajustar a vazão é função das válvulas."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Depois da turbina, aquecer o vapor não ajuda.",
+   "B": "Errada. Vapor mais frio na entrada da turbina reduz a eficiência.",
+   "C": "Certa. Parte do vapor aquece a água antes da caldeira, e gasta-se menos combustível.",
+   "D": "Errada. Resfriar o vapor é papel do condensador, em qualquer ciclo Rankine."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-45": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Vela e faísca são do motor de ciclo Otto.",
+   "B": "Certa. O ar comprimido fica tão quente que o diesel queima ao ser injetado.",
+   "C": "Errada. Misturar combustível e ar antes é próprio do motor a gasolina.",
+   "D": "Errada. Combustão com turbina lembra a turbina a gás, outro ciclo."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-46": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O axial usa fileiras de pás giratórias.",
+   "B": "Errada. O de lóbulos tem dois rotores que se encaixam.",
+   "C": "Errada. O de parafusos comprime o gás entre dois rotores helicoidais.",
+   "D": "Certa. As duas espirais, uma fixa e uma que orbita, são a marca do scroll."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-47": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A umidade do ar condensa na evaporadora, que é a unidade fria.",
+   "B": "Certa. A de fora solta calor e liquefaz o gás. A de dentro absorve calor e faz o líquido evaporar.",
+   "C": "Errada. Quem expande é a válvula, e quem comprime é o compressor.",
+   "D": "Errada. As unidades trocam calor. Regular o fluxo não é o seu papel principal."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Agir depois da falha é manutenção corretiva.",
+   "B": "Errada. Corrigir logo após o problema ainda é corretiva.",
+   "C": "Certa. A preventiva segue um calendário, mesmo que a máquina pareça boa.",
+   "D": "Errada. Ela busca mais confiabilidade e precisa de planejamento."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-49": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A corretiva só age depois que quebra.",
+   "B": "Errada. A preventiva troca peças por prazo, sem depender de sinais de falha.",
+   "C": "Errada. A paliativa é um conserto provisório.",
+   "D": "Certa. Entre as opções, a detectiva é a voltada a detectar falhas. O monitoramento descrito também lembra a preditiva."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-50": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Confiabilidade é funcionar sem falhar por certo tempo.",
+   "B": "Certa. Mantenabilidade é a facilidade de manter ou consertar o item.",
+   "C": "Errada. Disponibilidade é estar pronto para uso quando preciso.",
+   "D": "Errada. Capabilidade é atender à demanda com as características dadas."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-51": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Taxa constante é a parte do meio da curva, a vida útil.",
+   "B": "Errada. O aumento por desgaste ocorre no fim da vida.",
+   "C": "Certa. No começo aparecem os defeitos de fábrica e de montagem. Depois a taxa cai.",
+   "D": "Errada. Equipamento novo também falha, e bastante, nessa fase."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-52": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Cuidar da relação com fornecedores e parceiros é um dos sete princípios.",
+   "B": "Errada. Gerenciar crises não está na lista.",
+   "C": "Errada. A norma fala em decisão com base em evidência, não em centralizar.",
+   "D": "Errada. Delegar tarefas não é um dos princípios."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-53": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Seiri é separar o que é útil do que não é.",
+   "B": "Certa. Seiketsu cria regras para manter os três primeiros.",
+   "C": "Errada. Seiso é limpar.",
+   "D": "Errada. Seiton é pôr cada coisa em seu lugar."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-54": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Ele inverte a corrente a cada meia-volta, para o rotor girar sempre no mesmo sentido.",
+   "B": "Errada. A conversão em movimento ocorre pela força nos condutores do rotor.",
+   "C": "Errada. O campo fixo vem dos ímãs ou bobinas do estator.",
+   "D": "Errada. Quem reduz o atrito do eixo são os rolamentos."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-55": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Conversar com a equipe é bom, mas a norma não traz essa exigência.",
+   "B": "Errada. Não é preciso autorização de órgão do trabalho.",
+   "C": "Errada. A NR-17 não manda avisar o Ministério Público.",
+   "D": "Certa. Metas e prêmios não podem adoecer as pessoas. A norma pede atenção a isso."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-56": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Se o sistema central falhar, as pessoas ficam presas.",
+   "B": "Errada. Quem está fugindo está dentro, não fora.",
+   "C": "Certa. A pessoa precisa conseguir abrir na hora, do lado de dentro.",
+   "D": "Errada. Depender de alguém de fora atrasaria a fuga."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-57": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Primeiro se protege todo mundo, depois se muda a organização e, por fim, usa-se o EPI.",
+   "B": "Errada. O EPI é a última opção, não a primeira.",
+   "C": "Errada. A proteção coletiva vem antes das medidas administrativas.",
+   "D": "Errada. A proteção coletiva ficou por último, quando deveria abrir a lista."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-58": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A cilindricidade avalia a superfície inteira, entre dois cilindros.",
+   "B": "Certa. A circularidade olha cada seção: o contorno deve caber entre dois círculos concêntricos.",
+   "C": "Errada. A concentricidade compara os centros de duas formas.",
+   "D": "Errada. A simetria compara a posição em relação a um plano médio."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-59": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O giro do eixo puxa o óleo e forma um filme que o mantém suspenso.",
+   "B": "Errada. No rolamento, esferas ou rolos ficam em contato com as pistas.",
+   "C": "Errada. O aerodinâmico usa ar ou gás, e não água ou óleo.",
+   "D": "Errada. O magnético sustenta o eixo com ímãs, sem líquido."
+  },
+  "em": "2026-12-29"
+ },
+ "e3999fc3acf7-60": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Na extrusão, o material é empurrado pela matriz.",
+   "B": "Errada. Na laminação, ele passa entre rolos.",
+   "C": "Certa. Na trefilação, o fio é puxado por furos cada vez menores.",
+   "D": "Errada. No forjamento, a peça é moldada por golpes ou prensa."
+  },
+  "em": "2026-12-29"
+ }
+}

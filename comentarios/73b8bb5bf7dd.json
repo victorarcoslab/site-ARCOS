@@ -1,0 +1,541 @@
+{
+ "73b8bb5bf7dd-1": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. \"O consumo\" é singular: aumentou.",
+   "B": "Certa. O consumo aumentou; a diretora deixou; o menino e a menina puderam; já é meia-noite.",
+   "C": "Errada. \"O consumo\" e \"a diretora\" pedem verbo no singular, e \"meia-noite\" pede \"é\".",
+   "D": "Errada. \"A diretora\" é singular: deixou. \"Apesar de todos os pedidos\" não é o sujeito.",
+   "E": "Errada. \"Meia-noite\" é singular: já é meia-noite."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-2": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A II é falsa: \"ora\" sem \"h\" é a palavra certa para mostrar impaciência ou oposição.",
+   "B": "Errada. A II é falsa, e a III é verdadeira.",
+   "C": "Errada. A III e a IV também estão corretas.",
+   "D": "Certa. Só a II erra. \"Hora\", com \"h\", é a medida de tempo.",
+   "E": "Errada. A IV também está correta: a mulher diz \"obrigada\"."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-3": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A afirmação está correta: \"chover\" indica fenômeno da natureza e não tem sujeito.",
+   "B": "Errada. A afirmação está correta: a forma \"suporto\" mostra o \"eu\".",
+   "C": "Certa. É a incorreta. O sujeito é \"a chuva\". \"Às plantinhas\" completa a ideia de \"faz bem\".",
+   "D": "Errada. A afirmação está correta: lembrar isso \"a mim\".",
+   "E": "Errada. A afirmação está correta: \"a chuva\" tem um só núcleo, \"chuva\"."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-4": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A 1ª é verdadeira: os turistas \"pagam caro para interagir\".",
+   "B": "Certa. A 2ª e a 3ª são falsas: os filhotes são tirados do habitat, e o texto chama esse turismo de cruel.",
+   "C": "Errada. A 2ª e a 3ª são falsas, e as duas últimas, verdadeiras.",
+   "D": "Errada. Erra a 1ª, a 3ª e as duas últimas.",
+   "E": "Errada. A 3ª é falsa, e a 4ª é verdadeira: o parque fica em Johanesburgo."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-5": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A afirmação está no texto: \"Zoológico argentino de Lujan\".",
+   "B": "Errada. O texto diz que o parque está sob investigação por suspeita de dopar animais.",
+   "C": "Certa. É a incorreta. O rodízio acontece no Lion Park, na África do Sul.",
+   "D": "Errada. O último parágrafo cita governos, operadores e trabalhadores.",
+   "E": "Errada. O texto diz que os governos precisam ajudar a população a ter outra renda."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-6": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Pátio é um espaço, sem a ideia de prisão.",
+   "B": "Errada. Liberdade é o contrário de cativeiro.",
+   "C": "Errada. \"Encarcerado\" se aproxima, mas \"saudável\" não tem relação com cativeiro.",
+   "D": "Certa. Cativeiro é o lugar ou o estado de quem está preso, em clausura.",
+   "E": "Errada. Rodízio e visita são outras palavras do texto, não o sentido de cativeiro."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-7": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O texto não conta uma história com personagens e enredo.",
+   "B": "Errada. Há trechos descritivos, mas eles servem para sustentar uma opinião.",
+   "C": "Certa. O texto defende uma ideia: esse turismo é cruel. Dá exemplos e conclui com soluções.",
+   "D": "Errada. Injuntivo é o texto que dá instruções, como receita e manual.",
+   "E": "Errada. O expositivo só informa. Aqui há julgamento: \"turismo cruel\"."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-8": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Antes de verbo, como em \"a partir\", não há crase.",
+   "B": "Certa. \"A partir\" (verbo), \"à Itália\" (a Itália), \"a pé\" (masculino) e \"às compras\" (feminino plural).",
+   "C": "Errada. \"A pé\" não leva crase, e \"às compras\" leva.",
+   "D": "Errada. \"Ir à Itália\" leva crase, e \"a pé\" não leva.",
+   "E": "Errada. \"À partir\" está errado, e faltam os acentos em \"à Itália\" e \"às compras\"."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-9": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. \"Seca\" dá uma característica da flor: é adjetivo.",
+   "B": "Errada. \"A seca\" é substantivo, o nome do fenômeno.",
+   "C": "Errada. \"Seca\" qualifica a mata: é adjetivo.",
+   "D": "Certa. A roupa faz a ação de secar ao sol: é verbo.",
+   "E": "Errada. \"Roupa seca\" traz adjetivo. O verbo da frase é \"recolha\"."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-10": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Ideia\" não tem mais acento, \"negócio\" tem, e as demais palavras estão corretas.",
+   "B": "Errada. O certo é \"micro-ônibus\" e \"enjoo\".",
+   "C": "Errada. Falta acento em \"chapéu\".",
+   "D": "Errada. No plural, o certo é \"têm\". \"Papéis\" está correto.",
+   "E": "Errada. O certo é \"fácil\", \"início\" e \"texto\"."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-11": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A bicondicional é verdadeira quando os valores são iguais.",
+   "B": "Errada. Com duas verdadeiras, a disjunção comum é verdadeira.",
+   "C": "Errada. Com duas verdadeiras, a conjunção é verdadeira.",
+   "D": "Errada. Com valores iguais, a condicional é sempre verdadeira.",
+   "E": "Certa. A disjunção exclusiva só é verdadeira com valores diferentes. Com iguais, é sempre falsa."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-12": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Todo paulista é registrado, mas o contrário não é garantido.",
+   "B": "Errada. Pode haver trabalhador de outro lugar; nada impede.",
+   "C": "Certa. Todo trabalhador é registrado, mas pode haver registrado fora desse grupo.",
+   "D": "Errada. Todo paulista é trabalhador, e não o contrário.",
+   "E": "Errada. Pode haver registrado que não é paulista."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-13": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A união é {0,1,2,3,5,6,8}, com 7 elementos.",
+   "B": "Certa. Em A e fora de B estão 1 e 6: são 2 elementos.",
+   "C": "Errada. Em B e fora de A só está o 8.",
+   "D": "Errada. A interseção é {0,2,3,5}, com 4 elementos.",
+   "E": "Errada. Disjuntos não têm nada em comum, e esses têm 4 elementos."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-14": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O valor passa do total correto em R$ 44.",
+   "B": "Certa. 80% de 3.600 são 2.880. 20% disso são 576. Total: 3.600 + 576 = 4.176.",
+   "C": "Errada. 6.480 soma 80% da dívida em vez de 20% desses 80%.",
+   "D": "Errada. O juro seria de 626, e a conta dá 576.",
+   "E": "Errada. 3.744 soma só 144, que é 4% da dívida, e não 16%."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-16": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Não existe produto da Microsoft com esse nome.",
+   "B": "Certa. O PowerPoint faz apresentações e tem versão para usar no navegador.",
+   "C": "Errada. É um nome inventado.",
+   "D": "Errada. \"Office\" é o pacote, mas o editor não se chama assim.",
+   "E": "Errada. Esse nome não existe entre os aplicativos."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-17": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Yahoo!, Bing e Google são buscadores da internet.",
+   "B": "Errada. Teams é para reuniões, e OneNote, para anotações.",
+   "C": "Errada. Visio serve para desenhar diagramas.",
+   "D": "Errada. Teams não é buscador.",
+   "E": "Errada. Teams e Visio não são buscadores."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-18": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A II e a III também são verdadeiras.",
+   "B": "Errada. A III também é verdadeira: o sistema operacional gerencia o hardware.",
+   "C": "Errada. A I também é verdadeira: o Android é sistema de celulares.",
+   "D": "Errada. A II também é verdadeira: o Linux é livre e de código aberto.",
+   "E": "Certa. As três são verdadeiras."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-19": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A conta não dá 6: só a multiplicação já dá 10.",
+   "B": "Errada. 32 não sai da ordem correta das operações.",
+   "C": "Errada. 24 é o dobro do resultado certo.",
+   "D": "Errada. 16 não sai de 10 − 1 + 3.",
+   "E": "Certa. A média de 4, 5 e 6 é 5. Depois, 5 × 2 − 1 + 3 = 12."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-20": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. É recurso comum: as mensagens ficam guardadas em pastas.",
+   "B": "Certa. É a exceção. Compactar e criptografar a mensagem antes do envio não é função comum desses programas.",
+   "C": "Errada. É recurso comum: toda mensagem traz data e hora.",
+   "D": "Errada. É recurso comum: grupos ou listas de contatos.",
+   "E": "Errada. É recurso comum: anexar arquivos."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-21": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O princípio é o da segurança.",
+   "B": "Errada. O princípio é o da adequação.",
+   "C": "Certa. O art. 6º traz a finalidade: os dados são usados para um fim legítimo e informado.",
+   "D": "Errada. O princípio é o da não discriminação.",
+   "E": "Errada. O princípio é responsabilização e prestação de contas."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-22": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A 1ª e a 2ª são falsas.",
+   "B": "Errada. A 3ª é verdadeira: repete o art. 3º, parágrafo único.",
+   "C": "Errada. A 1ª é falsa: a lei é para servidores da União, não dos estados.",
+   "D": "Certa. A lei é federal, e o art. 4º proíbe serviço gratuito, salvo os casos previstos em lei.",
+   "E": "Errada. A 3ª é verdadeira."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-23": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Metade não é o valor da lei.",
+   "B": "Certa. O art. 76 fixa o adicional de férias em 1/3 da remuneração.",
+   "C": "Errada. Um quarto fica abaixo do que a lei manda.",
+   "D": "Errada. Um quinto não aparece no art. 76.",
+   "E": "Errada. Um sexto é metade do adicional correto."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-24": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A III também é verdadeira: a parte no processo pode recorrer.",
+   "B": "Errada. A II é falsa: a prioridade começa aos 60 anos, não aos 70.",
+   "C": "Errada. A II erra a idade.",
+   "D": "Errada. A II é falsa, e a I é verdadeira.",
+   "E": "Certa. A I é o art. 68, e a III é o art. 58, I."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-25": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a incorreta. A lei traz, sim, as sanções, no art. 12.",
+   "B": "Errada. A afirmação está correta: são os três tipos de atos, todos dolosos.",
+   "C": "Errada. A afirmação está correta: repete o art. 1º, § 5º.",
+   "D": "Errada. A afirmação está correta: é o conceito amplo de agente público do art. 2º.",
+   "E": "Errada. A afirmação está correta: o particular que induz ou concorre com dolo também responde."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-26": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. É o contrário: a acumulação proibida é infração grave, punida com demissão.",
+   "B": "Errada. Eles são obrigados a declarar os cargos que ocupam.",
+   "C": "Errada. Não é escolha: a autoridade deve abrir o processo.",
+   "D": "Errada. O servidor responde nas áreas civil, penal e disciplinar.",
+   "E": "Certa. A pena leva em conta a gravidade da infração e o dano ao serviço."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-27": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Inovações tecnológicas estão no art. 4º da lei.",
+   "B": "Errada. A proporção entre servidores e usuários está na lista.",
+   "C": "Certa. É a incorreta. O clima não aparece entre as variáveis.",
+   "D": "Errada. A modernização dos processos de trabalho está na lista.",
+   "E": "Errada. As demandas institucionais são a primeira variável da lista."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-28": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É o art. 5º, LXI: flagrante delito, ou ordem escrita e fundamentada de autoridade judiciária.",
+   "B": "Errada. A ordem não pode ser oral nem vir da polícia.",
+   "C": "Errada. A autoridade é judiciária, não ministerial.",
+   "D": "Errada. Prisão arbitrária é ilegal, e a ordem é escrita.",
+   "E": "Errada. Autoridade religiosa não manda prender."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-29": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A 1ª é falsa, e a 2ª é verdadeira.",
+   "B": "Certa. O objetivo é o desenvolvimento nacional, e o fundamento é o pluralismo político. Só a 2ª está certa.",
+   "C": "Errada. A 1ª troca \"nacional\" por \"municipal\".",
+   "D": "Errada. A 2ª é verdadeira, e a 3ª é falsa.",
+   "E": "Errada. A 3ª é falsa: não existe \"unicidade política\" no art. 1º."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-30": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O repouso é semanal, de preferência aos domingos.",
+   "B": "Errada. A hora extra vale no mínimo 50% a mais.",
+   "C": "Errada. O aviso prévio é de no mínimo 30 dias.",
+   "D": "Certa. É o art. 7º, XIII: 8 horas por dia e 44 por semana.",
+   "E": "Errada. O salário não pode ser reduzido, salvo acordo ou convenção coletiva."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-31": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. As cinco funções são planejamento, organização, liderança, execução e controle.",
+   "B": "Errada. Empreendedorismo é um comportamento, não uma das cinco funções.",
+   "C": "Errada. Negociação é uma habilidade usada em várias funções.",
+   "D": "Errada. Comunicação apoia todas as funções, mas não é uma delas.",
+   "E": "Errada. Inovação é resultado ou estratégia, não função do processo."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-32": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. É o contrário: mais objetivos alcançados, mais eficácia.",
+   "B": "Errada. Usar bem os recursos é eficiência.",
+   "C": "Errada. Economia no uso de recursos mede eficiência.",
+   "D": "Errada. Fazer mais com menos também é eficiência.",
+   "E": "Certa. Eficácia é alcançar os objetivos."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-33": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A I também está certa: dar retorno faz parte da comunicação.",
+   "B": "Certa. Dar retorno, ouvir com atenção e saber perguntar são habilidades de comunicação.",
+   "C": "Errada. A III também está certa: perguntar bem traz as respostas necessárias.",
+   "D": "Errada. A II também está certa: ouvir é parte da comunicação.",
+   "E": "Errada. As três estão corretas, não só a última."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-34": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O líder não impõe seu ponto de vista.",
+   "B": "Errada. Proteger uns e perseguir outros é o contrário de liderar.",
+   "C": "Certa. O líder ouve, delega com confiança e inspira.",
+   "D": "Errada. \"Usar as pessoas\" é traço do chefe autoritário.",
+   "E": "Errada. Gerar medo e se expressar mal não combinam com liderança."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-35": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A IV também é fase: manter a mudança e avaliar sempre.",
+   "B": "Errada. A I é o começo de tudo: levantar as necessidades.",
+   "C": "Errada. A II também é fase: desenhar o novo modelo.",
+   "D": "Certa. As quatro fases estão corretas e em sequência.",
+   "E": "Errada. A III também é fase: definir o plano de ação e o piloto."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-36": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A II é falsa: o código proíbe iludir quem precisa de atendimento.",
+   "B": "Errada. A II é falsa, e a I é verdadeira.",
+   "C": "Certa. A I, a III e a IV repetem o código. Só a II inverte a regra.",
+   "D": "Errada. A II diz \"não é vedado\", e é vedado.",
+   "E": "Errada. A II é falsa, e a III é verdadeira."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-37": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Só a última é falsa: na gestão por processos, o fluxo de material é enxuto, sem excesso.",
+   "B": "Errada. A 1ª é verdadeira: o foco é o cliente.",
+   "C": "Errada. A 2ª é verdadeira, e a 4ª é falsa.",
+   "D": "Errada. A 3ª é verdadeira: a pessoa responde pelo processo, não só pela tarefa.",
+   "E": "Errada. \"Fluxo abundante\" é o erro da 4ª."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-38": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A afirmação está correta: o indicador é um número que resulta de um cálculo.",
+   "B": "Errada. A afirmação está correta: o indicador mostra a situação do processo.",
+   "C": "Errada. A afirmação está correta: ele é comparado com metas.",
+   "D": "Certa. É a incorreta. O indicador de desempenho é quantitativo, não qualitativo.",
+   "E": "Errada. A afirmação está correta: é uma relação matemática que mede atributos."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-39": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Cabe entre os financeiros: compara o planejado com o executado.",
+   "B": "Errada. Cabe: trata de patrimônio e receitas do seu uso.",
+   "C": "Errada. Cabe: trata de arrecadação de taxas e impostos.",
+   "D": "Errada. Cabe: trata do resultado financeiro das estatais.",
+   "E": "Certa. É a incorreta. Qualidade do produto não é indicador econômico-financeiro; é outro grupo."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-40": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Causa e efeito é o diagrama de Ishikawa, ou espinha de peixe.",
+   "B": "Certa. O Pareto põe os problemas em ordem e mostra por onde começar.",
+   "C": "Errada. A distribuição dos dados aparece no histograma.",
+   "D": "Errada. Comparar com os líderes é benchmarking.",
+   "E": "Errada. Descrever um processo é papel do fluxograma."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-41": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A 1ª é verdadeira: prazos longos mostram falha no estoque.",
+   "B": "Errada. A 1ª e a 3ª são verdadeiras.",
+   "C": "Errada. A 2ª é verdadeira, e a 4ª é falsa.",
+   "D": "Errada. A 3ª é verdadeira: estoque parado e falta de espaço são sintomas.",
+   "E": "Certa. Só a 4ª é falsa: o sintoma seria o aumento de cancelamentos e devoluções, não a diminuição."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-42": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Mostrar sintomas, e não causas, é desvantagem.",
+   "B": "Errada. Índices que perdem credibilidade são desvantagem.",
+   "C": "Certa. Acionistas e bancos usam os índices para avaliar a empresa. Isso é vantagem.",
+   "D": "Errada. Lentidão é desvantagem.",
+   "E": "Errada. Olhar só para o passado é desvantagem."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-43": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A IV é falsa, e a II e a III estão corretas.",
+   "B": "Errada. A IV é falsa: o relacionamento deve ser contínuo.",
+   "C": "Errada. A IV é falsa, e a III está correta.",
+   "D": "Certa. Só a IV erra: as ações de hoje são parte de uma relação duradoura, não momentânea.",
+   "E": "Errada. A IV contraria o enunciado, que fala em relação \"continuada\"."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-44": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O art. 1º da Lei 9.637/1998 fala em pessoas jurídicas de direito privado, sem fins lucrativos.",
+   "B": "Errada. Organização social não é de direito público.",
+   "C": "Errada. \"Público-privado\" não é um tipo de pessoa jurídica.",
+   "D": "Errada. A lei exige que não tenha fins lucrativos.",
+   "E": "Errada. Pessoa física não pode ser organização social."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-45": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A 1ª é verdadeira: a capacitação precisa de regras e sequência.",
+   "B": "Certa. As quatro são fatores dessa gestão: capacitação, perfis, cargos e certificação.",
+   "C": "Errada. A 2ª é verdadeira: os líderes também passam por mapeamento.",
+   "D": "Errada. A 3ª e a 4ª também são verdadeiras.",
+   "E": "Errada. A 4ª é verdadeira: certificar competências ajuda nas promoções."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-46": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É o art. 17, § 1º: com motivo e previsão no edital, a habilitação pode vir antes das propostas.",
+   "B": "Errada. A regra é a forma eletrônica. A presencial é que precisa de motivo.",
+   "C": "Errada. O § 3º trata da fase de julgamento, inciso IV, e fala em análise de amostras, não homologação.",
+   "D": "Errada. O § 4º trata dos procedimentos por meio eletrônico.",
+   "E": "Errada. O § 5º trata da licitação presencial, que é a exceção."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-47": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A I é falsa: esse orçamento veio com a Constituição de 1988, e a preocupação era da década de 1980.",
+   "B": "Certa. A II e a IV descrevem o orçamento da seguridade e o fiscal como na Constituição.",
+   "C": "Errada. A I e a III são falsas.",
+   "D": "Errada. A III é falsa: a maioria é do capital com direito a voto.",
+   "E": "Errada. A I erra a década, e a III erra ao dizer \"sem direito a voto\"."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-48": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A afirmação está correta: é a concorrência da Lei 8.666/1993.",
+   "B": "Errada. A afirmação está correta: a tomada de preços é para cadastrados.",
+   "C": "Errada. A afirmação está correta: o convite chama no mínimo três.",
+   "D": "Errada. A afirmação está correta: o concurso dá prêmio a trabalho técnico, científico ou artístico.",
+   "E": "Certa. É a incorreta. Vender bens pelo maior lance é leilão. Pregão compra bens e serviços comuns."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O desenvolvimento é dos servidores, não da sociedade civil.",
+   "B": "Errada. São escolas de governo, não privadas.",
+   "C": "Certa. A frase completa é \"manterá escolas de governo com a finalidade de promover o desenvolvimento de servidores públicos\".",
+   "D": "Errada. A PNDP é a política do decreto, mas não é o que completa esse artigo.",
+   "E": "Errada. O PDP é o plano de cada órgão, não o que o Executivo mantém nesse artigo."
+  },
+  "em": "2026-12-29"
+ },
+ "73b8bb5bf7dd-50": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A III também está certa: moralidade, ampla defesa e contraditório.",
+   "B": "Errada. A I e a II também estão no art. 2º.",
+   "C": "Errada. Legalidade e finalidade também são princípios da lei.",
+   "D": "Certa. O art. 2º traz todos esses princípios.",
+   "E": "Errada. A II e a III também estão no artigo."
+  },
+  "em": "2026-12-29"
+ }
+}

@@ -1,0 +1,292 @@
+{
+ "dac61df690c3-31": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O Spark processa dados na memória. Não é um agendador de fluxos.",
+   "B": "Certa. O Oozie organiza a ordem e o horário dos jobs do Hadoop.",
+   "C": "Errada. O Flume coleta e transporta registros, como logs.",
+   "D": "Errada. O Mahout traz algoritmos de aprendizado de máquina."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-32": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A árvore de decisão aprende com respostas conhecidas, então é supervisionada.",
+   "B": "Certa. A árvore usa rótulos. Agrupamento e regras de associação descobrem padrões sem eles.",
+   "C": "Errada. Pelo menos a árvore precisa de exemplos com resposta.",
+   "D": "Errada. As regras de associação não usam rótulos."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-33": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O multinomial trabalha com contagens, como quantas vezes uma palavra aparece.",
+   "B": "Errada. O gaussiano é para números contínuos, como altura.",
+   "C": "Certa. No one-hot, cada coluna vale 0 ou 1, e o Bernoulli é feito para dados binários.",
+   "D": "Errada. Não é uma das variantes usuais do Naive Bayes."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-34": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O HDFS guarda os arquivos em várias máquinas, e o MapReduce faz as contas.",
+   "B": "Errada. O Spark processa dados. Não substitui o armazenamento do HDFS.",
+   "C": "Errada. O Kafka transmite mensagens em tempo real. Não é o substituto do processamento em lote.",
+   "D": "Errada. As funções estão trocadas."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-35": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A regressão linear prevê um número, não separa classes com margem.",
+   "B": "Errada. O k-vizinhos classifica pelos exemplos mais próximos, sem traçar um hiperplano.",
+   "C": "Certa. O SVM procura o hiperplano com a mesma distância até o ponto mais próximo de cada classe.",
+   "D": "Errada. A regressão logística calcula probabilidades e não busca a margem máxima."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-36": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. À esquerda, as duas curvas estão perto e altas. É a área do underfitting.",
+   "B": "Errada. O ponto A só marca um lugar acima da curva de validação.",
+   "C": "Certa. A distância entre validação e treinamento, onde está o B, é o erro de generalização.",
+   "D": "Errada. Acima de A não há curva nem medida de erro."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-37": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. São números da tabela com a vírgula deslocada, e uma medida não passa de 1.",
+   "B": "Errada. A performance geral não é 0,40. Os acertos são 40 + 130 em 200.",
+   "C": "Errada. A sensibilidade é 40 ÷ 60, e não 0,20.",
+   "D": "Certa. Geral: 170 ÷ 200 = 0,85. Sensibilidade: 40 ÷ 60 = 0,67. Precisão: 40 ÷ 50 = 0,80."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-38": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O R² mede o ajuste de uma regressão.",
+   "B": "Certa. A silhueta compara a distância dentro do grupo com a do grupo vizinho. Perto de 1 é bom.",
+   "C": "Errada. O F1 junta precisão e sensibilidade em classificação.",
+   "D": "Errada. A curva ROC avalia classificadores, não agrupamentos."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-39": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Poucos parâmetros causam underfitting, mas camadas em excesso levam ao contrário.",
+   "B": "Errada. Parâmetros e iterações demais levam ao overfitting.",
+   "C": "Certa. Com pouco treino e dados mal amostrados, a rede não aprende o padrão.",
+   "D": "Errada. Muitas iterações tendem a causar overfitting."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-40": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A convolução extrai características com filtros.",
+   "B": "Errada. A ativação aplica uma função, como a ReLU, sem mudar o tamanho.",
+   "C": "Certa. O pooling resume cada região, por exemplo com o maior valor, e reduz a imagem.",
+   "D": "Errada. A normalização ajusta a escala dos valores."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Treinar muitas árvores custa mais que treinar uma.",
+   "B": "Certa. A média de várias árvores reduz o exagero de cada uma e segura o overfitting.",
+   "C": "Errada. Com poucos dados, a vantagem de sortear amostras diminui.",
+   "D": "Errada. O número de classes não é o motivo para preferir a floresta."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-42": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Dá para preencher o vazio com vizinhos parecidos, a média ou o valor mais comum.",
+   "B": "Errada. Essas técnicas dividem os dados para treinar e testar.",
+   "C": "Errada. Só a mediana serve. As outras são formas de validar o modelo.",
+   "D": "Errada. Gradiente descendente é um método de treino, não de completar dados."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-43": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Idade e IMC são numéricos e foram cortados em faixas. O ID3 original só usa categorias.",
+   "B": "Errada. Árvores dos dois algoritmos podem ter ramos de tamanhos diferentes.",
+   "C": "Errada. O ID3 também cria nós com mais de dois ramos.",
+   "D": "Errada. A quantidade de atributos não distingue um do outro."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-45": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Treinar o modelo custa mais que contar palavras.",
+   "B": "Errada. Os vetores são mesmo menores, mas a vantagem ligada à ideia descrita é outra.",
+   "C": "Certa. O modelo prevê a palavra pelo contexto, então a ordem importa. No BOW ela se perde.",
+   "D": "Errada. O termo é vago e não aponta a diferença central entre os métodos."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-46": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Saíram também artigos e preposições, não só conectivos.",
+   "B": "Errada. Lematizar seria trocar \"feito\" por \"fazer\", e isso não ocorreu.",
+   "C": "Errada. Ruído são símbolos, marcas e erros, que a frase não tinha.",
+   "D": "Certa. Foram retiradas palavras comuns e de pouco peso, como \"o\", \"ao\", \"também\" e \"de\"."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-47": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O custo deve ser minimizado, e a generalização melhora.",
+   "B": "Certa. A punição mantém os pesos pequenos, e a rede reage menos ao ruído.",
+   "C": "Errada. A regularização diminui os pesos, não aumenta.",
+   "D": "Errada. Os pesos caem, mas a generalização cresce, que é o objetivo."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-48": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Cópia de segurança em tempo real não é a finalidade do DW.",
+   "B": "Certa. Ele reúne dados de várias fontes e permite analisá-los por ângulos diferentes.",
+   "C": "Errada. Transações rápidas são dos sistemas do dia a dia. O DW é feito para consultas complexas.",
+   "D": "Errada. O histórico é o que o DW mais preserva."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-49": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O Data Lake guarda dados brutos, sem esse modelo.",
+   "B": "Errada. O pipeline é o caminho dos dados entre sistemas.",
+   "C": "Errada. Regras de associação acham itens que aparecem juntos.",
+   "D": "Certa. A matriz cruza processos de negócio e dimensões comuns, e guia a construção por partes."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-50": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O modelo neural é um bloco só. O estatístico é que se divide em módulos.",
+   "B": "Errada. Os parâmetros são ajustados em conjunto, não de forma independente.",
+   "C": "Certa. Tudo é treinado de ponta a ponta, e o cálculo pode ser dividido em GPUs.",
+   "D": "Errada. A rede neural é mais difícil de interpretar."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-51": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A RNN tem camadas ocultas e costuma ser difícil de interpretar.",
+   "B": "Certa. A saída de um passo volta como entrada do seguinte, criando memória do que veio antes.",
+   "C": "Errada. A dependência é no tempo, e a entrada pode ter tamanho variável.",
+   "D": "Errada. Na feedforward não há laço. É essa a diferença entre as duas."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-52": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O PCA cria novas variáveis sem correlação entre si e resolve o problema.",
+   "B": "Errada. A regressão logística também sofre com variáveis muito ligadas.",
+   "C": "Errada. O termo é amplo demais e não indica uma solução.",
+   "D": "Errada. Trocar a forma da função não remove a correlação."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-53": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O k-means é particional: divide em um número fixo de grupos.",
+   "B": "Errada. O PCA reduz dimensões. Não agrupa.",
+   "C": "Certa. O aglomerativo começa com cada ponto sozinho e vai juntando os mais próximos.",
+   "D": "Errada. O dendrograma é o desenho que mostra o resultado, não o algoritmo."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-54": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Frequência sem olhar a ordem é o bag of words.",
+   "B": "Errada. Relevância dos termos por contagem é o tf-idf.",
+   "C": "Certa. Palavras usadas em contextos parecidos ficam com vetores próximos.",
+   "D": "Errada. O word2vec não é feito de contagens."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-55": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Uma lista de palavras frequentes não mostra como cada documento se liga aos tópicos.",
+   "B": "Errada. Um documento pode ter vários tópicos ao mesmo tempo.",
+   "C": "Errada. Quase: o tópico não é só uma lista, pois cada palavra tem sua probabilidade.",
+   "D": "Certa. São duas distribuições: de tópicos em cada documento e de palavras em cada tópico."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-56": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Parar antes ajuda, mas minimizar a entropia cruzada é só o treino comum.",
+   "B": "Certa. A validação volta a subir depois de 70 iterações: é overfitting. As duas técnicas ajudam a combatê-lo.",
+   "C": "Errada. Repetir amostras pode até piorar o excesso de ajuste.",
+   "D": "Errada. Dropout serve, mas treinar até convergir mantém o problema."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-57": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A convolução acha bordas e formas. O pooling resume e reduz o tamanho.",
+   "B": "Errada. Dropout desliga neurônios ao acaso. Não prepara dados para o pooling.",
+   "C": "Errada. Word embeddings são de texto e não formam o pooling.",
+   "D": "Errada. O pooling não ajusta pesos nem mede a perda."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-58": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O SVM costuma precisar de dados na mesma escala.",
+   "B": "Errada. Ele maximiza a margem, em vez de minimizar.",
+   "C": "Errada. Mais especialização seria overfitting, que não é vantagem.",
+   "D": "Certa. O kernel leva os dados a um espaço em que uma separação reta passa a existir."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-59": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. As duas deixam parte dos dados de fora do treino e testam nela, várias vezes.",
+   "B": "Errada. \"Matriz de probabilidades\" não é uma forma de separar dados para teste.",
+   "C": "Errada. Trocar valores frequentes é tratamento de dados, não avaliação.",
+   "D": "Errada. Retirar dados ausentes é limpeza, feita antes do modelo."
+  },
+  "em": "2026-12-29"
+ },
+ "dac61df690c3-60": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. As regras de negócio são usadas no processo, mas não são a função dele.",
+   "B": "Certa. ETL é extrair, transformar e carregar os dados no DW.",
+   "C": "Errada. Visões por várias dimensões são tarefa do OLAP.",
+   "D": "Errada. Metadados podem surgir no caminho, mas não são o objetivo."
+  },
+  "em": "2026-12-29"
+ }
+}

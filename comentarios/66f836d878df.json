@@ -1,0 +1,262 @@
+{
+ "66f836d878df-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 8D costuma tratar de segurança.",
+   "B": "Errada. 6D costuma tratar de sustentabilidade ou energia.",
+   "C": "Certa. A quarta dimensão é o tempo, o cronograma.",
+   "D": "Errada. 3D é a forma do prédio."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-33": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Com 0,5% a parte sólida pode ficar parada.",
+   "B": "Certa. Para 100 mm ou mais, o mínimo é 1%. O máximo é 5%.",
+   "C": "Errada. O mínimo é menor, e 10% passa do máximo.",
+   "D": "Errada. Com 15% a água corre e deixa os sólidos."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-34": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Corrigir na hora é para quem passa do limite.",
+   "B": "Errada. Passou do nível de ação, então algo deve ser feito.",
+   "C": "Errada. Parar a obra não é exigido nessa faixa.",
+   "D": "Certa. Entre o nível de ação e o limite, a prevenção é obrigatória."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-35": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Com 5 L/s, faltaria água para o nó E, que pede 10.",
+   "B": "Certa. R1 fornece 135. Em A saem 10, 20 para D e 45 para B. Sobram 60 para F, que usa 50 e passa 10 para E.",
+   "C": "Errada. Só chegam 60 a F, e 50 ficam lá.",
+   "D": "Errada. O trecho AF leva 60, e quase tudo fica em F."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-36": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. H acaba no dia 12, e I só começa no dia 30.",
+   "B": "Certa. H pode terminar até o dia 30. São 30 − 12 = 18 dias.",
+   "C": "Errada. Ela pode começar no dia 7 ou até no dia 25.",
+   "D": "Errada. A folga é de 18 dias, e não 2."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-38": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Quatro anos é o mínimo da licença de operação.",
+   "B": "Errada. Cinco anos é o máximo da licença prévia.",
+   "C": "Certa. A licença de instalação vale até 6 anos.",
+   "D": "Errada. Dez anos é o máximo da licença de operação."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-39": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A lei afasta o crime quando é para a subsistência.",
+   "B": "Certa. Guardar espécie ameaçada é crime. O perdão do juiz só cabe se ela não for ameaçada.",
+   "C": "Errada. Matar a fome da família afasta o crime.",
+   "D": "Errada. Grafite com autorização não é crime."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-41": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O estudo preliminar vem antes e serve de base.",
+   "B": "Errada. O anteprojeto traz só os elementos para fazer o projeto básico.",
+   "C": "Certa. É a definição legal de projeto básico.",
+   "D": "Errada. O executivo detalha tudo para a execução."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-42": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O caderno de encargos reúne as regras e condições da obra.",
+   "B": "Errada. O registro só anota o que aconteceu.",
+   "C": "Errada. É o diário com os fatos da obra.",
+   "D": "Errada. Não é um documento de licitação."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-43": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O provisório é do fiscal, logo após a obra.",
+   "B": "Errada. Parcial não é uma das etapas.",
+   "C": "Errada. Preliminar também não é.",
+   "D": "Certa. No definitivo, a comissão confirma que tudo foi cumprido."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Licitação deserta ou fracassada é caso de dispensa.",
+   "B": "Errada. Valor baixo também é caso de dispensa.",
+   "C": "Certa. Se só há um fornecedor, não há disputa possível.",
+   "D": "Errada. Guerra e perturbação da ordem são casos de dispensa."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-45": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A de corte fica acima, perto da crista do talude.",
+   "B": "Certa. Fica perto do pé do aterro e segura a água que vem do terreno.",
+   "C": "Errada. A sarjeta de corte fica junto da pista.",
+   "D": "Errada. A descida leva a água pelo talude abaixo."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-46": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A água é tirada do rio como ele corre, sem barragem.",
+   "B": "Errada. Tubular é tipo de poço.",
+   "C": "Errada. Profundo também é poço.",
+   "D": "Errada. Não é o nome dessa captação."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-47": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A de contraforte tem pilares de apoio.",
+   "B": "Errada. A de abóbada é curva, de concreto.",
+   "C": "Errada. A de gravidade resiste pelo peso do concreto.",
+   "D": "Certa. Enrocamento é feito de blocos de rocha."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Na discreta, a partícula não muda.",
+   "B": "Errada. A areia não forma flocos.",
+   "C": "Certa. O grão de areia desce sozinho e sem mudar. A velocidade é vazão sobre a área de cima.",
+   "D": "Errada. Se há flocos, o tamanho muda. O nome está errado."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-49": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. É a soma das áreas reais, sem os coeficientes.",
+   "B": "Certa. 2.560 + 330 + 300 + 350 = 3.540.",
+   "C": "Errada. O valor não corresponde à soma com os coeficientes.",
+   "D": "Errada. Faltariam 300 m², como se um item ficasse de fora."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-50": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. 700 × 1.400 + 110.000 = 1.090.000. Com 30% de BDI: 1.417.000.",
+   "B": "Errada. Deixa a locação de equipamentos sem os 30% de BDI.",
+   "C": "Errada. Deixa fundações e equipamentos sem os 30% de BDI.",
+   "D": "Errada. Deixa os três custos extras sem BDI: 1.274.000 + 110.000."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-52": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O prédio popular padrão normal tem outra composição de pavimentos.",
+   "B": "Errada. Padrão baixo é só o nível de acabamento.",
+   "C": "Errada. O prédio popular tem térreo e três pavimentos tipo.",
+   "D": "Certa. O PIS tem térreo e quatro pavimentos tipo."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-53": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Com 0,8, volta menos do que se investiu.",
+   "B": "Errada. Com 0,9, ainda há perda.",
+   "C": "Certa. Com 1,0, a receita já cobre o investimento na taxa exigida.",
+   "D": "Errada. É viável, mas não é o mínimo."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-54": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A de risco trabalha com probabilidades.",
+   "B": "Certa. Ela mostra quais variáveis mais mudam o resultado.",
+   "C": "Errada. A de custos olha só os gastos.",
+   "D": "Errada. A de mercado olha oferta e demanda."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-55": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. É o dobro do valor correto.",
+   "B": "Errada. O lado seria de cerca de 24 m, e não de 20 m.",
+   "C": "Certa. O lado no desenho é 40 cm. Na escala, 40 × 50 = 2.000 cm = 20 m. Área: 400 m².",
+   "D": "Errada. É a metade do valor correto."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-56": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Analisar projetos é conferir o que já foi feito.",
+   "B": "Certa. No anteprojeto se concebem e se representam as primeiras informações.",
+   "C": "Errada. Consultoria é dar parecer.",
+   "D": "Errada. Conduzir é acompanhar a execução."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-57": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O projeto básico vem depois.",
+   "B": "Errada. O estudo socioambiental não é essa primeira etapa.",
+   "C": "Errada. O anteprojeto também vem depois.",
+   "D": "Certa. O estudo técnico preliminar mostra o problema e a melhor solução."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-58": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Dano moral não é o termo da lei nesse caso.",
+   "B": "Errada. A lei não usa essa expressão.",
+   "C": "Errada. Perdas e danos é mais amplo que dano material.",
+   "D": "Certa. O contrato segue, e a irregularidade se resolve com perdas e danos."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-59": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Três meses não é a regra da lei.",
+   "B": "Errada. Dois meses também não.",
+   "C": "Certa. A medição é mensal.",
+   "D": "Errada. Quinzenal não é o previsto."
+  },
+  "em": "2026-12-29"
+ },
+ "66f836d878df-60": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Na contratação direta, o prazo é de 10 dias úteis.",
+   "B": "Errada. Quinze dias não aparece nessa regra.",
+   "C": "Errada. Vinte dias úteis é o prazo quando há licitação.",
+   "D": "Errada. Trinta dias não é o prazo previsto."
+  },
+  "em": "2026-12-29"
+ }
+}

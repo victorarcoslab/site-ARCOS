@@ -1,0 +1,522 @@
+{
+ "da6699ead376-51": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O efeito descrito existe, mas a mistura não é bem graduada.",
+   "E": "Certa. O item é falso: o asfalto drenante tem poucos finos e muitos vazios, ou seja, graduação aberta. É por esses vazios que a água escoa."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-52": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O índice é valor agregado dividido por custo real. Se passa de 1, gastou-se menos do que valia o trabalho feito.",
+   "E": "Errada. Abaixo de 1 é que indicaria estouro de custo. Acima de 1 é economia."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-53": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Tubo solto se move e rasga a impermeabilização. A NBR 9575 pede fixação à estrutura e arremate detalhado.",
+   "E": "Errada. Deixar o tubo com folga abriria caminho para a água bem no ponto mais frágil."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-54": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Carga admissível é do outro modo de calcular, o do fator de segurança global.",
+   "E": "Certa. O item é falso: com coeficientes de ponderação e valores de cálculo, a grandeza fundamental é a força resistente de cálculo."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-55": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Incêndio é ação excepcional. Verifica-se se a estrutura não cai, sem cobrar flecha ou fissura.",
+   "E": "Errada. Limites de serviço tratam de conforto e aparência no uso normal, que não faz sentido exigir durante o fogo."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-56": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Colar todos os pinos prende a placa e impede que ela se mova.",
+   "E": "Certa. O item é falso: a pedra dilata com o calor. A fixação por insertes é mecânica e precisa deixar folga para esse movimento."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-57": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A manta de PVC é polimérica e flexível, mas o último termo não serve.",
+   "E": "Certa. O item é falso: ela costuma ser instalada solta ou presa em pontos, sem colar em toda a superfície do substrato."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-58": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O eixo da basculante não é vertical.",
+   "E": "Certa. O item é falso: ela gira em torno de um eixo horizontal que não está na borda da folha. Com eixo vertical é a pivotante."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-59": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A reserva serve para o começo do combate, até os bombeiros agirem. O tempo muda com o sistema, entre 30 e 60 minutos.",
+   "E": "Errada. Ela não é feita para apagar o incêndio inteiro. O dimensionamento é por tempo de uso."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-60": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Água e eletricidade juntas aumentam o risco de choque. A NBR 5410 exige DR de até 30 mA nessas áreas, em qualquer esquema de aterramento.",
+   "E": "Errada. O aterramento não substitui o DR. Em áreas laváveis a proteção adicional é obrigatória."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-61": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Não se escolhe o maior dos dois volumes.",
+   "E": "Certa. O item é falso: o reservatório deve guardar o consumo de 24 horas e, além dele, a reserva de incêndio. Os volumes se somam."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-62": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A tampa cega segura o mau cheiro, e a caixa é só dos mictórios, como manda a NBR 8160.",
+   "E": "Errada. Ligar outro aparelho nessa caixa é proibido, mesmo que ele tenha sifão próprio."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-63": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O nome do trecho está trocado.",
+   "E": "Certa. O item é falso: quem recebe as ligações das casas ao longo da rua é o coletor de esgoto. O coletor tronco recebe de outros coletores."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-64": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Faltam etapas na lista.",
+   "E": "Certa. O item é falso: o tratamento convencional tem coagulação, floculação, decantação, filtração e desinfecção, além dos ajustes finais."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-65": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Em anel, a água chega por mais de um caminho. Fecha-se um trecho e o restante continua abastecido.",
+   "E": "Errada. Quem fica sem água depois do ponto fechado é a rede ramificada, que só tem um sentido."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-66": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O mesmo tanque enche, areia, decanta e esvazia, em ciclos. O lodo já está ali, então não precisa voltar de outro tanque.",
+   "E": "Errada. No processo contínuo há decantador separado e recirculação. No SBR tudo acontece por tempo, no mesmo reator."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-67": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Lavar o concreto que sobrou separa areia e brita. A norma aceita o reuso se forem do mesmo tipo do agregado original.",
+   "E": "Errada. O reaproveitamento é permitido e reduz entulho. A condição citada é a que garante a qualidade."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-68": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O cloreto acelera a pega, mas ataca o aço.",
+   "E": "Certa. O item é falso: aditivos com cloreto são proibidos em concreto armado e protendido, porque causam corrosão e tiram durabilidade."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-69": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Com a umidade e o peso específico calcula-se o grau de compactação e se compara com o ensaio Proctor.",
+   "E": "Errada. São esses os dois dados que mostram se a camada atingiu o que o projeto pediu."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-70": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Solo uniforme tem grãos quase do mesmo tamanho, com curva granulométrica em pé.",
+   "E": "Errada. Grãos de tamanhos variados formam o solo bem graduado, que é o contrário."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-71": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Granulometria mede tamanho de grão.",
+   "E": "Certa. O item é falso: ela não informa expansão. Essa propriedade é típica de argilas e se mede em ensaio próprio."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-72": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O galgamento não nasce do material nem da compactação.",
+   "E": "Certa. O item é falso: galgar é a água passar por cima da crista, por vertedouro insuficiente ou cheia maior que a prevista."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-73": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O item descreve usina com reservatório de acumulação.",
+   "E": "Certa. O item é falso: a fio d'água usa a vazão natural do rio, com pouco ou nenhum armazenamento."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-74": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Quem veda é a laje de concreto na face de montante. O enrocamento dá peso e estabilidade.",
+   "E": "Errada. Pedra solta deixa passar água. Seu papel é estrutural, dentro da seção zoneada."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-75": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O que se busca primeiro não são deslocamentos.",
+   "E": "Certa. O item é falso: as incógnitas são os esforços hiperestáticos, achados pela compatibilidade de deslocamentos. O descrito lembra o método dos deslocamentos."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-76": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. No círculo de Mohr, a tensão de cisalhamento máxima fica a 90° dos pontos principais. No corpo, isso vale 45°.",
+   "E": "Errada. Nos planos principais o cisalhamento é zero. O máximo aparece no meio, a 45 graus."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-77": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. As articulações ficam em pontos de momento nulo. Com isso, os momentos se distribuem melhor e os máximos caem.",
+   "E": "Errada. A rótula não enfraquece o conjunto se bem posicionada. É ela que caracteriza a viga Gerber."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-78": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Torção não entra nessa definição.",
+   "E": "Certa. O item é falso: flexão composta é flexão junto com força normal, de tração ou compressão, como em muitos pilares."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-79": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. São a pré-tração, com cabo esticado antes de concretar, e a pós-tração, com o concreto já resistente.",
+   "E": "Errada. As duas técnicas existem, e a diferença é o momento em que se estica o cabo."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-80": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. No apoio simples, o momento é zero.",
+   "E": "Certa. O item é falso: com carga distribuída, o máximo fica no meio do vão e vale qL²/8. No apoio, o máximo é o esforço cortante."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-81": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O concreto continua se deformando com o tempo, por fluência sob carga e por retração ao perder água.",
+   "E": "Errada. Ele não é só elástico. Por isso as flechas crescem ao longo dos anos."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-82": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Situação extrema é assunto de outro estado limite.",
+   "E": "Certa. O item é falso: segurança contra ruína é estado limite último. O de serviço trata de flecha, fissura e vibração no uso normal."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-83": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O 13º é direito obrigatório do trabalhador.",
+   "E": "Certa. O item é falso: ele faz parte dos encargos sociais calculados sobre a mão de obra."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-84": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Sem medir quanto se vai usar, não há como calcular custo.",
+   "E": "Errada. Erro na quantidade passa direto para o preço. Por isso o levantamento é a base."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-86": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A diferença entre eles não é a fase da obra.",
+   "E": "Certa. O item é falso: o analítico detalha composições e insumos, e o sintético resume por serviço ou etapa. Os dois podem ser usados no planejamento e na execução."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-87": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O meio da barragem é mais alto e recalca mais que as pontas apoiadas nas ombreiras. A diferença abre trincas transversais.",
+   "E": "Errada. Recalque igual não trincaria. A mudança de altura perto das ombreiras explica o local da trinca."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-88": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A ANA usa quatro níveis: normal, atenção, alerta e emergência.",
+   "E": "Errada. A definição e a escala são as usadas nos manuais e na regulamentação da agência."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-89": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Raiz profunda abre caminho para a água dentro do maciço.",
+   "E": "Certa. O item é falso: árvores grandes podem causar erosão interna e ainda escondem trincas e vazamentos. O indicado é grama baixa."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-90": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Bitola é a distância entre as faces internas dos trilhos, medida um pouco abaixo do topo. Abaixo do limite, há estreitamento.",
+   "E": "Errada. A medida de 16 mm fica na região onde o friso da roda encosta, por isso é o ponto de referência."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-91": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Empeno é a mudança brusca do nivelamento de um trilho em relação ao outro em pouca distância. Pode causar descarrilamento.",
+   "E": "Errada. Não confunda com bitola aberta ou estreita, que é problema de distância, e não de nível."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-92": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Não se reajusta por um pedaço de três meses.",
+   "E": "Certa. O item é falso: o reajuste é anual, com base em abril. Uma variação de abril a julho não autoriza mexer no saldo."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-93": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O prazo de um ano conta do orçamento, de abril de 2022. Em abril de 2023 ele já tinha se completado.",
+   "E": "Errada. A data de assinatura não é o ponto de partida. Por isso o direito já existe no começo da execução."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-94": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O atraso foi da Administração, então a empresa mantém o reajuste: 1.030.000 × 1,015 = R$ 1.045.450,00.",
+   "E": "Errada. A conta fecha e a empresa não pode ser prejudicada por atraso que não causou."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-95": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A conta de 3% está certa, mas a empresa não tem esse direito.",
+   "E": "Certa. O item é falso: o serviço devia ter acabado em fevereiro de 2024 e atrasou por culpa dela. O saldo não ganha o reajuste de abril de 2024."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-96": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Nem com acordo das partes se troca o objeto licitado.",
+   "E": "Certa. O item é falso: transformar o objeto em outro burlaria a licitação. A Lei 14.133 proíbe a transfiguração."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-97": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A Administração pode mudar sozinha dentro dos limites da lei. Outras mudanças exigem acordo.",
+   "E": "Errada. As duas formas estão no art. 124 da Lei 14.133."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-98": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A regra é assinar o aditivo antes. Em caso justificado, os efeitos podem ser antecipados, com formalização em até um mês.",
+   "E": "Errada. O art. 132 da Lei 14.133 abre essa exceção."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-99": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Pela Resolução 114 do CNJ, serviço novo só é pago depois do aditivo.",
+   "E": "Errada. Pagar sem aditivo seria gastar sem cobertura no contrato."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-100": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A empresa declara que conhece o local e assume o risco. Assim, a visita não precisa ser obrigatória.",
+   "E": "Errada. Exigir visita de todos poderia afastar concorrentes. A declaração resolve."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-101": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O percentual está abaixo do correto.",
+   "E": "Certa. O item é falso: a Resolução 114 do CNJ pede no mínimo 2%, incluindo quem cumpre medidas e penas alternativas."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-102": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Faltando preço no Sinapi, usa-se outra tabela, desde que aprovada formalmente por órgão federal.",
+   "E": "Errada. A falta de um insumo no Sinapi não deixa o orçamento parado. A resolução prevê a saída."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-103": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Esses itens podem ser medidos na própria obra.",
+   "E": "Certa. O item é falso: administração local, mobilização e canteiro entram na planilha como custo direto, fora do BDI."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-104": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A Resolução 523/2019 do CJF inclui nas despesas essenciais os contratos continuados e a manutenção preditiva das unidades.",
+   "E": "Errada. São gastos que mantêm o serviço funcionando. O item segue a definição da norma."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-106": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O manual com diretrizes de manutenção vale para toda a Justiça Federal. Por isso cabe só ao comitê nacional.",
+   "E": "Errada. Se cada região fizesse o seu, não haveria padrão. A tarefa é privativa do comitê nacional."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-109": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O anexo da NR-6 lista capuz ou balaclava no grupo de proteção da cabeça.",
+   "E": "Errada. Ela cobre crânio e pescoço contra calor e outros riscos, então fica no grupo da cabeça."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-111": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A primeira parte é verdadeira, mas o programa calcula, sim.",
+   "E": "Certa. O item é falso: o AutoCAD tem comandos que dão área, perímetro e volume de objetos."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-112": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O modelo reúne as disciplinas e mostra, por exemplo, um tubo cruzando uma viga antes da obra.",
+   "E": "Errada. Achar esses conflitos no computador, e não no canteiro, é um dos maiores ganhos do BIM."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-113": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. BIM vai muito além do desenho 3D.",
+   "E": "Certa. O item é falso: ele integra disciplinas e pode incluir prazo, custo e operação do prédio."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-114": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Compara-se o imóvel com outros parecidos, tratando as diferenças, para chegar ao valor de mercado.",
+   "E": "Errada. O método não parte do custo de construir nem da renda. Parte de dados de mercado."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-115": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O plano de reforma não é opcional.",
+   "E": "Certa. O item é falso: a NBR 16280 exige plano de reforma feito por profissional habilitado, entregue antes do início."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-116": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O plano precisa dizer o que fazer, de quanto em quanto tempo e quem faz.",
+   "E": "Errada. Sem um desses dados, a manutenção não sai do papel. A NBR 5674 pede todos."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-117": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A norma cuida da gestão da manutenção para manter o prédio seguro, funcional e com bom desempenho.",
+   "E": "Errada. O foco não é só consertar o que quebrou. É preservar durante toda a vida do edifício."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-118": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Quem lê o manual é o morador, não só o técnico.",
+   "E": "Certa. O item é falso: a NBR 14037 pede linguagem simples e direta, que o usuário entenda."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-119": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Falhas acontecem, e o usuário precisa saber o que fazer.",
+   "E": "Certa. O item é falso: o manual não pode se limitar à preventiva. Deve orientar também sobre correções."
+  },
+  "em": "2026-12-29"
+ },
+ "da6699ead376-120": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O sistema soma pontos em selos ambientais, mas nem todos os selos o exigem.",
+   "E": "Errada. O item não nega o benefício. Só diz, com razão, que ele não é obrigatório em todas as certificações."
+  },
+  "em": "2026-12-29"
+ }
+}

@@ -1,4 +1,125 @@
 {
+ "73d9db976d1d-1": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O novo dia é uma promessa, e não a causa de erguer a cabeça.",
+   "B": "Errada. O refrão não diz que o dia só nasce quando chega a hora da pessoa.",
+   "C": "Certa. Erguer a cabeça, ter fé e mandar a tristeza embora são o que a pessoa faz para a sua hora chegar.",
+   "D": "Errada. \"Meter o pé\" é seguir em frente. Não é apresentado como o modo de a tristeza sair.",
+   "E": "Errada. O dia não nasce para que a pessoa erga a cabeça."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-3": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. \"Erga\", \"vá\" e \"mande\" são formas de \"você\", e não de \"tu\".",
+   "B": "Errada. \"Vais\" não é imperativo de \"tu\", e \"mande\" é de \"você\".",
+   "C": "Errada. \"Erga\" e \"vá\" são formas de \"você\".",
+   "D": "Errada. \"Ergues\" é presente do indicativo, e \"meta\" é de \"você\".",
+   "E": "Certa. Ergue, mete, vai e manda são imperativos de \"tu\". \"Acreditares\" e \"tua\" também concordam com \"tu\"."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-5": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A segunda e a terceira são falsas.",
+   "B": "Errada. A terceira é falsa: \"você cala\" está no presente do indicativo e só conta o que a pessoa faz.",
+   "C": "Errada. A primeira é verdadeira: \"ouça\" e \"preste\" são imperativos.",
+   "D": "Certa. Só a primeira é verdadeira quanto ao verbo. (A canção \"O mundo é um moinho\" é de Cartola, e não de Lupicínio Rodrigues.)",
+   "E": "Errada. A segunda é falsa: \"não quero\" é presente do indicativo, e não ordem."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-6": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Postagem de rede social também é gênero textual.",
+   "B": "Errada. O \"você\" aproxima o leitor e ajuda a convencer. Tem função persuasiva.",
+   "C": "Errada. O texto não só informa. Ele defende que não se deve acreditar em tudo que se pensa.",
+   "D": "Certa. Primeiro defende não acreditar em todo pensamento. Isso prepara a segunda ideia: procurar psicoterapia.",
+   "E": "Errada. O autor é psiquiatra e fala como especialista. Isso funciona como recurso de autoridade."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-8": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. \"Neste\" e \"estes\" não servem para retomar o que já foi dito.",
+   "B": "Errada. O começo está certo, mas \"estes\" não retoma passado e futuro, já citados.",
+   "C": "Errada. Na segunda lacuna, o objetivo ainda vai ser dito: \"este, silenciar a mente\".",
+   "D": "Errada. \"Neste\" e o segundo \"este\" retomam ideias anteriores. O certo seria \"nesse\" e \"esse\".",
+   "E": "Certa. \"Nesse\", \"esse\" e \"esses\" retomam o que já foi dito. \"Este\" anuncia o que vem depois."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-11": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A assinatura eletrônica vale (V). Dados pessoais não são públicos por regra (F). A atualização mantém o histórico e o valor dos dados (V).",
+   "B": "Errada. A segunda é falsa: a publicidade é a regra para as bases de dados não pessoais.",
+   "C": "Errada. A primeira é verdadeira: a lei aceita o meio digital com assinatura eletrônica.",
+   "D": "Errada. A primeira e a terceira são verdadeiras.",
+   "E": "Errada. A terceira também é verdadeira."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-13": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A III também está correta.",
+   "B": "Certa. A paz e a solidariedade estão no Estatuto (I). A Ouvidoria recomenda o exame técnico e a correção de falhas (III).",
+   "C": "Errada. A II é falsa: a Auditoria Interna é vinculada ao Conselho Universitário, e não à Reitoria.",
+   "D": "Errada. A IV é falsa: são cinco representantes no Conselho Universitário e um no Conselho de Curadores.",
+   "E": "Errada. A II e a IV não estão corretas."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-15": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A II também está correta.",
+   "B": "Errada. A I é falsa: o conteúdo entra em todo o currículo, e não em disciplina específica.",
+   "C": "Errada. A I e a IV são falsas.",
+   "D": "Certa. A II e a III repetem o Estatuto: extensão que aproxima jovens negros da tecnologia e qualificação nos setores indicados.",
+   "E": "Errada. A IV é falsa: a lei diz que os órgãos de fomento \"poderão\" criar incentivos, e não que \"deverão\"."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-16": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A Constituição proíbe o anonimato, sem exceção.",
+   "B": "Errada. Por ordem judicial, só durante o dia.",
+   "C": "Errada. A proteção de dados pessoais é direito fundamental desde a Emenda nº 115, de 2022.",
+   "D": "Certa. A Lei de Acesso à Informação manda tratar a publicidade como regra e o sigilo como exceção.",
+   "E": "Errada. O pedido precisa ser específico. Pedido genérico não é atendido."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-17": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A ordem está invertida.",
+   "B": "Certa. Buscar sempre o interesse público é a impessoalidade, ou finalidade. \"Nem tudo que é legal é honesto\" é a moralidade.",
+   "C": "Errada. O primeiro trecho fala do fim do ato, e o segundo, da honestidade.",
+   "D": "Errada. O primeiro não trata de ética, e o segundo vai além da lei.",
+   "E": "Errada. Segurança jurídica não está no caput do art. 37, e nada se fala de eficiência."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-19": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Idade de 18 anos e direitos políticos são requisitos (V). A investidura ocorre com a posse (F). Os dois adicionais não se somam (F).",
+   "B": "Errada. A terceira é falsa: o servidor deve escolher um dos adicionais.",
+   "C": "Errada. A primeira é verdadeira, pelo art. 5º da Lei nº 8.112/1990.",
+   "D": "Errada. A primeira é verdadeira, e a segunda é falsa.",
+   "E": "Errada. A segunda é falsa: a investidura se dá com a posse, e não com a nomeação."
+  },
+  "em": "2026-12-29"
+ },
  "73d9db976d1d-20": {
   "resposta": "C",
   "motivos": {
@@ -9,5 +130,236 @@
    "E": "A alternativa inverte a regra. O art. 9º inclui justamente o atendimento em instituições e serviços de atendimento ao público entre as prioridades."
   },
   "em": "2026-12-28"
+ },
+ "73d9db976d1d-21": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Aceitar vantagem é ilegal, mesmo sem prejuízo direto.",
+   "B": "Certa. O servidor recusa, avisa o superior e registra o fato. Assim o caso pode ser apurado.",
+   "C": "Errada. Pedir mais vantagens seria corrupção.",
+   "D": "Errada. Ignorar deixa o fornecedor impune e a contratação sob risco.",
+   "E": "Errada. Não há o que analisar. A proposta é ilegal."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-23": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Definir objetivos e planos é planejamento.",
+   "B": "Errada. Cuidar do crescimento das pessoas não é a função de controle.",
+   "C": "Errada. Motivar e liderar é direção.",
+   "D": "Errada. Distribuir recursos, autoridade e tarefas é organização.",
+   "E": "Certa. Controlar é acompanhar, comparar com o previsto e corrigir os desvios."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-24": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A segunda é verdadeira: a sequência mostra a ordem, e a mensagem, a troca de informação entre participantes.",
+   "B": "Errada. A primeira é verdadeira: cortar tarefas inúteis agrega valor.",
+   "C": "Certa. A terceira é falsa: o fluxograma serve para mostrar e analisar a sequência do trabalho, e não para destacar a quantidade de atividades.",
+   "D": "Errada. A segunda também é verdadeira.",
+   "E": "Errada. As duas primeiras são verdadeiras, e a terceira é falsa."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-25": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A liderança e a estratégia estão descritas como no decreto (V, V). Decidir por interesse pessoal fere a boa governança (F).",
+   "B": "Errada. A segunda é falsa: interesse pessoal gera conflito de interesses.",
+   "C": "Errada. A terceira também é verdadeira.",
+   "D": "Errada. A primeira é verdadeira, e a segunda é falsa.",
+   "E": "Errada. A primeira e a terceira são verdadeiras."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-26": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O conflito já atrapalha o trabalho. Esperar tende a piorar.",
+   "B": "Errada. Impor aumenta a resistência.",
+   "C": "Errada. Dar razão só a um grupo não é mediar.",
+   "D": "Certa. Mediar é ouvir os dois lados e construir uma saída que todos aceitem.",
+   "E": "Errada. Transferir pessoas foge do problema e parece punição."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-28": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Se guardar custa caro, o melhor é ter estoque menor.",
+   "B": "Errada. A curva ABC classifica pelo valor e pela importância, e não pela ordem de chegada.",
+   "C": "Errada. O preço importa, mas a qualidade também. O barato ruim sai caro.",
+   "D": "Errada. Prazo, confiança no fornecedor e qualidade são fatores essenciais.",
+   "E": "Certa. O material tem de estar na quantidade certa e na hora certa."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-29": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Assunto pessoal não vem antes do atendimento.",
+   "B": "Errada. O estudante não tem culpa, e a conversa devia ter sido encerrada.",
+   "C": "Certa. No horário de trabalho, o público vem primeiro. O servidor devia desligar e atender.",
+   "D": "Errada. Ignorar o cidadão fere o dever de tratar bem.",
+   "E": "Errada. Passar a tarefa para seguir em uma conversa particular não é correto."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-30": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A III também está correta: todo projeto tem incertezas.",
+   "B": "Certa. Planejar, executar e controlar é gerir o projeto (I). As estimativas mudam com novas informações (III).",
+   "C": "Errada. A II é falsa: projeto é temporário e único, e não repetitivo.",
+   "D": "Errada. A II e a IV são falsas.",
+   "E": "Errada. A IV é falsa: o interesse dos funcionários também conta, e os guias costumam vir de entidades da área."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-31": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Quem elabora a proposta é o Poder Executivo.",
+   "B": "Certa. O ciclo vai da elaboração ao controle, passando por discussão, aprovação e execução.",
+   "C": "Errada. Quem envia a proposta ao Congresso é o Presidente da República.",
+   "D": "Errada. Todos os Poderes executam o seu orçamento, com destaque para o Executivo.",
+   "E": "Errada. O controle pode ser antes, durante e depois da despesa."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-32": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É o art. 71 da Constituição: Legislativo com auxílio do Tribunal de Contas.",
+   "B": "Errada. O controle interno é feito por cada Poder, dentro da sua estrutura.",
+   "C": "Errada. A auditoria também é feita de rotina, por planejamento.",
+   "D": "Errada. O controle social também acompanha e fiscaliza a execução.",
+   "E": "Errada. Quem usa dinheiro público, em qualquer Poder, presta contas."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-34": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Há casos de contratação direta, por dispensa ou inexigibilidade.",
+   "B": "Errada. O último princípio é a eficiência, e não a eficácia.",
+   "C": "Errada. O diálogo competitivo serve quando a solução do mercado precisa de adaptação.",
+   "D": "Certa. É o art. 34 da lei: menor dispêndio, com o mínimo de qualidade do edital.",
+   "E": "Errada. A lei prevê advertência, multa, impedimento e declaração de inidoneidade."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-37": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Com o aluno dentro de TURMA, os dados da turma se repetiriam para cada aluno.",
+   "B": "Errada. Falta um código para a turma, e os dados também se repetem.",
+   "C": "Certa. TURMA guarda disciplina e professor. MATR_TURMA liga cada aluno a cada turma. É a forma certa para muitos alunos em muitas turmas.",
+   "D": "Errada. COD_DISC na segunda tabela é repetido, pois a turma já diz a disciplina.",
+   "E": "Errada. Falta a disciplina na turma, e o aluno deve ser ligado pela matrícula, que é a sua chave."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-39": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Interromper um serviço tira a disponibilidade, e não a autenticidade.",
+   "B": "Errada. Só a modificação está associada de forma correta.",
+   "C": "Errada. Interrupção e fabricação estão trocadas.",
+   "D": "Errada. Modificação fere a integridade, e interceptação, a confidencialidade. Estão trocadas.",
+   "E": "Certa. Interromper tira o acesso. Modificar altera o dado. Interceptar quebra o segredo. Fabricar cria um dado falso."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-40": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A II é falsa: só um caminho é seguido.",
+   "B": "Errada. A IV também está correta.",
+   "C": "Errada. A II é falsa, e a IV é verdadeira.",
+   "D": "Certa. São tarefas em sequência (I). Multa e inspeção não têm ordem e as duas devem terminar: paralelo (III). Bom ou danificado é um ou outro: exclusivo (IV).",
+   "E": "Errada. A II é falsa: disponível ou não disponível pede gateway exclusivo, e não inclusivo."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-42": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A quantidade está dez vezes menor.",
+   "B": "Errada. A quantidade está errada, e o preço usado foi o antigo.",
+   "C": "Certa. Fundo: 24 m². Paredes: 2 × (6 + 4) × 1,6 = 32 m². Total: 56 ÷ 0,04 = 1.400 peças. A R$ 52,00, são R$ 72.800,00.",
+   "D": "Errada. Usa o preço de R$ 58,00, e não o da promoção.",
+   "E": "Errada. É o dobro das peças necessárias."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-45": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. 318 é só o 7º termo.",
+   "B": "Errada. A soma dos dois termos passa bem desse valor.",
+   "C": "Errada. 638 é só o 8º termo.",
+   "D": "Certa. Cada termo é o dobro do anterior mais 2. O 7º é 318, e o 8º, 638. A soma é 956.",
+   "E": "Errada. Passa em 10 do valor correto."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-46": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O nome e o cargo de quem assina devem aparecer.",
+   "B": "Errada. A linguagem é a formal, sem \"você\" e \"tu\".",
+   "C": "Certa. O Manual de Redação usa \"Senhor\" ou \"Senhora\" com o cargo da pessoa.",
+   "D": "Errada. O número ordinal só é usado no primeiro dia do mês.",
+   "E": "Errada. Há padrão de fonte, tamanho e margens."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-47": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É o ato que vale desde já, mas depende da aprovação de outro.",
+   "B": "Errada. \"Et cetera\" quer dizer \"e outras coisas\".",
+   "C": "Errada. \"Ipsis litteris\" quer dizer \"com as mesmas letras\", igual ao original.",
+   "D": "Errada. \"Ex post\" quer dizer \"depois do fato\".",
+   "E": "Errada. \"A priori\" quer dizer \"antes\", \"de antemão\"."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-48": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É o documento de Ministro ao Presidente para propor uma medida ou um projeto de norma.",
+   "B": "Errada. O memorando era de uso interno, entre setores do mesmo órgão.",
+   "C": "Errada. A ata registra o que houve em uma reunião.",
+   "D": "Errada. O memorando-circular ia a vários setores internos.",
+   "E": "Errada. A medida provisória é editada pelo Presidente, e não pelo Ministro."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-49": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O processo é eletrônico. O correio físico vai contra a ideia.",
+   "B": "Certa. O PEN busca processos digitais mais rápidos e com documentos íntegros.",
+   "C": "Errada. A economia vale para toda a administração pública.",
+   "D": "Errada. O projeto serve a vários órgãos, e não só às universidades.",
+   "E": "Errada. É o contrário: localizar e consultar processos fica mais fácil."
+  },
+  "em": "2026-12-29"
+ },
+ "73d9db976d1d-50": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A primeira é falsa: o memorando era interno e não servia para setor externo.",
+   "B": "Errada. A primeira e a terceira são falsas.",
+   "C": "Errada. A segunda é verdadeira, mas a primeira, não.",
+   "D": "Certa. Memorando não vai para fora (F). O ofício trata de assuntos oficiais (V). A ata não faz parte do padrão ofício (F).",
+   "E": "Errada. A segunda é verdadeira, e a terceira é falsa."
+  },
+  "em": "2026-12-29"
  }
 }

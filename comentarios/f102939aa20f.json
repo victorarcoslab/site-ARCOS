@@ -1,0 +1,538 @@
+{
+ "f102939aa20f-51": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Firmitas, utilitas e venustas: solidez, uso e beleza. A tríade de Vitrúvio ainda guia a arquitetura.",
+   "E": "Errada. O autor, a obra e a tradução dos três termos estão corretos."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-52": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A frase ficou ligada a Mies, que buscava formas limpas, com aço, vidro e poucos elementos.",
+   "E": "Errada. Não confunda com \"menos é chato\", resposta irônica de Robert Venturi, já no pós-modernismo."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-53": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. É a definição de Lucio Costa: construção com intenção plástica, ligada a uma época, um meio e uma técnica.",
+   "E": "Errada. A arquitetura vai além de construir. A intenção de ordenar o espaço é o que a distingue."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-54": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Os dois conceitos estão trocados.",
+   "E": "Certa. O item é falso: na Carta de Burra, a restauração devolve o bem a um estado anterior sem usar material novo. É a reconstrução que admite novos materiais."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-55": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O item cita só bens imateriais e os lugares onde eles acontecem.",
+   "E": "Certa. O item é falso: a Constituição inclui bens materiais e imateriais, como obras, edificações, documentos, conjuntos urbanos e sítios históricos."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-56": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O município tem preferência na compra de imóvel posto à venda. Áreas de lazer, áreas verdes e expansão urbana estão entre os fins da lei.",
+   "E": "Errada. Preempção é preferência, e o Estatuto da Cidade cita essas finalidades no art. 26."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-57": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A Lei 6.766 dá aos estados o papel de disciplinar a aprovação nesses casos, como áreas de proteção de mananciais ou de patrimônio.",
+   "E": "Errada. O município aprova o loteamento, mas em área de interesse especial segue as regras do estado."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-58": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O nome do instrumento está trocado.",
+   "E": "Certa. O item é falso: construir acima do coeficiente básico pagando contrapartida é outorga onerosa. A operação consorciada é um conjunto de intervenções numa área, com parceiros."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-59": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. É a lista mínima da Lei 6.766 para zonas de interesse social: vias, águas pluviais, água potável, esgoto e energia.",
+   "E": "Errada. A lista para habitação social é mais simples que a comum, sem iluminação pública, e o item a traz completa."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-60": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A fase preliminar do planejamento tem outra licença.",
+   "E": "Certa. O item é falso: a descrição é da licença prévia. A de instalação vem depois e autoriza começar a obra."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-61": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. As três obras alteram rios e solo e aparecem na lista de atividades licenciáveis da Resolução Conama 237.",
+   "E": "Errada. Mexer em curso de água pode causar grande impacto. Por isso essas obras passam por licenciamento."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-62": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O item define os estudos, não o licenciamento.",
+   "E": "Certa. O item é falso: licenciamento é o procedimento administrativo em que o órgão autoriza a atividade. O conjunto descrito chama-se estudos ambientais."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-63": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Vias bem desenhadas não bastam para liberar encosta tão íngreme.",
+   "E": "Certa. O item é falso: a partir de 30% de declividade, o parcelamento é proibido, salvo se cumpridas exigências específicas das autoridades."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-64": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Com o registro do loteamento, ruas, praças e áreas de uso público passam ao município, sem precisar de outra escritura.",
+   "E": "Errada. Não depende de doação separada. O art. 22 da Lei 6.766 liga a passagem à data do registro."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-67": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O módulo básico é de 100 mm. Usar múltiplos dele ajuda peças de fabricantes diferentes a se encaixar.",
+   "E": "Errada. O valor do módulo e o uso de multimódulos são os da norma de coordenação modular."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-68": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A ordem não bate com os desenhos.",
+   "E": "Certa. O item é falso: o primeiro raio volta inteiro (reflexiva), o segundo volta fraco (absortiva) e o terceiro se espalha (difusora)."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-69": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Os dois fenômenos foram trocados.",
+   "E": "Certa. O item é falso: no eco, o som se repete e é ouvido separado. Na reverberação, as reflexões se juntam e o som parece se prolongar."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-70": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A descrição pertence ao outro ciclo.",
+   "E": "Certa. O item é falso: peças vendidas no mercado e combináveis entre si formam o ciclo aberto. No fechado, elas só servem ao sistema do próprio fabricante."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-71": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A caixa de corrida precisa renovar o ar. Isso pode ser feito com aberturas no topo ou com exaustor.",
+   "E": "Errada. As duas soluções são aceitas. A abertura no topo aproveita a subida natural do ar quente."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-72": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A peça chega pronta da fábrica. Há menos sobra de concreto, de fôrma e de entulho no canteiro.",
+   "E": "Errada. A produção controlada gasta melhor o material, o que ajuda a tornar a obra mais sustentável."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-73": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O arquiteto conhece o layout e o uso dos ambientes.",
+   "E": "Certa. O item é falso: ele deve prever tomadas e interruptores e compatibilizar com o engenheiro, que dimensiona a instalação."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-74": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O pré-moldado não é exclusivo de obra grande.",
+   "E": "Certa. O item é falso: lajes, vigotas, painéis e muros pré-moldados são comuns em casas térreas, com ganho de tempo e custo viável."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-75": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Numa emergência, é preciso desligar rápido.",
+   "E": "Certa. O item é falso: o quadro deve ficar em lugar de fácil acesso, livre e sinalizado. A segurança vem da porta e da proteção interna."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-76": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Esses ângulos não aparecem quando as inclinações são iguais.",
+   "E": "Certa. O item é falso: em planta, o encontro de duas águas de mesma inclinação, em cantos retos, é traçado a 45 graus."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-77": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Linhas que convergem para pontos formam a perspectiva.",
+   "E": "Certa. O item é falso: a representação ortográfica usa projeções paralelas e perpendiculares ao plano."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-78": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Norma técnica não é lei, e não é o CAU quem a aprova.",
+   "E": "Certa. O item é falso: as NBRs são publicadas pela ABNT, feitas por comissões com produtores, usuários e especialistas."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-79": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A linha de chamada sai do ponto do desenho e leva até o texto, com nota, requisito ou especificação.",
+   "E": "Errada. Quem indica medida é a linha de cota. A de chamada serve para as instruções citadas."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-80": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O número não fica embaixo da linha.",
+   "E": "Certa. O item é falso: nas cotas horizontais, o valor vai acima da linha e, de preferência, no centro."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-81": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Prazo se trata em outro documento.",
+   "E": "Certa. O item é falso: as especificações dizem quais materiais usar e como executar. O tempo fica no cronograma."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-82": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Cada camada (layer) guarda um tipo de elemento. Dá para ligar, desligar e mudar a cor de cada uma.",
+   "E": "Errada. Separar portas, janelas e paredes em camadas é o uso básico desse recurso."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-83": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Estrutura, instalações, conforto e custo influenciam na escolha. Vários profissionais participam.",
+   "E": "Errada. O arquiteto coordena, mas um material mal combinado com a estrutura ou as instalações gera problema."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-84": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O memorial é documento técnico do projeto. Quem o assina responde por ele e precisa de registro no conselho.",
+   "E": "Errada. Pessoa sem habilitação não pode assumir essa responsabilidade técnica."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-85": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. No Revit se constrói um modelo 3D com informações. Arquitetura, estrutura e instalações trabalham sobre ele.",
+   "E": "Errada. Ele não parte de linhas soltas em 2D. As plantas e os cortes saem do próprio modelo."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-86": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. É a ideia central do programa: juntar projetos relacionados para obter ganhos que, separados, eles não dariam.",
+   "E": "Errada. Não confunda com portfólio, que reúne projetos e programas para atender à estratégia, mesmo sem relação entre si."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-87": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Todo projeto tem começo e fim e gera um resultado único.",
+   "E": "Errada. O que se repete sem prazo para acabar é operação, não projeto."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-88": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Monitorar e atualizar vem depois de o orçamento existir.",
+   "E": "Certa. O item é falso: o texto descreve o controle dos custos. Determinar o orçamento é somar as estimativas para criar a linha de base."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-89": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Os dois escopos estão invertidos.",
+   "E": "Certa. O item é falso: quem tem ciclo definido, com fim, é o projeto. O produto pode seguir existindo enquanto tiver uso comercial."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-91": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Tracejado mostra o que está escondido na vista. Traço e ponto marca eixos e planos de corte.",
+   "E": "Errada. Os dois tipos de linha têm esses usos nas normas de desenho."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-92": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O item mede o ângulo com a referência errada.",
+   "E": "Certa. O item é falso: a inclinação é o ângulo entre o plano da água do telhado e o plano horizontal."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-93": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. No começo é fácil e barato mudar. Compatibilizar cedo evita conflito com estrutura e instalações.",
+   "E": "Errada. Deixar para o fim do projeto significa refazer desenhos prontos. O ideal é desde o estudo preliminar."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-94": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Mitigar é reduzir a chance ou o efeito do risco. Olham-se ameaças e pontos fracos e se prevê um controle reserva.",
+   "E": "Errada. Contar com um único controle é arriscado. O plano alternativo faz parte da boa gestão."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-95": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O cálculo existe, mas o nome é inventado.",
+   "E": "Certa. O item é falso: probabilidade vezes impacto em dinheiro chama-se valor monetário esperado."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-96": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O termo de referência não detalha a execução completa de uma obra.",
+   "E": "Certa. O item é falso: essa definição é a do projeto executivo na Lei 14.133."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-97": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Contratar sem licitação não quer dizer contratar sem planejar.",
+   "E": "Certa. O item é falso: o art. 72 da Lei 14.133 pede a formalização da demanda e, se for o caso, termo de referência, projeto básico e outros estudos."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-98": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Os dois estão na lista do art. 18, § 1º, da Lei 14.133 para o estudo técnico preliminar.",
+   "E": "Errada. O estudo deve dizer o que a contratação exige e por que dividir ou não o objeto."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-99": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O conteúdo citado é de outro documento.",
+   "E": "Certa. O item é falso: condições de solidez, segurança e durabilidade fazem parte do anteprojeto na Lei 14.133."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-100": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. É o papel do estudo: mostrar o problema, a melhor solução e se vale a pena contratar.",
+   "E": "Errada. O item repete o art. 18, § 1º, da Lei 14.133."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-101": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O item troca o critério e usa \"sempre\".",
+   "E": "Certa. O item é falso: técnica e preço cabe quando o estudo mostra que a qualidade acima do mínimo do edital é relevante para a administração."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-102": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Se dá para comprar ou alugar, comparam-se custos e benefícios das duas opções e se indica a melhor.",
+   "E": "Errada. A lei não dá preferência automática à compra. A escolha precisa ser justificada."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-103": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Conforme o caso, um desses documentos define o que será contratado para atender à necessidade.",
+   "E": "Errada. Os quatro aparecem na Lei 14.133 como formas de definir o objeto na fase preparatória."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-104": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Preço certo e total é de outro regime.",
+   "E": "Certa. O item é falso: isso é empreitada por preço global. Na de preço unitário, paga-se por unidades determinadas."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-105": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Preço é custo mais BDI. O decreto define assim o preço global de referência.",
+   "E": "Errada. O custo global sozinho não inclui lucro nem despesas indiretas. O BDI completa o preço."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-106": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O fiscal também confere licenças ambientais e as práticas previstas, como o destino do entulho.",
+   "E": "Errada. Fiscalizar não é só medir serviço. Descumprir licença pode parar a obra e gerar multa."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-107": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O fiscal acompanha prazo, custo e qualidade e faz a ponte entre o órgão e a construtora.",
+   "E": "Errada. Esses três pontos são o centro do trabalho, e a comunicação entre as partes passa por ele."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-108": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Diante de perigo iminente ou erro grave em relação ao projeto, o serviço pode e deve ser parado.",
+   "E": "Errada. Seguir nessas condições colocaria pessoas em risco e aumentaria o prejuízo."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-109": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O canteiro precisa de áreas de vivência e de administração, conforme a NR-18.",
+   "E": "Errada. Banheiro, refeitório e alojamento, quando há quem durma na obra, não são opcionais."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-110": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A primeira parte é boa, mas o bloqueio da circulação não é aceito.",
+   "E": "Certa. O item é falso: o material deve ficar perto do uso sem fechar passagens, que servem ao transporte e à fuga."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-111": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Pouco movimento na rua não elimina o risco.",
+   "E": "Certa. O item é falso: a obra deve ter tapume ou barreira para impedir a entrada de pessoas estranhas."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-112": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A industrialização costuma acelerar a obra.",
+   "E": "Certa. O item é falso: com peças prontas e montagem, o tempo cai e a produtividade sobe."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-113": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Resolver no papel o choque entre tubo e viga evita quebrar e refazer na obra.",
+   "E": "Errada. Menos interferência significa menos retrabalho e mais serviço feito no mesmo tempo."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-114": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. As NRs não são simples conselhos.",
+   "E": "Certa. O item é falso: elas são obrigatórias para quem tem empregados pela CLT. Descumprir gera multa e até interdição."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-115": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Quem coordena a obra precisa garantir que a segurança prevista saia do papel.",
+   "E": "Errada. Ter o plano de segurança não basta. O coordenador deve cuidar para que ele seja seguido."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-116": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O sigilo não é regra obrigatória para \"todo\" processo.",
+   "E": "Certa. O item é falso: pela Lei 12.378, o processo poderá correr em sigilo, a pedido do acusado ou do acusador. Aí, sim, o acesso fica restrito a eles."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-117": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A Lei 12.378 prevê advertência, suspensão, cancelamento do registro e multa.",
+   "E": "Errada. As duas sanções estão no art. 19 e atingem o profissional como pessoa."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-118": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O código trata dos deveres com a comunidade, da relação entre colegas e do respeito no trato com todos.",
+   "E": "Errada. Os três pontos estão no texto da Lei 12.378 sobre o código de ética."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-119": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O art. 2º da Lei 12.378 inclui treinamento, ensino, pesquisa e extensão universitária.",
+   "E": "Errada. A profissão não se limita a projeto e obra. Ensinar e pesquisar também são atribuições."
+  },
+  "em": "2026-12-29"
+ },
+ "f102939aa20f-120": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A sanção que se soma às outras não é a advertência.",
+   "E": "Certa. O item é falso: é a multa que pode ser aplicada junto com as demais sanções."
+  },
+  "em": "2026-12-29"
+ }
+}

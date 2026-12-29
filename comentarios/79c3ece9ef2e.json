@@ -1,0 +1,574 @@
+{
+ "79c3ece9ef2e-1": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. É um lema, não o resumo do fato noticiado.",
+   "B": "Errada. \"Apreendeu ladrão\" foge da linguagem da notícia: pessoa é presa, e quem é detido ainda é acusado.",
+   "C": "Errada. \"Trabalhou duro\" é opinião, e o caso foi de furto, não de assalto.",
+   "D": "Certa. O título diz quem agiu e o que aconteceu, com linguagem objetiva, como pede uma notícia.",
+   "E": "Errada. \"Cumprindo seu dever\" elogia a companhia e não informa o fato."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-2": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A primeira frase conta o que houve, quando, onde e quem agiu: a prisão por furto na terça-feira.",
+   "B": "Errada. Não há opinião nesse trecho, só informação.",
+   "C": "Errada. O que foi furtado só aparece depois: prancha de cabelo, conversor digital e antena.",
+   "D": "Errada. O fato está no centro da frase; a narração serve para contá-lo.",
+   "E": "Errada. A rapidez da equipe não é destacada nesse trecho."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-3": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Quem escreve uma notícia se apresenta como alguém que sabe o que aconteceu e informa o leitor.",
+   "B": "Errada. Indicar procedimentos é próprio de manuais, receitas e instruções.",
+   "C": "Errada. A notícia conta o que já ocorreu, não se antecipa aos fatos.",
+   "D": "Errada. A linguagem é objetiva, sem buscar emoção.",
+   "E": "Errada. Convencer é objetivo de textos argumentativos e de propaganda."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-4": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O texto não liga a criação da Intendência a um plano de ficar para sempre no Brasil.",
+   "B": "Errada. O texto fala das pretensões da Corte, não de um desejo da Nação.",
+   "C": "Certa. O texto diz que a função era criar uma ordem social condizente com as pretensões da Corte.",
+   "D": "Errada. O texto compara a organização e a jurisdição do órgão, não o nível de segurança dos países.",
+   "E": "Errada. O texto não fala em dar trabalho aos portugueses que chegaram."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-5": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O texto começa ligando a origem da polícia à vinda da família real, em 1808, que é um fato histórico.",
+   "B": "Errada. Não há menção a uma união de forças da Nação.",
+   "C": "Errada. Em 1808 o Brasil não era império, e o marco inicial citado é a vinda da Corte.",
+   "D": "Errada. A decisão de Dom João veio depois; o marco pioneiro citado é a chegada da família real.",
+   "E": "Errada. O texto não fala em decisão voluntária de membros da Corte."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-8": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. \"Preceitos estatuídos\" já é formal e correto; a troca não é necessária.",
+   "B": "Errada. \"Policiais militares\" é expressão comum e vai com letra minúscula.",
+   "C": "Errada. \"Violação de\" é a regência correta do substantivo.",
+   "D": "Certa. O texto traz \"deste que\" por engano. A conjunção que indica condição é \"desde que\".",
+   "E": "Errada. As vírgulas isolam um trecho intercalado e estão bem usadas."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-9": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A função emotiva mostra sentimentos de quem fala, e esses adjetivos são técnicos.",
+   "B": "Certa. O artigo usa a língua para explicar o sentido de um termo da própria lei: \"Transgressão Disciplinar é...\".",
+   "C": "Errada. A função conativa tenta influenciar o leitor, com ordens e apelos. O verbo \"ser\", aqui, só define.",
+   "D": "Errada. A função fática serve para abrir ou manter o contato, como \"alô\".",
+   "E": "Errada. A função referencial informa; persuadir é próprio da conativa."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-10": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A personagem não tem dúvida de raciocínio: diz até que a regra parece simples.",
+   "B": "Errada. Sintaxe trata da ligação entre as palavras na frase, que não aparece na dúvida.",
+   "C": "Errada. A dúvida não é sobre estilo ou figuras de linguagem.",
+   "D": "Certa. A dúvida é sobre \"ditongo\" e \"paroxítona\", termos ligados à pronúncia e à sílaba tônica.",
+   "E": "Errada. Morfologia estuda classes e formação de palavras, e não a sílaba tônica."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-11": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Em \"ca-os\" há hiato: as vogais ficam em sílabas separadas.",
+   "B": "Errada. \"Nobel\" é oxítona e não tem ditongo.",
+   "C": "Errada. \"Deus\" tem ditongo, mas só uma sílaba.",
+   "D": "Errada. \"Biótipo\" tem a força em \"ó\", a antepenúltima sílaba: é proparoxítona.",
+   "E": "Certa. Em \"flui-dos\" há o ditongo \"ui\", e a sílaba forte é a penúltima."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-12": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. \"Boia\" perdeu o acento, mas \"fiéis\" é oxítona e continua acentuada.",
+   "B": "Errada. \"Jiboia\" perdeu o acento, mas \"fluísse\" mantém, por causa do \"i\" tônico em hiato.",
+   "C": "Certa. \"Alcateia\" e \"heroico\" são paroxítonas com ditongo aberto \"ei\" e \"oi\". As duas perderam o acento.",
+   "D": "Errada. \"Assembleia\" perdeu o acento, mas \"herói\" é oxítona e continua acentuada.",
+   "E": "Errada. \"Paranoico\" perdeu o acento, mas \"arrebóis\" é oxítona e continua acentuada."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-13": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O cartaz diz que coragem não é ausência do medo. Logo, o medo existe.",
+   "B": "Certa. \"Agir apesar dele\" quer dizer agir mesmo com medo, a despeito do medo.",
+   "C": "Errada. O medo não é o motivo da ação, é um obstáculo vencido.",
+   "D": "Errada. O texto não diz que é preciso o medo provocar a ação.",
+   "E": "Errada. É o contrário: eles agem, não ficam parados."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-14": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. \"Premiar\" é regular: eu premio, ele premia, sem \"ei\".",
+   "B": "Certa. Nos verbos em -ear, o \"ei\" surge quando a força cai no radical: freio, freias, freia, freiam.",
+   "C": "Errada. Com a força fora do radical não há \"ei\": freamos, freais.",
+   "D": "Errada. \"Homenageamos\" e \"homenageais\" não têm o ditongo.",
+   "E": "Errada. No subjuntivo também há formas sem ele: homenageemos, homenageeis."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-16": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. 280 não se divide por 12 em partes inteiras.",
+   "B": "Errada. 20 divide as três medidas, mas daria pedaços menores e em maior número.",
+   "C": "Errada. 280 e 320 não se dividem exatamente por 30.",
+   "D": "Errada. 240 e 320 não se dividem exatamente por 35.",
+   "E": "Certa. Menos pedaços pede o maior tamanho comum. O mdc de 240, 280 e 320 é 40 cm."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-18": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O valor fica abaixo da conta correta, que é 24 × 16 = 384.",
+   "B": "Certa. A 1ª dupla se forma de 6 × 4 = 24 modos. As outras quatro motos se arrumam de 16 modos. 24 × 16 = 384.",
+   "C": "Errada. O valor passa das 384 formações que evitam motos da mesma equipe lado a lado.",
+   "D": "Errada. 480 também conta formações que a regra proíbe.",
+   "E": "Errada. 720 é 6!, o total sem a regra das equipes diferentes."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-19": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Com 1.200 inteiras e 3.600 meias, a renda seria R$ 90.000.",
+   "B": "Errada. Com 2.400 de cada, a renda seria R$ 108.000.",
+   "C": "Errada. Com 2.800 inteiras e 2.000 meias, a renda seria R$ 114.000.",
+   "D": "Certa. 30x + 15(4.800 − x) = 126.000 leva a 15x = 54.000 e x = 3.600.",
+   "E": "Errada. Com 3.900 inteiras e 900 meias, a renda seria R$ 130.500."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-21": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Se Manoela fosse a policial militar, a 1ª e a 2ª frases seriam verdadeiras, e só uma pode ser.",
+   "B": "Certa. A única frase verdadeira é a terceira. Assim, Natacha é policial militar, Perla é delegada e Manoela é agente.",
+   "C": "Errada. Se Perla fosse policial militar, a 2ª e a 3ª frases seriam verdadeiras ao mesmo tempo.",
+   "D": "Errada. Natacha é a policial militar, pois a 2ª frase tem de ser falsa.",
+   "E": "Errada. Manoela é mesmo agente, mas Perla é a delegada."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-22": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Do 3º ao 15º dia são 12 aumentos de 500 m. 3.200 + 6.000 = 9.200 m, ou 9,2 km.",
+   "B": "Errada. Para 9,5 km faltaria um número inteiro de aumentos: 6.300 ÷ 500 = 12,6.",
+   "C": "Errada. 9,8 km pediria 13,2 aumentos de 500 m, e são 12.",
+   "D": "Errada. 10,0 km pediria 13,6 aumentos de 500 m, e são 12.",
+   "E": "Errada. 10,2 km teria 14 aumentos, como se os 3.200 m fossem do 1º dia."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-23": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Com esse custo, o lucro seria de cerca de R$ 39.722.",
+   "B": "Errada. Com esse custo, o lucro seria de cerca de R$ 36.111.",
+   "C": "Errada. Com esse custo, o lucro seria de R$ 32.500.",
+   "D": "Errada. Com esse custo, o lucro seria de cerca de R$ 28.889.",
+   "E": "Certa. As partes são 12/27, 10/27 e 5/27. O lucro é (12×15% + 10×6% − 5×9%)/27 = 13/180 do custo. 26.000 × 180/13 = 360.000."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-24": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Uma cela fica com 2 presos: C(5,2) = 10 duplas. A dupla e os outros 3 ocupam as 4 celas de 4! = 24 modos. 10 × 24 = 240.",
+   "B": "Errada. 180 fica abaixo da conta 10 × 24.",
+   "C": "Errada. 120 é 5!, que não representa a dupla dividindo a mesma cela.",
+   "D": "Errada. 96 é 4 × 24, mas há 10 duplas possíveis, e não 4.",
+   "E": "Errada. 60 é só um quarto dos 240 modos."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-26": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Com 2,4%, a dívida de R$ 10.000 iria a R$ 10.485,76.",
+   "B": "Errada. Com 2,2%, a dívida iria a R$ 10.444,84.",
+   "C": "Certa. Financiou-se 12.000 − 2.000 = 10.000. Como 10.000 × 1,02² = 10.404, a taxa é 2% ao mês.",
+   "D": "Errada. Com 1,8%, a dívida iria a R$ 10.363,24.",
+   "E": "Errada. Com 1,5%, a dívida iria a R$ 10.302,25."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-27": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. X soma 1×2 + 4×2 + 6×3 + 7×3 = 49 pontos.",
+   "B": "Certa. Y usa os pesos do curso II: 5×2 + 8×3 + 0×2 + 9×3 = 61 pontos.",
+   "C": "Errada. Z soma 3×2 + 2×3 + 10×2 + 6×3 = 50 pontos.",
+   "D": "Errada. X e Y somam 49 + 61 = 110, mais que 100.",
+   "E": "Errada. Y e Z somam 61 + 50 = 111, menos que 115."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-28": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 12.000 pessoas dariam quase 5 por metro quadrado.",
+   "B": "Errada. 11.000 fica bem acima do resultado, 9.856.",
+   "C": "Certa. A área é 14 × 176 = 2.464 m². Com 4 pessoas por m², são 9.856, cerca de 10.000.",
+   "D": "Errada. 9.000 fica mais longe de 9.856 do que 10.000.",
+   "E": "Errada. 8.000 dariam pouco mais de 3 pessoas por metro quadrado."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-29": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Portugal continua na União Europeia.",
+   "B": "Errada. A Bélgica continua no bloco, e Bruxelas abriga suas principais instituições.",
+   "C": "Errada. A Bulgária entrou em 2007 e segue como membro.",
+   "D": "Certa. \"Brexit\" junta \"Britain\" e \"exit\". É a saída do Reino Unido, concluída em 2020.",
+   "E": "Errada. A França é membro fundador e não saiu."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-30": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A floresta lança umidade no ar, levada pelos \"rios aéreos\" ao Sul e ao Sudeste. Com menos floresta, chove menos e os reservatórios sofrem.",
+   "B": "Errada. O impacto é grande: os animais perdem abrigo e alimento, e muitos não conseguem migrar.",
+   "C": "Errada. Há impactos sociais, como conflitos por terra e danos a povos indígenas e ribeirinhos.",
+   "D": "Errada. A principal causa é a abertura de pastos e áreas agrícolas, não a indústria.",
+   "E": "Errada. O desmatamento gera pressão de outros países e afeta acordos comerciais."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-31": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Queimar carvão, petróleo e gás é a principal fonte de gases do efeito estufa.",
+   "B": "Errada. Entre os maiores emissores estão China, Estados Unidos e Índia. Portugal e França não estão no topo.",
+   "C": "Errada. O Protocolo de Kyoto fixou metas para os países desenvolvidos, não só para os asiáticos.",
+   "D": "Errada. O IPCC é um órgão ligado às Nações Unidas, não ao governo brasileiro.",
+   "E": "Certa. O gado emite metano, o esterco gera óxido nitroso, e o desmatamento para pasto libera gás carbônico."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-32": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. São Luís tem polo de minério e metal, mas Picos e o Vale do Sambito não são polos dinâmicos desse processo.",
+   "B": "Certa. Camaçari (petroquímica), Fortaleza (têxtil) e Vale do Açu (fruticultura irrigada) são os polos citados nos estudos sobre a região.",
+   "C": "Errada. Goiânia fica no Centro-Oeste, e Teresina não tem polo de robótica.",
+   "D": "Errada. Petrolina é polo de frutas, mas o têxtil de destaque é o de Fortaleza, e o sal se concentra no Rio Grande do Norte.",
+   "E": "Errada. Fortaleza não é polo automobilístico; no Nordeste, essa indústria foi para a Bahia e Pernambuco."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-33": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A América Latina participa da globalização, e o vírus chegou à região, como diz o texto.",
+   "B": "Errada. O vírus chegou à Europa pela circulação de pessoas, não só pelo frio.",
+   "C": "Certa. Com aviões e viagens constantes, as pessoas levaram o vírus de um país a outro em pouco tempo.",
+   "D": "Errada. Os Estados Unidos tiveram um dos maiores números de casos e mortes do mundo.",
+   "E": "Errada. Vírus não se espalha por rede de celular. Essa ideia é boato."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-34": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A maior população rural é a do Nordeste. O Centro-Oeste é muito urbanizado.",
+   "B": "Certa. O Nordeste tem 9 estados. O Norte tem 7, o Sudeste 4, o Sul 3 e o Centro-Oeste 3, mais o Distrito Federal.",
+   "C": "Errada. A região mais populosa é o Sudeste.",
+   "D": "Errada. O Sudeste tem 4 estados; Sul e Centro-Oeste têm 3 cada.",
+   "E": "Errada. Os melhores índices estão no Sul, no Sudeste e no Centro-Oeste."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-35": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O grande parque solar do estado fica em São Gonçalo do Gurgueia, no sul, e não no litoral.",
+   "B": "Errada. O avanço recente é em sol e vento, não em hidrelétricas no rio Poti.",
+   "C": "Errada. O estado avançou na energia eólica, com parques também no interior, longe do litoral.",
+   "D": "Errada. Termelétrica comum queima combustível e não explica a expansão das fontes renováveis no estado.",
+   "E": "Certa. O Piauí recebeu grandes parques eólicos e solares, que puxaram a expansão citada na notícia."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-36": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A afirmação foi aceita pela banca: há projeto de ferro na região de Paulistana.",
+   "B": "Certa. É a incorreta. Nazária se destaca por materiais de construção, como areia, argila e seixo, e não por quartzo explorado por empresa alemã.",
+   "C": "Errada. A afirmação está correta: Gilbués é área conhecida de diamantes.",
+   "D": "Errada. A afirmação está correta: há jazida de níquel em Capitão Gervásio Oliveira.",
+   "E": "Errada. A afirmação foi aceita pela banca: Pedro II é a referência brasileira em opala nobre."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-37": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O Piauí faz divisa com o Maranhão, a oeste, pelo rio Parnaíba.",
+   "B": "Errada. Há divisa com o Tocantins, a sudoeste.",
+   "C": "Certa. A Paraíba não encosta no Piauí. Entre os dois ficam o Ceará e Pernambuco.",
+   "D": "Errada. O Ceará faz divisa com o Piauí a leste.",
+   "E": "Errada. A Bahia faz divisa com o Piauí ao sul."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-38": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A Floresta de Palmares fica no Piauí, mas a Chapada das Mesas fica no Maranhão.",
+   "B": "Certa. Sete Cidades fica no norte do Piauí, e a Serra das Confusões, no sul. Os dois são parques nacionais.",
+   "C": "Errada. A Estação Uruçuí-Una fica no Piauí, mas a APA de Ponta Grossa fica no Ceará.",
+   "D": "Errada. Nenhuma das duas é unidade de conservação do Piauí.",
+   "E": "Errada. A Cachoeira do Urubu fica no Piauí, mas o Parque do Mirador fica no Maranhão."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-39": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A afirmação está correta: Uruçuí e Baixa Grande do Ribeiro, grandes produtores de soja, ficam nessa área.",
+   "B": "Errada. A afirmação está correta: a Lei 6.967/2017 traz 12 territórios.",
+   "C": "Errada. A afirmação está correta: Teresina fica no território Entre Rios.",
+   "D": "Certa. É a incorreta. Eram 11 na divisão antiga; desde 2017 são 12.",
+   "E": "Errada. A afirmação está correta: os Tabuleiros Litorâneos ficam em Parnaíba, na Planície Litorânea."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-40": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A afirmação está correta: a barragem de Boa Esperança fica no Parnaíba, em Guadalupe.",
+   "B": "Errada. A afirmação está correta: o parque nacional protege as nascentes, no sul do Piauí.",
+   "C": "Certa. É a incorreta. Teresina cresceu com a navegação, mas Oeiras fica no interior, longe do rio Parnaíba.",
+   "D": "Errada. A banca aceitou esses números: o rio separa os dois estados e banha cidades de ambos.",
+   "E": "Errada. A banca aceitou essa afirmação: o Delta do Parnaíba é famoso por se abrir direto no mar."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-41": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O art. 9º manda aplicar o Estatuto, no que couber, também aos capelães policiais militares.",
+   "B": "Errada. O Estatuto não garante ao reprovado o direito de esperar o curso seguinte.",
+   "C": "Certa. É a regra do Estatuto: na mesma graduação, vale a antiguidade, salvo precedência funcional fixada em lei ou regulamento.",
+   "D": "Errada. A antiguidade se conta da promoção ao posto ou à graduação, e não do fim do curso.",
+   "E": "Errada. É o contrário: os Alunos-Oficiais estão acima dos Subtenentes."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-42": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O art. 162 diz \"em princípio\", não \"exclusivamente\": admite, por exceção, um oficial do Exército.",
+   "B": "Certa. É o texto do art. 163: vínculo operacional com o sistema de segurança e respeito às diretrizes da autoridade competente.",
+   "C": "Errada. A Constituição estadual não entrega a coordenação do sistema a esse trio de autoridades.",
+   "D": "Errada. O vínculo é operacional, e o comandante deve seguir as diretrizes; não age com autonomia total.",
+   "E": "Errada. As atividades de defesa civil cabem ao Corpo de Bombeiros Militar, segundo o art. 161."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-44": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. São nomes de diretorias da PM do Piauí: DGP, DAF, DEIP, DITEL e DCom.",
+   "B": "Errada. Pessoal fica com a Diretoria de Gestão de Pessoas, e finanças, com a de Administração e Finanças. \"DF\" e \"DP\" não são os nomes usados.",
+   "C": "Errada. A de ensino se chama Diretoria de Ensino, Instrução e Pesquisa (DEIP), e não só \"de Ensino\".",
+   "D": "Errada. Administração e finanças ficam juntas na DAF; não há uma \"DAD\" separada.",
+   "E": "Errada. O nome certo é Diretoria de Administração e Finanças, e a de ensino é a DEIP."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-45": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A convocação voluntária vale para quem está na reserva remunerada, e não para o reformado.",
+   "B": "Errada. O ato cabe ao Comandante-Geral, e não exclusivamente ao Governador.",
+   "C": "Certa. É a definição de disciplina que está no Estatuto.",
+   "D": "Errada. O posto do oficial é conferido por ato do Governador. O Comandante-Geral confere a graduação das praças.",
+   "E": "Errada. Aspirantes e Alunos-Oficiais são chamados de praças especiais."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-46": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A ordem vem da classificação no curso de formação, e não no concurso.",
+   "B": "Errada. A promoção depende de vaga e de estar no Quadro de Acesso.",
+   "C": "Certa. É a definição legal de merecimento: qualidades que distinguem a praça entre os pares ao longo da carreira.",
+   "D": "Errada. A lei diz que não há promoção por ocasião da ida para a reserva ou da reforma.",
+   "E": "Errada. A competência é do Governador, por proposta do Comandante-Geral, e pode ser delegada a ele."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-47": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O Conselho de Disciplina é para praças com estabilidade assegurada, não para as sem estabilidade.",
+   "B": "Errada. O conselho só funciona com todos os seus membros, não com a maioria.",
+   "C": "Errada. Depois do interrogatório, o prazo para as razões por escrito é de 5 dias, não de 30.",
+   "D": "Certa. Os casos da lei prescrevem em 6 anos, contados da data em que foram praticados.",
+   "E": "Errada. A reforma por decisão disciplinar não dá grau superior nem proventos integrais."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-48": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Um \"Conselho Estadual de Justiça\" não está na lista de órgãos do Judiciário do estado.",
+   "B": "Certa. É o art. 131: no 1º grau, juízes de direito de entrância final e Conselhos de Justiça; no 2º grau, o próprio Tribunal de Justiça.",
+   "C": "Errada. Crime doloso contra a vida de civil vai para o Tribunal do Júri, e não para a Justiça Militar.",
+   "D": "Errada. As ações contra atos disciplinares são julgadas, no 1º grau, pelo juiz de direito do juízo militar.",
+   "E": "Errada. Crimes dolosos contra a vida são do júri, e não há um juiz militar em cada comarca."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-49": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A lei vale também para o Judiciário, o Ministério Público, os Tribunais de Contas, as autarquias e as empresas públicas.",
+   "B": "Errada. Esse é o conceito de \"informação\". \"Tratamento\" é o conjunto de ações, como produzir, guardar e transmitir.",
+   "C": "Errada. Divulgar informação de interesse coletivo é dever, mesmo sem pedido.",
+   "D": "Certa. É o art. 6º, III: o poder público protege a informação sigilosa e a pessoal.",
+   "E": "Errada. O serviço é gratuito. Só se pode cobrar o custo da reprodução de documentos."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-50": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Mesmo de folga, qualquer pessoa tem o dever de socorrer ou pedir ajuda.",
+   "B": "Errada. Abandono de incapaz exige que a vítima já estivesse sob cuidado ou guarda dele.",
+   "C": "Certa. É o art. 135 do Código Penal: ele podia ajudar sem risco e preferiu filmar.",
+   "D": "Errada. Arrependimento eficaz é agir para impedir o resultado. A vítima morreu, e ele nada fez.",
+   "E": "Errada. O dever de socorro existe para qualquer pessoa ferida, seja ou não o inimigo do pai."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-51": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O art. 3º, III, da Constituição traz erradicar a pobreza como objetivo fundamental.",
+   "B": "Errada. Os valores sociais do trabalho são fundamento, do art. 1º.",
+   "C": "Errada. A dignidade da pessoa humana é fundamento, não objetivo.",
+   "D": "Errada. A soberania está entre os fundamentos do art. 1º.",
+   "E": "Errada. A cidadania também é fundamento da República."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-52": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. É crime do art. 12: deixar de comunicar a prisão em flagrante ao juiz no prazo.",
+   "B": "Errada. É crime do art. 16: o preso tem direito de saber quem o prendeu.",
+   "C": "Certa. O art. 18 proíbe o interrogatório no repouso noturno, mas abre exceção para o preso em flagrante.",
+   "D": "Errada. É crime do art. 19: impedir ou atrasar o pedido do preso ao juiz.",
+   "E": "Errada. É crime do art. 20: impedir a conversa reservada com o advogado."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-53": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O prazo do Código de Processo Penal é de 24 horas, não de 48.",
+   "B": "Errada. Esse papel é do juiz das garantias, e não do Ministério Público.",
+   "C": "Errada. O juiz das garantias pode, sim, prorrogar, substituir ou revogar a prisão e outras medidas.",
+   "D": "Errada. A prorrogação do inquérito com preso é de até 15 dias, não 30.",
+   "E": "Certa. É o texto que o Pacote Anticrime deu ao art. 9º-A da Lei de Execução Penal."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-54": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Abusar do poder para beneficiar a si ou a terceiro é justamente uma das finalidades que formam o crime.",
+   "B": "Certa. É o art. 1º: vale para agente público, servidor ou não, no exercício da função ou a pretexto dela.",
+   "C": "Errada. A ação é pública incondicionada: não depende de representação da vítima.",
+   "D": "Errada. Na reincidência, a condenação pode levar também à perda do cargo.",
+   "E": "Errada. As responsabilidades civil e administrativa são independentes da criminal."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-55": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O art. 19 da Constituição proíbe recusar fé aos documentos públicos.",
+   "B": "Errada. A criação de município se faz por lei estadual, e o plebiscito é com a população, não com vereadores.",
+   "C": "Certa. É o art. 19, I: não se pode bancar culto, salvo colaboração de interesse público na forma da lei.",
+   "D": "Errada. Os territórios integram a União e podem virar estado, conforme o art. 18, § 2º.",
+   "E": "Errada. O art. 18, § 3º, permite que estados se incorporem, com plebiscito e lei complementar."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-57": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Homem e mulher têm os mesmos direitos e deveres no casamento. Não há mais \"chefe\".",
+   "B": "Errada. Há exceção: quem alega a crença para fugir de obrigação de todos e recusa a prestação alternativa.",
+   "C": "Errada. A liberdade de associação é plena e não precisa de autorização.",
+   "D": "Certa. É o art. 5º, XIII: o trabalho é livre, cumpridas as qualificações que a lei exigir.",
+   "E": "Errada. O art. 5º, XVIII, diz que a criação independe de autorização."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-58": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Policiais civis e agentes de trânsito não são militares.",
+   "B": "Errada. As patentes dos oficiais são conferidas pelo Governador.",
+   "C": "Errada. O militar em serviço ativo não pode estar filiado a partido político.",
+   "D": "Errada. Quem aceita cargo civil permanente é transferido para a reserva, não declarado indigno.",
+   "E": "Certa. A Constituição do Piauí diz que são militares do Estado os membros da PM e do Corpo de Bombeiros Militar."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-59": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Ser incapaz não está entre as causas do art. 23, que exclui a ilicitude.",
+   "B": "Certa. É o parágrafo único do art. 23: quem passa do limite responde pelo excesso, doloso ou culposo.",
+   "C": "Errada. Quem provocou o perigo por vontade própria não pode alegar estado de necessidade.",
+   "D": "Errada. A legítima defesa exclui o crime e pede meios moderados, não violência sem medida.",
+   "E": "Errada. O art. 25, parágrafo único, inclui esse caso na legítima defesa."
+  },
+  "em": "2026-12-29"
+ },
+ "79c3ece9ef2e-60": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Lei penal nova não volta no tempo para punir. Não há crime sem lei anterior.",
+   "B": "Errada. O fato ocorreu no Brasil, e aqui se aplica a lei brasileira.",
+   "C": "Errada. A Argentina não é extensão do Brasil. Extensão são, por exemplo, navios e aeronaves públicos brasileiros.",
+   "D": "Certa. É o art. 6º do Código Penal: vale o lugar da ação ou omissão e também o do resultado.",
+   "E": "Errada. A pena não passa da pessoa do autor. O pai não responde pelo crime do filho."
+  },
+  "em": "2026-12-29"
+ }
+}

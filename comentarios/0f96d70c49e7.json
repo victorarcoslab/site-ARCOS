@@ -1,4 +1,312 @@
 {
+ "0f96d70c49e7-41": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Existe ação para isso, mesmo sendo lei municipal.",
+   "B": "Errada. O recurso extraordinário é controle difuso, dentro de um caso concreto.",
+   "C": "Errada. A reclamação protege a competência e as decisões do STF. Não confirma a validade de lei.",
+   "D": "Errada. A ação declaratória de constitucionalidade só vale para lei ou ato federal.",
+   "E": "Certa. A ADPF alcança leis municipais e serve quando há dúvida séria sobre a validade da norma."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-42": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O problema não é a competência sobre turismo, e sim a preferência criada.",
+   "B": "Certa. O art. 19, III, da Constituição proíbe criar distinções ou preferências entre brasileiros.",
+   "C": "Errada. O interesse local não permite tratar brasileiros de forma desigual pela origem.",
+   "D": "Errada. O estudo de impacto não corrige a discriminação.",
+   "E": "Errada. A União não edita normas gerais sobre interesse local."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-43": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Filho de estrangeiros nascido aqui é brasileiro nato, em regra.",
+   "B": "Certa. A exceção só vale se os pais estão a serviço do seu próprio país. Eles são alemães e serviam à Itália.",
+   "C": "Errada. O país servido não era o deles, então a exceção não se aplica.",
+   "D": "Errada. Ele não precisa se naturalizar, pois já é nato.",
+   "E": "Errada. Não precisa optar. A opção é para quem nasceu fora do país."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Não há perda. A condenação criminal suspende os direitos políticos enquanto durar a pena.",
+   "B": "Errada. A suspensão atinge os direitos políticos, e não proíbe toda função pública para sempre.",
+   "C": "Certa. Com os direitos suspensos, ele não vota (ativa) nem pode ser votado (passiva).",
+   "D": "Errada. Ele também não pode votar.",
+   "E": "Errada. Ele não vota, e o impedimento vale em todo o país."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-45": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Os sistemas estão trocados, e o senador fica duas legislaturas.",
+   "B": "Errada. O deputado federal é eleito pelo sistema proporcional e fica uma legislatura.",
+   "C": "Errada. Quatro e oito são os anos, e não o número de legislaturas.",
+   "D": "Errada. O senador é eleito pelo sistema majoritário e fica duas legislaturas.",
+   "E": "Certa. Deputado: proporcional, 4 anos, uma legislatura. Senador: majoritário, 8 anos, duas legislaturas."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-46": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Direitos fundamentais não são absolutos. A lei pode limitá-los.",
+   "B": "Errada. Eles podem ser ponderados com outros valores.",
+   "C": "Certa. É o teste da proporcionalidade: adequação, necessidade e proporcionalidade em sentido estrito.",
+   "D": "Errada. O limite pode existir mesmo sem autorização expressa na norma do direito.",
+   "E": "Errada. A lei não pode restringir como quiser. Há limites."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-47": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A lei permite juntar multa com as outras sanções.",
+   "B": "Errada. O prazo é de três a seis anos.",
+   "C": "Certa. O art. 163 permite a reabilitação depois de três anos, no caso de inidoneidade, com os demais requisitos.",
+   "D": "Errada. A punição não livra a empresa de reparar o dano.",
+   "E": "Errada. A inidoneidade vale para todos os entes da federação."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O problema não é a falta de lei que autorize.",
+   "B": "Errada. Esse princípio não está expresso na Constituição, e o erro é a promoção pessoal.",
+   "C": "Certa. O art. 37, § 1º, proíbe nomes e imagens de promoção pessoal na publicidade oficial.",
+   "D": "Errada. Não se discute rapidez nem resultado.",
+   "E": "Errada. Não se discute custo-benefício."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-49": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. No fim do prazo, os bens voltam ao poder público, com indenização do que não foi amortizado.",
+   "B": "Errada. Caducidade é o fim por falha da concessionária.",
+   "C": "Errada. Encampação é a retomada antes do prazo, por interesse público.",
+   "D": "Errada. Intervenção é assumir a gestão por um tempo, sem acabar o contrato.",
+   "E": "Errada. Rescisão é o fim por descumprimento do poder concedente, na Justiça."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-50": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O ato discricionário pode ser controlado quanto à legalidade.",
+   "B": "Errada. O juiz pode fixar prazo razoável mesmo sem lei específica.",
+   "C": "Errada. O juiz não pode decidir o mérito no lugar da Administração.",
+   "D": "Certa. Não responder é abuso de poder por omissão. O juiz manda decidir em prazo razoável.",
+   "E": "Errada. A própria omissão permite ir à Justiça."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-51": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Autarquia paga suas dívidas judiciais por precatório.",
+   "B": "Certa. A Constituição prevê regime jurídico único para a administração direta, autarquias e fundações.",
+   "C": "Errada. Autarquia é uma entidade, com personalidade própria.",
+   "D": "Errada. Os bens da autarquia são públicos.",
+   "E": "Errada. A autarquia nasce com a lei. O registro é para empresas estatais."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-52": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A improbidade exige dolo. Não há responsabilidade objetiva.",
+   "B": "Errada. Operação financeira sem seguir as normas está na lista do art. 10.",
+   "C": "Errada. Para a banca, a falta de perda só afasta o ressarcimento, e não o ato.",
+   "D": "Errada. Desde 2021, a forma culposa não é mais punida.",
+   "E": "Certa. É o art. 10, § 1º: sem perda patrimonial efetiva, não há ressarcimento, vedado o enriquecimento sem causa."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-53": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Desvio de finalidade não pode ser convalidado.",
+   "B": "Errada. Há prazo. Na lei federal, são cinco anos quando o ato favorece alguém de boa-fé.",
+   "C": "Errada. Isso é a autoexecutoriedade ou a imperatividade, e não a autotutela.",
+   "D": "Errada. Ato com vício é anulado. Revogar é para ato válido, por conveniência.",
+   "E": "Certa. Quem é afetado precisa ser ouvido antes da anulação."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-54": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Leilão serve para vender bens.",
+   "B": "Errada. Diálogo competitivo é para soluções complexas, sem prêmio.",
+   "C": "Errada. Pregão não serve para escolher projeto por prêmio.",
+   "D": "Certa. Projeto com prêmio é concurso. Compra de bens comuns é pregão.",
+   "E": "Errada. As duas modalidades não servem para esses fins, nessa ordem."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-55": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Negócio simulado é nulo, e não anulável.",
+   "B": "Errada. O dissimulado é a doação, que ficou escondida. Tereza estava de boa-fé e é protegida.",
+   "C": "Errada. A venda é o negócio simulado, e Tereza não perde o imóvel.",
+   "D": "Certa. A venda foi fingida: é nula. A doação escondida ao cúmplice do adultério é anulável em até 2 anos após o fim da sociedade conjugal.",
+   "E": "Errada. Os nomes estão trocados: a venda é simulada, e a doação, dissimulada."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-56": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Houve dação, mas ele perdeu a moto. Por isso, pode cobrar.",
+   "B": "Errada. Novação cria uma dívida nova no lugar da antiga. Aqui houve entrega imediata de outro bem.",
+   "C": "Certa. Receber coisa diferente é dação em pagamento. Com a perda da moto, a dívida volta (art. 359 do Código Civil).",
+   "D": "Errada. O efeito está certo, mas não é novação.",
+   "E": "Errada. Sub-rogação é a troca do credor ou da coisa por outra na mesma relação. Não é o caso."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-57": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O estado de necessidade torna o ato lícito, mas não tira o dever de indenizar quem não causou o perigo.",
+   "B": "Errada. Estado de perigo é defeito do negócio jurídico. Não se aplica aqui.",
+   "C": "Certa. A empresa paga a passageira e depois cobra da pedestre que criou o perigo (arts. 929 e 930).",
+   "D": "Errada. O nome correto é estado de necessidade, e não de perigo.",
+   "E": "Errada. O Código Civil prevê a ação regressiva nesse caso."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-58": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Cônjuge e descendentes não precisam dar garantia.",
+   "B": "Errada. Nessa fase, só se recebe a posse. A propriedade vem na sucessão definitiva.",
+   "C": "Errada. A morte presumida só vem com a sucessão definitiva.",
+   "D": "Certa. O art. 30, § 2º, do Código Civil dispensa de garantia ascendentes, descendentes e cônjuge.",
+   "E": "Errada. Cônjuge e descendente ficam com todos os frutos. Só os outros guardam metade."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-59": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A citação é requisito de validade. O processo já existe antes dela.",
+   "B": "Errada. Essa é a ideia da citação, que chama para se defender.",
+   "C": "Certa. É o art. 276 do CPC: quem causou o defeito não pode se aproveitar dele.",
+   "D": "Errada. O CPC atual exige duas tentativas, e não três.",
+   "E": "Errada. O CPC afasta o correio para pessoa jurídica de direito público."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-60": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O reexame é dispensado quando a sentença segue orientação vinculante do próprio ente.",
+   "B": "Certa. O art. 1.007, § 1º, do CPC dispensa os municípios de preparo, inclusive porte de remessa e retorno.",
+   "C": "Errada. A Fazenda tem 30 dias para impugnar e paga por precatório, sem penhora.",
+   "D": "Errada. Toda decisão judicial precisa de fundamentação.",
+   "E": "Errada. A ampliação do colegiado se aplica à apelação não unânime."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-61": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Repetir ação já ajuizada é litispendência, e não conexão.",
+   "B": "Certa. É o art. 55, § 3º, do CPC.",
+   "C": "Errada. É questão preliminar de contestação, e só a relativa se prorroga.",
+   "D": "Errada. Na continência, as partes e a causa de pedir são as mesmas, e um pedido é mais amplo.",
+   "E": "Errada. A litispendência extingue o processo sem resolver o mérito."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-62": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O CPC admite uma única denunciação sucessiva.",
+   "B": "Errada. Decisão uniforme é litisconsórcio unitário. O necessário depende da lei ou da relação jurídica.",
+   "C": "Errada. Para dar quitação, a procuração precisa de cláusula específica.",
+   "D": "Errada. O incidente depende de pedido da parte ou do Ministério Público.",
+   "E": "Certa. É o art. 121, parágrafo único, do CPC."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-63": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A impugnação suspende a exigibilidade.",
+   "B": "Errada. Mesmo sem pagamento, a suspensão dá direito à certidão com efeito de negativa.",
+   "C": "Certa. Reclamação e recurso administrativo suspendem o crédito (art. 151, III, do CTN). Cabe a certidão do art. 206.",
+   "D": "Errada. A impugnação só suspende. Não extingue.",
+   "E": "Errada. Exclusão é por isenção ou anistia."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-64": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Não é taxa, nem é dos estados.",
+   "B": "Errada. A Súmula Vinculante 41 diz que iluminação pública não pode ser paga por taxa.",
+   "C": "Errada. A contribuição é dos municípios e do Distrito Federal.",
+   "D": "Certa. O art. 149-A da Constituição deu essa contribuição aos municípios. (A emenda é a nº 39, de 2002, e não de 2012, como está no enunciado.)",
+   "E": "Errada. Iluminar ruas não é poder de polícia."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-65": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Sócio sem poder de gestão não responde, e só deixar de pagar não basta.",
+   "B": "Errada. A Súmula 430 do STJ diz que o mero não pagamento não gera essa responsabilidade.",
+   "C": "Errada. É preciso ter poder de administração.",
+   "D": "Certa. A Súmula 435 do STJ permite cobrar do sócio-gerente quando a empresa fecha de forma irregular.",
+   "E": "Errada. A regra do art. 135 atinge quem administra."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-66": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A primeira é falsa: medida provisória pode criar tributo que não exija lei complementar.",
+   "B": "Errada. A primeira é falsa, e a segunda, verdadeira.",
+   "C": "Errada. A segunda é verdadeira, e a terceira, falsa.",
+   "D": "Errada. A primeira e a terceira são falsas.",
+   "E": "Certa. MP pode instituir tributo (F). Custas são taxas e dependem de lei (V). A própria Constituição dá ao Senado as alíquotas interestaduais (F)."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-67": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A competência é só da União.",
+   "B": "Certa. É o art. 154, I, da Constituição: União, lei complementar, imposto não cumulativo e novo.",
+   "C": "Errada. A competência residual citada é para impostos, por lei complementar.",
+   "D": "Errada. Exige lei complementar, e não ordinária.",
+   "E": "Errada. Os Estados não têm essa competência."
+  },
+  "em": "2026-12-29"
+ },
+ "0f96d70c49e7-68": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A primeira descrição é da taxa, e não da contribuição de melhoria.",
+   "B": "Errada. Imposto não depende de poder de polícia nem de serviço.",
+   "C": "Certa. Polícia ou serviço: taxa (2). Sem atividade estatal: imposto (1). Obra que valoriza: contribuição de melhoria (3).",
+   "D": "Errada. As três não estão nessa ordem. Só o imposto está no lugar certo.",
+   "E": "Errada. A segunda é imposto, e a terceira, contribuição de melhoria."
+  },
+  "em": "2026-12-29"
+ },
  "0f96d70c49e7-69": {
   "resposta": "A",
   "motivos": {
@@ -9,5 +317,16 @@
    "E": "Para os três estarem corretos, a presunção de certeza e liquidez teria de ser absoluta. O CTN a define como relativa, o que derruba o item II."
   },
   "em": "2026-12-28"
+ },
+ "0f96d70c49e7-70": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Os tribunais aplicam a insignificância até certo valor.",
+   "B": "Certa. É a Súmula Vinculante 24 do STF.",
+   "C": "Errada. Nos crimes materiais, sem o fim do processo fiscal, não há crime a denunciar.",
+   "D": "Errada. O pagamento integral extingue a punibilidade.",
+   "E": "Errada. A ação é penal pública."
+  },
+  "em": "2026-12-29"
  }
 }

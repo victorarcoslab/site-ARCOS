@@ -1,0 +1,282 @@
+{
+ "326c884e445f-31": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O ar preso ao redor do pulmão direito precisa sair, e o dreno faz isso.",
+   "B": "Errada. Broncodilatador trata asma, e esperar é perigoso.",
+   "C": "Errada. Tirar a dor não expande o pulmão.",
+   "D": "Errada. Não há excesso de líquido, há ar na pleura."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-32": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Ela está estável, e o choque após 8 dias pode soltar um coágulo.",
+   "B": "Errada. Voltar o ritmo com remédio, sem anticoagular antes, também traz risco de AVC.",
+   "C": "Errada. O esmolol só baixa a frequência e não previne coágulos.",
+   "D": "Certa. Com mais de 48 horas de fibrilação atrial e 4 pontos, primeiro se anticoagula."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-33": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Fala de respeito e discriminação, não de urgência.",
+   "B": "Errada. Trata do direito de decidir, mas sem a exceção usada pelo médico.",
+   "C": "Certa. O artigo exige consentimento, menos quando há risco iminente de morte.",
+   "D": "Errada. Trata de investigação policial e integridade."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-34": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Estudam a ação e o caminho do remédio no corpo.",
+   "B": "Certa. Uso racional é o remédio certo, na dose certa e só quando preciso.",
+   "C": "Errada. A resistência é um risco do exagero, não o princípio aplicado.",
+   "D": "Errada. Não tem relação com a escolha do tratamento."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-35": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Trocar pessoas não corrige a causa.",
+   "B": "Errada. Antibiótico em excesso cria bactérias resistentes.",
+   "C": "Certa. Lavar as mãos é a medida simples que mais evita infecção no hospital.",
+   "D": "Errada. Internar menos não resolve a falha no bloco cirúrgico."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-36": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A ceftazidima age contra Pseudomonas.",
+   "B": "Errada. A ceftriaxona não cobre essa bactéria.",
+   "C": "Errada. A cefuroxima é de segunda geração e não age nela.",
+   "D": "Errada. A cefalexina é de primeira geração, usada em infecções de pele, por exemplo."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-37": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O enalapril pode lesar o rim do feto.",
+   "B": "Errada. A losartana tem o mesmo risco.",
+   "C": "Errada. A espironolactona interfere em hormônios e não é indicada na gravidez.",
+   "D": "Certa. A nifedipina é uma das opções seguras para a gestante."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-38": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A pressão já está muito alta, e vasopressor pioraria.",
+   "B": "Errada. Com 90 batimentos por minuto, a frequência não é o problema principal.",
+   "C": "Certa. Diurético e vasodilatador aliviam o coração e tiram líquido do pulmão.",
+   "D": "Errada. Isso aumentaria a congestão."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-39": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O infarto é da parede inferior. As derivações direitas mostram se o ventrículo direito foi atingido.",
+   "B": "Errada. Nitrato é proibido: a pressão está baixa e ele usou remédio para disfunção erétil.",
+   "C": "Errada. O metoprolol pode piorar a pressão baixa e o choque.",
+   "D": "Errada. A morfina também derruba a pressão, e a dose é alta."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-40": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Os sintomas iniciais não são específicos nem seguem o tamanho da obstrução.",
+   "B": "Certa. Quando o ventrículo direito sofre, o risco de choque e morte aumenta.",
+   "C": "Errada. Quem dilata é o ventrículo direito, não o esquerdo.",
+   "D": "Errada. Pessoas sem doença prévia também podem ter sintomas."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-41": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O problema principal na crise de DPOC é a ventilação ruim.",
+   "B": "Errada. Respirar mais por estímulo baixaria o CO₂, que está alto.",
+   "C": "Errada. Mais volume por respiração também baixaria o CO₂.",
+   "D": "Certa. Parte do ar não participa das trocas, então o CO₂ sobe e o sangue fica ácido."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-42": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A necrose tubular aguda é causa muito comum, e remédios e venenos podem provocá-la.",
+   "B": "Errada. O critério é aumento de 0,3 mg/dl em 48 horas.",
+   "C": "Errada. Perder líquido para os tecidos é causa pré-renal, não intrínseca.",
+   "D": "Errada. Na rabdomiólise, a creatinina sobe rápido."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-43": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Gram positivo indica infecção, a artrite séptica.",
+   "B": "Errada. O ácido úrico pode estar normal na crise, mas isso não confirma a gota.",
+   "C": "Certa. O cristal de urato no líquido da articulação fecha o diagnóstico.",
+   "D": "Errada. Esse achado é de lesão de pele, não de gota."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-44": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O perigo principal da queda rápida de sódio é no cérebro.",
+   "B": "Errada. Arritmia não é a consequência típica dessa correção.",
+   "C": "Errada. Ocorre o contrário: entra água nas células do cérebro.",
+   "D": "Certa. A água entra rápido nas células cerebrais e elas incham."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-45": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Doença do coração não aponta causa autoimune da adrenal.",
+   "B": "Certa. Manchas claras com sensibilidade normal sugerem vitiligo, outra doença autoimune.",
+   "C": "Errada. A anemia ligada à autoimunidade é por falta de B12, não de folato.",
+   "D": "Errada. Fígado e triglicerídeos não indicam adrenalite."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-46": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A sinvastatina baixa o colesterol e não costuma subir a pressão.",
+   "B": "Errada. A finasterida age na próstata, sem esse efeito.",
+   "C": "Certa. Entre os citados, o antifúngico é o suspeito: remédios desse grupo podem interferir nos hormônios da adrenal.",
+   "D": "Errada. A metformina não é causa conhecida de pressão alta."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-47": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O salbutamol inalado é seguro e deve ser mantido.",
+   "B": "Errada. A teofilina não é a primeira escolha. Usa-se corticoide inalado.",
+   "C": "Certa. Asma mal controlada aumenta o risco de pré-eclâmpsia e de bebê com baixo peso.",
+   "D": "Errada. As crises são mais comuns no fim do segundo trimestre, e diminuem perto do parto."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-48": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A tomografia sem contraste mostra quase todos os cálculos, até os pequenos.",
+   "B": "Errada. O ultrassom é útil, mas perde cálculos do ureter.",
+   "C": "Errada. A urodinâmica avalia o funcionamento da bexiga.",
+   "D": "Errada. O raio X não mostra todos os tipos de cálculo."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-50": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A expansão do programa ampliou muito a cobertura da atenção primária no país.",
+   "B": "Errada. A queda da mortalidade infantil no período foi bem maior que 5%.",
+   "C": "Errada. A experiência de destaque é a do Brasil.",
+   "D": "Errada. O bebê de baixo peso também é acompanhado pela equipe, junto do especialista."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-51": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O tratamento começa com o metotrexato, que é sintético.",
+   "B": "Errada. A rigidez da manhã dura mais, em geral uma hora ou mais.",
+   "C": "Errada. Na crise se usam anti-inflamatórios e corticoides, não opioides de rotina.",
+   "D": "Certa. O olho seco é a manifestação ocular mais comum."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-52": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Na hepatite C crônica, as transaminases sobem pouco ou ficam normais.",
+   "B": "Errada. A amamentação não é via comum de transmissão.",
+   "C": "Certa. Estudos ligam o café a menos inflamação e fibrose no fígado.",
+   "D": "Errada. A ribavirina é proibida na gravidez, porque pode causar malformações."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-53": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Febre alta é sintoma comum da dengue.",
+   "B": "Certa. Sangrar pela gengiva ou pelo nariz avisa que o quadro pode piorar.",
+   "C": "Errada. Dor de cabeça também é sintoma comum.",
+   "D": "Errada. O alarme é o aumento progressivo do hematócrito, e 40% pode ser normal."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-54": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O prazo que define a doença é de 3 meses.",
+   "B": "Certa. Filtração abaixo de 60 por mais de 3 meses é um dos critérios.",
+   "C": "Errada. O prazo de duas semanas não é o da definição. A alteração precisa durar mais de 3 meses.",
+   "D": "Errada. A próstata aumentada pode obstruir a urina e lesar o rim."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-55": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A maioria dos casos é infecciosa, em geral por vírus.",
+   "B": "Certa. A alimentação deve continuar, leve e sem lactose, para evitar perda de nutrientes.",
+   "C": "Errada. Casos leves não precisam de antibiótico. Hidratação basta.",
+   "D": "Errada. O usual é pedir três amostras, colhidas em dias diferentes."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-56": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Com 60 dias, a diarreia é crônica. A aguda dura até 14 dias.",
+   "B": "Errada. Os opioides prendem o intestino, não causam diarreia.",
+   "C": "Errada. O sinal de alarme é o início em idade mais avançada, em geral após os 50 anos.",
+   "D": "Certa. A giárdia vem de água e comida contaminadas e é causa frequente no país."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-58": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A banca não aceitou essa generalização. A característica que define o grupo é o fator reumatoide negativo.",
+   "B": "Errada. A forma juvenil é mais comum em meninos mais velhos.",
+   "C": "Certa. Ela aparece depois de uma infecção intestinal ou urinária.",
+   "D": "Errada. A artrite costuma ser assimétrica e atingir poucas articulações."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-59": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Com o iodo em dose adequada na população, caem os casos ligados a nódulos.",
+   "B": "Errada. A causa mais comum é a doença de Graves.",
+   "C": "Errada. A origem do bócio multinodular envolve vários fatores, e a afirmação é categórica demais.",
+   "D": "Errada. Primeiro se dosam TSH e T4 livre. O ultrassom só mostra a forma."
+  },
+  "em": "2026-12-29"
+ },
+ "326c884e445f-60": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O primeiro exame costuma ser o ecocardiograma. O cateterismo confirma depois.",
+   "B": "Certa. As artérias centrais ficam largas, e as bordas do pulmão mostram poucos vasos.",
+   "C": "Errada. O teste é indicado na forma idiopática, hereditária ou ligada a drogas.",
+   "D": "Errada. Falta de ar e cansaço são inespecíficos, por isso o diagnóstico atrasa."
+  },
+  "em": "2026-12-29"
+ }
+}

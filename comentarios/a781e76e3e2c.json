@@ -1,0 +1,338 @@
+{
+ "a781e76e3e2c-51": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. São dois aparelhos diferentes.",
+   "E": "Certa. O item é falso: o DPS protege contra surtos de tensão, como os de raios. O diferencial-residual protege contra fuga de corrente e choque."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-52": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O estudo preliminar não traz orçamento detalhado.",
+   "E": "Certa. O item é falso: ele estima o valor da contratação. O orçamento analítico vem com o projeto básico."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-53": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A definição é de outra medida.",
+   "E": "Certa. O item é falso: a taxa que zera o VPL é a taxa interna de retorno (TIR). ROI compara o ganho com o valor investido."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-54": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Ela é moldada no local, mas não usa fluido.",
+   "E": "Certa. O item é falso: a própria hélice cheia de terra segura o furo. O concreto entra por dentro dela enquanto ela sobe."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-55": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A ventilação equilibra a pressão. Sem ela, a descarga sugaria a água do sifão e o cheiro voltaria.",
+   "E": "Errada. O fecho hídrico é a água que barra os gases. Protegê-lo é a função do tubo ventilador."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-56": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Eletroduto próprio evita interferência e falha causada por outros circuitos.",
+   "E": "Errada. Dividir a tubulação com outra rede colocaria em risco um sistema que precisa funcionar na emergência."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-57": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Com a divisão, limpa-se uma parte enquanto a outra atende o prédio, até no horário de maior consumo.",
+   "E": "Errada. Um só compartimento obrigaria a cortar a água na limpeza, o que não serve a um prédio público."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-58": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O gráfico põe unidades num eixo e tempo no outro. Quanto mais inclinada a linha, mais rápido o ritmo.",
+   "E": "Errada. A técnica é feita para tarefas repetidas, como andares iguais, e a inclinação mostra a produtividade."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-59": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Ver antes os conflitos entre as disciplinas permite ordenar os serviços e evitar paradas.",
+   "E": "Errada. Sem compatibilizar, o cronograma nasce com choques entre equipes e retrabalho."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-66": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Os preços do Sinapi são de compra comum no varejo ou atacado local. Compra direta da fábrica pede ajuste.",
+   "E": "Errada. A tabela é referência, não preço fixo. Cabe ao orçamentista adaptar à realidade da obra."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-67": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A coleta de preços do Sinapi é feita na capital. Quem orça no interior precisa conferir a diferença.",
+   "E": "Errada. A tabela é por estado e não mostra a variação entre a capital e as outras cidades."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-68": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Os documentos estão trocados.",
+   "E": "Certa. O item é falso: na contratação integrada usa-se anteprojeto, porque a empresa fará os projetos. Nos demais regimes, a regra é o projeto básico."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-69": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Essa liberdade não existe no preço unitário.",
+   "E": "Certa. O item é falso: mudar o projeto básico mostrando vantagem de custo, qualidade ou prazo é próprio da contratação semi-integrada."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-70": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Em obra ou serviço comum, o art. 18, § 3º, da Lei 14.133 permite dispensar o projeto executivo se o estudo mostrar que não há prejuízo.",
+   "E": "Errada. A dispensa é só para objeto comum e com essa demonstração, exatamente como o item diz."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-71": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O slump confere se o concreto está na consistência pedida. Os corpos de prova mostram a resistência depois.",
+   "E": "Errada. Um ensaio não substitui o outro. Os dois fazem parte do controle do concreto que chega à obra."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-72": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O olho não mede resistência.",
+   "E": "Certa. O item é falso: mesmo em lote pequeno, a inspeção visual não substitui os ensaios de tração e dobramento."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-74": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A palavra da própria empresa não basta para receber.",
+   "E": "Certa. O item é falso: a fatura depende de medição conferida e aprovada pela fiscalização."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-75": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O registro não é parcial nem opcional.",
+   "E": "Certa. O item é falso: o as built mostra tudo como foi construído, inclusive o que ficou escondido, e deve ser entregue para o recebimento."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-76": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Cada profissional responde pelo que faz.",
+   "E": "Certa. O item é falso: projetista, executor e responsáveis por serviços especializados emitem, cada um, a sua ART."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-77": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O trabalhador não paga pelo EPI.",
+   "E": "Certa. O item é falso: a NR-6 obriga a empresa a fornecer o equipamento de graça e em bom estado."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-78": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Obra pequena não fica sem PGR.",
+   "E": "Certa. O item é falso: a NR-18 exige o PGR nos canteiros. Em obra de até 7 m de altura e com até 10 trabalhadores, só muda quem pode elaborá-lo."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-79": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. É trabalho em altura fora da rotina. A NR-35 exige análise de risco e permissão de trabalho antes de subir.",
+   "E": "Errada. A pressa da emergência não libera a permissão. Sem proteção coletiva, o cuidado precisa ser maior."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-80": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A opinião de que o solo é firme não basta para dispensar a proteção.",
+   "E": "Certa. O item é falso: acima de 1,25 m, a escavação precisa de escoramento ou de talude definidos por profissional habilitado."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-81": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A falha já tinha acontecido e o serviço devolveu o funcionamento. Isso é corretiva.",
+   "E": "Errada. Se a troca fosse feita antes do defeito, por prazo, seria preventiva."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-82": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Medir vibração, temperatura e consumo mostra sinais de desgaste antes da quebra. É a preditiva.",
+   "E": "Errada. Ela não segue só o calendário. Age conforme o estado real do equipamento."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-83": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Serviço programado a cada seis meses, mesmo sem defeito, é preventiva.",
+   "E": "Errada. Não há falha para corrigir nem sensor para prever. O que guia é o prazo do fabricante."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-84": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. \"Sempre\" e \"independentemente do agregado\" estão errados.",
+   "E": "Certa. O item é falso: a reação precisa de três coisas juntas: agregado reativo, álcalis do cimento e umidade."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-85": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A carbonatação reduz o pH, mas depende do ambiente e do concreto.",
+   "E": "Certa. O item é falso: umidade, gás carbônico, cobrimento e porosidade mudam o ritmo. Concreto bem feito protege o aço por muito tempo."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-86": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A reforma afeta vizinhos e gera entulho. O plano precisa prever as duas coisas.",
+   "E": "Errada. A NBR 16280 não olha só para dentro da unidade. O entorno e o descarte também entram."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-87": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O prédio é a soma de estrutura, vedação, instalações e outros sistemas que funcionam juntos.",
+   "E": "Errada. É a definição da norma. Mexer em uma parte pode afetar as outras."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-88": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O termo definido é outro.",
+   "E": "Certa. O item é falso: quem recebe capacitação e trabalha sob responsabilidade de profissional habilitado é a empresa ou pessoa capacitada."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-89": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O entulho tem destino próprio, como reciclagem ou aterro de resíduos classe A. Não vai para o aterro de lixo comum.",
+   "E": "Errada. A Resolução 307 também proíbe bota-fora, encostas, corpos de água e lotes vagos."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-90": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Resíduo perigoso tem outra letra.",
+   "E": "Certa. O item é falso: tintas, solventes e óleos são classe D. A classe C é a dos que ainda não têm reciclagem viável."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-91": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A classe B é de materiais como plástico, papel, metal e madeira.",
+   "E": "Certa. O item é falso: solo de terraplanagem é classe A."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-92": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Material cerâmico moído vira agregado. Por isso é classe A.",
+   "E": "Errada. O exemplo e a definição da classe estão certos na Resolução 307."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-93": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A Resolução 114 do CNJ divide as obras em três grupos, conforme o custo total estimado.",
+   "E": "Errada. O critério não é a área nem o local. É o custo, em pequeno, médio e grande porte."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-94": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Antes de recusar um preço baixo, pergunta-se à empresa se ela consegue cumprir. Assim não se perde uma boa proposta.",
+   "E": "Errada. Preço baixo é indício, não prova. A empresa deve ter chance de mostrar que é viável."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-96": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Elas podem ser medidas, então não ficam escondidas na taxa.",
+   "E": "Certa. O item é falso: a administração local vai na planilha como custo direto. No BDI fica a administração central."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-97": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Limitar o número de atestados pode afastar empresas capazes, que somam experiência em vários contratos.",
+   "E": "Errada. A habilitação serve para provar capacidade, sem barreiras que reduzam a disputa."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-98": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A emergência não é a única exceção.",
+   "E": "Certa. O item é falso: a resolução também dispensa obras e compras de imóveis abaixo de um valor fixado por ela."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-99": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O percentual está do lado errado.",
+   "E": "Certa. O item é falso: obra iniciada é a que gastou menos de 20% do custo estimado. Acima disso, ela é obra em andamento."
+  },
+  "em": "2026-12-29"
+ },
+ "a781e76e3e2c-100": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Ter o terreno regular mostra que a obra pode mesmo começar. Isso pesa na ordem de prioridade.",
+   "E": "Errada. A prioridade não depende só da necessidade. A resolução pondera também os atributos de exequibilidade, e o terreno é o primeiro deles."
+  },
+  "em": "2026-12-29"
+ }
+}

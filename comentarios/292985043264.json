@@ -1,0 +1,202 @@
+{
+ "292985043264-31": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. É só uma convenção de direção em mapas e viagens na tela.",
+   "B": "Certa. É a linha entre os olhares. A câmera fica de um lado dela para não confundir.",
+   "C": "Errada. Descreve a direção do movimento, e não a linha dos olhares.",
+   "D": "Errada. O limite do que se vê é o quadro."
+  },
+  "em": "2026-12-29"
+ },
+ "292985043264-32": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Perpendicular não é o nome dessa técnica.",
+   "B": "Errada. O nome usado não é diagonal.",
+   "C": "Certa. Cada câmera mira a pessoa do lado oposto, e os eixos se cruzam.",
+   "D": "Errada. Em paralelo, as câmeras não mostrariam cada rosto de frente."
+  },
+  "em": "2026-12-29"
+ },
+ "292985043264-33": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O POV põe a câmera no lugar dos olhos da pessoa.",
+   "B": "Errada. Lente é a peça óptica.",
+   "C": "Errada. A câmera pode até ficar parada.",
+   "D": "Errada. Roteiro é o texto do vídeo."
+  },
+  "em": "2026-12-29"
+ },
+ "292985043264-34": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Luz pontual faz sombra dura.",
+   "B": "Errada. Mesmo perto, a luz pontual faz sombra.",
+   "C": "Errada. Longe, a fonte difusa fica pequena e volta a marcar sombra.",
+   "D": "Certa. Difusa e perto, a luz envolve o assunto e quase apaga a sombra."
+  },
+  "em": "2026-12-29"
+ },
+ "292985043264-35": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O ataque é a luz principal, a compensação suaviza e a contraluz vem de trás.",
+   "B": "Errada. Quente e fria falam da cor da luz.",
+   "C": "Errada. Falam de como a luz chega, não das três funções.",
+   "D": "Errada. São tipos de luz, não o esquema clássico."
+  },
+  "em": "2026-12-29"
+ },
+ "292985043264-36": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Quatro somariam 6.500 W, acima do limite.",
+   "B": "Certa. Limite: 220 × 32 × 0,8 = 5.632 W. Já há 2.500 W. Sobram 3.132 W.",
+   "C": "Errada. Dois cabem, mas ainda dá para mais um.",
+   "D": "Errada. Um cabe, mas não é o maior número."
+  },
+  "em": "2026-12-29"
+ },
+ "292985043264-37": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A grua é um braço que ergue a câmera.",
+   "B": "Errada. O tripé fica no chão.",
+   "C": "Errada. O dolly é um carrinho.",
+   "D": "Certa. O steadicam é vestido pelo cinegrafista e amortece os passos."
+  },
+  "em": "2026-12-29"
+ },
+ "292985043264-38": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A manopla é a alça para mover a câmera.",
+   "B": "Certa. A placa é parafusada na câmera e encaixa no tripé.",
+   "C": "Errada. O gancho serve para pendurar peso.",
+   "D": "Errada. A cabeça é a parte que gira, onde a placa encaixa."
+  },
+  "em": "2026-12-29"
+ },
+ "292985043264-39": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Não há entrada DVI.",
+   "B": "Errada. A imagem não mostra DVI nem USB.",
+   "C": "Certa. Aparecem um conector redondo RCA, um VGA e um HDMI.",
+   "D": "Errada. Não há USB, e o HDMI ficou de fora."
+  },
+  "em": "2026-12-29"
+ },
+ "292985043264-40": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Mostra dados do arquivo, como tamanho e formato.",
+   "B": "Certa. É na linha do tempo que se montam imagem e som.",
+   "C": "Errada. É onde ficam guardadas as mídias.",
+   "D": "Errada. É a janela que mostra o resultado."
+  },
+  "em": "2026-12-29"
+ },
+ "292985043264-41": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A aditiva soma as cores dos dois clipes.",
+   "B": "Errada. O pontilhamento troca a imagem por pontos.",
+   "C": "Certa. Na cruzada, um some enquanto o outro surge.",
+   "D": "Errada. A de filme mistura as imagens com outro cálculo de cor."
+  },
+  "em": "2026-12-29"
+ },
+ "292985043264-42": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. São proporções deitadas.",
+   "B": "Errada. 1080 por 1920 não é 9:21.",
+   "C": "Errada. 16:9 e 5:4 são deitadas.",
+   "D": "Certa. 1080 × 1920 é 9:16, e 1080 × 1350 é 4:5."
+  },
+  "em": "2026-12-29"
+ },
+ "292985043264-43": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O AVC, ou H.264, é um codec.",
+   "B": "Errada. AVI é um recipiente de arquivo.",
+   "C": "Errada. MOV também é um recipiente.",
+   "D": "Errada. MP4 guarda o vídeo já comprimido por um codec."
+  },
+  "em": "2026-12-29"
+ },
+ "292985043264-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. São películas de filme, com processo químico.",
+   "B": "Errada. DVD e CD são ópticos, e WMV é formato de arquivo.",
+   "C": "Certa. As três são fitas magnéticas.",
+   "D": "Errada. Pen drive e SD são memória eletrônica."
+  },
+  "em": "2026-12-29"
+ },
+ "292985043264-45": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O XLR é redondo e tem três contatos.",
+   "B": "Errada. MIC é o nome da entrada, não do conector.",
+   "C": "Errada. MIX não é um conector.",
+   "D": "Errada. EXT só quer dizer externo."
+  },
+  "em": "2026-12-29"
+ },
+ "292985043264-46": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Na reflexão, o som volta em uma direção definida.",
+   "B": "Errada. Na absorção, o material retém o som.",
+   "C": "Errada. Na transmissão, o som atravessa a parede.",
+   "D": "Certa. Na difusão, o som se espalha para todos os lados."
+  },
+  "em": "2026-12-29"
+ },
+ "292985043264-47": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O subcardioide é mais aberto e pega mais ruído.",
+   "B": "Certa. O cardioide capta a frente e rejeita bem o som de trás.",
+   "C": "Errada. O supercardioide também capta um pouco por trás.",
+   "D": "Errada. O hipercardioide capta ainda mais por trás."
+  },
+  "em": "2026-12-29"
+ },
+ "292985043264-48": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O bidirecional capta a frente e o fundo, em forma de oito.",
+   "B": "Errada. O omnidirecional capta de todos os lados.",
+   "C": "Errada. O ultradirecional tem captação bem mais estreita.",
+   "D": "Certa. O cardioide capta por um lado só, a frente."
+  },
+  "em": "2026-12-29"
+ },
+ "292985043264-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O dinâmico gera o próprio sinal, sem alimentação.",
+   "B": "Errada. O eletromagnético também dispensa a alimentação.",
+   "C": "Certa. O condensador precisa de energia para funcionar.",
+   "D": "Errada. O piezoelétrico gera tensão ao ser pressionado."
+  },
+  "em": "2026-12-29"
+ },
+ "292985043264-50": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O equalizador aumenta ou reduz graves, médios e agudos.",
+   "B": "Errada. Potência é do amplificador.",
+   "C": "Errada. Volume é ajustado no fader.",
+   "D": "Errada. Voltagem é da rede elétrica."
+  },
+  "em": "2026-12-29"
+ }
+}

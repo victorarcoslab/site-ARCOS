@@ -1,0 +1,292 @@
+{
+ "a21b4ecc837a-31": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O planejamento detalha como fazer, depois que os objetivos já foram definidos.",
+   "B": "Certa. Na iniciação se define o que o projeto quer alcançar e seus limites gerais.",
+   "C": "Errada. Na execução o trabalho já está sendo feito.",
+   "D": "Errada. O controle compara o andamento com o plano."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-32": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O quadro do Scrum mostra tarefas da sprint, sem uma linha do tempo.",
+   "B": "Certa. O Gantt mostra barras no calendário, com prazos e dependências.",
+   "C": "Errada. O Kanban mostra em que etapa cada tarefa está.",
+   "D": "Errada. A RACI diz quem é responsável por cada coisa."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-33": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Ignorar a inflação deixa os preços defasados.",
+   "B": "Errada. Partir do total dá uma estimativa rápida, mas menos precisa.",
+   "C": "Certa. Preço pesquisado e planilha em dia aproximam a previsão do custo real.",
+   "D": "Errada. Aumentar a margem só cobre erros, não os evita."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-34": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Trabalho contínuo é operação, não projeto.",
+   "B": "Certa. Projeto tem começo, fim e um resultado único.",
+   "C": "Errada. Manutenção repetida é rotina.",
+   "D": "Errada. Um projeto existe justamente para mudar algo."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-35": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Concentrar tudo no começo ignora as dependências entre tarefas.",
+   "B": "Errada. Quem vai fazer o trabalho precisa ser ouvido.",
+   "C": "Certa. PERT e CPM ajudam a estimar durações e a achar o caminho crítico.",
+   "D": "Errada. As primeiras estimativas mudam. O cronograma deve ser revisto."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-36": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O VPL olha só o retorno em dinheiro.",
+   "B": "Certa. A matriz dá notas por vários critérios, como viabilidade, risco e estratégia, e ordena os projetos.",
+   "C": "Errada. A técnica de grupo nominal junta e vota ideias, sem essa análise completa.",
+   "D": "Errada. A SWOT descreve o cenário, mas não ordena projetos por critérios."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-37": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Com informação constante, as pessoas não são pegas de surpresa e podem ajudar.",
+   "B": "Errada. No fim, mudar custa caro.",
+   "C": "Errada. Pouca comunicação gera expectativas erradas.",
+   "D": "Errada. A tarefa pede alguém preparado."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-38": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Não dá para reservar dinheiro antes de conhecer os riscos.",
+   "B": "Certa. Primeiro se descobre quais são os riscos e se avalia o seu tamanho.",
+   "C": "Errada. Nem todo risco merece ação imediata. Alguns podem ser aceitos.",
+   "D": "Errada. Esperar acontecer é apagar incêndio, não gerir riscos."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-39": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Mais projetos sem olhar riscos é receita para fracasso.",
+   "B": "Errada. Seguir o orçamento é um dos objetivos da gestão.",
+   "C": "Certa. A gestão existe para entregar com qualidade o que ajuda a estratégia da empresa.",
+   "D": "Errada. Ela busca comunicar mais e melhor."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-40": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O gerente não precisa dominar todas as linguagens. A equipe faz isso.",
+   "B": "Errada. Sem ouvir a equipe não há coordenação.",
+   "C": "Errada. Esquecer as relações entre as pessoas prejudica o trabalho.",
+   "D": "Certa. Áreas diferentes têm visões diferentes. Conversar e resolver conflitos mantém o time junto."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-41": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Perguntar de tempos em tempos gera atraso e tráfego à toa.",
+   "B": "Errada. Comprimir ajuda na velocidade, mas não cria sincronização.",
+   "C": "Certa. O WebSocket mantém um canal aberto, e os dois lados enviam dados na hora.",
+   "D": "Errada. Restringir APIs REST não cria a troca em tempo real pedida."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-42": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Em \"ul > li\", só os itens logo abaixo da lista recebem o estilo.",
+   "B": "Errada. O + pega o elemento que vem logo depois, no mesmo nível.",
+   "C": "Errada. A classe vale para qualquer elemento que a tenha, em qualquer nível.",
+   "D": "Errada. O ID escolhe um elemento específico, sem olhar o pai."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-43": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O flex organiza os itens em linha ou coluna.",
+   "B": "Certa. O fundo fica parado enquanto o conteúdo rola, e isso cria o parallax.",
+   "C": "Errada. Posição absoluta tira o elemento do fluxo, sem esse efeito.",
+   "D": "Errada. Esconde o que passa da borda."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-45": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O var é antigo e tem escopo de função.",
+   "B": "Errada. O const também tem escopo de bloco, mas cria constantes, que não podem ser reatribuídas.",
+   "C": "Certa. O let declara variáveis que só existem dentro do bloco.",
+   "D": "Errada. Function declara funções."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-46": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O insert grava dados novos.",
+   "B": "Errada. O update altera registros existentes.",
+   "C": "Certa. O inner join só traz as linhas que combinam nas duas tabelas.",
+   "D": "Errada. O delete apaga dados, e a questão pede uma consulta."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-47": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O valor vai separado do comando, então não é lido como SQL.",
+   "B": "Errada. Variável global não filtra nada.",
+   "C": "Errada. Juntar texto do usuário à consulta é a causa da falha.",
+   "D": "Errada. É o pior caso: o usuário mandaria no banco."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Trocar o texto não muda o visual por classe.",
+   "B": "Errada. Navegar entre elementos só ajuda a encontrá-los.",
+   "C": "Certa. O addClass põe uma classe no elemento, e o estilo dela passa a valer.",
+   "D": "Errada. Animar é outro recurso, sem adicionar classe."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-49": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Novos tweets chegam conforme a pessoa rola, como no próprio Twitter.",
+   "B": "Errada. Recarregar tudo é lento e tira a pessoa do lugar.",
+   "C": "Errada. Sem paginação, viriam tweets demais de uma vez.",
+   "D": "Errada. Guardar tudo no aparelho gasta memória e fica desatualizado."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-50": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O foco do Elementor é o visual, e não rodar PHP nas páginas.",
+   "B": "Errada. Instalar plugins é tarefa do próprio WordPress.",
+   "C": "Certa. A pessoa monta a página arrastando blocos, sem programar.",
+   "D": "Errada. Backup é feito por outros plugins ou pela hospedagem."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-51": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Observables tratam fluxos de dados, mas não ligam tela e modelo nos dois sentidos sozinhos.",
+   "B": "Errada. Promises tratam uma resposta que chega depois.",
+   "C": "Certa. Mudou o modelo, muda a tela. Mudou a tela, muda o modelo.",
+   "D": "Errada. SPA é um tipo de aplicação de página única."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-52": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O roteador liga cada endereço à sua função.",
+   "B": "Certa. O middleware fica no caminho e age antes e depois da resposta.",
+   "C": "Errada. O contêiner guarda e entrega serviços ao código.",
+   "D": "Errada. O objeto de resposta só carrega o que será enviado."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-53": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O modelo cuida dos dados e das regras.",
+   "B": "Errada. A visão mostra a tela.",
+   "C": "Certa. O controlador recebe o pedido e decide o que fazer.",
+   "D": "Errada. O roteador só encaminha, e não é uma das três partes do MVC."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-54": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. As práticas são boas, mas cobrem só DNS e transferência. Falta a manutenção do ambiente.",
+   "B": "Errada. Depender só de hospedagem compartilhada limita o crescimento.",
+   "C": "Errada. FTP anônimo é um risco sério de segurança.",
+   "D": "Certa. Automação e Docker deixam os ambientes iguais e fáceis de publicar e escalar."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-55": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Só um pedaço da página muda, sem recarregar tudo.",
+   "B": "Errada. O número de requisições pode até aumentar.",
+   "C": "Errada. Rodar tarefas no servidor não depende de Ajax.",
+   "D": "Errada. O Ajax não esconde nem protege o servidor."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-56": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Isso é escopo de variáveis.",
+   "B": "Errada. Aceitar vários arrays não é polimorfismo de objetos.",
+   "C": "Errada. Estender classes é herança.",
+   "D": "Certa. Classes diferentes respondem à mesma chamada, cada uma do seu jeito."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-57": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O objeto guarda pares de chave e valor, sem foco na ordem.",
+   "B": "Certa. O array mantém a ordem e tem métodos como push, pop e find.",
+   "C": "Errada. String é texto.",
+   "D": "Errada. Boolean só guarda verdadeiro ou falso."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-58": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Normalizar só deixa os navegadores parecidos.",
+   "B": "Errada. Cantos arredondados não criam profundidade.",
+   "C": "Certa. A sombra destaca o elemento do fundo e dá noção de profundidade.",
+   "D": "Errada. Movimento chama a atenção, mas não é sombra."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-59": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A div é genérica, sem significado.",
+   "B": "Errada. A section divide o conteúdo principal em partes.",
+   "C": "Errada. O article é um conteúdo completo, como uma notícia.",
+   "D": "Certa. O aside marca conteúdo à parte, como a barra lateral."
+  },
+  "em": "2026-12-29"
+ },
+ "a21b4ecc837a-60": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. No monólito, tudo fica junto.",
+   "B": "Certa. Cada serviço cresce e é mantido separado, e o front-end conversa por APIs.",
+   "C": "Errada. A SPA fala só do front-end.",
+   "D": "Errada. O MVC organiza o código e não é exclusivo da interface."
+  },
+  "em": "2026-12-29"
+ }
+}

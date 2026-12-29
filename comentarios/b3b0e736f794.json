@@ -1,0 +1,282 @@
+{
+ "b3b0e736f794-31": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Clustering junta dados que são usados juntos.",
+   "B": "Certa. Trocar o OID pelo endereço na memória é o pointer swizzling.",
+   "C": "Errada. Caching guarda cópias para acesso rápido.",
+   "D": "Errada. Hashing calcula a posição por uma função."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-32": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Sem dependência transitiva é a terceira forma.",
+   "B": "Errada. Relações entre atributos não chave também são assunto da terceira.",
+   "C": "Certa. Cada atributo depende da chave inteira, e não de um pedaço dela.",
+   "D": "Errada. Valores atômicos são a primeira forma."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-33": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A cadeia de valor é o conjunto de atividades ligadas que entregam valor.",
+   "B": "Errada. Recomendações que servem sempre são os princípios orientadores.",
+   "C": "Errada. Recursos para cumprir um objetivo são as práticas.",
+   "D": "Errada. É só uma regra sobre como a cadeia lida com partes externas."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-34": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Na discricionária, o dono do objeto dá o acesso.",
+   "B": "Certa. Níveis e categorias decidem o acesso. É a compulsória, ou mandatória.",
+   "C": "Errada. Provisória não é um tipo de controle.",
+   "D": "Errada. Mandatária está certo, mas provisória não."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-36": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Cantos retos são da entidade independente.",
+   "B": "Errada. Elipse não representa entidade nessa notação.",
+   "C": "Errada. Linha pontilhada em elipse também não é entidade.",
+   "D": "Certa. Cantos arredondados mostram que ela depende de outra."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-37": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A peça aparece em vários processos, com quantidades diferentes.",
+   "B": "Errada. O processo tem várias peças.",
+   "C": "Certa. A quantidade depende da peça e do processo juntos.",
+   "D": "Errada. O servidor não define a quantidade de cada peça."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-38": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. GRANT EXECUTE ON OBJECT, com esquema e nome, TO a role.",
+   "B": "Errada. ALLOW não existe para isso no SQL Server.",
+   "C": "Errada. Essa sintaxe não existe.",
+   "D": "Errada. A ordem está errada, e não há UNDER."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-39": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O \"rm\" apaga, não mostra.",
+   "B": "Errada. Não há listagem na tela.",
+   "C": "Certa. O \"-mtime +15\" acha arquivos modificados há mais de 15 dias, e o \"rm\" os apaga.",
+   "D": "Errada. O mtime olha a modificação, e não a criação."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-40": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Autenticação não usa collation.",
+   "B": "Errada. Backup não depende dessa escolha.",
+   "C": "Certa. Ela define como ordenar e comparar letras, acentos e maiúsculas.",
+   "D": "Errada. Integridade é garantida por outras regras."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-41": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Só um entra por vez, alguém sempre avança e ninguém espera para sempre.",
+   "B": "Errada. Throughput é medida de desempenho.",
+   "C": "Errada. Espera circular é condição de deadlock.",
+   "D": "Errada. Espera circular é problema, não solução."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-42": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Página menor nem sempre é melhor.",
+   "B": "Certa. Separar dados antigos e novos acelera a inserção e a consulta.",
+   "C": "Errada. Compactar depende do tipo de dado e do uso.",
+   "D": "Errada. O MyISAM não segue ACID. O InnoDB segue."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-43": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O trigger age antes ou depois de excluir, inserir ou atualizar. No texto, \"ELETE\" é DELETE.",
+   "B": "Errada. Esses termos não existem na criação de triggers.",
+   "C": "Errada. IN e OUT são de parâmetros de procedures.",
+   "D": "Errada. INIT e END não definem o momento."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-45": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O INSERT de u2 foi retirado no fim.",
+   "B": "Errada. O u1 só tem direitos em t1.",
+   "C": "Errada. O u2 não recebeu a opção de repassar, e perdeu o INSERT.",
+   "D": "Certa. O WITH GRANT OPTION deixa u1 repassar o UPDATE em t1."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-46": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. SELECT é DQL e UPDATE é DML.",
+   "B": "Errada. COMMIT e ROLLBACK são de transação.",
+   "C": "Certa. A DDL cria e apaga estruturas.",
+   "D": "Errada. GRANT e REVOKE são da DCL."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-47": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O ETL extrai, transforma e carrega.",
+   "B": "Errada. A stage area é um depósito temporário.",
+   "C": "Errada. O banco guarda o cubo. As operações são feitas sobre ele.",
+   "D": "Certa. Fatiar, girar e detalhar são as análises sobre o cubo."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-48": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a chance de o sistema não cair em um dado momento.",
+   "B": "Errada. É não precisar saber onde o dado está.",
+   "C": "Errada. Não é uma regra. O objetivo é a independência de replicação.",
+   "D": "Errada. Durabilidade é o dado gravado não se perder."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A opção \"--backup-all-databases\" não existe.",
+   "B": "Errada. O programa não se chama mybackup.",
+   "C": "Certa. O mysqldump com \"--all-databases\" copia todos os bancos.",
+   "D": "Errada. Programa e opção estão errados."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-50": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Isso é restrição de domínio.",
+   "B": "Certa. Sem chave, a linha não seria identificada.",
+   "C": "Errada. Isso é integridade referencial.",
+   "D": "Errada. Isso trata de valores opcionais, não da entidade."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-51": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Guardam documentos JSON ou BSON, sem estrutura fixa.",
+   "B": "Errada. É o banco relacional.",
+   "C": "Errada. É o banco de grafos.",
+   "D": "Errada. Nós e arestas também são de grafos."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-52": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A física é mudar o armazenamento sem mudar o esquema conceitual.",
+   "B": "Errada. Transparência é termo de bancos distribuídos.",
+   "C": "Certa. Muda-se o esquema conceitual, e os programas não percebem.",
+   "D": "Errada. Fragmentação é divisão dos dados em locais."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-53": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Cada bloqueio gera mensagens na rede, e isso pesa.",
+   "B": "Errada. Atualizar regras não é o problema citado.",
+   "C": "Errada. Autonomia local é outro princípio.",
+   "D": "Errada. Também é outro princípio, sobre onde está o dado."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-54": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A ligação não é entre valores quaisquer.",
+   "B": "Errada. O que deve existir são valores iguais, não colunas iguais.",
+   "C": "Errada. Uma chave estrangeira não precisa ter todos os valores do pai.",
+   "D": "Certa. Cada chave estrangeira aponta para uma chave que existe na tabela pai."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-55": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. C na partição 3 desperdiça 7 KB.",
+   "B": "Certa. A em 2, B em 5 e D em 8: sobram 0 + 1 + 2 = 3 KB.",
+   "C": "Errada. Sobram 1 + 3 + 2 = 6 KB.",
+   "D": "Errada. Sobram 1 + 2 + 2 = 5 KB."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-56": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. INSERT não lê arquivo de backup assim.",
+   "B": "Certa. O cliente mysql lê o arquivo e executa seus comandos no banco.",
+   "C": "Errada. Esse comando não é do MySQL.",
+   "D": "Errada. RESTORE DATABASE é do SQL Server."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-57": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Paginar é dividir a memória em blocos iguais.",
+   "B": "Errada. Segmentar é dividir em partes lógicas.",
+   "C": "Errada. Alocar é reservar espaço.",
+   "D": "Certa. Com a virtualização, cada programa vê um espaço só seu."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-58": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Roteamento é de redes.",
+   "B": "Certa. O pivô gira o cubo e troca as dimensões.",
+   "C": "Errada. ROLAP é um tipo de armazenamento.",
+   "D": "Errada. MOLAP também é um tipo de armazenamento."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-59": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. CAEDA + 3A2BCD = 46DAA7. Confere.",
+   "B": "Errada. O resultado certo é 16E.",
+   "C": "Errada. O resultado certo é 7051.",
+   "D": "Errada. O resultado certo é 38D977."
+  },
+  "em": "2026-12-29"
+ },
+ "b3b0e736f794-60": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. ORDER BY não vem antes do FROM.",
+   "B": "Errada. Antes do UNION ALL ele causa erro.",
+   "C": "Certa. Ele vem no fim e ordena o resultado todo.",
+   "D": "Errada. Depois do UNION ALL vem outro SELECT."
+  },
+  "em": "2026-12-29"
+ }
+}

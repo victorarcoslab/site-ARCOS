@@ -1,0 +1,132 @@
+{
+ "aab23a5c1b96-31": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Medida de posição é média, mediana ou quartil. As duas citadas não são.",
+   "B": "Certa. As duas dizem o quanto os dados se espalham.",
+   "C": "Errada. O coeficiente de variação também é de dispersão.",
+   "D": "Errada. A amplitude interquartil é a distância entre quartis. Mede dispersão."
+  },
+  "em": "2026-12-29"
+ },
+ "aab23a5c1b96-32": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A função não pode ser negativa, e a área total deve ser 1. A banca incluiu a continuidade.",
+   "B": "Errada. Ela não precisa ser monótona, e a área deve ser exatamente 1.",
+   "C": "Errada. Ela não precisa ser crescente. A curva normal sobe e desce.",
+   "D": "Errada. Nada disso é exigido, e a área não pode ser um valor qualquer."
+  },
+  "em": "2026-12-29"
+ },
+ "aab23a5c1b96-34": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A moda vem da perda do tipo zero-um.",
+   "B": "Certa. A média da posteriori é a que torna mínima a perda quadrática esperada.",
+   "C": "Errada. A mediana vem da perda absoluta.",
+   "D": "Errada. Amplitude mede dispersão. Não é estimador pontual aqui."
+  },
+  "em": "2026-12-29"
+ },
+ "aab23a5c1b96-35": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Os sinais estão todos trocados.",
+   "B": "Errada. Os valores não seguem a conta 2u − 1. Com 0,75, o resultado é 0,50.",
+   "C": "Errada. Para 0,75, o resultado seria 0,50, e não 0,25.",
+   "D": "Certa. A inversa é x = 2u − 1. Assim, 0,75 vira 0,50, 0,13 vira −0,74, e assim por diante."
+  },
+  "em": "2026-12-29"
+ },
+ "aab23a5c1b96-36": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Gauss-Seidel resolve sistemas lineares.",
+   "B": "Certa. Newton-Raphson usa as derivadas para chegar, passo a passo, ao máximo.",
+   "C": "Errada. Mínimos quadrados é outro método de estimação.",
+   "D": "Errada. A quadratura calcula integrais, e não máximos."
+  },
+  "em": "2026-12-29"
+ },
+ "aab23a5c1b96-46": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Jackknife é uma técnica de reamostragem.",
+   "B": "Errada. Bootstrap também é reamostragem.",
+   "C": "Errada. Intervalo de confiança é da estatística clássica.",
+   "D": "Certa. Na bayesiana, é o intervalo de credibilidade: a chance de o parâmetro estar ali."
+  },
+  "em": "2026-12-29"
+ },
+ "aab23a5c1b96-47": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Barras servem para categorias.",
+   "B": "Errada. A dispersão ajuda a ver variância e relação, e não normalidade.",
+   "C": "Certa. No Q-Q, se os pontos seguem a reta, os resíduos são normais.",
+   "D": "Errada. A série temporal mostra a ordem no tempo."
+  },
+  "em": "2026-12-29"
+ },
+ "aab23a5c1b96-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A conta dá 0,913, acima de 0,89.",
+   "B": "Errada. 0,90 é o acerto do exame entre os doentes, e não a resposta.",
+   "C": "Certa. Bayes: 0,7 × 0,9 = 0,63 e 0,3 × 0,2 = 0,06. 0,63 ÷ 0,69 = 0,91.",
+   "D": "Errada. Seria preciso um exame com menos falsos positivos."
+  },
+  "em": "2026-12-29"
+ },
+ "aab23a5c1b96-50": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 1/6 é menos que a chance de Y só na primeira rodada, que é 1/4.",
+   "B": "Certa. Y ganha na rodada com 1/2 × 1/2 = 1/4, e tudo se repete com 1/4. A soma é (1/4) ÷ (3/4) = 1/3.",
+   "C": "Errada. X começa e leva vantagem. As chances não são iguais.",
+   "D": "Errada. 2/3 é a chance de X."
+  },
+  "em": "2026-12-29"
+ },
+ "aab23a5c1b96-53": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Convergência em probabilidade é a da lei fraca dos grandes números.",
+   "B": "Certa. A distribuição da média padronizada se aproxima da normal.",
+   "C": "Errada. Quase certa é a da lei forte dos grandes números.",
+   "D": "Errada. A norma L² trata de média quadrática."
+  },
+  "em": "2026-12-29"
+ },
+ "aab23a5c1b96-54": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Fisher dá nome ao teste exato e à distribuição F.",
+   "B": "Errada. Pearson é paramétrico e mede relação linear.",
+   "C": "Errada. Kolmogorov dá nome a um teste de ajuste de distribuição.",
+   "D": "Certa. Spearman usa os postos dos dados, sem supor normalidade."
+  },
+  "em": "2026-12-29"
+ },
+ "aab23a5c1b96-55": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Na sistemática, pega-se um elemento a cada intervalo fixo.",
+   "B": "Errada. Na estratificada, tira-se amostra de todos os grupos.",
+   "C": "Certa. Sorteiam-se grupos inteiros e pesquisam-se todos os seus elementos.",
+   "D": "Errada. Na simples, sorteiam-se elementos, sem grupos."
+  },
+  "em": "2026-12-29"
+ },
+ "aab23a5c1b96-59": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Autovalor de matriz de correlação nunca é negativo. Todos entrariam.",
+   "B": "Certa. O fator deve explicar pelo menos o mesmo que uma variável, ou seja, autovalor 1.",
+   "C": "Errada. Não sobraria fator útil.",
+   "D": "Errada. Ficariam justamente os fatores mais fracos."
+  },
+  "em": "2026-12-29"
+ }
+}

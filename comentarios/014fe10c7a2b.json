@@ -1,0 +1,508 @@
+{
+ "014fe10c7a2b-1": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A água é só o exemplo que abre o texto.",
+   "B": "Certa. O texto mostra irritação com os políticos e com quem só quer levar vantagem, como no \"troquinho por fora\".",
+   "C": "Errada. O sistema de água não é criticado; no caso do Japão, é até elogiado.",
+   "D": "Errada. Esses serviços aparecem numa lista de desejos, não como tema central.",
+   "E": "Errada. O Japão é citado como bom exemplo, não como corrupto."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-2": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Apólogo é uma história com objetos ou seres que ensina uma moral.",
+   "B": "Errada. A notícia informa um fato sem dar opinião.",
+   "C": "Errada. O editorial traz a opinião do jornal e não é assinado.",
+   "D": "Certa. A autora parte de um caso do dia a dia para refletir, com tom pessoal. Isso é crônica.",
+   "E": "Errada. O conto é uma narrativa de ficção, com enredo e personagens."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-3": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. \"Uma hora qualquer\" traz \"uma\" como artigo, sem horário definido, e não aceita crase.",
+   "B": "Errada. Entre palavras repetidas não há crase: frente a frente.",
+   "C": "Errada. \"Respeito\" é masculino: a respeito.",
+   "D": "Errada. De número a número, sem artigo, não há crase: de 1 a 10.",
+   "E": "Certa. \"Da página 12 à [página] 23\": há artigo antes da palavra feminina subentendida."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-4": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Filáucia é amor exagerado a si mesmo, o contrário de altruísmo.",
+   "B": "Errada. Misantropia é aversão às pessoas.",
+   "C": "Errada. Avidez é desejo forte de ter algo.",
+   "D": "Certa. Longanimidade é generosidade e grandeza de alma, perto da ideia de pensar no outro.",
+   "E": "Errada. Ganância é querer ganhar sempre mais."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-5": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Por isso\" apresenta a consequência do que foi dito: haveria vistoria, então foram avisar.",
+   "B": "Errada. A explicativa daria o motivo, como \"porque\" ou \"pois\".",
+   "C": "Errada. A adversativa indicaria oposição, como \"mas\".",
+   "D": "Errada. A aditiva só somaria ideias, como \"e\".",
+   "E": "Errada. A alternativa indicaria escolha, como \"ou\"."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-6": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Aposto explica um nome, e aqui não há nome explicado.",
+   "B": "Errada. Adjunto adnominal acompanha um substantivo.",
+   "C": "Certa. O termo indica quando ela olhou pela janela: é adjunto adverbial de tempo.",
+   "D": "Errada. Vocativo é um chamamento a alguém.",
+   "E": "Errada. Complemento nominal completa o sentido de um nome, como em \"medo do escuro\"."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-7": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A charge não fala em Facebook nem em Instagram.",
+   "B": "Errada. \"Fake news\" são notícias falsas, termo da comunicação.",
+   "C": "Errada. A charge não diz que as notícias falsas são sobre dengue.",
+   "D": "Errada. \"Transmito\" é transitivo direto: transmito dengue, zika e chikungunya.",
+   "E": "Certa. A vírgula separa os itens da lista e a pergunta \"e você?\"."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-8": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A charge usa o mosquito para comparar, mas a crítica é a quem espalha mentira, não às redes em si.",
+   "B": "Certa. O pássaro transmite \"fake news\" como o mosquito transmite doença. É uma crítica a quem espalha notícia falsa.",
+   "C": "Errada. Médicos e técnicos não aparecem na charge.",
+   "D": "Errada. Não há menção a verão nem a surto de dengue.",
+   "E": "Errada. O problema mostrado é a informação falsa, não a falta de acesso."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-9": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Eu transmito\" é presente do indicativo: algo que acontece de fato e sempre.",
+   "B": "Errada. O imperfeito seria \"transmitia\".",
+   "C": "Errada. O perfeito seria \"transmiti\".",
+   "D": "Errada. O presente do subjuntivo seria \"transmita\".",
+   "E": "Errada. O imperfeito do subjuntivo seria \"transmitisse\"."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-10": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Catacrese é o uso já comum por falta de nome próprio, como \"pé da mesa\".",
+   "B": "Errada. Metonímia troca uma palavra por outra ligada a ela, como a marca pelo produto.",
+   "C": "Certa. \"É a vaidade... rosa\", \"é planta\", \"é nau\": comparação direta, sem \"como\". O título também avisa.",
+   "D": "Errada. Sinestesia mistura sentidos, como \"voz doce\".",
+   "E": "Errada. Hipérbole é exagero, e não é a figura do tema."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-11": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. 50 soma dados de grupos diferentes, e o enunciado já dá o número pedido.",
+   "B": "Errada. 25 não aparece nos dados para esse par.",
+   "C": "Errada. 35 é o número de alunos de Judô e Capoeira.",
+   "D": "Errada. 15 não corresponde ao par pedido.",
+   "E": "Certa. O enunciado informa: 20 alunos praticam Muay Thai e Capoeira, já contando os 10 das três."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-12": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A frase muda o sentido e não nega a condicional.",
+   "B": "Errada. A negação usa \"e\", e não \"ou\".",
+   "C": "Errada. Essa frase é equivalente à original, não a negação dela.",
+   "D": "Errada. A primeira parte deve ser mantida: \"Bruna não é irmã de Rodrigo\".",
+   "E": "Certa. A negação de \"se P, então Q\" é \"P e não Q\"."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-13": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 30 dividiria por 2 vezes demais: há só um algarismo repetido.",
+   "B": "Certa. São 5 algarismos, com o 5 repetido: 5! ÷ 2! = 120 ÷ 2 = 60.",
+   "C": "Errada. 90 não corresponde a 120 ÷ 2.",
+   "D": "Errada. 120 conta duas vezes cada número, por causa do 5 repetido.",
+   "E": "Errada. 240 é o dobro de 5!."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-15": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. 953 tira 16 de novo, e agora é a vez de tirar 32.",
+   "B": "Errada. 950 tira só 19.",
+   "C": "Errada. 952 tira só 17.",
+   "D": "Certa. Tira-se 1, 2, 4, 8, 16, 32... Então 969 − 32 = 937, e 937 − 64 = 873.",
+   "E": "Errada. 939 tira 30, e o passo é 32."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-16": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É o art. 4º, I, da lei.",
+   "B": "Errada. Esse é o conceito de documento.",
+   "C": "Errada. Essa é a definição de primariedade.",
+   "D": "Errada. Essa é a definição de autenticidade.",
+   "E": "Errada. Essa é a definição de disponibilidade."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-17": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É o art. 4º, VIII, da Constituição.",
+   "B": "Errada. É direito individual, do art. 5º, II.",
+   "C": "Errada. É direito individual, do art. 5º, III.",
+   "D": "Errada. É direito individual, do art. 5º, IV.",
+   "E": "Errada. É objetivo fundamental, do art. 3º, I."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-18": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 15 anos é o prazo da secreta.",
+   "B": "Certa. O art. 24, § 1º, fixa 5 anos para a reservada.",
+   "C": "Errada. 10 anos não é prazo de nenhum dos graus.",
+   "D": "Errada. 25 anos é o prazo da ultrassecreta.",
+   "E": "Errada. 30 anos não aparece nesses prazos."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-19": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Quando envolve verba da Câmara, a iniciativa é da própria Câmara.",
+   "B": "Errada. A concessão de auxílios e subvenções não fica de fora da iniciativa do Prefeito.",
+   "C": "Certa. Leis sobre servidores, seu regime, cargos e aposentadoria partem do Prefeito.",
+   "D": "Errada. A organização da Câmara é assunto da própria Câmara.",
+   "E": "Errada. Cargos e salários da Câmara também são assunto dela."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-20": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Propor leis é tarefa do Prefeito nos casos previstos.",
+   "B": "Errada. O Prefeito representa o Município dentro e fora da Justiça.",
+   "C": "Errada. Ele pode permitir ou autorizar serviços por terceiros.",
+   "D": "Errada. O veto, total ou parcial, é do Prefeito.",
+   "E": "Certa. É a exceção. Impedir o trabalho da Câmara fere a separação dos poderes e é infração do Prefeito."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-21": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 5 metros é menos do que a regra geral da lei.",
+   "B": "Errada. 10 metros não é a medida do art. 4º.",
+   "C": "Certa. O art. 4º pede faixa de 15 metros de cada lado, em que não se pode construir.",
+   "D": "Errada. 20 metros passa do mínimo da lei.",
+   "E": "Errada. 25 metros não é a medida da Lei 6.766/79."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-22": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 4,20 cm² passa do valor obtido pelas bielas.",
+   "B": "Errada. 2,75 cm² fica abaixo do valor necessário.",
+   "C": "Certa. T = 300 × (115 − 25) ÷ (8 × 34,5) ≈ 97,8 kN. Vezes 1,4 e dividido por 43,48 dá cerca de 3,15 cm².",
+   "D": "Errada. 5,10 cm² é bem mais do que a conta pede.",
+   "E": "Errada. 3,65 cm² não sai com fator 1,4 e aço CA-50."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-24": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Essa diferença é o índice de plasticidade.",
+   "B": "Errada. Esse é o limite de contração.",
+   "C": "Errada. O LL não é medido pela saturação do solo.",
+   "D": "Errada. Esse é o limite de plasticidade.",
+   "E": "Certa. É a umidade em que o solo passa do estado plástico para o líquido."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-25": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Ductilidade mede quanto o asfalto estica.",
+   "B": "Certa. Os números vêm do ensaio de penetração, que mede a consistência do asfalto.",
+   "C": "Errada. Não se trata de resistência mecânica.",
+   "D": "Errada. A viscosidade é medida em outro ensaio, em segundos.",
+   "E": "Errada. Ponto de fulgor é a temperatura em que o vapor pega fogo."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-26": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O rolo liso serve melhor para areia, brita e acabamento.",
+   "B": "Errada. O pneumático serve para várias camadas, mas a escolha clássica para argila é outra.",
+   "C": "Errada. A motoniveladora espalha e nivela, não compacta.",
+   "D": "Certa. As saliências do pé de carneiro penetram na argila e compactam de baixo para cima.",
+   "E": "Errada. O sapo é para áreas pequenas, como valas."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-27": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A regra da NBR 6118 é não ter dimensão menor que 19 cm.",
+   "B": "Errada. 20 cm passa do mínimo da norma.",
+   "C": "Errada. 15 cm só é aceito em caso especial, com aumento das cargas de cálculo.",
+   "D": "Errada. 14 cm é o limite dos casos especiais, não a regra geral.",
+   "E": "Errada. 18 cm também só vale com o coeficiente extra."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-28": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. PL⁴/384EI é a flecha da viga engastada nas duas pontas.",
+   "B": "Errada. PL⁴/185EI é a da viga engastada em um lado e apoiada no outro.",
+   "C": "Certa. Viga biapoiada com carga distribuída tem flecha de 5PL⁴/384EI no meio do vão.",
+   "D": "Errada. PL⁴/8EI é a da viga em balanço.",
+   "E": "Errada. 5PL⁴/8EI não é fórmula de nenhum desses casos."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-29": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. 3 é o mínimo para áreas entre 200 e 400 m².",
+   "B": "Errada. 5 furos cobrem só até 1.000 m².",
+   "C": "Errada. 6 furos cobrem os primeiros 1.200 m²; ainda sobram 150 m².",
+   "D": "Errada. 4 furos cobrem só até 800 m².",
+   "E": "Certa. A NBR 8036 pede 1 furo a cada 200 m² até 1.200 m² (6), mais 1 a cada 400 m² que passar: 7."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-30": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 128 desconta 40 de água, mas a altura de água é 3,5 m, e não 4 m.",
+   "B": "Certa. Tensão total: 2×15 + 6×18 + 1,5×20 = 168. Água: 3,5×10 = 35. Efetiva: 168 − 35 = 133.",
+   "C": "Errada. 188 é maior que a tensão total.",
+   "D": "Errada. 168 é a tensão total, sem descontar a água.",
+   "E": "Errada. 158 desconta só 1 m de água."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-31": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. 1 ponto não basta para um quarto com perímetro de 17,5 m.",
+   "B": "Errada. 2 pontos cobrem só 10 m de perímetro.",
+   "C": "Errada. 3 pontos cobrem 15 m, e o quarto tem 17,5 m.",
+   "D": "Certa. Em quartos, é 1 ponto a cada 5 m ou fração. O perímetro é 17,5 m: 3,5, que sobe para 4.",
+   "E": "Errada. 5 pontos só seriam exigidos acima de 20 m."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-32": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 1,0 kN/cm² corresponde a um momento menor, de 150 kN.m.",
+   "B": "Certa. W = 25 × 60² ÷ 6 = 15.000 cm³. 25.000 kN.cm ÷ 15.000 ≈ 1,7 kN/cm².",
+   "C": "Errada. 2,0 kN/cm² pediria um momento de 300 kN.m.",
+   "D": "Errada. 1,3 kN/cm² fica abaixo do resultado da conta.",
+   "E": "Errada. 1,5 kN/cm² pediria um momento de 225 kN.m."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-34": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 3,36 mm usaria 28 °C, e não a diferença de 18 °C.",
+   "B": "Errada. 0,216 m é cem vezes maior.",
+   "C": "Certa. ΔL = 12.000 mm × 0,00001 × 18 = 2,16 mm.",
+   "D": "Errada. 1,20 mm usaria uma diferença de só 10 °C.",
+   "E": "Errada. 21,60 mm é dez vezes maior."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-35": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. 2,80 m passa do mínimo da norma para contêiner.",
+   "B": "Errada. 2,50 m não é o valor do texto da norma.",
+   "C": "Errada. 2,10 m fica abaixo do exigido.",
+   "D": "Errada. 3,00 m não é exigido para módulo móvel.",
+   "E": "Certa. A NR-18 em vigor na época pedia pé-direito mínimo de 2,40 m em cada módulo."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-36": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A ponta livre está à direita, em B. Tira-se o escoramento dela para o apoio A, à esquerda.",
+   "B": "Errada. Começar pelo apoio deixaria a viga presa na ponta, com esforços não previstos.",
+   "C": "Errada. Um lado é engaste, então não há duas pontas livres.",
+   "D": "Errada. Do centro para as extremidades é o caso da viga biapoiada.",
+   "E": "Errada. Tirar tudo de uma vez aplica a carga de repente e pode danificar a peça."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-37": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Andar só até a estaca 58 dá uma curva de menos de 100 m.",
+   "B": "Errada. A estaca 59 fica a cerca de 125 m do PC, e a curva tem 251 m.",
+   "C": "Errada. A estaca 76 fica a mais de 460 m do PC.",
+   "D": "Certa. A curva mede 400 × 36° × π/180 ≈ 251,2 m, ou 12 estacas + 11,20. Somando: E66 + 2,55.",
+   "E": "Errada. A estaca 54 fica a cerca de 25 m do PC."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-38": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O SPT mede a cada metro, e o resultado depende do operador.",
+   "B": "Errada. O ensaio de palheta mede a resistência da argila mole, não a estratigrafia.",
+   "C": "Certa. O cone é cravado por máquina e registra os dados sem parar, com pouca influência do operador.",
+   "D": "Errada. O SPT-T é o SPT com medida de torque, ainda por pontos.",
+   "E": "Errada. A rotativa serve para atravessar rocha."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-39": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A retração térmica gera fissuras espalhadas, não só nos cantos dos vãos.",
+   "B": "Certa. Fissuras inclinadas nos cantos de janela e porta indicam falta de reforço em cima e embaixo do vão.",
+   "C": "Errada. A flecha da viga costuma dar fissura em arco na parede.",
+   "D": "Errada. O recalque dá fissuras inclinadas que atravessam a parede.",
+   "E": "Errada. A baldrame deformada afeta a base da parede inteira."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-40": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. 35.640 esquece de dividir por 2.",
+   "B": "Errada. 178.200 é o valor em newtons, não em kgf.",
+   "C": "Errada. 2.970 usa a altura sem elevar ao quadrado.",
+   "D": "Certa. E = ½ × 0,55 × 18 × 6² = 178,2 kN/m, que são cerca de 17.820 kgf/m.",
+   "E": "Errada. 356.400 não divide por 2 e está na unidade errada."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-41": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 106,25 mL é cerca de metade do valor.",
+   "B": "Errada. 3,3 L é mais que o peso da própria areia da amostra.",
+   "C": "Certa. O cimento é 1,5 ÷ 4 = 0,375 kg. A água é 0,55 × 0,375 = 0,20625 L, ou 206,25 mL.",
+   "D": "Errada. 4,125 L não cabe numa amostra tão pequena.",
+   "E": "Errada. 302,125 mL não sai de 0,55 × 375."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-43": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Falta o chapisco, que é a primeira camada.",
+   "B": "Errada. O emboço vem antes do reboco, não depois.",
+   "C": "Errada. Falta o chapisco, que dá aderência.",
+   "D": "Certa. Chapisco para aderir, emboço para nivelar e reboco para o acabamento.",
+   "E": "Errada. Falta o reboco, e regularizar é papel do emboço."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-44": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Para mais de 15 dias, a pilha vai até 10 sacos.",
+   "B": "Errada. 15 sacos só são aceitos em estoque de até 15 dias.",
+   "C": "Errada. 20 sacos empedram o cimento de baixo pelo peso.",
+   "D": "Errada. 5 é seguro, mas não é o máximo permitido.",
+   "E": "Errada. 30 sacos passam muito do limite."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-45": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A tração axial rompe o corpo de prova.",
+   "B": "Errada. A inspeção visual não mede dureza.",
+   "C": "Errada. O ultrassom não destrói, mas mede velocidade da onda, não dureza da superfície.",
+   "D": "Certa. O esclerômetro bate na superfície e mede o rebote, que indica a dureza.",
+   "E": "Errada. O ensaio de compressão rompe a amostra."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-46": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 117,50 é a vazão em metros cúbicos por hora, não em L/s.",
+   "B": "Certa. São 500 m². Q = 235 × 500 ÷ 60 ≈ 1.958 L/min, ou 32,6 L/s.",
+   "C": "Errada. 117,50 L/h é mil vezes menor.",
+   "D": "Errada. 1.958,30 é o valor em litros por minuto.",
+   "E": "Errada. O valor em m³/h é 117,5, e não 326."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-47": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O tubo ventilador leva ar para proteger os sifões.",
+   "B": "Errada. A secundária fica depois do sifão, protegida dos gases.",
+   "C": "Errada. O tubo de queda é a peça vertical que recebe os ramais, e não o nome dessa classe.",
+   "D": "Errada. Recalque é a tubulação que sai de uma bomba.",
+   "E": "Certa. A primária é aquela onde os gases do esgoto conseguem chegar."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-48": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a exceção. O escritório é área de administração, não de vivência.",
+   "B": "Errada. Instalação sanitária é área de vivência obrigatória.",
+   "C": "Errada. Alojamento é área de vivência quando há trabalhador alojado.",
+   "D": "Errada. Área de lazer também é exigida quando há alojados.",
+   "E": "Errada. Lavanderia também entra quando há alojados."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-49": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Colapso é estado limite último.",
+   "B": "Errada. Instabilidade dinâmica leva à ruína: é estado limite último.",
+   "C": "Errada. Perder o equilíbrio é estado limite último.",
+   "D": "Certa. Fissura que afeta aparência e durabilidade é problema de uso: estado limite de serviço.",
+   "E": "Errada. Instabilidade também é estado limite último."
+  },
+  "em": "2026-12-29"
+ },
+ "014fe10c7a2b-50": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 2,76 cm² esquece de aumentar o momento em 1,4.",
+   "B": "Certa. Md = 60 × 1,4 = 84. A força é 84 ÷ 0,5 = 168 kN. 168 ÷ 43,48 ≈ 3,86 cm².",
+   "C": "Errada. 3,36 cm² esquece de dividir a resistência do aço por 1,15.",
+   "D": "Errada. 2,40 cm² não usa nenhum coeficiente de segurança.",
+   "E": "Errada. 0,336 cm² é dez vezes menor do que a conta sem o 1,15."
+  },
+  "em": "2026-12-29"
+ }
+}

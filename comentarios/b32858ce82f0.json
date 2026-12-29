@@ -1,0 +1,552 @@
+{
+ "b32858ce82f0-1": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. As lembranças abrem o texto, mas servem para chegar ao assunto das gerações.",
+   "B": "Errada. A viagem à praia é só um exemplo de época.",
+   "C": "Errada. Os carros aparecem como detalhe das lembranças.",
+   "D": "Certa. O texto usa memórias para explicar como as gerações são separadas por épocas."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-2": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Há uma explicação no fim, mas o que ocupa mais espaço são as lembranças contadas.",
+   "B": "Certa. O autor conta fatos vividos: a viagem, a escola, as cartas, com verbos no passado.",
+   "C": "Errada. Texto injuntivo dá ordens ou instruções, como uma receita.",
+   "D": "Errada. Não há troca de falas entre pessoas."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-3": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A sequencial liga partes por conectivos, como \"mas\" e \"portanto\".",
+   "B": "Certa. \"Essa\" retoma a ideia que acabou de ser dita: cada época marca as pessoas.",
+   "C": "Errada. A lexical usa sinônimos ou repetição de palavras, e não pronome.",
+   "D": "Errada. A catafórica aponta para o que ainda vem. \"Essa\" aponta para trás."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-4": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Em \"O ano é 1975\", o número vem depois do verbo de ligação. Em \"década de 1970\", ele especifica o nome.",
+   "B": "Errada. O verbo \"ser\" não pede objeto direto.",
+   "C": "Errada. \"1975\" não completa um nome com preposição. Ele diz qual é o ano.",
+   "D": "Errada. Não há voz passiva, nem verbo que peça objeto indireto nesses trechos."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-5": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O texto explica o comportamento. Não zomba dos jovens.",
+   "B": "Errada. As plataformas são citadas como fonte dos dados, não para divulgação.",
+   "C": "Certa. Ele informa que as músicas estão mais curtas e liga isso às redes sociais.",
+   "D": "Errada. As músicas antigas entram só como comparação."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-6": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Quem tem certeza diz \"é\", e não \"parece ser\".",
+   "B": "Errada. O autor não duvida da ideia. Ele a apresenta como provável.",
+   "C": "Errada. Ser cauteloso não é desprezar a verdade.",
+   "D": "Certa. \"Parece ser\" mostra uma conclusão tirada de sinais, sem afirmar como certeza."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-7": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. As orações não se contradizem. Todas mostram a mesma tendência.",
+   "B": "Certa. Os exemplos do Twitter, do TikTok e do WhatsApp vão se somando em sequência.",
+   "C": "Errada. Não se trata de escolher entre um e outro.",
+   "D": "Errada. A conclusão só aparece no período seguinte, com \"Por isso\"."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-8": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Ninguém está falando nesse trecho.",
+   "B": "Errada. Arcaísmo é palavra antiga, e o termo é novo.",
+   "C": "Certa. O próprio texto diz que o fenômeno \"já ganhou um nome\". As aspas marcam essa expressão nova.",
+   "D": "Errada. Não é cópia de outro texto, só um nome em destaque."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-10": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Puxa!\", \"Uau!\" e \"Nooosssaaa!\" mostram surpresa e encanto com a máquina de escrever.",
+   "B": "Errada. Eles perguntam, mas as interjeições não pedem ajuda a ninguém.",
+   "C": "Errada. Há empolgação, mas o que essas palavras marcam é o susto diante do novo.",
+   "D": "Errada. Ninguém está irritado. Os jovens estão fascinados."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-11": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O valor é menor que o obtido com a conta certa.",
+   "B": "Certa. 2.280 × 0,95 = 2.166. Depois, 2.166 × 1,05 = R$ 2.274,30.",
+   "C": "Errada. O preço não volta ao início: os 5% de aumento incidem sobre um valor menor.",
+   "D": "Errada. O resultado fica abaixo do preço original, e não acima."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-12": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O número é 64, e 6 × 4 não dá 12.",
+   "B": "Errada. Com 18, os algarismos não seriam 6 e 4.",
+   "C": "Certa. Faltavam 3 no fim. Antes do quarto dia havia (3 + 1) × 2 = 8. Voltando: 16, 32, 64. E 6 × 4 = 24.",
+   "D": "Errada. 32 é o que restava depois do primeiro dia, não o produto dos algarismos."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-13": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. São 24 anagramas. Com A e E juntos há 3! × 2 = 12. Sobram 24 − 12 = 12.",
+   "B": "Errada. Para dar 18, as vogais estariam juntas em só 6, mas são 12.",
+   "C": "Errada. Faltou contar todos os casos com as vogais juntas.",
+   "D": "Errada. O total é 24, e o que se retira é 12, não 3."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-14": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Os juros não são iguais: um rende cerca de R$ 225 e o outro, R$ 205.",
+   "B": "Errada. A conta com juros compostos dá uma distância maior.",
+   "C": "Errada. Fica perto, mas não bate com 225,04 − 205.",
+   "D": "Certa. I: 1.000 × 1,07³ − 1.000 = 225,04. II: 2.000 × 1,05² − 2.000 = 205. Diferença de cerca de R$ 20."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-15": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Até 2010 a mediana é 218.006. Com 2022, é a média de 218.006 e 306.893: 262.449,5. A diferença é 44.443,5.",
+   "B": "Errada. O resultado sai da metade da distância entre os dois valores centrais, que não é essa.",
+   "C": "Errada. 88.887 é a diferença inteira entre 306.893 e 218.006. Faltou dividir por 2.",
+   "D": "Errada. O número não corresponde às medianas da tabela."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-16": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Aumento acima do esperado em várias regiões é epidemia.",
+   "B": "Errada. Espalhar-se pelo mundo é pandemia.",
+   "C": "Certa. Doença endêmica está sempre presente em uma região, dentro de um nível esperado.",
+   "D": "Errada. Aumento repentino em um local é surto."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-17": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O movimento luta contra o racismo e por igualdade social, política e econômica.",
+   "B": "Errada. Terra e marco temporal são pautas de movimentos do campo e indígenas.",
+   "C": "Errada. Essa é a pauta do movimento ambientalista.",
+   "D": "Errada. Trabalho e perdas com políticas neoliberais são temas do movimento sindical."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-19": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A escravidão acabou em 1888, cem anos antes da morte dele.",
+   "B": "Errada. O Vale do Javari fica no Amazonas. A luta de Chico Mendes foi nos seringais do Acre.",
+   "C": "Errada. O debate do marco temporal é posterior à sua morte.",
+   "D": "Certa. Ele era seringueiro e defendeu a floresta em pé e as reservas extrativistas."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-20": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O celular engole a bola e acaba o jogo. A brincadeira na rua perde lugar para a tela.",
+   "B": "Errada. As crianças parecem desapontadas, mas a charge não trata de doença.",
+   "C": "Errada. Ninguém ali está se exibindo.",
+   "D": "Errada. Não aparece perseguição nem exposição de dados."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-21": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Ctrl + C copia.",
+   "B": "Errada. Ctrl + X recorta.",
+   "C": "Certa. Ctrl + T abre uma nova guia no Chrome.",
+   "D": "Errada. Ctrl + V cola."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-24": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Planilhas são feitas no LibreOffice Calc.",
+   "B": "Errada. Textos são feitos no Writer.",
+   "C": "Errada. Bancos de dados ficam com o Base.",
+   "D": "Certa. O Impress cria apresentações, como o PowerPoint."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-25": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. CSV guarda dados de tabela, e JPG é imagem, não planilha.",
+   "B": "Errada. Os três são formatos de imagem.",
+   "C": "Certa. TXT é texto, JPG é imagem e XLSX é planilha do Excel.",
+   "D": "Errada. DOCX e PNG estão na ordem, mas JPG não é planilha."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-26": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Não usar o cargo para fim estranho ao interesse público é um dever.",
+   "B": "Errada. Ajudar a fiscalização também é dever do servidor.",
+   "C": "Errada. Participar de estudos para melhorar o trabalho é esperado dele.",
+   "D": "Certa. O código de ética proíbe prejudicar de propósito a reputação de colegas ou cidadãos."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-27": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A lei fala em quem \"inicia\" o processo como titular de direitos. A frase diz \"terminem\".",
+   "B": "Errada. Quem pode ser afetado é interessado mesmo sem ter iniciado o processo. A frase misturou dois casos.",
+   "C": "Certa. O art. 9º inclui organizações e associações representativas, para direitos coletivos.",
+   "D": "Errada. Para interesses difusos, a associação deve estar legalmente constituída, não só de fato."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-28": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O art. 7º prevê sindicância e 10 dias para o responsável justificar e indicar testemunhas.",
+   "B": "Errada. A lei fala em sindicância, não em inquérito policial, e o prazo não é de 15 dias.",
+   "C": "Errada. O pedido é feito à própria autoridade. Habeas data trata de dados da própria pessoa.",
+   "D": "Errada. Não é preciso ir à Justiça, e o prazo também está errado."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-29": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O museu guarda acervo de ciência e história, não documentos públicos.",
+   "B": "Errada. A Câmara é do Legislativo e não recebe esses documentos.",
+   "C": "Certa. Documento de guarda permanente que perde o sigilo vai para o Arquivo Nacional.",
+   "D": "Errada. A Biblioteca Nacional guarda livros e publicações."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-30": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A culpa comum não basta. A regra pede dolo ou erro grosseiro.",
+   "B": "Certa. Só há responsabilidade pessoal com dolo, direto ou eventual, ou erro grosseiro.",
+   "C": "Errada. Erro sutil é o oposto de grosseiro e não gera essa responsabilidade.",
+   "D": "Errada. Troca o dolo pela culpa e ainda fala em erro sutil."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-31": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. As marés vêm principalmente da atração da Lua e do Sol.",
+   "B": "Certa. A Terra gira, e por isso parece que o Sol cruza o céu de leste para oeste.",
+   "C": "Errada. O horário de verão é uma decisão dos governos.",
+   "D": "Errada. As estações vêm da translação com o eixo da Terra inclinado."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-32": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A carta solar mostra o caminho do Sol no céu, por hora e época do ano, em cada latitude.",
+   "B": "Errada. O azimute é só um ângulo que indica a direção do Sol.",
+   "C": "Errada. O mapa climático mostra os tipos de clima de uma região.",
+   "D": "Errada. A carta topográfica mostra o relevo do terreno."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-33": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Leds são lâmpadas. Não movem o ar.",
+   "B": "Errada. Deck é um piso, em geral de madeira, ao ar livre.",
+   "C": "Certa. Os sheds são aberturas no alto da cobertura. O ar quente sobe e sai por elas.",
+   "D": "Errada. Shaft é o vão por onde passam tubos e fios."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-34": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A transmitância diz quanto calor atravessa a parede ou o telhado. Quanto menor, mais isolante.",
+   "B": "Errada. A capacidade térmica é quanto calor o elemento guarda ao esquentar.",
+   "C": "Errada. A absortância é a parte do sol que a superfície absorve.",
+   "D": "Errada. Iluminância é a quantidade de luz que chega a uma superfície."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-35": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 120 cm é para a cadeira passar ao lado de uma pessoa a pé.",
+   "B": "Errada. Esse valor não é o de referência da norma para uma cadeira em linha reta.",
+   "C": "Certa. A norma indica 0,90 m de largura para uma pessoa em cadeira de rodas seguir em frente.",
+   "D": "Errada. 80 cm é a largura do módulo da cadeira parada, sem folga para andar."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-36": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A 40 cm do piso, quem caiu no chão consegue alcançar o botão.",
+   "B": "Errada. A 60 cm fica mais difícil para quem está deitado no chão.",
+   "C": "Errada. 80 cm serve para quem está em pé ou sentado, não para quem caiu.",
+   "D": "Errada. A 120 cm a pessoa caída não alcançaria."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-37": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 150 cm é a largura recomendada para rampas.",
+   "B": "Errada. 120 cm é o mínimo comum, para quando a obra permite.",
+   "C": "Certa. Em prédio que já existe e não pode ser adaptado, aceita-se 0,90 m.",
+   "D": "Errada. 80 cm não dá folga para a cadeira subir com segurança."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-38": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. 1,20 m é a largura mínima da rampa. Os corrimãos laterais bastam.",
+   "B": "Errada. Com 1,60 m ainda se alcança um dos lados.",
+   "C": "Errada. 2,00 m não chega ao limite da norma.",
+   "D": "Certa. A partir de 2,40 m, quem está no meio fica longe dos lados e precisa de apoio."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-39": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. São os quatro livros do art. 4º do Decreto-Lei 25, de 1937.",
+   "B": "Errada. Não há livros separados para arte ameríndia ou quilombola na lei.",
+   "C": "Errada. \"Histórico e Simbólico\" e \"Arte Erudita\" não existem na lista.",
+   "D": "Errada. A lei não divide os livros por estilos, como barroco ou folclórico."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-40": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A excepcionalidade era o critério antigo, e faltou o patrimônio imaterial.",
+   "B": "Certa. O artigo une bens materiais e imateriais ligados à memória dos grupos do país.",
+   "C": "Errada. Ficou só com o imaterial. Os bens materiais também contam.",
+   "D": "Errada. O texto não limita a data à colonização nem exige que o bem seja único."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Restauro e anastilose são técnicas de obra, não instrumentos da Constituição.",
+   "B": "Certa. O parágrafo cita inventários, registros, vigilância, tombamento e desapropriação.",
+   "C": "Errada. Usucapião é um jeito de adquirir imóvel, não de proteger patrimônio.",
+   "D": "Errada. São ações úteis, mas não são os nomes que a Constituição traz."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-42": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Viollet-le-Duc está certo, mas Riegl estudou os valores dos monumentos, já no início do século XX.",
+   "B": "Errada. Ruskin é o do restauro romântico, não do estilístico. Giovannoni veio depois.",
+   "C": "Certa. Viollet-le-Duc buscava a unidade de estilo. Ruskin defendia respeitar a ruína.",
+   "D": "Errada. Boito propôs um caminho do meio, e Brandi é do século XX."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-43": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O estudo preliminar já é uma primeira proposta de desenho.",
+   "B": "Errada. A viabilidade avalia se o projeto pode ser feito.",
+   "C": "Certa. O programa lista setores, ligações, áreas e exigências antes de desenhar.",
+   "D": "Errada. Esse estudo mede os efeitos da obra na vizinhança e é pedido pela lei da cidade."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-44": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O as built registra a obra como ela ficou, com todas as mudanças.",
+   "B": "Errada. Coletar dados do terreno é a etapa de levantamento.",
+   "C": "Errada. A concepção inicial é o estudo preliminar.",
+   "D": "Errada. Quadro de áreas e fluxos faz parte das fases iniciais, não do registro da obra pronta."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-45": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 594 x 841 mm é o A1, e a segunda medida é um A3 deitado.",
+   "B": "Errada. O A4 está certo, mas a primeira medida é do A1.",
+   "C": "Certa. O A0 mede 841 x 1189 mm, e o A4, 210 x 297 mm.",
+   "D": "Errada. O A0 está certo, mas 420 x 297 mm é um A3."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-46": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Fillet arredonda cantos.",
+   "B": "Certa. Divide marca pontos que separam o objeto em partes iguais.",
+   "C": "Errada. Offset cria uma cópia paralela a certa distância.",
+   "D": "Errada. Measure marca pontos a uma distância fixa. A última parte pode ficar diferente."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-47": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Join une linhas que já se tocam, escolhidas uma a uma.",
+   "B": "Errada. Align alinha um objeto com outro.",
+   "C": "Errada. Polyline desenha a linha ponto a ponto, à mão.",
+   "D": "Certa. Com Boundary, basta clicar dentro da área fechada para criar o contorno."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-48": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Iluminância é a luz que chega a uma superfície.",
+   "B": "Certa. A temperatura de cor diz se a luz é amarelada ou azulada. Mais kelvins, mais fria.",
+   "C": "Errada. A candela mede a força da luz em uma direção.",
+   "D": "Errada. Lumens por watt mostram quanta luz se tem por energia gasta."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Trocou o azul e o vermelho de lugar.",
+   "B": "Errada. O x é vermelho e o y é verde. Aqui estão invertidos.",
+   "C": "Certa. No SketchUp, x é vermelho, y é verde e z, a altura, é azul.",
+   "D": "Errada. O azul é da altura, não do eixo y."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-50": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A estaca é profunda, mas o radier é uma laje rasa.",
+   "B": "Certa. Tubulões e estacas levam a carga a camadas fundas do solo.",
+   "C": "Errada. A sapata corrida é superficial.",
+   "D": "Errada. Sapata é rasa, e muro de arrimo serve para segurar terra."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-51": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Oitão é a parede lateral em triângulo que sobe até o telhado.",
+   "B": "Errada. Caibro é uma peça de madeira que sustenta as ripas.",
+   "C": "Certa. O rincão é o encontro para dentro, por onde a água corre.",
+   "D": "Errada. O espigão é o encontro para fora, que divide a água."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-52": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O as built só vem depois da obra pronta.",
+   "B": "Certa. Primeiro se conhece o bem, depois se faz o diagnóstico e então se propõe a intervenção.",
+   "C": "Errada. Esse estudo é instrumento da política urbana, não etapa do projeto de restauro.",
+   "D": "Errada. Prever o futuro do dano pode ajudar, mas o manual fecha com a proposta."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-53": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a definição do art. 28: área edificável dividida pela área do terreno.",
+   "B": "Errada. A conta usa a área do terreno, não a da cobertura.",
+   "C": "Errada. Somar dimensões de andares não é a definição da lei.",
+   "D": "Errada. Porcentagem ocupada pela projeção é a taxa de ocupação."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-54": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. 500 m² é o dobro do limite.",
+   "B": "Errada. A lei não prevê 450 m².",
+   "C": "Errada. 350 m² também passa do máximo.",
+   "D": "Certa. O Estatuto da Cidade limita a 250 m²."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-55": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 50 é a porcentagem, não a área.",
+   "B": "Errada. 60 m² seriam só 20% do terreno.",
+   "C": "Certa. Metade de 300 m² é 150 m².",
+   "D": "Errada. 300 m² ocupariam o terreno inteiro, ou seja, 100%."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-56": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Em 1:1, o desenho tem o mesmo tamanho do objeto.",
+   "B": "Errada. Em 1:10, o desenho é dez vezes menor.",
+   "C": "Errada. 1:50 é escala de redução, comum em plantas.",
+   "D": "Errada. 1:100 reduz o objeto cem vezes."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-58": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Muitos extintores portáteis pesam mais de 5 kg.",
+   "B": "Errada. 10 kg é menos que o limite da norma.",
+   "C": "Certa. Até 20 kg, uma pessoa consegue carregar na mão.",
+   "D": "Errada. Com 40 kg, já se usa o extintor sobre rodas."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-59": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Faltaram a União e os municípios.",
+   "B": "Errada. Os municípios também têm esse dever.",
+   "C": "Errada. A União não pode ficar de fora.",
+   "D": "Certa. É competência comum: todos os entes devem proteger esses bens."
+  },
+  "em": "2026-12-29"
+ },
+ "b32858ce82f0-60": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 90 cm é a largura para andar em linha reta.",
+   "B": "Errada. 120 cm serve para girar 90 graus, em um espaço de 1,20 por 1,20 m.",
+   "C": "Certa. A volta completa precisa de um círculo de 1,50 m de diâmetro.",
+   "D": "Errada. 180 cm passa do mínimo que a norma pede para o giro completo."
+  },
+  "em": "2026-12-29"
+ }
+}

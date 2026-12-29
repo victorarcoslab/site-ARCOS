@@ -1,0 +1,302 @@
+{
+ "e9c9f5e08f02-1": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O texto fala de narradores em volta do fogo, antes da escrita.",
+   "B": "Certa. O texto diz que é possível que eles aumentassem o número e a intensidade das façanhas.",
+   "C": "Errada. A I e a II são falsas: não havia escrita, e os grunhidos vinham com gestos e fala.",
+   "D": "Errada. A II é falsa: \"somente\" não está no texto."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-2": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Ele supõe com base em ideias razoáveis. Não está só inventando.",
+   "B": "Errada. Quem tem dado certo não usa \"talvez\".",
+   "C": "Certa. Essas palavras mostram dúvida: ninguém viu como tudo começou.",
+   "D": "Errada. \"Talvez\" não expressa gosto."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-3": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O texto não fala em fazer amigos.",
+   "B": "Errada. Melhorar a língua não era o objetivo.",
+   "C": "Errada. Primeiro vieram as experiências vividas. A invenção veio depois.",
+   "D": "Certa. O gênero surgiu da \"necessidade de relatar suas experiências\"."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-4": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Na I, com verbo depois, o certo é \"ajudá-lo a conseguir isso\".",
+   "B": "Certa. \"Ajudamos no que foi preciso\" segue a regência: ajudar em alguma coisa.",
+   "C": "Errada. A III também foi recusada: quem ajuda, ajuda alguém, sem preposição.",
+   "D": "Errada. Na III, o certo é \"ajudou o Pedro na prova\"."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-5": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a incorreta. \"Entreter\" segue \"ter\": eles entretiveram.",
+   "B": "Errada. \"Freamos\" está correto. O verbo é \"frear\".",
+   "C": "Errada. \"Vigeram\" está correto. O verbo é \"viger\".",
+   "D": "Errada. \"Maquiou\" está correto. O verbo é \"maquiar\"."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-6": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. \"Cabeças\" no lugar de animais é metonímia, a parte pelo todo.",
+   "B": "Certa. O coração é comparado a um balde, sem a palavra \"como\". Isso é metáfora.",
+   "C": "Errada. \"Morri de rir\" é exagero, ou hipérbole.",
+   "D": "Errada. \"Cheiro doce\" mistura sentidos. É sinestesia."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-7": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. \"Influencia\" e \"instancia\" existem sem acento, como formas de verbo.",
+   "B": "Certa. \"Café\", \"relógio\" e \"frágil\" sempre levam acento.",
+   "C": "Errada. \"Joia\" perdeu o acento com o Acordo Ortográfico.",
+   "D": "Errada. \"Geleia\" e \"jiboia\" também perderam o acento."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-8": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A questão pede o erro. Na pergunta, \"por que\" separado está certo.",
+   "B": "Errada. Está certo: equivale a \"pelo qual\".",
+   "C": "Errada. Está certo: \"porque\" junto indica a causa.",
+   "D": "Certa. É o erro. Com artigo, é substantivo e leva acento: \"o porquê\"."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-9": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Faltam R$ 12.045,00, mais da metade do preço.",
+   "B": "Errada. 45% é o que ela já tem.",
+   "C": "Errada. A metade seria R$ 10.950,00.",
+   "D": "Certa. Ela tem 9.855 ÷ 21.900 = 45%. Faltam 55%."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-10": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O valor exato é 300 × 2,5⁵, que passa desse.",
+   "B": "Certa. O valor é multiplicado por 2,5 a cada mês. No sexto, 300 × 2,5⁵ = R$ 29.296,87.",
+   "C": "Errada. Fica acima do resultado da conta.",
+   "D": "Errada. Também fica acima do valor correto."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-11": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Daria 40 km por litro, e a moto faz 30.",
+   "B": "Errada. Daria mais de 31 km por litro.",
+   "C": "Certa. 75 ÷ 2,5 = 30 km por litro. 30 × 9 = 270 km.",
+   "D": "Errada. 180 km gastam só 6 litros."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-12": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O raio é 5 m. O volume é 3,14 × 25 × 6 = 471 m³.",
+   "B": "Errada. A conta com raio 5 e altura 6 não chega a esse valor.",
+   "C": "Errada. O valor passa do volume do cilindro.",
+   "D": "Errada. É quase o dobro do volume correto."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-13": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. São 8 letras, com C, O e R repetidos duas vezes: 40.320 ÷ (2 × 2 × 2) = 5.040.",
+   "B": "Errada. Divide só por 4, mas há três letras repetidas.",
+   "C": "Errada. Divide só por 2, como se uma letra se repetisse.",
+   "D": "Errada. É 8! sem descontar as letras repetidas."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-14": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A soma daria 1.975, e a produção foi de 2.150.",
+   "B": "Certa. A soma é 2.150 doces. 2.150 ÷ 5 = 430.",
+   "C": "Errada. A soma daria 2.225, acima do total.",
+   "D": "Errada. A soma daria 2.300, acima do total."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-15": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Com 3, a conta não chega a 5 no fim.",
+   "B": "Errada. Nessa faixa, o resultado fica menor que 5.",
+   "C": "Certa. Fazendo de trás para a frente: 25, 34, 102, 98, 49 e, por fim, 7.",
+   "D": "Errada. Com número maior que 10, o resultado passaria de 5."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-16": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 12% ao ano renderiam R$ 249.600,00 em 4 anos.",
+   "B": "Certa. Os juros foram R$ 312.000,00, ou 60% em 4 anos. Isso dá 15% ao ano.",
+   "C": "Errada. 17% ao ano renderiam R$ 353.600,00.",
+   "D": "Errada. 19% ao ano renderiam R$ 395.200,00."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-17": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A 1ª parte tem um absurdo: o Município não propaga a evasão escolar.",
+   "B": "Errada. A 1ª parte é a errada. O dever é combater a evasão.",
+   "C": "Certa. A 2ª parte está de acordo com o gabarito: atenção especial ao meio rural.",
+   "D": "Errada. A 2ª parte está correta."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-18": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Até dois anos, com uma prorrogação igual. É a mesma regra da Constituição.",
+   "B": "Errada. O limite é de dois anos, e a prorrogação é permitida.",
+   "C": "Errada. A prorrogação é por igual período, e não pela metade.",
+   "D": "Errada. O prazo pode chegar a dois anos."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-19": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Usar o cargo para si ou para a família é antiético.",
+   "B": "Errada. O agente não deve buscar ganho pessoal nem em parte.",
+   "C": "Errada. O conflito precisa ser reconhecido, e o agente deve ser imparcial.",
+   "D": "Certa. O interesse público vem primeiro, com imparcialidade."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-20": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Margens, orientação e tamanho ficam no grupo Configurar Página, da guia Layout da Página.",
+   "B": "Errada. A Página Inicial tem fonte, alinhamento e número.",
+   "C": "Errada. Arquivo serve para abrir, salvar e imprimir.",
+   "D": "Errada. Fórmulas traz as funções de cálculo."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-21": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Fingir ser entidade confiável é phishing (3). Golpe em geral é scam (1). Bloquear e pedir resgate é ransomware (2).",
+   "B": "Errada. A primeira descrição é a do phishing, e não a do scam.",
+   "C": "Errada. Ransomware é o do resgate, a última descrição.",
+   "D": "Errada. As duas últimas estão trocadas."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-22": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A Argentina é um dos países fundadores.",
+   "B": "Errada. O Brasil também é fundador.",
+   "C": "Errada. O Paraguai também é fundador.",
+   "D": "Certa. O México fica fora do Mercosul. Ele participa do acordo com Estados Unidos e Canadá."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-23": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A primeira é errada: o objetivo é reduzir a vulnerabilidade, e não disseminar.",
+   "B": "Errada. A primeira é errada, e a segunda é certa.",
+   "C": "Certa. Reduzir, e não espalhar (E). Integrar ao trabalho (C). \"Apenas\" habilitação está errado, pois há também reabilitação (E).",
+   "D": "Errada. A segunda é certa: está no art. 203 da Constituição."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-24": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. As duas autoridades estão trocadas.",
+   "B": "Errada. No flagrante, o adolescente vai à autoridade policial.",
+   "C": "Errada. Com ordem judicial, ele vai à autoridade judiciária.",
+   "D": "Certa. O Estatuto diz o contrário: ordem judicial, juiz (art. 171); flagrante, polícia (art. 172)."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-25": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Faltam o impedimento intelectual e o sensorial.",
+   "B": "Errada. Faltam o físico e o mental.",
+   "C": "Errada. Falta o sensorial, como a cegueira e a surdez.",
+   "D": "Certa. O art. 2º cita os quatro: físico, mental, intelectual e sensorial."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-26": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A I é falsa: há tipos em que predomina só a desatenção ou só a hiperatividade.",
+   "B": "Certa. O tratamento junta remédio, terapia comportamental e apoio na escola.",
+   "C": "Errada. A III é falsa: TDAH é um transtorno, e não mau comportamento.",
+   "D": "Errada. A II está correta."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-27": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A questão pede a incorreta. Currículo flexível ajuda a incluir.",
+   "B": "Errada. Está de acordo: todos devem ter acesso às oportunidades.",
+   "C": "Errada. Está de acordo: avaliar de várias formas respeita as diferenças.",
+   "D": "Certa. É a incorreta. Separar alunos por dificuldade é segregar, o oposto da inclusão."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-28": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A II também está correta: ajudar na limpeza é cuidado comum.",
+   "B": "Errada. A III é falsa: não se pode dar carona no transporte escolar.",
+   "C": "Certa. Avisar o diretor sobre problemas e cuidar do veículo ajudam o transporte.",
+   "D": "Errada. A III não está correta, porque só entram passageiros autorizados."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-29": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a incorreta. Rigidez e autoritarismo atrapalham a autonomia e a boa relação com a higiene.",
+   "B": "Errada. Está correta: cuidar de si dá confiança.",
+   "C": "Errada. Está correta: a higiene ajuda a criança a gostar do próprio corpo.",
+   "D": "Errada. Está correta: a higiene previne doenças."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c9f5e08f02-30": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A III também está correta.",
+   "B": "Errada. A II é falsa: o adulto não precisa intervir sempre de forma direta.",
+   "C": "Certa. Brincar deve ser permanente (I) e é essencial para a identidade e a autonomia (III).",
+   "D": "Errada. A II não está correta, por causa do \"sempre\"."
+  },
+  "em": "2026-12-29"
+ }
+}
