@@ -6,7 +6,8 @@
     "000004.json",
     "000005.json",
     "000006.json",
-    "000007.json"
+    "000007.json",
+    "000008.json"
   ],
   "ids": [
     "inep-enem-2024-regular-d2-azul7-137",
@@ -68,7 +69,16 @@
     "fuvest-usp-2027-f1-v1-14",
     "fuvest-usp-2027-f1-v1-15",
     "fuvest-usp-2027-f1-v1-16",
-    "fuvest-usp-2027-f1-v1-17"
+    "fuvest-usp-2027-f1-v1-17",
+    "fuvest-usp-2027-f1-v1-18",
+    "fuvest-usp-2027-f1-v1-19",
+    "fuvest-usp-2027-f1-v1-20",
+    "fuvest-usp-2027-f1-v1-21",
+    "fuvest-usp-2027-f1-v1-22",
+    "fuvest-usp-2027-f1-v1-24",
+    "fuvest-usp-2027-f1-v1-25",
+    "fuvest-usp-2027-f1-v1-26",
+    "fuvest-usp-2027-f1-v1-27"
   ],
   "pendencias": [
     {
@@ -205,6 +215,68 @@
         }
       ],
       "motivo": "Sem comentários editoriais sobre a descoberta do padrão de uma cifra. Manter fora do treino em todas as cores."
+    },
+    {
+      "ano": 2026,
+      "edicao": "2027",
+      "banca": "FUVEST",
+      "instituicao": "USP",
+      "etapa": "1ª fase",
+      "id": "fuvest-usp-2027-f1-v1-23",
+      "caderno": "V1",
+      "numero": 23,
+      "pagina": 10,
+      "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+      "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+      "paginaGabarito": 1,
+      "compartilhada": true,
+      "formato": "múltipla escolha",
+      "status": "pendente",
+      "conferidoEm": "2026-12-29",
+      "area": "administracao",
+      "disciplina": "Matemática",
+      "assunto": "Geometria esférica",
+      "subassunto": "Comprimento de arco sobre um paralelo",
+      "comentarios": {},
+      "idCanonico": "fuvest-usp-2027-f1-luanda-porto-galinhas-paralelo",
+      "areasCompativeis": [
+        "administracao",
+        "medicina"
+      ],
+      "areaConhecimento": "Matemática e suas Tecnologias",
+      "idioma": "pt-BR",
+      "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+      "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=10",
+      "equivalencias": [
+        {
+          "id": "fuvest-usp-2027-f1-v2-03",
+          "caderno": "V2",
+          "numero": 3,
+          "pagina": 3,
+          "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V2.pdf",
+          "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+          "paginaGabarito": 2
+        },
+        {
+          "id": "fuvest-usp-2027-f1-v3-66",
+          "caderno": "V3",
+          "numero": 66,
+          "pagina": 26,
+          "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+          "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+          "paginaGabarito": 2
+        },
+        {
+          "id": "fuvest-usp-2027-f1-v4-45",
+          "caderno": "V4",
+          "numero": 45,
+          "pagina": 18,
+          "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+          "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+          "paginaGabarito": 2
+        }
+      ],
+      "motivo": "Anulada pela FUVEST na retificação de 04/11/2026 nas quatro versões. A longitude leste indicada para Porto de Galinhas diverge da posição a oeste de Greenwich mostrada no mapa. Sem resposta válida para treino."
     }
   ],
   "idsCanonicos": {
@@ -267,7 +339,16 @@
     "fuvest-usp-2027-f1-v1-14": "fuvest-usp-2027-f1-pombinha-martha-foco-narrativo",
     "fuvest-usp-2027-f1-v1-15": "fuvest-usp-2027-f1-corte-1808-abastecimento-rio",
     "fuvest-usp-2027-f1-v1-16": "fuvest-usp-2027-f1-gh-bandeira-porta-adaptacao",
-    "fuvest-usp-2027-f1-v1-17": "fuvest-usp-2027-f1-corte-barroca-ocio-distincao"
+    "fuvest-usp-2027-f1-v1-17": "fuvest-usp-2027-f1-corte-barroca-ocio-distincao",
+    "fuvest-usp-2027-f1-v1-18": "fuvest-usp-2027-f1-favela-historia-toponimo",
+    "fuvest-usp-2027-f1-v1-19": "fuvest-usp-2027-f1-favela-ampliacao-metonimia",
+    "fuvest-usp-2027-f1-v1-20": "fuvest-usp-2027-f1-porto-rico-cidadania-eleicao",
+    "fuvest-usp-2027-f1-v1-21": "fuvest-usp-2027-f1-prata-potosi-nova-espanha",
+    "fuvest-usp-2027-f1-v1-22": "fuvest-usp-2027-f1-manchete-minerio-sentido-figurado",
+    "fuvest-usp-2027-f1-v1-24": "fuvest-usp-2027-f1-mali-mansa-ouro-caravanas",
+    "fuvest-usp-2027-f1-v1-25": "fuvest-usp-2027-f1-egito-ptolomaico-serapis-sincretismo",
+    "fuvest-usp-2027-f1-v1-26": "fuvest-usp-2027-f1-lukasa-cartografia-memoria-luba",
+    "fuvest-usp-2027-f1-v1-27": "fuvest-usp-2027-f1-sophia-geografia-paisagem-critica"
   },
   "equivalencias": {
     "inep-enem-2024-regular-d2-amarelo5-164": "inep-enem-2024-regular-d2-azul7-137",
@@ -449,7 +530,34 @@
     "fuvest-usp-2027-f1-v4-38": "fuvest-usp-2027-f1-v1-16",
     "fuvest-usp-2027-f1-v2-77": "fuvest-usp-2027-f1-v1-17",
     "fuvest-usp-2027-f1-v3-60": "fuvest-usp-2027-f1-v1-17",
-    "fuvest-usp-2027-f1-v4-39": "fuvest-usp-2027-f1-v1-17"
+    "fuvest-usp-2027-f1-v4-39": "fuvest-usp-2027-f1-v1-17",
+    "fuvest-usp-2027-f1-v2-78": "fuvest-usp-2027-f1-v1-18",
+    "fuvest-usp-2027-f1-v3-61": "fuvest-usp-2027-f1-v1-18",
+    "fuvest-usp-2027-f1-v4-40": "fuvest-usp-2027-f1-v1-18",
+    "fuvest-usp-2027-f1-v2-79": "fuvest-usp-2027-f1-v1-19",
+    "fuvest-usp-2027-f1-v3-62": "fuvest-usp-2027-f1-v1-19",
+    "fuvest-usp-2027-f1-v4-41": "fuvest-usp-2027-f1-v1-19",
+    "fuvest-usp-2027-f1-v2-80": "fuvest-usp-2027-f1-v1-20",
+    "fuvest-usp-2027-f1-v3-63": "fuvest-usp-2027-f1-v1-20",
+    "fuvest-usp-2027-f1-v4-42": "fuvest-usp-2027-f1-v1-20",
+    "fuvest-usp-2027-f1-v2-01": "fuvest-usp-2027-f1-v1-21",
+    "fuvest-usp-2027-f1-v3-64": "fuvest-usp-2027-f1-v1-21",
+    "fuvest-usp-2027-f1-v4-43": "fuvest-usp-2027-f1-v1-21",
+    "fuvest-usp-2027-f1-v2-02": "fuvest-usp-2027-f1-v1-22",
+    "fuvest-usp-2027-f1-v3-65": "fuvest-usp-2027-f1-v1-22",
+    "fuvest-usp-2027-f1-v4-44": "fuvest-usp-2027-f1-v1-22",
+    "fuvest-usp-2027-f1-v2-04": "fuvest-usp-2027-f1-v1-24",
+    "fuvest-usp-2027-f1-v3-67": "fuvest-usp-2027-f1-v1-24",
+    "fuvest-usp-2027-f1-v4-46": "fuvest-usp-2027-f1-v1-24",
+    "fuvest-usp-2027-f1-v2-05": "fuvest-usp-2027-f1-v1-25",
+    "fuvest-usp-2027-f1-v3-68": "fuvest-usp-2027-f1-v1-25",
+    "fuvest-usp-2027-f1-v4-47": "fuvest-usp-2027-f1-v1-25",
+    "fuvest-usp-2027-f1-v2-06": "fuvest-usp-2027-f1-v1-26",
+    "fuvest-usp-2027-f1-v3-69": "fuvest-usp-2027-f1-v1-26",
+    "fuvest-usp-2027-f1-v4-48": "fuvest-usp-2027-f1-v1-26",
+    "fuvest-usp-2027-f1-v2-07": "fuvest-usp-2027-f1-v1-27",
+    "fuvest-usp-2027-f1-v3-70": "fuvest-usp-2027-f1-v1-27",
+    "fuvest-usp-2027-f1-v4-49": "fuvest-usp-2027-f1-v1-27"
   },
   "retomada": {
     "ano": 2026,
@@ -460,12 +568,12 @@
     "caderno": "V1",
     "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
     "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
-    "ultimaQuestao": 17,
-    "proximaQuestao": 18,
-    "proximaPagina": 8,
+    "ultimaQuestao": 27,
+    "proximaQuestao": 28,
+    "proximaPagina": 12,
     "fimBloco": 80,
     "intervalosAnterioresSemRegistro": [],
-    "observacao": "Continuar a V1 na questão 18, com texto comum à 19. Conferir a correspondência na página 2 do gabarito retificado. A questão 23 da V1 consta anulada. Reservar Ciências da Natureza para Medicina. ENEM 2024 regular, Matemática encerrada com 143 e 169 fora do treino.",
+    "observacao": "Retomar a V1 na página 12. Reservar 28 e 29, sobre clima oceânico e ecologia, para Medicina. Conferir a correspondência na página 2 do gabarito retificado. Questão 23 anulada. Matemática do ENEM 2024 regular encerrada com 143 e 169 fora do treino.",
     "proximoCaderno": {
       "instituicao": "USP",
       "banca": "FUVEST",
@@ -556,6 +664,14 @@
         "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf"
       ],
       "resultado": "As respostas das 43 questões ativas de Matemática coincidem com os quatro gabaritos do Inep. Mantidas as pendências 143 e 169 do azul e respectivas equivalências."
+    },
+    {
+      "data": "2026-12-29",
+      "caderno": "V1",
+      "etapa": "1ª fase",
+      "edicao": "2027",
+      "fonte": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+      "resultado": "Conferidas as respostas e correspondências das questões 1 a 27 nas quatro versões, pp. 1 e 2 da retificação de 04/11/2026. Figuras verificadas na V1, pp. 8, 9 e 11, e na V3, p. 26 (65 e 66). A 22 avalia o sentido figurado na manchete. Anulação da 23 registrada também para V2 nº 3, V3 nº 66 e V4 nº 45."
     }
   ]
 }

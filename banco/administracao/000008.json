@@ -1,0 +1,650 @@
+[
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-18",
+    "caderno": "V1",
+    "numero": 18,
+    "pagina": 8,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "B",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "Língua Portuguesa",
+    "assunto": "História do léxico",
+    "subassunto": "Do nome de uma planta à designação de um espaço urbano",
+    "comentarios": {
+      "A": "A origem latina explica a forma da palavra. O sentido urbano surgiu muito depois, a partir da história de ocupação de um morro no Rio de Janeiro.",
+      "B": "Em 1897, os combatentes viram a árvore em Canudos. De volta ao Rio, encontraram a mesma espécie no morro onde foram morar. O nome da planta passou a identificar o lugar e, depois, outras comunidades urbanas.",
+      "C": "O texto relaciona o baixo valor das favas a uma expressão de desprezo. Transferir essa explicação ao nome da comunidade confunde duas histórias do mesmo grupo de palavras.",
+      "D": "O elo entre os lugares é o nome popular da planta. A classificação botânica em latim aparece no verbete para identificar a espécie e não explica o nome do morro.",
+      "E": "O verbete descreve condições sociais de muitas comunidades. Essa descrição, por si só, não explica como o termo adquiriu um novo sentido no Brasil."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-favela-historia-toponimo",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Linguagens",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=8",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-78",
+        "caderno": "V2",
+        "numero": 78,
+        "pagina": 31,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "B"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-61",
+        "caderno": "V3",
+        "numero": 61,
+        "pagina": 24,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "B"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-40",
+        "caderno": "V4",
+        "numero": 40,
+        "pagina": 16,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "B"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-19",
+    "caderno": "V1",
+    "numero": 19,
+    "pagina": 8,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "A",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "Língua Portuguesa",
+    "assunto": "Semântica",
+    "subassunto": "Ampliação de sentido por contiguidade",
+    "comentarios": {
+      "A": "Os dois verbetes mostram que o sentido botânico permanece. A palavra ganhou outro uso quando a planta deu nome ao local onde crescia. Essa associação por proximidade é uma metonímia.",
+      "B": "Uma metáfora exigiria semelhança entre a árvore e a comunidade. O vínculo é espacial e o número de sentidos aumentou.",
+      "C": "O eufemismo suaviza uma expressão considerada desagradável. O relato explica a escolha do nome do lugar pela presença da árvore, sem indicar intenção de suavizar uma descrição.",
+      "D": "A hipérbole depende de exagero. Dar a um lugar o nome de uma planta ali encontrada não aumenta a intensidade de nenhuma característica.",
+      "E": "Árvore e comunidade não são conceitos opostos. Além disso, o dicionário registra os dois usos, o que afasta a ideia de restrição."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-favela-ampliacao-metonimia",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Linguagens",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=8",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-79",
+        "caderno": "V2",
+        "numero": 79,
+        "pagina": 31,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "A"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-62",
+        "caderno": "V3",
+        "numero": 62,
+        "pagina": 24,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "A"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-41",
+        "caderno": "V4",
+        "numero": 41,
+        "pagina": 16,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "A"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-20",
+    "caderno": "V1",
+    "numero": 20,
+    "pagina": 8,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "C",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "Geografia",
+    "assunto": "Geopolítica das Américas",
+    "subassunto": "Estatuto territorial de Porto Rico e representação eleitoral",
+    "comentarios": {
+      "A": "Em 1898, pelo Tratado de Paris, a Espanha cedeu Porto Rico aos Estados Unidos. A sequência proposta começa com uma independência que não ocorreu em 1889.",
+      "B": "Quem se muda de Porto Rico para um estado dos EUA realiza uma migração interna. Entre os imigrantes internacionais nos EUA, o maior grupo em 2024 era o de nascidos no México.",
+      "C": "Porto Rico é um território não incorporado dos EUA. Seus habitantes têm cidadania americana, mas a ilha não escolhe delegados para o Colégio Eleitoral. A restrição na eleição geral depende do domicílio eleitoral. Um porto-riquenho com domicílio em um estado pode votar se cumprir os requisitos locais.",
+      "D": "A CELAC reúne 33 países latino-americanos e caribenhos. Porto Rico não ingressou como Estado membro em 2021, portanto o exemplo não sustenta o alegado afastamento.",
+      "E": "A Guarda Costeira dos EUA mantém uma base em San Juan. O erro é interpretar essa presença como relação de dependência entre dois países soberanos. A defesa do território cabe ao próprio governo federal americano."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-porto-rico-cidadania-eleicao",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Ciências Humanas",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=8",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-80",
+        "caderno": "V2",
+        "numero": 80,
+        "pagina": 31,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "C"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-63",
+        "caderno": "V3",
+        "numero": 63,
+        "pagina": 24,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "C"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-42",
+        "caderno": "V4",
+        "numero": 42,
+        "pagina": 16,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "C"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-21",
+    "caderno": "V1",
+    "numero": 21,
+    "pagina": 9,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "A",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "História",
+    "assunto": "América colonial",
+    "subassunto": "Leitura de séries de produção e organização da mineração de prata",
+    "comentarios": {
+      "A": "Em 1600–1624, Potosí ainda liderava por cerca de 10 toneladas. No intervalo seguinte, a Nova Espanha já produzia cerca de 40 a mais. O quadro ajuda a explicar a inversão ao relacionar custos técnicos e trabalho compulsório nos Andes à expansão de empresas e redes comerciais no México.",
+      "B": "A mita, que obrigava comunidades indígenas a fornecer trabalhadores, foi intensificada no fim do século XVI. A coerção persistiu mesmo quando a produção andina caiu.",
+      "C": "A queda começou enquanto os mineiros ainda usavam a amálgama. O encarecimento do mercúrio, insumo dessa técnica, ajuda a explicar o aumento dos custos.",
+      "D": "Os dois centros pertenciam ao império espanhol. A expansão da produção mexicana mostra que a perda de liderança de uma região não permite concluir que todo o sistema entrou em colapso.",
+      "E": "As jazidas forneciam o minério, mas a escala de extração dependia também de capital e organização. O quadro associa o avanço mexicano à diversificação das empresas e das redes de comércio."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-prata-potosi-nova-espanha",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Ciências Humanas",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=9",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-01",
+        "caderno": "V2",
+        "numero": 1,
+        "pagina": 2,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "A"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-64",
+        "caderno": "V3",
+        "numero": 64,
+        "pagina": 25,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "A"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-43",
+        "caderno": "V4",
+        "numero": 43,
+        "pagina": 17,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "A"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-22",
+    "caderno": "V1",
+    "numero": 22,
+    "pagina": 10,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "E",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "Língua Portuguesa",
+    "assunto": "Interpretação de texto jornalístico",
+    "subassunto": "Sentido figurado e descrição técnica da fluidificação de uma carga",
+    "comentarios": {
+      "A": "Uma leitura literal exigiria que os grãos derretessem. A reportagem descreve a redução do atrito pela água e não menciona temperatura de fusão.",
+      "B": "A água facilita o deslocamento dos grãos entre si. A mobilidade do conjunto não demonstra que cada grão tenha passado do estado sólido ao líquido.",
+      "C": "Numa solução homogênea, o soluto se dispersa em escala molecular ou iônica. Aqui ainda há partículas sólidas e água nos espaços entre elas.",
+      "D": "O título não sugere uma passagem pelo estado gasoso. A hipótese de evaporação seguida de condensação acrescenta duas transformações sem apoio no relato.",
+      "E": "O desenho mostra a carga se deslocando para um lado do porão. O título chama de líquido o material que escoa como tal, embora os grãos continuem sólidos. A comparação implícita explica o sentido figurado."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-manchete-minerio-sentido-figurado",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Linguagens",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=10",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-02",
+        "caderno": "V2",
+        "numero": 2,
+        "pagina": 3,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "E"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-65",
+        "caderno": "V3",
+        "numero": 65,
+        "pagina": 26,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "E"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-44",
+        "caderno": "V4",
+        "numero": 44,
+        "pagina": 18,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "E"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-24",
+    "caderno": "V1",
+    "numero": 24,
+    "pagina": 11,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "A",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "História",
+    "assunto": "África medieval",
+    "subassunto": "A agricultura, a criação de animais e a pesca sustentavam as famílias, enquanto o ouro alimentava o comércio de longa distância. O mansa intervinha nessa economia diversificada ao controlar as minas e os caminhos das caravanas.",
+    "comentarios": {
+      "A": "Para identificar a diversidade econômica, observe de que viviam as famílias, da agricultura à pesca. Para identificar a intervenção política, observe quem controlava as minas e as rotas do ouro. As duas pistas apontam para o papel do mansa em uma economia diversificada.",
+      "B": "O transporte de alimentos pelas caravanas não comprova fome. As viagens de ida e volta, com mercadorias diferentes, evidenciam a circulação de riquezas.",
+      "C": "A Europa aparece como destino de parte do ouro. Comprar a mercadoria não dava aos europeus o governo do Mali, e a extensão das rotas contradiz a ideia de comércio apenas local.",
+      "D": "O acesso às mercadorias variava com a renda. O contraste entre a variedade adquirida pelos ricos e o acesso dos camponeses sobretudo ao sal evidencia desigualdade.",
+      "E": "O grande número de agricultores informa a ocupação da população. A principal riqueza comercial vinha do ouro, cujas rotas estavam sob a autoridade do soberano."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-mali-mansa-ouro-caravanas",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Ciências Humanas",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=11",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-04",
+        "caderno": "V2",
+        "numero": 4,
+        "pagina": 4,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "A"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-67",
+        "caderno": "V3",
+        "numero": 67,
+        "pagina": 27,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "A"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-46",
+        "caderno": "V4",
+        "numero": 46,
+        "pagina": 19,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "A"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-25",
+    "caderno": "V1",
+    "numero": 25,
+    "pagina": 11,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "C",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "História",
+    "assunto": "Mundo helenístico",
+    "subassunto": "Sincretismo e legitimação política no Egito ptolemaico",
+    "comentarios": {
+      "A": "Ísis continua reconhecível mesmo quando recebe vestes gregas. Esse exemplo mostra a permanência de uma deusa egípcia em uma representação transformada.",
+      "B": "A dinastia de origem macedônica governava uma população de tradição egípcia. Promover cultos compartilhados podia legitimar seu poder, por isso é excessivo excluir interesses políticos.",
+      "C": "Um egípcio podia reconhecer em Serápis traços de Osíris, enquanto um grego o associava a Zeus. A mesma imagem oferecia referências familiares aos dois grupos e facilitava a integração religiosa.",
+      "D": "A mudança na indumentária de Ísis e a associação de divindades antes distintas são evidências concretas de transformação cultural.",
+      "E": "A forma artística pode mudar sem apagar a função religiosa. Mesmo vestida à maneira grega, Ísis conserva seu papel materno na tríade."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-egito-ptolomaico-serapis-sincretismo",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Ciências Humanas",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=11",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-05",
+        "caderno": "V2",
+        "numero": 5,
+        "pagina": 4,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "C"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-68",
+        "caderno": "V3",
+        "numero": 68,
+        "pagina": 27,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "C"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-47",
+        "caderno": "V4",
+        "numero": 47,
+        "pagina": 19,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "C"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-26",
+    "caderno": "V1",
+    "numero": 26,
+    "pagina": 11,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "E",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "Geografia",
+    "assunto": "Cartografia cultural",
+    "subassunto": "Representação do território e transmissão oral da memória luba",
+    "comentarios": {
+      "A": "Os caminhos representados dizem respeito às migrações e às jornadas de governantes luba. A tábua não pretende reconstruir uma rede de comunicação da Antiguidade clássica.",
+      "B": "As contas permitem reconhecer posições e percursos. O significado depende do saber de quem narra, e o texto não apresenta uma proporção fixa entre medidas da tábua e distâncias reais.",
+      "C": "O rio é uma referência no território junto com árvores e residências. A presença de água não transforma a peça em carta náutica para localizar ilhas.",
+      "D": "Os lugares sagrados fazem parte da memória local. Sua inclusão não estabelece vínculo com técnicas gregas nem reduz a representação a uma narrativa religiosa.",
+      "E": "Na imagem, sequências de contas formam caminhos. Ao percorrê-las, o narrador identifica lugares e recupera episódios da história dos reis. A tábua articula orientação espacial e memória coletiva."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-lukasa-cartografia-memoria-luba",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Ciências Humanas",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=11",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-06",
+        "caderno": "V2",
+        "numero": 6,
+        "pagina": 4,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "E"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-69",
+        "caderno": "V3",
+        "numero": 69,
+        "pagina": 27,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "E"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-48",
+        "caderno": "V4",
+        "numero": 48,
+        "pagina": 19,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "E"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-27",
+    "caderno": "V1",
+    "numero": 27,
+    "pagina": 12,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "A",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "Literatura",
+    "assunto": "Poesia portuguesa do século XX",
+    "subassunto": "Paisagem e crítica à ditadura em Geografia, de Sophia de Mello Breyner Andresen",
+    "comentarios": {
+      "A": "Os dois primeiros versos opõem a degradação do mundo à clareza encontrada na terra. Lida no contexto da ditadura, a transparência da natureza oferece um critério ético para julgar a opressão política.",
+      "B": "A primeira pessoa mostra quem vive a experiência. O juízo sobre o mundo logo na abertura dá ao poema uma dimensão que ultrapassa o isolamento individual.",
+      "C": "A imagem final do navio que parte sem o sujeito lírico sugere separação. Falta no poema qualquer celebração da conquista de territórios ou da missão colonial portuguesa.",
+      "D": "A paisagem acolhe o sujeito, mas o contraste com o mundo degradado mantém a tensão histórica. Ler a contemplação como simples fuga elimina esse contraste.",
+      "E": "Terra, vento e mar situam a busca do sujeito por si mesmo. O poema não descreve costumes de uma região nem compara a vida rural à modernização das cidades."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-sophia-geografia-paisagem-critica",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Linguagens",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=12",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-07",
+        "caderno": "V2",
+        "numero": 7,
+        "pagina": 5,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "A"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-70",
+        "caderno": "V3",
+        "numero": 70,
+        "pagina": 28,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "A"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-49",
+        "caderno": "V4",
+        "numero": 49,
+        "pagina": 20,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "A"
+      }
+    ]
+  }
+]
