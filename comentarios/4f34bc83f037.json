@@ -1,0 +1,68 @@
+{
+ "4f34bc83f037-24": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A II, Ctrl+I, põe em itálico. Não desfaz.",
+   "B": "Errada. A III, Ctrl+X, recorta. E falta o negrito.",
+   "C": "Certa. Ctrl+Z desfaz, Ctrl+N põe em negrito, e Ctrl+T seleciona tudo no Word em português.",
+   "D": "Errada. A III, Ctrl+X, recorta. Não seleciona tudo.",
+   "E": "Errada. Ctrl+T seleciona tudo. Não desfaz a ação."
+  },
+  "em": "2026-12-29"
+ },
+ "4f34bc83f037-25": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Pega só B4 e E4. Ficam de fora C4 e D4.",
+   "B": "Errada. Falta o sinal de igual, e a conta está montada errada.",
+   "C": "Errada. Falta o sinal de igual, e as células são da linha 2.",
+   "D": "Certa. Faz a média das notas 1 e a das notas 2, e depois a média das duas: (6 + 7,5) ÷ 2 = 6,75.",
+   "E": "Errada. Com E$4, a linha fica presa. Arrastando de F2, não chegaria a 4."
+  },
+  "em": "2026-12-29"
+ },
+ "4f34bc83f037-38": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Faltariam 25 pessoas.",
+   "B": "Errada. 185 é o total de quem gosta de algum piso, sem os 10 que não escolheram nenhum.",
+   "C": "Certa. 120 + 90 + 50 − 30 − 40 − 20 + 15 = 185. Com os 10 de nenhum, são 195.",
+   "D": "Errada. Soma os três tipos de novo e conta gente duas vezes.",
+   "E": "Errada. 375 é a soma de tudo, sem tirar as repetições."
+  },
+  "em": "2026-12-29"
+ },
+ "4f34bc83f037-39": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A III também está correta.",
+   "B": "Errada. A I também está correta: a reta começa em 180.",
+   "C": "Errada. A II é falsa: 330 ÷ 5 = 66 inclui a diária.",
+   "D": "Certa. A diária é R$ 180,00 (I). O metro custa (330 − 180) ÷ 5 = R$ 30,00. Com R$ 540,00, são 360 ÷ 30 = 12 m² (III).",
+   "E": "Errada. A II é falsa: o metro quadrado custa R$ 30,00."
+  },
+  "em": "2026-12-29"
+ },
+ "4f34bc83f037-43": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 1,10² = 1,21, ou 21% em dois meses.",
+   "B": "Errada. 1,12² = 1,2544, cerca de 25%.",
+   "C": "Certa. 1,20² = 1,44, exatamente 44%.",
+   "D": "Errada. 22% é a metade de 44%. Isso seria juro simples.",
+   "E": "Errada. 1,28² passa de 1,63, ou 63%."
+  },
+  "em": "2026-12-29"
+ },
+ "4f34bc83f037-44": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A caixa custaria menos de R$ 20,00, e ela custava R$ 128,00.",
+   "B": "Errada. R$ 0,64 é o preço de março, com x = 5.",
+   "C": "Errada. R$ 1,28 é o preço de abril, com x = 6.",
+   "D": "Errada. R$ 1,56 não corresponde a nenhum mês da função.",
+   "E": "Certa. Maio é x = 7: 2⁷ = R$ 128,00 a caixa. 128 ÷ 50 = R$ 2,56."
+  },
+  "em": "2026-12-29"
+ }
+}
