@@ -5,7 +5,8 @@
     "000003.json",
     "000004.json",
     "000005.json",
-    "000006.json"
+    "000006.json",
+    "000007.json"
   ],
   "ids": [
     "inep-enem-2024-regular-d2-azul7-115",
@@ -57,7 +58,17 @@
     "fuvest-usp-2026-f2-d2-b03",
     "fuvest-usp-2026-f2-d2-f01",
     "fuvest-usp-2026-f2-d2-f02",
-    "fuvest-usp-2026-f2-d2-f03"
+    "fuvest-usp-2026-f2-d2-f03",
+    "fuvest-usp-2026-f2-d2-q01",
+    "fuvest-usp-2026-f2-d2-q02",
+    "uerj-ve-2017-f2-biologia-01",
+    "uerj-ve-2017-f2-biologia-02",
+    "uerj-ve-2017-f2-biologia-03",
+    "uerj-ve-2017-f2-biologia-04",
+    "uerj-ve-2017-f2-biologia-05",
+    "uerj-ve-2017-f2-biologia-06",
+    "uerj-ve-2017-f2-biologia-07",
+    "uerj-ve-2017-f2-biologia-08"
   ],
   "pendencias": [
     {
@@ -136,26 +147,66 @@
       ],
       "resultadoOficial": "Anulado",
       "motivo": "Anulação confirmada na página 1 dos quatro gabaritos do Inep. Nenhuma alternativa válida. Na revisão editorial, a razão entre a energia necessária e a fornecida é 168/126 ≈ 1,33, acima do limite físico para o aquecimento descrito."
+    },
+    {
+      "ano": 2025,
+      "edicao": "2026",
+      "banca": "FUVEST",
+      "instituicao": "USP",
+      "etapa": "2ª fase · 2º dia",
+      "caderno": "B-W · compilação oficial das disciplinas específicas",
+      "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-prova.pdf",
+      "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-respostas-esperadas-quimica.pdf",
+      "paginaGabarito": 4,
+      "compartilhada": false,
+      "formato": "discursiva",
+      "status": "pendente",
+      "origemComentarios": "Arcos Lab · comentário editorial",
+      "conferidoEm": "2026-12-29",
+      "id": "fuvest-usp-2026-f2-d2-q03",
+      "area": "medicina",
+      "numero": 3,
+      "codigoQuestao": "Q03",
+      "pagina": 40,
+      "disciplina": "Química",
+      "assunto": "Equilíbrio químico e ligações químicas",
+      "subassunto": "Hidrólise do dicloroisocianurato, equilíbrio do hipoclorito e geometria do NCl₃",
+      "correta": null,
+      "comentarios": {},
+      "idCanonico": "fuvest-usp-2026-f2-d2-hipoclorito-dicloroisocianurato-ncl3",
+      "areasCompativeis": [
+        "medicina"
+      ],
+      "idioma": "pt-BR",
+      "procedencia": "FUVEST · Vestibular USP 2026 · aplicação em 15/12/2025 · prova de disciplinas específicas e respostas esperadas oficiais",
+      "referenciaOriginal": "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-prova.pdf#page=40",
+      "referenciaGabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-respostas-esperadas-quimica.pdf#page=4",
+      "origemResposta": "Respostas esperadas da FUVEST, questão 03. Conferência visual incompleta.",
+      "carreira": "111 Medicina",
+      "fonteCarreira": "https://www.fuvest.br/wp-content/uploads/fuvest2026_guia-carreiras.pdf#page=9",
+      "equivalencias": [],
+      "referenciaFolhaRespostas": "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-prova.pdf#page=41",
+      "motivo": "O texto do caderno e a extração textual das respostas estão disponíveis. Falta conferir visualmente a fórmula da folha de respostas na p. 41 e os desenhos da resolução na p. 4 do gabarito. Rever os três subitens e concluir os comentários antes de liberar."
     }
   ],
   "retomada": {
-    "ano": 2025,
-    "edicao": "2026",
-    "banca": "FUVEST",
-    "instituicao": "USP",
-    "etapa": "2ª fase · 2º dia",
-    "caderno": "B-W · compilação oficial das disciplinas específicas",
-    "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-prova.pdf",
-    "carreira": "111 Medicina",
-    "fonteCarreira": "https://www.fuvest.br/wp-content/uploads/fuvest2026_guia-carreiras.pdf#page=9",
-    "disciplina": "Química",
-    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-respostas-esperadas-quimica.pdf",
-    "ultimaQuestao": "F03",
-    "proximaQuestao": "Q01",
-    "fimBloco": "Q03",
+    "ano": 2016,
+    "edicao": "2017",
+    "banca": "UERJ",
+    "instituicao": "UERJ",
+    "etapa": "2ª fase · Exame Discursivo",
+    "caderno": "Biologia",
+    "prova": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/provas/2017_ED_Biologia.pdf",
+    "gabarito": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/padrao_resposta/2017_ED_PR_Biologia.pdf",
+    "disciplina": "Biologia",
+    "carreira": "Medicina (UERJ-RIO)",
+    "fonteCarreira": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/ed_2017/edital/Manual_2fase_2017_03edital.pdf#page=5",
+    "ultimaQuestao": 8,
+    "proximaQuestao": 9,
+    "proximaPagina": 11,
+    "fimBloco": 10,
     "intervalosAnterioresSemRegistro": [],
-    "observacao": "Conferir Q01 a Q03. A carreira 111 recebe as três primeiras questões de cada disciplina B-F-G-Q. B01–B03 e F01–F03 já cadastradas. Reservar Geografia comum para Administração, sinalizando o uso em Medicina quando pertinente. ENEM regular 2024, Natureza, concluído com a anulada fora do treino. Depois de Química, priorizar o caderno de Ciências Biológicas e Saúde da Unicamp e alternar com Unesp, UERJ e outros vestibulares.",
-    "proximaPagina": 38
+    "observacao": "Concluir Biologia 09–10 da UERJ 2017 e buscar o caderno de Química da mesma carreira. Revisar a figura de Q03 da FUVEST 2026 antes de liberar. Priorizar também Ciências Biológicas e Saúde da Unicamp quando houver caderno e respostas oficiais acessíveis, depois Unesp e outras instituições. Reservar disciplinas comuns fora de Natureza para Administração."
   },
   "idsCanonicos": {
     "inep-enem-2024-regular-d2-azul7-115": "inep-enem-2024-regular-d2-cn-ameba-citocalasina",
@@ -207,7 +258,17 @@
     "fuvest-usp-2026-f2-d2-b03": "fuvest-usp-2026-f2-d2-pesqueira-chuvas-milho-caatinga",
     "fuvest-usp-2026-f2-d2-f01": "fuvest-usp-2026-f2-d2-pipoca-arrasto-velocidade-terminal",
     "fuvest-usp-2026-f2-d2-f02": "fuvest-usp-2026-f2-d2-particula-alfa-alcance-campo-eletrico",
-    "fuvest-usp-2026-f2-d2-f03": "fuvest-usp-2026-f2-d2-stirling-conversao-energia-solar"
+    "fuvest-usp-2026-f2-d2-f03": "fuvest-usp-2026-f2-d2-stirling-conversao-energia-solar",
+    "fuvest-usp-2026-f2-d2-q01": "fuvest-usp-2026-f2-d2-cal-calcario-emissao-co2",
+    "fuvest-usp-2026-f2-d2-q02": "fuvest-usp-2026-f2-d2-acafrao-extracao-safranal-crocetina",
+    "uerj-ve-2017-f2-biologia-01": "uerj-ve-2017-f2-biologia-endossimbiose-mitocondrias",
+    "uerj-ve-2017-f2-biologia-02": "uerj-ve-2017-f2-biologia-ancestralidade-y-mtdna-daltonismo",
+    "uerj-ve-2017-f2-biologia-03": "uerj-ve-2017-f2-biologia-fitoplancton-produtividade-oxigenio",
+    "uerj-ve-2017-f2-biologia-04": "uerj-ve-2017-f2-biologia-adh-diabetes-insipidus",
+    "uerj-ve-2017-f2-biologia-05": "uerj-ve-2017-f2-biologia-moluscos-adaptacoes",
+    "uerj-ve-2017-f2-biologia-06": "uerj-ve-2017-f2-biologia-golfinhos-termorregulacao",
+    "uerj-ve-2017-f2-biologia-07": "uerj-ve-2017-f2-biologia-monoxido-carbono-hipoxia",
+    "uerj-ve-2017-f2-biologia-08": "uerj-ve-2017-f2-biologia-yellowstone-lobos-erosao"
   },
   "equivalencias": {
     "inep-enem-2024-regular-d2-amarelo5-91": "inep-enem-2024-regular-d2-azul7-115",
@@ -402,6 +463,39 @@
         "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-respostas-esperadas-fisica.pdf"
       ],
       "observacao": "O Guia de Carreiras, p. 9, indica B-F-G-Q para Medicina (111). A capa da compilação determina as três primeiras questões de cada disciplina para essa combinação. B01 e B02 na p. 3, B03 na p. 5, F01 e F02 na p. 10 e F03 na p. 12. Respostas esperadas de 15/12/2025 nas páginas 2 a 4 de cada disciplina. O acervo oficial não indica retificação dessas respostas. A retificação dos gabaritos de 26/11/2025 refere-se à primeira fase."
+    },
+    "fuvest-usp-2026-f2-d2-q01-q03": {
+      "conferidoEm": "2026-12-29",
+      "fonte": "https://www.fuvest.br/acervo-vestibular-2026/",
+      "fonteCarreira": "https://www.fuvest.br/wp-content/uploads/fuvest2026_guia-carreiras.pdf#page=9",
+      "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-prova.pdf",
+      "gabaritos": [
+        "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-respostas-esperadas-quimica.pdf"
+      ],
+      "observacao": "Química da carreira 111. Q01 e Q02 na p. 38, com respostas nas pp. 2 e 3. Q03 fora do treino até revisão visual. O acervo indica retificação de 26/11/2025 na primeira fase e mantém as respostas das disciplinas específicas de 15/12/2025."
+    },
+    "uerj-ve-2017-f2-biologia-01-08": {
+      "conferidoEm": "2026-12-29",
+      "fonte": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2017/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+      "fonteCarreira": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/ed_2017/edital/Manual_2fase_2017_03edital.pdf#page=5",
+      "prova": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/provas/2017_ED_Biologia.pdf",
+      "gabaritos": [
+        "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/padrao_resposta/2017_ED_PR_Biologia.pdf"
+      ],
+      "paginaGabarito": 1,
+      "fonteComplementar": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/28.pdf",
+      "observacao": "Medicina (UERJ-RIO), Biologia com peso 2 e Química com peso 1. Itens 01–08 nas pp. 3–10 do caderno de 11/12/2016. Figuras e tabela verificadas também nas pp. 8–13 da Revista Eletrônica da UERJ. Padrão oficial do arquivo do exame, sem retificação localizada para esses itens."
+    },
+    "inep-enem-2024-regular-d2-cn-91-135": {
+      "conferidoEm": "2026-12-29",
+      "gabaritos": [
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf"
+      ],
+      "paginaGabarito": 1,
+      "observacao": "Revalidadas as respostas de 44 questões e as 132 equivalências. Mantida a anulação do item 129 azul, 102 amarelo, 100 cinza e 124 verde."
     }
   }
 }
