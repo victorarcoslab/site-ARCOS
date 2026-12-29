@@ -1,4 +1,180 @@
 {
+ "9e4461a475bf-1": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O texto diz \"não há um truque, mas dois\". Ou seja, existem truques.",
+   "B": "Certa. O primeiro é a arbitrariedade do signo: a ligação convencional entre som e sentido. O segundo é o uso infinito de meios finitos.",
+   "C": "Errada. O sonar é o truque dos morcegos, e o rastro, o dos salmões.",
+   "D": "Errada. A memorização ajuda a aprender as palavras, mas não é um dos dois princípios. As notícias são só um exemplo.",
+   "E": "Errada. O jogo e as charadas mostram como seria difícil adivinhar o sentido pela forma."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-2": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O original diz \"não são apenas\" estimulantes. Aqui se nega que as frases estimulem a memória.",
+   "B": "Errada. Também nega que estimulem a memória, o que muda o sentido.",
+   "C": "Certa. \"Não se limitam a estimular\" equivale a \"não são apenas estimulantes\", e a informação final foi mantida.",
+   "D": "Errada. Perde a correção de ideia marcada por \"na verdade\" e troca \"deixando\" por \"dando autorização\".",
+   "E": "Errada. Diz que as frases \"não são estimulantes da memória\", quando o texto diz que são isso e mais."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-4": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A base é o verbo \"arremessar\", e não um adjetivo.",
+   "B": "Errada. Na parassíntese, os dois elementos entram juntos. Aqui existe \"consolável\" sem o prefixo, então não houve entrada simultânea.",
+   "C": "Errada. A base é o adjetivo \"prática\", e não um advérbio.",
+   "D": "Certa. As duas vêm de adjetivo mais sufixo \"-dade\": capaz, capacidade; possível, possibilidade.",
+   "E": "Errada. A derivação regressiva forma substantivo a partir de verbo, como \"ataque\". \"Comunicar\" é o próprio verbo."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-6": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O texto conta a lenda, mas não diz que ela esteja correta.",
+   "B": "Errada. Os mitos são citados como tentativas de entender o Universo, e não como meio de salvar línguas.",
+   "C": "Errada. O texto lamenta a extinção e a chama de \"má notícia\".",
+   "D": "Errada. A Sibéria é só o exemplo dos tofas. Não é a causa do problema mundial.",
+   "E": "Certa. A primeira frase resume: quando a língua morre, somem com ela culturas, mitologias e conhecimentos."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-7": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Os idosos ainda lembram algumas palavras, mas o texto não diz que contaram a lenda.",
+   "B": "Errada. A especialista da Califórnia só explica como começa a morte de um idioma.",
+   "C": "Errada. A Unesco aparece com a estimativa de línguas que vão desaparecer.",
+   "D": "Errada. As narrativas míticas é que são tentativas de entender o Universo. Não foi assim que a lenda ficou conhecida.",
+   "E": "Certa. O texto diz: \"graças a registros antigos da história\"."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-8": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A afirmativa II é falsa, então nem todas estão corretas.",
+   "B": "Certa. I: \"conhecerão\" tem a última sílaba forte (futuro), e \"passaram\", a penúltima (passado). III: o til marca o som nasal.",
+   "C": "Errada. A II é falsa: \"bretão\" e \"ancião\" são oxítonas, e o til não é acento de tonicidade.",
+   "D": "Errada. A I também é verdadeira.",
+   "E": "Errada. A II é falsa, e falta a I."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-9": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A II é falsa: em \"E a lenda tofa?\", o \"e\" só introduz a pergunta e retoma o assunto. Não indica oposição.",
+   "B": "Errada. A III está certa, mas a II não.",
+   "C": "Errada. A I é falsa: a vírgula separa itens de uma lista, e não orações.",
+   "D": "Certa. Ainu, bretão e kanoê aparecem no texto como línguas menores, em contraste com japonês, francês e português.",
+   "E": "Errada. As duas são falsas."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-10": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A primeira afirmativa é verdadeira: \"eles\" retoma \"tofas\".",
+   "B": "Errada. Erra só no final: \"japonês\", \"francês\" e \"português\" têm o mesmo sufixo \"-ês\".",
+   "C": "Errada. \"Silenciar\" e \"sumir\" têm sentido parecido no texto, e não oposto.",
+   "D": "Errada. A primeira é verdadeira, e a quarta é falsa.",
+   "E": "Certa. \"Eles\" são os tofas (V). Os verbos não são opostos (F). Século e décadas são proparoxítonas (V). \"Sabemos\" é primeira pessoa do plural do presente (F). O sufixo é o mesmo (V)."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-11": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A II e a III são falsas.",
+   "B": "Errada. A III é falsa: o texto 4 só tem palavras. A IV também: um é ilustração, e o outro, versículo bíblico.",
+   "C": "Errada. Intratextualidade é um autor retomar a própria obra. Não é o caso.",
+   "D": "Certa. O texto 3 imita a estrutura do versículo \"Ainda que eu falasse as línguas...\". Isso é intertextualidade.",
+   "E": "Errada. As três afirmativas são falsas."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-12": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Ainda que\" abre uma oração subordinada concessiva: mesmo falando outras línguas, sem o português nada seria.",
+   "B": "Errada. \"Sem a minha Língua Portuguesa\" não tem verbo, então não é oração.",
+   "C": "Errada. O sujeito é \"eu\", primeira pessoa. E \"seria\" é futuro do pretérito do indicativo.",
+   "D": "Errada. \"Nada\" e \"tudo\" são pronomes indefinidos, e não definidos.",
+   "E": "Errada. O \"eu\" pode ser qualquer falante do português que se identifique com a frase."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-14": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O texto 3 valoriza a língua portuguesa. O texto 4 diz que sem amor nada vale.",
+   "B": "Errada. No texto 4, as línguas servem de exemplo. O tema é o amor.",
+   "C": "Errada. O texto 4 usa comparação, com a palavra \"como\", e o texto 3 não traz metáfora equivalente.",
+   "D": "Errada. O texto 4 tem linguagem figurada: a pessoa sem amor é comparada a metal que soa e a sino.",
+   "E": "Errada. No texto 4, a expressão se refere às línguas dos homens e dos anjos."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-15": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. \"Mas a língua dos anjos\" cria oposição onde havia soma, e \"mais\" foi usado no lugar de \"mas\".",
+   "B": "Errada. \"Sendo a língua dos anjos\" iguala as duas línguas, o que o texto não faz.",
+   "C": "Errada. \"Mais que a língua dos anjos\" cria uma comparação que não existe no original.",
+   "D": "Errada. \"Também que\" não indica concessão, e \"igual à língua dos anjos\" muda a ideia.",
+   "E": "Certa. \"Mesmo que\" mantém a concessão, \"mais\" mantém a soma, e \"mas\" marca o contraste com a falta de amor."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-16": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Com 200 kg/m³, os 10 m³ só guardariam 2.000 kg.",
+   "B": "Errada. Com 100 kg/m³, caberiam 1.000 kg, menos do que se produz em um dia.",
+   "C": "Certa. São 1.500 × 3 = 4.500 kg em 5 × 2.000 L = 10 m³. Dividindo: 450 kg/m³.",
+   "D": "Errada. 4 toneladas por m³ é muito mais do que o mínimo necessário.",
+   "E": "Errada. Com 360 kg/m³, caberiam 3.600 kg, e são 4.500 kg."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-17": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A segunda é falsa: sustentabilidade pede uso responsável dos recursos, e não incentivo ao consumo deles.",
+   "B": "Errada. A primeira é verdadeira: a vantagem da proposta inclui o menor impacto ambiental, e não só o preço.",
+   "C": "Certa. A compra sustentável pode custar mais (V). Não se incentiva o gasto de recursos (F). Há coerência com o dever do Estado (V) e ganhos futuros (V).",
+   "D": "Errada. A segunda é falsa, e as duas últimas são verdadeiras.",
+   "E": "Errada. Inverte tudo: a segunda é justamente a única falsa."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-18": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A II e a IV são falsas.",
+   "B": "Certa. A III descreve o passivo ambiental, e a V repete a ordem de prioridade do art. 9º da lei.",
+   "C": "Errada. A II é falsa: o ciclo de vida inclui também a disposição final. A IV também é falsa.",
+   "D": "Errada. A I é falsa: na reciclagem o material é transformado, e na reutilização, não.",
+   "E": "Errada. A V está certa, mas a I não."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-19": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. VoIP quer dizer voz sobre o protocolo da Internet. É a tecnologia das ligações pela rede.",
+   "B": "Errada. O DNS traduz nomes de sites em endereços numéricos.",
+   "C": "Errada. O IMAP serve para ler e-mails no servidor.",
+   "D": "Errada. O ADSL é uma forma de conexão à Internet pela linha telefônica.",
+   "E": "Errada. O TCP/IP é o conjunto de protocolos em que a Internet inteira funciona."
+  },
+  "em": "2026-12-29"
+ },
  "9e4461a475bf-20": {
   "resposta": "D",
   "motivos": {
@@ -9,5 +185,269 @@
    "E": "O item IV está certo, mas o III não, porque =TOTAL(D3:D13) não soma o intervalo no Excel."
   },
   "em": "2026-12-28"
+ },
+ "9e4461a475bf-22": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A II é falsa: o índice remissivo usa as entradas marcadas no texto, e não um estilo chamado \"Entrada\".",
+   "B": "Errada. A III é falsa: o Word não tem índice com a primeira linha de cada seção. O sumário usa os estilos de título.",
+   "C": "Errada. As duas são descrições incorretas.",
+   "D": "Errada. Só a IV está certa nesse grupo.",
+   "E": "Certa. A nota de rodapé vai numerada no pé da página (I), e o índice de ilustrações usa as legendas das imagens (IV)."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-23": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. De 76 para 63,4 mil, a queda foi de 12,6 mil, cerca de 16,6%, e não 16,2%.",
+   "B": "Errada. 169,5 mil mais 3% dá cerca de 174,6 mil, abaixo de 180 mil.",
+   "C": "Certa. Em 2015: 74,6 + 160,7 = 235,3 mil. Em 2016: 76 + 157 = 233 mil. O total caiu.",
+   "D": "Errada. A primeira parte serve, mas as privadas foram de 98,8 para 169,5 mil, alta de cerca de 71,6%.",
+   "E": "Errada. 169,5 ÷ 63,4 dá cerca de 2,7 alunos na privada para cada um na pública."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-24": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. R$ 960.000,00 é só o gasto com os 160 trabalhadores.",
+   "B": "Errada. R$ 1.000.000,00 é só o gasto com os 100 km.",
+   "C": "Errada. A soma dos dois gastos passa desse valor.",
+   "D": "Errada. O valor é maior que a soma dos gastos.",
+   "E": "Certa. Trabalhadores: 40 × (100 ÷ 20) × (120 ÷ 150) = 160. Custo: 160 × 6.000 + 100 × 10.000 = R$ 1.960.000,00."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-25": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Se x assinam as duas, T = 2,5x e E = 3x. A união é 4,5x = 450, então x = 100. A chance é 100 ÷ 500 = 20%.",
+   "B": "Errada. 30% seriam 150 pessoas, e só 100 assinam as duas.",
+   "C": "Errada. 40% é a parte dos assinantes de T que também assina E, e não a parte do total.",
+   "D": "Errada. 50% seriam 250 pessoas, que é o total de assinantes de T.",
+   "E": "Errada. 60% seriam 300 pessoas, o total de assinantes de E."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-26": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A I é falsa: o dirigente só olhou a especialização, que é habilidade técnica.",
+   "B": "Errada. A I é falsa, porque nada se avaliou sobre as habilidades humanas de Pedro.",
+   "C": "Certa. Pedro tem conhecimento técnico (III), mas motivar e resolver conflitos pede habilidade humana (II).",
+   "D": "Errada. A III também está certa: a especialização mostra a habilidade técnica.",
+   "E": "Errada. A I não está correta."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-27": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A II é falsa: as decisões programadas são rotina, mais comuns no nível operacional.",
+   "B": "Certa. Decidir com razão é escolher o melhor meio para o fim (I). Decisões não programadas são novas, incertas e complexas (III).",
+   "C": "Errada. A II e a IV são falsas.",
+   "D": "Errada. A III está certa, mas a II não.",
+   "E": "Errada. A IV é falsa: programas de computador servem melhor às decisões repetidas, com regras claras."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-28": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A base da pirâmide é fisiológica, e a teoria de Herzberg é a dos dois fatores. X e Y é de McGregor.",
+   "B": "Errada. Trocou os autores: a pirâmide é de Maslow, e os dois fatores, de Herzberg.",
+   "C": "Errada. Troca os autores e ainda usa a teoria X e Y.",
+   "D": "Certa. Maslow: base fisiológica e topo de autorrealização. Herzberg: dois fatores, higiênicos e motivacionais.",
+   "E": "Errada. A base não é social, e o fator é higiênico, e não relacional."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-29": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Só a II está correta.",
+   "B": "Errada. A I é falsa: os papéis interpessoais são os de símbolo, líder e ligação.",
+   "C": "Errada. A I e a III são falsas: João lida com informação.",
+   "D": "Certa. Falar para fora é porta-voz. Repassar para dentro é disseminador. Buscar informação é monitor. São os papéis informacionais.",
+   "E": "Errada. Papel decisional é o de empreendedor, negociador ou quem distribui recursos."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-30": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Essa é a definição de tomada de preços. Registro de preço não é modalidade.",
+   "B": "Errada. Essa é a definição de convite.",
+   "C": "Errada. Essa é a definição de concurso.",
+   "D": "Errada. No leilão, vence o maior lance, e não o menor.",
+   "E": "Certa. É a definição de concorrência do art. 22, § 1º, da Lei nº 8.666/1993."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-32": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A segunda é verdadeira: o canal é o meio da mensagem.",
+   "B": "Certa. Só a quarta é falsa: o que distorce a mensagem é o ruído. Feedback é o retorno do receptor.",
+   "C": "Errada. Inverte todas as respostas.",
+   "D": "Errada. A quarta é falsa, porque confunde feedback com ruído.",
+   "E": "Errada. Quatro das cinco afirmativas são verdadeiras."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-33": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A 2 é falsa: o PPA é regionalizado e trata de despesas de capital. A 4 é falsa: o relatório sai até 30 dias após cada bimestre.",
+   "B": "Errada. A primeira é verdadeira: as três leis são de iniciativa do Executivo.",
+   "C": "Errada. A quarta é falsa: a Constituição fala em bimestre e 30 dias.",
+   "D": "Errada. A segunda é falsa: o texto diz \"de forma regionalizada\", e não centralizada.",
+   "E": "Errada. A quarta é falsa, e a primeira, a terceira e a quinta são verdadeiras."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-34": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Não só o ambiente físico: ergonomia, ambiente psicológico e saúde também fazem parte.",
+   "B": "Errada. Os ambientes físico e psicológico também contam.",
+   "C": "Certa. A higiene do trabalho cuida do ambiente físico, do ambiente psicológico, da ergonomia e da saúde ocupacional.",
+   "D": "Errada. O ambiente psicológico e a saúde ocupacional também entram.",
+   "E": "Errada. A saúde ocupacional é só um dos quatro aspectos."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-35": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Recrutar e selecionar é agregar pessoas (I). Gestão do conhecimento é desenvolver pessoas (III).",
+   "B": "Errada. Nem todas: benefícios são do processo de recompensar, e avaliar desempenho é do processo de aplicar.",
+   "C": "Errada. A II é falsa: benefícios e incentivos são do processo de recompensar pessoas.",
+   "D": "Errada. Deixa de fora a III, que é correta, e inclui a II e a IV, que são falsas.",
+   "E": "Errada. A IV é falsa: a avaliação de desempenho faz parte do processo de aplicar pessoas."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-36": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O item I está errado.",
+   "B": "Errada. O item III também está correto.",
+   "C": "Errada. O item II também está correto.",
+   "D": "Certa. Repetem o art. 165, § 5º: orçamento de investimento das empresas (II) e da seguridade social (III).",
+   "E": "Errada. O I é falso: o orçamento fiscal inclui as fundações mantidas pelo Poder Público."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-37": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A lei fala em vantagens pecuniárias permanentes, e não em despesas.",
+   "B": "Errada. A pensão alimentícia por decisão judicial é justamente a exceção permitida.",
+   "C": "Errada. Gratificações e adicionais podem ser incorporados nos casos e condições da lei.",
+   "D": "Errada. As indenizações não se incorporam para nenhum efeito.",
+   "E": "Certa. É o art. 47 da Lei nº 8.112/1990: 60 dias para quitar o débito."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-38": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O princípio é a isonomia, e o instrumento é o convocatório.",
+   "B": "Certa. Completa o art. 3º da Lei nº 8.666/1993: isonomia, vantajosa, sustentável, impessoalidade, convocatório.",
+   "C": "Errada. A lei fala em isonomia e em proposta mais vantajosa, e não econômica.",
+   "D": "Errada. Só isonomia e impessoalidade estão certas. O desenvolvimento é sustentável.",
+   "E": "Errada. O começo e a quarta lacuna estão trocados: isonomia vem primeiro, e impessoalidade, depois."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-39": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A advertência é uma das sanções da lei.",
+   "B": "Errada. A lei não fixa multa de 50%. A multa é a prevista no edital ou no contrato.",
+   "C": "Certa. Advertência (V). A multa não tem esse valor na lei (F). A suspensão é de até dois anos, e não três (F). A inidoneidade está descrita corretamente (V).",
+   "D": "Errada. A última também é verdadeira.",
+   "E": "Errada. A primeira também é verdadeira."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-42": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Só a III é falsa. As outras seguem a Lei de Arquivos e as regras do Conarq.",
+   "B": "Errada. A III é falsa: guarda definitiva por valor histórico é do arquivo permanente.",
+   "C": "Errada. A I, a II e a V também estão corretas.",
+   "D": "Errada. Inclui a III, que confunde arquivo intermediário com permanente.",
+   "E": "Errada. A III não está correta."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-43": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Essa é a descrição do planejamento operacional.",
+   "B": "Errada. O operacional é de curto prazo.",
+   "C": "Errada. É o contrário: o estratégico orienta o tático.",
+   "D": "Errada. A diretoria define o plano, mas a execução envolve a organização inteira.",
+   "E": "Certa. O estratégico é amplo, genérico, de longo prazo e vale para toda a organização."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-44": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A I é falsa: padrão culto não quer dizer linguagem rebuscada.",
+   "B": "Certa. O texto oficial é impessoal (II) e conciso, com o máximo de informação no mínimo de palavras (III).",
+   "C": "Errada. A I é falsa, porque o texto oficial deve ser simples e claro.",
+   "D": "Errada. A II também está correta.",
+   "E": "Errada. A I não está correta."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-45": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A presunção de legitimidade diz que os atos são tidos como legais. Não justifica deixar de atender.",
+   "B": "Errada. Só a II está correta.",
+   "C": "Certa. O serviço não pode parar porque um servidor mudou de turno. A secretaria não garantiu a continuidade.",
+   "D": "Errada. Controle ou tutela é a fiscalização de um órgão sobre as entidades ligadas a ele.",
+   "E": "Errada. A II está certa, mas a I não."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-48": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. São indenizações (V). A mudança deve ser permanente (F). A gratificação natalina não serve de base para vantagens (V). Mandato eletivo não gera ajuda de custo (F). A licença é de até três meses (F).",
+   "B": "Errada. A segunda é falsa: a lei exige mudança de domicílio em caráter permanente.",
+   "C": "Errada. A quarta é falsa: a lei nega a ajuda de custo nesse caso.",
+   "D": "Errada. A primeira é verdadeira, e a última é falsa, pois a lei fala em até três meses.",
+   "E": "Errada. A primeira é verdadeira, e a segunda e a quarta são falsas."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-49": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A I é falsa: o interesse público não está escrito no caput do art. 37.",
+   "B": "Errada. A I é falsa. Os princípios do caput são cinco: legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+   "C": "Errada. A III está certa, mas a I não.",
+   "D": "Certa. Presunção de legitimidade e veracidade (II) e imperatividade (III) são atributos do ato administrativo.",
+   "E": "Errada. A I é a única falsa."
+  },
+  "em": "2026-12-29"
+ },
+ "9e4461a475bf-50": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A remoção está bem definida, e o prazo para entrar em exercício é de 15 dias.",
+   "B": "Certa. Só a quarta é falsa: depois da posse, o prazo para entrar em exercício é de 15 dias. Trinta dias é o prazo da posse.",
+   "C": "Errada. A primeira é verdadeira: o servidor responde nas três esferas.",
+   "D": "Errada. A segunda, a terceira e a quinta também são verdadeiras.",
+   "E": "Errada. A primeira e a última são verdadeiras."
+  },
+  "em": "2026-12-29"
  }
 }
