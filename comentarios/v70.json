@@ -1,0 +1,981 @@
+{
+"v70-1": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "A frase original põe a preferência pelo sorteio como ideia principal e o orgulho como concessão. Aqui as duas ideias são só somadas, e o “mesmo sabendo” dá mais certeza à trapaça.",
+"B": "Troca as posições: o orgulho vira a ideia principal e a crença no sorteio vira a concessão. E dá a trapaça como certa.",
+"C": "“Meu pai trapaceou” afirma o que o original trata só como possibilidade (“possa ter trapaceado”). E a ideia principal passa a ser o orgulho.",
+"D": "Cria uma relação de causa que não existe no original: acreditar no sorteio não é o motivo do orgulho.",
+"E": "Certa. “Contudo” equivale a “mas”, “ainda que” equivale a “embora” e “a fim de me agradar” equivale a “para me agradar”. A trapaça continua como possibilidade."
+}
+},
+"v70-2": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "O sentido é figurado, e não denotativo: nome não tem peso. E as aspas marcam distância, não concordância.",
+"B": "Certa. “Tão pesado” era o que os outros da família diziam do nome. As aspas mostram que a avaliação não é do narrador.",
+"C": "“Pesado” não suaviza nada, então não é eufemismo. E foi ele mesmo quem escolheu o nome.",
+"D": "“Pesado” é palavra comum da língua, não uma palavra nova.",
+"E": "A expressão dá uma opinião sobre o nome, não explica o que ele significa."
+}
+},
+"v70-4": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. A chance de azul é 3/4 (três letras) e a de vermelha é 1/4 (uma letra). E = −[3 · (3/4) · (log₂ 3 − 2) + (1/4) · (−2)] = −(9/4) log₂ 3 + 9/2 + 1/2 = 5 − (9/4) log₂ 3.",
+"B": "Daria um número negativo, perto de −3,5, e a entropia não pode ser negativa.",
+"C": "Esse valor não tem log₂ 3, que aparece ao calcular log₂ (3/4) e não se cancela.",
+"D": "Falta somar o 5, que vem de 9/2 (do log₂ 4) e de 1/2 (da letra vermelha), e o sinal do termo com log₂ 3 é negativo.",
+"E": "Os valores inteiros só aparecem quando as chances são potências de 1/2. Aqui há 3/4, e o resultado é cerca de 1,43."
+}
+},
+"v70-5": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "Marca sódio com cloro, bromo e iodo como metálica, mas metal com halogênio forma ligação iônica.",
+"B": "Marca, por exemplo, sódio com sódio como covalente. Átomos de metal entre si formam ligação metálica.",
+"C": "Está tudo trocado: metais entre si como covalente, metal com halogênio como metálica e halogênios entre si como iônica.",
+"D": "Quase certa, mas marca sódio com potássio, sódio com cálcio e potássio com cálcio como iônica. Metais diferentes também formam ligação metálica.",
+"E": "Certa. Metal com metal (Na, K, Ca) é ligação metálica. Metal com halogênio é iônica. Halogênio com halogênio (Cl, Br, I) é covalente."
+}
+},
+"v70-6": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "É o contorno de três lados inteiros, 3 · 12 = 36 m. Faltam o meio lado norte (6 m) e a rampa.",
+"B": "Não dá nem a trilha no chão, que tem 3,5 · 12 = 42 m, e ainda falta a rampa.",
+"C": "É o perímetro completo da base, 4 · 12 = 48 m. O percurso usa só três lados e meio, mais a rampa.",
+"D": "Soma ao caminho menos do que a rampa mede. Só no chão são 42 m, e a rampa tem cerca de 19 m, não 12 m.",
+"E": "Certa. 864 = (l² · 18)/3 dá l² = 144 e lado de 12 m. Na trilha são 3,5 · 12 = 42 m. A rampa é o apótema: √(18² + 6²) = √360 ≈ 19 m. Total: 61 m."
+}
+},
+"v70-7": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Ele usou cos π = −1, que é o certo: por isso o “− cos π” virou “+ 1”.",
+"B": "O enunciado limita x ao intervalo de 0 a 2π, com o 2π de fora. Não há infinitas voltas a considerar.",
+"C": "Ele considerou isso mesmo, mas está certo: sen (π/2) = 1. Não é esse o erro.",
+"D": "Certa. sen (2x) = sen (x + x) = 2 sen x cos x, e ele escreveu só 2 sen x. Faltou o cosseno, e com ele aparecem também x = π/3 e x = 5π/3.",
+"E": "O erro não é ter respostas demais. A equação certa tem quatro soluções: 0, π/3, π e 5π/3."
+}
+},
+"v70-8": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto não pede a norma culta como exigência na escola. Fala no direito de aprender as formas de prestígio.",
+"B": "O texto diz que a sociedade recebe as formas de modo diferenciado. Não diz que a escola deve mostrar preconceito.",
+"C": "Certa. O texto pede respeito às “peculiaridades linguístico-culturais” e afirma o “direito inalienável de aprender as variantes de prestígio”.",
+"D": "O texto não chama essas formas de erros. São maneiras diferentes de dizer a mesma coisa.",
+"E": "O texto não fala em permitir erros. Quer que os alunos aprendam as formas de prestígio para que as portas não se fechem."
+}
+},
+"v70-9": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Durkheim quer uma moral justificada só pela razão, “sem invocar princípios religiosos”.",
+"B": "Durkheim não trata, no trecho, da educação das mulheres. Esse é o tema de Nísia Floresta.",
+"C": "Certa. Os dois ligam a escola à moral e à civilização: ela integra a pessoa aos valores da sociedade para que possa contribuir com ela.",
+"D": "É o contrário: Nísia Floresta quer as mulheres em igualdade de condições, e Durkheim fala em socializar as novas gerações.",
+"E": "Nísia Floresta critica o péssimo estado da educação brasileira, e Durkheim fala em solidariedade com a humanidade. Nenhum defende a superioridade da nação."
+}
+},
+"v70-10": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Usa o rótulo para justificar a exclusão da artista. É essa visão que o debate decolonial critica.",
+"B": "Ela participou do grupo de Solano Trindade, no Embu, ligado à cultura negra. Não foi uma produção isolada nem sem diálogo com o seu tempo.",
+"C": "Reconhecimento póstumo não é imediato nem contínuo. E o sistema de arte do país não teve essa tradição inclusiva.",
+"D": "Certa. Os rótulos “primitivista” e “ingênua” medem a obra pelo padrão europeu e apagam a construção estética e o sentido político que Schenberg já apontava.",
+"E": "O elogio de um crítico não prova que a crítica era neutra. Se os critérios fossem suficientes, esses artistas não teriam ficado à margem."
+}
+},
+"v70-11": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "O foco das duas obras é a educação da mulher. Nenhuma tem como centro a defesa forte da abolição e do ensino da população negra.",
+"B": "A parte sobre Martha está certa, mas o Opúsculo defende a educação da mulher, e não uma reforma da política brasileira.",
+"C": "Nísia Floresta defende a formação intelectual e moral das mulheres, e não o ensino de uma profissão para a independência econômica.",
+"D": "As obras não tratam o campo como lugar da emancipação. Martha vive num cortiço, na cidade.",
+"E": "Certa. O Opúsculo cobra dos políticos a educação da mulher. Em Memórias de Martha, o estudo é a saída da protagonista para deixar o cortiço."
+}
+},
+"v70-12": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Caminho de pedras não é um livro sobre a legalização do divórcio. E As meninas se passa na ditadura militar, não na Era Vargas.",
+"B": "Quem rompe com a família tradicional em Caminho de pedras é Noemi, a protagonista, e não Angelita.",
+"C": "Nos dois romances, a militância abre às personagens uma vida fora dos papéis tradicionais. Ela não aparece como simples controle sobre as mulheres.",
+"D": "Certa. Noemi, na militância de esquerda, e as três moças de As meninas, na ditadura, vivem a política também no amor, na família e nos costumes.",
+"E": "Noemi não busca subir na vida: rompe o casamento e entra na militância. E Lorena vive um amor por um homem casado, sem apego à instituição do casamento."
+}
+},
+"v70-13": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "De 2019 para 2020, a taxa dos homens caiu 5,0 pontos (73,6 para 68,6) e a das mulheres caiu 7,3 pontos (54,6 para 47,3).",
+"B": "Houve queda no meio do período: de 53,4 em 2022 para 52,3 em 2023.",
+"C": "Certa. De 2020 para 2021 a taxa das mulheres passou de 47,3 para 52,3, um aumento de 5 pontos. É o maior de toda a série.",
+"D": "Em 2012 a diferença foi de 74,5 − 51,9 = 22,6 pontos.",
+"E": "O maior valor foi 54,6, em 2019, antes da pandemia."
+}
+},
+"v70-14": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "O mapa mostra no Sul muita gente com renda de até meio salário-mínimo. Isso é falta de segurança social, não rendas maiores.",
+"B": "O cadastro mostrado reúne pessoas com renda mensal de até meio salário-mínimo, e não acima de um.",
+"C": "O comércio é uma parte pequena das barras. E emprego qualificado não explicaria um cadastro de baixa renda.",
+"D": "A indústria concentra os de menor escolaridade. E o mapa mostra vulnerabilidade alta, não reduzida.",
+"E": "Certa. O Sul tem os maiores números no cadastro de baixa renda, e a indústria, que no Sul emprega muitos imigrantes em frigoríficos, concentra os de pouca escolaridade e baixo salário."
+}
+},
+"v70-15": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto diz que o processo vem de décadas antes das plataformas e fala em controle, não em trabalho cooperativo.",
+"B": "Certa. O texto fala em décadas de flexibilização que “se materializam nas plataformas digitais”, com eliminação de direitos e custos passados ao trabalhador.",
+"C": "O texto critica a eliminação de direitos. Não a apresenta como libertação.",
+"D": "O processo não nasceu da regulação das plataformas. Ele a antecede e vai além delas.",
+"E": "O texto não fala em aumento da renda do trabalhador, e sim em transferência de riscos e custos."
+}
+},
+"v70-16": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "É o oposto de uma escala fixa: o trabalhador só é chamado, e pago, quando há serviço.",
+"B": "Filantropia é trabalho sem fins de lucro. O texto trata de exploração e de pagamento por peça.",
+"C": "Híbrido é o trabalho parte presencial, parte remoto. O texto não trata disso.",
+"D": "O texto fala em eliminação de direitos, o contrário de proteção legal.",
+"E": "Certa. <i>Just-in-time</i> quer dizer “na hora certa”: o trabalhador fica à disposição e só é usado e pago conforme a demanda."
+}
+},
+"v70-17": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Empregados com carteira são quase 40 milhões. Empregadores e autônomos somados ficam perto de 30 milhões.",
+"B": "É o contrário: sem carteira ganham cerca de R$ 2.400 e autônomos sem CNPJ cerca de R$ 2.100, menos que os R$ 3.100 de quem tem carteira.",
+"C": "É o emprego formal que garante mais direitos, como férias, 13º e FGTS. Os gráficos também não medem proteção social.",
+"D": "Certa. Empregador com CNPJ tem o maior rendimento, perto de R$ 9.000, mas são poucos: pouco mais de 4 milhões, contra dezenas de milhões de empregados.",
+"E": "Os autônomos com CNPJ ganham mais, mas são poucos: perto de 7 milhões, contra 19 milhões sem CNPJ e quase 40 milhões com carteira."
+}
+},
+"v70-18": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "Em 1 semana são 200 · 1,1 = 220 mil usuários.",
+"B": "Em 3 semanas são 200 · 1,331 ≈ 266 mil. Ainda não chega a 300 mil.",
+"C": "Em 4 semanas são 200 · 1,4641 ≈ 293 mil. Falta pouco, mas não ultrapassa.",
+"D": "No fim da 4ª semana o número ainda é de cerca de 293 mil.",
+"E": "Certa. (1,1)^{t} > 1,5 leva a t > log 1,5 / log 1,1. log 1,5 = log 3 − log 2 = 0,4771 − 0,3010 = 0,1761 e log 1,1 = 0,0414. Então t > 4,25 semanas."
+}
+},
+"v70-19": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "A assinatura na nota é a do próprio artista, Cildo Meireles, e não a do presidente do Banco Central.",
+"B": "Valer zero ironiza a perda de valor do dinheiro. Em 1978 a inflação era alta e estava subindo.",
+"C": "Certa. No lugar dos heróis oficiais aparecem um indígena e um homem encolhido no canto de uma parede, pessoas que a sociedade costuma deixar de fora.",
+"D": "Uma nota de valor zero não compra nada. A obra usa isso para questionar o valor do dinheiro, e não para igualar arte e moeda.",
+"E": "A obra é uma crítica. A nota de valor zero denuncia a exclusão dessas pessoas, e não uma inclusão feita pelo regime militar."
+}
+},
+"v70-20": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O fim dos <i>corregimientos</i> e das <i>encomiendas</i> é a mudança. Os trabalhos forçados, o recrutamento e as “caçadas e matanças” são o que continua.",
+"B": "O texto não trata da participação dos indígenas na independência.",
+"C": "O autor não vê melhora. Diz que “o sofrimento que lhe provocamos” já bastaria para condenar os republicanos.",
+"D": "Ele não justifica a exclusão: culpa a própria República, dizendo “nós o conservamos na ignorância e na servidão”.",
+"E": "O recrutamento aparece como mais uma violência (“o envilecemos no quartel”), e não como participação a valorizar."
+}
+},
+"v70-21": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto fala em aliança que podia interessar aos próprios indígenas, e não em submissão total.",
+"B": "Certa. Entregar os filhos ao ensino dos padres podia criar alianças, e o ensino das crianças virou um meio de relacionamento entre os dois lados.",
+"C": "O texto diz que “é difícil determinar ao certo” qual era essa imagem.",
+"D": "O texto não fala em preparar indígenas para cargos ou para a administração da colônia.",
+"E": "O autor mostra outra dimensão além da religiosa: a construção de alianças."
+}
+},
+"v70-22": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "A charge não apoia o marco temporal. A pobreza da família desmente a fala do casal.",
+"B": "A oposição entre “eles” e “nossa cultura” não trata de disputa entre partidos. Mostra a distância social e o desprezo do casal.",
+"C": "A família está na rua, sem lugar próprio. Isso denuncia um problema, não mostra uma solução.",
+"D": "Certa. A fala diz “perfeitamente integrados”, mas o desenho mostra a família no chão, na calçada. O choque entre texto e imagem faz a crítica.",
+"E": "O casal não demonstra empatia. Ele questiona o direito dos indígenas a mais terras."
+}
+},
+"v70-23": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "O gráfico traz valores por ano, que não mostram ciclos de estação. E desmatamento é ação humana.",
+"B": "A área medida é de floresta madura nativa. Silvicultura é plantio de árvores para corte e não explica o dado.",
+"C": "De 1985 a 1999 as barras só ficam iguais ou caem, em degraus. Não há elevação.",
+"D": "Certa. As barras passam de mais de 1.000 km² por ano para menos de 200, e a linha de tendência cai ao longo de toda a série, mesmo com pequenas altas em alguns anos.",
+"E": "É o contrário: a tendência é de queda, e os últimos 10 anos estão entre os menores valores."
+}
+},
+"v70-24": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Nem o texto nem as imagens citam bases de pesquisa como causa do crescimento dos musgos.",
+"B": "NDVI e TCG medem a vegetação, não a radiação solar. E o avanço está ligado à mudança do clima, não a uma recomposição da flora.",
+"C": "Certa. Os musgos precisam de solo sem gelo e de temperaturas menos frias. O aumento forte da área verde, visível em 2016, indica aquecimento e menos gelo.",
+"D": "Os dados variam muito: de menos de 1 km² em 1986 a cerca de 12 km² em 2021.",
+"E": "Musgos dependem de umidade. Ar mais seco não favoreceria o esverdeamento, e o texto não fala do nível do mar."
+}
+},
+"v70-25": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "O tamanho da França é o da plataforma Ross inteira (“roughly the size of France”), e não o da área derretida.",
+"B": "Um corpo flutua quando o empuxo é igual ao peso. O texto diz que as plataformas deslocam “their own weight”.",
+"C": "Certa. O texto diz que elas “regulate the speed of glaciers on Antarctica’s land” e que “act to hold glaciers back”.",
+"D": "Três quartos é a parte do litoral cercada por elas. Em área, são “about 11%” da Antártida.",
+"E": "O texto usa Arquimedes justamente para explicar que o derretimento do gelo flutuante não muda o nível do mar."
+}
+},
+"v70-26": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O texto diz que hoje a energia geotérmica “meets a puny portion of humanity’s electricity and heating needs”. “Puny” é insignificante.",
+"B": "O texto aponta a dificuldade de perfurar quilômetros de rocha quente com segurança. Não fala em baixo custo.",
+"C": "É o contrário: ela é “carbon-free” e, ao contrário do sol e do vento, dá um fluxo constante de energia.",
+"D": "“Moon shots” é uma expressão para projetos ousados e incertos. Não tem relação com estudos sobre a Lua.",
+"E": "O texto não fala de uso na indústria. A limitação citada é a pouca exploração até hoje."
+}
+},
+"v70-27": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Morros testemunhos são restos de erosão. E o movimento no leste africano é de separação, não de deslize lateral entre placas.",
+"B": "Cuestas são relevos de erosão em rochas sedimentares. Isso não explica o calor do subsolo.",
+"C": "Certa. No leste da África a placa está se abrindo. A crosta fica fina, o magma sobe e forma-se o vale do <i>rift</i>, com muito calor perto da superfície.",
+"D": "Cânions são escavados por rios. A erosão não é fonte de calor interno.",
+"E": "Convergência forma cadeias como os Andes e o Himalaia. No Quênia as placas se afastam."
+}
+},
+"v70-28": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "Está milhares de vezes abaixo do valor. São 10⁷ mol de CO₂, e cada mol tem 44 g.",
+"B": "É o número de milhões de mols (10⁷ mol = 10 milhões), não a massa em toneladas.",
+"C": "Fica bem abaixo de 440. Só o carbono queimado já pesa 10⁷ · 12 g = 120 toneladas, e o CO₂ soma ainda o oxigênio.",
+"D": "280 é o valor de quem usa 28 g/mol, a massa do CO. O CO₂ tem 44 g/mol.",
+"E": "Certa. Energia: 30 · 10⁶ · 131 kJ = 3,93 · 10⁹ kJ. Dividindo por 393 kJ/mol, são 10⁷ mol de CO₂. Vezes 44 g/mol, dá 4,4 · 10⁸ g, ou 440 toneladas."
+}
+},
+"v70-29": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "O crédito vem de emissão evitada ou retirada do ar. Não é um pagamento obrigatório de países com menos floresta.",
+"B": "Crédito de carbono é uma unidade de negociação, não um processo de fotossíntese.",
+"C": "Certa. Cada crédito equivale a uma tonelada de CO₂, ou o equivalente em outros gases, que deixou de ir para a atmosfera. Qualquer país pode gerar créditos reduzindo emissões.",
+"D": "É o inverso: em geral, quem emite muito é que compra créditos de quem reduziu.",
+"E": "O que pode ter limite é a emissão de gases, não a quantidade de créditos."
+}
+},
+"v70-30": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Com diâmetro de 8 cm e altura de 5 cm cabem só cerca de 251 mL.",
+"B": "Certa. A menor altura vem com o maior diâmetro, 8 cm, ou raio de 4 cm. h = 350 / (π · 4²) ≈ 350 / 50,3 ≈ 7 cm.",
+"C": "Com 13 cm e a base mais larga caberiam cerca de 650 mL. Não é a menor altura.",
+"D": "Essa é a maior altura, com diâmetro de 5 cm: 350 / (π · 2,5²) ≈ 18 cm.",
+"E": "É mais alta até do que a lata mais fina permitida, que teria cerca de 18 cm."
+}
+},
+"v70-31": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "O NaOH é iônico e tem grande afinidade com a água. Não é hidrofóbico.",
+"B": "Certa. O NaOH se dissolve na água e neutraliza o ácido que ela contém. Sem o meio ácido, a oxidação do ferro é desfavorecida.",
+"C": "O NaOH não é agente oxidante da água, e não há redução que proteja o metal.",
+"D": "O NaOH é muito solúvel. A água não fica só acumulada sobre ele.",
+"E": "O sódio no NaOH já está oxidado, como Na⁺. Não pode atuar como metal de sacrifício."
+}
+},
+"v70-32": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O ácido aumenta a concentração de H⁺ e baixa o pH. O equilíbrio vai para a esquerda, e o CaCO₃ se dissolve.",
+"B": "Nesse sentido o CO₂ é produzido, não consumido.",
+"C": "Mais CO₂ leva o equilíbrio para a direita e forma mais calcário, com mais entupimento.",
+"D": "Com pH maior há menos H⁺, e o equilíbrio vai para a direita: forma-se mais calcário.",
+"E": "O ácido fornece H⁺, que participa da reação e é consumido. Catalisador não é consumido nem desloca o equilíbrio."
+}
+},
+"v70-33": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto diz que “o Brasil não tem gestão de resíduos”. Descarte alto não favorece a redução das emissões.",
+"B": "Certa. Junta os dados do texto: produção 60% maior, custo 36% menor e mais consumo. Isso explica o impacto e a necessidade de gerir a cadeia e os resíduos.",
+"C": "O algodão ocupa só 2,5% das áreas cultivadas. O aumento de 60% foi da produção de roupas.",
+"D": "O texto não fala em queda da produção de algodão. E os 44 quilos são o descarte por domicílio, não o consumo.",
+"E": "Os 11 bilhões de litros são usados na lavagem e no tingimento, e isso aumenta o impacto. Diluir veneno não acaba com a poluição."
+}
+},
+"v70-34": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "A cor escura vem de matéria orgânica dissolvida, sobretudo da decomposição da vegetação, e não de erosão nem das Terras Pretas de Índio.",
+"B": "Garimpo aumenta os sedimentos na água. As águas claras têm poucos sólidos por escoarem de terrenos antigos e pouco erodidos.",
+"C": "O texto apresenta a classe A como um subtipo natural das águas claras. Não a atribui a obras nem ao uso do solo em toda essa parte da bacia.",
+"D": "O tipo B fica entre as brancas e as pretas, com mais SIS e MOD, e aparece no mapa no sudoeste, não no Baixo Amazonas.",
+"E": "Certa. A erosão nos Andes solta muitos sedimentos, que os rios como o Solimões levam em suspensão. Daí a água barrenta, chamada de branca."
+}
+},
+"v70-35": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "O sensor de impacto está na parte baixa, e não na mais alta. E ele mede a força da corrida, não o tipo de material.",
+"B": "Certa. A corrida de detritos desce pelo fundo do vale. Medir ali o volume e a passagem, antes da rodovia e das casas, permite dar o alerta.",
+"C": "O pluviômetro está na parte mais alta. E só a chuva não basta para o alerta, por isso há vários sensores.",
+"D": "Os sonares estão na parte baixa e medem o nível dos rios, não a velocidade com que os detritos batem.",
+"E": "Cabo sensor registra a passagem e geofone mede a vibração. Nenhum informa do que é feita a corrida."
+}
+},
+"v70-36": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "É só a altura do equipamento.",
+"B": "Não corresponde às medidas. O desnível entre A e a linha do equipamento já é de 4,88 m.",
+"C": "Esse valor aparece para quem desconta do desnível a altura do equipamento, que não entra na conta.",
+"D": "Não soma de forma certa as duas partes: 4,88 m abaixo da linha do equipamento até A e 0,12 m até B.",
+"E": "Certa. O ponto A está 40 · 0,122 = 4,88 m abaixo do equipamento. Em B, a linha sobe 40 · 0,087 = 3,48 m, e o chão está 3,60 m abaixo dela, ou 0,12 m abaixo do equipamento. A diferença é 4,88 − 0,12 = 4,76 ≈ 4,80 m."
+}
+},
+"v70-37": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O centro do quadrado é (4, 4). O prédio de P fica à direita, a 10 m: centro (14, 4). Do centro do quadrado ao lado são 4 m, e então o raio é 10 − 4 = 6, e 6² = 36.",
+"B": "Usa 10 como raio e põe o centro longe demais. Os 10 m são a distância entre os centros.",
+"C": "O centro (8, 24) não fica à direita do quadrado. O prédio que toca P tem centro na altura y = 4.",
+"D": "Essa circunferência tem centro no vértice A, e não fora da praça.",
+"E": "O centro (4, 24) está acima do quadrado, a 20 m do centro dele, e o raio não é 10."
+}
+},
+"v70-38": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "As áreas urbanas do Centro-Oeste crescem com um agronegócio muito modernizado. O texto não cita expansão industrial nem reflorestamento.",
+"B": "O destaque do Censo foi o crescimento das cidades médias, e não das grandes metrópoles.",
+"C": "Certa. O texto informa a passagem de 84,4% para 87,4% e aponta “o crescimento das cidades médias” como a constatação importante.",
+"D": "A população rural caiu em todas as regiões. E os percentuais citados são de população urbana.",
+"E": "O texto destaca as cidades médias, de 100 mil a 500 mil habitantes, e não os pequenos municípios."
+}
+},
+"v70-39": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Os jardins ocuparam os grotões, áreas de baixada. O texto não fala em trocar cortiços por espaços de Mata Atlântica.",
+"B": "Certa. Dentistas, educadoras sanitárias e instrutoras cuidam da saúde e orientam os brinquedos: o lazer das crianças operárias passa a ser organizado e educativo.",
+"C": "São crianças que aprendem brincando. Não há ensino de profissão.",
+"D": "O texto não menciona religião nem caridade. Era uma ação pública da prefeitura.",
+"E": "Não era um programa escolar. E os valores citados são o cooperativismo e a consciência social, não o nacionalismo."
+}
+},
+"v70-40": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "O sorriso é a máscara do trabalho. Depois dele, cada um se fecha na própria vida, o que combina com a reserva de Simmel.",
+"B": "Certa. Cada um “procurando o seu mundo pessoal, a sua pequenina ilha” é a reserva que, para Simmel, garante “uma espécie de liberdade pessoal”.",
+"C": "Para Simmel, a desconfiança e a reserva são traços da vida na cidade grande em geral, e não só do comércio.",
+"D": "O recolhimento em casa não contradiz a vida nervosa da cidade. É uma reação a ela.",
+"E": "O embotamento aparece no contato da rua e do trabalho. Em casa, os empregados voltam a ser “individuais”."
+}
+},
+"v70-41": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto vai além do lazer: trata a festa como exercício de direitos.",
+"B": "O texto não fala em resistir a quem não gosta da folia nem valoriza o consumo.",
+"C": "O texto celebra os direitos conquistados. Não os critica.",
+"D": "Certa. O texto mostra o carnaval como expressão artística que afirma o direito à cidade, à liberdade de expressão e à voz de grupos silenciados.",
+"E": "O consumo aparece só de passagem, como direito cultural. O texto fala em união, não em acentuar diferenças."
+}
+},
+"v70-42": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O texto mostra o circo reunindo artistas de várias origens e mudando com a época. Ele segue incorporando elementos do seu tempo.",
+"B": "O texto aponta mudanças, como espaço delimitado e cobrança de entrada. O local não ficou igual ao dos séculos anteriores.",
+"C": "O circo chegou ao Brasil bem antes, no século XIX. E o circo novo aproveita elementos dos anteriores.",
+"D": "O circo se transforma sem deixar de ser circo. O texto não fala em nova arte com outro nome.",
+"E": "O circo sempre buscou divertir, unindo “o cômico e o dramático”."
+}
+},
+"v70-43": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Reconhece o acesso amplo e traz a crítica do texto: a espetacularização pode deixar em segundo plano a história e a reflexão sobre a obra.",
+"B": "Projeções são uma adaptação. O texto não diz que elas reconstroem com fidelidade a intenção do artista.",
+"C": "Dizer que não há prejuízo ignora a crítica do texto, que vê a obra virar decoração de “show de cabaré”.",
+"D": "A crítica citada fala da natureza da experiência estética. A alternativa toma partido sem responder aos problemas apontados.",
+"E": "O texto não diz que os museus tradicionais ficaram obsoletos. Leirner valoriza até um cartão-postal da obra."
+}
+},
+"v70-44": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "A pintura restitui o mundo visível. Não quer cobri-lo nem substituí-lo.",
+"B": "O texto diz o contrário: as deformações “deixem de ser visíveis por si mesmas”.",
+"C": "Certa. “O desenho deve então resultar da cor, se se quer que o mundo seja restituído em sua espessura.”",
+"D": "A pintura é uma mediação: usa cor, composição e desenho para mostrar o mundo.",
+"E": "A cor não serve para destacar as perspectivas. No texto, elas é que se formam por meio da cor."
+}
+},
+"v70-45": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "A ética protestante é tema de Weber sobre a Reforma, posterior a 1486.",
+"B": "O texto não fala em evolução nem em superioridade de um povo sobre outro.",
+"C": "O texto não trata de imortalidade, e sim de vontade e escolha.",
+"D": "Há referência divina: é o “ótimo Artífice”, Deus, quem fala com Adão. O homem está no centro sem que Deus saia de cena.",
+"E": "Certa. O homem não tem função fixa e define a si mesmo “pela decisão do arbítrio”. É a autonomia defendida pelo humanismo."
+}
+},
+"v70-46": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "O escultor usar um instrumento cortante não torna moderna uma obra barroca. A ligação é forçada.",
+"B": "A escultura barroca tem função religiosa e aproxima arte e divino. Não mostra o fim dessa ligação.",
+"C": "Certa. O Barroco une o corpo realista, em agonia, ao divino. No livro, a faca e o amor é que conduzem a ação, e as pessoas perdem os traços individuais.",
+"D": "O detalhe realista do corpo é próprio do Barroco, não um sinal de modernismo. E o estilo de Sophia é moderno, não um romantismo tardio.",
+"E": "No Barroco religioso o humano não vence o divino: os dois se unem na figura do Cristo. E o livro não anuncia um mundo sem Deus."
+}
+},
+"v70-47": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Não há enfrentamento: no poema a pessoa diz “viro o meu rosto”.",
+"B": "Não se trata de respeito a costumes, e sim de evitar encarar a própria morte.",
+"C": "Ninguém participa da morte do outro nos textos. A pessoa se afasta dela.",
+"D": "Certa. O eu lírico vira o rosto e chama a morte de “coisa inventada”. Heidegger fala em “constante tranquilização”, que encobre a morte.",
+"E": "A morte é percebida: ela passa “nos caixões de chumbo”. A pessoa a vê e desvia o olhar."
+}
+},
+"v70-48": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Mwando não se decepciona com o mundo: está “embasbacado” com a descoberta dele.",
+"B": "Certa. A serpente, a maçã e o Adão retomam o Gênesis: Mwando sai da inocência pelo desejo e fica dividido entre a paixão e a devoção.",
+"C": "A serpente representa a tentação que o atrai, e não um obstáculo vencido. E ele não está em paz.",
+"D": "O amor não o leva a uma elevação espiritual. Ele sente que é arrastado “para o abismo”.",
+"E": "Ele não procura outra religião. Sente a devoção que já tinha ser abalada pela paixão."
+}
+},
+"v70-49": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Tecidos, especiarias e porcelanas se espalharam e mudaram costumes dos povos ao longo das rotas, junto com as ideias.",
+"B": "O Direito Romano não se espalhou assim pelo Oriente, e a tradição oral não acabou ali.",
+"C": "As Cruzadas não levaram o cristianismo ao Extremo Oriente. Pelas rotas circularam sobretudo o budismo e o islamismo.",
+"D": "O papel é invenção chinesa, e o astrolábio foi aperfeiçoado no mundo islâmico. Em geral, esses saberes foram do Oriente para a Europa.",
+"E": "Pagodes e templos do Oriente têm tradições próprias. Não foram refeitos no padrão greco-romano."
+}
+},
+"v70-50": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto mostra continuidade, e não mudança abrupta. E o ensino era feito pelos ulemás, não por conta própria.",
+"B": "O texto não fala em fanatismo nem em líderes que exigiam submissão.",
+"C": "Nas escolas corânicas estudavam “os meninos”. E a circulação de gente mantinha a unidade da religião.",
+"D": "A peregrinação reunia povos do Sael, do norte da África e da Arábia. A origem dos fiéis era diversa, não homogênea.",
+"E": "Certa. Os ulemás e as escolas ampliavam o estudo do Alcorão, e as caravanas a Meca “criavam vínculos entre todo o mundo muçulmano”."
+}
+},
+"v70-51": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O texto cita “mais radicalização religiosa, conflitos internos”, refugiados e o aumento do “preconceito em relação a muçulmanos e árabes”.",
+"B": "O texto não fala em duas superpotências nem em ordem bilateral.",
+"C": "O texto não afirma que as alianças ocidentais se firmaram na região. Mostra ressentimento e conflito.",
+"D": "Não houve paz: as guerras geraram mais conflitos e deslocaram milhões de pessoas.",
+"E": "O texto não diz que o terrorismo acabou. Diz que a radicalização aumentou."
+}
+},
+"v70-52": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O mapa mostra o projeto de corredor turco-azerbaijano no sul, que ligaria o Azerbaijão à Turquia. Ele abre mais uma rota para petróleo, gás e comércio com a Europa.",
+"B": "O Azerbaijão não defende a Armênia: foi ele que atacou os armênios. O Irã se opõe ao corredor, não disputa reservas ali.",
+"C": "As bases aparecem espalhadas por vários países, e não só na Armênia. E a rota de Nagorno-Karabakh não escoa gás russo para a União Europeia.",
+"D": "A Turquia não é neutra: é aliada do Azerbaijão. E os dutos passam pela Geórgia, sem depender das passagens fechadas.",
+"E": "O corredor ainda é um projeto, e a ferrovia está fechada nesse trecho. A produção sai pelos dutos que passam pela Geórgia."
+}
+},
+"v70-53": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "A área marcada pertence à Guiana. Não houve invasão do norte do Brasil.",
+"B": "O Suriname não disputa essa área com a Venezuela, e ela não foi tomada por ele.",
+"C": "O rio Orinoco fica dentro da própria Venezuela. E o Acordo de Genebra, de 1966, prevê uma solução negociada, não uma anexação.",
+"D": "Não há acordo do Mercosul que mude esses limites. O Protocolo de Porto de Espanha apenas congelou a disputa por 12 anos.",
+"E": "Certa. A Venezuela reivindica Essequibo, a maior parte do território da Guiana. A alternativa se refere à arbitragem que deixou a área com o lado guianense."
+}
+},
+"v70-54": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto separa os dois: nos negócios privados há liberdade, e nos atos públicos, reverência às leis.",
+"B": "O discurso elogia o regime. E a democracia de Atenas era direta, não representativa.",
+"C": "É a visão de Péricles sobre Atenas. Outras cidades, como Esparta, tinham outros regimes e outras ideias.",
+"D": "Certa. Péricles diz que o governo de Atenas não copia os vizinhos e “é um exemplo para eles”.",
+"E": "O texto diz que o serviço público vai a quem se distingue, “como recompensa do mérito”. Em Atenas, mulheres, estrangeiros e escravizados não participavam."
+}
+},
+"v70-55": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Para n = 4, 2⁴ − 1 = 15, que não é primo.",
+"B": "Certa. O primeiro número perfeito é 6 (1 + 2 + 3). Os termos 6, 18, 54… são 6 vezes uma potência de 3, sempre múltiplos de 2.",
+"C": "28 é perfeito (1 + 2 + 4 + 7 + 14), mas 31 é primo: a soma dos seus divisores próprios é 1.",
+"D": "Para n = 4 o resultado é 8 · 15 = 120. Os divisores próprios de 120 somam 240, então ele não é perfeito.",
+"E": "As diferenças são 2, 4, 8, 16…, uma progressão geométrica de razão 2, e não aritmética."
+}
+},
+"v70-56": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. A cladística também compara características, mas usa as herdadas de um ancestral comum para montar as relações de parentesco.",
+"B": "A cladística agrupa por características compartilhadas, e não só pelas diferenças.",
+"C": "Evoluir não é ficar melhor. A evolução não tem uma direção de progresso.",
+"D": "É a ideia de herança de adaptações adquiridas, ligada a Lamarck, e não à classificação filogenética.",
+"E": "Características iguais também surgem por herança de um ancestral comum. São essas que a cladística usa."
+}
+},
+"v70-57": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "O óvulo da cachorra teve o núcleo retirado. O DNA do núcleo é que define as características, e ele veio do lobo.",
+"B": "Só 14 genes foram editados. As gerações seguintes não se aproximam sozinhas da espécie extinta.",
+"C": "As edições estão no DNA do núcleo de todas as células, inclusive das que formam os gametas. Elas passam para os filhos.",
+"D": "Certa. O núcleo veio de lobo moderno, com 20 modificações. Os filhotes são lobos modernos editados, e a prole herda esse genoma.",
+"E": "O genoma é quase todo de lobo moderno. A prole será de lobos com as características editadas."
+}
+},
+"v70-58": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. “Everyone expected the sharp vision of the James Webb Space Telescope to bring the answer into focus”: resolver a divergência das medidas.",
+"B": "O texto fala em medir melhor a expansão, não em trocar os métodos por novas equações.",
+"C": "A expectativa era tirar a dúvida, e não provar que uma das equipes estava certa.",
+"D": "O texto não fala em parâmetros inéditos. As equipes usam tipos de estrelas para medir.",
+"E": "A questão é a que velocidade o universo cresce, e não se ele crescerá para sempre."
+}
+},
+"v70-59": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "As medidas de Riess dão cerca de 8% acima da previsão do modelo. Elas o põem em dúvida.",
+"B": "O texto não menciona simulações de computador.",
+"C": "Certa. A equipe mede H₀ com observações de estrelas e compara com a previsão teórica. Daí surge a “Hubble tension”.",
+"D": "O dado do Webb confirmou “their earlier estimates”, ou seja, havia medidas anteriores, sem ele.",
+"E": "Eles não rejeitam as equações. O texto só diz que pode faltar algo no modelo."
+}
+},
+"v70-60": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Daria um buraco negro menos denso que o Sol, embora a mesma massa caiba num raio muito menor.",
+"B": "É a ordem de grandeza do raio do buraco negro, em metros (cerca de 4 · 10³), não da razão das densidades.",
+"C": "Fica perto da razão dos raios ao quadrado. O volume depende do raio ao cubo.",
+"D": "Certa. R_Sc = 2 · 10⁻¹⁰ · 2 · 10³⁰ / (9 · 10¹⁶) ≈ 4,4 · 10³ m. Com a mesma massa, a razão das densidades é (R_Sol / R_Sc)³ = (10⁹ / 4,4 · 10³)³ ≈ 10¹⁶.",
+"E": "Seria próximo da razão dos raios elevada à quarta potência. O expoente certo é 3."
+}
+},
+"v70-61": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Mais intensidade significa mais fótons e mais elétrons soltos, mas cada um com a mesma energia.",
+"B": "A área muda quantos elétrons podem sair, não a energia de cada um.",
+"C": "Certa. A energia cinética é hf menos a função trabalho. Com frequência maior, sobra mais energia para o elétron.",
+"D": "Com função trabalho maior, mais energia é gasta para soltar o elétron, e sobra menos.",
+"E": "Um fóton com menos energia deixa menos sobra, ou nem solta o elétron."
+}
+},
+"v70-62": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto diz que a decomposição produz calor. Precisar de um gatilho não a torna endotérmica.",
+"B": "Está trocado: o cloro é reduzido, de +5 para −1, e o oxigênio é oxidado, de −2 para 0.",
+"C": "O sal é estável à temperatura ambiente e só reage com um gatilho que aquece. Isso indica energia de ativação alta.",
+"D": "Certa. O calor liberado mantém a temperatura alta, e a reação segue sozinha até acabar o reagente.",
+"E": "O oxigênio é oxidado, mas o sódio não muda: continua Na⁺. Quem se reduz é o cloro."
+}
+},
+"v70-63": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "É a metade do valor certo. 27 g gerariam só cerca de 9 L de oxigênio, e são precisos 18 L.",
+"B": "Certa. São 1,2 · 15 = 18 L, ou 18/24 = 0,75 mol de O₂. Em 2 NaClO₃ → 2 NaCl + 3 O₂, isso pede 0,5 mol de clorato: 0,5 · 106 = 53 g.",
+"C": "80 g é o que dá usar 0,75 mol de clorato, como se a proporção fosse de 1 para 1. São 2 de clorato para 3 de O₂.",
+"D": "94 g dariam cerca de 32 L de oxigênio, bem mais do que os 18 L necessários.",
+"E": "119 g seria o resultado de inverter a proporção, com 3 de clorato para 2 de O₂."
+}
+},
+"v70-64": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "O que gera o erro é a produção de novos vírus, em qualquer célula infectada, e não a troca de espécie.",
+"B": "O texto não atribui a mutação à resposta imune. Ela ocorre por erro na cópia.",
+"C": "Certa. “Cada vez que um vírus infecta uma célula e novas unidades virais são produzidas, erros podem ocorrer.”",
+"D": "O contato com aves pode espalhar o vírus, mas não é ele que causa a mutação.",
+"E": "O texto não fala em antivirais. Remédios podem selecionar mutações, mas não são a única condição para elas."
+}
+},
+"v70-65": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "A proteção não passa por contato com o vacinado. É preciso receber a vacina ou ter a infecção.",
+"B": "A vacina não mata o mosquito. Ela prepara a defesa da pessoa.",
+"C": "Os vírus da vacina não mudam o material genético dos vírus selvagens.",
+"D": "Certa. Com muita gente imune, o vírus circula menos e há menos epidemias. Assim, quem não pode se vacinar também fica protegido.",
+"E": "Os anticorpos ficam no corpo de quem os produz. Não são lançados no ambiente."
+}
+},
+"v70-66": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto não fala em mudança do código genético. Fala em quantidade de proteínas e em marcas epigenéticas.",
+"B": "Certa. O estudo mediu mais de 3.000 proteínas e achou dois padrões: umas mudam e voltam ao normal na pausa, outras seguem mudadas.",
+"C": "A epigenética reforça a ideia de memória muscular: há respostas que “persist even after a break”.",
+"D": "As do metabolismo aeróbico voltaram ao estado inicial na pausa, então a mudança é reversível.",
+"E": "A proteômica foi o que tornou possível estudar as proteínas."
+}
+},
+"v70-67": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Uma parte das moléculas tem, por exemplo, ¹³C no lugar de ¹²C. São mais pesadas e mais raras, e geram picos menores à direita, separados por 0,5, já que a carga é 2.",
+"B": "Com carga 1 a massa apareceria perto de m/z 843, fora do gráfico.",
+"C": "O isótopo mais abundante forma o pico maior, em 421,722. Os outros são menos abundantes, como mostram as alturas.",
+"D": "A carga é a mesma para todas as moléculas. Ela muda a posição do pico, mas não cria massas diferentes.",
+"E": "Isótopos mais leves dariam picos à esquerda de 421,722. No gráfico, eles estão à direita."
+}
+},
+"v70-68": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Essa é a ideia que o texto chama de mito (“a myth”).",
+"B": "O texto não trata de hábitos formados na infância.",
+"C": "O texto não fala em prazer estético ligado à alimentação.",
+"D": "Certa. Há receptores no intestino, no fígado, no pâncreas e em outros órgãos. O intestino, por exemplo, avisa o cérebro quando percebe açúcar.",
+"E": "O açúcar é só um exemplo. Os receptores percebem “the presence of various molecules”."
+}
+},
+"v70-69": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto não diz quando o desenho foi feito nem que faltava base científica.",
+"B": "Certa. Ele media “the sensitivity of different areas”: certas partes percebem concentrações menores, mas todas percebem os sabores.",
+"C": "O estudo era sobre a sensibilidade da língua, e não sobre culturas.",
+"D": "O texto não fala em classificação química dos receptores no estudo de Hanig.",
+"E": "Hanig mediu a língua, que é periférica. O texto não cita resposta cerebral no estudo dele."
+}
+},
+"v70-70": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. A substância se liga ao receptor da célula gustativa. Isso vira sinal elétrico, que segue pelos nervos até o cérebro, onde o sabor é percebido.",
+"B": "O sinal vai para o cérebro. Não é uma corrente que estimula o músculo da língua.",
+"C": "O sinal é nervoso, e não hormonal. Salivar é uma resposta, não a percepção do sabor.",
+"D": "Quem recebe a substância primeiro são as células gustativas, que depois acionam os neurônios. O contato com eles não é direto.",
+"E": "Os receptores são ativados pelas substâncias do alimento, e não por hormônios digestivos."
+}
+},
+"v70-71": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Q1 é o maior de todos, porque clara e gema chegam a 100 °C. E o menor é Q3, não Q4.",
+"B": "Certa. Com 25 g de cada parte: Q3 = 25 · (3,8 · 45 + 3,1 · 45) ≈ 7,8 kJ; Q4 = 25 · (3,8 · 65 + 3,1 · 47) ≈ 9,8 kJ; Q2 = 25 · (3,8 · 77 + 3,1 · 62) ≈ 12,1 kJ; Q1 = 25 · (3,8 · 80 + 3,1 · 80) ≈ 13,8 kJ.",
+"C": "Põe Q1 como o menor, mas é nele que as duas partes mais esquentam.",
+"D": "Troca Q2 e Q4. No método 2 a clara chega a 97 °C e a gema a 82 °C, mais do que os 85 °C e 67 °C do método 4.",
+"E": "Q4 não é o menor: no método 3 as duas partes param em 65 °C. E Q2 não é maior que Q1."
+}
+},
+"v70-72": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "Fica abaixo da superfície da água, que está a 8 cm da base.",
+"B": "Uma queda de 0,2 cm dá só 0,2 m/s.",
+"C": "A queda seria de 2 cm, e a velocidade, √(2 · 10 · 0,02) ≈ 0,6 m/s.",
+"D": "A queda seria de 10 cm, e a velocidade, √2 ≈ 1,4 m/s.",
+"E": "Certa. v² = 2gh dá 4 = 20h, e a queda precisa ser de 0,2 m, ou 20 cm. Como D é medido desde a base, D = 20 + 8 = 28 cm."
+}
+},
+"v70-73": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "A 2 é estável, mas a 1 não. Nela, o fundo arredondado da concha está sobre a borda e escorrega para um dos lados.",
+"B": "A 2 é estável, mas a 4 não. Nela, a colher gira em torno do cabo e não volta.",
+"C": "A 3 é estável, mas a 1 não: na 1 a colher desce e se afasta da posição quando é empurrada.",
+"D": "A 3 é estável, mas a 4 não. O peso da concha, fora do apoio, tira a colher da posição.",
+"E": "Certa. Na 2, a curva da colher abraça a borda: qualquer desvio a faz subir, e o peso a traz de volta. Na 3, as pontas ficam abaixo do apoio, e a colher balança e volta, como um pêndulo."
+}
+},
+"v70-74": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "w = 2f, e não 2h: h vale 0 em x = 1, e w vale 4. Além disso, n(x) = −f(x + 4).",
+"B": "h(x) = f(x) − 2 está certo, mas m é f deslocada 3 para a esquerda: m(x) = f(x + 3).",
+"C": "w(x) = 2f(x) está certo, mas g é f encolhida na horizontal, ou seja, f(2x). f(x/2) esticaria o gráfico.",
+"D": "Certa. m(x + 1) leva o vértice de (−2, 2) para (−3, 2), e o sinal de menos o leva para (−3, −2), que é o de n. E f(2x) tem vértice em x = 0,5, que é o de g.",
+"E": "m(x) = f(x + 3) está certo, mas h é f deslocada 2 para baixo: h(x) = f(x) − 2."
+}
+},
+"v70-75": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Retas indicam velocidade constante. A bolinha acelera na queda e perde velocidade na subida.",
+"B": "Mostra a bolinha rápida no alto e lenta perto do chão, o contrário do que acontece.",
+"C": "Certa. A bolinha parte do repouso (curva plana), cai cada vez mais rápido, inverte o sentido no choque (bico) e sobe perdendo velocidade. São dois arcos de parábola.",
+"D": "Perto do chão a curva é arredondada, como se ela freasse aos poucos. O quique é uma mudança brusca.",
+"E": "É o gráfico de uma bolinha lançada do chão para cima. Aqui ela começa no alto."
+}
+},
+"v70-76": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "É a razão do som de 500 Hz (20 dB) para o limiar I₀, e não entre as duas frequências.",
+"B": "Certa. Em 8000 Hz são 50 dB, e em 500 Hz são 20 dB. A diferença de 30 dB é igual a 10 · log da razão, e então a razão é 10³.",
+"C": "Exigiria uma diferença de 40 dB. No gráfico ela é de 30 dB.",
+"D": "É a razão do som de 8000 Hz (50 dB) para o limiar I₀. Falta dividir pela intensidade em 500 Hz.",
+"E": "Pediria 60 dB de diferença, mais do que o maior nível do gráfico, que é 50 dB."
+}
+},
+"v70-77": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Corresponde a 25.000 Hz, acima do que o ouvido humano percebe e fora do exame.",
+"B": "Corresponde a 8000 Hz, justamente a pior resposta, com 50 dB.",
+"C": "Corresponde a cerca de 1450 Hz, onde o nível já é maior que o de 1000 Hz.",
+"D": "Certa. O menor valor de α, 15 dB, está em 1000 Hz. O comprimento de onda é 340 / 1000 = 0,34 m = 34 cm.",
+"E": "Corresponde a 425 Hz, onde o nível fica perto de 20 dB, maior que os 15 dB de 1000 Hz."
+}
+},
+"v70-78": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "O núcleo não veio de bactérias incorporadas, segundo a teoria. As organelas em questão são mitocôndrias e cloroplastos.",
+"B": "Esses ribossomos são da própria célula eucariótica. A evidência são os ribossomos parecidos com os de bactérias, dentro das organelas.",
+"C": "A parede das plantas é de celulose e não é organela. A das bactérias é de peptidoglicano.",
+"D": "O complexo de Golgi não tem DNA próprio nem origem em bactérias.",
+"E": "Certa. As mitocôndrias têm DNA próprio e circular, como o das bactérias. É um sinal de que vieram delas."
+}
+},
+"v70-79": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Os inimigos naturais aparecem em outro exemplo, o dos feijões. Rhoades viu mudanças nas folhas.",
+"B": "Certa. As árvores “had changed the chemistry of their leaves, to the detriment of the caterpillars”: a mudança prejudicou as lagartas.",
+"C": "O texto não fala em variedade das lagartas.",
+"D": "O solo não é citado como causa da recuperação da floresta.",
+"E": "As lagartas não morreram por oscilação natural, e sim pela mudança química das folhas."
+}
+},
+"v70-80": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto não trata do ciclo reprodutivo da vinha.",
+"B": "Polinizadores não são citados nesse caso.",
+"C": "O texto não fala em altitude.",
+"D": "Não há menção a fungos.",
+"E": "Certa. A vinha imita “the shape and color of nearby plants by a mechanism that’s not yet understood”. Não se sabe como ela faz isso."
+}
+},
+"v70-81": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "Moléculas polares se atraem mais entre si, o que em geral diminui a volatilidade.",
+"B": "O solo tem água, que é polar. Para se dissolver nela, a molécula precisa ser polar.",
+"C": "Baixa polaridade dificulta a dissolução na água do solo, em vez de facilitar.",
+"D": "Moléculas polares têm boa solubilidade em água. É por isso que se movem no solo, e não por baixa solubilidade.",
+"E": "Certa. Pelo ar, a molécula precisa evaporar com facilidade. A baixa polaridade enfraquece as atrações entre elas e aumenta a volatilidade."
+}
+},
+"v70-82": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "A liberação lenta dá tempo de a planta absorver. Com isso, sobra menos fósforo para a água.",
+"B": "O texto diz que esse vidro “apresenta solubilidade em água e no solo”.",
+"C": "Certa. Os nutrientes saem aos poucos, no ritmo em que a planta absorve. Sobra menos para a chuva levar ao lençol freático.",
+"D": "Liberar tudo rapidamente é o que fazem os fertilizantes comuns. O vidro libera de forma controlada.",
+"E": "Liberação mais rápida aumentaria a perda. A vantagem está em ser lenta."
+}
+},
+"v70-83": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Em 100 h dissolvem 730 mg de vidro. Desses, 19% são fosfato: 138,7 mg. Dividindo por 95 g/mol, dá 1,46 · 10⁻³ mol em 1 L.",
+"B": "7,68 · 10⁻³ é 730 mg divididos por 95 g/mol. Falta aplicar os 19%.",
+"C": "139 · 10⁻³ é a massa de fosfato em gramas por litro. Falta dividir pela massa molar.",
+"D": "É a metade da massa de vidro dissolvida, em gramas. Não é a concentração em mol/L.",
+"E": "730 · 10⁻³ é a massa de vidro dissolvida, em gramas. Faltam os 19% e a massa molar."
+}
+},
+"v70-84": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Com luz, o estômato em geral se abre. A seta mostra o fechamento.",
+"B": "Certa. A célula-guarda perde solutos, como o potássio. A água sai por osmose, a célula murcha e o poro se fecha.",
+"C": "Com o ar mais úmido a planta perde menos água, e o estômato tende a ficar aberto.",
+"D": "Com mais água no solo, as células ficam túrgidas e o poro se abre.",
+"E": "Turgor maior abre o estômato. Na figura o vacúolo encolhe e o poro se fecha."
+}
+},
+"v70-85": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Em N as duas espécies usam o mesmo recurso. Pode haver competição entre elas e também entre indivíduos da mesma espécie.",
+"B": "Nichos podem se sobrepor em parte. O que não se sustenta por muito tempo é a sobreposição total com recurso limitado.",
+"C": "Habitat é o lugar onde a espécie vive. A figura trata de nicho, o modo de vida e de uso dos recursos.",
+"D": "N é a parte comum dos nichos, não o recurso. E nada na figura garante um uso equilibrado.",
+"E": "Sobreposição de nichos não cria uma nova espécie."
+}
+},
+"v70-86": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Os bichos-de-conta são crustáceos e respiram por brânquias modificadas, e não por traqueias como as dos insetos.",
+"B": "Certa. A minhoca respira pela pele, e o besouro, por traqueias. Segundo o gabarito, a umidade importa para os dois: na minhoca ela é indispensável para a pele, e no besouro ajuda a evitar o ressecamento.",
+"C": "Bichos-de-conta não têm pulmões como os nossos e dependem muito da umidade.",
+"D": "Só os bichos-de-conta têm brânquias. Minhoca respira pela pele, e besouro, por traqueias.",
+"E": "Nenhum dos três tem respiração pulmonar, e a umidade é importante para eles."
+}
+},
+"v70-87": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "As plantas são indiferentes. Não sentem piedade de Celestino.",
+"B": "“Tanto lhes fazia serem cuidadas por um assassino”: não há terror.",
+"C": "Certa. As plantas não agradecem nem condenam: florescer é “uma forma de acentuarem a sua indiferença”. A natureza segue à parte da moral humana.",
+"D": "“Não se sentiam agradecidas.” Elas não retribuem nem perdoam.",
+"E": "As plantas não sentem falta de Celestino. O texto mostra distância, não dependência dos dois lados."
+}
+},
+"v70-88": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Depois de 1850 veio o tráfico entre províncias e, aos poucos, a imigração. A mão de obra indígena não substituiu a africana.",
+"B": "A lei de 1831 quase não foi cumprida. Daí a expressão “para inglês ver”.",
+"C": "O texto diz que os debates giravam em torno do fim do tráfico, da legislação e da repressão, e não de indenizações.",
+"D": "Certa. Sem a chegada de africanos, os fazendeiros de café compraram escravizados de outras províncias, sobretudo do Nordeste. A escravidão seguiu forte até 1888.",
+"E": "A pressão externa vinha principalmente da Inglaterra, por razões políticas e econômicas, e não de imigrantes."
+}
+},
+"v70-89": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto não fala em ascensão social nem em ajuda do governo. A riqueza continuava com os brancos.",
+"B": "O trecho trata de um sobrenome e de uma família, não de decisões das instituições da monarquia.",
+"C": "Certa. O nome vem da escravidão e, ao mantê-lo, a família negra reivindica uma fortuna que “em grande parte era de pertença dos negros”.",
+"D": "Não há ordem harmoniosa: o nome tem “sentido de enfrentamento”.",
+"E": "O texto não mostra dependência financeira nem elogia a mistura racial. Mostra uma cobrança."
+}
+},
+"v70-90": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Ele repete o estereótipo do conquistador. Não rompe com ele.",
+"B": "Divide as mulheres entre “a de casa”, que “é santa”, e as outras. Isso não é relação de igualdade.",
+"C": "Certa. Separar a esposa das conquistas e pensar na próxima mulher são atitudes esperadas do “homem conquistador”, com o apoio dos colegas.",
+"D": "Ele segue o comportamento esperado, e não o subverte.",
+"E": "Ele se preocupa em não errar o nome. Não mostra culpa pelo que faz."
+}
+}
+}
