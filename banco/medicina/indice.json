@@ -6,7 +6,8 @@
     "000004.json",
     "000005.json",
     "000006.json",
-    "000007.json"
+    "000007.json",
+    "000008.json"
   ],
   "ids": [
     "inep-enem-2024-regular-d2-azul7-115",
@@ -68,7 +69,16 @@
     "uerj-ve-2017-f2-biologia-05",
     "uerj-ve-2017-f2-biologia-06",
     "uerj-ve-2017-f2-biologia-07",
-    "uerj-ve-2017-f2-biologia-08"
+    "uerj-ve-2017-f2-biologia-08",
+    "uerj-ve-2017-f2-biologia-09",
+    "uerj-ve-2017-f2-biologia-10",
+    "uerj-ve-2017-f2-quimica-01",
+    "uerj-ve-2017-f2-quimica-02",
+    "uerj-ve-2017-f2-quimica-03",
+    "uerj-ve-2017-f2-quimica-04",
+    "uerj-ve-2017-f2-quimica-05",
+    "uerj-ve-2017-f2-quimica-07",
+    "uerj-ve-2017-f2-quimica-08"
   ],
   "pendencias": [
     {
@@ -85,7 +95,7 @@
       "formato": "múltipla escolha",
       "status": "pendente",
       "origemComentarios": "Arcos Lab · comentário editorial",
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "id": "inep-enem-2024-regular-d2-azul7-129",
       "area": "medicina",
       "numero": 129,
@@ -187,6 +197,49 @@
       "equivalencias": [],
       "referenciaFolhaRespostas": "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-prova.pdf#page=41",
       "motivo": "O texto do caderno e a extração textual das respostas estão disponíveis. Falta conferir visualmente a fórmula da folha de respostas na p. 41 e os desenhos da resolução na p. 4 do gabarito. Rever os três subitens e concluir os comentários antes de liberar."
+    },
+    {
+      "ano": 2016,
+      "edicao": "2017",
+      "banca": "UERJ",
+      "instituicao": "UERJ",
+      "etapa": "2ª fase · Exame Discursivo",
+      "caderno": "Química",
+      "prova": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/provas/2017_ED_Quimica.pdf",
+      "gabarito": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/padrao_resposta/2017_ED_PR_Quimica.pdf",
+      "paginaGabarito": 1,
+      "compartilhada": false,
+      "formato": "discursiva",
+      "status": "pendente",
+      "origemComentarios": "Arcos Lab · comentário editorial",
+      "conferidoEm": "2026-12-29",
+      "id": "uerj-ve-2017-f2-quimica-06",
+      "area": "medicina",
+      "numero": 6,
+      "codigoQuestao": "06",
+      "pagina": 8,
+      "disciplina": "Química",
+      "assunto": "Equilíbrio químico",
+      "subassunto": "Precipitação de sulfato de bário e produto de solubilidade",
+      "correta": null,
+      "comentarios": {
+        "reacao": "A proporção estequiométrica é BaCl₂ + H₂SO₄ → BaSO₄ + 2 HCl. São necessários dois HCl para conservar os dois átomos de cloro. Na precipitação, os íons Ba²⁺ e SO₄²⁻ formam uma fase sólida.",
+        "solubilidade": "No modelo da banca, sem excesso de íon comum, cada mol dissolvido fornece um mol de cada íon. Assim, Kps = [Ba²⁺][SO₄²⁻] = s². A raiz positiva de 10⁻¹⁰ é 10⁻⁵ mol/L. As cargas dos íons não são expoentes na expressão de equilíbrio."
+      },
+      "idCanonico": "uerj-ve-2017-f2-quimica-sulfato-bario-precipitacao-kps",
+      "areasCompativeis": [
+        "medicina"
+      ],
+      "idioma": "pt-BR",
+      "procedencia": "UERJ · Vestibular Estadual 2017 · aplicação em 11/12/2016 · caderno de Química e padrão de respostas do DSEA/UERJ",
+      "referenciaOriginal": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/provas/2017_ED_Quimica.pdf#page=8",
+      "referenciaGabarito": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/padrao_resposta/2017_ED_PR_Quimica.pdf#page=1",
+      "origemResposta": "Padrão da UERJ, p. 1, em revisão. Comentários editoriais provisórios.",
+      "carreira": "Medicina (UERJ-RIO)",
+      "fonteCarreira": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/ed_2017/edital/Manual_2fase_2017_03edital.pdf#page=5",
+      "equivalencias": [],
+      "referenciaComplementar": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/28.pdf#page=100",
+      "motivo": "A extração do padrão indica BaSO₄(aq), enquanto a Revista da UERJ, p. 100, descreve o equilíbrio com BaSO₄(s). Conferir a imagem do padrão e eventual errata antes da liberação."
     }
   ],
   "retomada": {
@@ -195,10 +248,10 @@
     "banca": "UERJ",
     "instituicao": "UERJ",
     "etapa": "2ª fase · Exame Discursivo",
-    "caderno": "Biologia",
-    "prova": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/provas/2017_ED_Biologia.pdf",
-    "gabarito": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/padrao_resposta/2017_ED_PR_Biologia.pdf",
-    "disciplina": "Biologia",
+    "caderno": "Química",
+    "prova": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/provas/2017_ED_Quimica.pdf",
+    "gabarito": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/padrao_resposta/2017_ED_PR_Quimica.pdf",
+    "disciplina": "Química",
     "carreira": "Medicina (UERJ-RIO)",
     "fonteCarreira": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/ed_2017/edital/Manual_2fase_2017_03edital.pdf#page=5",
     "ultimaQuestao": 8,
@@ -206,7 +259,7 @@
     "proximaPagina": 11,
     "fimBloco": 10,
     "intervalosAnterioresSemRegistro": [],
-    "observacao": "Concluir Biologia 09–10 da UERJ 2017 e buscar o caderno de Química da mesma carreira. Revisar a figura de Q03 da FUVEST 2026 antes de liberar. Priorizar também Ciências Biológicas e Saúde da Unicamp quando houver caderno e respostas oficiais acessíveis, depois Unesp e outras instituições. Reservar disciplinas comuns fora de Natureza para Administração."
+    "observacao": "Biologia 01–10 concluída. Retomar Química da UERJ 2017 em 09 (p. 11), seguir até 10 e rever 06 em separado. Conferir visualmente Q03 da FUVEST 2026. Buscar na sequência Unicamp (Ciências Biológicas e Saúde), Unesp e outras provas específicas. Reservar disciplinas comuns fora de Natureza para Administração."
   },
   "idsCanonicos": {
     "inep-enem-2024-regular-d2-azul7-115": "inep-enem-2024-regular-d2-cn-ameba-citocalasina",
@@ -268,7 +321,16 @@
     "uerj-ve-2017-f2-biologia-05": "uerj-ve-2017-f2-biologia-moluscos-adaptacoes",
     "uerj-ve-2017-f2-biologia-06": "uerj-ve-2017-f2-biologia-golfinhos-termorregulacao",
     "uerj-ve-2017-f2-biologia-07": "uerj-ve-2017-f2-biologia-monoxido-carbono-hipoxia",
-    "uerj-ve-2017-f2-biologia-08": "uerj-ve-2017-f2-biologia-yellowstone-lobos-erosao"
+    "uerj-ve-2017-f2-biologia-08": "uerj-ve-2017-f2-biologia-yellowstone-lobos-erosao",
+    "uerj-ve-2017-f2-biologia-09": "uerj-ve-2017-f2-biologia-reproducao-contracepcao-nidacao",
+    "uerj-ve-2017-f2-biologia-10": "uerj-ve-2017-f2-biologia-estomatos-umidade-potassio",
+    "uerj-ve-2017-f2-quimica-01": "uerj-ve-2017-f2-quimica-medalhas-metais-grupos-raio",
+    "uerj-ve-2017-f2-quimica-02": "uerj-ve-2017-f2-quimica-ginastica-carbonato-magnesio",
+    "uerj-ve-2017-f2-quimica-03": "uerj-ve-2017-f2-quimica-salbutamol-terbutalina-quiralidade",
+    "uerj-ve-2017-f2-quimica-04": "uerj-ve-2017-f2-quimica-cloronitrobenzeno-substituicao-meta",
+    "uerj-ve-2017-f2-quimica-05": "uerj-ve-2017-f2-quimica-hortensias-hidrolise-oxido-calcio",
+    "uerj-ve-2017-f2-quimica-07": "uerj-ve-2017-f2-quimica-aluminio-hess-eletrolise-ignea",
+    "uerj-ve-2017-f2-quimica-08": "uerj-ve-2017-f2-quimica-piscina-hipoclorito-peroxido"
   },
   "equivalencias": {
     "inep-enem-2024-regular-d2-amarelo5-91": "inep-enem-2024-regular-d2-azul7-115",
@@ -496,6 +558,33 @@
       ],
       "paginaGabarito": 1,
       "observacao": "Revalidadas as respostas de 44 questões e as 132 equivalências. Mantida a anulação do item 129 azul, 102 amarelo, 100 cinza e 124 verde."
+    },
+    "uerj-ve-2017-f2-biologia-09-10": {
+      "conferidoEm": "2026-12-29",
+      "fonte": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2017/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+      "fonteCarreira": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/ed_2017/edital/Manual_2fase_2017_03edital.pdf#page=5",
+      "prova": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/provas/2017_ED_Biologia.pdf",
+      "gabaritos": [
+        "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/padrao_resposta/2017_ED_PR_Biologia.pdf"
+      ],
+      "paginaGabarito": 1,
+      "fonteComplementar": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/28.pdf",
+      "observacao": "Biologia 09–10, pp. 11–12. Padrão de 11/12/2016 revisto também para 01–08. Gráfico conferido na Revista da UERJ, p. 14. Sem retificação localizada."
+    },
+    "uerj-ve-2017-f2-quimica-01-08": {
+      "conferidoEm": "2026-12-29",
+      "fonte": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2017/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+      "fonteCarreira": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/ed_2017/edital/Manual_2fase_2017_03edital.pdf#page=5",
+      "prova": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/provas/2017_ED_Quimica.pdf",
+      "gabaritos": [
+        "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/padrao_resposta/2017_ED_PR_Quimica.pdf"
+      ],
+      "fonteComplementar": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/28.pdf",
+      "observacao": "Caderno de 11/12/2016, pp. 3–10. Itens 01–06 na p. 1 e 07–08 na p. 2 do padrão. Figuras de 03–05 comparadas com pp. 96, 98 e 99 da Revista da UERJ. Sem retificação localizada. Item 06 retido para esclarecer a indicação de fase do BaSO₄.",
+      "paginasGabarito": [
+        1,
+        2
+      ]
     }
   }
 }
