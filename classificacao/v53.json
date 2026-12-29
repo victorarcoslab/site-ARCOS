@@ -1,0 +1,362 @@
+{
+"v53-10": {
+"tema": "qui",
+"assunto": "Reações orgânicas de carbonilas",
+"dificuldade": "Média"
+},
+"v53-11": {
+"tema": "qui",
+"assunto": "Mudança de estado: liofilização",
+"dificuldade": "Média"
+},
+"v53-13": {
+"tema": "prob",
+"assunto": "Probabilidade em caminhos",
+"dificuldade": "Média"
+},
+"v53-14": {
+"tema": "fin",
+"assunto": "Porcentagem e inflação",
+"dificuldade": "Média"
+},
+"v53-17": {
+"tema": "geom",
+"assunto": "Diagonal do paralelepípedo",
+"dificuldade": "Fácil"
+},
+"v53-18": {
+"tema": "mat",
+"assunto": "Função quadrática e arrecadação",
+"dificuldade": "Média"
+},
+"v53-19": {
+"tema": "mat",
+"assunto": "Números primos entre si",
+"dificuldade": "Média"
+},
+"v53-20": {
+"tema": "mat",
+"assunto": "Identidade de polinômios",
+"dificuldade": "Difícil"
+},
+"v53-21": {
+"tema": "mat",
+"assunto": "Sistema de equações",
+"dificuldade": "Média"
+},
+"v53-22": {
+"tema": "geom",
+"assunto": "Circunferência e bissetrizes dos eixos",
+"dificuldade": "Difícil"
+},
+"v53-23": {
+"tema": "mat",
+"assunto": "Média ponderada",
+"dificuldade": "Média"
+},
+"v53-25": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
+"dificuldade": "Média"
+},
+"v53-26": {
+"tema": "ing",
+"assunto": "Título e inferência",
+"dificuldade": "Média"
+},
+"v53-27": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
+"dificuldade": "Média"
+},
+"v53-28": {
+"tema": "ing",
+"assunto": "Ambiguidade em meme",
+"dificuldade": "Fácil"
+},
+"v53-29": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
+"dificuldade": "Fácil"
+},
+"v53-30": {
+"tema": "ing",
+"assunto": "Localização de informação",
+"dificuldade": "Fácil"
+},
+"v53-31": {
+"tema": "ing",
+"assunto": "Interpretação de poema",
+"dificuldade": "Média"
+},
+"v53-33": {
+"tema": "lit",
+"assunto": "Função da literatura",
+"dificuldade": "Média"
+},
+"v53-34": {
+"tema": "lit",
+"assunto": "Graciliano Ramos: Angústia",
+"dificuldade": "Média"
+},
+"v53-35": {
+"tema": "lit",
+"assunto": "Graciliano Ramos: Angústia",
+"dificuldade": "Média"
+},
+"v53-36": {
+"tema": "ling",
+"assunto": "Sujeito e voz ativa",
+"dificuldade": "Média"
+},
+"v53-37": {
+"tema": "lit",
+"assunto": "Sonoridade em poema",
+"dificuldade": "Média"
+},
+"v53-38": {
+"tema": "ling",
+"assunto": "Interpretação de poema",
+"dificuldade": "Fácil"
+},
+"v53-39": {
+"tema": "lit",
+"assunto": "Interpretação de poema",
+"dificuldade": "Média"
+},
+"v53-40": {
+"tema": "ling",
+"assunto": "Provérbios e interpretação",
+"dificuldade": "Fácil"
+},
+"v53-41": {
+"tema": "ling",
+"assunto": "Pontuação: dois-pontos",
+"dificuldade": "Fácil"
+},
+"v53-42": {
+"tema": "lit",
+"assunto": "Guimarães Rosa: Sagarana",
+"dificuldade": "Média"
+},
+"v53-43": {
+"tema": "ling",
+"assunto": "Interpretação de texto",
+"dificuldade": "Média"
+},
+"v53-44": {
+"tema": "lit",
+"assunto": "Machado de Assis: Quincas Borba",
+"dificuldade": "Difícil"
+},
+"v53-45": {
+"tema": "ling",
+"assunto": "Valor das conjunções: concessão",
+"dificuldade": "Média"
+},
+"v53-1": {
+"tema": "qui",
+"assunto": "Condensação e solubilidade",
+"dificuldade": "Média"
+},
+"v53-3": {
+"tema": "qui",
+"assunto": "Tabela periódica: metais alcalinos",
+"dificuldade": "Média"
+},
+"v53-7": {
+"tema": "qui",
+"assunto": "Decaimento radioativo",
+"dificuldade": "Difícil"
+},
+"v53-9": {
+"tema": "qui",
+"assunto": "Oxirredução em compostos orgânicos",
+"dificuldade": "Média"
+},
+"v53-49": {
+"tema": "bio",
+"assunto": "Reprodução dos fungos",
+"dificuldade": "Fácil"
+},
+"v53-52": {
+"tema": "bio",
+"assunto": "Estruturas da célula vegetal",
+"dificuldade": "Média"
+},
+"v53-53": {
+"tema": "gen",
+"assunto": "Herança dominante ligada ao X",
+"dificuldade": "Fácil"
+},
+"v53-54": {
+"tema": "bio",
+"assunto": "Organelas e função celular",
+"dificuldade": "Fácil"
+},
+"v53-55": {
+"tema": "gen",
+"assunto": "Pareamento de bases do DNA",
+"dificuldade": "Fácil"
+},
+"v53-57": {
+"tema": "saude",
+"assunto": "Células-tronco e resistência ao HIV",
+"dificuldade": "Média"
+},
+"v53-59": {
+"tema": "his",
+"assunto": "Peste Negra",
+"dificuldade": "Fácil"
+},
+"v53-61": {
+"tema": "his",
+"assunto": "Questão trabalhista no Brasil",
+"dificuldade": "Média"
+},
+"v53-63": {
+"tema": "his",
+"assunto": "Invasões holandesas",
+"dificuldade": "Fácil"
+},
+"v53-64": {
+"tema": "his",
+"assunto": "Mesopotâmia",
+"dificuldade": "Fácil"
+},
+"v53-70": {
+"tema": "fis",
+"assunto": "Análise dimensional",
+"dificuldade": "Fácil"
+},
+"v53-73": {
+"tema": "fis",
+"assunto": "Velocidade de escape e atmosfera",
+"dificuldade": "Média"
+},
+"v53-75": {
+"tema": "ele",
+"assunto": "Associação de resistores",
+"dificuldade": "Difícil"
+},
+"v53-76": {
+"tema": "fis",
+"assunto": "Resolução angular e ordem de grandeza",
+"dificuldade": "Difícil"
+},
+"v53-85": {
+"tema": "geo",
+"assunto": "Redes de telecomunicação e geopolítica",
+"dificuldade": "Média"
+},
+"v53-86": {
+"tema": "geo",
+"assunto": "Desastres e vulnerabilidade social",
+"dificuldade": "Fácil"
+},
+"v53-87": {
+"tema": "geo",
+"assunto": "Gentrificação e segregação",
+"dificuldade": "Fácil"
+},
+"v53-46": {
+"tema": "lit",
+"assunto": "Drummond: Claro enigma",
+"dificuldade": "Média"
+},
+"v53-47": {
+"tema": "lit",
+"assunto": "Gregório de Matos e Noel Rosa",
+"dificuldade": "Média"
+},
+"v53-48": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
+"dificuldade": "Média"
+},
+"v53-56": {
+"tema": "eco",
+"assunto": "Poluição dos rios e oxigênio dissolvido",
+"dificuldade": "Fácil"
+},
+"v53-58": {
+"tema": "his",
+"assunto": "Povoamento da América e Luzia",
+"dificuldade": "Média"
+},
+"v53-60": {
+"tema": "his",
+"assunto": "Rotas comerciais medievais",
+"dificuldade": "Média"
+},
+"v53-62": {
+"tema": "his",
+"assunto": "Cartografia das navegações",
+"dificuldade": "Média"
+},
+"v53-65": {
+"tema": "his",
+"assunto": "Fim da ditadura militar e música",
+"dificuldade": "Fácil"
+},
+"v53-66": {
+"tema": "his",
+"assunto": "Operação Condor",
+"dificuldade": "Média"
+},
+"v53-67": {
+"tema": "his",
+"assunto": "Parlamentarismo britânico",
+"dificuldade": "Média"
+},
+"v53-68": {
+"tema": "his",
+"assunto": "Revolução do impresso e revolução eletrônica",
+"dificuldade": "Média"
+},
+"v53-72": {
+"tema": "fis",
+"assunto": "Velocidade média",
+"dificuldade": "Média"
+},
+"v53-79": {
+"tema": "fis",
+"assunto": "Pêndulo simples e dilatação",
+"dificuldade": "Média"
+},
+"v53-80": {
+"tema": "geo",
+"assunto": "Frentes e massas de ar",
+"dificuldade": "Média"
+},
+"v53-81": {
+"tema": "geo",
+"assunto": "Forma da Terra e zonas climáticas",
+"dificuldade": "Fácil"
+},
+"v53-82": {
+"tema": "geo",
+"assunto": "Febre amarela em mapa",
+"dificuldade": "Média"
+},
+"v53-83": {
+"tema": "geo",
+"assunto": "Desertificação",
+"dificuldade": "Fácil"
+},
+"v53-84": {
+"tema": "geo",
+"assunto": "Agricultura familiar e agronegócio",
+"dificuldade": "Fácil"
+},
+"v53-89": {
+"tema": "geo",
+"assunto": "Movimentos de massa",
+"dificuldade": "Fácil"
+},
+"v53-90": {
+"tema": "geo",
+"assunto": "Vegetação e altitude",
+"dificuldade": "Média"
+}
+}
