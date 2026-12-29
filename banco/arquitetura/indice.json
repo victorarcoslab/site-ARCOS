@@ -4,7 +4,8 @@
     "000002.json",
     "000003.json",
     "000004.json",
-    "000005.json"
+    "000005.json",
+    "000006.json"
   ],
   "ids": [
     "fgv-cmsp-2024-arquitetura-t1-56",
@@ -40,7 +41,15 @@
     "fgv-cmsp-2024-arquitetura-t1-93",
     "fgv-cmsp-2024-arquitetura-t1-94",
     "fgv-cmsp-2024-arquitetura-t1-95",
-    "fgv-cmsp-2024-arquitetura-t1-96"
+    "fgv-cmsp-2024-arquitetura-t1-96",
+    "fgv-cmsp-2024-arquitetura-t1-97",
+    "fgv-cmsp-2024-arquitetura-t1-98",
+    "fgv-cmsp-2024-arquitetura-t1-99",
+    "fgv-cmsp-2024-arquitetura-t1-100",
+    "fgv-cmsp-2024-arquitetura-t1-52",
+    "fgv-cmsp-2024-arquitetura-t1-53",
+    "fgv-cmsp-2024-arquitetura-t1-54",
+    "cebraspe-cau-mg-2025-078-002-01-51"
   ],
   "pendencias": [
     {
@@ -484,58 +493,197 @@
       "motivo": "O item I associa a fração à decisão sem explicitar o requerimento. O art. 207, § 3º, associa um terço à subscrição. A leitura literal permite E, embora a FGV tenha mantido A. Aguardar esclarecimento.",
       "treino": false,
       "anulada": false
+    },
+    {
+      "ano": 2024,
+      "edicao": "2024",
+      "banca": "FGV",
+      "instituicao": "Câmara Municipal de São Paulo",
+      "etapa": "Objetiva · 14/01/2024",
+      "caderno": "Tipo 1 · manhã",
+      "prova": "https://conhecimento.fgv.br/sites/default/files/concursos/cns214-consultor-tecnico-legislativo-arquiteturacns214-tipo-1.pdf",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
+      "paginaGabarito": 3,
+      "compartilhada": false,
+      "formato": "múltipla escolha",
+      "status": "pendente",
+      "origemComentarios": "Arcos Lab · comentário editorial",
+      "conferidoEm": "2026-12-29",
+      "id": "fgv-cmsp-2024-arquitetura-t1-51",
+      "area": "arquitetura",
+      "numero": 51,
+      "pagina": 8,
+      "cargo": "Consultor Técnico Legislativo · Arquitetura",
+      "disciplina": "Arquitetura",
+      "assunto": "Responsabilidade profissional",
+      "subassunto": "Alcance da responsabilidade do executor",
+      "correta": "C",
+      "comentarios": {
+        "A": "A inclusão de II é discutível. O inciso II abrange também efeitos indiretos. Como a frase não exclui expressamente esses efeitos, existe uma leitura em que as três afirmações são compatíveis com a lei.",
+        "B": "A combinação omite III, embora o § 2º permita ao mesmo profissional acumular as funções dentro das suas atribuições.",
+        "C": "A banca aceita I, que vincula o projetista à conformidade e à exequibilidade, e III, que admite acumulação. Para rejeitar II, é preciso ler a enumeração das consequências como exaustiva.",
+        "D": "A exclusão de I contraria o inciso I, que inclui as peças gráficas e as especificações entre as responsabilidades de projeto.",
+        "E": "Além de I, o § 2º também ampara III. A norma admite atuação individual ou solidária."
+      },
+      "idCanonico": "fgv-cmsp-2024-arquitetura-responsabilidade-projeto-obra-consequencias",
+      "areasCompativeis": [
+        "arquitetura"
+      ],
+      "equivalencias": [],
+      "orgao": "Câmara Municipal de São Paulo",
+      "municipio": "São Paulo",
+      "uf": "SP",
+      "edital": "Edital nº 01, de 23/10/2023",
+      "urlEdital": "https://conhecimento.fgv.br/sites/default/files/concursos/cmsp-edital-01-consultor-tecnico-legislativo-e-tecnico-legislativo-07.05-retificadoo.pdf",
+      "observacaoEdital": "A capa indica nº 02, de 30/10/2023. O edital do cargo (pp. 3, 13 e 14), a página do concurso e o gabarito definitivo identificam o nº 01/2023. A 5ª retificação, de 08/05/2024, trata do exame psicotécnico.",
+      "urlRetificacao": "https://conhecimento.fgv.br/sites/default/files/concursos/0.1-retificacao-edital-01-consultores-e-tecnicos.pdf",
+      "dataAplicacao": "2024-01-14",
+      "turno": "manhã",
+      "cor": "branca",
+      "idioma": "pt-BR",
+      "bloco": "Conhecimentos específicos",
+      "procedencia": "FGV Conhecimento · Câmara Municipal de São Paulo · prova objetiva de 14/01/2024 · Consultor Técnico Legislativo em Arquitetura · tipo 1 branca · gabarito oficial definitivo publicado em 21/02/2024, p. 3.",
+      "urlConcurso": "https://conhecimento.fgv.br/concursos/cmsp23/1",
+      "referenciaOriginal": "https://conhecimento.fgv.br/sites/default/files/concursos/cns214-consultor-tecnico-legislativo-arquiteturacns214-tipo-1.pdf#page=8",
+      "tipoGabarito": "definitivo",
+      "norma": "Código de Obras e Edificações do Município de São Paulo, art. 8º, §§ 1º e 2º",
+      "edicaoNorma": "Lei Municipal nº 16.642, de 09/05/2017, redação vigente em 14/01/2024.",
+      "mudancasPosteriores": "A Lei nº 18.386/2026 acrescentou o item 9.4 ao Anexo I, sem alterar o fundamento desta questão.",
+      "fontesTecnicas": [
+        "https://legislacao.prefeitura.sp.gov.br/lei-16642-de-09-de-maio-de-2017/consolidado"
+      ],
+      "motivo": "A FGV indicou C. A afirmação II omite as consequências indiretas, mas não restringe expressamente a responsabilidade às diretas. A leitura não exaustiva também permite A."
+    },
+    {
+      "ano": 2024,
+      "edicao": "2024",
+      "banca": "FGV",
+      "instituicao": "Câmara Municipal de São Paulo",
+      "etapa": "Objetiva · 14/01/2024",
+      "caderno": "Tipo 1 · manhã",
+      "prova": "https://conhecimento.fgv.br/sites/default/files/concursos/cns214-consultor-tecnico-legislativo-arquiteturacns214-tipo-1.pdf",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
+      "paginaGabarito": 3,
+      "compartilhada": false,
+      "formato": "múltipla escolha",
+      "status": "pendente",
+      "origemComentarios": "Arcos Lab · comentário editorial",
+      "conferidoEm": "2026-12-29",
+      "id": "fgv-cmsp-2024-arquitetura-t1-55",
+      "area": "arquitetura",
+      "numero": 55,
+      "pagina": 9,
+      "cargo": "Consultor Técnico Legislativo · Arquitetura",
+      "disciplina": "Arquitetura",
+      "assunto": "Segurança no trabalho",
+      "subassunto": "Dimensionamento e proteção de andaimes",
+      "correta": null,
+      "comentarios": {},
+      "idCanonico": "fgv-cmsp-2024-arquitetura-dimensionamento-andaimes",
+      "areasCompativeis": [
+        "arquitetura"
+      ],
+      "equivalencias": [],
+      "orgao": "Câmara Municipal de São Paulo",
+      "municipio": "São Paulo",
+      "uf": "SP",
+      "edital": "Edital nº 01, de 23/10/2023",
+      "urlEdital": "https://conhecimento.fgv.br/sites/default/files/concursos/cmsp-edital-01-consultor-tecnico-legislativo-e-tecnico-legislativo-07.05-retificadoo.pdf",
+      "observacaoEdital": "A capa indica nº 02, de 30/10/2023. O edital do cargo (pp. 3, 13 e 14), a página do concurso e o gabarito definitivo identificam o nº 01/2023. A 5ª retificação, de 08/05/2024, trata do exame psicotécnico.",
+      "urlRetificacao": "https://conhecimento.fgv.br/sites/default/files/concursos/0.1-retificacao-edital-01-consultores-e-tecnicos.pdf",
+      "dataAplicacao": "2024-01-14",
+      "turno": "manhã",
+      "cor": "branca",
+      "idioma": "pt-BR",
+      "bloco": "Conhecimentos específicos",
+      "procedencia": "FGV Conhecimento · Câmara Municipal de São Paulo · prova objetiva de 14/01/2024 · Consultor Técnico Legislativo em Arquitetura · tipo 1 branca · gabarito oficial definitivo publicado em 21/02/2024, p. 3.",
+      "urlConcurso": "https://conhecimento.fgv.br/concursos/cmsp23/1",
+      "referenciaOriginal": "https://conhecimento.fgv.br/sites/default/files/concursos/cns214-consultor-tecnico-legislativo-arquiteturacns214-tipo-1.pdf#page=9",
+      "tipoGabarito": "definitivo",
+      "norma": "NR-18, item 18.12",
+      "edicaoNorma": "Portaria SEPRT nº 3.733/2020, com alterações vigentes em 14/01/2024. Referência temática para revisão da questão anulada.",
+      "mudancasPosteriores": "A Portaria MTE nº 836/2026 alterou a NR-18 quanto a proteções contra quedas e andaime multidirecional. A anulação permanece.",
+      "fontesTecnicas": [
+        "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/sst-portarias/2022/portaria-seprt-n-o-3-733-altera-a-nr-18.pdf",
+        "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/sst-portarias/2026-1/portaria-mte-no-836-altera-nr-18-protecoes-contra-quedas-e-materiais-e-andaime-multidirecional.pdf"
+      ],
+      "motivo": "Asterisco de anulação no gabarito definitivo, página 3. Sem resposta válida para treino."
     }
   ],
   "retomada": {
-    "ano": 2024,
-    "edicao": "2024",
-    "instituicao": "Câmara Municipal de São Paulo",
-    "banca": "FGV",
-    "cargo": "Consultor Técnico Legislativo · Arquitetura",
-    "etapa": "Objetiva · 14/01/2024",
-    "caderno": "Tipo 1 · manhã",
-    "cor": "branca",
-    "prova": "https://conhecimento.fgv.br/sites/default/files/concursos/cns214-consultor-tecnico-legislativo-arquiteturacns214-tipo-1.pdf",
-    "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
-    "paginaGabarito": 3,
-    "ultimaQuestao": 96,
-    "proximaQuestao": 97,
-    "proximaPagina": 19,
-    "fimBloco": 100,
-    "intervalosAnterioresSemRegistro": [
-      [
-        51,
-        55
-      ]
+    "banca": "Cebraspe",
+    "instituicao": "Conselho de Arquitetura e Urbanismo do Estado de Minas Gerais",
+    "ano": 2025,
+    "edital": "Edital nº 1 – CAU/MG, de 07/03/2025",
+    "cargo": "Cargo 2 · Arquiteto e Urbanista",
+    "dataAplicacao": "2025-07-13",
+    "caderno": "078_CAU_MG_002_01",
+    "prova": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/078_CAU_MG_002_01.pdf",
+    "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Gab_Definitivo_078_CAU_MG_002_01.pdf",
+    "edicao": "2025",
+    "etapa": "Objetiva · P2 · 13/07/2025",
+    "turno": "manhã",
+    "idioma": "pt-BR",
+    "bloco": "Conhecimentos específicos",
+    "orgao": "Conselho de Arquitetura e Urbanismo do Estado de Minas Gerais",
+    "municipio": "Belo Horizonte, Ipatinga, Juiz de Fora, Montes Claros, Poços de Caldas, Uberlândia",
+    "municipiosAplicacao": [
+      "Belo Horizonte",
+      "Ipatinga",
+      "Juiz de Fora",
+      "Montes Claros",
+      "Poços de Caldas",
+      "Uberlândia"
     ],
-    "observacao": "Conferir 97 a 100, inclusive a ordem no tipo 2 de Informática e as equivalências nos demais cadernos de Consultor. Depois recuperar 51 a 55 (55 anulada no definitivo atual). As questões 1 a 50 são de Português e Raciocínio Lógico e Matemático. Verificar compartilhamento antes de incluir.",
+    "uf": "MG",
+    "municipioObjeto": "Diamantina",
+    "urlEdital": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Ed_1_CAU_MG_25_Abertura_atualizado_ret_5.pdf",
+    "urlConcurso": "https://www.cebraspe.org.br/concursos/cau_mg_25",
+    "urlHorarios": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Ed_3_CAU_MG_25_Locais_Horarios.pdf",
+    "paginaGabarito": 1,
+    "tipoGabarito": "definitivo",
+    "procedencia": "Cebraspe · CAU/MG · cargo 2 · prova específica 078_CAU_MG_002_01 e gabarito definitivo com o mesmo código. Municípios do item 1.3 do edital. Horário do edital nº 3. O caderno é identificado por código, sem indicação de cor.",
+    "inicioBloco": 51,
+    "ultimaQuestao": 51,
+    "proximaQuestao": 52,
+    "proximaPagina": 1,
+    "fimBloco": 120,
+    "observacao": "Seguir pelo item 52. Verificar a data da inscrição do Cânion do Peruaçu em relação à aplicação antes de interpretar a Lista Indicativa. O definitivo assinala X no item 93. Conferir atualizações antes da inclusão.",
+    "cadernosAnteriores": [
+      {
+        "ano": 2024,
+        "edicao": "2024",
+        "instituicao": "Câmara Municipal de São Paulo",
+        "banca": "FGV",
+        "cargo": "Consultor Técnico Legislativo · Arquitetura",
+        "etapa": "Objetiva · 14/01/2024",
+        "caderno": "Tipo 1 · manhã",
+        "cor": "branca",
+        "prova": "https://conhecimento.fgv.br/sites/default/files/concursos/cns214-consultor-tecnico-legislativo-arquiteturacns214-tipo-1.pdf",
+        "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
+        "paginaGabarito": 3,
+        "ultimaQuestao": 100,
+        "proximaQuestao": 1,
+        "proximaPagina": 2,
+        "fimBloco": 100,
+        "observacao": "Específicas 51 a 100 percorridas, com pendências separadas. Restam as questões gerais 1 a 50 de Português e Raciocínio Lógico e Matemático. Mapear versões e cargos antes da inclusão.",
+        "inicioBloco": 51
+      }
+    ],
     "proximoCaderno": {
       "banca": "Cebraspe",
-      "instituicao": "Conselho de Arquitetura e Urbanismo do Estado de Minas Gerais",
+      "instituicao": "Fundação Universidade de Brasília",
       "ano": 2025,
-      "edital": "Edital nº 1 – CAU/MG, de 07/03/2025",
+      "edital": "Edital nº 1 – FUB, de 03/04/2025",
       "cargo": "Cargo 2 · Arquiteto e Urbanista",
-      "dataAplicacao": "2025-07-13",
-      "caderno": "078_CAU_MG_002_01",
-      "prova": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/078_CAU_MG_002_01.pdf",
-      "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Gab_Definitivo_078_CAU_MG_002_01.pdf",
+      "dataAplicacao": "2025-06-29",
+      "caderno": "088_FUB_002_01",
+      "prova": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_002_01.pdf",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_002_01.pdf",
       "inicioBloco": 51,
-      "observacao": "Fonte localizada, sem itens importados. Rever retificações e comentar Certo e Errado por item."
+      "observacao": "Após CAU/MG. Sem itens importados. Conferir retificações e comentar Certo e Errado."
     },
     "outrosCadernos": [
-      {
-        "banca": "Cebraspe",
-        "instituicao": "Fundação Universidade de Brasília",
-        "ano": 2025,
-        "edital": "Edital nº 1 – FUB, de 03/04/2025",
-        "cargo": "Cargo 2 · Arquiteto e Urbanista",
-        "dataAplicacao": "2025-06-29",
-        "caderno": "088_FUB_002_01",
-        "prova": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_002_01.pdf",
-        "gabarito": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_002_01.pdf",
-        "inicioBloco": 51,
-        "observacao": "Após CAU/MG. Sem itens importados. Conferir retificações e comentar Certo e Errado."
-      },
       {
         "banca": "FGV",
         "instituicao": "Prefeitura Municipal do Salvador",
@@ -567,6 +715,18 @@
         "paginaGabarito": 3,
         "inicioBloco": 41,
         "observacao": "Início dos conhecimentos específicos na página 10. Conferir retificações e cruzar os quatro tipos antes da inclusão. Nenhum item importado."
+      },
+      {
+        "banca": "Cebraspe",
+        "instituicao": "Tribunal Superior Eleitoral",
+        "cargo": "Cargo 3 · Analista Judiciário · Apoio Especializado · Arquitetura",
+        "ano": 2024,
+        "dataAplicacao": "2024-12-08",
+        "caderno": "988_CPNUJE_003_01",
+        "prova": "https://cdn.cebraspe.org.br/concursos/cpnuje_24/arquivos/988_CPNUJE_003_01.PDF",
+        "gabarito": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_003_01.PDF",
+        "inicioBloco": 51,
+        "observacao": "CPNUJE. Conferir edital, retificações e imagem do gabarito definitivo, pois a extração textual une as primeiras respostas. Sem itens importados."
       }
     ]
   },
@@ -604,7 +764,17 @@
     "fgv-cmsp-2024-arquitetura-t1-93": "fgv-cmsp-2024-ctl-programa-metas-prazo-posse",
     "fgv-cmsp-2024-arquitetura-t1-94": "fgv-cmsp-2024-ctl-educacao-jornada-integral-opcao",
     "fgv-cmsp-2024-arquitetura-t1-95": "fgv-cmsp-2024-ctl-sessoes-extraordinarias-remuneracao",
-    "fgv-cmsp-2024-arquitetura-t1-96": "fgv-cmsp-2024-ctl-plano-diretor-comissao-parecer"
+    "fgv-cmsp-2024-arquitetura-t1-96": "fgv-cmsp-2024-ctl-plano-diretor-comissao-parecer",
+    "fgv-cmsp-2024-arquitetura-t1-97": "fgv-cmsp-2024-ctl-convocacao-secretario-interpelacoes",
+    "fgv-cmsp-2024-arquitetura-t1-98": "fgv-cmsp-2024-ctl-comissoes-prazo-urgencia-prefeito",
+    "fgv-cmsp-2024-arquitetura-t1-99": "fgv-cmsp-2024-ctl-suspensao-encerramento-tumulto",
+    "fgv-cmsp-2024-arquitetura-t1-100": "fgv-cmsp-2024-ctl-recurso-questao-ordem-pauta",
+    "fgv-cmsp-2024-arquitetura-t1-52": "fgv-cmsp-2024-arquitetura-alvara-certificado-acessibilidade",
+    "fgv-cmsp-2024-arquitetura-t1-53": "fgv-cmsp-2024-arquitetura-intimacao-obra-sem-licenca",
+    "fgv-cmsp-2024-arquitetura-t1-54": "fgv-cmsp-2024-arquitetura-tapume-recuo-alinhamento",
+    "cebraspe-cau-mg-2025-078-002-01-51": "cebraspe-cau-mg-2025-arquitetura-diamantina-integridade-tracado",
+    "fgv-cmsp-2024-arquitetura-t1-51": "fgv-cmsp-2024-arquitetura-responsabilidade-projeto-obra-consequencias",
+    "fgv-cmsp-2024-arquitetura-t1-55": "fgv-cmsp-2024-arquitetura-dimensionamento-andaimes"
   },
   "equivalencias": {
     "fgv-cmsp-2024-cns205-t1-91": "fgv-cmsp-2024-arquitetura-t1-91",
@@ -690,11 +860,67 @@
     "fgv-cmsp-2024-cns215-t1-96": "fgv-cmsp-2024-arquitetura-t1-96",
     "fgv-cmsp-2024-cns209-t1-96": "fgv-cmsp-2024-arquitetura-t1-96",
     "fgv-cmsp-2024-cns208-t1-96": "fgv-cmsp-2024-arquitetura-t1-96",
-    "fgv-cmsp-2024-cns204-t1-96": "fgv-cmsp-2024-arquitetura-t1-96"
+    "fgv-cmsp-2024-cns204-t1-96": "fgv-cmsp-2024-arquitetura-t1-96",
+    "fgv-cmsp-2024-cns205-t1-97": "fgv-cmsp-2024-arquitetura-t1-97",
+    "fgv-cmsp-2024-cns206-t1-97": "fgv-cmsp-2024-arquitetura-t1-97",
+    "fgv-cmsp-2024-cns201-t1-97": "fgv-cmsp-2024-arquitetura-t1-97",
+    "fgv-cmsp-2024-cns207-t1-97": "fgv-cmsp-2024-arquitetura-t1-97",
+    "fgv-cmsp-2024-cns203-t1-97": "fgv-cmsp-2024-arquitetura-t1-97",
+    "fgv-cmsp-2024-cns202-t1-97": "fgv-cmsp-2024-arquitetura-t1-97",
+    "fgv-cmsp-2024-cns212-t1-97": "fgv-cmsp-2024-arquitetura-t1-97",
+    "fgv-cmsp-2024-cns212-t2-100": "fgv-cmsp-2024-arquitetura-t1-97",
+    "fgv-cmsp-2024-cns210-t1-97": "fgv-cmsp-2024-arquitetura-t1-97",
+    "fgv-cmsp-2024-cns211-t1-97": "fgv-cmsp-2024-arquitetura-t1-97",
+    "fgv-cmsp-2024-cns215-t1-97": "fgv-cmsp-2024-arquitetura-t1-97",
+    "fgv-cmsp-2024-cns209-t1-97": "fgv-cmsp-2024-arquitetura-t1-97",
+    "fgv-cmsp-2024-cns208-t1-97": "fgv-cmsp-2024-arquitetura-t1-97",
+    "fgv-cmsp-2024-cns204-t1-97": "fgv-cmsp-2024-arquitetura-t1-97",
+    "fgv-cmsp-2024-cns205-t1-98": "fgv-cmsp-2024-arquitetura-t1-98",
+    "fgv-cmsp-2024-cns206-t1-98": "fgv-cmsp-2024-arquitetura-t1-98",
+    "fgv-cmsp-2024-cns201-t1-98": "fgv-cmsp-2024-arquitetura-t1-98",
+    "fgv-cmsp-2024-cns207-t1-98": "fgv-cmsp-2024-arquitetura-t1-98",
+    "fgv-cmsp-2024-cns203-t1-98": "fgv-cmsp-2024-arquitetura-t1-98",
+    "fgv-cmsp-2024-cns202-t1-98": "fgv-cmsp-2024-arquitetura-t1-98",
+    "fgv-cmsp-2024-cns212-t1-98": "fgv-cmsp-2024-arquitetura-t1-98",
+    "fgv-cmsp-2024-cns212-t2-96": "fgv-cmsp-2024-arquitetura-t1-98",
+    "fgv-cmsp-2024-cns210-t1-98": "fgv-cmsp-2024-arquitetura-t1-98",
+    "fgv-cmsp-2024-cns211-t1-98": "fgv-cmsp-2024-arquitetura-t1-98",
+    "fgv-cmsp-2024-cns215-t1-98": "fgv-cmsp-2024-arquitetura-t1-98",
+    "fgv-cmsp-2024-cns209-t1-98": "fgv-cmsp-2024-arquitetura-t1-98",
+    "fgv-cmsp-2024-cns208-t1-98": "fgv-cmsp-2024-arquitetura-t1-98",
+    "fgv-cmsp-2024-cns204-t1-98": "fgv-cmsp-2024-arquitetura-t1-98",
+    "fgv-cmsp-2024-cns205-t1-99": "fgv-cmsp-2024-arquitetura-t1-99",
+    "fgv-cmsp-2024-cns206-t1-99": "fgv-cmsp-2024-arquitetura-t1-99",
+    "fgv-cmsp-2024-cns201-t1-99": "fgv-cmsp-2024-arquitetura-t1-99",
+    "fgv-cmsp-2024-cns207-t1-99": "fgv-cmsp-2024-arquitetura-t1-99",
+    "fgv-cmsp-2024-cns203-t1-99": "fgv-cmsp-2024-arquitetura-t1-99",
+    "fgv-cmsp-2024-cns202-t1-99": "fgv-cmsp-2024-arquitetura-t1-99",
+    "fgv-cmsp-2024-cns212-t1-99": "fgv-cmsp-2024-arquitetura-t1-99",
+    "fgv-cmsp-2024-cns212-t2-97": "fgv-cmsp-2024-arquitetura-t1-99",
+    "fgv-cmsp-2024-cns210-t1-99": "fgv-cmsp-2024-arquitetura-t1-99",
+    "fgv-cmsp-2024-cns211-t1-99": "fgv-cmsp-2024-arquitetura-t1-99",
+    "fgv-cmsp-2024-cns215-t1-99": "fgv-cmsp-2024-arquitetura-t1-99",
+    "fgv-cmsp-2024-cns209-t1-99": "fgv-cmsp-2024-arquitetura-t1-99",
+    "fgv-cmsp-2024-cns208-t1-99": "fgv-cmsp-2024-arquitetura-t1-99",
+    "fgv-cmsp-2024-cns204-t1-99": "fgv-cmsp-2024-arquitetura-t1-99",
+    "fgv-cmsp-2024-cns205-t1-100": "fgv-cmsp-2024-arquitetura-t1-100",
+    "fgv-cmsp-2024-cns206-t1-100": "fgv-cmsp-2024-arquitetura-t1-100",
+    "fgv-cmsp-2024-cns201-t1-100": "fgv-cmsp-2024-arquitetura-t1-100",
+    "fgv-cmsp-2024-cns207-t1-100": "fgv-cmsp-2024-arquitetura-t1-100",
+    "fgv-cmsp-2024-cns203-t1-100": "fgv-cmsp-2024-arquitetura-t1-100",
+    "fgv-cmsp-2024-cns202-t1-100": "fgv-cmsp-2024-arquitetura-t1-100",
+    "fgv-cmsp-2024-cns212-t1-100": "fgv-cmsp-2024-arquitetura-t1-100",
+    "fgv-cmsp-2024-cns212-t2-98": "fgv-cmsp-2024-arquitetura-t1-100",
+    "fgv-cmsp-2024-cns210-t1-100": "fgv-cmsp-2024-arquitetura-t1-100",
+    "fgv-cmsp-2024-cns211-t1-100": "fgv-cmsp-2024-arquitetura-t1-100",
+    "fgv-cmsp-2024-cns215-t1-100": "fgv-cmsp-2024-arquitetura-t1-100",
+    "fgv-cmsp-2024-cns209-t1-100": "fgv-cmsp-2024-arquitetura-t1-100",
+    "fgv-cmsp-2024-cns208-t1-100": "fgv-cmsp-2024-arquitetura-t1-100",
+    "fgv-cmsp-2024-cns204-t1-100": "fgv-cmsp-2024-arquitetura-t1-100"
   },
   "revisoes": {
     "fgv-cmsp-2024-arquitetura-t1-56": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "D",
       "observacao": "Mantida a resposta no definitivo de Arquitetura, tipo 1 branca. Para o contorno seccionado, o exemplo de linha extralarga considera elemento sem hachura.",
@@ -702,184 +928,298 @@
       "fonte": "https://arquivos.ufrrj.br/arquivos/2021103028882828758439fd707c0a63a/NBR_6492_2021.pdf"
     },
     "fgv-cmsp-2024-arquitetura-t1-58": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "B",
       "observacao": "Resposta confirmada na releitura do definitivo vinculado à página do concurso."
     },
     "fgv-cmsp-2024-arquitetura-t1-59": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "C",
       "observacao": "Resposta confirmada na releitura do definitivo vinculado à página do concurso."
     },
     "fgv-cmsp-2024-arquitetura-t1-60": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "E",
       "observacao": "Resposta confirmada na releitura do definitivo vinculado à página do concurso."
     },
     "fgv-cmsp-2024-arquitetura-t1-61": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "C",
       "observacao": "Resposta confirmada na releitura do definitivo vinculado à página do concurso."
     },
     "fgv-cmsp-2024-arquitetura-t1-62": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "B",
       "observacao": "Resposta confirmada na releitura do definitivo vinculado à página do concurso."
     },
     "fgv-cmsp-2024-arquitetura-t1-64": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "E",
       "observacao": "Resposta confirmada na releitura do definitivo vinculado à página do concurso."
     },
     "fgv-cmsp-2024-arquitetura-t1-65": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "B",
       "observacao": "Resposta confirmada na releitura do definitivo vinculado à página do concurso."
     },
     "fgv-cmsp-2024-arquitetura-t1-66": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "A",
       "observacao": "Resposta confirmada na releitura do definitivo vinculado à página do concurso."
     },
     "fgv-cmsp-2024-arquitetura-t1-57": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "B",
       "observacao": "Mantida a letra B no definitivo e a ressalva técnica em pendências."
     },
     "fgv-cmsp-2024-arquitetura-t1-63": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": null,
       "observacao": "Anulação mantida no definitivo."
     },
     "fgv-cmsp-2024-arquitetura-t1-67": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "C",
       "observacao": "Resposta confirmada na página 3 do definitivo da FGV."
     },
     "fgv-cmsp-2024-arquitetura-t1-68": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "B",
       "observacao": "Resposta confirmada na página 3 do definitivo da FGV."
     },
     "fgv-cmsp-2024-arquitetura-t1-69": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "B",
       "observacao": "Resposta confirmada na página 3 do definitivo da FGV."
     },
     "fgv-cmsp-2024-arquitetura-t1-70": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "D",
       "observacao": "Resposta confirmada na página 3 do definitivo da FGV."
     },
     "fgv-cmsp-2024-arquitetura-t1-71": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "D",
       "observacao": "Resposta confirmada na página 3 do definitivo da FGV."
     },
     "fgv-cmsp-2024-arquitetura-t1-72": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "A",
       "observacao": "Resposta confirmada na página 3 do definitivo da FGV."
     },
     "fgv-cmsp-2024-arquitetura-t1-74": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "E",
       "observacao": "Resposta confirmada na página 3 do definitivo da FGV."
     },
     "fgv-cmsp-2024-arquitetura-t1-75": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "E",
       "observacao": "Resposta confirmada na página 3 do definitivo da FGV."
     },
     "fgv-cmsp-2024-arquitetura-t1-76": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "C",
       "observacao": "Resposta confirmada na página 3 do definitivo da FGV."
     },
     "fgv-cmsp-2024-arquitetura-t1-73": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "D",
       "observacao": "Gabarito mantido. A ressalva técnica permanece em pendências."
     },
     "fgv-cmsp-2024-arquitetura-t1-77": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "C",
       "observacao": "Resposta confirmada no definitivo da FGV, p. 3."
     },
     "fgv-cmsp-2024-arquitetura-t1-78": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "A",
       "observacao": "Resposta confirmada no definitivo da FGV, p. 3."
     },
     "fgv-cmsp-2024-arquitetura-t1-79": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "E",
       "observacao": "Resposta confirmada no definitivo da FGV, p. 3."
     },
     "fgv-cmsp-2024-arquitetura-t1-80": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "B",
       "observacao": "Resposta confirmada no definitivo da FGV, p. 3."
     },
     "fgv-cmsp-2024-arquitetura-t1-81": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "B",
       "observacao": "Resposta confirmada no definitivo da FGV, p. 3."
     },
     "fgv-cmsp-2024-arquitetura-t1-84": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "A",
       "observacao": "Resposta confirmada no definitivo da FGV, p. 3."
     },
     "fgv-cmsp-2024-arquitetura-t1-85": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "E",
       "observacao": "Resposta confirmada no definitivo da FGV, p. 3."
     },
     "fgv-cmsp-2024-arquitetura-t1-82": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "B",
       "observacao": "Resposta confirmada no definitivo da FGV, p. 3. Ressalva técnica mantida."
     },
     "fgv-cmsp-2024-arquitetura-t1-83": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "A",
       "observacao": "Resposta confirmada no definitivo da FGV, p. 3. Ressalva técnica mantida."
     },
     "fgv-cmsp-2024-arquitetura-t1-86": {
-      "conferidoEm": "2026-12-28",
+      "conferidoEm": "2026-12-29",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "A",
       "observacao": "Resposta confirmada no definitivo da FGV, p. 3. Ressalva técnica mantida."
+    },
+    "fgv-cmsp-2024-arquitetura-t1-87": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
+      "correta": "A",
+      "observacao": "Conferência com o definitivo da FGV, p. 3."
+    },
+    "fgv-cmsp-2024-arquitetura-t1-88": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
+      "correta": "C",
+      "observacao": "Conferência com o definitivo da FGV, p. 3."
+    },
+    "fgv-cmsp-2024-arquitetura-t1-89": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
+      "correta": "E",
+      "observacao": "Conferência com o definitivo da FGV, p. 3."
+    },
+    "fgv-cmsp-2024-arquitetura-t1-91": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
+      "correta": "B",
+      "observacao": "Conferência com o definitivo da FGV, p. 3."
+    },
+    "fgv-cmsp-2024-arquitetura-t1-92": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
+      "correta": "B",
+      "observacao": "Conferência com o definitivo da FGV, p. 3."
+    },
+    "fgv-cmsp-2024-arquitetura-t1-93": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
+      "correta": "E",
+      "observacao": "Conferência com o definitivo da FGV, p. 3."
+    },
+    "fgv-cmsp-2024-arquitetura-t1-94": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
+      "correta": "C",
+      "observacao": "Conferência com o definitivo da FGV, p. 3."
+    },
+    "fgv-cmsp-2024-arquitetura-t1-95": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
+      "correta": "D",
+      "observacao": "Conferência com o definitivo da FGV, p. 3."
+    },
+    "fgv-cmsp-2024-arquitetura-t1-96": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
+      "correta": "C",
+      "observacao": "Conferência com o definitivo da FGV, p. 3."
+    },
+    "fgv-cmsp-2024-arquitetura-t1-90": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
+      "correta": "A",
+      "observacao": "Conferência com o definitivo da FGV, p. 3."
+    },
+    "fgv-cmsp-2024-arquitetura-t1-51": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
+      "correta": "C",
+      "observacao": "Conferência com o definitivo da FGV, p. 3."
+    },
+    "fgv-cmsp-2024-arquitetura-t1-55": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
+      "correta": null,
+      "observacao": "Anulação confirmada no definitivo da FGV, p. 3."
+    },
+    "fgv-cmsp-2024-arquitetura-t1-97": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
+      "correta": "E",
+      "observacao": "Conferência com o definitivo da FGV, p. 3."
+    },
+    "fgv-cmsp-2024-arquitetura-t1-98": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
+      "correta": "B",
+      "observacao": "Conferência com o definitivo da FGV, p. 3."
+    },
+    "fgv-cmsp-2024-arquitetura-t1-99": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
+      "correta": "C",
+      "observacao": "Conferência com o definitivo da FGV, p. 3."
+    },
+    "fgv-cmsp-2024-arquitetura-t1-100": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
+      "correta": "A",
+      "observacao": "Conferência com o definitivo da FGV, p. 3."
+    },
+    "fgv-cmsp-2024-arquitetura-t1-52": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
+      "correta": "B",
+      "observacao": "Conferência com o definitivo da FGV, p. 3."
+    },
+    "fgv-cmsp-2024-arquitetura-t1-53": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
+      "correta": "A",
+      "observacao": "Conferência com o definitivo da FGV, p. 3."
+    },
+    "fgv-cmsp-2024-arquitetura-t1-54": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
+      "correta": "D",
+      "observacao": "Conferência com o definitivo da FGV, p. 3."
     }
   }
 }
