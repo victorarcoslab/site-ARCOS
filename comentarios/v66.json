@@ -1,0 +1,502 @@
+{
+"v66-1": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. É a incorreta: o antibiótico não provoca a mutação. Ele mata as bactérias sensíveis e deixa sobreviver as que já eram resistentes.",
+"B": "Está correta. Lactobacilos fazem glicólise e fermentação lática, e o ácido lático coagula o leite.",
+"C": "Está correta. Bactérias e fungos são os principais decompositores.",
+"D": "Está correta. As nitrificantes formam nitrito e nitrato, e as cianobactérias fazem fotossíntese com liberação de oxigênio."
+}
+},
+"v66-2": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Não é obrigatório: um gene recessivo fora dos cromossomos sexuais também explica as duas famílias.",
+"B": "Não é obrigatório: um gene recessivo no cromossomo X também explica as duas famílias.",
+"C": "Na família A, pais sem a doença têm um filho doente. Se o gene fosse dominante, um deles também a teria.",
+"D": "Certa. Pais saudáveis com filho doente mostram herança recessiva. Pelo X, o filho de A recebe o gene da mãe, e a filha doente de B recebe um do pai e outro da mãe portadora. A herança autossômica também serve."
+}
+},
+"v66-3": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Os aminoácidos livres são os mesmos 20 tipos em praticamente todos os seres vivos.",
+"B": "Transporte ativo existe em qualquer célula, então não aponta parentesco próximo.",
+"C": "Certa. A sequência de uma proteína reflete o DNA. Quanto mais parecidos os citocromos, mais próximas as espécies.",
+"D": "Os anticódons seguem o código genético, que é praticamente universal."
+}
+},
+"v66-4": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "As veias cavas trazem sangue pobre em oxigênio. O rico chega pelas veias pulmonares.",
+"B": "A artéria pulmonar leva sangue para fora do coração. O sangue pobre entra pelas veias cavas.",
+"C": "Certa. O ventrículo esquerdo manda o sangue rico em oxigênio para o corpo pela aorta.",
+"D": "As veias pulmonares trazem sangue rico em oxigênio. O sangue pobre sai pela artéria pulmonar."
+}
+},
+"v66-5": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. No escuro, a folha só respira e libera gás carbônico, que acidifica a solução (amarela). Na luz, a fotossíntese consome esse gás, e o meio fica alcalino (roxa).",
+"B": "Está invertido: no escuro não há fotossíntese para consumir gás carbônico.",
+"C": "Oxigênio não muda o pH. E, na luz, a folha consome mais gás carbônico do que libera.",
+"D": "No escuro, a folha não libera oxigênio. E esse gás não deixaria a solução alcalina."
+}
+},
+"v66-6": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "A imagem se forma atrás do espelho, pelo prolongamento dos raios. Por isso é virtual, não real.",
+"B": "Há troca entre esquerda e direita, mas o tamanho é igual ao do objeto.",
+"C": "Certa. O espelho plano forma imagem virtual, direita e do mesmo tamanho do objeto.",
+"D": "O tamanho está certo, mas a imagem do espelho plano nunca é real."
+}
+},
+"v66-7": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. São 3,60 ÷ 0,20 = 18 kWh em 15 horas, o que dá 1 200 W. Então R = 110² ÷ 1 200 ≈ 10 ohms.",
+"B": "Com 15 ohms, a potência seria cerca de 807 W, e a conta ficaria em R$ 2,42.",
+"C": "Com 34 ohms, a potência seria só cerca de 356 W.",
+"D": "Com 73 ohms, a potência seria cerca de 166 W, bem abaixo dos 1 200 W."
+}
+},
+"v66-8": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "7 m é metade do alcance: a distância até o ponto mais alto da trajetória.",
+"B": "10 m seria o alcance com velocidade de 10 m/s, e a do atleta é 12 m/s.",
+"C": "12 é a velocidade em m/s, não a distância.",
+"D": "Certa. 43,2 km/h são 12 m/s. Com ângulo de 45°, o alcance é v²/g = 144 ÷ 10 = 14,4 m, cerca de 14 m."
+}
+},
+"v66-9": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. A esfera de cima sofre peso e atração para baixo e tração para cima: T = mg + kQ²/d². Isolando, d = |Q|·√[k/(T – mg)].",
+"B": "A fração está invertida: uma tração maior daria distância maior, e é o contrário.",
+"C": "A fração está invertida, e a carga foi para o denominador. Com mais carga, a distância deve aumentar.",
+"D": "Peso e atração se somam para dar a tração. A fórmula divide T por mg, o que não vem do equilíbrio."
+}
+},
+"v66-10": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "100 cal/g seria o calor recebido em cerca de 22 min, metade do tempo de vaporização.",
+"B": "Certa. Em 10 min o líquido recebe 0,58 × 78 ≈ 45 cal por grama, ou 4,5 por minuto. A vaporização dura 44 min: 44 × 4,5 ≈ 199 cal/g.",
+"C": "540 cal/g é o valor da água, e o líquido do gráfico ferve a 78 °C.",
+"D": "780 cal/g pediria cerca de 170 min de vaporização, e ela dura 44."
+}
+},
+"v66-11": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Fileiras morro abaixo aceleram a enxurrada. A cafeicultura deixou muitos solos gastos.",
+"B": "Certa. O primeiro plano mostra terra recém-limpa que virará cafezal, como o morro ao fundo, plantado até o topo. Hoje, topos de morro são áreas de proteção.",
+"C": "É o contrário: as curvas de nível seguram a água. Sem elas, a erosão aumenta.",
+"D": "Os cafezais ocuparam grandes extensões, derrubando a Mata Atlântica. O tronco cortado lembra isso."
+}
+},
+"v66-12": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Com correção do solo, o Cerrado virou uma das maiores áreas agrícolas do país, com soja e milho.",
+"B": "O Cerrado é a savana mais rica em espécies do mundo, nada homogêneo.",
+"C": "O uso econômico é alto, e boa parte da vegetação original já foi derrubada.",
+"D": "Certa. O Cerrado combina árvores, arbustos e capins e tem uma grande variedade de espécies."
+}
+},
+"v66-13": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "O Brasil segue no BRICS. O texto diz que quem se assusta é Washington.",
+"B": "A separação teve também causas políticas, como a Guerra Fria, e não só falta de obras.",
+"C": "Certa. Europa e Ásia unidas somam cerca de dois terços da população mundial. Um mercado desse tamanho ameaçaria a liderança dos Estados Unidos.",
+"D": "O projeto já tem ferrovias em uso, e os interesses comerciais vêm superando as diferenças ideológicas."
+}
+},
+"v66-14": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Não há essa generalização: muitos países em desenvolvimento seguiram políticas de abertura e menos Estado.",
+"B": "A austeridade corta gastos, inclusive sociais. Ela não tem o desenvolvimento social no centro.",
+"C": "Certa. Uma meta de desenvolvimento é um projeto para o futuro, e alguém precisa planejar e executar. Por isso, o Estado segue importante.",
+"D": "O compromisso foi assinado, mas não houve essa multiplicação de políticas. A desigualdade continuou alta."
+}
+},
+"v66-15": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O número de passageiros continuou a crescer, mas o acesso ao avião ainda depende da renda e da região.",
+"B": "Não houve estagnação: os voos cresceram muito nos anos 2000.",
+"C": "As empresas aéreas passaram por crises e falências, como a da Varig, e muitas cidades pequenas seguem sem voos.",
+"D": "Os maiores investimentos e fluxos ficaram nas áreas mais ricas, sobretudo no Sudeste."
+}
+},
+"v66-16": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto fala em mistura de povos, sem citar acordos entre líderes.",
+"B": "Certa. Os recém-chegados se misturaram com os que já viviam ali “para criar, lentamente, uma nova civilização”.",
+"C": "O texto não descreve expansão militar planejada dos nativos.",
+"D": "Essa é a hipótese antiga, da conquista por guerreiros, que o texto diz estar descartada."
+}
+},
+"v66-17": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Vieira chama o indígena de “bárbaro e rude”, uma pedra a esculpir. Não defende igualdade de direitos.",
+"B": "Certa. O missionário aparece como escultor que tira da pedra bruta “um homem perfeito”, como Deus ao formar o homem.",
+"C": "O instrumento da mudança é a “arte” da catequese, não o trabalho forçado.",
+"D": "O texto elogia esse trabalho, feito por jesuítas como o próprio Vieira."
+}
+},
+"v66-18": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "A influência vem de fora para dentro: são as agitações do mundo que afetam o Brasil.",
+"B": "A autora vê uma mudança política real: o Estado português se enraíza no Centro-Sul.",
+"C": "Certa. O texto junta a vinda da Corte, as contradições da colônia, o constitucionalismo português e as agitações no mundo inteiro.",
+"D": "O texto não fala de dívida nem de queda de receitas, e não apresenta uma causa única."
+}
+},
+"v66-19": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O DIP cuidava da propaganda do Estado Novo. Crianças com bandeiras diante de Vargas reforçam o civismo e a ideia de “pai da nação”.",
+"B": "Não houve essa garantia a todos os menores de 21 anos, e a imagem mostra um ato cívico, não uma escola.",
+"C": "Nada na imagem mostra trabalho, e o governo Vargas limitou o trabalho infantil na lei.",
+"D": "O DIP era órgão do próprio governo e não publicaria críticas a Vargas."
+}
+},
+"v66-20": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Estatizar, fechar o mercado e ampliar leis trabalhistas é o contrário do que o neoliberalismo propõe.",
+"B": "Controlar o câmbio e estatizar bancos aumenta o papel do Estado na economia.",
+"C": "Derrubar tarifas combina, mas pactos com sindicatos e aumento real de salários não eram metas dessas políticas.",
+"D": "Certa. Menos impostos, privatizações e menos regras para o mercado são as marcas do neoliberalismo."
+}
+},
+"v66-21": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Madison Avenue é o endereço da loja de Eli Zabar. O texto não diz onde os dois moraram.",
+"B": "Certa. Hoje há padeiros que usam trigo de variedades antigas para fazer um pão “not only delicious but good for you too”.",
+"C": "O texto não cita receitas de família.",
+"D": "Eli Zabar e Dan Barber são exemplos separados. Não há parceria entre eles."
+}
+},
+"v66-22": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "A seca não é uma possibilidade: o estado já está nela (“We're in the midst of a statewide drought”).",
+"B": "Os números de chuva são da cidade de Nova York, não dos Estados Unidos.",
+"C": "Certa. O lado bom do furacão é a chuva: “This might be just the medicine we need”, já que o estado sofre com a seca.",
+"D": "O calor foi maior, mas a chuva foi menor: pouco menos de 12 polegadas, contra 13,5 do normal."
+}
+},
+"v66-23": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O texto fala só em “chemicals that damage the ozone layer”. Ele não cita o CFC nem a eliminação total.",
+"B": "Está no texto: o buraco encolheu mais de 1,7 milhão de milhas quadradas desde 2000.",
+"C": "Está no texto: o protocolo de 1987 “cut the production of chemicals that damage the ozone layer”.",
+"D": "Está no título e na fala de que o planeta está “on a path to heal”."
+}
+},
+"v66-24": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Generaliza demais: a nota caiu com mensagens sobre assuntos alheios à aula (“unrelated matters”).",
+"B": "O estudo mostrou queda na nota de quem trocou mensagens sobre outros assuntos.",
+"C": "O estudo compara notas. Ele não dá uma recomendação aos alunos.",
+"D": "Certa. A legenda diz que os alunos “scored lower” quando trocavam mensagens sobre “unrelated matters”."
+}
+},
+"v66-25": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "A conversa é sobre o braço quebrado. Ninguém fala de notas.",
+"B": "Ele só explica o que houve com o braço, sem citar lição de casa.",
+"C": "Certa. Ele fala de dois pontos do braço, e ela entende dois lugares aonde ele foi. Por isso aconselha a não voltar a nenhum deles.",
+"D": "Ela se espanta, mas o conselho é não voltar aos “lugares”, e não mudar de lugar."
+}
+},
+"v66-26": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "276 não fecha: 276 ÷ 1,84 = 150 vagas de mulheres, com 135 antes e 108 de homens. Somando 30 dá 138, e 84% de 150 são 126.",
+"B": "552 daria 300 vagas de mulheres. Antes seriam 285 e 228 de homens. Com mais 30, 258, que são 86%, não 84%.",
+"C": "Certa. Com M vagas de mulheres no início: 0,8M + 30 = 0,84(M + 15), e M = 435. Depois são 450 mulheres e 378 homens, 828 no total.",
+"D": "1 104 daria 600 vagas de mulheres. Antes seriam 585 e 468 de homens. Com mais 30, 498, que são 83%."
+}
+},
+"v66-27": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Com 40,5 km, o lento deu 15 voltas, mas o rápido fez 48,6 km, que são 20,25 voltas.",
+"B": "Certa. O lento cruza a marca a cada 2,7 km, e o rápido anda 1,2 vez isso. Em 54 km, o lento deu 20 voltas, e o rápido, com 64,8 km, deu 27.",
+"C": "64,8 km é o que percorreu o piloto mais rápido.",
+"D": "Com 72,9 km, o lento deu 27 voltas, mas o rápido fez 87,48 km, que são 36,45 voltas."
+}
+},
+"v66-28": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. f(g(x)) = 3 – 3x², uma parábola voltada para baixo com vértice em (0, 3).",
+"B": "O coeficiente de x² é –3, negativo. A parábola não pode abrir para cima.",
+"C": "Uma reta horizontal seria uma função constante, e aqui o valor muda com x.",
+"D": "Uma reta vem de função do 1º grau, e a composta é do 2º grau."
+}
+},
+"v66-29": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "639 fica abaixo do total, 729: deixa de contar 90 distribuições.",
+"B": "714 deixa de fora 15 distribuições possíveis.",
+"C": "Certa. Cada uma das 6 tarefas pode ir para qualquer um dos 3 empregados: 3⁶ = 729.",
+"D": "864 passa do total possível, que é 3⁶ = 729."
+}
+},
+"v66-30": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "0 aparece na primeira coluna e em outra posição, mas há um elemento maior.",
+"B": "Certa. B tem linhas (–1, –3), (0, –2) e (1, –1). De AB = I₂ sai A com linhas (0, –1/2, 1) e (0, –1/2, 0). O maior elemento é 1.",
+"C": "Nenhum elemento de A vale 2: eles são 0, –1/2 e 1.",
+"D": "Nenhum elemento de A vale 3. O número 3 só aparece, negativo, na matriz B."
+}
+},
+"v66-31": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Dá cerca de 113, menos que o retângulo de base 18 e altura 9 contido no trapézio, que tem 162.",
+"B": "Dá cerca de 133, também menor que os 162 desse retângulo.",
+"C": "Dá cerca de 174,5 e conta só parte dos triângulos das pontas, que somam 54√3 ≈ 93,5.",
+"D": "Certa. A base menor é 18 e a altura é 9. A maior ganha 3√3 de um lado e 9√3 do outro: 18 + 12√3. Área = (36 + 12√3) × 9 ÷ 2 = 54(√3 + 3)."
+}
+},
+"v66-32": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "16 cm² seria a diferença se as alturas diferissem em 4 cm, e elas diferem em 6 cm.",
+"B": "20 cm² pediria alturas com 5 cm de diferença.",
+"C": "Certa. Uma desenhou MN para dentro do retângulo, com altura 14 – 3 = 11 e área 44. A outra desenhou para fora, com altura 17 e área 68. A diferença é 24.",
+"D": "28 cm² pediria alturas com 7 cm de diferença."
+}
+},
+"v66-33": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "285 folhas cobrem 11,4 m², menos que os 12,8 m² da lateral.",
+"B": "301 folhas cobrem cerca de 12 m², e ainda falta área.",
+"C": "Certa. A altura de cada face é √(3² + 1²) = 3,2 m. As quatro faces somam 4 × 2 × 3,2 ÷ 2 = 12,8 m². Cada folha cobre 0,04 m²: 320 folhas.",
+"D": "333 folhas bastam, mas não são o mínimo: 320 já cobrem tudo."
+}
+},
+"v66-34": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "6 é o tempo T, em horas, que as duas levam juntas.",
+"B": "Certa. 1/T = 1/(T + 4) + 1/(T + 9) dá T² = 36, e T = 6 h. Adriana leva 10 h (24 peças por hora) e Beatriz, 15 h (16 peças por hora). A diferença é 8.",
+"C": "9 h é o tempo a mais de Beatriz, não a diferença de peças por hora.",
+"D": "10 h é o tempo de Adriana sozinha."
+}
+},
+"v66-35": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Zero não é raiz, porque o termo independente não é nulo.",
+"B": "Se –1 fosse raiz, a outra seria 2, e o produto das duas seria –2, e não –12.",
+"C": "Se –2 fosse raiz, a outra seria 3, com produto –6, e não –12.",
+"D": "Certa. A soma das raízes é 7: 2 + 2 + 2 + a + b = 7, então a + b = 1. O produto é –96: 8ab = –96, então ab = –12. As raízes são 4 e –3."
+}
+},
+"v66-36": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "33% é a perda de massa da amostra (3,30 g em 10 g), que é o CO₂ liberado.",
+"B": "50% seriam 5 g de CaCO₃, que perderiam só 2,2 g.",
+"C": "67% é a parte que sobrou no sólido final, não o teor de carbonato.",
+"D": "Certa. A massa perdida é 3,30 g de CO₂. Como 44 g de CO₂ vêm de 100 g de CaCO₃, havia 7,5 g de carbonato em 10 g: 75%."
+}
+},
+"v66-37": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. MgO e CaO têm íons 2+ e 2–, com produto de cargas maior que o de MgF₂ e KF. LiF e KBr têm cargas iguais, mas os íons do LiF são menores e ficam mais próximos.",
+"B": "Erra os três: escolhe as cargas menores em I e II e os íons maiores em III.",
+"C": "Em II, o KF tem cargas 1+ e 1–, atração menor que a do CaO (2+ e 2–).",
+"D": "Só acerta o CaO. MgF₂ tem carga menor que MgO, e KBr tem íons maiores que LiF."
+}
+},
+"v66-38": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Prata e cobre oxidam menos que o ferro e não o protegem. Em Y, faltam zinco e magnésio.",
+"B": "O Y está certo, mas prata e cobre têm potencial maior que o do ferro. Seria o ferro a se corroer.",
+"C": "Certa. O metal de sacrifício precisa ter potencial menor que o do metal protegido. Abaixo do ferro estão Zn e Mg. Abaixo do chumbo estão Ni, Fe, Zn e Mg.",
+"D": "O X está certo, mas prata e cobre têm potencial maior que o do chumbo e não o protegem."
+}
+},
+"v66-39": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "O bromociclobutano viria de substituição, mas o anel de quatro carbonos é tenso e se abre.",
+"B": "Certa. O ciclobutano, muito tenso, abre o anel e recebe Br nas duas pontas: 1,4-dibromobutano. O cicloexano, estável, troca um H por Br: bromocicloexano.",
+"C": "Está invertido: o anel que se abre é o de quatro carbonos, e o de seis se mantém.",
+"D": "O cicloexano tem pouca tensão, então não abre o anel para formar 1,6-dibromoexano."
+}
+},
+"v66-40": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "As duas liberam energia: os dois valores de ΔH são negativos.",
+"B": "Nenhuma é endotérmica, e as quantidades são diferentes (76 e 88 kJ).",
+"C": "Está invertido: a alcoólica libera 76 kJ, menos que os 88 kJ da láctica.",
+"D": "Certa. Alcoólica: 2(–394) + 2(–278) + 1 268 = –76 kJ. Láctica: 2(–678) + 1 268 = –88 kJ. A láctica libera mais energia por mol de glicose."
+}
+},
+"v66-41": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Jacinto nasceu em Paris. Tormes é a propriedade da família, não sua terra natal.",
+"B": "Ele viaja sem essa certeza. Só descobre o gosto pela serra depois de viver lá.",
+"C": "Certa. Um temporal destruiu a capela em que estavam os ossos dos avós. Ele viaja para a trasladação dos restos mortais, inclusive os do avô.",
+"D": "Ele vai a contragosto, não por prazer. E a experiência não frustra: ele acaba feliz em Tormes."
+}
+},
+"v66-42": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "É correto afirmar: os tabajaras fogem derrotados, e Iracema, tabajara, escolheu Martim, amigo dos pitiguaras.",
+"B": "É correto afirmar: ela está dividida entre o amor por Martim e os irmãos mortos.",
+"C": "É correto afirmar: ela vê os cadáveres e sente “arder nas faces” a vergonha.",
+"D": "Certa. É a afirmação incorreta: ela chora de tristeza e vergonha pelos irmãos mortos. Não há sinal de que se arrependa do amor, ao qual permanece fiel."
+}
+},
+"v66-43": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "É entendimento correto: por trás de “vivia de amores” está a ideia de que ela vivia dos presentes.",
+"B": "É entendimento correto: o narrador pergunta, irônico, o que seria do amor sem as joias.",
+"C": "É entendimento correto: o amor de Marcela durou “quinze meses e onze contos de réis”.",
+"D": "Certa. É o entendimento errado: o narrador se explica logo depois, e a frase final deixa claro que Marcela amava por interesse. “Obscura” é ironia."
+}
+},
+"v66-44": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. É a manhã em que Nhô Augusto, já recuperado, volta a sentir alegria. A passagem das maitacas o leva a deixar o povoado e partir para sua “hora e vez”.",
+"B": "Corpo Fechado gira em torno de Manuel Fulô, do valentão Targino e do feitiço, sem essa cena.",
+"C": "São Marcos tem muita descrição da mata, mas o ponto central é a cegueira do narrador, não essa manhã.",
+"D": "Em Minha Gente, o narrador é o moço em visita ao tio. A cena das maitacas pertence à história de Matraga."
+}
+},
+"v66-45": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Usa só duas rimas nos 14 versos (-uro e -er), e o fim é enigmático, não uma conclusão clara.",
+"B": "Certa. O poema fala de como quer ser: “Eu quero compor um soneto duro”. E, ao dizer isso, ele já é esse soneto duro e difícil.",
+"C": "As imagens ásperas têm tudo a ver com a proposta de um soneto “antipático e impuro”.",
+"D": "As repetições reforçam a irritação que dá título ao poema. São um recurso escolhido, não uma falha."
+}
+},
+"v66-46": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "A situação do contribuinte é um argumento sobre as causas, não a tese.",
+"B": "Os dados da pesquisa servem de prova. Divulgá-los não é o objetivo do editorial.",
+"C": "Certa. O texto conduz à ideia final: “Tarefas e esforços compartilhados”, com tolerância de médicos e de pacientes.",
+"D": "A frase sobre ser médico é uma passagem do sétimo parágrafo, não a ideia central."
+}
+},
+"v66-47": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. A SSP-SP fará um “piloto” na capital e, se der certo, o levará “ao restante do Estado”.",
+"B": "O debate aparece no segundo parágrafo e já aconteceu. O terceiro fala do piloto.",
+"C": "O terceiro parágrafo não prevê consulta aos profissionais, e sim um projeto de intervenção.",
+"D": "Os registros antigos servem de base para planejar ações futuras, não para agir sobre o passado."
+}
+},
+"v66-48": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "O sétimo parágrafo fala da escolha de ser médico e pede uma cultura de paz. Não trata de causas.",
+"B": "Os impostos aumentam a indignação, mas as “raízes profundas” são o descaso dos governos com a saúde.",
+"C": "Certa. O quarto parágrafo cita governos negligentes, hospitais sucateados e equipes incompletas, causas que vão além do contato entre médico e paciente.",
+"D": "O texto diz o contrário: o médico é só “o servidor visível”, e por trás dele está o Estado omisso."
+}
+},
+"v66-49": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "O pronome se refere aos pacientes: “Aos pacientes, cabe-lhes”.",
+"B": "Ele aponta para trás, para “Aos pacientes”, e não para o parágrafo seguinte.",
+"C": "Certa. “Lhes” repete “Aos pacientes”, dito logo antes na mesma frase. A repetição dá ênfase.",
+"D": "Não há informação nova: os pacientes já tinham sido citados."
+}
+},
+"v66-50": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "O primeiro destaque, “para”, indica finalidade, não concessão.",
+"B": "“Para” é finalidade, mas “simultaneamente” indica tempo, não oposição.",
+"C": "A ordem não bate: o primeiro destaque é “para”, de finalidade, e nenhum indica explicação.",
+"D": "Certa. “Para” indica finalidade, “simultaneamente” indica que ocorre ao mesmo tempo, “se” indica condição e “contudo” indica oposição."
+}
+}
+}
