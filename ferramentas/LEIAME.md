@@ -110,3 +110,9 @@ O que a revisão decidiu fica em `transcrever/dados/`:
 `simulado/cortes.json` guarda as notas de corte oficiais, com órgão, ano e endereço da fonte. As do Sisu vêm da planilha "Inscrições e notas de corte", listada em `sisu.mec.gov.br/static/pdf/json_arquivos.json`. As da CDHU e do IFSP são só o mínimo do edital: trocar quando sair o resultado das provas de 2027. Atualize a cada edição, só com o documento da banca. Sem corte publicado, a tela diz isso em vez de estimar. A tabela do Enem foi calculada com os microdados de 2024 do Inep: nota mediana e faixa de 80% dos participantes para cada proporção de acertos, por área.
 
 `node publicar.cjs && node testes/simulado.cjs [pasta]` testa em quatro larguras. O ranking semanal está em `ranking/`, bloqueado e fora do site.
+
+## Assunto e dificuldade
+
+`classificacao/<lote>.json` guarda, por questão, `tema`, `assunto` e `dificuldade` (`Fácil`, `Média` ou `Difícil`). A página da questão mostra os dois últimos, e `validar.cjs` recusa classificação de questão que não existe.
+
+A dificuldade é uma estimativa editorial, feita na leitura da questão. Não vem da banca nem do acerto dos alunos: sempre que aparecer na tela, dizer que é estimada.
