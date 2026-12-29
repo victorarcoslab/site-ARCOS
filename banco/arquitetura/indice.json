@@ -5,7 +5,8 @@
     "000003.json",
     "000004.json",
     "000005.json",
-    "000006.json"
+    "000006.json",
+    "000007.json"
   ],
   "ids": [
     "fgv-cmsp-2024-arquitetura-t1-56",
@@ -49,7 +50,16 @@
     "fgv-cmsp-2024-arquitetura-t1-52",
     "fgv-cmsp-2024-arquitetura-t1-53",
     "fgv-cmsp-2024-arquitetura-t1-54",
-    "cebraspe-cau-mg-2025-078-002-01-51"
+    "cebraspe-cau-mg-2025-078-002-01-51",
+    "cebraspe-cau-mg-2025-078-002-01-53",
+    "cebraspe-cau-mg-2025-078-002-01-54",
+    "cebraspe-cau-mg-2025-078-002-01-55",
+    "cebraspe-cau-mg-2025-078-002-01-56",
+    "cebraspe-cau-mg-2025-078-002-01-57",
+    "cebraspe-cau-mg-2025-078-002-01-58",
+    "cebraspe-cau-mg-2025-078-002-01-59",
+    "cebraspe-cau-mg-2025-078-002-01-60",
+    "cebraspe-cau-mg-2025-078-002-01-61"
   ],
   "pendencias": [
     {
@@ -608,6 +618,75 @@
         "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/sst-portarias/2026-1/portaria-mte-no-836-altera-nr-18-protecoes-contra-quedas-e-materiais-e-andaime-multidirecional.pdf"
       ],
       "motivo": "Asterisco de anulação no gabarito definitivo, página 3. Sem resposta válida para treino."
+    },
+    {
+      "banca": "Cebraspe",
+      "instituicao": "Conselho de Arquitetura e Urbanismo do Estado de Minas Gerais",
+      "ano": 2025,
+      "edital": "Edital nº 1 – CAU/MG, de 07/03/2025",
+      "cargo": "Cargo 2 · Arquiteto e Urbanista",
+      "dataAplicacao": "2025-07-13",
+      "caderno": "078_CAU_MG_002_01",
+      "prova": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/078_CAU_MG_002_01.pdf",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Gab_Definitivo_078_CAU_MG_002_01.pdf",
+      "edicao": "2025",
+      "etapa": "Objetiva · P2 · 13/07/2025",
+      "turno": "manhã",
+      "idioma": "pt-BR",
+      "bloco": "Conhecimentos específicos",
+      "orgao": "Conselho de Arquitetura e Urbanismo do Estado de Minas Gerais",
+      "municipio": "Belo Horizonte, Ipatinga, Juiz de Fora, Montes Claros, Poços de Caldas, Uberlândia",
+      "municipiosAplicacao": [
+        "Belo Horizonte",
+        "Ipatinga",
+        "Juiz de Fora",
+        "Montes Claros",
+        "Poços de Caldas",
+        "Uberlândia"
+      ],
+      "uf": "MG",
+      "urlEdital": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Ed_1_CAU_MG_25_Abertura_atualizado_ret_5.pdf",
+      "urlConcurso": "https://www.cebraspe.org.br/concursos/cau_mg_25",
+      "urlHorarios": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Ed_3_CAU_MG_25_Locais_Horarios.pdf",
+      "paginaGabarito": 1,
+      "tipoGabarito": "definitivo",
+      "procedencia": "Cebraspe · CAU/MG · cargo 2 · prova específica 078_CAU_MG_002_01 e gabarito definitivo com o mesmo código. Municípios do item 1.3 do edital. Horário do edital nº 3. O caderno é identificado por código, sem indicação de cor.",
+      "id": "cebraspe-cau-mg-2025-078-002-01-52",
+      "idCanonico": "cebraspe-cau-mg-2025-arquitetura-peruacu-lista-indicativa",
+      "area": "arquitetura",
+      "areasCompativeis": [
+        "arquitetura"
+      ],
+      "compartilhada": false,
+      "equivalencias": [],
+      "numero": 52,
+      "pagina": 1,
+      "referenciaOriginal": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/078_CAU_MG_002_01.pdf#page=1",
+      "disciplina": "História da Arquitetura e do Urbanismo",
+      "assunto": "Patrimônio brasileiro",
+      "subassunto": "Lista Indicativa e inscrição do Cânion do Peruaçu",
+      "formato": "certo/errado",
+      "correta": "C",
+      "status": "pendente",
+      "origemComentarios": "Arcos Lab · comentário editorial",
+      "conferidoEm": "2026-12-29",
+      "comentarios": {
+        "C": "A banca adotou o estágio de candidatura. A Lista Indicativa reúne bens que o país pretende propor à Unesco. O Brasil já havia submetido a candidatura em 2024. A arte rupestre pode ser observada, por exemplo, na Lapa dos Desenhos.",
+        "E": "A exclusão da lista de candidatos só decorre da inscrição efetiva, não do envio do dossiê. A leitura no presente muda após a decisão de 13/07/2025, pois a Unesco retira da Lista Indicativa o bem inscrito."
+      },
+      "norma": "Convenção do Patrimônio Mundial de 1972, art. 11, e decisão 7 EXT.COM 4A sobre as listas indicativas.",
+      "edicaoNorma": "Regra de retirada aplicável em 13/07/2025. Decisão 47 COM 8B.8 na mesma data.",
+      "mudancasPosteriores": "A inscrição como patrimônio natural ocorreu no dia da prova. Para consulta atual, o bem está na Lista do Patrimônio Mundial, nº 1747.",
+      "fontesTecnicas": [
+        "https://agenciagov.ebc.com.br/noticias/202402/brasil-apresenta-candidatura-do-parque-nacional-cavernas-do-peruacu-a-unesco",
+        "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/cerrado/lista-de-ucs/parna-cavernas-do-peruacu/informacoes-sobre-visitacao-parna-cavernas-do-peruacu",
+        "https://whc.unesco.org/en/tentativelists/",
+        "https://whc.unesco.org/en/decisions/8938/",
+        "https://www.gov.br/mma/pt-br/noticias/canion-do-peruacu-em-minas-gerais-e-reconhecido-como-patrimonio-mundial-natural-pela-unesco/",
+        "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Ed_3_CAU_MG_25_Locais_Horarios.pdf"
+      ],
+      "treino": false,
+      "motivo": "O definitivo indica C. A decisão da Unesco ocorreu no mesmo dia da prova, prevista das 8h30 às 13h em Minas Gerais. Sem confirmação do horário da decisão em relação à aplicação, a referência temporal é ambígua."
     }
   ],
   "retomada": {
@@ -636,7 +715,6 @@
       "Uberlândia"
     ],
     "uf": "MG",
-    "municipioObjeto": "Diamantina",
     "urlEdital": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Ed_1_CAU_MG_25_Abertura_atualizado_ret_5.pdf",
     "urlConcurso": "https://www.cebraspe.org.br/concursos/cau_mg_25",
     "urlHorarios": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Ed_3_CAU_MG_25_Locais_Horarios.pdf",
@@ -644,11 +722,11 @@
     "tipoGabarito": "definitivo",
     "procedencia": "Cebraspe · CAU/MG · cargo 2 · prova específica 078_CAU_MG_002_01 e gabarito definitivo com o mesmo código. Municípios do item 1.3 do edital. Horário do edital nº 3. O caderno é identificado por código, sem indicação de cor.",
     "inicioBloco": 51,
-    "ultimaQuestao": 51,
-    "proximaQuestao": 52,
+    "ultimaQuestao": 61,
+    "proximaQuestao": 62,
     "proximaPagina": 1,
     "fimBloco": 120,
-    "observacao": "Seguir pelo item 52. Verificar a data da inscrição do Cânion do Peruaçu em relação à aplicação antes de interpretar a Lista Indicativa. O definitivo assinala X no item 93. Conferir atualizações antes da inclusão.",
+    "observacao": "Retomar no item 62, planejamento e projeto urbano. Item 52 em pendências pela inscrição do Peruaçu na data da prova. Item 93 assinalado com X no definitivo. Reconferir antes de incluir.",
     "cadernosAnteriores": [
       {
         "ano": 2024,
@@ -727,6 +805,16 @@
         "gabarito": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/GAB_DEFINITIVO_988_CPNUJE_003_01.PDF",
         "inicioBloco": 51,
         "observacao": "CPNUJE. Conferir edital, retificações e imagem do gabarito definitivo, pois a extração textual une as primeiras respostas. Sem itens importados."
+      },
+      {
+        "banca": "IBFC",
+        "instituicao": "Defensoria Pública do Estado de Mato Grosso",
+        "edital": "Edital nº 01/2022",
+        "cargo": "Analista - Arquiteto",
+        "prova": "https://fs.ibfc.org.br/arquivos/2215/3ddfeekrl15_Caderno_Questoes/pdf/CADERNO_IBFC_05.pdf",
+        "urlPaginaGabarito": "https://fs.ibfc.org.br/arquivos/2215/3ddfeekrl20_Gabarito_Definitivo/",
+        "inicioBloco": 26,
+        "observacao": "Caderno IBFC 05 localizado. Confirmar data, versão, gabarito específico e retificações. A questão 26 trata de análise de projeto. Comparar com o item 56 do CAU/MG antes da inclusão. Nenhum item importado."
       }
     ]
   },
@@ -774,7 +862,24 @@
     "fgv-cmsp-2024-arquitetura-t1-54": "fgv-cmsp-2024-arquitetura-tapume-recuo-alinhamento",
     "cebraspe-cau-mg-2025-078-002-01-51": "cebraspe-cau-mg-2025-arquitetura-diamantina-integridade-tracado",
     "fgv-cmsp-2024-arquitetura-t1-51": "fgv-cmsp-2024-arquitetura-responsabilidade-projeto-obra-consequencias",
-    "fgv-cmsp-2024-arquitetura-t1-55": "fgv-cmsp-2024-arquitetura-dimensionamento-andaimes"
+    "fgv-cmsp-2024-arquitetura-t1-55": "fgv-cmsp-2024-arquitetura-dimensionamento-andaimes",
+    "cebraspe-cau-mg-2025-078-002-01-52": "cebraspe-cau-mg-2025-arquitetura-peruacu-lista-indicativa",
+    "cebraspe-cau-mg-2025-078-002-01-53": "cebraspe-cau-mg-2025-arquitetura-carta-recife-fortificacoes-seriadas",
+    "cebraspe-cau-mg-2025-078-002-01-54": "cebraspe-cau-mg-2025-arquitetura-pampulha-palacio-capanema",
+    "cebraspe-cau-mg-2025-078-002-01-55": "cebraspe-cau-mg-2025-arquitetura-ep-arq-insumos-sondagem",
+    "cebraspe-cau-mg-2025-078-002-01-56": "cebraspe-cau-mg-2025-arquitetura-analise-projeto-atividade-tecnica",
+    "cebraspe-cau-mg-2025-078-002-01-57": "cebraspe-cau-mg-2025-arquitetura-as-built-memorial-descritivo",
+    "cebraspe-cau-mg-2025-078-002-01-58": "cebraspe-cau-mg-2025-arquitetura-restauro-reutilizacao-requalificacao",
+    "cebraspe-cau-mg-2025-078-002-01-59": "cebraspe-cau-mg-2025-arquitetura-cotagem-elementos-graficos",
+    "cebraspe-cau-mg-2025-078-002-01-60": "cebraspe-cau-mg-2025-arquitetura-elevacao-disposicao-vistas",
+    "cebraspe-cau-mg-2025-078-002-01-61": "cebraspe-cau-mg-2025-arquitetura-projetantes-plano-orientacao-objeto",
+    "fgv-cmsp-2024-arquitetura-t1-57": "fgv-cmsp-2024-arquitetura-orcamento-curva-abc-pareto",
+    "fgv-cmsp-2024-arquitetura-t1-63": "fgv-cmsp-2024-arquitetura-fundacoes-sapatas-radier-estacas",
+    "fgv-cmsp-2024-arquitetura-t1-73": "fgv-cmsp-2024-arquitetura-rampa-reforma-desnivel-65mm",
+    "fgv-cmsp-2024-arquitetura-t1-82": "fgv-cmsp-2024-arquitetura-acustica-concavidade-eco-focalizacao",
+    "fgv-cmsp-2024-arquitetura-t1-83": "fgv-cmsp-2024-arquitetura-acustica-isolamento-massa-graves",
+    "fgv-cmsp-2024-arquitetura-t1-86": "fgv-cmsp-2024-arquitetura-linhas-aereas-fachada-cruzetas-vao",
+    "fgv-cmsp-2024-arquitetura-t1-90": "fgv-cmsp-2024-arquitetura-tribuna-popular-subscricao-excecao"
   },
   "equivalencias": {
     "fgv-cmsp-2024-cns205-t1-91": "fgv-cmsp-2024-arquitetura-t1-91",
@@ -1220,6 +1325,12 @@
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camarasp2024_definitivo_20240206.pdf#page=3",
       "correta": "D",
       "observacao": "Conferência com o definitivo da FGV, p. 3."
+    },
+    "cebraspe-cau-mg-2025-078-002-01-51": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Gab_Definitivo_078_CAU_MG_002_01.pdf",
+      "correta": "C",
+      "observacao": "Item 51 confirmado na p. 1 do definitivo do cargo 2."
     }
   }
 }
