@@ -5,7 +5,8 @@
     "000003.json",
     "000004.json",
     "000005.json",
-    "000006.json"
+    "000006.json",
+    "000007.json"
   ],
   "ids": [
     "inep-enem-2024-regular-d2-azul7-137",
@@ -57,7 +58,17 @@
     "fuvest-usp-2027-f1-v1-04",
     "fuvest-usp-2027-f1-v1-05",
     "fuvest-usp-2027-f1-v1-06",
-    "fuvest-usp-2027-f1-v1-07"
+    "fuvest-usp-2027-f1-v1-07",
+    "fuvest-usp-2027-f1-v1-08",
+    "fuvest-usp-2027-f1-v1-09",
+    "fuvest-usp-2027-f1-v1-10",
+    "fuvest-usp-2027-f1-v1-11",
+    "fuvest-usp-2027-f1-v1-12",
+    "fuvest-usp-2027-f1-v1-13",
+    "fuvest-usp-2027-f1-v1-14",
+    "fuvest-usp-2027-f1-v1-15",
+    "fuvest-usp-2027-f1-v1-16",
+    "fuvest-usp-2027-f1-v1-17"
   ],
   "pendencias": [
     {
@@ -246,7 +257,17 @@
     "fuvest-usp-2027-f1-v1-04": "fuvest-usp-2027-f1-fotografia-vestigio-simulacao",
     "fuvest-usp-2027-f1-v1-05": "fuvest-usp-2027-f1-gullar-exilio-cotidiano",
     "fuvest-usp-2027-f1-v1-06": "fuvest-usp-2027-f1-gullar-exilio-adjetivo",
-    "fuvest-usp-2027-f1-v1-07": "fuvest-usp-2027-f1-modernismo-cultura-nacional"
+    "fuvest-usp-2027-f1-v1-07": "fuvest-usp-2027-f1-modernismo-cultura-nacional",
+    "fuvest-usp-2027-f1-v1-08": "fuvest-usp-2027-f1-nisia-letramento-educacao-feminina",
+    "fuvest-usp-2027-f1-v1-09": "fuvest-usp-2027-f1-nabuco-abolicao-consciencia-moral",
+    "fuvest-usp-2027-f1-v1-10": "fuvest-usp-2027-f1-nisia-cativeiro-formacao-moral",
+    "fuvest-usp-2027-f1-v1-11": "fuvest-usp-2027-f1-marx-jornada-mais-valor-absoluto",
+    "fuvest-usp-2027-f1-v1-12": "fuvest-usp-2027-f1-resgates-trabalho-urbano-informalidade",
+    "fuvest-usp-2027-f1-v1-13": "fuvest-usp-2027-f1-pnad-rendimentos-sexo-cor-regiao",
+    "fuvest-usp-2027-f1-v1-14": "fuvest-usp-2027-f1-pombinha-martha-foco-narrativo",
+    "fuvest-usp-2027-f1-v1-15": "fuvest-usp-2027-f1-corte-1808-abastecimento-rio",
+    "fuvest-usp-2027-f1-v1-16": "fuvest-usp-2027-f1-gh-bandeira-porta-adaptacao",
+    "fuvest-usp-2027-f1-v1-17": "fuvest-usp-2027-f1-corte-barroca-ocio-distincao"
   },
   "equivalencias": {
     "inep-enem-2024-regular-d2-amarelo5-164": "inep-enem-2024-regular-d2-azul7-137",
@@ -398,7 +419,37 @@
     "fuvest-usp-2027-f1-v4-28": "fuvest-usp-2027-f1-v1-06",
     "fuvest-usp-2027-f1-v2-67": "fuvest-usp-2027-f1-v1-07",
     "fuvest-usp-2027-f1-v3-50": "fuvest-usp-2027-f1-v1-07",
-    "fuvest-usp-2027-f1-v4-29": "fuvest-usp-2027-f1-v1-07"
+    "fuvest-usp-2027-f1-v4-29": "fuvest-usp-2027-f1-v1-07",
+    "fuvest-usp-2027-f1-v2-68": "fuvest-usp-2027-f1-v1-08",
+    "fuvest-usp-2027-f1-v3-51": "fuvest-usp-2027-f1-v1-08",
+    "fuvest-usp-2027-f1-v4-30": "fuvest-usp-2027-f1-v1-08",
+    "fuvest-usp-2027-f1-v2-69": "fuvest-usp-2027-f1-v1-09",
+    "fuvest-usp-2027-f1-v3-52": "fuvest-usp-2027-f1-v1-09",
+    "fuvest-usp-2027-f1-v4-31": "fuvest-usp-2027-f1-v1-09",
+    "fuvest-usp-2027-f1-v2-70": "fuvest-usp-2027-f1-v1-10",
+    "fuvest-usp-2027-f1-v3-53": "fuvest-usp-2027-f1-v1-10",
+    "fuvest-usp-2027-f1-v4-32": "fuvest-usp-2027-f1-v1-10",
+    "fuvest-usp-2027-f1-v2-71": "fuvest-usp-2027-f1-v1-11",
+    "fuvest-usp-2027-f1-v3-54": "fuvest-usp-2027-f1-v1-11",
+    "fuvest-usp-2027-f1-v4-33": "fuvest-usp-2027-f1-v1-11",
+    "fuvest-usp-2027-f1-v2-72": "fuvest-usp-2027-f1-v1-12",
+    "fuvest-usp-2027-f1-v3-55": "fuvest-usp-2027-f1-v1-12",
+    "fuvest-usp-2027-f1-v4-34": "fuvest-usp-2027-f1-v1-12",
+    "fuvest-usp-2027-f1-v2-73": "fuvest-usp-2027-f1-v1-13",
+    "fuvest-usp-2027-f1-v3-56": "fuvest-usp-2027-f1-v1-13",
+    "fuvest-usp-2027-f1-v4-35": "fuvest-usp-2027-f1-v1-13",
+    "fuvest-usp-2027-f1-v2-74": "fuvest-usp-2027-f1-v1-14",
+    "fuvest-usp-2027-f1-v3-57": "fuvest-usp-2027-f1-v1-14",
+    "fuvest-usp-2027-f1-v4-36": "fuvest-usp-2027-f1-v1-14",
+    "fuvest-usp-2027-f1-v2-75": "fuvest-usp-2027-f1-v1-15",
+    "fuvest-usp-2027-f1-v3-58": "fuvest-usp-2027-f1-v1-15",
+    "fuvest-usp-2027-f1-v4-37": "fuvest-usp-2027-f1-v1-15",
+    "fuvest-usp-2027-f1-v2-76": "fuvest-usp-2027-f1-v1-16",
+    "fuvest-usp-2027-f1-v3-59": "fuvest-usp-2027-f1-v1-16",
+    "fuvest-usp-2027-f1-v4-38": "fuvest-usp-2027-f1-v1-16",
+    "fuvest-usp-2027-f1-v2-77": "fuvest-usp-2027-f1-v1-17",
+    "fuvest-usp-2027-f1-v3-60": "fuvest-usp-2027-f1-v1-17",
+    "fuvest-usp-2027-f1-v4-39": "fuvest-usp-2027-f1-v1-17"
   },
   "retomada": {
     "ano": 2026,
@@ -409,12 +460,12 @@
     "caderno": "V1",
     "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
     "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
-    "ultimaQuestao": 7,
-    "proximaQuestao": 8,
-    "proximaPagina": 4,
+    "ultimaQuestao": 17,
+    "proximaQuestao": 18,
+    "proximaPagina": 8,
     "fimBloco": 80,
     "intervalosAnterioresSemRegistro": [],
-    "observacao": "Continuar a V1 na questão 8. Usar a página 2 do gabarito retificado para as equivalências. Reservar Ciências da Natureza para Medicina. ENEM 2024 regular, Matemática encerrada com 143 e 169 fora do treino.",
+    "observacao": "Continuar a V1 na questão 18, com texto comum à 19. Conferir a correspondência na página 2 do gabarito retificado. A questão 23 da V1 consta anulada. Reservar Ciências da Natureza para Medicina. ENEM 2024 regular, Matemática encerrada com 143 e 169 fora do treino.",
     "proximoCaderno": {
       "instituicao": "USP",
       "banca": "FUVEST",
@@ -484,6 +535,27 @@
       "fontesVisuaisComplementares": [
         "https://www.vestibulandoweb.com.br/wp-content/uploads/2026/11/PROVA-2027-V1.pdf"
       ]
+    },
+    {
+      "data": "2026-12-29",
+      "caderno": "V1",
+      "etapa": "1ª fase",
+      "edicao": "2027",
+      "fonte": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+      "resultado": "Revisadas 1 a 7 e conferidas 8 a 17 nas quatro versões com o gabarito retificado em 04/11/2026, pp. 1 e 2. Gráfico da V1 nº 12 conferido na V3 nº 55, p. 21. Nota editorial sobre a data do balanço do MTE. Tabela da 13 e fotograma da 16 conferidos na V1, pp. 6 e 7."
+    },
+    {
+      "data": "2026-12-29",
+      "caderno": "7 azul",
+      "etapa": "Aplicação regular · 2º dia",
+      "edicao": "2024",
+      "fontes": [
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD5.pdf",
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD6.pdf",
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD8.pdf"
+      ],
+      "resultado": "As respostas das 43 questões ativas de Matemática coincidem com os quatro gabaritos do Inep. Mantidas as pendências 143 e 169 do azul e respectivas equivalências."
     }
   ]
 }

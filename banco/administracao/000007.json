@@ -1,0 +1,727 @@
+[
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-08",
+    "caderno": "V1",
+    "numero": 8,
+    "pagina": 4,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "D",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "Literatura",
+    "assunto": "Literatura brasileira do século XIX",
+    "subassunto": "Educação feminina e letramento de escravizados em perspectiva comparada",
+    "comentarios": {
+      "A": "Os episódios de organização de revoltas pertencem à pesquisa de Isadora Mota. O ensaio de Nísia Floresta discute a educação das mulheres e não tem como eixo narrar insurgências.",
+      "B": "O gênero da obra ajuda a eliminar a opção. Nísia argumenta em favor de uma reforma educacional, sem construir uma trama de personagens que se libertam pela leitura.",
+      "C": "A comparação com outros países serve para avaliar a educação brasileira. Nísia critica a herança portuguesa na formação das mulheres, o que contraria a ideia de adotar justamente esse modelo.",
+      "D": "Em Mota, ler e transmitir notícias ajuda pessoas escravizadas a organizar ações políticas. No ensaio, a defesa da instrução de mulheres brancas e indígenas tem outro objetivo. A crítica de Nísia aos efeitos do cativeiro não equivale a propor essa instrução como programa de abolição.",
+      "E": "A alternativa funde dois projetos distintos. Criticar a violência do cativeiro não permite atribuir ao ensaio uma defesa das redes de leitura dos insurgentes ou fazer da abolição sua tese central."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-nisia-letramento-educacao-feminina",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Linguagens",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=4",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-68",
+        "caderno": "V2",
+        "numero": 68,
+        "pagina": 27,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "D"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-51",
+        "caderno": "V3",
+        "numero": 51,
+        "pagina": 20,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "D"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-30",
+        "caderno": "V4",
+        "numero": 30,
+        "pagina": 12,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "D"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-09",
+    "caderno": "V1",
+    "numero": 9,
+    "pagina": 4,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "E",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "História",
+    "assunto": "Brasil Império",
+    "subassunto": "Argumentação abolicionista de Joaquim Nabuco",
+    "comentarios": {
+      "A": "Nabuco trata a escravidão como fonte de sofrimento e de degradação nacional. Ampliar seu alcance agravaria o problema que ele denuncia.",
+      "B": "A inexistência de um partido é uma hipótese usada para mostrar o que significaria a falta de consciência moral. Na sequência, Nabuco reconhece que o movimento já existe.",
+      "C": "O prestígio aparece entre os recursos dos defensores do cativeiro que o autor considera insuficientes para decidir a disputa. Ele não o apresenta como justificativa moral.",
+      "D": "O autor prevê que o confronto continuará por muito tempo. Sua confiança no resultado futuro não significa que a disputa já tenha acabado em 1883.",
+      "E": "Nabuco separa a duração da disputa de seu desfecho. Admite que a resistência escravista pode prolongá-la, mas confia na vitória da mobilização abolicionista apesar da desigualdade de recursos."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-nabuco-abolicao-consciencia-moral",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Ciências Humanas",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=4",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-69",
+        "caderno": "V2",
+        "numero": 69,
+        "pagina": 27,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "E"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-52",
+        "caderno": "V3",
+        "numero": 52,
+        "pagina": 20,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "E"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-31",
+        "caderno": "V4",
+        "numero": 31,
+        "pagina": 12,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "E"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-10",
+    "caderno": "V1",
+    "numero": 10,
+    "pagina": 5,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "E",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "História",
+    "assunto": "Brasil Império",
+    "subassunto": "Escravidão doméstica e socialização infantil",
+    "comentarios": {
+      "A": "A aprendizagem ocorre pela observação cotidiana dos adultos. O trecho não descreve aulas em casa nem propõe abrir escolas.",
+      "B": "A condenação moral da violência recorre a valores cristãos. Isso não demonstra uma posição contínua da Igreja ao longo dos séculos, e a autora manifesta horror aos castigos.",
+      "C": "A referência à lei denuncia a sustentação do cativeiro. Ela não transfere ao governo imperial a tarefa de educar as crianças.",
+      "D": "O foco recai sobre a convivência doméstica sob a escravidão. A passagem não discute o comércio transatlântico de pessoas nem apresenta um programa para proibi-lo.",
+      "E": "A repetição da violência reduz a sensibilidade da criança. Quando a menina passa a maltratar quem a amamentou, reproduz a hierarquia que aprendeu observando os adultos."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-nisia-cativeiro-formacao-moral",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Ciências Humanas",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=5",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-70",
+        "caderno": "V2",
+        "numero": 70,
+        "pagina": 28,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "E"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-53",
+        "caderno": "V3",
+        "numero": 53,
+        "pagina": 21,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "E"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-32",
+        "caderno": "V4",
+        "numero": 32,
+        "pagina": 13,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "E"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-11",
+    "caderno": "V1",
+    "numero": 11,
+    "pagina": 5,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "B",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "Sociologia",
+    "assunto": "Sociologia do trabalho",
+    "subassunto": "Duração da jornada e mais-valor em Marx",
+    "comentarios": {
+      "A": "O tempo de uso das máquinas mede a ocupação do equipamento. Para haver mais-valor relativo, é preciso reduzir a parcela da jornada necessária para reproduzir o valor da força de trabalho.",
+      "B": "Se o tempo necessário é de 4 horas em uma jornada de 8, sobram 4 de trabalho excedente. Reduzir a jornada para 7, nas mesmas condições, deixa 3. Resistir à redução preserva a hora excedente pelo mecanismo do mais-valor absoluto.",
+      "C": "Distribuir o trabalho em seis dias não aumenta automaticamente a produção por hora. Sem demonstrar ganho de produtividade, não se pode inferir a redução do tempo necessário.",
+      "D": "O mecanismo descrito é o do mais-valor absoluto. O relativo cresce quando diminui o tempo necessário dentro da mesma jornada, mesmo sem acrescentar horas.",
+      "E": "A folga limita os dias trabalhados, mas não zera o excedente gerado nos demais. Na análise marxiana, a taxa de exploração compara trabalho excedente e trabalho necessário."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-marx-jornada-mais-valor-absoluto",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Ciências Humanas",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=5",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-71",
+        "caderno": "V2",
+        "numero": 71,
+        "pagina": 28,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "B"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-54",
+        "caderno": "V3",
+        "numero": 54,
+        "pagina": 21,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "B"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-33",
+        "caderno": "V4",
+        "numero": 33,
+        "pagina": 13,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "B"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-12",
+    "caderno": "V1",
+    "numero": 12,
+    "pagina": 5,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "C",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "Geografia",
+    "assunto": "Geografia do trabalho",
+    "subassunto": "Informalidade e exploração do trabalho urbano",
+    "comentarios": {
+      "A": "O número de resgates é diferente de uma taxa de emprego. Além disso, o art. 149 do Código Penal tipifica a redução de alguém a condição análoga à de escravo.",
+      "B": "As barras de administração pública e cultivo de café representam atividades separadas. O gráfico não indica que uma tenha contratado trabalhadores para a outra.",
+      "C": "Alvenaria e construção de edifícios somam 601 + 186 = 787 resgates. A expansão de atividades urbanas cria demanda por mão de obra. Desemprego e informalidade podem tornar trabalhadores mais vulneráveis a contratações abusivas. O gráfico mostra os resgates, sem medir diretamente essas causas.",
+      "D": "A concentração da propriedade da terra e o isolamento ajudam a explicar situações no meio rural. Não explicam por que os resgates passaram a predominar nas cidades.",
+      "E": "O gráfico de atividades não mede redução da desigualdade. A vulnerabilidade associada à falta de alternativas de renda ajuda a entender a exploração, ao contrário da melhora social presumida."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-resgates-trabalho-urbano-informalidade",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Ciências Humanas",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=5",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-72",
+        "caderno": "V2",
+        "numero": 72,
+        "pagina": 28,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "C"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-55",
+        "caderno": "V3",
+        "numero": 55,
+        "pagina": 21,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "C"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-34",
+        "caderno": "V4",
+        "numero": 34,
+        "pagina": 13,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "C"
+      }
+    ],
+    "notaEditorial": "O caderno indica 28/01/2025 para a divulgação do balanço anual de 2025. O MTE publicou o balanço em 28/01/2026. A divergência de data não altera a análise das atividades urbanas nem a resposta oficial.",
+    "fontesComplementares": [
+      "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/janeiro/governo-do-brasil-resgata-2-772-trabalhadores-em-acoes-de-combate-ao-trabalho-analogo-a-escravidao-em-2025/",
+      "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.803.htm"
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-13",
+    "caderno": "V1",
+    "numero": 13,
+    "pagina": 6,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "D",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "Matemática",
+    "assunto": "Estatística",
+    "subassunto": "Comparação de médias, razões e diferenças em tabela de dupla entrada",
+    "comentarios": {
+      "A": "Basta um contraexemplo para testar a afirmação sobre todas as regiões. No Nordeste, a média das mulheres é R$ 2.081 e supera os R$ 2.044 dos homens pretos ou pardos.",
+      "B": "Na coluna Brasil, divida a média feminina pela masculina. O cálculo 2.790 ÷ 3.529 dá aproximadamente 0,791, ou 79,1%.",
+      "C": "A referência é a média nacional das mulheres, R$ 2.790. Sudeste (R$ 3.080), Sul (R$ 2.981) e Centro-Oeste (R$ 3.025) ultrapassam esse valor. São três regiões.",
+      "D": "Na coluna Brasil, compare homens e mulheres dentro de cada grupo. Entre pessoas brancas, a diferença é 4.644 − 3.529 = R$ 1.115. Entre pretas ou pardas, é 2.680 − 2.146 = R$ 534. A primeira diferença supera a segunda em R$ 581.",
+      "E": "No Sudeste, metade de R$ 5.109 equivale a R$ 2.554,50. As mulheres pretas ou pardas recebem em média R$ 2.262, cerca de 44,3% da média dos homens brancos."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-pnad-rendimentos-sexo-cor-regiao",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Matemática e suas Tecnologias",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=6",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-73",
+        "caderno": "V2",
+        "numero": 73,
+        "pagina": 29,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "D"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-56",
+        "caderno": "V3",
+        "numero": 56,
+        "pagina": 22,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "D"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-35",
+        "caderno": "V4",
+        "numero": 35,
+        "pagina": 14,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "D"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-14",
+    "caderno": "V1",
+    "numero": 14,
+    "pagina": 6,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "A",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "Literatura",
+    "assunto": "Prosa brasileira",
+    "subassunto": "Foco narrativo e experiência do cortiço em Aluísio Azevedo e Júlia Lopes de Almeida",
+    "comentarios": {
+      "A": "Os presentes e o respeito dos vizinhos mostram o lugar de Pombinha na comunidade. Já Martha narra em primeira pessoa o incômodo com o ambiente e a vigilância materna. Seu estranhamento permite perceber o desejo de uma vida diferente.",
+      "B": "Doença e magreza são traços das personagens, mas os trechos não demonstram transmissão hereditária. Os modos de convivência e a atuação das mães ajudam a explicar as diferenças.",
+      "C": "Na lembrança de Martha, a água empoçada, o ar escasso e o barulho tornam concretas as condições de moradia. A perspectiva íntima também revela um problema social.",
+      "D": "Descrever Pombinha de fora não prova que ela seja incapaz de refletir. Martha, por sua vez, ainda sente o peso dos olhares da mãe e das provocações dos vizinhos.",
+      "E": "A intervenção das mães e a vida em moradia coletiva permitem comparar as meninas. Até a maneira como são chamadas aproxima os trechos e contrasta afeto com ridicularização."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-pombinha-martha-foco-narrativo",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Linguagens",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=6",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-74",
+        "caderno": "V2",
+        "numero": 74,
+        "pagina": 29,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "A"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-57",
+        "caderno": "V3",
+        "numero": 57,
+        "pagina": 22,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "A"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-36",
+        "caderno": "V4",
+        "numero": 36,
+        "pagina": 14,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "A"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-15",
+    "caderno": "V1",
+    "numero": 15,
+    "pagina": 6,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "C",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "História",
+    "assunto": "Brasil joanino",
+    "subassunto": "Abertura dos portos e transformação do consumo no Rio de Janeiro",
+    "comentarios": {
+      "A": "O autor destaca a concentração de recursos e negócios no Centro-Sul. A saída de lucros para o exterior inverteria a direção do processo que ele enfatiza.",
+      "B": "A abertura dos portos às nações amigas em 1808 rompeu a exclusividade comercial metropolitana. Negociantes portugueses continuaram atuando, mas perderam a garantia de exclusividade.",
+      "C": "A abertura dos portos ampliou as fontes de abastecimento. Ao mesmo tempo, a chegada de diplomatas, comerciantes e funcionários criou demanda por novos produtos. Oferta e consumo se diversificaram.",
+      "D": "O Rio passou a reunir funções administrativas e comerciais. A circulação de pessoas ao longo do ano é um indício do poder de atração desse centro.",
+      "E": "Os diplomatas aparecem como consumidores com novos hábitos. O texto não os caracteriza como concorrentes dos investidores locais nem descreve proteção comercial contra eles."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-corte-1808-abastecimento-rio",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Ciências Humanas",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=6",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-75",
+        "caderno": "V2",
+        "numero": 75,
+        "pagina": 29,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "C"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-58",
+        "caderno": "V3",
+        "numero": 58,
+        "pagina": 22,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "C"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-37",
+        "caderno": "V4",
+        "numero": 37,
+        "pagina": 14,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "C"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-16",
+    "caderno": "V1",
+    "numero": 16,
+    "pagina": 7,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "B",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "Literatura",
+    "assunto": "Literatura e cinema",
+    "subassunto": "Espaço doméstico e desigualdade em A paixão segundo G.H.",
+    "comentarios": {
+      "A": "A experiência interior de G.H. começa num espaço marcado pela divisão do trabalho doméstico. A introspecção permite examinar essa divisão e não prova que a autora pretendesse excluir questões sociais.",
+      "B": "A bandeira liga o país à porta que separa o quarto da trabalhadora do restante do apartamento. Ao cruzar esse limite, a patroa confronta uma hierarquia que organiza tanto sua casa quanto a sociedade brasileira.",
+      "C": "O fotograma mostra G.H. de costas, sozinha diante da porta. A desigualdade sugerida pela composição não é evidência de uma cena de agressão ou confronto direto com a ex-empregada.",
+      "D": "A limpeza do quarto contraria as expectativas da patroa e abala suas certezas. O estranhamento não garante que ela compreenda plenamente a trabalhadora nem que o conflito social se resolva.",
+      "E": "A bandeira foi acrescentada pelo cineasta. Usá-la como prova de uma identificação literal já feita no romance confunde as duas obras. A ordem encontrada no quarto também contraria a leitura depreciativa do espaço."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-gh-bandeira-porta-adaptacao",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Linguagens",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=7",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-76",
+        "caderno": "V2",
+        "numero": 76,
+        "pagina": 30,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "B"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-59",
+        "caderno": "V3",
+        "numero": 59,
+        "pagina": 23,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "B"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-38",
+        "caderno": "V4",
+        "numero": 38,
+        "pagina": 15,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "B"
+      }
+    ]
+  },
+  {
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "id": "fuvest-usp-2027-f1-v1-17",
+    "caderno": "V1",
+    "numero": 17,
+    "pagina": 7,
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "paginaGabarito": 1,
+    "correta": "B",
+    "compartilhada": true,
+    "formato": "múltipla escolha",
+    "status": "conferida",
+    "origemComentarios": "Arcos Lab · comentário editorial",
+    "conferidoEm": "2026-12-29",
+    "area": "administracao",
+    "disciplina": "História",
+    "assunto": "Antigo Regime",
+    "subassunto": "Ócio e distinção social na corte barroca",
+    "comentarios": {
+      "A": "O objeto da análise são os costumes da corte. Não há descrição de igrejas ou de práticas ornamentais de uma confissão religiosa.",
+      "B": "Poder dispensar o trabalho voltado ao sustento era uma forma visível de privilégio. Ao transformar o lazer em obrigação social, a corte fazia dele um sinal de pertencimento à nobreza.",
+      "C": "O trabalho produtivo aparece rebaixado na escala de prestígio da corte. A alternativa inverte essa avaliação ao apresentá-lo como valor central do Estado.",
+      "D": "A necessidade de seguir critérios de aceitação revela regras de convivência. A liberdade em relação ao trabalho de subsistência não implicava liberdade em relação à etiqueta.",
+      "E": "O ascetismo pressupõe renúncia aos prazeres. A importância atribuída à diversão e à exibição de objetos supérfluos indica uma forma de distinção oposta à austeridade."
+    },
+    "idCanonico": "fuvest-usp-2027-f1-corte-barroca-ocio-distincao",
+    "areasCompativeis": [
+      "administracao",
+      "medicina"
+    ],
+    "areaConhecimento": "Ciências Humanas",
+    "idioma": "pt-BR",
+    "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+    "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=7",
+    "equivalencias": [
+      {
+        "id": "fuvest-usp-2027-f1-v2-77",
+        "caderno": "V2",
+        "numero": 77,
+        "pagina": 30,
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V2.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "B"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v3-60",
+        "caderno": "V3",
+        "numero": 60,
+        "pagina": 23,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "B"
+      },
+      {
+        "id": "fuvest-usp-2027-f1-v4-39",
+        "caderno": "V4",
+        "numero": 39,
+        "pagina": 15,
+        "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+        "paginaGabarito": 2,
+        "correta": "B"
+      }
+    ]
+  }
+]
