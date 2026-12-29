@@ -102,3 +102,11 @@ O que a revisão decidiu fica em `transcrever/dados/`:
 - `vocab.json`: palavras dos cadernos, usadas para desfazer hífen de fim de linha.
 
 `node testes/gratis.cjs [capturas]` percorre a prova diagnóstica, as 5 questões do dia e o limite. `node testes/email-diagnostica.mjs` testa o e-mail do resultado com serviços simulados, sem enviar nada.
+
+## Simulado de sábado
+
+`node ferramentas/simulados.cjs [semanas]` acrescenta sábados a `simulado/semanas.json` (o padrão são 26 à frente). Rode quando a montagem avisar que restam menos de 5. Sábado já gravado nunca muda, para que todos façam a mesma prova. Só entram questões reais com texto conferido, e uma questão só volta depois que as outras do grupo já saíram.
+
+`simulado/cortes.json` guarda as notas de corte oficiais, com órgão, ano e endereço da fonte. As do Sisu vêm da planilha "Inscrições e notas de corte", listada em `sisu.mec.gov.br/static/pdf/json_arquivos.json`. As da CDHU e do IFSP são só o mínimo do edital: trocar quando sair o resultado das provas de 2027. Atualize a cada edição, só com o documento da banca. Sem corte publicado, a tela diz isso em vez de estimar. A tabela do Enem foi calculada com os microdados de 2024 do Inep: nota mediana e faixa de 80% dos participantes para cada proporção de acertos, por área.
+
+`node publicar.cjs && node testes/simulado.cjs [pasta]` testa em quatro larguras. O ranking semanal está em `ranking/`, bloqueado e fora do site.

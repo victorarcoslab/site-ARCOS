@@ -221,7 +221,7 @@ function minhaProva(){
  '<progress max="'+p.itens.length+'" value="'+feitas.size+'" aria-label="Questões respondidas"></progress><p class="pvConta">'+num(feitas.size)+' de '+num(p.itens.length)+' respondidas'+(feitas.size?' · '+Math.round(100*certas/feitas.size)+'% de acertos':'')+'</p>'+
  '<div class="pvAcoes"><button class="bright" id="pvIr">'+(feitas.size?'Continuar questões':'Começar as questões')+' →</button><button id="pvErros"'+(erradas.length?'':' hidden')+'>Refazer '+(erradas.length===1?'a que errei':'as '+num(erradas.length)+' que errei')+'</button><button id="pvTrocar">Trocar de prova</button></div></section>'+
  '<button id="pvGratis" onclick="pgFaixaIr()">'+pgFaixaTexto()+'</button>'+
- '<button id="pvPlano" onclick="diagnostico()">'+el('dgFaixa').innerHTML+'</button>'+
+ '<button id="pvPlano" onclick="diagnostico()">'+el('dgFaixa').innerHTML+'</button>'+smFaixa()+
  (materias.length>1?'<h2>Por matéria</h2><div class="pvGrade" id="pvMaterias"></div>':'')+
  '<h2>Por prova</h2><div class="pvGrade" id="pvCadernos"></div>'
  el('pvIr').onclick=()=>provaTreinar(p,p.itens)
