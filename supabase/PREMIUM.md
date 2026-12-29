@@ -32,6 +32,26 @@ Uma conta com assinatura aberta não pode ser excluída, para não deixar um car
 
 `window.arcosPremium` tem `disponivel`, `ativo()`, `abrir()` e `atualizar()`. O evento `arcospremium` avisa quando a situação muda.
 
+## Parceiros, cupons e comissão
+
+A migração `20261231000100_parceiros.sql` vem depois da `20261230000100_premium.sql`. Os cupons têm um interruptor próprio, `parceiros_ajustes.ligado`, que só liga com comissão e desconto preenchidos.
+
+- O parceiro divulga `https://arcoslab.com/?cupom=NOME`, ou o aluno digita o cupom na tela do Premium. O navegador lembra o cupom do link por 30 dias.
+- O desconto vale enquanto a assinatura continuar. O cupom serve só para quem nunca pagou, e o parceiro não usa o próprio.
+- Cada mensalidade paga gera comissão sobre o valor que o aluno pagou, sem descontar a taxa do Asaas. Fica a porcentagem do dia da assinatura: mudanças valem para as próximas.
+- A comissão é liberada depois da espera (30 dias, ajustável). Estorno ou contestação anula a comissão. Se ela já foi repassada, o saldo fica negativo e desconta das próximas.
+- O site não paga ninguém. O administrador faz o Pix no banco e anota em "Registrar pagamento". Chave Pix e dados bancários não são guardados.
+- O parceiro vê totais, sem nome nem e-mail de aluno.
+- O acesso gratuito do parceiro é uma opção por parceiro e entra em `eh_premium`.
+
+O administrador é escolhido uma vez, no editor SQL do Supabase, depois de criar a conta dele no site:
+
+```sql
+INSERT INTO public.administradores SELECT id FROM auth.users WHERE email = 'E-MAIL-DA-CONTA' AND email_confirmed_at IS NOT NULL;
+```
+
+Os botões "Parceiros e cupons" e "Meus ganhos de parceiro" aparecem na janela da conta. A ação `premium` do `nuvem.js` precisa repassar todos os campos, como no PR 17.
+
 ## Antes de ligar
 
 1. Victor abre a conta no Asaas, aceita o contrato e cadastra o domínio arcoslab.com nela.
@@ -41,8 +61,9 @@ Uma conta com assinatura aberta não pode ser excluída, para não deixar um car
 5. Guardar nos segredos do Supabase, direto no painel: `ASAAS_API_KEY`, `ASAAS_WEBHOOK_TOKEN` (32 caracteres ou mais, diferente da chave) e `ASAAS_API_URL`. Sem `ASAAS_API_URL`, o código usa o Sandbox.
 6. No Asaas, criar o webhook para `https://<projeto>.supabase.co/functions/v1/asaas-webhook`, com a mesma senha, envio sequencial e os eventos de cobranças e assinaturas.
 7. Decidir os lembretes de vencimento de Pix e boleto. Os do Asaas custam R$ 0,99 por cobrança paga e estão desligados.
-8. Atualizar os termos de uso, que hoje dizem que o acesso é gratuito, e a privacidade, com o Asaas.
-9. Conferir no servidor o limite do plano gratuito. O controle no navegador orienta, mas não impede quem quiser contornar.
+8. Combinar por escrito com cada parceiro a comissão, a espera e o fim da parceria, e conferir com um contador os impostos do repasse. Citar na privacidade o cupom guardado no navegador e a ligação entre assinatura e parceiro.
+9. Atualizar os termos de uso, que hoje dizem que o acesso é gratuito, e a privacidade, com o Asaas.
+10. Conferir no servidor o limite do plano gratuito. O controle no navegador orienta, mas não impede quem quiser contornar.
 
 ## Teste
 

@@ -76,11 +76,11 @@ async function student(env: Env, request: Request) {
  return user.id as string
 }
 
-async function subscribe(env: Env, aluno: string, origin: string) {
+async function subscribe(env: Env, aluno: string, origin: string, cupom: string | null) {
  const state = await db(env, 'assinatura_estado', { p_aluno: aluno })
  if (state.cobranca) return { url: state.cobranca.url }
  if (state.situacao === 'ativa') throw new Refused('Sua assinatura já está ativa.', 409)
- const attempt = await db(env, 'assinatura_abrir', { p_aluno: aluno })
+ const attempt = await db(env, 'assinatura_abrir', { p_aluno: aluno, p_cupom: cupom })
  if (attempt.link) return { url: attempt.link }
  const link = await asaas(env, 'POST', '/paymentLinks', {
   name: 'Arcos Lab Premium', description: 'Assinatura mensal. Cancele quando quiser em Minha conta.',
@@ -105,6 +105,43 @@ async function cancel(env: Env, aluno: string) {
  await db(env, 'assinatura_encerrar', { p_id: open.id })
 }
 
+const text = (value: unknown) => typeof value === 'string' && value.trim() ? value.trim().slice(0, 200) : null
+const number = (value: unknown) => {
+ const parsed = typeof value === 'string' ? value.trim().replace(',', '.') : value
+ if (parsed === '' || parsed == null) return null
+ if (!Number.isFinite(Number(parsed))) throw new Refused('Use só números nas porcentagens e nos valores.')
+ return Number(parsed)
+}
+const uuid = (value: unknown) => /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(String(value)) ? String(value) : null
+
+// The database refuses the last four when the account is not in administradores.
+const PARTNERS: Record<string, (env: Env, aluno: string, data: Data) => Promise<unknown>> = {
+ cupom: async (env, aluno, data) => {
+  const { cupom, desconto, cheio, valor } = await db(env, 'cupom_conferir', { p_aluno: aluno, p_cupom: text(data.cupom) })
+  return { cupom, desconto, cheio, valor }
+ },
+ parceiro: (env, aluno) => db(env, 'parceiro_painel', { p_aluno: aluno }),
+ parceiros: (env, aluno) => db(env, 'parceiros_listar', { p_admin: aluno }),
+ parceiros_ajustar: async (env, aluno, data) => {
+  const days = number(data.carencia)
+  if (days === null || !Number.isInteger(days)) throw new Refused('Informe a espera em dias inteiros.')
+  await db(env, 'parceiros_ajustar', { p_admin: aluno, p_ligado: data.ligado === true,
+   p_comissao: number(data.comissao), p_desconto: number(data.desconto), p_carencia: days })
+  return db(env, 'parceiros_listar', { p_admin: aluno })
+ },
+ parceiro_salvar: async (env, aluno, data) => {
+  if (data.id && !uuid(data.id)) throw new Refused('Pedido inválido.')
+  await db(env, 'parceiro_salvar', { p_admin: aluno, p_id: uuid(data.id), p_nome: text(data.nome), p_cupom: text(data.cupom), p_email: text(data.email),
+   p_comissao: number(data.comissao), p_desconto: number(data.desconto), p_ativo: data.ativo === true, p_acesso_gratis: data.acesso_gratis === true })
+  return db(env, 'parceiros_listar', { p_admin: aluno })
+ },
+ repasse: async (env, aluno, data) => {
+  if (!uuid(data.id) || !uuid(data.parceiro) || !/^\d{4}-\d\d-\d\d$/.test(data.feito_em) || Number.isNaN(Date.parse(data.feito_em))) throw new Refused('Confira o valor e a data do repasse.')
+  await db(env, 'repasse_registrar', { p_admin: aluno, p_id: data.id, p_parceiro: data.parceiro, p_valor: number(data.valor), p_feito_em: data.feito_em, p_nota: text(data.nota) })
+  return db(env, 'parceiros_listar', { p_admin: aluno })
+ }
+}
+
 export async function assinatura(request: Request, env: Env) {
  const origin = request.headers.get('Origin') || ''
  const allowed = ORIGINS.includes(origin)
@@ -118,13 +155,17 @@ export async function assinatura(request: Request, env: Env) {
  if (request.method !== 'POST' || !allowed) return reply({ erro: 'Pedido recusado.' }, 403)
  try {
   const aluno = await student(env, request)
-  const { acao } = await request.json().catch(() => ({}))
-  if (acao === 'assinar') return reply(await subscribe(env, aluno, origin))
+  const data = await request.json().catch(() => null) || {}, { acao } = data
+  if (typeof acao === 'string' && Object.hasOwn(PARTNERS, acao)) return reply(await PARTNERS[acao](env, aluno, data) as Data)
+  if (acao === 'assinar') return reply(await subscribe(env, aluno, origin, text(data.cupom)))
   if (acao === 'recomecar') {
    const state = await db(env, 'assinatura_estado', { p_aluno: aluno })
    if (state.situacao !== 'aguardando') throw new Refused('Não há pagamento em aberto para trocar.', 409)
+   // Changing the payment method keeps the coupon. It is checked before the open attempt is dropped.
+   const cupom = text(data.cupom) || state.cupom
+   if (cupom) await db(env, 'cupom_conferir', { p_aluno: aluno, p_cupom: cupom })
    await cancel(env, aluno)
-   return reply(await subscribe(env, aluno, origin))
+   return reply(await subscribe(env, aluno, origin, cupom))
   }
   if (acao === 'cancelar') await cancel(env, aluno)
   else if (acao !== 'estado') throw new Refused('Pedido inválido.')
