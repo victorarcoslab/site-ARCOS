@@ -100,6 +100,8 @@ const as=(dia,hora)=>new Date(dia+'T'+hora+':00-03:00')
    ok(await pg.evaluate(([s,p])=>smItens(s,p).length===smDados.provas[p].questoes,[segunda,id]),'todas as questões têm texto: '+id)
    ok(await pg.evaluate(async([s,p])=>{for(const q of smItens(s,p)){const d=await ArcosQuestao.buscar(q.lote,q.n);if(d.resposta!==q.resposta)return false}return true},[segunda,id]),'gabarito igual ao da questão: '+id)
    await pg.click('#smEntrega');await pg.click('#smSim');await pg.waitForSelector('#smCorte h2');await pg.foto('prova-'+id)
+   const minimo={'concurso-2':'11/04/2027','concurso-3':'11/04/2027','concurso-4':'31/01/2027',enem:'Medicina · UFSCar, São Carlos'}[id]
+   if(minimo)ok((await pg.textContent('#smCorte')).includes(minimo)&&(id==='enem'||(await pg.textContent('#smCorte')).includes('50 de 100')),'referência oficial: '+id)
   }
   ok(await pg.evaluate(()=>smLer().feitos[Object.keys(smLer().feitos)[0]].acertos===0),'em branco vale zero')
   const cad=await pg.evaluate(()=>arcosProva.lista().find(p=>p.id.startsWith('caderno-')).id);await pg.evaluate(p=>arcosProva.definir(p),cad)

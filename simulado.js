@@ -210,10 +210,11 @@ function smReferencia(id,estado,codigo){
 }
 const smFonte=c=>c.fonte?'<p class="smLeve">Fonte: '+outLink(c.orgao,c.fonte)+'</p>':''
 function smTabela(c,linhas,acertos,total){
- return '<table class="smTab"><thead><tr><th>Quem concorre</th><th>Corte oficial</th><th>Neste simulado</th><th>Você</th></tr></thead><tbody>'+linhas.map(([nome,corte])=>{
+ const rotulo=esc(c.cabecas?.[1]||'Corte oficial')
+ return '<table class="smTab"><thead><tr><th>'+esc(c.cabecas?.[0]||'Quem concorre')+'</th><th>'+rotulo+'</th><th>Neste simulado</th><th>Você</th></tr></thead><tbody>'+linhas.map(([nome,corte])=>{
   if(corte==null)return '<tr><th scope="row">'+esc(nome)+'</th><td colspan="3">Sem corte divulgado</td></tr>'
   const n=smPrecisa(corte,c.de,total),d=acertos-n
-  return '<tr><th scope="row">'+esc(nome)+'</th><td data-t="Corte oficial">'+corte+' de '+c.de+'</td><td data-t="Neste simulado">'+n+' de '+total+'</td><td data-t="Você" class="'+(d<0?'falta':'passa')+'">'+(d<0?(d===-1?'Faltou 1':'Faltaram '+-d):d?d+' acima':'No corte')+'</td></tr>'
+  return '<tr><th scope="row">'+esc(nome)+'</th><td data-t="'+rotulo+'">'+corte+' de '+c.de+'</td><td data-t="Neste simulado">'+n+' de '+total+'</td><td data-t="Você" class="'+(d<0?'falta':'passa')+'">'+(d<0?(d===-1?'Faltou 1':'Faltaram '+-d):d?d+' acima':'No corte')+'</td></tr>'
  }).join('')+'</tbody></table>'
 }
 function smEnem(c,itens,resp){
@@ -240,7 +241,7 @@ function smComparar(id,f,itens){
   const e=smEnem(c,itens,f.resp)
   return '<h3>Nota estimada: '+e.media[1]+'</h3><p>É a média das quatro áreas objetivas, sem a redação. Para quem acertou essa proporção, a nota costuma ficar entre '+e.media[0]+' e '+e.media[2]+'.</p>'+
   '<table class="smTab"><thead><tr><th>Área</th><th>Acertos</th><th>Nota estimada</th><th>Faixa provável</th></tr></thead><tbody>'+e.linhas.map(l=>'<tr><th scope="row">'+esc(l.area)+'</th><td data-t="Acertos">'+l.h+' de '+l.n+'</td><td data-t="Nota estimada">'+l.nota[1]+'</td><td data-t="Faixa provável">'+l.nota[0]+' a '+l.nota[2]+'</td></tr>').join('')+'</tbody></table>'+
-  (c.cortes.length?'<h3>Notas de corte do Sisu '+c.anoSisu+'</h3><table class="smTab"><thead><tr><th>Curso</th><th>Corte oficial</th><th>Sua estimativa</th><th>Diferença</th></tr></thead><tbody>'+c.cortes.filter(x=>!x[3]||!/-(?:medicina|administracao)$/.test(f.codigo)||f.codigo.endsWith(x[3])).map(([nome,corte])=>{const d=Math.round(e.media[1]-corte);return '<tr><th scope="row">'+esc(nome)+'</th><td data-t="Corte oficial">'+corte.toLocaleString('pt-BR')+'</td><td data-t="Sua estimativa">'+e.media[1]+'</td><td data-t="Diferença" class="'+(d<0?'falta':'passa')+'">'+(d<0?'Faltam '+-d:d+' acima')+'</td></tr>'}).join('')+'</tbody></table>'+smFonte({orgao:c.orgaoSisu,fonte:c.fonteSisu}):'<p>A nota de corte do Sisu varia por curso, universidade e tipo de vaga, e ainda não está nesta tela. '+outLink('Consultar no MEC','https://acessounico.mec.gov.br/sisu')+'</p>')+
+  (c.cortes.length?'<h3>Notas de corte do Sisu '+c.anoSisu+'</h3><p>Ampla concorrência, chamada regular.</p><table class="smTab"><thead><tr><th>Curso</th><th>Corte oficial</th><th>Sua estimativa</th><th>Diferença</th></tr></thead><tbody>'+c.cortes.filter(x=>!x[3]||!/-(?:medicina|administracao)$/.test(f.codigo)||f.codigo.endsWith(x[3])).map(([nome,corte])=>{const d=Math.round(e.media[1]-corte);return '<tr><th scope="row">'+esc(nome)+'</th><td data-t="Corte oficial">'+corte.toLocaleString('pt-BR')+'</td><td data-t="Sua estimativa">'+e.media[1]+'</td><td data-t="Diferença" class="'+(d<0?'falta':'passa')+'">'+(d<0?'Faltam '+-d:d+' acima')+'</td></tr>'}).join('')+'</tbody></table>'+smFonte({orgao:c.orgaoSisu,fonte:c.fonteSisu}):'<p>A nota de corte do Sisu varia por curso, universidade e tipo de vaga, e ainda não está nesta tela. '+outLink('Consultar no MEC','https://acessounico.mec.gov.br/sisu')+'</p>')+
   '<p class="smLeve">O Enem usa a TRI: a nota depende de quais questões você acertou, não só de quantas. Por isso isto é uma estimativa, calculada com os resultados de todos os participantes do Enem '+c.ano+'. A nota do Sisu também inclui a redação e os pesos de cada curso.</p>'+smFonte({orgao:'Inep, microdados do Enem '+c.ano,fonte:c.fonte})
  }
  let topo='<h3>'+esc(c.titulo)+'</h3>',linhas=c.linhas
