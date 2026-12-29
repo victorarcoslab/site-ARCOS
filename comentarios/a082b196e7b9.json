@@ -1,4 +1,84 @@
 {
+ "a082b196e7b9-1": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O texto não fala em uso exclusivo de exames e tecnologia. Diz até que a maioria dos diagnósticos vem da história do paciente.",
+   "B": "Errada. É o contrário: a autora critica os médicos que interrompem o paciente antes da história completa.",
+   "C": "Errada. O texto cita as doenças crônicas como razão para um novo papel do médico, e não como causa da linguagem técnica.",
+   "D": "Certa. Se a linguagem técnica é uma barreira, o profissional precisa falar de modo que o paciente entenda."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-2": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A escuta falha é citada, mas a autora não culpa narrativas longas e imprecisas dos pacientes.",
+   "B": "Errada. O texto não diz que os médicos têm formação técnica deficiente.",
+   "C": "Certa. O último parágrafo aponta a barreira de linguagem: termos técnicos de um lado e falta de entendimento do outro.",
+   "D": "Errada. A neutralidade é chamada de \"suposta\", e o texto não diz que o paciente é incapaz de contar a própria história."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-3": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Ironia é dizer o contrário do que se pensa. Aqui a autora fala a sério.",
+   "B": "Certa. \"Abismo\" é um exagero proposital para mostrar o tamanho da distância entre médicos e pacientes. Isso é hipérbole.",
+   "C": "Errada. Metonímia troca um termo por outro próximo, como \"ler Machado\" por ler a obra dele.",
+   "D": "Errada. Sinestesia mistura sentidos, como \"voz doce\"."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-4": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Alta\" e \"medicina\" são substantivos e fazem parte de adjuntos adverbiais: \"na alta hospitalar\" e \"na medicina\".",
+   "B": "Errada. \"Declínio\" é substantivo, mas é o núcleo do sujeito da frase.",
+   "C": "Errada. \"Atual\" é adjetivo e caracteriza \"medicina\".",
+   "D": "Errada. \"Paciente\" é substantivo, mas está em \"do paciente\", que acompanha \"narrativa\" como adjunto adnominal."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-5": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Doença crônica pode ser diagnosticada normalmente.",
+   "B": "Errada. O texto fala em incapacidades permanentes e de longa duração, e não curta.",
+   "C": "Errada. \"Crônico\" não quer dizer sem sintomas.",
+   "D": "Certa. \"Crônico\" vem da ideia de tempo. Doença crônica é a que dura muito."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-6": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Cuja\" liga as duas ideias e indica posse: a distância entre médicos e pacientes. O sentido de acréscimo se mantém.",
+   "B": "Errada. \"Contudo\" cria oposição, mas a segunda ideia reforça a primeira.",
+   "C": "Errada. \"Onde\" só deve retomar lugar, e aqui não há lugar.",
+   "D": "Errada. \"Ainda que\" dá ideia de concessão, que não existe no texto original."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-8": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. \"Linguagem técnica\" faz parte de uma expressão com \"com\" e não é o sujeito.",
+   "B": "Errada. O verbo concorda com o sujeito, e não com \"insuficiente\".",
+   "C": "Certa. O sujeito é \"o registro técnico\", cujo núcleo, \"registro\", está no singular. Por isso, \"é\".",
+   "D": "Errada. \"Inter-relação\" vem depois do verbo e completa a palavra \"insuficiente\"."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-9": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O complemento nominal completa um nome. O termo aqui completa o verbo \"haver\".",
+   "B": "Certa. \"Haver\", no sentido de existir, é impessoal e pede objeto direto. \"Um abismo de mútua incompreensão\" é esse complemento do verbo.",
+   "C": "Errada. O adjunto adnominal acompanha um nome. O termo inteiro está ligado ao verbo.",
+   "D": "Errada. O termo não indica tempo, lugar nem modo."
+  },
+  "em": "2026-12-29"
+ },
  "a082b196e7b9-13": {
   "resposta": "B",
   "motivos": {
@@ -8,5 +88,335 @@
    "D": "A votação dos deputados é o meio de escolher a Mesa, não o marco a partir do qual a eleição ocorre, que é o que o enunciado pede."
   },
   "em": "2026-12-28"
+ },
+ "a082b196e7b9-14": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Maioria simples é um tipo de quórum de votação, e não de divisão de vagas.",
+   "B": "Errada. A Mesa não é formada só pela minoria.",
+   "C": "Certa. O art. 58 da Constituição pede, tanto quanto possível, a representação proporcional dos partidos na Mesa e nas comissões.",
+   "D": "Errada. Maioria absoluta também é quórum de votação."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-15": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O número de secretários está errado: são quatro, e não três.",
+   "B": "Errada. Faltam os secretários, e há só um corregedor-geral.",
+   "C": "Errada. São três vice-presidentes, e não quatro.",
+   "D": "Certa. O Regimento da época previa presidente, três vice-presidentes, quatro secretários e um corregedor-geral."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-16": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 120 dias é o total com a prorrogação por igual período, e não o prazo inicial.",
+   "B": "Errada. 90 dias não é o prazo do Regimento.",
+   "C": "Certa. O Regimento fixa até 60 dias para as Comissões Especiais, com possibilidade de prorrogação.",
+   "D": "Errada. 30 dias é menos do que o Regimento permite."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-17": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O art. 58, § 3º, da Constituição pede o requerimento de um terço dos membros para criar a CPI. O modelo vale também nos estados.",
+   "B": "Errada. A CPI é um direito da minoria, então não depende de maioria.",
+   "C": "Errada. Maioria absoluta tornaria a CPI um instrumento só de quem já tem o controle da Casa.",
+   "D": "Errada. A exigência é de um terço, e não de metade."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-19": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Há limite para a participação do deputado como membro efetivo.",
+   "B": "Certa. O Regimento proíbe ser membro efetivo de mais de seis comissões, sem contar as temporárias. Com 4 mais 4, ela chegaria a 8.",
+   "C": "Errada. O limite é de seis comissões, e não de oito.",
+   "D": "Errada. O deputado pode, sim, ser membro efetivo. O que existe é um limite."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-20": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O Governador pode propor leis estaduais. Algumas são até de iniciativa só dele.",
+   "B": "Errada. Os cidadãos têm a iniciativa popular.",
+   "C": "Certa. É a exceção. O Prefeito propõe leis na Câmara do seu município, e não na Assembleia Legislativa.",
+   "D": "Errada. O Tribunal de Justiça propõe leis sobre a organização do Judiciário estadual."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-21": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Ser nacional ou internacional é questão de origem, e não de elasticidade-cruzada.",
+   "B": "Errada. \"Maiores, menores e essenciais\" não é a classificação econômica desse conceito.",
+   "C": "Errada. \"Primários e secundários\" se refere a setores ou etapas de produção.",
+   "D": "Certa. A elasticidade-cruzada mede como o preço de um bem afeta a demanda por outro. Positiva: substitutos. Negativa: complementares. Zero: independentes."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-22": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A conta certa dá 0,4 em valor absoluto, e não 0,6.",
+   "B": "Errada. 0,5 não sai da fórmula aplicada ao preço 80.",
+   "C": "Certa. A demanda cai 2 quando o preço sobe 20: 2 ÷ 20 = 0,1. No ponto de preço 80 e demanda 20: 0,1 × 80 ÷ 20 = 0,4, em valor absoluto.",
+   "D": "Errada. Perto de 0,3 é a elasticidade no preço 60: 0,1 × 60 ÷ 22 = 0,27."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-24": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Economia de escopo é produzir bens diferentes juntos por um custo menor.",
+   "B": "Certa. Quando se produz mais e o custo médio cai, há economia de escala.",
+   "C": "Errada. \"Economia de serviço\" não é o nome desse conceito.",
+   "D": "Errada. \"Manejo\" não é um termo usado para custo de produção."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-25": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Produzir dois bens juntos sai mais barato que separados. É a economia de escopo, ou de diversificação.",
+   "B": "Errada. A de escala vem do aumento da quantidade, e não da variedade.",
+   "C": "Errada. \"Economia de serviço\" não descreve custo conjunto.",
+   "D": "Errada. \"Economia de manejo\" não existe nesse sentido."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-26": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. As importações devem ser subtraídas, pois não foram produzidas no país.",
+   "B": "Errada. As exportações somam ao PIB. A fórmula as subtrai.",
+   "C": "Errada. Consumo público e investimento entram somando, e não subtraindo.",
+   "D": "Certa. O PIB pela despesa é consumo, mais gasto público, mais investimento, mais exportações menos importações."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-27": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Orçamentos e LDO estão no art. 48, mas não são emitidos a cada quadrimestre.",
+   "B": "Errada. Os planos estão no art. 48, mas o art. 54 não trata deles.",
+   "C": "Errada. Prestações de contas são anuais.",
+   "D": "Certa. O art. 54 manda emitir o Relatório de Gestão Fiscal ao fim de cada quadrimestre, assinado pelos titulares dos Poderes."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-28": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O Herfindahl-Hirschman mede a concentração de empresas em um mercado.",
+   "B": "Errada. Paasche é um índice de preços ou quantidades, com pesos do período atual.",
+   "C": "Certa. O índice de Gini mede a concentração de renda: 0 é igualdade total e 1 é concentração total.",
+   "D": "Errada. Laspeyres é um índice de preços ou quantidades, com pesos do período-base."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-29": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A expressão não trata da relação entre demanda e oferta de bens substitutos.",
+   "B": "Certa. A expressão latina quer dizer \"tudo o mais constante\". Estuda-se um fator e supõe-se que o resto não muda.",
+   "C": "Errada. Escala e escopo são conceitos de custo, sem relação com a expressão.",
+   "D": "Errada. A expressão é uma hipótese de análise, e não um tipo de curva."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-30": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a incorreta. Se o preço de X sobe, as pessoas trocam X por Y. A demanda pelo substituto Y aumenta, não cai.",
+   "B": "Errada. Está correta: com mais renda, a pessoa deixa o bem inferior e compra algo melhor.",
+   "C": "Errada. Está correta: no bem de Giffen, preço e quantidade sobem juntos, então a elasticidade-preço é positiva.",
+   "D": "Errada. Está correta: se o carro encarece, cai a procura por combustível, por exemplo."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Na demanda elástica, subir o preço derruba a receita, pois as vendas caem mais.",
+   "B": "Errada. Com preço menor, a quantidade cresce mais que o preço cai, e a receita sobe.",
+   "C": "Certa. A quantidade reage mais que o preço. Se o preço sobe 10%, a venda cai mais de 10%, e a receita diminui.",
+   "D": "Errada. Com preço zero, a receita é zero."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-33": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Troca Ricardo e Malthus. As vantagens comparativas (III) são de Ricardo, e a teoria da população (II), de Malthus.",
+   "B": "Certa. Smith: riqueza das nações (V). Ricardo: vantagens comparativas (III). Marx: luta de classes (I). Keynes: macroeconomia (IV). Malthus: população (II).",
+   "C": "Errada. Troca Smith e Keynes, entre outros. O pai da economia moderna é Adam Smith.",
+   "D": "Errada. Smith é o V, e não o IV. Marx é o I, e não o II."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-34": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. No modelo, o crescimento é a taxa de poupança dividida pela relação capital-produto.",
+   "B": "Errada. A força de trabalho não é um dos dois termos da fórmula básica.",
+   "C": "Errada. O nível de população não explica o crescimento nesse modelo. É a poupança que financia o investimento.",
+   "D": "Errada. Nenhum dos dois é a base do modelo."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-36": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Na demanda totalmente inelástica, a quantidade não mudaria. Aqui caiu 40%.",
+   "B": "Certa. A quantidade caiu 40% com um aumento de 20% no preço: 40 ÷ 20 = 2. Maior que 1, a demanda é elástica.",
+   "C": "Errada. Na elasticidade unitária, as variações seriam iguais, e a receita ficaria estável.",
+   "D": "Errada. \"Elasticidade secundária\" não é uma classificação da demanda."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-37": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A Curva de Lorenz mostra a parte da renda que fica com cada parte acumulada da população. É a base do índice de Gini.",
+   "B": "Errada. A Curva de Laffer liga a alíquota do imposto à arrecadação.",
+   "C": "Errada. A Parada de Pen alinha as pessoas por altura proporcional à renda. Não usa os dois eixos acumulados.",
+   "D": "Errada. A Curva LM mostra o equilíbrio do mercado de moeda, com juros e renda."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-38": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. \"Despesas flutuantes\" não é o nome legal.",
+   "B": "Errada. A dívida flutuante é mais ampla: inclui também depósitos e serviços da dívida a pagar.",
+   "C": "Certa. Despesa empenhada e não paga até 31 de dezembro é resto a pagar, segundo a Lei nº 4.320/1964.",
+   "D": "Errada. Dívida mobiliária é a formada por títulos públicos."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-39": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A questão pede a incorreta. Esta repete o art. 5º, inciso II.",
+   "B": "Errada. Está correta: é o inciso I do art. 5º.",
+   "C": "Errada. Está correta: é o inciso III, sobre a reserva de contingência.",
+   "D": "Certa. É a incorreta. A LRF proíbe investimento de mais de um exercício fora do plano plurianual ou sem lei que o autorize. O ordenador de despesa não pode liberar."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-40": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A questão pede a que não é correta. Esta repete o § 1º do art. 17.",
+   "B": "Errada. Está correta: é o § 7º, que trata a prorrogação como aumento de despesa.",
+   "C": "Errada. Está correta: é a exceção do § 6º.",
+   "D": "Certa. É a incorreta. O § 5º diz o oposto: a despesa não pode ser executada antes de implementadas as medidas de compensação."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-41": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A AGU defende a União em juízo, e a CGU faz controle interno.",
+   "B": "Errada. O controle externo é do Congresso inteiro, e a AGU não o auxilia.",
+   "C": "Errada. O Senado sozinho não exerce o controle externo, e a CGU é do controle interno.",
+   "D": "Certa. O art. 71 da Constituição dá o controle externo ao Congresso Nacional, com auxílio do Tribunal de Contas da União."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-42": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O teorema de Rybczynski trata de comércio internacional e do aumento de um fator de produção.",
+   "B": "Certa. O teorema de Haavelmo, ou do orçamento equilibrado, diz que gasto e imposto maiores no mesmo valor elevam a renda nesse mesmo valor.",
+   "C": "Errada. Modigliani-Miller trata da estrutura de capital das empresas.",
+   "D": "Errada. O teorema de Coase trata de externalidades e negociação entre as partes."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-43": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Não existe uma agência nacional de urbanismo.",
+   "B": "Errada. O agronegócio é tratado pelo Ministério da Agricultura, sem agência com esse nome.",
+   "C": "Errada. Também não há agência de agroecologia.",
+   "D": "Certa. A ANTAQ é a agência federal que regula o transporte por água e os portos."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. \"Competitiva\" não é uma das funções. Falta a distributiva.",
+   "B": "Errada. Falta a estabilizadora, e \"competitiva\" não existe na lista clássica.",
+   "C": "Certa. São as três funções de Musgrave: alocar recursos, distribuir renda e estabilizar a economia.",
+   "D": "Errada. Troca a alocativa por \"competitiva\"."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-45": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O resultado primário não conta juros nem correção. Com as despesas de 1.210 informadas à parte desses itens, o saldo é 1.300 − 1.210 = 90, um superávit.",
+   "B": "Errada. 100 não resulta dos dados: a diferença entre receitas e despesas é 90.",
+   "C": "Errada. 110 é a correção monetária e cambial, que fica fora do resultado primário.",
+   "D": "Errada. 120 são os juros da dívida, que também ficam fora."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-46": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Tirando os estoques, o índice é a liquidez seca.",
+   "B": "Certa. Liquidez corrente compara tudo o que se tem a curto prazo com tudo o que se deve a curto prazo.",
+   "C": "Errada. Só com o disponível, o índice é a liquidez imediata.",
+   "D": "Errada. Estoques sobre passivo circulante não é um dos índices de liquidez usuais."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-47": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Os três conselhos criam as normas: um para moeda e crédito, um para seguros e um para previdência complementar.",
+   "B": "Errada. O Banco Central e a Superintendência são supervisores, e não órgãos normativos.",
+   "C": "Errada. Banco Central e CVM supervisionam. Não estão entre os normativos. E falta o conselho de seguros.",
+   "D": "Errada. Só o Conselho Monetário Nacional é órgão normativo nessa lista."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-48": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. São dois meses: 40.000 × 1,02 × 1,02 = 40.000 × 1,0404 = R$ 41.616,00.",
+   "B": "Errada. O valor é menor que os juros simples, que dariam R$ 41.600,00. Na composta, tem de ser maior.",
+   "C": "Errada. Também fica abaixo dos R$ 41.600,00 dos juros simples, o que é impossível em dois meses.",
+   "D": "Errada. Falta mais ainda: o segundo mês rende 2% sobre R$ 40.800,00, que são R$ 816,00."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A LOA é a que estima receitas e fixa despesas (III), e não a IV.",
+   "B": "Errada. Troca LDO e PPA. As metas de médio prazo (I) são do PPA.",
+   "C": "Certa. LOA: receitas e despesas do ano (III). LRF: gestão fiscal responsável (IV). LDO: mudanças tributárias e fomento (II). PPA: metas de médio prazo (I).",
+   "D": "Errada. Troca LOA e LRF. A norma de responsabilidade fiscal (IV) é a LRF."
+  },
+  "em": "2026-12-29"
+ },
+ "a082b196e7b9-50": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Com 8,70% ao mês, os juros de seis meses seriam R$ 208,80.",
+   "B": "Errada. Com 7,50% ao mês, os juros seriam R$ 180,00.",
+   "C": "Certa. Dois trimestres são 6 meses. Os juros são 150 ÷ 400 = 37,5% no total, e 37,5% ÷ 6 = 6,25% ao mês.",
+   "D": "Errada. Com 5,10% ao mês, os juros seriam R$ 122,40."
+  },
+  "em": "2026-12-29"
  }
 }
