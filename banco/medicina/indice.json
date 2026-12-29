@@ -7,7 +7,8 @@
     "000005.json",
     "000006.json",
     "000007.json",
-    "000008.json"
+    "000008.json",
+    "000009.json"
   ],
   "ids": [
     "inep-enem-2024-regular-d2-azul7-115",
@@ -78,7 +79,17 @@
     "uerj-ve-2017-f2-quimica-04",
     "uerj-ve-2017-f2-quimica-05",
     "uerj-ve-2017-f2-quimica-07",
-    "uerj-ve-2017-f2-quimica-08"
+    "uerj-ve-2017-f2-quimica-08",
+    "uerj-ve-2017-f2-quimica-09",
+    "uerj-ve-2017-f2-quimica-10",
+    "vunesp-unesp-2020-f1-v1-61",
+    "vunesp-unesp-2020-f1-v1-62",
+    "vunesp-unesp-2020-f1-v1-63",
+    "vunesp-unesp-2020-f1-v1-64",
+    "vunesp-unesp-2020-f1-v1-65",
+    "vunesp-unesp-2020-f1-v1-66",
+    "vunesp-unesp-2020-f1-v1-67",
+    "vunesp-unesp-2020-f1-v1-68"
   ],
   "pendencias": [
     {
@@ -243,23 +254,21 @@
     }
   ],
   "retomada": {
-    "ano": 2016,
-    "edicao": "2017",
-    "banca": "UERJ",
-    "instituicao": "UERJ",
-    "etapa": "2ª fase · Exame Discursivo",
-    "caderno": "Química",
-    "prova": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/provas/2017_ED_Quimica.pdf",
-    "gabarito": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/padrao_resposta/2017_ED_PR_Quimica.pdf",
+    "ano": 2019,
+    "edicao": "2020",
+    "banca": "Vunesp",
+    "instituicao": "Unesp",
+    "etapa": "1ª fase · Prova de Conhecimentos Gerais",
+    "caderno": "VNSP1901 · 001 · versão 1",
+    "prova": "https://vestibular.unesp.br/Home/2020/unesp_caderno_de_questoes_prova_de_conhecimentos_gerais_15_nov_2019__v1.pdf",
+    "gabarito": "https://vestibular.unesp.br/Home/2020/gabarito_apos_recursos_vnsp1901_prova_1a_fase_15nov2019.pdf",
     "disciplina": "Química",
-    "carreira": "Medicina (UERJ-RIO)",
-    "fonteCarreira": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/ed_2017/edital/Manual_2fase_2017_03edital.pdf#page=5",
-    "ultimaQuestao": 8,
-    "proximaQuestao": 9,
-    "proximaPagina": 11,
-    "fimBloco": 10,
+    "ultimaQuestao": 68,
+    "proximaQuestao": 69,
+    "proximaPagina": 24,
+    "fimBloco": 82,
     "intervalosAnterioresSemRegistro": [],
-    "observacao": "Biologia 01–10 concluída. Retomar Química da UERJ 2017 em 09 (p. 11), seguir até 10 e rever 06 em separado. Conferir visualmente Q03 da FUVEST 2026. Buscar na sequência Unicamp (Ciências Biológicas e Saúde), Unesp e outras provas específicas. Reservar disciplinas comuns fora de Natureza para Administração."
+    "observacao": "Retomar Unesp 2020 na questão 69 da versão 1. Conferir Química e Física até 82 e revisar o recorte disciplinar de 83–90 antes de encerrar. Reservar as questões comuns fora de Natureza para Administração. UERJ 2017 percorrida até 10, com Química 06 pendente. Rever também Q03 da FUVEST 2026. Priorizar Unicamp (Ciências Biológicas e Saúde) e UERJ 2018 nos próximos cadernos específicos."
   },
   "idsCanonicos": {
     "inep-enem-2024-regular-d2-azul7-115": "inep-enem-2024-regular-d2-cn-ameba-citocalasina",
@@ -330,7 +339,17 @@
     "uerj-ve-2017-f2-quimica-04": "uerj-ve-2017-f2-quimica-cloronitrobenzeno-substituicao-meta",
     "uerj-ve-2017-f2-quimica-05": "uerj-ve-2017-f2-quimica-hortensias-hidrolise-oxido-calcio",
     "uerj-ve-2017-f2-quimica-07": "uerj-ve-2017-f2-quimica-aluminio-hess-eletrolise-ignea",
-    "uerj-ve-2017-f2-quimica-08": "uerj-ve-2017-f2-quimica-piscina-hipoclorito-peroxido"
+    "uerj-ve-2017-f2-quimica-08": "uerj-ve-2017-f2-quimica-piscina-hipoclorito-peroxido",
+    "uerj-ve-2017-f2-quimica-09": "uerj-ve-2017-f2-quimica-transmutacao-berquelio-meia-vida",
+    "uerj-ve-2017-f2-quimica-10": "uerj-ve-2017-f2-quimica-propanol-desidratacao-dois-reatores",
+    "vunesp-unesp-2020-f1-v1-61": "vunesp-unesp-2020-f1-tiete-eutrofizacao-peixes",
+    "vunesp-unesp-2020-f1-v1-62": "vunesp-unesp-2020-f1-urbino-colera-saneamento",
+    "vunesp-unesp-2020-f1-v1-63": "vunesp-unesp-2020-f1-aedes-dengue-chikungunya-ordem",
+    "vunesp-unesp-2020-f1-v1-64": "vunesp-unesp-2020-f1-bariatrica-pepsina-aminoacido",
+    "vunesp-unesp-2020-f1-v1-65": "vunesp-unesp-2020-f1-sexo-cromossomico-meiose",
+    "vunesp-unesp-2020-f1-v1-66": "vunesp-unesp-2020-f1-fotoperiodo-arbustos-macapa",
+    "vunesp-unesp-2020-f1-v1-67": "vunesp-unesp-2020-f1-coqueiro-caixa-agua-xilema",
+    "vunesp-unesp-2020-f1-v1-68": "vunesp-unesp-2020-f1-elitros-besouros-selecao"
   },
   "equivalencias": {
     "inep-enem-2024-regular-d2-amarelo5-91": "inep-enem-2024-regular-d2-azul7-115",
@@ -585,6 +604,29 @@
         1,
         2
       ]
+    },
+    "uerj-ve-2017-f2-quimica-09-10": {
+      "conferidoEm": "2026-12-29",
+      "fonte": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2017/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+      "fonteCarreira": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/ed_2017/edital/Manual_2fase_2017_03edital.pdf#page=5",
+      "prova": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/provas/2017_ED_Quimica.pdf",
+      "gabaritos": [
+        "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/padrao_resposta/2017_ED_PR_Quimica.pdf"
+      ],
+      "fonteComplementar": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/28.pdf",
+      "observacao": "Questões 09 e 10 nas pp. 11 e 12 do caderno de 11/12/2016. Gráfico e fórmulas conferidos na Revista da UERJ, pp. 102–104. Sem retificação localizada para a divergência da questão 06, que segue pendente.",
+      "paginasGabarito": [
+        2
+      ]
+    },
+    "vunesp-unesp-2020-f1-v1-61-68": {
+      "conferidoEm": "2026-12-29",
+      "prova": "https://vestibular.unesp.br/Home/2020/unesp_caderno_de_questoes_prova_de_conhecimentos_gerais_15_nov_2019__v1.pdf",
+      "gabaritos": [
+        "https://vestibular.unesp.br/Home/2020/gabarito_apos_recursos_vnsp1901_prova_1a_fase_15nov2019.pdf"
+      ],
+      "paginaGabarito": 1,
+      "observacao": "Aplicação de 15/11/2019, versão 1. Conferência visual das pp. 20–23 e confronto com o gabarito após recursos. Biologia em Medicina, com uso compartilhado em Administração. Outras disciplinas comuns fora de Natureza reservadas para Administração."
     }
   }
 }
