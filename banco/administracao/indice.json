@@ -7,7 +7,8 @@
     "000005.json",
     "000006.json",
     "000007.json",
-    "000008.json"
+    "000008.json",
+    "000009.json"
   ],
   "ids": [
     "inep-enem-2024-regular-d2-azul7-137",
@@ -78,7 +79,17 @@
     "fuvest-usp-2027-f1-v1-24",
     "fuvest-usp-2027-f1-v1-25",
     "fuvest-usp-2027-f1-v1-26",
-    "fuvest-usp-2027-f1-v1-27"
+    "fuvest-usp-2027-f1-v1-27",
+    "fuvest-usp-2027-f1-v1-30",
+    "fuvest-usp-2027-f1-v1-31",
+    "fuvest-usp-2027-f1-v1-32",
+    "fuvest-usp-2027-f1-v1-34",
+    "fuvest-usp-2027-f1-v1-43",
+    "fuvest-usp-2027-f1-v1-49",
+    "fuvest-usp-2027-f1-v1-50",
+    "fuvest-usp-2027-f1-v1-51",
+    "fuvest-usp-2027-f1-v1-52",
+    "fuvest-usp-2027-f1-v1-53"
   ],
   "pendencias": [
     {
@@ -277,6 +288,79 @@
         }
       ],
       "motivo": "Anulada pela FUVEST na retificação de 04/11/2026 nas quatro versões. A longitude leste indicada para Porto de Galinhas diverge da posição a oeste de Greenwich mostrada no mapa. Sem resposta válida para treino."
+    },
+    {
+      "ano": 2026,
+      "edicao": "2027",
+      "banca": "FUVEST",
+      "instituicao": "USP",
+      "etapa": "1ª fase",
+      "id": "fuvest-usp-2027-f1-v1-44",
+      "caderno": "V1",
+      "numero": 44,
+      "pagina": 18,
+      "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+      "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+      "paginaGabarito": 1,
+      "correta": "A",
+      "compartilhada": true,
+      "formato": "múltipla escolha",
+      "status": "pendente",
+      "origemComentarios": "Arcos Lab · comentário editorial",
+      "conferidoEm": "2026-12-29",
+      "area": "administracao",
+      "disciplina": "Geografia",
+      "assunto": "Geografia econômica",
+      "subassunto": "Dependência de cereais e participação agrícola no PIB",
+      "comentarios": {
+        "A": "O gabarito assinala A. O gráfico confirma os 36,6% do Irã e mostra recuperação da participação agrícola no fim da série. Uma parcela maior pode decorrer de queda em outros setores. Ela não demonstra crescimento do PIB total causado pela irrigação.",
+        "B": "A série egípcia mostra a parcela agrícola do PIB. O gráfico de subnutrição mede outro indicador e nenhum deles isola a falta de investimento em irrigação como causa.",
+        "C": "A dependência líbia chega a 90,6%, mas os percentuais da Argélia e da Tunísia são 73,8% e 65,4%. O gráfico também não distingue os fornecedores por país.",
+        "D": "Os 50% correspondem ao Iraque. O Iêmen registra 92,8% e a Jordânia, 100%. Atribuir a mesma taxa aos três elimina justamente a diferença entre as barras.",
+        "E": "A dependência de importações totais não informa a origem dos cereais. Além disso, a subnutrição no Iêmen supera 40% em 2019–2021, a maior proporção apresentada."
+      },
+      "idCanonico": "fuvest-usp-2027-f1-cereais-ira-subnutricao-pib",
+      "areasCompativeis": [
+        "administracao",
+        "medicina"
+      ],
+      "areaConhecimento": "Ciências Humanas",
+      "idioma": "pt-BR",
+      "procedencia": "FUVEST · Vestibular USP 2027 · Conhecimentos Gerais de 01/11/2026 · gabarito oficial retificado em 04/11/2026, correspondência na página 2",
+      "referenciaOriginal": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf#page=18",
+      "equivalencias": [
+        {
+          "id": "fuvest-usp-2027-f1-v2-24",
+          "caderno": "V2",
+          "numero": 24,
+          "pagina": 11,
+          "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-prova-V2.pdf",
+          "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+          "paginaGabarito": 2,
+          "correta": "A"
+        },
+        {
+          "id": "fuvest-usp-2027-f1-v3-07",
+          "caderno": "V3",
+          "numero": 7,
+          "pagina": 4,
+          "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V3.pdf",
+          "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+          "paginaGabarito": 2,
+          "correta": "A"
+        },
+        {
+          "id": "fuvest-usp-2027-f1-v4-66",
+          "caderno": "V4",
+          "numero": 66,
+          "pagina": 26,
+          "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V4.pdf",
+          "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+          "paginaGabarito": 2,
+          "correta": "A"
+        }
+      ],
+      "motivo": "Gabarito oficial A mantido para consulta. A participação agrícola no PIB não demonstra aumento do PIB total nem atribui sua variação à irrigação. Aguardar esclarecimento da FUVEST antes de liberar em qualquer versão."
     }
   ],
   "idsCanonicos": {
@@ -348,7 +432,17 @@
     "fuvest-usp-2027-f1-v1-24": "fuvest-usp-2027-f1-mali-mansa-ouro-caravanas",
     "fuvest-usp-2027-f1-v1-25": "fuvest-usp-2027-f1-egito-ptolomaico-serapis-sincretismo",
     "fuvest-usp-2027-f1-v1-26": "fuvest-usp-2027-f1-lukasa-cartografia-memoria-luba",
-    "fuvest-usp-2027-f1-v1-27": "fuvest-usp-2027-f1-sophia-geografia-paisagem-critica"
+    "fuvest-usp-2027-f1-v1-27": "fuvest-usp-2027-f1-sophia-geografia-paisagem-critica",
+    "fuvest-usp-2027-f1-v1-30": "fuvest-usp-2027-f1-ilhabela-chuva-orografica",
+    "fuvest-usp-2027-f1-v1-31": "fuvest-usp-2027-f1-telhado-cumeeira-inclinacao",
+    "fuvest-usp-2027-f1-v1-32": "fuvest-usp-2027-f1-cartas-820-potencias-tres",
+    "fuvest-usp-2027-f1-v1-34": "fuvest-usp-2027-f1-exponencial-paridade-parametro",
+    "fuvest-usp-2027-f1-v1-43": "fuvest-usp-2027-f1-bessel-alemanha-colapso-1945",
+    "fuvest-usp-2027-f1-v1-49": "fuvest-usp-2027-f1-solucoes-natureza-parques-lineares",
+    "fuvest-usp-2027-f1-v1-50": "fuvest-usp-2027-f1-pedogenese-intemperismo-fisico",
+    "fuvest-usp-2027-f1-v1-51": "fuvest-usp-2027-f1-black-hole-stars-luminosidade",
+    "fuvest-usp-2027-f1-v1-52": "fuvest-usp-2027-f1-album-cosmico-maturidade-aparente",
+    "fuvest-usp-2027-f1-v1-53": "fuvest-usp-2027-f1-puzzlingly-perplexidade-cronologia"
   },
   "equivalencias": {
     "inep-enem-2024-regular-d2-amarelo5-164": "inep-enem-2024-regular-d2-azul7-137",
@@ -557,7 +651,37 @@
     "fuvest-usp-2027-f1-v4-48": "fuvest-usp-2027-f1-v1-26",
     "fuvest-usp-2027-f1-v2-07": "fuvest-usp-2027-f1-v1-27",
     "fuvest-usp-2027-f1-v3-70": "fuvest-usp-2027-f1-v1-27",
-    "fuvest-usp-2027-f1-v4-49": "fuvest-usp-2027-f1-v1-27"
+    "fuvest-usp-2027-f1-v4-49": "fuvest-usp-2027-f1-v1-27",
+    "fuvest-usp-2027-f1-v2-10": "fuvest-usp-2027-f1-v1-30",
+    "fuvest-usp-2027-f1-v3-73": "fuvest-usp-2027-f1-v1-30",
+    "fuvest-usp-2027-f1-v4-52": "fuvest-usp-2027-f1-v1-30",
+    "fuvest-usp-2027-f1-v2-11": "fuvest-usp-2027-f1-v1-31",
+    "fuvest-usp-2027-f1-v3-74": "fuvest-usp-2027-f1-v1-31",
+    "fuvest-usp-2027-f1-v4-53": "fuvest-usp-2027-f1-v1-31",
+    "fuvest-usp-2027-f1-v2-12": "fuvest-usp-2027-f1-v1-32",
+    "fuvest-usp-2027-f1-v3-75": "fuvest-usp-2027-f1-v1-32",
+    "fuvest-usp-2027-f1-v4-54": "fuvest-usp-2027-f1-v1-32",
+    "fuvest-usp-2027-f1-v2-14": "fuvest-usp-2027-f1-v1-34",
+    "fuvest-usp-2027-f1-v3-77": "fuvest-usp-2027-f1-v1-34",
+    "fuvest-usp-2027-f1-v4-56": "fuvest-usp-2027-f1-v1-34",
+    "fuvest-usp-2027-f1-v2-23": "fuvest-usp-2027-f1-v1-43",
+    "fuvest-usp-2027-f1-v3-06": "fuvest-usp-2027-f1-v1-43",
+    "fuvest-usp-2027-f1-v4-65": "fuvest-usp-2027-f1-v1-43",
+    "fuvest-usp-2027-f1-v2-29": "fuvest-usp-2027-f1-v1-49",
+    "fuvest-usp-2027-f1-v3-12": "fuvest-usp-2027-f1-v1-49",
+    "fuvest-usp-2027-f1-v4-71": "fuvest-usp-2027-f1-v1-49",
+    "fuvest-usp-2027-f1-v2-30": "fuvest-usp-2027-f1-v1-50",
+    "fuvest-usp-2027-f1-v3-13": "fuvest-usp-2027-f1-v1-50",
+    "fuvest-usp-2027-f1-v4-72": "fuvest-usp-2027-f1-v1-50",
+    "fuvest-usp-2027-f1-v2-31": "fuvest-usp-2027-f1-v1-51",
+    "fuvest-usp-2027-f1-v3-14": "fuvest-usp-2027-f1-v1-51",
+    "fuvest-usp-2027-f1-v4-73": "fuvest-usp-2027-f1-v1-51",
+    "fuvest-usp-2027-f1-v2-32": "fuvest-usp-2027-f1-v1-52",
+    "fuvest-usp-2027-f1-v3-15": "fuvest-usp-2027-f1-v1-52",
+    "fuvest-usp-2027-f1-v4-74": "fuvest-usp-2027-f1-v1-52",
+    "fuvest-usp-2027-f1-v2-33": "fuvest-usp-2027-f1-v1-53",
+    "fuvest-usp-2027-f1-v3-16": "fuvest-usp-2027-f1-v1-53",
+    "fuvest-usp-2027-f1-v4-75": "fuvest-usp-2027-f1-v1-53"
   },
   "retomada": {
     "ano": 2026,
@@ -568,12 +692,12 @@
     "caderno": "V1",
     "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
     "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
-    "ultimaQuestao": 27,
-    "proximaQuestao": 28,
-    "proximaPagina": 12,
+    "ultimaQuestao": 53,
+    "proximaQuestao": 54,
+    "proximaPagina": 22,
     "fimBloco": 80,
     "intervalosAnterioresSemRegistro": [],
-    "observacao": "Retomar a V1 na página 12. Reservar 28 e 29, sobre clima oceânico e ecologia, para Medicina. Conferir a correspondência na página 2 do gabarito retificado. Questão 23 anulada. Matemática do ENEM 2024 regular encerrada com 143 e 169 fora do treino.",
+    "observacao": "Retomar na questão 54 da V1, p. 22. Reservadas para Medicina as questões 28–29, 33, 35–42 e 45–48 de Ciências da Natureza, inclusive circuitos e consumo de energia. Questões 23 e 44 fora do treino nas quatro versões. Matemática do ENEM 2024 regular encerrada com 143 e 169 pendentes.",
     "proximoCaderno": {
       "instituicao": "USP",
       "banca": "FUVEST",
@@ -672,6 +796,14 @@
       "edicao": "2027",
       "fonte": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
       "resultado": "Conferidas as respostas e correspondências das questões 1 a 27 nas quatro versões, pp. 1 e 2 da retificação de 04/11/2026. Figuras verificadas na V1, pp. 8, 9 e 11, e na V3, p. 26 (65 e 66). A 22 avalia o sentido figurado na manchete. Anulação da 23 registrada também para V2 nº 3, V3 nº 66 e V4 nº 45."
+    },
+    {
+      "data": "2026-12-29",
+      "caderno": "V1",
+      "etapa": "1ª fase",
+      "edicao": "2027",
+      "fonte": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+      "resultado": "Conferidas as respostas anteriores da V1 e a tabela de equivalências da retificação de 04/11/2026, pp. 1–2. Mantida a anulação da 23. Conferidas 30–32, 34, 43–44 e 49–53 nas quatro versões. Gráficos e figuras da V1, pp. 13 e 18. Na 34, o original impresso em V2 e V3 mostra +C fora do expoente e o fator 3C no denominador. A 44 fica pendente por extrapolação dos dados do gráfico na alternativa oficial A."
     }
   ]
 }
