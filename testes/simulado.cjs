@@ -93,6 +93,9 @@ const as=(dia,hora)=>new Date(dia+'T'+hora+':00-03:00')
   ok(await p2.evaluate(()=>readSaved('livre').log.length===1),'concurso entra no treino livre');await p2.foto('concurso')
   ok(!p2.erros.length,'concurso sem erros: '+p2.erros);await p2.context().close()}
 
+ // Quem escolhe Medicina no Einstein tem simulado já no primeiro sábado.
+ {const pg=await nova(390,as(primeira,'10:00'),'einstein',{objetivo:'medicina'})
+  await pg.abre('#simulado');await pg.titulo('O simulado é hoje');await pg.click('#smIr');await pg.titulo('Questão 1 de 30');await pg.context().close()}
  // Todas as provas: monta, entrega em branco e mostra a comparação sem erro. Sem prova, pede para escolher.
  {const pg=await nova(390,as(segunda,'10:00'))
   await pg.abre('#simulado');await pg.titulo('Qual prova você vai fazer?')
