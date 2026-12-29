@@ -1,4 +1,323 @@
 {
+ "3981101be157-31": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Creosoto é um preservativo oleoso, derivado do alcatrão, não uma técnica com sal dissolvido em água.",
+   "B": "Errada. O nome não corresponde à técnica descrita, em que a solução sobe pela madeira no lugar da seiva.",
+   "C": "Errada. O enunciado não fala em alternar banhos. As peças ficam em pé no tambor.",
+   "D": "Errada. No Boucherie, a solução entra por pressão em uma ponta da tora ainda com casca.",
+   "E": "Certa. A solução sobe por capilaridade e toma o lugar da seiva que evapora no topo."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-32": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A IV está certa, mas a II e a III também estão.",
+   "B": "Errada. A I é falsa: restauração busca se aproximar do ecossistema original, e recuperação não precisa.",
+   "C": "Errada. A III está certa, mas a I trata termos diferentes como sinônimos.",
+   "D": "Certa. As três distinguem bem os conceitos: processos ecológicos, uso alternativo e estável, e recuperação sem o original como meta.",
+   "E": "Errada. A afirmativa I é falsa."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Blend quer dizer mistura, de combustíveis por exemplo.",
+   "B": "Errada. Torete é uma tora curta, sem densificação.",
+   "C": "Errada. Cortiça é a casca de certas árvores, como o sobreiro.",
+   "D": "Certa. O briquete é o bloco de resíduos prensados, com mais energia por volume que o material solto.",
+   "E": "Errada. Aglomerado é um painel de partículas coladas com resina, feito para móveis."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-34": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A II está certa, mas a I e a III também estão.",
+   "B": "Errada. A III descreve bem o OSB, mas não é a única correta.",
+   "C": "Errada. Falta a III, sobre as camadas cruzadas do OSB.",
+   "D": "Errada. Falta a II, sobre as fibras e a superfície lisa do MDF.",
+   "E": "Certa. As três descrevem corretamente o aglomerado, o MDF e o OSB."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-35": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A definição de mancha está certa, mas as outras duas também.",
+   "B": "Errada. A definição de corredor está certa, mas não é a única.",
+   "C": "Errada. Falta a II: corredores ligam manchas e facilitam o movimento dos organismos.",
+   "D": "Errada. Falta a I: manchas são áreas homogêneas diferentes da matriz em volta.",
+   "E": "Certa. Manchas, corredores e matriz estão definidos corretamente, com o papel de cada um."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-36": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O art. 4º, V, protege encostas com declividade acima de 45 graus, igual a 100%.",
+   "B": "Errada. A lei admite o pousio na área consolidada. Em zona urbana, a faixa dos lagos é de 30 metros.",
+   "C": "Errada. A sigla APP é Área de Preservação Permanente. A II diz \"Proteção\", nome que não é o da lei.",
+   "D": "Errada. A I proíbe o que a lei permite, a II troca o nome da área, e a IV erra a faixa urbana.",
+   "E": "Errada. A III está certa, mas a II e a IV contêm erros."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-37": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A fita não é o nome dado ao teste de tensão na secagem.",
+   "B": "Certa. Corta-se a amostra em forma de garfo. Se os dentes entortam, há tensão residual na madeira.",
+   "C": "Errada. Não é esse o corte usado para ver a tensão da secagem.",
+   "D": "Errada. O serrote pode cortar a amostra, mas não dá nome ao teste.",
+   "E": "Errada. Esse teste mede quanto a peça incha ou encolhe, não a tensão residual."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-38": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A II é falsa: o lenho juvenil é menos resistente que o adulto.",
+   "B": "Errada. A I está certa, mas a II inverte os lenhos.",
+   "C": "Errada. Falta a I: abaixo da saturação das fibras, mais umidade significa menos resistência.",
+   "D": "Certa. Umidade reduz a resistência, celulose ajuda na tração, lignina na compressão, e maior densidade dá mais rigidez.",
+   "E": "Errada. A afirmativa II é falsa."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-39": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Entalhe é um corte de encaixe na peça.",
+   "B": "Certa. O destopo corta as pontas da tábua, tira defeitos e define o comprimento.",
+   "C": "Errada. A canteagem corta as laterais e define a largura.",
+   "D": "Errada. O desengrosso reduz a espessura da peça.",
+   "E": "Errada. O aplainamento alisa a superfície."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-40": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A teoria trata de tamanho, isolamento, imigração e extinção, não de espécies invasoras.",
+   "B": "Errada. Ela fala do número de espécies e não recomenda introduzir novas.",
+   "C": "Errada. O isolamento reduz a diversidade, então a teoria apoia a ligação entre áreas.",
+   "D": "Certa. Ilhas grandes e próximas têm mais espécies. Por isso, reservas maiores e mais próximas conservam melhor.",
+   "E": "Errada. Fragmentos de floresta funcionam como ilhas, e a teoria é muito usada em terra firme."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-41": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O estoque precisa de controle contínuo, e sementes de casca dura aguentam bem a temperatura ambiente, protegidas do tempo.",
+   "B": "Errada. A III é falsa: a dormência por casca, que pede escarificação, é de sementes de tegumento duro.",
+   "C": "Errada. A IV é falsa: sementes recalcitrantes morrem quando secam, então não podem ficar em ambiente seco e frio.",
+   "D": "Errada. A III e a IV são falsas.",
+   "E": "Errada. A I e a II estão certas, mas a IV troca o tratamento das recalcitrantes pelo das ortodoxas."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-42": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O diagnóstico da área é necessário, mas as outras três afirmativas também valem.",
+   "B": "Errada. Faltam a I, sobre a análise da área, e a IV, sobre conduzir a regeneração.",
+   "C": "Errada. Faltam a I e a II, que tratam do diagnóstico e da resiliência.",
+   "D": "Errada. Falta a III: quanto mais resiliente a paisagem, mais se aproveita a regeneração natural.",
+   "E": "Certa. As quatro seguem a lógica da restauração: conhecer a área, medir a resiliência e escolher a técnica."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-43": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Usar só sementes levadas pelo vento reduz a diversidade, e sem controle de umidade elas estragam.",
+   "B": "Errada. Cada espécie tem época de maturação, e a variação de clima faz perder a viabilidade.",
+   "C": "Errada. Excluir espécies com dormência empobrece o plantio, e luz direta prejudica a guarda.",
+   "D": "Errada. Poucas matrizes próximas geram baixa variabilidade genética, e guardar tudo junto ignora as diferenças.",
+   "E": "Certa. Muitas matrizes distantes dão variabilidade, e o tratamento e a guarda seguem a necessidade de cada espécie."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-44": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O alburno é mais permeável e seca mais rápido, e a perda da água de adesão, abaixo do PSF, faz a madeira retrair.",
+   "B": "Errada. A IV é falsa: peças grandes e ar úmido deixam a secagem mais lenta.",
+   "C": "Errada. A II é falsa: madeira densa tem menos espaço para a água passar e seca mais devagar.",
+   "D": "Errada. A I e a III estão certas, mas a II inverte o efeito da densidade.",
+   "E": "Errada. Só a III está certa nesse grupo."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-45": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O módulo de elasticidade mede o quanto a madeira resiste a se deformar, ou seja, sua rigidez.",
+   "B": "Errada. O tamanho da peça e a velocidade do ensaio mudam o resultado e precisam seguir a norma.",
+   "C": "Errada. Nós reduzem a resistência, e os corpos de prova devem ser livres de defeitos.",
+   "D": "Errada. A umidade padrão de referência é de 12%, não 30%.",
+   "E": "Errada. Os ensaios seguem a direção das fibras, paralela ou normal. Os três planos servem ao estudo anatômico."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-46": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A I é falsa: o parênquima tem parede fina e se degrada fácil. São as fibras que ajudam o rendimento.",
+   "B": "Errada. A II está certa, mas a III também está.",
+   "C": "Errada. A III está certa, mas a I atribui ao parênquima o papel das fibras.",
+   "D": "Certa. A lignina resiste ao calor e tem mais carbono, e a água gasta energia para evaporar.",
+   "E": "Errada. A afirmativa I é falsa."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-47": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A I é princípio, mas a II e a IV também são.",
+   "B": "Errada. Falta a II, sobre controle e zoneamento de atividades poluidoras.",
+   "C": "Errada. A III é um objetivo da política, previsto no art. 4º, não um princípio.",
+   "D": "Certa. As três estão no art. 2º da Lei 6.938/1981, que lista os princípios.",
+   "E": "Errada. A III é objetivo, e falta a I, sobre o uso racional do solo, da água e do ar."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-48": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A alternativa deixa de fora a floresta ombrófila aberta, a estacional semidecidual e as formações pioneiras do estado.",
+   "B": "Errada. O nome \"ombrófila semidecidual\" não existe na classificação, e restinga não é savana florestada.",
+   "C": "Errada. A floresta ombrófila mista é a mata de araucária, típica do Sul.",
+   "D": "Errada. Além da mata de araucária, a campinarana é típica da Amazônia.",
+   "E": "Certa. Reúne a savana-estépica da Caatinga e as florestas, restingas e manguezais da Mata Atlântica alagoana."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-49": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O método está certo, mas 45 árvores em 400 m² dão mais que 900 por hectare.",
+   "B": "Certa. O círculo de 11,28 m de raio tem 400 m². Em um hectare cabem 25 parcelas: 25 × 45 = 1.125.",
+   "C": "Errada. As parcelas têm raio fixo, então o método não é de área variável.",
+   "D": "Errada. Na área variável, o raio muda conforme o diâmetro da árvore, o que não ocorre aqui.",
+   "E": "Errada. O número não bate com a conta, e a área da parcela é fixa."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-50": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Focar em espécies com ciclos parecidos e em uma só estação reduz a diversidade coletada.",
+   "B": "Errada. A II é falsa: cada espécie frutifica em sua época, então a coleta se espalha pelo ano.",
+   "C": "Certa. Monitorar os ciclos indica quando coletar, e juntar isso à dispersão natural aumenta a variabilidade.",
+   "D": "Errada. A III está certa, mas a I e a II limitam a coleta.",
+   "E": "Errada. A I é falsa, porque a conservação pede espécies com ciclos diferentes."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-51": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A I é falsa: a detenção vai de três meses a um ano, não de um ano fixo.",
+   "B": "Errada. A IV está certa, mas a I erra a pena.",
+   "C": "Errada. Falta a IV, que traz a lista do art. 8º da lei.",
+   "D": "Certa. As três repetem a Lei 9.605/1998: aumento à noite ou em domingo, desmate em terra pública e penas restritivas.",
+   "E": "Errada. A afirmativa I é falsa."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-52": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Agrofloresta é juntar árvores com lavoura ou animais na mesma área, com ganhos produtivos, ecológicos e sociais.",
+   "B": "Errada. A I é falsa: o objetivo não é só o lucro com algumas espécies.",
+   "C": "Errada. A III é falsa: esses sistemas são diversos, não homogêneos.",
+   "D": "Errada. A IV é falsa: a proposta é depender menos de insumos de fora, não mais.",
+   "E": "Errada. As afirmativas I, III e IV são falsas."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-53": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A I está certa, mas a IV também está.",
+   "B": "Certa. A paisagem e o histórico de uso influem na sucessão, e a secundária é a mais comum em florestas.",
+   "C": "Errada. Com floresta preservada por perto, a sucessão é mais rápida. E a dispersão influencia muito.",
+   "D": "Errada. A IV está certa, mas a III nega a influência da dispersão e do tamanho do habitat.",
+   "E": "Errada. As afirmativas II e III são falsas."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-54": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Densidade conta indivíduos por área, frequência mostra a distribuição, dominância, a área ocupada, e o valor de importância soma os três.",
+   "B": "Errada. Biomassa, altura e diâmetro são medidas das árvores, não os parâmetros fitossociológicos clássicos.",
+   "C": "Errada. Faltam a frequência e o valor de importância, e a biomassa não faz parte do conjunto.",
+   "D": "Errada. As definições estão trocadas: densidade não é cobertura foliar, e frequência não é altura.",
+   "E": "Errada. Só a frequência é parâmetro fitossociológico clássico nessa lista."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-55": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. 5 é o número de árvores que ficaram fora do ângulo e não entram na conta.",
+   "B": "Errada. 21 é o número de árvores contadas. Falta multiplicar pelo fator 2.",
+   "C": "Errada. A conta correta não chega a 32: são 21 árvores vezes 2.",
+   "D": "Certa. Área basal = árvores contadas × fator K = 21 × 2 = 42 m²/ha.",
+   "E": "Errada. 52 soma também as 5 árvores menores que o ângulo, que devem ser ignoradas."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-56": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O horizonte A é a camada mineral de cima, com matéria orgânica, raízes e muita vida.",
+   "B": "Errada. Folhas e restos em decomposição formam o horizonte O. O R é a rocha.",
+   "C": "Errada. Material pouco alterado é do horizonte C.",
+   "D": "Errada. Quem acumula o que foi lavado das camadas de cima é o horizonte B.",
+   "E": "Errada. A rocha não alterada é o R. O horizonte O é orgânico."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-57": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. As duas estão no art. 4º da Lei 9.795/1999: visão total do meio ambiente e abordagem articulada, do local ao global.",
+   "B": "Errada. A IV é um objetivo da educação ambiental, previsto no art. 5º, não um princípio.",
+   "C": "Errada. A II é falsa: a lei pede avaliação crítica permanente, não intermitente.",
+   "D": "Errada. A I está certa, mas a II troca a palavra da lei, e a IV é objetivo.",
+   "E": "Errada. Só a III é princípio nesse grupo."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-58": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Adaptação rápida de espécies endêmicas não é o efeito resgate.",
+   "B": "Errada. O avanço de espécies invasoras é uma ameaça, não um resgate.",
+   "C": "Errada. Um grande fragmento isolado não basta, e a qualidade do entorno importa.",
+   "D": "Errada. O isolamento é o contrário: o resgate depende da chegada de indivíduos.",
+   "E": "Certa. Populações grandes enviam indivíduos e sementes para as pequenas e evitam que elas desapareçam."
+  },
+  "em": "2026-12-29"
+ },
+ "3981101be157-59": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Essa é a definição de aquífero.",
+   "B": "Errada. Essa é a definição de infiltração.",
+   "C": "Certa. O talvegue liga os pontos mais baixos do vale ou do leito, por onde a água escoa.",
+   "D": "Errada. Essa é a definição de erosão.",
+   "E": "Errada. Essa é a definição de reservatório de contenção de cheias."
+  },
+  "em": "2026-12-29"
+ },
  "3981101be157-60": {
   "resposta": "C",
   "motivos": {

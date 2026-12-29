@@ -1,0 +1,310 @@
+{
+ "a1873da16702-31": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O método traçador, que segue o caminho do paciente no serviço, é usado, mas os outros três também.",
+   "B": "Errada. Faltam o método traçador e a tríade de Donabedian, dois meios conhecidos de avaliar a assistência.",
+   "C": "Errada. A acreditação e a gestão de riscos também servem para avaliar a qualidade.",
+   "D": "Errada. Falta o método traçador, que acompanha o percurso do paciente.",
+   "E": "Certa. Os quatro são usados: acreditação, traçador, gestão de riscos e a tríade estrutura, processo e resultado."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-32": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O pós-operatório imediato são as primeiras 24 horas, não até a volta para casa.",
+   "B": "Errada. O transoperatório vai da entrada no centro cirúrgico até a saída da sala de operação.",
+   "C": "Certa. A recuperação anestésica vai da chegada à sala de recuperação até a alta para a unidade de origem.",
+   "D": "Errada. O intraoperatório termina com o fim da cirurgia, antes da sala de recuperação.",
+   "E": "Errada. O pré-operatório mediato termina 24 horas antes da cirurgia. Depois começa o imediato."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-33": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. São os cinco processos do cuidado de Swanson: conhecer, estar com, fazer por, possibilitar e manter as crenças.",
+   "B": "Errada. Monitorar e tratar com dignidade não estão entre os cinco processos.",
+   "C": "Errada. Transcender e facilitar as transições não são processos dessa teoria.",
+   "D": "Errada. Só \"estar com\" pertence à lista de Swanson.",
+   "E": "Errada. Transcender, tranquilizar e promover o ambiente não fazem parte dos cinco."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-34": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A II está certa, mas a III e a IV também estão.",
+   "B": "Errada. A I é falsa: o enfermeiro capacitado pode fazer o botão anestésico para fixar o cateter.",
+   "C": "Errada. A IV está certa, mas a I cria uma proibição que não existe.",
+   "D": "Certa. A punção arterial é privativa do enfermeiro na equipe, o ultrassom pode guiar, e o teste de Allen verifica a circulação da mão.",
+   "E": "Errada. A afirmativa I é falsa."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-35": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Virginia Henderson descreve 14 necessidades básicas que orientam o cuidado.",
+   "B": "Errada. A II é falsa: o ambiente como fator principal é ideia de Florence Nightingale. Peplau trata da relação entre enfermeiro e paciente.",
+   "C": "Errada. A III atribui a Newman um modelo adaptativo, que é de Callista Roy. A IV mistura Nightingale com os sistemas de Imogene King.",
+   "D": "Errada. Só a I está certa nesse grupo.",
+   "E": "Errada. As três afirmativas trocam as autoras ou as ideias das teorias."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-36": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A evolução avalia as respostas da pessoa de forma contínua, não só no fim do processo.",
+   "B": "Certa. A avaliação é a etapa de coleta de dados, com entrevista e exame físico.",
+   "C": "Errada. Definir resultados esperados é do planejamento. Implementar é realizar os cuidados.",
+   "D": "Errada. Realizar os cuidados prescritos é a implementação, não o planejamento.",
+   "E": "Errada. Obter informações é da avaliação. O diagnóstico interpreta esses dados."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-37": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Direito de todos é a universalidade. Equidade é dar mais a quem precisa mais.",
+   "B": "Errada. Diminuir desigualdades é o objetivo da equidade, não da universalidade.",
+   "C": "Certa. A integralidade junta promoção, prevenção, tratamento e reabilitação no mesmo cuidado.",
+   "D": "Errada. A participação ocorre nos conselhos e nas conferências de saúde. A CIB reúne gestores.",
+   "E": "Errada. Integrar a saúde com outros setores é intersetorialidade. Regionalizar é organizar os serviços por território."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-38": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A queixa é o ponto de partida da classificação, junto com sinais vitais e de alerta.",
+   "B": "Certa. O grau de sofrimento, além do risco e do agravo, entra na definição da prioridade.",
+   "C": "Errada. A classificação de risco é do enfermeiro. O técnico não pode assumi-la.",
+   "D": "Errada. A cor vermelha pede atendimento imediato, não em até 1 hora.",
+   "E": "Errada. A classificação só ordena a fila. O paciente continua com direito ao atendimento médico."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-39": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Esperar 7 dias é perigoso com glicemia de 352 e ferida infectada.",
+   "B": "Errada. O cuidado com o pé é importante, mas antes vem controlar a glicemia muito alta.",
+   "C": "Errada. Poliúria, polidipsia e perda de peso são sinais de hiperglicemia, não de hipoglicemia.",
+   "D": "Certa. A glicemia alta com sede, urina frequente e cansaço traz risco de complicação aguda. Insulina prescrita e controle vêm primeiro.",
+   "E": "Errada. O antibiótico depende de prescrição, e o hidrocoloide não é indicado em ferida infectada."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-40": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A II está certa, mas a IV também está.",
+   "B": "Errada. A norma não exige bioquímico nem administrador na equipe mínima, e os eventos não servem para punir.",
+   "C": "Certa. Comissões do serviço podem apoiar o núcleo, e ele mostra o compromisso com protocolos e indicadores.",
+   "D": "Errada. A I inventa uma composição, e a III limita a notificação ao serviço, quando ela vai também à vigilância sanitária.",
+   "E": "Errada. As afirmativas I e III são falsas."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-41": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A teoria é de Cornelia Ruland e Shirley Moore. Paterson e Zderad criaram a teoria humanística.",
+   "B": "Errada. Falta a III, que é o próprio objetivo da teoria: um fim de vida tranquilo.",
+   "C": "Errada. A I erra as autoras, e a V aponta uma base que não é a dessa teoria.",
+   "D": "Certa. Não sentir dor, ter conforto, ter paz e participar das decisões são pontos centrais da teoria.",
+   "E": "Errada. As afirmativas I e V são falsas."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-42": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. \"Tornar-se humano\" é de Rosemarie Parse. Ramona Mercer trata do papel materno.",
+   "B": "Errada. As transições desenvolvimentais são de fases da vida, como adolescência e maternidade. Mudança no ambiente é a organizacional.",
+   "C": "Errada. A teoria do conforto é de Katharine Kolcaba. Callista Roy criou o modelo de adaptação.",
+   "D": "Errada. A incerteza na doença é de Merle Mishel. Barker e Buchanan-Barker criaram o modelo da maré.",
+   "E": "Certa. Patrícia Benner usa a fenomenologia interpretativa para entender a experiência humana no cuidado."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-43": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A I está certa, mas a III e a IV também estão.",
+   "B": "Errada. A II é falsa: absenteísmo é a falta ao trabalho. Estar presente sem condições é presenteísmo.",
+   "C": "Errada. A IV está certa, mas a II troca os conceitos.",
+   "D": "Certa. A lei garante condições de repouso, e o trabalho noturno afeta o corpo, a mente e a vida social.",
+   "E": "Errada. A afirmativa II é falsa."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-44": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O financiamento da atenção básica é das três esferas de governo.",
+   "B": "Certa. A educação permanente é a estratégia de formação do SUS e aceita métodos de ensino variados.",
+   "C": "Errada. A participação da comunidade é diretriz constitucional do SUS, e a frase a diminui.",
+   "D": "Errada. Os colegiados de pactuação são a Comissão Intergestores Tripartite e a Bipartite. Conass e Conasems representam secretários.",
+   "E": "Errada. As prioridades incluem saúde do idoso, câncer de colo e mama e atenção básica. Hipertensão e saúde do adolescente não estavam na lista."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-47": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A estanhose vem da poeira de estanho, não de nióbio ou cobalto.",
+   "B": "Errada. A causa é a poeira do carvão mineral, não a fumaça do tabaco.",
+   "C": "Certa. Asbesto e amianto são o mesmo mineral, e suas fibras inaladas causam a asbestose.",
+   "D": "Errada. Metais duros são ligas de tungstênio e cobalto, não carvão.",
+   "E": "Errada. A beriliose vem do berílio e pode causar tosse e falta de ar."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-48": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A escala apoia a alta, mas a decisão não é só do enfermeiro: o anestesiologista participa.",
+   "B": "Certa. A escala orienta a alta da recuperação e avalia movimento, respiração, circulação, consciência e saturação.",
+   "C": "Errada. A IV é falsa: zero indica o pior estado, e quanto mais pontos, melhor a recuperação.",
+   "D": "Errada. A I e a II estão certas, mas a IV inverte o sentido da nota.",
+   "E": "Errada. As afirmativas III e IV são falsas."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-49": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Orem propõe três sistemas: totalmente compensatório, parcialmente compensatório e de apoio e educação. O enfermeiro escolhe ou combina.",
+   "B": "Errada. Exigência maior que a capacidade é a definição de déficit de autocuidado, não de desvio de saúde.",
+   "C": "Errada. Dificuldade de engolir não é necessidade de desenvolvimento, que trata das fases da vida.",
+   "D": "Errada. Exames alterados mostram um desvio de saúde, não o déficit em si.",
+   "E": "Errada. Adaptar-se ao envelhecimento é requisito de desenvolvimento. Os universais são ar, água, alimento e repouso, por exemplo."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-50": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Orientar as unidades está certo, mas a supervisão do transporte e da guarda não é entregue a elas.",
+   "B": "Errada. Avaliar se o material está íntegro e funcionando é tarefa do próprio CME.",
+   "C": "Certa. O enfermeiro do CME participa do controle de eventos adversos e de infecção e avalia o desempenho da equipe.",
+   "D": "Errada. As rotinas seguem normas e protocolos do serviço, e não só a definição da CCIH.",
+   "E": "Errada. O controle de qualidade também é exigido para produtos de empresa terceirizada."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-51": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A III está certa, mas a IV também está.",
+   "B": "Errada. A I descreve a estufa, que é calor seco. Vapor sob pressão é feito em autoclave.",
+   "C": "Certa. O Bacillus atrophaeus testa o calor seco, e a fita externa só mostra que o pacote passou pelo calor.",
+   "D": "Errada. A I e a II são falsas: o registro dos parâmetros também pode ser manual.",
+   "E": "Errada. As afirmativas I e II são falsas."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-52": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O enfermeiro pode ser o responsável técnico pelo plano, como prevê a resolução do COFEN.",
+   "B": "Errada. Transporte externo e destino final fazem parte obrigatória do plano.",
+   "C": "Errada. O plano precisa ser revisto e atualizado com o tempo.",
+   "D": "Errada. Não há modelo único do Ministério. Cada serviço faz o seu, conforme a legislação.",
+   "E": "Certa. O plano deve prever o controle de pragas e as ações de saúde ocupacional."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-53": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O programa envolve as três esferas: federal, estadual e municipal.",
+   "B": "Errada. Há outros produtores, como o Butantan, e o país ainda importa parte das vacinas.",
+   "C": "Errada. Tríplice viral e febre amarela não são dadas até os 6 meses. Elas começam aos 12 e aos 9 meses.",
+   "D": "Certa. A vacina e a imunoglobulina logo após o parto, em músculos diferentes, reduzem a transmissão da mãe para o bebê.",
+   "E": "Errada. Notícias falsas e movimentos contra vacinas também derrubam a cobertura."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-54": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A borrifação dentro das casas é usada, mas não sozinha.",
+   "B": "Errada. Faltam a borrifação residual e a liberação de mosquitos com Wolbachia.",
+   "C": "Errada. Faltam as ovitrampas, que medem a presença do mosquito, e a borrifação.",
+   "D": "Errada. Falta a III: a estação faz o próprio mosquito levar o larvicida a outros criadouros.",
+   "E": "Certa. As quatro estão entre as estratégias do Ministério da Saúde contra o Aedes aegypti."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-55": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Não há remédio específico para o sarampo. Hidratação, alimentação e vitamina A reduzem as complicações.",
+   "B": "Errada. No surto, a dose zero é para crianças de 6 a 11 meses. Antes dos 6 meses a vacina não é indicada.",
+   "C": "Errada. Caso alóctone é o que veio de fora, então a infecção não ocorreu na comunidade.",
+   "D": "Errada. O sarampo só passa entre pessoas. Animais domésticos não transmitem.",
+   "E": "Errada. A vacinação de bloqueio dos contatos é recomendada, de preferência em até 72 horas."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-56": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O Consultório na Rua faz parte da atenção básica, não da secundária.",
+   "B": "Errada. Unidade de acolhimento não é residência terapêutica. São pontos diferentes da rede.",
+   "C": "Errada. O programa paga um auxílio mensal a quem saiu de longa internação. A retaguarda em crise é de outros serviços.",
+   "D": "Certa. Direitos humanos, equidade, combate ao estigma e redução de danos estão entre as diretrizes da rede.",
+   "E": "Errada. O CAPS tem porta aberta: a pessoa pode ir por conta própria."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-57": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Bebidas muito quentes, acima de 60 °C, ferem o esôfago e aumentam o risco de câncer.",
+   "B": "Errada. O limite recomendado é de até 500 g de carne vermelha cozida por semana.",
+   "C": "Errada. É o contrário: alimentos de origem vegetal devem ser a base da alimentação.",
+   "D": "Errada. Não há dose segura de álcool para prevenir câncer. A orientação é evitar.",
+   "E": "Errada. 150 minutos por semana é o mínimo, não o máximo."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-58": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Paulo Freire criticava a educação bancária. A Educação Permanente parte da problematização.",
+   "B": "Errada. Não se trata de decorar, e sim de refletir sobre a prática.",
+   "C": "Errada. A proposta quer superar a lógica de comprar cursos prontos.",
+   "D": "Certa. A Portaria 1.996 define assim: aprender e ensinar fazem parte do dia a dia do trabalho.",
+   "E": "Errada. Ela parte dos problemas do trabalho e considera o conhecimento e a experiência que as pessoas já têm."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-59": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Fio-guia e ogiva de tungstênio são da sonda de Dubbhoff, usada para alimentação.",
+   "B": "Errada. Descompressão e lavagem gástrica são usos da sonda de Levine.",
+   "C": "Certa. O raio X confirma a posição da sonda antes da dieta e evita que o alimento vá para o pulmão.",
+   "D": "Errada. A sondagem gástrica usa luvas de procedimento. Não exige luvas estéreis.",
+   "E": "Errada. Pode haver vazamento pelo óstio, e a gastrostomia pode ser temporária."
+  },
+  "em": "2026-12-29"
+ },
+ "a1873da16702-60": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Infecção urinária afeta uma necessidade psicobiológica, e cuidar do uso correto do remédio combina com ela.",
+   "B": "Errada. Dispneia é um problema de respiração, portanto necessidade psicobiológica.",
+   "C": "Errada. Conflito familiar é necessidade psicossocial, e a intervenção sobre ritos não trata dele.",
+   "D": "Errada. Condição espiritual é necessidade psicoespiritual, e a intervenção fala de sono.",
+   "E": "Errada. Perambulação se liga à locomoção, que é psicobiológica, e o que ela pede é segurança."
+  },
+  "em": "2026-12-29"
+ }
+}
