@@ -1,0 +1,272 @@
+{
+ "2869f8ddb5eb-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Limitar a escala dos sistemas não é objetivo.",
+   "B": "Errada. O monitoramento coleta dados. O fim não é diminuí-los.",
+   "C": "Certa. Ele mostra onde está lento, ajuda a usar bem os recursos e a manter tudo no ar.",
+   "D": "Errada. Garantir a integridade dos dados é papel de outros controles."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-32": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Cifrar dados é tarefa de protocolos como o TLS.",
+   "B": "Certa. O DNS troca o nome do site pelo número IP dele.",
+   "C": "Errada. A velocidade não é o motivo de ele existir.",
+   "D": "Errada. Achar ameaças é tarefa de ferramentas de segurança."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-33": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O aparelho entra na rede e recebe IP, máscara, gateway e DNS sozinho.",
+   "B": "Errada. Escolher rotas é papel de protocolos de roteamento.",
+   "C": "Errada. O DHCP não cifra nada.",
+   "D": "Errada. Testar se um aparelho responde é papel do ping, por exemplo."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-34": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Os três têm versões com criptografia. A diferença é a função.",
+   "B": "Errada. O SMTP não serve para ler e-mails.",
+   "C": "Certa. O SMTP envia. O POP3 e o IMAP buscam as mensagens.",
+   "D": "Errada. O SMTP não guarda as mensagens de forma permanente."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-35": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Transferir arquivos é possível com SFTP e SCP, mas não é o objetivo principal.",
+   "B": "Errada. O SSH protege dados em trânsito, não os guardados no disco.",
+   "C": "Errada. Ele exige autenticação.",
+   "D": "Certa. Ele permite administrar outra máquina a distância, com a conexão cifrada."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-36": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O AWX é a interface web do Ansible, que automatiza a configuração de servidores.",
+   "B": "Errada. Ele não é uma ferramenta de monitoramento de segurança.",
+   "C": "Errada. Análise preditiva não é função dele.",
+   "D": "Errada. Ele não vende nem fornece nuvem."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-37": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. VPN usa outras ferramentas.",
+   "B": "Certa. O proxy reverso recebe os pedidos e os distribui aos servidores.",
+   "C": "Errada. Eles não criam e-mails.",
+   "D": "Errada. Analisar o tráfego da rede é tarefa de monitores."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-38": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Ele guarda documentos, e não tabelas relacionais.",
+   "B": "Errada. Não roda consultas em bancos relacionais.",
+   "C": "Certa. É um motor de busca que indexa textos e acha resultados rápido.",
+   "D": "Errada. Integrar bancos não é o seu objetivo."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-39": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O traço do iterativo é repetir ciclos, não rodar etapas em paralelo.",
+   "B": "Errada. O sequencial é o menos flexível.",
+   "C": "Errada. Repetir ciclos é do iterativo, e não do sequencial.",
+   "D": "Certa. Um segue etapas em linha. Os outros repetem ciclos e entregam em partes."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-40": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O essencial faz parte do problema. O acidental vem de fora e pode ser reduzido.",
+   "B": "Errada. Falta de ferramenta é dificuldade acidental.",
+   "C": "Errada. Está trocado: a complexidade do sistema é essencial.",
+   "D": "Errada. Desempenho e compatibilidade não definem essas categorias."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-41": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. No no-code só se montam blocos. No low-code dá para acrescentar código próprio.",
+   "B": "Errada. O low-code aceita código extra, mas isso não é abrir o código-fonte da plataforma.",
+   "C": "Errada. Está invertido: o no-code é o mais simples.",
+   "D": "Errada. O low-code pede pouco código, sem exigir conhecimento avançado."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-43": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Formar consultores e avaliadores faz parte da meta técnica.",
+   "B": "Certa. Manter o modelo e seus guias em dia é meta técnica.",
+   "C": "Errada. Dar transparência é de negócio, mas formar instituições avaliadoras é meta técnica.",
+   "D": "Errada. O modelo de negócio MN-MPS pertence à meta de negócio."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-44": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Um teste, um comportamento. Se falhar, já se sabe o motivo.",
+   "B": "Errada. Isolamento é não depender de outras partes. O texto descreve outra coisa.",
+   "C": "Errada. O texto descreve o isolamento, e não a precisão.",
+   "D": "Errada. Ser rápido ajuda, mas não é o que garante um resultado correto."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-45": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O backlog muda o tempo todo.",
+   "B": "Errada. Ele deve ser visível para todos, inclusive a equipe.",
+   "C": "Errada. Ele nunca está completo. Os itens ganham detalhe aos poucos.",
+   "D": "Certa. Ele evolui com a contribuição dos interessados. No Scrum, quem responde por ele é o Product Owner."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-46": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O DER mostra entidades, atributos e relações, base das tabelas.",
+   "B": "Errada. Mostra classes e objetos do programa.",
+   "C": "Errada. Mostra a troca de mensagens no tempo.",
+   "D": "Errada. Mostra por onde os dados passam, não sua estrutura."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-47": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Ser fácil de operar é usabilidade.",
+   "B": "Errada. Voltar após uma falha é confiabilidade.",
+   "C": "Certa. Código fácil de modificar é código fácil de manter.",
+   "D": "Errada. A definição dada é a de estabilidade. Testabilidade é poder testar a mudança."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Os dois tipos podem ser de início ou intermediários.",
+   "B": "Errada. Quem representa a troca de mensagens é o evento de mensagem.",
+   "C": "Certa. A mensagem vai a um destinatário certo de outro processo. O sinal avisa uma situação a quem estiver ouvindo.",
+   "D": "Errada. O evento de mensagem não indica o fim de uma atividade."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-50": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Agregação é um tipo de relação, não um pilar.",
+   "B": "Errada. Herdar é herança. Polimorfismo é responder de formas diferentes.",
+   "C": "Errada. Disjunção não é um pilar da orientação a objetos.",
+   "D": "Certa. O objeto esconde seus detalhes e só mostra o necessário."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-51": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Mostra a estrutura, sem o tempo.",
+   "B": "Certa. Mostra as mensagens entre objetos na ordem em que acontecem.",
+   "C": "Errada. Mostra as mudanças de um objeto só.",
+   "D": "Errada. Mostra as partes físicas do sistema."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-52": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O programa vem pronto, com pouco controle.",
+   "B": "Errada. A pessoa controla a aplicação, mas não o sistema por baixo.",
+   "C": "Errada. Só se controla a função enviada.",
+   "D": "Certa. No IaaS, a pessoa configura máquinas, sistema e rede."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-53": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Ela pode ter código pronto, não só o contrato.",
+   "B": "Certa. A interface lista os métodos que a classe é obrigada a ter.",
+   "C": "Errada. Função é um bloco de código.",
+   "D": "Errada. Método estático pertence à classe e não é um contrato."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-54": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O public libera para todos.",
+   "B": "Errada. O private só libera dentro da própria classe.",
+   "C": "Certa. Sem escrever modificador, vale o acesso padrão, só do pacote.",
+   "D": "Errada. O protected também libera para subclasses de outros pacotes."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-55": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O mapeamento é feito por anotações ou XML.",
+   "B": "Errada. Consultas por critérios usam a Criteria API.",
+   "C": "Certa. A HQL parece SQL, mas consulta classes e objetos.",
+   "D": "Errada. As operações básicas são feitas pela sessão do Hibernate."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-56": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Ele espera o tempo dado e executa a função uma vez.",
+   "B": "Errada. Ele repete a função a cada intervalo.",
+   "C": "Errada. Ele cancela a espera.",
+   "D": "Errada. Ele roda antes do próximo desenho da tela."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-57": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A rede cuida de endereços e rotas.",
+   "B": "Errada. O enlace controla erros só entre vizinhos.",
+   "C": "Errada. A aplicação atende aos programas.",
+   "D": "Certa. O transporte garante a entrega de ponta a ponta, como faz o TCP."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-58": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Ela fica com programas e serviços.",
+   "B": "Certa. A troca de IP por MAC serve à entrega na rede local, que é dessa camada.",
+   "C": "Errada. Ela usa o endereço IP para levar pacotes entre redes. Há livros que colocam o ARP aqui.",
+   "D": "Errada. Ela trata de portas e conexões."
+  },
+  "em": "2026-12-29"
+ },
+ "2869f8ddb5eb-60": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A bridge une duas redes locais e filtra pelo endereço MAC.",
+   "B": "Errada. O hub repete tudo para todos, sem filtrar.",
+   "C": "Errada. O repetidor só reforça o sinal.",
+   "D": "Errada. O switch também usa MAC, mas liga vários aparelhos. A ponte entre duas redes é a bridge."
+  },
+  "em": "2026-12-29"
+ }
+}

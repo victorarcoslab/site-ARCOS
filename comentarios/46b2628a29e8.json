@@ -1,0 +1,522 @@
+{
+ "46b2628a29e8-1": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O texto não relata um fato único. Ele fala de várias gerações.",
+   "B": "Errada. Não há personagens nem enredo. O texto explica um assunto real.",
+   "C": "Errada. O autor não cria regra nenhuma. Ele até diz que a divisão não é ciência.",
+   "D": "Certa. O texto traz dados sobre as gerações e também a opinião do autor."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-2": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O texto afirma o contrário: \"isso não é ciência\".",
+   "B": "Errada. O autor dá datas de início e fim. A falta de consenso sobre os anos não é comentada.",
+   "C": "Certa. O último parágrafo diz que a divisão ajuda a analisar tendências da sociedade no longo prazo.",
+   "D": "Errada. O autor faz uma ressalva, mas reconhece a utilidade da divisão."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-3": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O trecho não usa um fato do passado como prova. Ele põe dois grupos lado a lado.",
+   "B": "Errada. Ninguém especializado é citado nesse trecho.",
+   "C": "Errada. Não aparece um caso concreto para ilustrar a ideia.",
+   "D": "Certa. \"Enquanto\" opõe a Geração Z aos alphas quanto ao contato com smartphones."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-4": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A palavra \"quem\" não é escrita de novo.",
+   "B": "Certa. Em \"e ainda vai nascer\", o \"quem\" fica escondido, mas se entende pelo contexto.",
+   "C": "Errada. Nenhuma outra palavra entra no lugar de \"quem\".",
+   "D": "Errada. Coesão lexical usa sinônimos ou palavras do mesmo campo. Aqui só houve omissão."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-5": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Desde agosto o celular ainda era liberado nos intervalos.",
+   "B": "Errada. Houve consulta pública, e 83% das contribuições foram a favor.",
+   "C": "Errada. A proibição também vale no recreio.",
+   "D": "Certa. Pedir conexão \"com a escola, não com o celular\" sugere que o celular estava ganhando."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-6": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Desligados\" indica o estado dos smartphones. É adjetivo e se liga ao sujeito pelo verbo \"ficar\".",
+   "B": "Errada. Advérbio não vai para o plural, e \"desligados\" concorda com \"smartphones\".",
+   "C": "Errada. O complemento nominal completa um nome e vem com preposição, o que não ocorre aqui.",
+   "D": "Errada. Não é advérbio, e \"ficar\" não pede objeto direto."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-7": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A completiva nominal vem com preposição e completa um nome.",
+   "B": "Certa. Depois dos dois-pontos, a oração explica quais são as \"novidades\". Isso é aposto.",
+   "C": "Errada. A predicativa vem depois de verbo de ligação, como em \"a novidade é que...\".",
+   "D": "Errada. O verbo \"traz\" já tem seu objeto direto, que é \"novidades\"."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-8": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Não à toa\" quer dizer que há um motivo: a aprovação aparece na consulta pública.",
+   "B": "Errada. \"Gratuitamente\" significaria sem razão, o oposto do que se diz.",
+   "C": "Errada. A consulta não é tratada como inútil. Ela confirma o apoio dos pais.",
+   "D": "Errada. \"Ao acaso\" tira a relação entre a aprovação e os números."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-9": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O mesmo sinal # é \"hashtag\" para uns e \"jogo da velha\" para outros. O humor vem desse choque.",
+   "B": "Errada. O uso da arroba não é criticado. A discussão é sobre o nome do outro símbolo.",
+   "C": "Errada. A charge brinca com a mudança dos nomes, mas não condena gírias.",
+   "D": "Errada. Quem se irrita é a cerquilha, por ser chamada de \"hashtag\"."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-10": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. \"Hashtag\" e \"beleza?\" são bem atuais, não antigas.",
+   "B": "Errada. Nada ali é próprio de uma região do país.",
+   "C": "Certa. \"Fala, hashtag! Beleza?\" é jeito de conversa entre amigos.",
+   "D": "Errada. Linguagem rebuscada usa palavras difíceis, e aqui tudo é simples."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-11": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Para sobrar 20, seriam usadas 32 cartas, mas os montes somam 31.",
+   "B": "Certa. 1 + 2 + 4 + 8 + 16 = 31. O próximo monte pediria 32 cartas. Sobram 52 − 31 = 21.",
+   "C": "Errada. Sobrar 22 exigiria usar 30 cartas, e a soma dos montes não dá isso.",
+   "D": "Errada. Com 23 de sobra, teriam sido usadas só 29."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-12": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Esse valor teria só R$ 530 de comissão.",
+   "B": "Errada. A comissão seria de R$ 560, que é 7% de R$ 8.000, não de R$ 9.000.",
+   "C": "Certa. 7% de 9.000 é 630. Somando o fixo: 1.500 + 630 = R$ 2.130.",
+   "D": "Errada. Aqui a comissão seria de R$ 720, que é 8% das vendas."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-13": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. É pouco: só o primeiro ano já rende R$ 900.",
+   "B": "Errada. Dois anos rendem mais que isso, mesmo sem juros sobre juros.",
+   "C": "Errada. Em juros simples já seriam R$ 1.800.",
+   "D": "Certa. 10.000 × 1,09 × 1,09 = 11.881. Os juros são R$ 1.881, perto de R$ 1.900."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-14": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. 70% de 6,50 é 0,70 × 6,50 = R$ 4,55.",
+   "B": "Errada. R$ 4,60 já passa de 70% do preço da gasolina.",
+   "C": "Errada. R$ 4,65 é cerca de 71,5% de R$ 6,50.",
+   "D": "Errada. R$ 4,70 é mais de 72% do preço da gasolina."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-15": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Em ordem crescente, 197 é o terceiro valor, não o do meio.",
+   "B": "Certa. Em ordem: 161, 180, 197, 200, 220, 224, 278. O quarto dos sete é 200.",
+   "C": "Errada. 210 nem aparece na tabela. Com sete valores, a mediana é um deles.",
+   "D": "Errada. 215 também não está nos dados e não é o valor central."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-16": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O relevo não é o problema. O \"$$$\" mostra que falta dinheiro.",
+   "B": "Certa. O título e os cifrões mostram que a internet não chega igual para todos.",
+   "C": "Errada. A casa simples aparece, mas a crítica é à renda que limita o acesso, não à moradia.",
+   "D": "Errada. A fala reclama da falta de sinal. Não diz que a pessoa não sabe usar a internet."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-17": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O nome foi criado por causa da produção agrícola, não da cultura dos povos.",
+   "B": "Errada. O destaque da região são os grãos, principalmente a soja.",
+   "C": "Errada. A indústria de remédios não é marca dessa área.",
+   "D": "Certa. O Matopiba é onde a agricultura de grãos avança sobre o Cerrado."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-18": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Esses povos vivem no Acre, onde também há grupos isolados.",
+   "B": "Errada. Kaingang, Xetá e os grupos Guarani são ligados principalmente ao Sul do país.",
+   "C": "Errada. Ka'apor, Guajá e Krikati vivem na região do Maranhão.",
+   "D": "Errada. Terena, Kadwéu e Guató são de Mato Grosso do Sul e do Pantanal."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-19": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Lixo e migração são problemas urbanos e não explicam os açudes secos.",
+   "B": "Certa. Sem floresta, com fogo e mais pasto, chove menos e o solo guarda menos água.",
+   "C": "Errada. A alternativa cita eucalipto e carvão, que não são as causas principais nesses biomas.",
+   "D": "Errada. Indústria e crescimento da população pesam menos ali que a derrubada da mata."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-20": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A revolução no Irã é de 1979. O conflito começou décadas antes.",
+   "B": "Errada. Na guerra de 1967, foi Israel que ocupou territórios palestinos, e não o contrário.",
+   "C": "Certa. A partilha da Palestina, em 1947, e a criação de Israel, em 1948, estão na raiz do conflito.",
+   "D": "Errada. O descumprimento de convenções é assunto do conflito já em curso, não a sua origem."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-21": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 15 é um valor da coluna A. A soma é feita na coluna B.",
+   "B": "Certa. Passam de 10 as linhas 2, 5 e 10. Na coluna B elas valem 10 + 10 + 10 = 30.",
+   "C": "Errada. 50 é a soma dos valores da coluna A maiores que 10 (15 + 15 + 20).",
+   "D": "Errada. 70 incluiria linhas em que a coluna A não é maior que 10."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-22": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O IMAP serve para ler e organizar e-mails. Quem envia é o SMTP.",
+   "B": "Certa. As mensagens ficam no servidor e podem ser vistas no celular, no computador e em outros aparelhos.",
+   "C": "Errada. O POP é mais antigo, e o IMAP aceita conexão segura.",
+   "D": "Errada. Baixar e tirar do servidor é o jeito comum do POP3."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-23": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Alt + S não faz captura de tela no Windows.",
+   "B": "Errada. Ctrl + P abre a impressão.",
+   "C": "Errada. Windows + S abre a pesquisa.",
+   "D": "Certa. O atalho escurece a tela e deixa escolher a área a copiar."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-24": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Restaurar as configurações padrão desfaz ajustes. Não traz as guias de volta.",
+   "B": "Errada. Configurações de conteúdo tratam do que os sites podem fazer, como usar a câmera.",
+   "C": "Certa. \"Continuar de onde você parou\" reabre as guias da última vez.",
+   "D": "Errada. Não há essa opção na parte de inicialização do Chrome."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-25": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O Calc faz parte do LibreOffice, que é software livre e roda no Windows.",
+   "B": "Errada. O Google Sheets é gratuito, mas pertence ao Google e tem código fechado.",
+   "C": "Errada. O Excel é um programa pago da Microsoft.",
+   "D": "Errada. O Numbers é da Apple, tem código fechado e não é instalado no Windows."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-26": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Ajudar outra pessoa a enriquecer causa prejuízo ao erário, segundo o art. 10.",
+   "B": "Errada. Agir ilicitamente na arrecadação também está entre os atos de prejuízo ao erário.",
+   "C": "Errada. Problemas em parcerias com entidades privadas estão na lista de prejuízo ao erário.",
+   "D": "Certa. O agente ganha para servir a quem tem interesse em suas decisões. O art. 9º chama isso de enriquecimento ilícito."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-27": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A lei permite até três instâncias.",
+   "B": "Errada. O prazo para recorrer é de dez dias, salvo regra específica.",
+   "C": "Certa. Em regra, a decisão continua valendo enquanto o recurso é analisado.",
+   "D": "Errada. O prazo para decidir é de até trinta dias, que pode ser prorrogado."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-28": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A lei não tem prazo de 35 anos.",
+   "B": "Errada. 25 anos é o prazo da informação ultrassecreta.",
+   "C": "Certa. A informação secreta fica restrita por até 15 anos.",
+   "D": "Errada. 5 anos vale para a informação reservada."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-29": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O Gabinete de Segurança Institucional participa da comissão, mas não a preside.",
+   "B": "Certa. O decreto dá a presidência à Casa Civil.",
+   "C": "Errada. O Ministério da Defesa é só um dos integrantes.",
+   "D": "Errada. O Ministério da Fazenda também é integrante, sem o comando."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-30": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O inciso XLIV diz que essa ação é inafiançável e imprescritível, assim como o racismo.",
+   "B": "Errada. A tortura não tem fiança nem graça ou anistia, mas prescreve.",
+   "C": "Errada. O tráfico é inafiançável, mas a Constituição não o torna imprescritível.",
+   "D": "Errada. O terrorismo está na mesma lista da tortura e do tráfico: sem fiança, mas com prescrição."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-31": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A Procuradoria-Geral da República é do Ministério Público, não do Judiciário.",
+   "B": "Errada. O Tribunal de Contas da União auxilia o Congresso. Apesar do nome, não é do Judiciário.",
+   "C": "Errada. O CNJ e o STJ estão certos, mas a Procuradoria-Geral não entra.",
+   "D": "Certa. Os três estão na lista do art. 92 da Constituição."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-33": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. É proibido receber dinheiro de entidade ou governo estrangeiro, sem exceção.",
+   "B": "Errada. O partido não pode usar organização paramilitar.",
+   "C": "Certa. O art. 17 exige caráter nacional.",
+   "D": "Errada. Os partidos devem prestar contas à Justiça Eleitoral."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-34": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O subsídio é obrigatório para membros de Poder e vem em parcela única, sem acréscimos.",
+   "B": "Certa. O art. 39 prevê escolas de governo e põe os cursos entre os requisitos de promoção.",
+   "C": "Errada. A Constituição proíbe incorporar vantagem de função de confiança ao cargo efetivo.",
+   "D": "Errada. Há exceções, como dois cargos de professor, se os horários combinarem."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-36": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Lei comum não muda a Constituição. É preciso emenda.",
+   "B": "Errada. Não existe parte que possa ser mudada por processo comum. Toda alteração segue o rito da emenda.",
+   "C": "Certa. A emenda precisa de três quintos dos votos, em dois turnos, em cada Casa.",
+   "D": "Errada. Ela pode mudar e já recebeu mais de cem emendas. Só as cláusulas pétreas têm proteção especial."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-37": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A autotutela existe para a Administração agir sem depender do Judiciário.",
+   "B": "Certa. Ela anula os atos ilegais e pode revogar os que deixaram de ser convenientes.",
+   "C": "Errada. O controle da Direta sobre a Indireta se chama tutela ou supervisão ministerial.",
+   "D": "Errada. Isso se aproxima do princípio da legalidade, e não da revisão dos próprios atos."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-38": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Autarquias, fundações e estatais formam a Administração Indireta.",
+   "B": "Errada. As entidades da Indireta têm personalidade jurídica própria. Órgão é que não tem.",
+   "C": "Certa. A autarquia nasce de lei específica e faz tarefas típicas do Estado.",
+   "D": "Errada. Empresas públicas e sociedades de economia mista também são da Indireta, sem subordinação."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-40": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Na culpa administrativa seria preciso provar falha do serviço. A Constituição adotou o risco.",
+   "B": "Errada. Responsabilidade objetiva é justamente a que dispensa provar dolo ou culpa.",
+   "C": "Errada. O Estado responde principalmente por atos comissivos, ou seja, pelo que seus agentes fazem.",
+   "D": "Certa. Basta provar o ato, o dano e a ligação entre eles. A culpa só importa para cobrar do agente depois."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O discricionário é a margem para escolher a melhor opção dentro da lei.",
+   "B": "Certa. Limitar direitos individuais em favor de todos é poder de polícia, como multar um bar barulhento.",
+   "C": "Errada. O hierárquico organiza chefes e subordinados dentro da Administração.",
+   "D": "Errada. O regulamentar serve para detalhar as leis, como em decretos."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-43": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O Código olha o momento da conduta, e não o do resultado.",
+   "B": "Errada. Para o lugar, valem os dois: onde se agiu e onde houve ou deveria haver o resultado.",
+   "C": "Errada. O tempo segue a regra da conduta. Só o lugar considera também o resultado.",
+   "D": "Certa. O art. 4º adota a teoria da atividade: conta quando a pessoa agiu ou se omitiu."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A vítima não morreu, então o crime não se consumou.",
+   "B": "Errada. Ele quis matar. Com essa intenção, não se trata de lesão corporal.",
+   "C": "Certa. Quis matar a ex-namorada, por ciúme, e só não conseguiu por motivo alheio à sua vontade.",
+   "D": "Errada. Ele foi além de ameaçar: atirou contra ela."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-45": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Aceitar o risco com indiferença é dolo eventual.",
+   "B": "Certa. No dolo direto, a pessoa quer o resultado e age para alcançá-lo.",
+   "C": "Errada. Falta de cuidado sem prever o que era previsível é culpa inconsciente.",
+   "D": "Errada. Prever, mas confiar que não vai acontecer, é culpa consciente."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-46": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Ela não tirou os animais escondido. O próprio dono os deixou ali.",
+   "B": "Errada. Não houve violência nem ameaça.",
+   "C": "Certa. Ela recebeu o gado de forma lícita e depois agiu como dona, ao não devolver.",
+   "D": "Errada. Os animais não vinham de crime. Eram do vizinho, que os confiou a ela."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-47": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Ele sacrificou o animal para salvar a criança de um perigo atual que não criou.",
+   "B": "Errada. Legítima defesa exige agressão de uma pessoa. O cão agiu por instinto, sem ninguém o atiçar.",
+   "C": "Errada. Não há um direito que autorize matar o animal. O que justifica é o perigo.",
+   "D": "Errada. Ele não tinha dever imposto por lei, como teria um policial em serviço."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-48": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Na prevaricação, o servidor falha no dever por interesse pessoal, sem ficar com bens.",
+   "B": "Errada. Concussão é exigir vantagem de alguém. Ele não exigiu nada.",
+   "C": "Errada. Na corrupção, a vantagem vem de outra pessoa. Aqui ele pegou o que já estava sob guarda.",
+   "D": "Certa. Ficar com valores a que teve acesso pelo cargo é peculato."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-49": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A igualdade de tratamento também vale para as sanções processuais.",
+   "B": "Certa. É o texto do art. 8º do CPC.",
+   "C": "Errada. Na urgência e em alguns casos de evidência, o juiz pode decidir antes de ouvir a outra parte.",
+   "D": "Errada. Mesmo no que pode ser visto de ofício, o juiz deve dar às partes a chance de falar."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-50": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Legitimidade e interesse são condições para pedir em juízo, não elementos que identificam a ação.",
+   "B": "Errada. Os nomes não são os da lei. \"Fato jurídico\" sozinho não cobre a causa de pedir.",
+   "C": "Certa. Quem pede, o que pede e por que pede. Com os três iguais, a ação é a mesma.",
+   "D": "Errada. Juiz e advogado atuam no processo, mas não servem para diferenciar uma ação de outra."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-51": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Só o interesse não basta. São precisos sinais de que a pessoa tem razão.",
+   "B": "Certa. É a opção que traz os pontos do art. 300: probabilidade do direito e perigo. A lei pede os dois juntos, embora a frase use \"ou\".",
+   "C": "Errada. Ser um caso complexo não autoriza urgência. Tem de haver perigo.",
+   "D": "Errada. Medo sem direito provável não basta, e a caução não substitui essa prova."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-56": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 5 é o limite do procedimento sumário.",
+   "B": "Certa. No ordinário, cada parte pode chamar até 8 testemunhas.",
+   "C": "Errada. 3 é o número ligado aos juizados especiais.",
+   "D": "Errada. O Código não prevê 10 testemunhas nesse procedimento."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-57": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Oficioso quer dizer que a polícia age por conta própria ao saber do crime de ação pública.",
+   "B": "Errada. O inquérito é dispensável: a acusação pode partir de outras provas.",
+   "C": "Errada. Nele não há contraditório pleno. É uma fase de investigação.",
+   "D": "Errada. O inquérito corre em sigilo quando isso é preciso para apurar o fato."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-58": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Doze jurados aparecem em filmes dos Estados Unidos, não no nosso júri.",
+   "B": "Certa. São sorteados 7 jurados entre os 25 convocados.",
+   "C": "Errada. Nenhuma regra do Código fala em 9.",
+   "D": "Errada. Cinco é menos do que a lei exige."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-59": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A preventiva não pode servir para adiantar a pena.",
+   "B": "Errada. Depois da condenação definitiva, a prisão é para cumprir a pena, não cautelar.",
+   "C": "Errada. A cada 90 dias a prisão deve ser revista. Ela não cai automaticamente.",
+   "D": "Certa. É o que diz o art. 312: motivos, prova do crime, indícios de autoria e perigo na liberdade."
+  },
+  "em": "2026-12-29"
+ },
+ "46b2628a29e8-60": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A lei também garante recreação e descanso ao preso.",
+   "B": "Errada. As visitas têm dias marcados e seguem regras.",
+   "C": "Certa. A lei prevê essas assistências para preparar a volta à sociedade.",
+   "D": "Errada. O preso perde a liberdade de ir e vir. Sair da cela segue horários e controle."
+  },
+  "em": "2026-12-29"
+ }
+}

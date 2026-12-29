@@ -1,0 +1,272 @@
+{
+ "d5237195f44a-31": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O SSH protege sessões remotas, na camada de aplicação.",
+   "B": "Errada. O SSL fica acima do transporte e protege conexões de cada aplicação.",
+   "C": "Errada. O S/MIME cifra mensagens de e-mail.",
+   "D": "Certa. O IPsec trabalha junto do IP, então protege todo o tráfego entre dois hosts."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-32": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Há chaves simétricas de 128 bits ou menores, como a de 56 bits do DES.",
+   "B": "Errada. Usar um par de chaves é da criptografia assimétrica.",
+   "C": "Certa. A mesma chave cifra e decifra, e os dois lados precisam conhecê-la.",
+   "D": "Errada. O nível de segurança depende do algoritmo e do tamanho. Não é a marca da simétrica."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-33": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O WPA também usa RC4, mas troca as chaves com o TKIP, o que dificulta o ataque.",
+   "B": "Errada. O WPA2 usa AES, bem mais forte.",
+   "C": "Certa. No WEP, basta capturar pacotes suficientes para descobrir a chave.",
+   "D": "Errada. É o WPA com senha compartilhada. A falha descrita não é a dele."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-34": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O CAT3 não suporta 1 Gbps.",
+   "B": "Errada. O 100Base-T chega só a 100 Mbps.",
+   "C": "Certa. O CAT5e já aceita 1 Gbps e custa menos que os padrões superiores.",
+   "D": "Errada. O cabo e o comutador continuariam limitando a velocidade."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-35": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O transporte cuida da comunicação entre processos, com TCP e UDP.",
+   "B": "Errada. A aplicação atende aos programas, como navegador e e-mail.",
+   "C": "Certa. A camada Internet usa o IP para endereçar e levar pacotes entre redes.",
+   "D": "Errada. A interface de rede só entrega dentro da rede local."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-36": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O namespace dá a cada contêiner sua própria visão dos recursos, como processos e rede.",
+   "B": "Errada. Os control groups limitam quanto de CPU e memória cada contêiner usa.",
+   "C": "Errada. Os union file systems empilham camadas de arquivos nas imagens.",
+   "D": "Errada. IPC é a troca de dados entre processos."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-37": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A paginação divide a memória em blocos iguais. É uma forma de fazer isso funcionar.",
+   "B": "Errada. Na sobreposição, partes do programa se revezam na mesma área da memória.",
+   "C": "Errada. A segmentação separa o programa em partes lógicas, como código e dados.",
+   "D": "Certa. Com a memória virtualizada, cada programa vê um espaço de endereços só seu."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-38": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A velocidade não é o ponto fraco do Telnet.",
+   "B": "Certa. Tudo passa em texto claro, até a senha. O SSH cifra a sessão.",
+   "C": "Errada. O Telnet usa TCP, assim como o SSH.",
+   "D": "Errada. O Telnet usa a porta 23, e o FTP, a 21."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-39": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Dinâmica não é um tipo de resposta do DNS.",
+   "B": "Certa. A resposta autoritativa vem do servidor que guarda os dados oficiais do domínio.",
+   "C": "Errada. Recursiva é a consulta em que o servidor busca a resposta em outros.",
+   "D": "Errada. O nome sugere configuração local, mas o termo do DNS é outro."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-41": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O sistema é modificado, mas não acessa o hardware direto. Ele pede ao hypervisor.",
+   "B": "Errada. O acesso passa pelo hypervisor, e ter vários processadores não é exigência.",
+   "C": "Errada. As chamadas estão certas, mas não há acesso direto ao hardware.",
+   "D": "Certa. O sistema convidado é alterado para conversar com o hypervisor por essas chamadas."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-42": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. \"Nível 0\" não é o nome dado à máquina virtual.",
+   "B": "Certa. A máquina virtual é a convidada, e a física é a hospedeira.",
+   "C": "Errada. Só o segundo termo está correto.",
+   "D": "Errada. A ordem está invertida."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-43": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O problema não tem ligação com NAT.",
+   "B": "Errada. Comandos no shell é a falha chamada Shellshock.",
+   "C": "Errada. A amplificação por NTP é outro tipo de ataque.",
+   "D": "Certa. O Heartbleed deixava ler partes da memória do servidor, com senhas e chaves."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-44": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Com todos os bits em 1, o quadro é aceito por todas as placas da rede.",
+   "B": "Errada. Só zeros não é endereço de broadcast.",
+   "C": "Errada. Esse formato é de IP ou máscara, e o quadro Ethernet usa endereço MAC.",
+   "D": "Errada. O MAC do roteador leva o quadro só até ele."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-45": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Qualquer um com a chave pública pode ler, então não há sigilo.",
+   "B": "Certa. Se o conteúdo mudar, a verificação da assinatura falha.",
+   "C": "Errada. Assinar não garante que o serviço esteja no ar.",
+   "D": "Errada. Acessibilidade não é a propriedade dada pela assinatura."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-46": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O OSPF conhece o mapa da rede e usa Dijkstra para achar o caminho de menor custo.",
+   "B": "Errada. Bellman-Ford é usado por protocolos de vetor de distância, como o RIP.",
+   "C": "Errada. A busca em largura conta saltos e ignora pesos.",
+   "D": "Errada. A busca em profundidade não procura o menor custo."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. No anel, a queda de uma máquina pode interromper o círculo.",
+   "B": "Errada. No barramento, todos dividem o mesmo cabo.",
+   "C": "Certa. Na estrela, cada máquina tem seu cabo até o centro.",
+   "D": "Errada. Na malha há vários caminhos entre os nós, sem ponto central."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O tipo 0 é a resposta do ping.",
+   "B": "Errada. O tipo 1 é reservado e não indica esse erro.",
+   "C": "Certa. O tipo 3 avisa que o destino não pôde ser alcançado.",
+   "D": "Errada. O tipo 8 é o pedido do ping."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-50": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Throughput é quanto de dados passa por tempo. Jitter é o quanto o atraso varia.",
+   "B": "Errada. A primeira parte está errada: throughput não é tipo de transmissão.",
+   "C": "Errada. Jitter é variação da latência, não o seu valor máximo.",
+   "D": "Errada. O jitter não compara larguras de banda."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-51": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Balancear carga é uso das políticas de DNS, não do RRL.",
+   "B": "Errada. Direcionar conforme a hora também é política de DNS.",
+   "C": "Errada. Filtrar consultas é outra política, com critérios próprios.",
+   "D": "Certa. A janela é um dos ajustes do RRL e define o tempo em segundos."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-52": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Mídia óptica é tratada por outro sistema de arquivos do IBM i.",
+   "B": "Errada. Regras criadas pelo usuário lembram os sistemas definidos por ele, os UDFS.",
+   "C": "Certa. O QOpenSys segue padrões do UNIX e diferencia maiúsculas de minúsculas.",
+   "D": "Errada. Acesso a servidor remoto é tarefa do sistema de arquivos NFS."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-53": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A máscara 255.255.128.0 é um /17, grande demais para a rede dada.",
+   "B": "Certa. O /25 tem 128 endereços e 126 para máquinas. As quatro sub-redes ficam em sequência.",
+   "C": "Errada. O /24 daria 254 máquinas por vara, com sobra grande.",
+   "D": "Errada. O /26 só comporta 62 máquinas."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-54": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O VRRP anuncia o estado do roteador por mensagens multicast.",
+   "B": "Errada. O roteador virtual pode usar o endereço real de uma interface.",
+   "C": "Errada. Não existe essa restrição entre LANs.",
+   "D": "Errada. Basta um master e um backup, e o objetivo é ter reserva, não escoar tráfego."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-55": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A 135 é usada pelo serviço RPC da Microsoft.",
+   "B": "Errada. A 144 não é a porta do SMB.",
+   "C": "Errada. A 443 é a do HTTPS.",
+   "D": "Certa. O SMB atual fala direto por TCP na 445."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-56": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A WLAN tem alcance curto e gasta mais energia.",
+   "B": "Certa. O LoRa alcança quilômetros e a bateria do sensor pode durar anos.",
+   "C": "Errada. O Zigbee gasta pouco, mas o alcance é curto.",
+   "D": "Errada. O WiMAX vai longe, mas consome mais energia."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-57": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 4 bytes é o tamanho de um endereço IPv4.",
+   "B": "Certa. O MAC tem 48 bits, ou seja, 6 bytes.",
+   "C": "Errada. 8 bytes passam do tamanho do MAC comum.",
+   "D": "Errada. São 12 dígitos hexadecimais, mas cada byte usa dois deles."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-58": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Esse comando não existe no Linux padrão.",
+   "B": "Certa. O ifconfig mostra IP e máscara. Hoje também se usa \"ip addr\".",
+   "C": "Errada. O nome se parece com o ipconfig, do Windows.",
+   "D": "Errada. Não é um comando padrão do Linux."
+  },
+  "em": "2026-12-29"
+ },
+ "d5237195f44a-59": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O ipconfig não tem essa opção.",
+   "B": "Errada. O comando net não mostra a cache do DNS.",
+   "C": "Certa. O /displaydns lista os nomes já resolvidos. O /flushdns limpa a lista.",
+   "D": "Errada. O net view mostra computadores e pastas da rede."
+  },
+  "em": "2026-12-29"
+ }
+}

@@ -1,0 +1,292 @@
+{
+ "6d38ec602e70-31": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. EEAA vale mais de 61 mil em decimal.",
+   "B": "Errada. 992A fica perto de 39 mil.",
+   "C": "Errada. A0EA passa de 41 mil.",
+   "D": "Certa. 3 × 4096 + 14 × 256 + 0 × 16 + 10 = 15.882."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-32": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O processador vai no soquete quadrado, marcado com A.",
+   "B": "Errada. O SATA é um conector pequeno. As peças em B são longas.",
+   "C": "Errada. As portas USB ficam na parte das conexões externas, em G.",
+   "D": "Certa. Os encaixes compridos com travas nas pontas recebem os pentes de memória."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Drive é a unidade física, como a de disco. O nome é parecido, mas é outra coisa.",
+   "B": "Errada. Daemon é um programa que roda em segundo plano.",
+   "C": "Errada. Setup é o programa de instalação ou de configuração.",
+   "D": "Certa. O driver ensina o sistema a conversar com o aparelho."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-34": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Ele usa uma fila, mas o que o define é o tempo igual para todos.",
+   "B": "Errada. Escolher o menor processo é o algoritmo SJF.",
+   "C": "Certa. Cada processo roda por um tempo fixo e volta para o fim da fila.",
+   "D": "Errada. Olhar o menor tempo restante é o SRTF."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-35": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O gerenciamento de portfólio está nas práticas gerais, ao lado de estratégia e riscos.",
+   "B": "Errada. As técnicas são só três: implantação, infraestrutura e desenvolvimento de software.",
+   "C": "Errada. As de serviço incluem incidentes, central de serviços e mudanças.",
+   "D": "Errada. Esse grupo de práticas não existe no ITIL 4."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-36": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O TCP confirma e reenvia o que se perde.",
+   "B": "Certa. O UDP envia e não confere se chegou. Por isso é rápido.",
+   "C": "Errada. O SMTP é da camada de aplicação.",
+   "D": "Errada. O SSH também é de aplicação e usa TCP."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-37": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Não discriminar é um princípio do tratamento, não um direito da lista.",
+   "B": "Errada. Prevenir danos é o princípio da prevenção.",
+   "C": "Errada. Ser compatível com o fim informado é o princípio da adequação.",
+   "D": "Certa. O titular pode pedir a correção dos seus dados."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-38": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Planejamento não é uma das cinco letras do modelo.",
+   "B": "Errada. Formulação também não aparece.",
+   "C": "Certa. ADKAR: consciência, desejo, conhecimento, habilidade e reforço.",
+   "D": "Errada. Gerência não é uma etapa dele."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-39": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O solo não é testado. O foco é a sala.",
+   "B": "Certa. A sala-cofre é testada contra fogo, impacto e jatos d'água.",
+   "C": "Errada. A norma trata da resistência física ao incêndio, sem teste com esse nome.",
+   "D": "Errada. Ataque digital não faz parte da norma."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-40": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Balancear é dividir o trabalho entre servidores ativos.",
+   "B": "Errada. Elasticidade é aumentar ou reduzir recursos conforme a demanda.",
+   "C": "Certa. No failover, o reserva assume sozinho quando o principal cai.",
+   "D": "Errada. Tailoring é adaptar um método ao projeto."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-41": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O comando cria o cluster com Server1 e Server2, IP fixo, e já inclui o armazenamento qualificado.",
+   "B": "Errada. Para não incluir o armazenamento, seria preciso o parâmetro -NoStorage.",
+   "C": "Errada. Pastas compartilhadas são criadas depois, com outros comandos.",
+   "D": "Errada. O balanceamento é ajustado em uma propriedade do cluster já criado."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-42": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Não existe o comando docker dir.",
+   "B": "Errada. O certo seria \"docker container ls\". Sozinho, o ls não funciona.",
+   "C": "Errada. O inspect mostra os detalhes de um item.",
+   "D": "Certa. O docker ps lista os contêineres em execução. Com -a, mostra também os parados."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-44": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O AES usa uma chave só.",
+   "B": "Certa. O RSA tem uma chave pública e outra privada.",
+   "C": "Errada. O RC2 é simétrico.",
+   "D": "Errada. O DES também é simétrico, e já é fraco."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-45": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O repetidor só reforça o sinal entre dois pontos.",
+   "B": "Certa. O hub é o ponto central em que os cabos se encontram.",
+   "C": "Errada. O roteador liga redes diferentes.",
+   "D": "Errada. O gateway é a passagem entre redes ou protocolos."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-46": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O nome certo é Drill-Down, e não Scroll-Down.",
+   "B": "Errada. A operação se chama Slice and Dice.",
+   "C": "Errada. Extraction é uma etapa do ETL.",
+   "D": "Certa. O Roll-Up resume os dados, por exemplo de mês para ano."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-47": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O FP-Growth acha itens que aparecem juntos.",
+   "B": "Certa. O K-NN classifica olhando os vizinhos mais parecidos.",
+   "C": "Errada. A banca trata LDA como modelo de tópicos, que descobre assuntos em textos.",
+   "D": "Errada. O Mean Shift forma grupos sem rótulos."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-48": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O gerenciamento de incidente está entre as práticas de serviço.",
+   "B": "Errada. Medição e relatório é prática geral.",
+   "C": "Errada. Melhoria contínua também é prática geral.",
+   "D": "Errada. O gerenciamento financeiro está nas práticas gerais."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-49": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. No nível 2 o processo é planejado e acompanhado, mas ainda sem um padrão definido.",
+   "B": "Certa. No nível 3 existe um processo definido, usado para chegar aos resultados.",
+   "C": "Errada. No 4, ele já opera dentro de limites medidos.",
+   "D": "Errada. No 5, ele é melhorado sempre."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-50": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Alta disponibilidade é desejada, mas não está nas cinco características.",
+   "B": "Errada. Resiliência também não aparece na lista.",
+   "C": "Errada. A norma não usa essa expressão como característica essencial.",
+   "D": "Certa. A elasticidade rápida permite crescer e diminuir conforme o uso."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-51": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O coaxial usa conector BNC ou F.",
+   "B": "Certa. O RJ-45 tem oito contatos para os quatro pares do cabo.",
+   "C": "Errada. A fibra usa conectores como LC e SC.",
+   "D": "Errada. O USB tem conectores próprios."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-52": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O LDAP consulta diretórios de usuários.",
+   "B": "Errada. O RDP dá acesso remoto à área de trabalho.",
+   "C": "Certa. O ICMP avisa sobre erros, e o ping usa esse protocolo.",
+   "D": "Errada. O SNMP monitora equipamentos."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-53": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Starving lembra processo sem atendimento, não RAID.",
+   "B": "Errada. O termo não é o usado para essa técnica.",
+   "C": "Errada. Sparing tem relação com disco reserva.",
+   "D": "Certa. No striping, cada pedaço vai para um disco, o que dá velocidade. O RAID 0 não tem cópia."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-54": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O contêiner leva o programa com suas bibliotecas e roda igual em todo lugar.",
+   "B": "Errada. Thread é uma linha de execução dentro de um processo.",
+   "C": "Errada. Deadlock é um travamento entre processos.",
+   "D": "Errada. Pooling é reaproveitar recursos, como conexões."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-55": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A ULA faz contas e comparações.",
+   "B": "Certa. A MMU traduz o endereço virtual para o físico.",
+   "C": "Errada. O registrador guarda valores por instantes.",
+   "D": "Errada. O decodificador interpreta as instruções."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-56": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Bloqueio é esperar um evento, como a leitura do disco.",
+   "B": "Errada. Interrupção é um sinal para o processador.",
+   "C": "Certa. Starvation é inanição: o processo fica sempre para trás.",
+   "D": "Errada. No deadlock, um espera pelo outro e ninguém anda."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-57": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 4 endereços é um /30.",
+   "B": "Certa. Sobram 32 − 29 = 3 bits, e 2³ = 8.",
+   "C": "Errada. 16 endereços é um /28.",
+   "D": "Errada. 64 endereços é um /26."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-58": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Projetos gerenciados é objetivo de gestão.",
+   "B": "Errada. Arquitetura gerenciada também é de gestão.",
+   "C": "Errada. Estratégia gerenciada fica no planejamento da gestão.",
+   "D": "Certa. Os de governança usam \"assegurada\", como a entrega de benefícios."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-59": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O vmstat vem de \"virtual memory statistics\".",
+   "B": "Errada. O htop mostra os processos em uma tela interativa.",
+   "C": "Errada. O apt-get instala pacotes.",
+   "D": "Errada. O top mostra processos e uso geral, e não é voltado à memória virtual."
+  },
+  "em": "2026-12-29"
+ },
+ "6d38ec602e70-60": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O nfsadmin administra o servidor e o cliente NFS.",
+   "B": "Certa. O nfsstat mostra ou zera as estatísticas de chamadas.",
+   "C": "Errada. O nfsshare controla os compartilhamentos.",
+   "D": "Errada. No Windows, montar é com o comando mount."
+  },
+  "em": "2026-12-29"
+ }
+}
