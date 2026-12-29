@@ -1,4 +1,212 @@
 {
+ "b695c85abcce-51": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O centro de Diamantina mantém o traçado e as casas do arraial colonial ligado aos diamantes, do século XVIII. É Patrimônio Mundial.",
+   "E": "Errada. O conjunto não foi descaracterizado. A malha das ruas antigas ainda pode ser lida com clareza."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-52": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O Peruaçu tem muitas pinturas rupestres e, para esta prova, constava na Lista Indicativa, etapa que prepara a candidatura à Unesco.",
+   "E": "Errada. A Lista Indicativa é mesmo um instrumento de planejamento: só bens que passam por ela podem ser candidatos."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-53": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. São 19 fortificações, espalhadas por várias partes do país, tratadas como um só bem em série.",
+   "E": "Errada. O número, o período e o sentido de ocupação, defesa e integração do território estão corretos."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-54": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O Palácio Capanema fica no Rio de Janeiro, não em Belo Horizonte.",
+   "E": "Certa. O item é falso: a Pampulha reúne a igreja de São Francisco de Assis, o antigo cassino, a Casa do Baile e o Iate Tênis Clube."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-55": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Terreno medido, viabilidade estudada e solo sondado são dados de entrada para começar o estudo preliminar.",
+   "E": "Errada. Sem essas informações, o primeiro desenho seria feito no escuro. Elas são mesmo referência para o EP-ARQ."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-56": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O item descreve só uma verificação para aprovar e licenciar, e chama isso de atividade técnica.",
+   "E": "Certa. O item é falso: atividade técnica é um termo amplo. Abrange projetar, executar, fiscalizar, vistoriar, assessorar e outras ações da profissão."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-57": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O as built mostra como a obra ficou, não o que deve ser feito.",
+   "E": "Certa. O item é falso: a discriminação das atividades técnicas, das especificações e dos métodos construtivos é do memorial descritivo."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-58": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Restaurar recupera a unidade original, reutilizar muda o uso e requalificar recupera, em geral, para a mesma função.",
+   "E": "Errada. As três definições seguem o glossário da Resolução 21 do CAU/BR."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-59": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A cota reúne linhas de centro, de dimensão e de extensão e a marca de origem, tudo para informar medidas.",
+   "E": "Errada. A cotagem não é só o número. Ela depende desse conjunto de linhas e símbolos."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-60": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O item fala de um conjunto de vistas, e elevação é uma vista só.",
+   "E": "Certa. O item é falso: elevação é a vista vertical de uma face. A disposição das vistas em volta da principal é a representação ortográfica do objeto."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-61": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. As projetantes podem ser paralelas ou convergentes, retas ou oblíquas ao plano. Junto com a posição do objeto, isso define o método.",
+   "E": "Errada. São esses os critérios que separam, por exemplo, a projeção ortogonal, a axonométrica e a perspectiva cônica."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-62": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A lei não proíbe, em regra, os polos geradores de tráfego.",
+   "E": "Certa. O item é falso: o Estatuto da Cidade quer evitar polos geradores de tráfego sem a infraestrutura correspondente. Com ela, a instalação é possível."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-63": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O Estatuto da Cidade lista a iniciativa popular ao lado de conselhos, audiências, consultas e conferências.",
+   "E": "Errada. A gestão democrática não se limita ao voto. A população também pode propor leis e planos."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-64": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Para usar parcelamento ou edificação compulsórios, o município precisa de plano diretor que indique as áreas, mesmo que seja pequeno.",
+   "E": "Errada. O tamanho da cidade não é o único critério. O uso desses instrumentos também torna o plano obrigatório."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-65": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A exigência não vale para todas as cidades.",
+   "E": "Certa. O item é falso: esse conteúdo é cobrado dos municípios do cadastro nacional de áreas suscetíveis a deslizamentos, inundações e processos parecidos."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-66": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O mínimo citado está abaixo do que a lei fixa.",
+   "E": "Certa. O item é falso: a faixa é de 15 metros de cada lado, e lei municipal ou distrital pode reduzir para até 5 metros."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-67": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A lista deixa de fora itens que a lei exige.",
+   "E": "Certa. O item é falso: faltam o escoamento das águas pluviais e o esgotamento sanitário, que também são infraestrutura básica na Lei 6.766."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-68": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Terreno muito inclinado traz risco de deslizamento e não pode ser loteado de qualquer jeito.",
+   "E": "Certa. O item é falso: com declividade igual ou maior que 30%, só se parcela se forem atendidas as exigências específicas das autoridades."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-69": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Até um recuo ou canteiro pequeno pode ser bonito, agradável e útil quando bem projetado.",
+   "E": "Errada. Tamanho não impede qualidade. Praças de bolso são um bom exemplo disso."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-70": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Jardins e cultivos da Antiguidade atendiam a mais que alimento: tinham beleza e sentido religioso, e ajudaram a desenhar as cidades.",
+   "E": "Errada. O item não nega a sobrevivência. Ele diz que, além dela, o gosto e a crença marcaram o espaço de cada povo."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-71": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Plantas bem usadas dão sombra, umidade e beleza. Melhoram o conforto das pessoas e o clima da cidade.",
+   "E": "Errada. O paisagismo não é só enfeite. Função, harmonia e ganho ambiental fazem parte do seu objetivo."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-73": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O motivo dado pelo item contradiz a própria afirmação.",
+   "E": "Certa. O item é falso: produzir frutas, verduras e ervas é valor de subsistência, ligado ao uso e ao alimento, e não à estética."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-74": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A palavra \"apenas\" derruba o item.",
+   "E": "Certa. O item é falso: o projeto atende ao cliente, às normas, ao terreno, ao orçamento e às outras áreas técnicas, não só ao arquiteto."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-75": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A planta divide os ambientes e também pode seguir uma malha. Sistemas geométricos e módulo estrutural dão ordem aos espaços.",
+   "E": "Errada. A planta não serve só para o layout. A modulação da estrutura é um bom exemplo de regra que organiza o conjunto."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-76": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O projeto nasce de um contexto. Conhecer a sociedade, a economia e a cultura dá base às decisões.",
+   "E": "Errada. Projetar sem olhar o ambiente em volta levaria a soluções fora da realidade das pessoas."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-77": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Le Corbusier e Mies van der Rohe, entre outros, usaram malhas e módulos para organizar a planta e facilitar a construção.",
+   "E": "Errada. A grelha e a repetição de medidas são marcas conhecidas do modernismo, ligadas à construção racional."
+  },
+  "em": "2026-12-29"
+ },
  "b695c85abcce-78": {
   "resposta": "C",
   "motivos": {
@@ -6,5 +214,285 @@
    "E": "Para estar errada, a frase teria de separar essas dimensões ou excluir uma delas. Ela faz o oposto: vincula a arte ao uso e à técnica construtiva."
   },
   "em": "2026-12-28"
+ },
+ "b695c85abcce-79": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O movimento moderno quis unir arte, função e técnica, com módulo e construção racional como base.",
+   "E": "Errada. O moderno não separou beleza e uso. A ideia era que os dois nascessem do próprio modo de construir."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-81": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O vento entra onde a pressão é maior. O tamanho, o lugar e o tipo da abertura definem para onde ele segue lá dentro.",
+   "E": "Errada. O caminho do ar não é por acaso. Depende da pressão externa e do desenho das entradas."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-82": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O clima age na rua, na praça, na vegetação e no prédio. O projeto bioclimático olha tudo isso junto.",
+   "E": "Errada. Cuidar só do edifício não basta, porque o entorno muda o sol, o vento e a temperatura que chegam a ele."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-83": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. As proteções estão trocadas.",
+   "E": "Certa. O item é falso: a horizontal funciona bem ao norte, com sol alto. Leste e oeste recebem sol baixo e pedem a vertical ou a mista."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-84": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A palavra \"exclusivamente\" limita demais as soluções.",
+   "E": "Certa. O item é falso: além do relevo, contam a largura e a orientação das ruas, a vegetação, a sombra, a água e a ventilação."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-85": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A carta bioclimática mostra se o clima pede sol, sombra ou vento. A orientação, o cálculo de sombras e a ventilação respondem a isso.",
+   "E": "Errada. São estratégias típicas do método bioclimático, usadas para levar o ambiente à zona de conforto."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-86": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Morar no prédio não dá direito de mexer na fachada ou na rede elétrica à vontade.",
+   "E": "Certa. O item é falso: a instalação deve respeitar a convenção do condomínio e as normas técnicas."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-87": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A telha não sustenta o prédio, mas pesa. Esse peso próprio entra no cálculo das cargas da estrutura.",
+   "E": "Errada. Mesmo leve, a cobertura precisa ser somada, junto com o vento e as outras cargas."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-88": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O parafuso não aquece a peça como a solda. Assim, o reforço preserva a capacidade do aço de se deformar antes de romper.",
+   "E": "Errada. A solda pode deixar a região aquecida mais frágil. Por isso a ligação parafusada é indicada quando a ductilidade importa."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-89": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. As funções foram trocadas.",
+   "E": "Certa. O item é falso: a viga vence o vão, na horizontal, e leva a carga até o pilar. O pilar conduz a carga na vertical até a fundação."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-90": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O sensor mede o peso na cabine. Se passar da capacidade, o elevador não parte.",
+   "E": "Errada. O bloqueio por excesso de carga é item de segurança obrigatório, justamente para proteger freio e cabos."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-91": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. As aberturas citadas ficam no alto ou em poços, por onde a fumaça sobe.",
+   "E": "Certa. O item é falso: isso é exaustão vertical. A horizontal sai por janelas e aberturas nas fachadas."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-92": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A ordem das peças está trocada.",
+   "E": "Certa. O item é falso: a telha apoia na ripa, a ripa no caibro, o caibro na terça, e daí a carga segue para a tesoura ou a parede."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-94": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O item descreve a madeira, não o alumínio.",
+   "E": "Certa. O item é falso: o alumínio tem aspecto moderno, resiste bem à corrosão e não precisa de verniz."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-95": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A prefeitura confere, de fora, se a obra tem alvará e segue a lei. A fiscalização interna é a do dono ou contratante.",
+   "E": "Errada. O controle do poder público existe à parte da equipe da obra, e por isso é chamado de externo."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-96": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Avaliar ideias iniciais é tarefa do começo do projeto.",
+   "E": "Certa. O item é falso: isso é estudo preliminar. O executivo já traz a solução definida, com os detalhes para construir."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-97": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A porta pivotante gira em pinos no piso e no alto. A comum gira em dobradiças presas ao batente.",
+   "E": "Errada. As duas giram, mas o modo de fixar é diferente, e é isso que as separa."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-103": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A mudança na resolução não tirou essas atividades da profissão.",
+   "E": "Certa. O item é falso: levantamento topográfico cadastral e resistência dos materiais continuam entre os campos do arquiteto e urbanista."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-104": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O diploma de fora vale para o registro se a escola for reconhecida no país dela e uma instituição brasileira credenciada o revalidar.",
+   "E": "Errada. A lei não fecha a porta para quem estudou no exterior. Ela exige a revalidação."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-105": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O item junta dois termos diferentes e troca o sentido.",
+   "E": "Certa. O item é falso: área de transferência é o espaço para passar da cadeira de rodas para outro assento, como a bacia sanitária. Esperar socorro é na área de resgate."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-106": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O módulo de referência é 0,80 m por 1,20 m, como na figura.",
+   "E": "Errada. As medidas da figura são as da NBR 9050 para a projeção de uma pessoa em cadeira de rodas."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-107": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O 1 marca um círculo (altura do sol), o 2, a curva de leste a oeste (dia do ano), o 3, a linha que cruza essas curvas (hora) e o 4, a linha que sai do centro (azimute).",
+   "E": "Errada. Os quatro elementos estão na ordem certa. O ângulo em relação ao norte é o azimute, lido na borda da carta."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-108": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O gráfico I é de latitude 56° Norte, perto do polo.",
+   "E": "Certa. O item é falso: na latitude 0°, do gráfico II, o sol passa alto o ano todo. Lá as temperaturas tendem a ser maiores."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-109": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O cordão avisa, mas não comprova.",
+   "E": "Certa. O item é falso: a lei diz que o uso do cordão de girassóis não dispensa o documento que comprove a deficiência, quando for pedido."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-110": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. É o objeto da ação popular: qualquer cidadão pode pedir a anulação do ato lesivo ao patrimônio público.",
+   "E": "Errada. Não é preciso ser autoridade nem advogado do Estado. Basta ser cidadão, com título de eleitor."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-111": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A Lei 6.766 fixa 15 metros de cada lado da rodovia e deixa a lei local reduzir para até 5 metros.",
+   "E": "Errada. Os dois números e a exigência de lei municipal ou distrital estão corretos."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-112": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Transformar área rural em urbana depende de aprovação da prefeitura, ou do Distrito Federal, conforme a lei.",
+   "E": "Errada. O dono da terra não muda o uso sozinho. O art. 53 da Lei 6.766 exige essa aprovação."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-113": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Desde a Resolução 211/2021, há devolução proporcional da anuidade quando o registro da empresa é interrompido, cancelado ou baixado.",
+   "E": "Errada. A empresa não perde o que pagou pelo resto do ano. A regra prevê o ressarcimento proporcional."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-114": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O desconto por parentalidade, inclusive na adoção, deve ser pedido em até 1 ano do registro.",
+   "E": "Errada. O prazo de 1 ano está na regra atual do CAU/BR, com a mudança feita em 2024."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-115": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. \"Todos aqueles\" inclui pessoas que não têm essas obrigações.",
+   "E": "Certa. O item é falso: estrangeiros não têm título de eleitor nem serviço militar brasileiro, e a prova militar só vale para homens."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-116": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A isenção tem uma exceção, e o item a transformou em regra.",
+   "E": "Certa. O item é falso: o órgão público paga anuidade se a atividade básica dele for da área ou se prestar esses serviços a terceiros."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-117": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O as built registra a obra, não o uso dela depois.",
+   "E": "Certa. O item é falso: a segunda parte está certa, mas as built não é pós-uso. Avaliar o prédio em uso é avaliação pós-ocupação."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-118": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. No RRT de equipe, cada arquiteto faz o seu e todos respondem juntos pela atividade.",
+   "E": "Errada. Um só registro não cobre o grupo. A Resolução 91 pede um RRT de cada profissional."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-119": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O limite de 70 m² pertence a outro tipo de registro.",
+   "E": "Certa. O item é falso: 70 m² é do RRT Mínimo. No RRT Social, a casa pode ter até 100 m² e deve estar ligada a habitação social ou família de baixa renda."
+  },
+  "em": "2026-12-29"
+ },
+ "b695c85abcce-120": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A placa fica do começo ao fim da obra, e o fim é marcado pela baixa do RRT.",
+   "E": "Errada. Tirar a placa antes seria irregular. A Resolução 75 liga a retirada ao ato de baixa."
+  },
+  "em": "2026-12-29"
  }
 }

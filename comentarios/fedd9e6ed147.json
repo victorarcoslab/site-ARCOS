@@ -1,4 +1,28 @@
 {
+ "fedd9e6ed147-51": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O art. 2º do Estatuto da Cidade quer planejar o crescimento para evitar e corrigir distorções e danos ao ambiente.",
+   "E": "Errada. O planejamento da cidade e da distribuição da população está na lista de diretrizes da lei."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-52": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. É a primeira diretriz da lei: terra, moradia, saneamento, infraestrutura, transporte, serviços, trabalho e lazer, para hoje e para o futuro.",
+   "E": "Errada. O item traz a lista completa do direito a cidades sustentáveis."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-53": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O começo está certo, mas a finalidade não.",
+   "E": "Certa. O item é falso: a cooperação entre governo, empresas e sociedade deve atender ao interesse social, e não a interesses individuais."
+  },
+  "em": "2026-12-29"
+ },
  "fedd9e6ed147-54": {
   "resposta": "C",
   "motivos": {
@@ -6,5 +30,501 @@
    "E": "Marcar errado seria tratar a proibição como absoluta. A própria lei abre a exceção quando as exigências específicas são cumpridas, e o item menciona essa condição."
   },
   "em": "2026-12-28"
+ },
+ "fedd9e6ed147-55": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A Lei 6.766 proíbe lotear terreno aterrado com material nocivo, a não ser que ele seja saneado antes.",
+   "E": "Errada. A proibição não é para sempre. Limpar o terreno antes libera o parcelamento."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-56": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Área de preservação ecológica e área com poluição insuportável não podem ser loteadas.",
+   "E": "Errada. As duas proibições estão no art. 3º da Lei 6.766, para proteger a natureza e a saúde."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-57": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Táxi é serviço da cidade.",
+   "E": "Certa. O item é falso: fixar a tarifa de táxi é assunto de interesse local, competência do município."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-58": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A União não cuida da divisão interna de um município.",
+   "E": "Certa. O item é falso: criar, organizar e extinguir distritos cabe ao município, seguindo a lei estadual."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-59": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. \"Exclusivamente\" reduz demais o papel do município.",
+   "E": "Certa. O item é falso: descentralizar a administração é só uma entre várias competências, como serviços públicos, uso do solo e transporte."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-60": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A regulação do solo não existe para impedir a produção.",
+   "E": "Certa. O item é falso: ela busca ordenar e conciliar os usos, inclusive os produtivos, com a proteção do ambiente."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-61": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A população ficou de fora da frase.",
+   "E": "Certa. O item é falso: as audiências são públicas e abertas à comunidade afetada, não só a empresas e fiscais."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-62": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O plano diretor de Fortaleza inclui a Agenda 21 local entre as ações da política de meio ambiente.",
+   "E": "Errada. A Agenda 21 é um plano de desenvolvimento sustentável, e por isso faz sentido entre essas ações."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-63": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Área muito construída e já ocupada não é o que marca essa zona.",
+   "E": "Certa. O item é falso: a ZOP 1 tem boa infraestrutura e imóveis vazios ou subutilizados. Por isso a ocupação ali é preferencial."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-64": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Requalificar é melhorar o que existe: moradia, acesso e circulação.",
+   "E": "Errada. O objetivo combina com o nome da zona, que tem infraestrutura e imóveis a melhorar."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-65": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A área já está consolidada e cheia. A lei busca segurar a ocupação intensa.",
+   "E": "Errada. O estímulo a construir mais fica para outras zonas, como as de ocupação preferencial."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-66": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Nenhuma pena de interdição pode ser para sempre.",
+   "E": "Certa. O item é falso: a Lei 9.605 prevê interdição temporária de direitos."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-67": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Troca-se a prisão por outra pena com o mesmo tempo, como diz o art. 7º da Lei 9.605.",
+   "E": "Errada. A substituição muda o tipo de pena, não a duração."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-68": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O mapa das parcelas é um só. Os cadastros de imposto, saúde ou ambiente se apoiam nele.",
+   "E": "Errada. Se cada setor tivesse seu próprio mapa, os dados não bateriam. A portaria pede base única."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-69": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A licença citada vem depois da instalação.",
+   "E": "Certa. O item é falso: autorizar a instalação conforme planos e projetos é da licença de instalação. A de operação libera o funcionamento."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-70": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A fase está trocada.",
+   "E": "Certa. O item é falso: a licença prévia é dada no planejamento, antes de qualquer obra. O restante da definição está correto."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-71": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A Resolução Conama 1/1986 pede programa de acompanhamento e monitoramento dos impactos positivos e negativos.",
+   "E": "Errada. Não se vigiam só os danos. A norma cita os dois tipos de impacto."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-72": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O diagnóstico descreve a área como ela é antes do projeto, nos meios físico, biológico e socioeconômico.",
+   "E": "Errada. Olhar só a natureza não basta. As pessoas e a economia também fazem parte."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-73": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A marca serve de referência. Outro material com a mesma qualidade comprovada pode ser aceito.",
+   "E": "Errada. Exigir uma só marca limitaria a disputa. A equivalência técnica é o que importa."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-74": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. \"As built\" quer dizer \"como construído\". É o registro do que foi feito de verdade.",
+   "E": "Errada. O projeto executivo mostra o que se pretende fazer. O as built mostra o que ficou pronto."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-75": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O autor do projeto não acompanha cada mudança na obra.",
+   "E": "Certa. O item é falso: quem executa registra o que fez. Na situação, a fiscalização deu essa tarefa ao construtor."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-76": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Pode-se ter gasto o valor previsto e, mesmo assim, ter feito menos serviço que o planejado.",
+   "E": "Errada. Dinheiro e avanço físico andam em linhas separadas. Uma pode estar em dia e a outra não."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-77": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Os dois documentos têm funções diferentes.",
+   "E": "Certa. O item é falso: o orçamento detalha quantidades e preços. O cronograma distribui esses valores no tempo e depende dele."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-78": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O cronograma mostra quanto a obra atrasou e em que parte. Isso ajuda a medir a penalidade.",
+   "E": "Errada. Sem comparar previsto e feito, a multa ficaria sem base."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-79": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O cronograma mostra o que foi planejado, não o que foi feito.",
+   "E": "Certa. O item é falso: ele fornece o valor planejado. O valor agregado sai da medição do que já foi executado."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-80": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A ficha não traz o total do serviço.",
+   "E": "Certa. O item é falso: ela mostra o custo de uma unidade, como 1 m² de pintura. O total é esse custo vezes a quantidade."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-81": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A mediana é o valor do meio. Preços muito altos ou muito baixos não a distorcem.",
+   "E": "Errada. A média poderia ser puxada por um preço fora da curva. Por isso se usa o preço mediano."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-82": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Coeficiente não é preço.",
+   "E": "Certa. O item é falso: ele diz quanto de cada insumo se gasta por unidade de serviço, como horas de pedreiro ou quilos de cimento."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-83": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Mais água ou mais cimento muda a porosidade. Assim, o material incha e encolhe mais com a umidade.",
+   "E": "Errada. A dosagem influencia, sim, junto com o tipo de agregado, a cura e o ambiente."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-84": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A tensão se concentra no canto do vão. Sem verga, a parede abre a 45 graus.",
+   "E": "Errada. A verga distribui a carga sobre a janela. Sua falta é uma causa clássica dessa trinca."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-85": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A trinca horizontal no alto tem outra origem.",
+   "E": "Certa. O item é falso: ela costuma vir da dilatação térmica da laje. Recalque diferencial causa trincas inclinadas, viradas para o ponto que afundou."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-86": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O lugar das fissuras está errado.",
+   "E": "Certa. O item é falso: nessa viga, a parte de baixo é tracionada. As fissuras começam embaixo: verticais no meio do vão e inclinadas perto dos apoios."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-87": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Peneirar não devolve a força do cimento.",
+   "E": "Certa. O item é falso: com a água ele já começou a endurecer. Deve ser descartado para uso estrutural."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-88": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O óleo impede o concreto de grudar no aço.",
+   "E": "Certa. O item é falso: a ferrugem solta se tira com escova ou jato. Barra oleosa não pode ir para o concreto armado."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-89": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Comprar demais ocupa espaço e pode vencer. Comprar tarde para a obra.",
+   "E": "Errada. Todos os pontos citados influenciam a hora e a quantidade da compra."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-90": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O escritório central atende várias obras. Seu custo é dividido por rateio ou pelas atividades que cada obra consome.",
+   "E": "Errada. Ele não pode ser medido direto em uma só obra, e por isso é indireto."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-91": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Mobilização é levar equipamento, equipe e estrutura para começar a obra.",
+   "E": "Certa. O item é falso: a viagem diária do empregado, de casa ao canteiro, é gasto com transporte ligado à mão de obra."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-92": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Imposto não é encargo financeiro.",
+   "E": "Certa. O item é falso: eles são tributos, com parcela própria no BDI. Encargo financeiro é o custo do dinheiro entre gastar e receber."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-93": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Poucos serviços somam a maior parte do valor, perto de 80%. São eles que merecem mais atenção.",
+   "E": "Errada. A curva ABC existe por causa dessa concentração. O restante são muitos itens de pouco peso."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-94": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A faixa citada é a dos itens de menor peso.",
+   "E": "Certa. O item é falso: os mais importantes ficam na faixa A."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-95": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O caminho crítico é a sequência sem folga. Toda atividade nele é crítica.",
+   "E": "Errada. Se alguma tivesse folga, o caminho não seria o mais longo e deixaria de ser crítico."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-96": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Sem folga, um dia de atraso vira um dia a mais no fim, se nada for feito.",
+   "E": "Errada. O prazo só se salva com ação corretiva, como reforçar a equipe. O item já diz que ela não foi feita."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-97": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Folga zero é a marca da atividade crítica.",
+   "E": "Certa. O item é falso: a não crítica tem folga maior que zero e pode atrasar um pouco sem mudar o fim da obra."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-98": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Gleba é terra ainda não dividida.",
+   "E": "Certa. O item é falso: a parcela destinada a receber a construção é o lote, que nasce do loteamento da gleba."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-99": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O nome da rede já dá a pista.",
+   "E": "Certa. O item é falso: a rede de referência cadastral municipal é responsabilidade do município."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-101": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Decrepitude é o desgaste do tempo. Mutilação é a perda ou retirada de partes. As duas depreciam o imóvel fisicamente.",
+   "E": "Errada. Não confunda com obsolescência, que é perder valor por ficar ultrapassado."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-102": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Variáveis medidas em número, como área e distância, tornam o modelo mais objetivo.",
+   "E": "Errada. As qualitativas são aceitas quando não há jeito de medir. A preferência é pelas quantitativas."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-103": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Não entrar no imóvel atrapalha, mas não encerra o trabalho.",
+   "E": "Certa. O item é falso: a norma aceita uma situação presumida, com vistoria externa, informações e a ressalva no laudo."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-104": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Em cada ano, os juros incidem sobre o valor já corrigido. Isso é juro composto.",
+   "E": "Errada. Juro simples não reflete como o dinheiro rende ao longo de vários anos."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-105": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A taxa representa quanto o investidor paga ou deixa de ganhar por pôr o dinheiro ali.",
+   "E": "Errada. Usar taxa sem ligação com o custo de capital daria um valor irreal."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-106": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Taxa zero significaria receber de volta exatamente o que se gastou.",
+   "E": "Certa. O item é falso: só com saídas, nenhuma taxa zera o fluxo. A TIR não pode ser calculada."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-107": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O valor presente traz tudo para o ano zero.",
+   "E": "Certa. O item é falso: a avaliação é no ano 5, depois dos gastos. O certo é levar as parcelas para a frente, calculando o valor futuro."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-108": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Não serve qualquer engenharia.",
+   "E": "Certa. O item é falso: o problema é em estrutura de concreto. O perito precisa ter atribuição nessa área, como o engenheiro civil."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-109": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O item descreve só uma vistoria.",
+   "E": "Certa. O item é falso: a perícia vai além de constatar e descrever. Ela investiga as causas e dá conclusões técnicas."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-110": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Vício reduz o uso ou o valor. Defeito pode ferir alguém ou pôr a saúde em risco, por isso é mais grave.",
+   "E": "Errada. Os termos não são iguais nas normas de perícia. O item faz a diferença certa."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-111": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A ART de cargo e função registra o vínculo, não cada serviço.",
+   "E": "Certa. O item é falso: a perícia é uma atividade específica e pede a sua própria ART."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-112": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O CUB cobre só parte dos custos.",
+   "E": "Certa. O item é falso: elevadores, instalações especiais, fundações especiais e BDI ficam fora e precisam ser somados."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-113": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O valor residual sobra no fim da vida útil. Só a diferença até o custo de reprodução é que se deprecia.",
+   "E": "Errada. Depreciar tudo daria valor zero no fim, e a benfeitoria ainda vale algo."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-114": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A tabela cruza a idade, em porcentagem da vida útil, com o estado de conservação.",
+   "E": "Errada. Só a idade não basta. Um prédio bem cuidado perde menos valor, e o método leva isso em conta."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-115": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Não dá para conhecer todos os imóveis. Pela amostra se estimam os números do mercado inteiro.",
+   "E": "Errada. Usar dados de uma amostra para falar da população é a própria inferência estatística."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-116": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A regressão não é exceção.",
+   "E": "Certa. O item é falso: ela é a técnica mais usada para estudar como uma variável depende de outras."
+  },
+  "em": "2026-12-29"
+ },
+ "fedd9e6ed147-117": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Se o histograma dos resíduos tem forma de sino, há sinal de normalidade.",
+   "E": "Errada. A NBR 14653-2 cita esse exame, junto com o gráfico de resíduos e outros testes."
+  },
+  "em": "2026-12-29"
  }
 }
