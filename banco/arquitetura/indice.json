@@ -6,7 +6,8 @@
     "000004.json",
     "000005.json",
     "000006.json",
-    "000007.json"
+    "000007.json",
+    "000008.json"
   ],
   "ids": [
     "fgv-cmsp-2024-arquitetura-t1-56",
@@ -59,7 +60,16 @@
     "cebraspe-cau-mg-2025-078-002-01-58",
     "cebraspe-cau-mg-2025-078-002-01-59",
     "cebraspe-cau-mg-2025-078-002-01-60",
-    "cebraspe-cau-mg-2025-078-002-01-61"
+    "cebraspe-cau-mg-2025-078-002-01-61",
+    "cebraspe-cau-mg-2025-078-002-01-62",
+    "cebraspe-cau-mg-2025-078-002-01-63",
+    "cebraspe-cau-mg-2025-078-002-01-64",
+    "cebraspe-cau-mg-2025-078-002-01-65",
+    "cebraspe-cau-mg-2025-078-002-01-66",
+    "cebraspe-cau-mg-2025-078-002-01-68",
+    "cebraspe-cau-mg-2025-078-002-01-69",
+    "cebraspe-cau-mg-2025-078-002-01-70",
+    "cebraspe-cau-mg-2025-078-002-01-71"
   ],
   "pendencias": [
     {
@@ -687,6 +697,71 @@
       ],
       "treino": false,
       "motivo": "O definitivo indica C. A decisão da Unesco ocorreu no mesmo dia da prova, prevista das 8h30 às 13h em Minas Gerais. Sem confirmação do horário da decisão em relação à aplicação, a referência temporal é ambígua."
+    },
+    {
+      "banca": "Cebraspe",
+      "instituicao": "Conselho de Arquitetura e Urbanismo do Estado de Minas Gerais",
+      "ano": 2025,
+      "edital": "Edital nº 1 – CAU/MG, de 07/03/2025",
+      "cargo": "Cargo 2 · Arquiteto e Urbanista",
+      "dataAplicacao": "2025-07-13",
+      "caderno": "078_CAU_MG_002_01",
+      "prova": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/078_CAU_MG_002_01.pdf",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Gab_Definitivo_078_CAU_MG_002_01.pdf",
+      "edicao": "2025",
+      "etapa": "Objetiva · P2 · 13/07/2025",
+      "turno": "manhã",
+      "idioma": "pt-BR",
+      "bloco": "Conhecimentos específicos",
+      "orgao": "Conselho de Arquitetura e Urbanismo do Estado de Minas Gerais",
+      "municipio": "Belo Horizonte, Ipatinga, Juiz de Fora, Montes Claros, Poços de Caldas, Uberlândia",
+      "municipiosAplicacao": [
+        "Belo Horizonte",
+        "Ipatinga",
+        "Juiz de Fora",
+        "Montes Claros",
+        "Poços de Caldas",
+        "Uberlândia"
+      ],
+      "uf": "MG",
+      "urlEdital": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Ed_1_CAU_MG_25_Abertura_atualizado_ret_5.pdf",
+      "urlConcurso": "https://www.cebraspe.org.br/concursos/cau_mg_25",
+      "urlHorarios": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Ed_3_CAU_MG_25_Locais_Horarios.pdf",
+      "paginaGabarito": 1,
+      "tipoGabarito": "definitivo",
+      "procedencia": "Cebraspe · CAU/MG · cargo 2 · prova específica 078_CAU_MG_002_01 e gabarito definitivo com o mesmo código. Municípios do item 1.3 do edital. Horário do edital nº 3. O caderno é identificado por código, sem indicação de cor.",
+      "id": "cebraspe-cau-mg-2025-078-002-01-67",
+      "idCanonico": "cebraspe-cau-mg-2025-arquitetura-infraestrutura-basica-drenagem-esgoto",
+      "area": "arquitetura",
+      "areasCompativeis": [
+        "arquitetura"
+      ],
+      "compartilhada": false,
+      "equivalencias": [],
+      "numero": 67,
+      "pagina": 1,
+      "referenciaOriginal": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/078_CAU_MG_002_01.pdf#page=1",
+      "disciplina": "Planejamento urbano",
+      "assunto": "Parcelamento do solo urbano",
+      "subassunto": "Componentes da infraestrutura básica na regra geral",
+      "formato": "certo/errado",
+      "correta": "E",
+      "status": "pendente",
+      "origemComentarios": "Arcos Lab · comentário editorial",
+      "conferidoEm": "2026-12-29",
+      "comentarios": {
+        "C": "Todos os componentes mencionados integram a regra geral. Se o advérbio introduzir apenas uma seleção de exemplos, a enumeração parcial é defensável. A lei, porém, não estabelece essa prioridade.",
+        "E": "O gabarito adota a leitura de definição legal. O § 5º inclui também o escoamento pluvial e o esgotamento sanitário e especifica energia pública e domiciliar. O mínimo próprio das zonas habitacionais de interesse social está no § 6º."
+      },
+      "norma": "Lei nº 6.766/1979, art. 2º, §§ 5º e 6º.",
+      "edicaoNorma": "Redação vigente em 13/07/2025 do § 5º, dada pela Lei nº 11.445/2007. Regime específico do § 6º incluído pela Lei nº 9.785/1999.",
+      "mudancasPosteriores": "Sem alteração posterior identificada nos dispositivos que fundamentam a resposta.",
+      "fontesTecnicas": [
+        "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Ed_1_CAU_MG_25_Abertura_atualizado_ret_5.pdf#page=39",
+        "https://planalto.gov.br/ccivil_03/leis/l6766.htm"
+      ],
+      "treino": false,
+      "motivo": "O definitivo marca E. A expressão “primordialmente” admite leitura não exaustiva. A lei não hierarquiza os componentes e todos os citados constam do § 5º. Manter fora do treino até esclarecer o alcance da enumeração."
     }
   ],
   "retomada": {
@@ -722,11 +797,11 @@
     "tipoGabarito": "definitivo",
     "procedencia": "Cebraspe · CAU/MG · cargo 2 · prova específica 078_CAU_MG_002_01 e gabarito definitivo com o mesmo código. Municípios do item 1.3 do edital. Horário do edital nº 3. O caderno é identificado por código, sem indicação de cor.",
     "inicioBloco": 51,
-    "ultimaQuestao": 61,
-    "proximaQuestao": 62,
+    "ultimaQuestao": 71,
+    "proximaQuestao": 72,
     "proximaPagina": 1,
     "fimBloco": 120,
-    "observacao": "Retomar no item 62, planejamento e projeto urbano. Item 52 em pendências pela inscrição do Peruaçu na data da prova. Item 93 assinalado com X no definitivo. Reconferir antes de incluir.",
+    "observacao": "Retomar no item 72, paisagismo. Os itens 52 e 67 seguem pendentes por ambiguidade. O item 93 consta como anulado no definitivo. Reconferir ao alcançá-lo.",
     "cadernosAnteriores": [
       {
         "ano": 2024,
@@ -815,6 +890,22 @@
         "urlPaginaGabarito": "https://fs.ibfc.org.br/arquivos/2215/3ddfeekrl20_Gabarito_Definitivo/",
         "inicioBloco": 26,
         "observacao": "Caderno IBFC 05 localizado. Confirmar data, versão, gabarito específico e retificações. A questão 26 trata de análise de projeto. Comparar com o item 56 do CAU/MG antes da inclusão. Nenhum item importado."
+      },
+      {
+        "banca": "FGV",
+        "instituicao": "Prefeitura de Manaus · Secretaria Municipal de Saúde",
+        "municipio": "Manaus",
+        "uf": "AM",
+        "ano": 2022,
+        "edital": "Edital nº 002/2021, de 27/12/2021",
+        "urlEdital": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_002-2021_-_semsa_-_geral_-_retificado_28-03-2022.pdf",
+        "urlConcurso": "https://conhecimento.fgv.br/concursos/semad22/002/provas",
+        "cargo": "ES-Arquiteto e Urbanista",
+        "dataAplicacao": "2022-05-01",
+        "caderno": "Tipo 1",
+        "prova": "https://netstorage.fgv.br/semsa/es-arquiteto_e_urbanista%28ns306%29_tipo_1.pdf",
+        "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/semsa2021e02_gabarito_definitivo_retificado_07.06.2022.pdf",
+        "observacao": "Caderno listado pela FGV, mas o PDF da prova não abriu em 29/12/2026. Definitivo retificado localizado. Confirmar versão, cor, páginas, turno e retificações antes de importar. Sem itens cadastrados."
       }
     ]
   },
@@ -879,7 +970,17 @@
     "fgv-cmsp-2024-arquitetura-t1-82": "fgv-cmsp-2024-arquitetura-acustica-concavidade-eco-focalizacao",
     "fgv-cmsp-2024-arquitetura-t1-83": "fgv-cmsp-2024-arquitetura-acustica-isolamento-massa-graves",
     "fgv-cmsp-2024-arquitetura-t1-86": "fgv-cmsp-2024-arquitetura-linhas-aereas-fachada-cruzetas-vao",
-    "fgv-cmsp-2024-arquitetura-t1-90": "fgv-cmsp-2024-arquitetura-tribuna-popular-subscricao-excecao"
+    "fgv-cmsp-2024-arquitetura-t1-90": "fgv-cmsp-2024-arquitetura-tribuna-popular-subscricao-excecao",
+    "cebraspe-cau-mg-2025-078-002-01-62": "cebraspe-cau-mg-2025-arquitetura-polos-trafego-infraestrutura",
+    "cebraspe-cau-mg-2025-078-002-01-63": "cebraspe-cau-mg-2025-arquitetura-gestao-democratica-iniciativa-popular",
+    "cebraspe-cau-mg-2025-078-002-01-64": "cebraspe-cau-mg-2025-arquitetura-plano-diretor-instrumentos-art182",
+    "cebraspe-cau-mg-2025-078-002-01-65": "cebraspe-cau-mg-2025-arquitetura-plano-diretor-cadastro-riscos-drenagem",
+    "cebraspe-cau-mg-2025-078-002-01-66": "cebraspe-cau-mg-2025-arquitetura-rodovia-faixa-nao-edificavel-reducao",
+    "cebraspe-cau-mg-2025-078-002-01-67": "cebraspe-cau-mg-2025-arquitetura-infraestrutura-basica-drenagem-esgoto",
+    "cebraspe-cau-mg-2025-078-002-01-68": "cebraspe-cau-mg-2025-arquitetura-declividade-trinta-exigencias",
+    "cebraspe-cau-mg-2025-078-002-01-69": "cebraspe-cau-mg-2025-arquitetura-espacos-livres-escala-valor-paisagistico",
+    "cebraspe-cau-mg-2025-078-002-01-70": "cebraspe-cau-mg-2025-arquitetura-jardim-antigo-simbolismo-ordenacao-espacial",
+    "cebraspe-cau-mg-2025-078-002-01-71": "cebraspe-cau-mg-2025-arquitetura-vegetacao-conforto-percepcao-microclima"
   },
   "equivalencias": {
     "fgv-cmsp-2024-cns205-t1-91": "fgv-cmsp-2024-arquitetura-t1-91",
@@ -1331,6 +1432,60 @@
       "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Gab_Definitivo_078_CAU_MG_002_01.pdf",
       "correta": "C",
       "observacao": "Item 51 confirmado na p. 1 do definitivo do cargo 2."
+    },
+    "cebraspe-cau-mg-2025-078-002-01-53": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Gab_Definitivo_078_CAU_MG_002_01.pdf",
+      "correta": "C",
+      "observacao": "Item 53 reconferido na página 1 do definitivo do cargo 2, código 078_CAU_MG_002_01."
+    },
+    "cebraspe-cau-mg-2025-078-002-01-54": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Gab_Definitivo_078_CAU_MG_002_01.pdf",
+      "correta": "E",
+      "observacao": "Item 54 reconferido na página 1 do definitivo do cargo 2, código 078_CAU_MG_002_01."
+    },
+    "cebraspe-cau-mg-2025-078-002-01-55": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Gab_Definitivo_078_CAU_MG_002_01.pdf",
+      "correta": "C",
+      "observacao": "Item 55 reconferido na página 1 do definitivo do cargo 2, código 078_CAU_MG_002_01."
+    },
+    "cebraspe-cau-mg-2025-078-002-01-56": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Gab_Definitivo_078_CAU_MG_002_01.pdf",
+      "correta": "E",
+      "observacao": "Item 56 reconferido na página 1 do definitivo do cargo 2, código 078_CAU_MG_002_01."
+    },
+    "cebraspe-cau-mg-2025-078-002-01-57": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Gab_Definitivo_078_CAU_MG_002_01.pdf",
+      "correta": "E",
+      "observacao": "Item 57 reconferido na página 1 do definitivo do cargo 2, código 078_CAU_MG_002_01."
+    },
+    "cebraspe-cau-mg-2025-078-002-01-58": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Gab_Definitivo_078_CAU_MG_002_01.pdf",
+      "correta": "C",
+      "observacao": "Item 58 reconferido na página 1 do definitivo do cargo 2, código 078_CAU_MG_002_01."
+    },
+    "cebraspe-cau-mg-2025-078-002-01-59": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Gab_Definitivo_078_CAU_MG_002_01.pdf",
+      "correta": "C",
+      "observacao": "Item 59 reconferido na página 1 do definitivo do cargo 2, código 078_CAU_MG_002_01."
+    },
+    "cebraspe-cau-mg-2025-078-002-01-60": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Gab_Definitivo_078_CAU_MG_002_01.pdf",
+      "correta": "E",
+      "observacao": "Item 60 reconferido na página 1 do definitivo do cargo 2, código 078_CAU_MG_002_01."
+    },
+    "cebraspe-cau-mg-2025-078-002-01-61": {
+      "conferidoEm": "2026-12-29",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Gab_Definitivo_078_CAU_MG_002_01.pdf",
+      "correta": "C",
+      "observacao": "Item 61 reconferido na página 1 do definitivo do cargo 2, código 078_CAU_MG_002_01."
     }
   }
 }
