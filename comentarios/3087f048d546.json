@@ -1,0 +1,262 @@
+{
+ "3087f048d546-33": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Num desvio, só se sabe a próxima instrução depois de resolver a condição.",
+   "B": "Errada. Não é um dos três tipos clássicos.",
+   "C": "Errada. Nela, uma instrução espera o resultado de outra.",
+   "D": "Errada. Nela, duas instruções disputam o mesmo recurso."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-34": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Linhas de código dependem da linguagem.",
+   "B": "Errada. Ciclomática mede os caminhos do código.",
+   "C": "Certa. A técnica mede as funções entregues ao usuário.",
+   "D": "Errada. O tamanho do arquivo não diz o que o sistema faz."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-35": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Com 1%, o tempo é 4 ns. Cabe, mas não é a maior taxa.",
+   "B": "Certa. 2 + 1,5% × 200 = 5 ns, exatamente o limite.",
+   "C": "Errada. Dá 6 ns.",
+   "D": "Errada. Dá 7 ns."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-37": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. As páginas são da memória virtual. Na principal ficam os quadros, e nem todas estão lá.",
+   "B": "Errada. Isso é paralelismo.",
+   "C": "Errada. Trocar processos inteiros é swapping.",
+   "D": "Certa. As partes do processo podem ficar espalhadas na memória física."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-38": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O certo seria \"docker container ls\".",
+   "B": "Errada. Esse comando não existe.",
+   "C": "Errada. Também não existe.",
+   "D": "Certa. O \"docker ps\" mostra os que estão rodando."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-39": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. É acompanhar a origem de cada requisito.",
+   "B": "Errada. É passar bem a mensagem da interface.",
+   "C": "Certa. É permitir o uso por pessoas com deficiência.",
+   "D": "Errada. É a facilidade de andar pelo site."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-40": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O Scrum organiza o trabalho em sprints.",
+   "B": "Certa. No TDD, o teste vem antes do código.",
+   "C": "Errada. O BDD parte do comportamento descrito em linguagem comum.",
+   "D": "Errada. O Kanban controla o fluxo das tarefas."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-41": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Classe mostra a estrutura. Estado mostra o comportamento.",
+   "B": "Errada. Está invertido: estado é comportamental e objeto é estrutural.",
+   "C": "Errada. Os dois são estruturais.",
+   "D": "Errada. Tempo é comportamental e implantação é estrutural. A ordem está trocada."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-42": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Isso é o mesmo que not (A or B).",
+   "B": "Certa. Pela lei de De Morgan, o \"and\" vira \"or\" e cada parte é negada.",
+   "C": "Errada. Falha quando A e B são falsos.",
+   "D": "Errada. Isso equivale a A and B."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-43": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. É a pós-ordem: primeiro os filhos, e a raiz 34 por último.",
+   "B": "Errada. É a pré-ordem, com a raiz no começo.",
+   "C": "Certa. Em ordem: subárvore esquerda, raiz 34 e subárvore direita.",
+   "D": "Errada. A raiz ficou no fim, o que não é em ordem."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-44": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O Heap Sort é n log n no pior caso.",
+   "B": "Certa. Os dois chegam a n² no pior caso.",
+   "C": "Errada. O Merge Sort é sempre n log n.",
+   "D": "Errada. O Radix depende do número de dígitos."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-45": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. É herdar atributos e métodos.",
+   "B": "Errada. É responder de formas diferentes à mesma chamada.",
+   "C": "Certa. Os dados ficam protegidos e só se mexe neles pelos métodos.",
+   "D": "Errada. É ficar só com o que importa para o problema."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-46": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Lê o cabeçalho da requisição.",
+   "B": "Errada. Lê os parâmetros depois do \"?\".",
+   "C": "Errada. Define que o retorno vai no corpo da resposta.",
+   "D": "Certa. Pega partes do endereço, como o 5 em /clientes/5."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-47": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Marca a classe testada, que recebe os objetos simulados.",
+   "B": "Errada. Cria um objeto simulado.",
+   "C": "Errada. Usa um objeto real, observado.",
+   "D": "Errada. Captura os argumentos passados."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Cuida das alterações feitas nos serviços.",
+   "B": "Errada. Cuida das metas combinadas de atendimento.",
+   "C": "Certa. O portfólio escolhe a combinação certa com o dinheiro disponível.",
+   "D": "Errada. Cuida das informações dos itens de TI."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-49": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Swift é da Apple.",
+   "B": "Errada. É uma biblioteca para vários sistemas, e não uma linguagem.",
+   "C": "Errada. Objective-C também é da Apple.",
+   "D": "Certa. Java é linguagem nativa do Android, junto com Kotlin."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-50": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Pega o módulo e registra o controlador com nome e função.",
+   "B": "Errada. A função de seta não serve de construtor, que o controlador precisa ser.",
+   "C": "Errada. O controlador é criado no módulo, não direto em angular.",
+   "D": "Errada. O método createController não existe."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-51": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O Tomcat é da Apache e roda Java.",
+   "B": "Certa. O IIS é o servidor web da Microsoft.",
+   "C": "Errada. O nginx não é da Microsoft.",
+   "D": "Errada. O Apache é de uma fundação de software livre."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-52": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Lembra o padrão Mediator.",
+   "B": "Errada. É o Abstract Factory.",
+   "C": "Certa. O Memento guarda o estado para poder voltar, como o \"desfazer\".",
+   "D": "Errada. Descreve o grupo dos padrões comportamentais."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-53": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Adapter encaixa interfaces diferentes.",
+   "B": "Errada. Factory Method cria objetos.",
+   "C": "Certa. O modelo muda e avisa as visões, que se atualizam.",
+   "D": "Errada. Proxy controla o acesso a outro objeto."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-54": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Centralizar cria dependência.",
+   "B": "Certa. Com pouca dependência entre si, os serviços podem ser reutilizados.",
+   "C": "Errada. Esconder detalhes ajuda, mas não é a prática pedida.",
+   "D": "Errada. Dividir em módulos não garante a independência entre eles."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-55": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Análise diz o que fazer. Projeto diz como fazer.",
+   "B": "Errada. Achar bugs é da fase de testes.",
+   "C": "Errada. O teste de aceitação vem no fim.",
+   "D": "Errada. Levantar requisitos é da análise, e não do projeto."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-56": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Mostra as mensagens entre objetos, na ordem do tempo.",
+   "B": "Errada. Mostra os estados de um só objeto.",
+   "C": "Errada. Mostra o fluxo de ações, sem focar em objetos.",
+   "D": "Errada. Mostra as ligações entre objetos, sem destacar a ordem no tempo."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-57": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. É a reunião diária e rápida da equipe.",
+   "B": "Errada. É o planejamento da sprint.",
+   "C": "Errada. Nela, a equipe avalia o próprio modo de trabalhar.",
+   "D": "Certa. Na review, mostra-se o que ficou pronto e ouvem-se os interessados."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-58": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. No nível A, o foco é melhorar sempre.",
+   "B": "Errada. No B, o foco é o controle por números.",
+   "C": "Errada. No C entram riscos e decisões.",
+   "D": "Certa. O F traz medição, configuração, aquisição e garantia da qualidade."
+  },
+  "em": "2026-12-29"
+ },
+ "3087f048d546-60": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Criar a EAP é um processo de escopo, na fase de planejamento.",
+   "B": "Errada. É da área de aquisições, na execução.",
+   "C": "Errada. É de escopo, mas do grupo de monitoramento e controle.",
+   "D": "Errada. Também é de monitoramento e controle."
+  },
+  "em": "2026-12-29"
+ }
+}

@@ -1,0 +1,282 @@
+{
+ "ae9dd914ae96-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A curatela é para adultos que não conseguem exprimir a vontade.",
+   "B": "Errada. A guarda pode existir mesmo com o poder familiar dos pais.",
+   "C": "Certa. A tutela substitui o poder familiar e inclui o dever de guarda.",
+   "D": "Errada. A adoção cria um novo vínculo de filho, não é só assistência."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-33": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A orientação sexual não é critério para adotar.",
+   "B": "Certa. É preciso saber o que a família espera e acredita sobre esse filho.",
+   "C": "Errada. Ter muito dinheiro não é o que define a boa adoção.",
+   "D": "Errada. A escolaridade não mede a capacidade de cuidar."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-34": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Pode haver abuso sem penetração, sem força e sem drogas.",
+   "B": "Errada. Isso é assédio sexual, ligado à hierarquia.",
+   "C": "Errada. Limita o abusador a pais e parentes. O abuso pode vir de outras pessoas.",
+   "D": "Certa. A criança não tem condições de consentir ou de entender o que acontece."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-35": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A triagem só avalia o pedido e encaminha.",
+   "B": "Certa. A anamnese levanta a história da pessoa, desde a infância.",
+   "C": "Errada. A diagnóstica busca descrever e classificar o quadro.",
+   "D": "Errada. A sistêmica olha o casal ou a família."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-37": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Olha cultura e grupo social, e não a diferença entre homens e mulheres.",
+   "B": "Errada. Olha só o corpo.",
+   "C": "Errada. Olha as fases da vida.",
+   "D": "Certa. A perspectiva de gênero compara os riscos e as barreiras de homens e mulheres."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-38": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Proteger vítimas de violência é da proteção especial.",
+   "B": "Errada. \"Fazer de tudo para aliviar a miséria\" é ideia de caridade, não de direito.",
+   "C": "Certa. O CRAS age antes, para evitar que a vulnerabilidade piore e para dar autonomia.",
+   "D": "Errada. O acompanhamento especializado é do CREAS."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-39": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. É o que o analista sente pelo paciente.",
+   "B": "Certa. O paciente repete com o analista as relações antigas.",
+   "C": "Errada. É o que o paciente faz para evitar o tratamento.",
+   "D": "Errada. É pôr partes de si no outro, um mecanismo de defesa."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-40": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Desânimo intenso, insônia, perda de apetite e de peso apontam depressão maior.",
+   "B": "Errada. A distimia é mais leve e dura ao menos dois anos.",
+   "C": "Errada. Seria preciso haver episódio de mania ou hipomania.",
+   "D": "Errada. Exigiria quatro ou mais episódios de humor em um ano."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-41": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A resolução proíbe tratar a homossexualidade, em qualquer lugar.",
+   "B": "Errada. O psicólogo não pode colaborar com esses eventos.",
+   "C": "Certa. O dever é ajudar a acabar com o preconceito.",
+   "D": "Errada. A coerção é proibida, mesmo a pedido."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-42": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A clínica individual não deve ser o centro.",
+   "B": "Certa. O trabalho é junto com a equipe e no território.",
+   "C": "Errada. A psicoterapia não resolve sozinha as vulnerabilidades.",
+   "D": "Errada. Agenda de consultas repete o modelo de consultório."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-43": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Isso descreve o trabalho transdisciplinar, que é uma qualidade.",
+   "B": "Errada. Se há troca de saberes, não é a dificuldade citada.",
+   "C": "Errada. Formação centrada na pessoa é positiva.",
+   "D": "Certa. Cada um cuida de uma parte, e ninguém vê a pessoa inteira."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-44": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O PAIF é da proteção básica.",
+   "B": "Certa. Entre as opções, só esta trata de direitos violados e ato infracional, campo da proteção especial.",
+   "C": "Errada. Inclusão produtiva é da proteção básica.",
+   "D": "Errada. Esses centros também são de prevenção e capacitação."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-45": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A mediação abre um espaço para as partes conversarem.",
+   "B": "Errada. O acordo pode acontecer, mas não é o fim obrigatório.",
+   "C": "Errada. Quem constrói a solução são as partes, e não o mediador.",
+   "D": "Errada. O mediador não decide."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-46": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Os impedimentos no corpo estão na lei, mas as barreiras urbanísticas não estão nessa lista.",
+   "B": "Errada. Barreiras existem na lei, mas não como item dessa avaliação.",
+   "C": "Errada. Os fatores estão certos, mas a barreira arquitetônica não está na lista.",
+   "D": "Certa. São dois dos quatro itens que a lei manda avaliar."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-47": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O autor critica o DSM por só classificar e não ver o caso de cada pessoa.",
+   "B": "Errada. O texto diz o contrário: ele não capta a particularidade.",
+   "C": "Errada. O autor diz que há \"perfeita consonância\" com essa indústria.",
+   "D": "Errada. O trecho não fala de cultura brasileira."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A família substituta é medida de proteção.",
+   "B": "Errada. O acolhimento familiar também é de proteção.",
+   "C": "Certa. As duas estão entre as medidas socioeducativas do artigo 112.",
+   "D": "Errada. O acolhimento institucional é de proteção."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-49": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A norma diz que ele poderá atuar em equipe, não que deverá.",
+   "B": "Certa. Ele escolhe entre as técnicas reconhecidas pela Psicologia.",
+   "C": "Errada. Só se compartilha o que for relevante, não tudo.",
+   "D": "Errada. O periciado deve ser informado."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-50": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O princípio é a privacidade, e não a publicidade.",
+   "B": "Errada. O princípio é a responsabilidade parental.",
+   "C": "Errada. A informação é obrigatória, conforme a idade.",
+   "D": "Certa. A medida deve ser a necessária e adequada ao perigo atual."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-51": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O atestado certifica uma situação ou um estado.",
+   "B": "Certa. O laudo resulta da avaliação e ajuda a decidir.",
+   "C": "Errada. O parecer responde a uma questão técnica específica.",
+   "D": "Errada. O relatório descreve o trabalho feito, sem ser fruto de avaliação para diagnóstico."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-52": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Estuda pressão e controle no trabalho.",
+   "B": "Errada. É de Schwartz, sobre a atividade humana.",
+   "C": "Errada. É de Yves Clot.",
+   "D": "Certa. Dejours criou a Psicodinâmica do Trabalho."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-53": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O modelo fala em causa necessária, e não primária.",
+   "B": "Errada. \"Causa secundária\" não é um dos três grupos.",
+   "C": "Certa. É o grupo II de Schilling: contribui, mas não é necessário.",
+   "D": "Errada. \"Fator intrínseco\" não aparece no modelo."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-54": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O sistema nacional de informações é da União.",
+   "B": "Errada. O plano nacional também é da União.",
+   "C": "Errada. Semiliberdade e internação são dos estados.",
+   "D": "Certa. O município ajuda a pagar o atendimento inicial e o meio aberto."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-55": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Morrem mais homens jovens e negros. A violência não atinge todos por igual.",
+   "B": "Errada. Os números mostram diferenças grandes entre grupos.",
+   "C": "Errada. Morrem 2,7 negros para cada não negro.",
+   "D": "Errada. As vítimas de intervenção policial são 99,3% homens."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-56": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Evasão escolar é tema da educação.",
+   "B": "Errada. Gerar emprego não é o princípio da atuação psicológica.",
+   "C": "Errada. O psicólogo não promove partido.",
+   "D": "Certa. O foco é a participação, a autonomia e a cidadania."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-57": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O tempo de acolhimento importa e deve ser curto.",
+   "B": "Errada. Isso é um prazo para voltar à família. Não diz o que os vínculos garantem ao desenvolvimento.",
+   "C": "Certa. Vínculos fortes dão base para a identidade e o desenvolvimento.",
+   "D": "Errada. O afastamento é possível em caso de risco."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-58": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O tema costuma ser tratado mais pelo lado econômico.",
+   "B": "Errada. O idoso muitas vezes é desvalorizado.",
+   "C": "Errada. \"Melhor idade\" é uma visão que a Psicologia crítica questiona.",
+   "D": "Certa. O valor dado ao idoso depende do seu lugar no convívio e no trabalho."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-59": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A escola não pode exigir o que é sigiloso.",
+   "B": "Certa. Se for depor, pode informar, limitando-se ao necessário.",
+   "C": "Errada. A pesquisa deve proteger a identidade.",
+   "D": "Errada. Essas instituições também não quebram o sigilo."
+  },
+  "em": "2026-12-29"
+ },
+ "ae9dd914ae96-60": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O código não fala em desenvolvimento \"inferior\".",
+   "B": "Errada. Se era capaz de entender, não é inimputável.",
+   "C": "Certa. É o texto do artigo 26: inteiramente incapaz na hora do fato.",
+   "D": "Errada. Troca \"incapaz\" por \"capaz\", o que muda tudo."
+  },
+  "em": "2026-12-29"
+ }
+}

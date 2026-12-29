@@ -1,4 +1,254 @@
 {
+ "2d85f0d1e045-31": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A diferença não é falha de controle.",
+   "B": "Certa. A lei dá autonomia a cada sistema, e a escola pode usar séries ou ciclos.",
+   "C": "Errada. O conselho municipal não precisa igualar as redes.",
+   "D": "Errada. Essa liberdade está prevista na LDB."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-32": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Quem autoriza e avalia é o Poder Público.",
+   "B": "Errada. As escolas privadas também cumprem normas e precisam de autorização.",
+   "C": "Certa. O ensino é livre, com normas gerais, autorização e avaliação.",
+   "D": "Errada. A Constituição não faz essa exceção nem limita assim a avaliação."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Não é um conceito usado para isso.",
+   "B": "Errada. O integrado junta disciplinas.",
+   "C": "Errada. O real é o que acontece na sala de aula.",
+   "D": "Certa. O livro ensina, sem dizer, papéis de homem e de mulher."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-34": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a tendência liberal tradicional: cada um se esforça e se adapta à sociedade.",
+   "B": "Errada. A libertária defende a autogestão e é contra a autoridade.",
+   "C": "Errada. A progressista liga a escola aos problemas sociais.",
+   "D": "Errada. A libertadora é a de Paulo Freire, que questiona a realidade."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-35": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Para Vygotsky, as funções superiores não nascem prontas.",
+   "B": "Errada. A pessoa não é folha em branco, e a escola tem papel próprio.",
+   "C": "Errada. A escola e o professor têm papel central, não secundário.",
+   "D": "Certa. A pessoa se desenvolve ao se apropriar da cultura, e a escola organiza isso."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-36": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Precisar trabalhar não muda a regra.",
+   "B": "Certa. Ela tem 15 anos e está na série certa. A EJA é para quem não estudou na idade própria.",
+   "C": "Errada. O direito existe, mas na escola regular.",
+   "D": "Errada. A vaga não é o critério."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-37": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. As modalidades estão incluídas.",
+   "B": "Errada. A EJA e a educação profissional também entram.",
+   "C": "Certa. O atendimento atravessa todos os níveis, de preferência na rede regular.",
+   "D": "Errada. O ensino superior também está incluído."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-38": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Ela tem cinco anos, e a escola é obrigatória dos 4 aos 17.",
+   "B": "Errada. A obrigação começa aos quatro anos, não aos seis.",
+   "C": "Errada. A creche não é obrigatória.",
+   "D": "Errada. A obrigação já começou, um ano antes."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-39": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Mistura delegacia e juizado, que não estão na lista.",
+   "B": "Errada. Programa policial não faz parte das medidas.",
+   "C": "Errada. A lei não abre exceção para o tratamento da criança.",
+   "D": "Certa. São as medidas do artigo 18-B."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-40": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A lei fala do projeto pedagógico e dos conselhos escolares.",
+   "B": "Errada. A eleição de diretores não está nesse artigo.",
+   "C": "Certa. São os dois princípios do artigo 14, com o texto de 2023.",
+   "D": "Errada. O projeto não é só da direção."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Não existe sistema particular de ensino.",
+   "B": "Certa. Faculdade privada faz parte do sistema federal.",
+   "C": "Errada. O sistema municipal tem escolas do município e a educação infantil privada.",
+   "D": "Errada. O estadual tem as escolas do estado e as privadas de ensino fundamental e médio."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-42": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. São 18% para a União e 25% para estados e municípios.",
+   "B": "Errada. Os percentuais não são esses.",
+   "C": "Errada. Estão errados, e a remuneração dos profissionais entra na conta.",
+   "D": "Errada. A União não tem percentual maior que os estados."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-43": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Freire critica essa educação \"bancária\".",
+   "B": "Errada. A histórico-crítica é a proposta do próprio Saviani, que vai além.",
+   "C": "Errada. A renovada põe o aluno no centro.",
+   "D": "Certa. O professor transmite e o aluno assimila: é a escola tradicional."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Para Piaget, a razão não nasce pronta.",
+   "B": "Errada. A propriocepção não é um dos fatores dele.",
+   "C": "Certa. Maturação, experiência e transmissão social. A equilibração regula tudo.",
+   "D": "Errada. Juízo moral é tema dele, mas não um desses fatores."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-45": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O conselho decide, não só opina.",
+   "B": "Certa. Ele é deliberativo, e o diretor é membro nato.",
+   "C": "Errada. O diretor é membro nato, mas o conselho não é consultivo.",
+   "D": "Errada. Também participam pais, alunos e a comunidade."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-46": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A lei não divide em etapas, e as idades são outras.",
+   "B": "Errada. A idade mínima é maior.",
+   "C": "Errada. O ensino fundamental é um exame só, a partir de 15 anos.",
+   "D": "Certa. Quinze anos para o fundamental e dezoito para o médio."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-47": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Vale para todos os níveis e por toda a vida.",
+   "B": "Errada. Não se limita à idade obrigatória.",
+   "C": "Errada. A EJA e a profissional estão incluídas.",
+   "D": "Errada. O ensino superior também está incluído."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-49": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O artigo não proíbe provas.",
+   "B": "Errada. Refazer exames não está no artigo 53.",
+   "C": "Errada. Avaliar sem provas também não está.",
+   "D": "Certa. Traz acesso, respeito, contestação, entidades estudantis e vaga perto de casa, com os irmãos."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-50": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Os municípios também participam.",
+   "B": "Certa. É a definição da lei, com adesão dos estados, do DF e dos municípios.",
+   "C": "Errada. A lei fala em princípios, regras e critérios.",
+   "D": "Errada. Os programas não são só da União."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-51": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Infantil até 5 anos, fundamental de 9 anos a partir dos 6, e médio de 3 anos.",
+   "B": "Errada. Era assim antes da mudança para nove anos.",
+   "C": "Errada. O fundamental começa aos seis anos.",
+   "D": "Errada. O fundamental não tem mais oito anos."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-52": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A norma não fala em PPP.",
+   "B": "Errada. A preferência não é para PPP.",
+   "C": "Errada. Entidade privada com fim social também pode receber.",
+   "D": "Certa. A preferência é para entidade pública ou privada com fim social, já conveniada."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-53": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Não é uma pena de trabalho para a vítima.",
+   "B": "Errada. Ela não substitui a pena por outra.",
+   "C": "Certa. As partes buscam reparar o dano, e o processo comum pode seguir.",
+   "D": "Errada. O acordo não obriga a desistir das ações."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-54": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O limite de renda é muito menor que dois salários.",
+   "B": "Certa. A família recebe e cumpre deveres na saúde e na escola.",
+   "C": "Errada. O curso profissional não é obrigatório.",
+   "D": "Errada. A permanência não depende de curso de formação."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-55": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Diz que tudo é fixado pelos genes, o que os estudos negam.",
+   "B": "Errada. Não se trata de escolha, e a escola não deve reprimir.",
+   "C": "Errada. Também reduz tudo à biologia.",
+   "D": "Certa. São construções sociais, e a escola ajuda a combater a violência e a discriminação."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-56": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O aluno investiga e resolve problemas, com autonomia.",
+   "B": "Errada. O professor continua necessário, como orientador.",
+   "C": "Errada. Aula magistral põe o professor no centro.",
+   "D": "Errada. A passividade é o oposto de metodologia ativa."
+  },
+  "em": "2026-12-29"
+ },
  "2d85f0d1e045-57": {
   "resposta": "C",
   "motivos": {
@@ -8,5 +258,35 @@
    "D": "Instituições sem fins lucrativos podem receber apoio do poder público, mas isso não as torna o lugar preferencial para a educação da pessoa com deficiência."
   },
   "em": "2026-12-28"
+ },
+ "2d85f0d1e045-58": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O multicultural fala de cultura e diferença.",
+   "B": "Errada. O pós-crítico fala de identidade e poder.",
+   "C": "Errada. Prescrito é o currículo oficial, qualquer que seja a teoria.",
+   "D": "Certa. Ensino, eficiência e objetivos são palavras da teoria tradicional."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-59": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A extensão não é facultativa.",
+   "B": "Certa. É o artigo 207: autonomia e união entre ensino, pesquisa e extensão.",
+   "C": "Errada. A gestão é da própria universidade.",
+   "D": "Errada. Universidades privadas também seguem essa regra."
+  },
+  "em": "2026-12-29"
+ },
+ "2d85f0d1e045-60": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O CAQi parte de padrões mínimos e do custo dos insumos.",
+   "B": "Errada. A base não são valores médios do FNDE.",
+   "C": "Errada. O cálculo não parte de valor médio do Fundeb.",
+   "D": "Errada. Também não parte de médias bienais, nem exclui a educação profissional."
+  },
+  "em": "2026-12-29"
  }
 }

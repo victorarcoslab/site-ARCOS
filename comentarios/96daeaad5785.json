@@ -1,0 +1,272 @@
+{
+ "96daeaad5785-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Fica abaixo do mínimo.",
+   "B": "Errada. Ainda é menor que o recomendado.",
+   "C": "Certa. O eMAG recomenda pelo menos 4,5:1.",
+   "D": "Errada. Passa do mínimo, mas não é o valor pedido."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-32": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. São os valores escritos, de peso, tamanho, altura da linha e família.",
+   "B": "Certa. O que não aparece no \"font\" volta ao padrão.",
+   "C": "Errada. Nada no código pede esses valores.",
+   "D": "Errada. Mistura os valores escritos com outras propriedades."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-34": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Exige minúscula, maiúscula, dígito, símbolo e ao menos 8 caracteres.",
+   "B": "Errada. Aceita senha só de letras.",
+   "C": "Errada. É o formato de um telefone.",
+   "D": "Errada. Falta exigir o símbolo."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-35": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Elas são muito próximas.",
+   "B": "Errada. O XHTML veio depois do HTML 4.",
+   "C": "Certa. É o HTML com as regras rígidas do XML.",
+   "D": "Errada. O XHTML exige fechar tags e usar minúsculas."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-36": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. São sistemas de banco e de transações.",
+   "B": "Errada. São formas de instalar, não os tipos do autor.",
+   "C": "Errada. Essa divisão não é a do livro.",
+   "D": "Certa. O autor cita WCM, ECM, DAM e RM."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-37": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. É de animação e efeitos.",
+   "B": "Certa. O Illustrator trabalha com vetores.",
+   "C": "Errada. É de edição de vídeo.",
+   "D": "Errada. É de áudio."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-38": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Sem um balanceador, ninguém divide os pedidos entre as portas.",
+   "B": "Certa. O proxy recebe e distribui entre várias instâncias.",
+   "C": "Errada. Um servidor só tem limite.",
+   "D": "Errada. Trocar o banco não resolve a carga do servidor."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O GIF não tem transparência parcial, e é compactado.",
+   "B": "Certa. O PNG tem vários níveis de transparência e não perde qualidade.",
+   "C": "Errada. O JPG não tem transparência.",
+   "D": "Errada. O GIF não serve para fotos e aceita transparência total."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-42": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Isso é o 404.",
+   "B": "Errada. Isso é o 202.",
+   "C": "Certa. O recurso foi removido e não volta.",
+   "D": "Errada. Erros do servidor começam com 5."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-43": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Módulos ficam nas posições do template.",
+   "B": "Errada. Dá para criar modelos próprios.",
+   "C": "Errada. Extensões criam novos tipos de conteúdo.",
+   "D": "Certa. O sistema de templates muda toda a aparência."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-44": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Está trocado.",
+   "B": "Certa. Um lê e grava HTML. O outro trata tudo como texto.",
+   "C": "Errada. O innerHTML não ignora as tags.",
+   "D": "Errada. Nenhum dos dois é assíncrono."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-45": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Mandar a senha toda vez é arriscado.",
+   "B": "Certa. O token prova quem é a pessoa, sem o servidor guardar sessão.",
+   "C": "Errada. Senha não se guarda em cookie.",
+   "D": "Errada. O OAuth é para dar acesso a terceiros."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-46": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Não é o atalho de captura.",
+   "B": "Errada. Também não abre a captura.",
+   "C": "Errada. O P não é a tecla usada.",
+   "D": "Certa. Windows + Shift + S deixa marcar a área."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-47": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Com 8 bits, há 2⁸ = 256 cores.",
+   "B": "Errada. 8 bits dão 256, e não 128.",
+   "C": "Errada. 4 bits só dão 16 cores.",
+   "D": "Errada. 4 bits não chegam a 128 cores."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A classe não abre documentos de texto.",
+   "B": "Errada. Vídeo usa outras classes.",
+   "C": "Certa. Ela carrega SWF e imagens JPG, GIF e PNG.",
+   "D": "Errada. Som usa a classe Sound."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-49": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Title bar\" é a barra de título da janela.",
+   "B": "Errada. O argumento não mexe no menu.",
+   "C": "Errada. A barra de título fica no alto.",
+   "D": "Errada. Não tem relação com a barra de rolagem."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-50": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Agrupa modos de contraste.",
+   "B": "Errada. Agrupa modos como diferença e exclusão.",
+   "C": "Errada. Vem do modelo HSV, ligado ao RGB.",
+   "D": "Certa. LCh é outra forma de escrever o CIELAB: luz, croma e matiz."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-51": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Só desfaz os ajustes.",
+   "B": "Certa. \"Straighten image\" endireita a foto e corrige a perspectiva.",
+   "C": "Errada. Não é o nome da função.",
+   "D": "Errada. Só gira a imagem."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-52": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Os Neural Filters usam inteligência artificial e criam novos pixels.",
+   "B": "Errada. Esse nome não existe no programa.",
+   "C": "Errada. A ferramenta usa inteligência artificial, mas não tem esse nome.",
+   "D": "Errada. Também não é o nome da ferramenta."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-53": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Dá o dia do mês.",
+   "B": "Errada. Esse método não existe.",
+   "C": "Errada. Também não existe.",
+   "D": "Certa. Dá o ano com quatro dígitos, no horário universal."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-54": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. RGB é para telas.",
+   "B": "Certa. CMYK são as tintas da impressora.",
+   "C": "Errada. LAB é usado como referência entre aparelhos.",
+   "D": "Errada. HSV ajuda a escolher cores na tela."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-55": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. É animação de textos e formas gráficas.",
+   "B": "Errada. É desenhar por cima de um filme.",
+   "C": "Certa. Fotografa-se o boneco, mexe-se um pouco e repete-se.",
+   "D": "Errada. É desenhar cada quadro em folhas transparentes."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-56": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O vetor só guarda números inteiros.",
+   "B": "Certa. Sem valores dados, tudo começa em 0.",
+   "C": "Errada. O padrão não é negativo.",
+   "D": "Errada. Também não começa em 1."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-57": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A tesoura inteligente segue a borda do objeto.",
+   "B": "Errada. Separa o objeto do fundo por amostras de cor.",
+   "C": "Errada. É o laço livre, sem reconhecer bordas.",
+   "D": "Errada. Essa ferramenta não existe."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-58": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. É um método de cálculo de pixels.",
+   "B": "Certa. Sem o Resample, só muda o tamanho de impressão ou a resolução.",
+   "C": "Errada. Sugere uma resolução, sem travar os pixels.",
+   "D": "Errada. É outro método de ampliar."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-59": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Falta a palavra Root no nome.",
+   "B": "Errada. O prefixo é \"b\", de booleano.",
+   "C": "Certa. É o argumento que esconde o aviso de arquivo fora da raiz.",
+   "D": "Errada. O prefixo \"c\" está errado."
+  },
+  "em": "2026-12-29"
+ },
+ "96daeaad5785-60": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Ajusta tons, sem misturar canais.",
+   "B": "Certa. O Channel Mixer mistura os canais de cor.",
+   "C": "Errada. Trata da distribuição dos tons.",
+   "D": "Errada. Não é esse o comando."
+  },
+  "em": "2026-12-29"
+ }
+}
