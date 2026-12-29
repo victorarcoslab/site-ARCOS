@@ -1,0 +1,202 @@
+{
+ "fabfdc556503-31": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Faltam as forças horizontais e os torques.",
+   "B": "Errada. Faltam as forças verticais e os torques.",
+   "C": "Errada. Todas as forças precisam se anular, não só um componente.",
+   "D": "Certa. Sem força e sem torque resultantes, o corpo não anda nem gira."
+  },
+  "em": "2026-12-29"
+ },
+ "fabfdc556503-32": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Nenhuma técnica elimina todos os efeitos colaterais.",
+   "B": "Errada. A aprovação da Anvisa não é automática.",
+   "C": "Certa. As nanopartículas levam o remédio ao alvo e controlam a liberação.",
+   "D": "Errada. Não há redução de 100% dos custos."
+  },
+  "em": "2026-12-29"
+ },
+ "fabfdc556503-33": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A dose deve ser a menor que ainda dá um bom exame. Ele recusa e registra.",
+   "B": "Errada. O termo assinado não autoriza dose desnecessária.",
+   "C": "Errada. A ordem médica não passa por cima da radioproteção.",
+   "D": "Errada. Mudar o exame sem avisar o médico não é ético."
+  },
+  "em": "2026-12-29"
+ },
+ "fabfdc556503-34": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Ela não acelera o relaxamento T2.",
+   "B": "Errada. A localização é feita pelos gradientes de campo.",
+   "C": "Errada. O contraste vem dos tempos T1 e T2 dos tecidos.",
+   "D": "Certa. O pulso precisa ter essa frequência para excitar os prótons."
+  },
+  "em": "2026-12-29"
+ },
+ "fabfdc556503-35": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 250 × 4 = 1.000, menor que o torque do peso.",
+   "B": "Certa. 40 × 35 = Fm × 4. Então Fm = 1.400 ÷ 4 = 350 N.",
+   "C": "Errada. 450 × 4 = 1.800, maior que 1.400.",
+   "D": "Errada. 550 × 4 = 2.200, muito acima."
+  },
+  "em": "2026-12-29"
+ },
+ "fabfdc556503-36": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A conta não dá 37 pontos por polegada.",
+   "B": "Errada. A conta não dá 60, e não se guarda em 12 bits.",
+   "C": "Certa. 38 cm são 14,96 polegadas. 1.024 ÷ 14,96 ≈ 68. Os 12 bits são guardados em 16.",
+   "D": "Errada. A resolução está certa, mas o arquivo usa 16 bits por pixel."
+  },
+  "em": "2026-12-29"
+ },
+ "fabfdc556503-37": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Conserta-se e investiga-se a causa, para melhorar a prevenção.",
+   "B": "Errada. Uma falha não obriga a trocar o aparelho.",
+   "C": "Errada. Sem investigar, a falha pode voltar.",
+   "D": "Errada. Não se culpa a equipe sem apurar."
+  },
+  "em": "2026-12-29"
+ },
+ "fabfdc556503-38": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Calibrar cuida da medida, não da contaminação.",
+   "B": "Errada. Só corrigir depois da falha não previne infecção.",
+   "C": "Errada. A responsabilidade não pode ser toda da enfermagem.",
+   "D": "Certa. O aparelho precisa poder ser desinfetado e ter as barreiras íntegras."
+  },
+  "em": "2026-12-29"
+ },
+ "fabfdc556503-39": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O NB-4 é para agentes sem tratamento disponível.",
+   "B": "Certa. Doença grave, tratável e transmitida pelo ar pede NB-3 e cabine de segurança.",
+   "C": "Errada. O NB-1 é para agentes que não causam doença em adultos sadios.",
+   "D": "Errada. O NB-2 é para risco moderado, sem foco na transmissão pelo ar."
+  },
+  "em": "2026-12-29"
+ },
+ "fabfdc556503-40": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A manutenção preventiva é necessária.",
+   "B": "Errada. O engenheiro também cuida da segurança radiológica.",
+   "C": "Errada. O aparelho deve ser testado antes de usar em pacientes.",
+   "D": "Certa. Testa, calibra e mantém a dose tão baixa quanto possível."
+  },
+  "em": "2026-12-29"
+ },
+ "fabfdc556503-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O EEG já mede várias regiões ao mesmo tempo.",
+   "B": "Certa. Repetindo o estímulo e tirando a média, a resposta pequena aparece no ruído.",
+   "C": "Errada. Os potenciais evocados não resolvem a baixa resolução espacial.",
+   "D": "Errada. O EEG também é usado em interfaces cérebro-computador."
+  },
+  "em": "2026-12-29"
+ },
+ "fabfdc556503-42": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a retroprojeção filtrada: o filtro tira o borrão antes de somar as projeções.",
+   "B": "Errada. A iterativa existe, mas a descrição foca na dose, não no método mais clássico.",
+   "C": "Errada. Fourier é uma ferramenta matemática, não o algoritmo pedido.",
+   "D": "Errada. Isso é forma de adquirir dados, não de reconstruir."
+  },
+  "em": "2026-12-29"
+ },
+ "fabfdc556503-43": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Junta encaixe barato e trocável, controle pelos nervos e sensação de toque.",
+   "B": "Errada. Tamanho padronizado não se ajusta bem à criança.",
+   "C": "Errada. Resina impressa não devolve o tato.",
+   "D": "Errada. Deixa de fora o feedback sensorial."
+  },
+  "em": "2026-12-29"
+ },
+ "fabfdc556503-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Medir movimento no tempo é o modo M.",
+   "B": "Errada. Picos verticais são do modo A, e não do B.",
+   "C": "Certa. No A, picos em um gráfico. No B, pontos de brilho que formam a imagem.",
+   "D": "Errada. O modo A não gera imagem 2D."
+  },
+  "em": "2026-12-29"
+ },
+ "fabfdc556503-45": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O treino ajuda no uso, mas não ajusta a medida.",
+   "B": "Errada. Corrigir falhas não garante a precisão.",
+   "C": "Certa. Calibrar é comparar com um padrão confiável.",
+   "D": "Errada. O teste elétrico cuida do risco de choque."
+  },
+  "em": "2026-12-29"
+ },
+ "fabfdc556503-46": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Eles são absorvidos, então não são permanentes.",
+   "B": "Errada. O valor citado é o de ser reabsorvível, não o de revestir metal.",
+   "C": "Certa. Sustentam o tecido novo e depois somem.",
+   "D": "Errada. Esses polímeros não são usados como condutores."
+  },
+  "em": "2026-12-29"
+ },
+ "fabfdc556503-47": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A hidroxiapatita deixa o material mais rígido, não mais flexível.",
+   "B": "Errada. Custo e tempo não são o ganho funcional.",
+   "C": "Certa. A hidroxiapatita é parecida com o osso e estimula seu crescimento.",
+   "D": "Errada. Liberar remédio não é a função principal dessa mistura."
+  },
+  "em": "2026-12-29"
+ },
+ "fabfdc556503-48": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A imagem comum não mostra ligações entre moléculas.",
+   "B": "Errada. Ela não mede a concentração do antibiótico.",
+   "C": "Errada. Contar é só parte. O ganho maior é ver cada célula.",
+   "D": "Certa. A turbidez dá um valor do conjunto. A imagem mostra o que cada célula faz."
+  },
+  "em": "2026-12-29"
+ },
+ "fabfdc556503-49": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A CFD simula fluidos, não a compressão do tecido.",
+   "B": "Certa. O método divide a mama em pequenas partes e calcula como cada uma se deforma.",
+   "C": "Errada. O PDI trata a imagem já pronta.",
+   "D": "Errada. Estatística não simula deformação."
+  },
+  "em": "2026-12-29"
+ },
+ "fabfdc556503-50": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O phantom não dispensa os medidores.",
+   "B": "Certa. Mede-se a dose sem expor ninguém e ajusta-se o exame.",
+   "C": "Errada. O foco não são testes mecânicos.",
+   "D": "Errada. A imagem 3D não é o ponto central da segurança."
+  },
+  "em": "2026-12-29"
+ }
+}
