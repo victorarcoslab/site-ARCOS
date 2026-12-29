@@ -72,6 +72,10 @@ O arquivo do lote é `questoes/v<lote>.json`. O número do lote nunca muda, porq
 
 Lotes de Medicina já incluídos: ENEM, só Natureza (v14 a v20, v22 e v48), FUVEST 2018 a 2020 e 2023 a 2025 (v49 a v51, v53 a v55), Unicamp 2021, 2022 e 2024 a 2027 (v56 a v62) e PUC-Campinas 2027 (v64 e v65). Os números v21, v23 a v47, v52 e v63 estão reservados a provas montadas que ficaram fora do site. O tema só lista questões conferidas; as pendentes contam no gabarito da prova, mas não entram no treino.
 
+## Prova nova de concurso
+
+Cadernos que não estão no acervo original entram em `provas-concursos.js`, um por linha, com número, gabarito, página e matéria de cada questão. O arquivo é carregado logo depois do acervo e só acrescenta cadernos a `ArcosData`. O id do lote são os 12 primeiros caracteres do sha256 do endereço da prova. Cada caderno também precisa de uma linha em `_redirects`: `/cadernos/<id>.pdf    <endereço>    200`. Questão anulada fica fora. Depois, rode `node ferramentas/enderecos.cjs`.
+
 ## Teste
 
 `node publicar.cjs && PDFJS=/caminho/pdfjs-dist node testes/leitor.cjs capturas`. As amostras do teste não são questões de prova e não vão para `public/`.

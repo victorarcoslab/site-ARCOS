@@ -1,0 +1,431 @@
+{
+"f0c60d5f9544-1": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "Sem pronome, o verbo não leva preposição: \"lembra tudo\".",
+"B": "Não se começa frase com pronome oblíquo.",
+"C": "Com pronome, falta a preposição: \"se lembra de tudo\".",
+"D": "Falta a preposição: \"De tudo o vovô se lembra\".",
+"E": "Certa. \"Lembrar-se\" pede a preposição de, e o pronome vem depois do verbo no início da frase."
+}
+},
+"f0c60d5f9544-2": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Snoopy não afirma; ele se pergunta.",
+"B": "Não há negação no pensamento.",
+"C": "Certa. \"Será que\" introduz uma hipótese sobre o que o avô viveu.",
+"D": "Ele não corrige nada do que foi dito.",
+"E": "Não fecha um raciocínio; levanta uma dúvida."
+}
+},
+"f0c60d5f9544-3": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Os militares consideram menos improvável que sejam aparelhos russos, chineses ou americanos.",
+"B": "Certa. O diretor do órgão argumentou que se deve manter uma atitude científica diante da questão.",
+"C": "A designação \"fenômenos aéreos não identificados\" não indica perigo de morte.",
+"D": "\"Provas extraordinárias\" é uma máxima citada pelo editorial, não a posição do Pentágono.",
+"E": "O Pentágono diz não haver evidência de extraterrestres."
+}
+},
+"f0c60d5f9544-4": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Quem não tem como descartar uma possibilidade admite que ela existe.",
+"B": "Ele não nega; diz que não pode descartar.",
+"C": "Admitir a possibilidade é diferente de tomá-la como fato.",
+"D": "Ele se posiciona ao admitir a possibilidade.",
+"E": "Não há crítica dele aos que acreditam."
+}
+},
+"f0c60d5f9544-5": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto liga a crença a uma série de TV, Arquivo X.",
+"B": "Certa. Os crédulos \"querem acreditar\", e a fábula \"segue em propulsão fantástica\".",
+"C": "O texto diz que a fábula segue forte.",
+"D": "A crítica é aos crédulos, não às pessoas em geral.",
+"E": "A ciência não tem convencido quem quer acreditar."
+}
+},
+"f0c60d5f9544-6": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "\"Dirimir\" não é controlar, nem \"pragmáticos\" é temerosos.",
+"B": "\"Remanescentes\" não são contundentes.",
+"C": "Certa. Dirimir é esclarecer, remanescente é o que resta, pragmático é objetivo e escrutínio é exame minucioso.",
+"D": "\"Remanescentes\" não são preocupantes, e escrutínio vai além de obter dados.",
+"E": "\"Dirimir\" não é coibir, e \"pragmáticos\" não são destemidos."
+}
+},
+"f0c60d5f9544-7": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "O primeiro \"como\" não indica resultado de algo.",
+"B": "O primeiro não é causa, e o segundo não compara.",
+"C": "No segundo caso, a oração com \"como\" é a causa, não o resultado.",
+"D": "Certa. O primeiro equivale a \"conforme professava\", e o segundo, a \"já que há quem acredite\".",
+"E": "O segundo não indica conformidade."
+}
+},
+"f0c60d5f9544-8": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. \"Isso\" é objeto direto. Com verbo terminado em som nasal, o pronome vira \"no\".",
+"B": "\"Lhe\" é usado para objeto indireto.",
+"C": "Não se começa frase com pronome oblíquo.",
+"D": "Depois de \"-em\", o pronome toma a forma \"no\", e não \"o\".",
+"E": "\"Lhe\" não serve para objeto direto nem pode abrir a frase."
+}
+},
+"f0c60d5f9544-9": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Não há crase antes de \"possíveis\" no plural sem artigo, e \"preferir\" pede \"a\", não \"do que\".",
+"B": "\"Uma a uma\" não leva crase, e se discorda de algo, não com algo.",
+"C": "Não há crase antes de \"todos\", e se comunica algo a alguém.",
+"D": "Certa. \"Próximas a\" e \"as instalações\" formam crase, e \"anseiam por\" está correto.",
+"E": "\"Argumentou\" não pede \"de\": \"argumentou que\"."
+}
+},
+"f0c60d5f9544-10": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "\"Evidências\" pede \"existem bastantes\".",
+"B": "Certa. \"Haver\" no sentido de existir fica no singular, e \"que acreditam\" concorda com \"pessoas\".",
+"C": "\"Mais de 140 casos\" pede \"registraram-se\" no plural.",
+"D": "\"Os Estados Unidos possuem\", e \"cabem as investigações constantes\".",
+"E": "O certo é \"norte-americanos dispõem\"."
+}
+},
+"f0c60d5f9544-11": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Os pedaços são 4 verdes, 5 azuis e 6 vermelhos, e a diferença não é 2.",
+"B": "Certa. O MDC de 120, 150 e 180 é 30 m. São 4 + 5 − 6 = 3 pedaços a mais.",
+"C": "4 é só o número de pedaços verdes.",
+"D": "5 é só o número de pedaços azuis.",
+"E": "6 é só o número de pedaços vermelhos."
+}
+},
+"f0c60d5f9544-12": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. A soma é 21 900. Com o menor x, os outros são x + 4 000 e x + 2 300: 3x + 6 300 = 21 900, e x = 5 200.",
+"B": "Com 5 300, a soma seria 22 200.",
+"C": "Com 5 400, a soma seria 22 500.",
+"D": "Com 5 500, a soma seria 22 800.",
+"E": "Com 5 600, a soma seria 23 100."
+}
+},
+"f0c60d5f9544-13": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "4 305 é o número de 2020: (10 907 − 2 297) ÷ 2.",
+"B": "4 480 não atende à soma e à diferença ao mesmo tempo.",
+"C": "5 455 é próximo da metade da soma, e ignora a diferença.",
+"D": "6 029 daria 4 878 em 2020, diferença de 1 151.",
+"E": "Certa. (10 907 + 2 297) ÷ 2 = 6 602."
+}
+},
+"f0c60d5f9544-14": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "84 + 5 = 89 não é múltiplo de 13.",
+"B": "84 + 6 = 90 não é múltiplo de 13.",
+"C": "Certa. O MMC de 12 e 14 é 84. O múltiplo seguinte de 13 é 91, e faltam 7.",
+"D": "84 + 8 = 92 não é múltiplo de 13.",
+"E": "84 + 9 = 93 não é múltiplo de 13."
+}
+},
+"f0c60d5f9544-15": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "20 e 41 dariam hipotenusa de cerca de 45,6 cm.",
+"B": "21 é a diferença entre os lados, não o menor.",
+"C": "22 e 43 dariam hipotenusa de cerca de 48,3 cm.",
+"D": "23 e 44 dariam hipotenusa de cerca de 49,6 cm.",
+"E": "Certa. 24² + 45² = 576 + 2 025 = 2 601 = 51²."
+}
+},
+"f0c60d5f9544-16": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "230 é perto do volume de uma só das pirâmides.",
+"B": "Certa. São 12 arestas de 10 cm. O volume é a base, 100, vezes a altura, 14, dividido por 3: cerca de 467 cm³.",
+"C": "700 divide por 2 em vez de 3.",
+"D": "1 050 não resulta da fórmula da pirâmide.",
+"E": "1 570 passa até do prisma de base 100 e altura 14, que tem 1 400 cm³."
+}
+},
+"f0c60d5f9544-17": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "85 minutos é pouco mais que os 70 que três sistemas levariam para a metade.",
+"B": "99 minutos também fica abaixo do necessário.",
+"C": "Certa. Três levam 140 min. Dois levam 140 × 3 ÷ 2 = 210. Para a metade, 105 min, ou 1 h 45.",
+"D": "125 minutos escoariam mais que a metade.",
+"E": "131 minutos também escoariam mais que a metade."
+}
+},
+"f0c60d5f9544-18": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "1 080 é quatro vezes a área: usa 66 m como soma de só parte dos lados.",
+"B": "540 é o dobro da área.",
+"C": "405 não corresponde a lados na razão de 6 para 5.",
+"D": "Certa. 2 × (6x + 5x) = 66 dá x = 3. Os lados são 18 m e 15 m, e a área, 270 m².",
+"E": "135 é a metade da área."
+}
+},
+"f0c60d5f9544-19": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "O avançado tem 20% e o fluente, 10%. É o dobro, 100% maior, e não 10%.",
+"B": "O gráfico não informa quem é fluente nos três idiomas ao mesmo tempo.",
+"C": "No francês o básico passa de 75%, bem mais que o intermediário.",
+"D": "O gráfico não cruza as respostas de uma mesma pessoa.",
+"E": "Certa. O básico tem 60% e os demais somam 40%. 60 é 50% maior que 40."
+}
+},
+"f0c60d5f9544-20": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "38% de 5 546 passa de 1 900.",
+"B": "Certa. 4 825 são 87%, então o total é cerca de 5 546. 38% disso dá cerca de 2 107.",
+"C": "2 150 corresponderia a quase 39% dos municípios.",
+"D": "2 400 corresponderia a mais de 43% dos municípios.",
+"E": "2 650 corresponderia a mais de 47% dos municípios."
+}
+},
+"f0c60d5f9544-21": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "O arquivo compactado não trava os originais.",
+"B": "O zip guarda cópias, que não somem com os originais.",
+"C": "Apagar o zip não apaga os originais.",
+"D": "Certa. O zip contém cópias independentes dos arquivos e pastas.",
+"E": "A compactação não muda os atributos dos originais."
+}
+},
+"f0c60d5f9544-22": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Quem recebe em cópia oculta vê o remetente, o assunto e o anexo, mas não os nomes postos em Cco.",
+"B": "Ricardo não foi posto em Para, e os nomes em Cco não aparecem.",
+"C": "A lista de Cco fica visível só para quem enviou.",
+"D": "Ricardo estava em Cco e não passa para o campo Para.",
+"E": "O remetente sempre aparece, e Ricardo não estava em Para."
+}
+},
+"f0c60d5f9544-23": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Há linhas que atendem aos dois critérios.",
+"B": "Certa. A é menor que 5 nas linhas 2, 5 e 6. Dessas, B é maior que 5 só nas linhas 2 e 6.",
+"C": "3 conta só o critério da coluna A.",
+"D": "8 conta só o critério da coluna B.",
+"E": "11 soma os dois critérios em separado: 3 + 8."
+}
+},
+"f0c60d5f9544-24": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Desagrupar mantém todas as guias abertas, inclusive a do LinkedIn.",
+"B": "Fechar o grupo fecha justamente essas duas guias.",
+"C": "Certa. Fechar o grupo Redes Sociais fecha Instagram e LinkedIn. Resta a guia do Google.",
+"D": "Desagrupar não fecha a guia do Instagram.",
+"E": "Desagrupar não fecha a guia do Google."
+}
+},
+"f0c60d5f9544-25": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "A direita é o ângulo zero.",
+"B": "Para cima são 90 graus.",
+"C": "Para baixo são 270 graus.",
+"D": "Centro não é direção.",
+"E": "Certa. O zero fica à direita e a contagem é anti-horária: 180 graus apontam para a esquerda."
+}
+},
+"f0c60d5f9544-26": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Levantamento topográfico não está entre as informações de referência desse estudo, e partido é da fase de projeto.",
+"B": "O item II está certo, mas o I inclui o levantamento topográfico.",
+"C": "O item I inclui o topográfico, e o II, sistemas construtivos com custos unitários.",
+"D": "Certa. O estudo de viabilidade parte dos levantamentos de dados e do programa. Produz metodologia, soluções alternativas e recomendações.",
+"E": "O item I está certo, mas sistemas construtivos e partido são de fases posteriores."
+}
+},
+"f0c60d5f9544-27": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "A norma de desempenho não remete o tamanho dos cômodos à NBR 9050 por ser mais exigente.",
+"B": "Ela não fixa dimensões mínimas de cômodos, nem como sugestão.",
+"C": "Não há dimensões mínimas obrigatórias de cômodos na norma.",
+"D": "Ela não traz famílias de cômodos com dimensões preferenciais.",
+"E": "Certa. A NBR 15575-1 sugere o mobiliário e a circulação por atividade essencial, e deixa livre o tamanho dos cômodos."
+}
+},
+"f0c60d5f9544-36": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. No separador absoluto, esgoto e chuva correm em redes distintas. No unitário, correm na mesma.",
+"B": "Não são nomes usados para esses sistemas.",
+"C": "Saneamento básico e ambiental são conceitos amplos, não tipos de rede.",
+"D": "Também não são denominações de tipos de rede de esgoto.",
+"E": "Convencional se opõe a condominial, por exemplo, e não ao sistema que mistura águas."
+}
+},
+"f0c60d5f9544-37": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Os limites da unidade são fixados no ato de criação também para a de uso sustentável.",
+"B": "Erra o item I e, no subsolo, a unidade de proteção integral se define no ato de criação.",
+"C": "No item II, a unidade de proteção integral não deixa o subsolo para o plano de manejo.",
+"D": "Certa. É o art. 6º do Decreto 4.340/2002 para o subsolo. O ato de criação já traz os limites de qualquer unidade.",
+"E": "O subsolo da unidade de proteção integral é definido no ato de criação."
+}
+},
+"f0c60d5f9544-38": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "A elipse não é a forma de uma corrente pendurada.",
+"B": "Certa. Corrente presa pelas pontas forma a catenária. Invertida, ela trabalha só à compressão.",
+"C": "Tangente é uma reta ou uma função, não essa curva.",
+"D": "A hipérbole aparece em outras superfícies de Gaudí, mas não resulta da corrente pendurada.",
+"E": "No arco de circunferência surgem flexões, pois ele não segue a linha das cargas."
+}
+},
+"f0c60d5f9544-39": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "É estaca, portanto fundação profunda, ou indireta. O tubo é cravado, sem escavar.",
+"B": "Não é direta, e o bulbo dá resistência de ponta.",
+"C": "Certa. É a estaca Franki: concretada no local, com atrito lateral e base alargada em bulbo que resiste na ponta.",
+"D": "Não é pré-moldada: o concreto é lançado dentro do tubo.",
+"E": "Uma fundação não é direta e indireta ao mesmo tempo."
+}
+},
+"f0c60d5f9544-41": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "3,0 m³ não alcança a soma: laje, vigas e pilares dão 3,104 m³.",
+"B": "Certa. Laje: 1,549. Vigas abaixo da laje: 16,8 m × 0,20 × 0,32 = 1,075. Pilares: 0,48. A soma, 3,104, arredonda para 3,1.",
+"C": "3,3 supera a soma: a espessura da laje deve ser descontada da altura das vigas.",
+"D": "3,4 é o que dá ao contar as vigas com 40 cm de altura, repetindo a laje.",
+"E": "3,5 soma também os cantos das vigas mais de uma vez."
+}
+},
+"f0c60d5f9544-42": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Usa 3,0 m³ de concreto.",
+"B": "Certa. 3,1 × 80 = 248,0 kg de aço e 3,1 × 12 = 37,2 m² de fôrmas.",
+"C": "Usa 3,4 m³ de concreto.",
+"D": "Usa 3,5 m³ de concreto.",
+"E": "Usa 3,6 m³ de concreto."
+}
+},
+"f0c60d5f9544-43": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "R$ 6.392,00 é o custo de 3,4 m³ sem BDI.",
+"B": "R$ 7.332,00 parte de 3,0 m³ de concreto.",
+"C": "Certa. 868 + 1.984 + 2.976 = 5.828. Com 30%, R$ 7.576,40.",
+"D": "R$ 8.065,60 parte de um volume próximo de 3,3 m³.",
+"E": "R$ 8.309,60 parte de 3,4 m³."
+}
+},
+"f0c60d5f9544-44": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O art. 115, § 4º, exige a licença prévia antes da divulgação do edital quando o licenciamento cabe à Administração.",
+"B": "A lei fixa como limite a divulgação do edital, e não a consulta pública.",
+"C": "A exigência legal é da licença prévia, em momento anterior ao contrato.",
+"D": "A licença de operação vem depois da obra pronta.",
+"E": "A licença de operação não existe antes de a obra ser feita."
+}
+},
+"f0c60d5f9544-45": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "A norma tem procedimento próprio e não remete a códigos sanitários.",
+"B": "A comparação com o código sanitário não faz parte do método.",
+"C": "Os procedimentos são o simplificado e a simulação, sem os códigos locais.",
+"D": "Falta a simulação, obrigatória quando o simplificado não é atendido.",
+"E": "Certa. Avaliam-se os ambientes de permanência prolongada. Se o simplificado não é atendido, faz-se a simulação."
+}
+},
+"f0c60d5f9544-46": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "A potência é da fonte, e a questão trata da persistência do som na sala.",
+"B": "Certa. Reverberação é a permanência do som refletido. Orquestra pede tempo maior, e fala, menor.",
+"C": "Isolamento impede a passagem do som entre ambientes.",
+"D": "Massa-mola-massa é princípio de isolamento, não de absorção.",
+"E": "Transmitância trata do som que atravessa as paredes."
+}
+},
+"f0c60d5f9544-49": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "A grade regular é matricial, e a malha triangular não é fractal.",
+"B": "As duas são digitais, e nenhuma é fractal.",
+"C": "As duas são digitais: guardam coordenadas numéricas.",
+"D": "Certa. A grade regular é uma matriz de valores. A triangular guarda pontos com coordenadas e ligações, estrutura vetorial.",
+"E": "A malha triangular é digital, não analógica."
+}
+},
+"f0c60d5f9544-50": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "18 m daria inclinação de 8,33%, aceita só em segmentos com desnível de até 0,80 m.",
+"B": "20 m daria 7,5%, também limitada a desnível de 0,80 m por segmento.",
+"C": "25,20 m daria quase 6%, e acima de 5% o desnível por segmento é de até 1,00 m.",
+"D": "26 m daria 5,8%, com o mesmo limite de 1,00 m.",
+"E": "Certa. Vencer 1,50 m em um só segmento exige inclinação de até 5%: 1,50 ÷ 0,05 = 30 m."
+}
+}
+}
