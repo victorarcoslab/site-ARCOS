@@ -1,0 +1,492 @@
+{
+"v80-1": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. As três são adquiridas ao engolir ovos ou cistos que ficam em verduras mal lavadas.",
+"B": "O amarelão entra pela pele do pé descalço. Elefantíase e leishmaniose são transmitidas por mosquitos.",
+"C": "Giardíase e cólera podem vir de verdura contaminada, mas a febre amarela é transmitida por mosquito.",
+"D": "A esquistossomose vem de larvas na água que furam a pele, e a tripanossomíase, do barbeiro. Só a enterobiose vem de ovos engolidos."
+}
+},
+"v80-2": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O alimento conta: perto do Equador há mais plantas o ano todo, e isso sustenta mais espécies.",
+"B": "A luz conta: as baixas latitudes recebem mais sol, o que aumenta a produção das plantas.",
+"C": "O clima conta: o calor e a umidade dos trópicos favorecem os insetos.",
+"D": "Certa. A proporção de oxigênio no ar é quase a mesma em todo o planeta, cerca de 21%. Ela não explica a diferença entre latitudes."
+}
+},
+"v80-3": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O texto não fala em fabricar aminoácidos. A ureia retida serve para manter o sangue concentrado.",
+"B": "Eles excretam ureia, e não ácido úrico. E ácido úrico é próprio de aves, répteis e insetos, para economizar água.",
+"C": "Certa. Com o corpo mais concentrado que o mar, a água entra por osmose. O excesso sai pela urina.",
+"D": "Isso acontece com os peixes ósseos marinhos, menos concentrados que o mar. Nos cartilaginosos a água entra."
+}
+},
+"v80-4": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Pais normais com filhos doentes mostram herança recessiva, e o doente precisa ser homozigoto. O problema é um aminoácido, e não lipídio.",
+"B": "Certa. A doença é recessiva, logo o doente tem os dois alelos iguais. A fenilalanina vem das proteínas, que precisam ser controladas.",
+"C": "O heterozigoto é normal. E comer muita proteína aumentaria a fenilalanina no corpo.",
+"D": "O heterozigoto não tem a doença, e os lipídios não contêm fenilalanina."
+}
+},
+"v80-5": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O ácido abscísico impede a germinação, e o hormônio I atua nela. A citocinina retarda a queda das folhas, e o IV atua no desfolhamento.",
+"B": "O etileno amadurece frutos e derruba folhas, e o III não chega ao desfolhamento. A citocinina não provoca queda de folhas.",
+"C": "O hormônio típico da germinação é a giberelina, e não a citocinina. E o IV, que amadurece o fruto e derruba as folhas, é o etileno.",
+"D": "Certa. A giberelina quebra a dormência da semente, auxina e citocinina atuam no crescimento, e o etileno amadurece frutos e derruba folhas."
+}
+},
+"v80-6": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "É dez vezes menor que o certo. O comprimento de 5 cm vale 0,05 m, e não 0,5 m.",
+"B": "Certa. f = 340 ÷ 0,05 = 6800 Hz. Uma oitava abaixo é a metade: 3400 Hz.",
+"C": "É a frequência da própria onda. Faltou dividir por 2 para descer a oitava.",
+"D": "É o dobro de 6800, ou seja, uma oitava acima."
+}
+},
+"v80-7": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Faltou inverter a conta das polias móveis: elas aumentam a carga que o cabo sustenta, em vez de diminuí-la.",
+"B": "Com M = 600 kg, o cabo teria 6000 ÷ 4 = 1500 N, e a viga precisa de 2500 N para não girar.",
+"C": "Certa. No apoio: 500 × 6 + 1000 × 2 = T × 2, e T = 2500 N. Cada polia móvel dobra a força: 2500 × 4 = 10000 N, ou seja, M = 1000 kg.",
+"D": "2500 é a força no cabo, em newtons. Não é a massa pendurada."
+}
+},
+"v80-8": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. A carga é 30960 – 12000 = 18960 kg. A densidade é 1,58 ÷ 2 = 0,79 g/mL, ou 790 kg/m³, e o volume dá 24 m³. Com área 3 × 1² = 3 m², o comprimento é 8 m.",
+"B": "Com 10 m caberiam 30 m³, ou 23700 kg de combustível. A carga é de 18960 kg.",
+"C": "Com 12 m caberiam 36 m³, ou 28440 kg de combustível. A carga é de 18960 kg.",
+"D": "Com 15 m caberiam 45 m³, ou 35550 kg, mais do que o caminhão cheio pesa."
+}
+},
+"v80-9": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "É menos da metade do necessário: cada segundo pede 10,8 calorias, ou cerca de 45 joules.",
+"B": "25 é a variação de temperatura, em graus, e não a potência.",
+"C": "Certa. 1,5 L de ar tem 1,8 g. Por segundo: 1,8 × 0,24 × 25 = 10,8 cal, e 10,8 × 4,2 ≈ 45 J. São 45 W.",
+"D": "Só se chegaria perto disso se o ar aquecesse 33 ºC. Ele vai de 5 a 30, ou seja, 25 ºC."
+}
+},
+"v80-10": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Com 0,2 N o produto das correntes seria 100 mil. Ele é 250 × 1000 = 250 mil.",
+"B": "Com 0,3 N o produto das correntes seria 150 mil. Ele é 250 mil.",
+"C": "Com 0,4 N o produto das correntes seria 200 mil. Ele é 250 mil.",
+"D": "Certa. As áreas são 3 e 12 mm², e as resistências, 8 e 2 mΩ. As correntes são 250 A e 1000 A. Força: 2 × 10⁻⁷ × 250 × 1000 × 1 ÷ 0,1 = 0,5 N."
+}
+},
+"v80-11": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Há cidades globais também em países em desenvolvimento, como São Paulo e Cidade do México.",
+"B": "Certa. O texto fala em concentração do “controle econômico”: são cidades de comando, com bancos, sedes de empresas e pesquisa.",
+"C": "População grande define megacidade. A cidade global se define pelo poder na economia.",
+"D": "Elas estão no topo da rede urbana, com influência mundial. Centro sub-regional é um nível bem mais baixo."
+}
+},
+"v80-12": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "A I está certa, mas a IV não: o Brexit foi apoiado por quem queria menos imigração, e não mais facilidade.",
+"B": "A II está certa, mas a III não: a Europa vinha endurecendo as regras e fechando fronteiras, sobretudo para quem não tem documentos.",
+"C": "Certa. A Alemanha tem o maior número de pedidos no mapa. O governo os aceitou apesar da xenofobia, também porque a população envelhece e falta mão de obra.",
+"D": "As duas estão erradas: nem a Europa nem o Reino Unido estavam facilitando a entrada."
+}
+},
+"v80-13": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O texto fala de um rio de vapor em movimento, e não do efeito estufa. E a evapotranspiração ocorre em qualquer área com plantas e água.",
+"B": "O nome está certo, mas o caminho não. O vapor segue para os Andes e desce para o Centro-Oeste, o Sudeste e o Sul, e não para a Zona da Mata.",
+"C": "Certa. O vapor nasce no Atlântico, perto do Equador, e “ganha corpo” com a umidade que a floresta devolve ao ar.",
+"D": "O fluxo não vai para o sertão nordestino. Desvia nos Andes e segue para o sul."
+}
+},
+"v80-14": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "É o contrário: os limites dos complexos cortam estados, porque seguem a história e a economia.",
+"B": "A divisão do IBGE usa também dados sociais e econômicos, além dos naturais. Ela não parte da ideia de afastar a sociedade.",
+"C": "O fim da divisão do IBGE é produzir estatísticas e orientar o planejamento do país, e não o planejamento urbano.",
+"D": "Certa. Os três complexos, propostos por Pedro Geiger, reúnem áreas pela formação histórica e pela economia, sem se prender às divisas dos estados."
+}
+},
+"v80-15": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. A foto I mostra os morros arredondados, em “meia laranja”, que dão nome aos Mares de Morros.",
+"B": "O nome está certo, mas o Cerrado tem estação seca marcada, fica sobretudo no Centro-Oeste e é muito explorado pela agropecuária.",
+"C": "O nome está certo, mas a vegetação original é a Mata Atlântica, com árvores altas. O risco ali é a erosão, e não a desertificação.",
+"D": "No Cerrado chove no verão, e maio a julho é a seca. O relevo é de planaltos, e ali nascem grandes rios."
+}
+},
+"v80-16": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "O caminho foi o inverso: o saber veio de Bizâncio e do mundo muçulmano para a Europa.",
+"B": "Certa. O primeiro texto fala das traduções do grego e do árabe para o latim. O segundo mostra Avicena, um muçulmano que estudou e ampliou esse saber.",
+"C": "Os textos falam de traduções de livros, e não de mestres bizantinos que vinham ensinar.",
+"D": "Nenhum dos textos fala de epidemias, e elas não tinham acabado no Oriente."
+}
+},
+"v80-17": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "O nazismo era antissemita, mas nada nesta cena mostra a perseguição aos judeus.",
+"B": "Certa. O uniforme mostra o militarismo, o globo nas mãos mostra o desejo de expansão, e a brincadeira com o mundo mostra o irracionalismo.",
+"C": "O nazismo era anticomunista, mas a cena não traz nenhum sinal disso.",
+"D": "O nazismo combatia o liberalismo, em vez de defendê-lo."
+}
+},
+"v80-18": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "As Cortes e a Revolução do Porto são de 1820, cinco anos depois.",
+"B": "Em 1815 Napoleão já estava derrotado, e não havia avanço francês nas Américas a impedir.",
+"C": "A elite do Nordeste dependia da escravidão e não queria aboli-la. A revolta republicana de Pernambuco foi em 1817.",
+"D": "Certa. O Congresso de Viena buscava restaurar as dinastias legítimas. Com o Brasil como reino, os Bragança governavam do Rio sem parecer uma corte em colônia."
+}
+},
+"v80-20": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O quadro mostra golpe após golpe, o oposto de estabilização.",
+"B": "A América Central aparece com golpes e ditaduras, na Guatemala e na Nicarágua. E no Sul quem tomou o poder foram militares, e não civis.",
+"C": "Os Estados Unidos apoiaram golpes, como na Guatemala, e lutaram contra o governo da Nicarágua. Não lideraram só a volta da democracia.",
+"D": "Certa. O quadro reúne golpes militares, presidentes derrubados e a ação dos Estados Unidos, tanto na queda de Arbenz quanto na política de Carter."
+}
+},
+"v80-21": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Está no texto: “the hottest year EVER recorded”.",
+"B": "Está no texto: “a record high for the third year in a row”.",
+"C": "Está no texto: 0,94 ºC acima da média do século XX (“above the 20th-century average”).",
+"D": "Certa. Quem culpa a atividade humana são “experts”, sem nome. A agência americana é citada só pela medida da temperatura."
+}
+},
+"v80-22": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Ele ainda tinha nove tentativas: “You have 9 attempts left”.",
+"B": "Certa. O programa disse que os olhos estavam fechados, mas a foto os mostra abertos. A notícia lembra que o rapaz é de origem asiática.",
+"C": "A foto cumpria o critério, pois os olhos estão abertos. Quem errou foi o programa.",
+"D": "A verificação de segurança só aparece depois da décima tentativa. Não foi o motivo da recusa."
+}
+},
+"v80-23": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O uso contra o câncer é só uma possibilidade: “it could be leveraged”. Ninguém ainda trata câncer com a luz azul.",
+"B": "O estudo não comparou tratamentos. As duas luzes ativaram as células, e a azul foi preferida por ser mais segura e ir mais fundo.",
+"C": "Certa. O texto diz que o estudo saiu no “start of yet another sun-starved winter” e que o sol pode reforçar a imunidade.",
+"D": "O texto não cita a vitamina D. Fala do movimento das células T."
+}
+},
+"v80-24": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Como a Terra é esférica, “it is impossible to produce an accurate flat image”.",
+"B": "“Burnt into your retinas” é modo de dizer que a imagem é muito conhecida. O texto não fala em mudá-la.",
+"C": "O problema é passar a esfera para o plano. O texto não fala em fronteiras exatas.",
+"D": "Isso é verdade na cartografia, mas o texto não compara um país com outro."
+}
+},
+"v80-25": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. A professora pede a redação tradicional, e o aluno acha óbvio que ela leia tudo no Twitter dele. O humor vem dessa diferença de gerações.",
+"B": "A tarefa está sendo passada naquele momento, na volta às aulas. Ele ainda não deixou de fazê-la.",
+"C": "O aluno não reclama de tema repetido. Diz só que a resposta já está no Twitter.",
+"D": "A charge não mostra textos piores. O aluno, aliás, escreve na rede social."
+}
+},
+"v80-26": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "O 550 não está em R: tem dois algarismos 5 e é par.",
+"B": "Certa. 972 tem 3 algarismos distintos e é par. 1234 não tem 3 algarismos nem o 5. 500 tem exatamente um 5.",
+"C": "O 1234 não está em P, pois tem quatro algarismos.",
+"D": "O 115 não está em Q, pois tem exatamente um 5. E o 550 não está em R."
+}
+},
+"v80-27": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O maior divisor comum de 120, 180 e 252 é 12. Cada grupo fica com 10, 15 e 21 alunos das três escolas.",
+"B": "120 não se divide por 23 sem sobra: 23 × 5 = 115.",
+"C": "46 é o número de alunos em cada grupo (10 + 15 + 21), e não o de grupos.",
+"D": "120 não se divide por 69 em partes inteiras."
+}
+},
+"v80-28": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Com n pessoas a média é 2n + 33 e a soma, n(2n + 33). Quem entra por último tem 4n + 31 anos, e 4n + 31 = 83 dá n = 13.",
+"B": "O 15º a entrar teria 4 × 15 + 31 = 91 anos.",
+"C": "O 17º a entrar teria 4 × 17 + 31 = 99 anos.",
+"D": "O 19º a entrar teria 4 × 19 + 31 = 107 anos."
+}
+},
+"v80-29": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Os 8 adultos ocupam as cadeiras de 8! modos, e o bebê escolhe um entre 8 colos.",
+"B": "9! seria para nove pessoas em nove cadeiras. O bebê não ocupa cadeira.",
+"C": "8 elevado a 8 deixaria o mesmo adulto em mais de uma cadeira.",
+"D": "8 elevado a 9 também permite repetir adultos nas cadeiras."
+}
+},
+"v80-30": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Os elementos não se cancelam. Só a diagonal já soma 1 + 6 + 15 = 22.",
+"B": "Fica abaixo da própria diagonal, que soma 22. Os outros termos ainda acrescentam 6.",
+"C": "7 é a soma só de 1 e 6, os dois primeiros da diagonal. Faltam os demais termos.",
+"D": "Certa. T tem linhas (1, 0, –1), (0, 6, 5) e (0, 0, 15). Então A·T = (–1, 6, 21), e vezes Aᵗ dá 1 + 6 + 21 = 28."
+}
+},
+"v80-31": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Falta uma parte. Só o triângulo ABD já tem 8 × 6 ÷ 2 = 24.",
+"B": "24 é a área do triângulo ABD. Falta o triângulo BCD, que tem 4 × 2 ÷ 2 = 4.",
+"C": "Certa. g: y = x – 4 e f: y = –x + 8, que se cruzam em B(6, 2). O triângulo ABE tem 12 × 6 ÷ 2 = 36, e tirando o triângulo CDE, de 8, sobram 28.",
+"D": "32 é a área do triângulo que f forma com os eixos (8 × 8 ÷ 2). Falta tirar o pedaço à direita de BC, que tem 4."
+}
+},
+"v80-32": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "CE² seria 18 + 16 = 34, mas CE mede 6 e o quadrado é 36.",
+"B": "Certa. BE² = 9 + 64 – 24 = 49, e BE = 7. A área 7 × CE × 0,5 ÷ 2 = 10,5 dá CE = 6. No triângulo reto, DE² = 36 – 16 = 20.",
+"C": "CE² seria 22 + 16 = 38, mas CE mede 6 e o quadrado é 36.",
+"D": "CE² seria 24 + 16 = 40, mas CE mede 6 e o quadrado é 36."
+}
+},
+"v80-33": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Isso diria que s está dentro de α. Ela pode estar fora dos dois planos e ainda ser paralela a r.",
+"B": "A reta t corta β no ponto P, logo a interseção não é vazia.",
+"C": "P está em r, e r está nos dois planos. Então P também está em α.",
+"D": "Certa. O ponto P está em r e também em t. As duas retas têm, então, pelo menos esse ponto em comum."
+}
+},
+"v80-34": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Com b = 2a, vinda da raiz –2, o produto 4 daria a = √2. O V passaria por (2; 5,7), e não por (2, 8).",
+"B": "O produto 6 daria a = √3, e a altura em x = 2 seria 6,9, e não 8.",
+"C": "Certa. As raízes de g são –2 e 6, e o vértice é (2, 8). O V zera em –2, logo b = 2a. Em x = 2, |4a| = 8 dá a = ±2 e b = ±4, com o mesmo sinal. O produto é 8.",
+"D": "O produto 10 daria a = √5, e a altura em x = 2 seria 8,9, e não 8."
+}
+},
+"v80-35": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Fica 2 acima do certo: P(3) = –2 × 9 + 3 + 6 = –9.",
+"B": "Certa. P(–1) = 3, P(0) = 6 e P(1) = 5 dão P(x) = –2x² + x + 6. Então P(3) = –18 + 3 + 6 = –9.",
+"C": "A parábola é voltada para baixo e já caiu de 6 para 5 entre 0 e 1. Em 3 ela está negativa.",
+"D": "Tem o valor certo com o sinal trocado: –18 + 9 = –9."
+}
+},
+"v80-36": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "A II está errada: [SO₃]² = 280 × 0,1 × 0,01² = 0,0028, e a concentração é cerca de 0,05 mol/L.",
+"B": "A I está errada: a reação libera calor, e no frio a constante aumenta. A III está certa.",
+"C": "A IV está certa, mas a I não: a 200 ºC a constante é maior que 280.",
+"D": "Certa. Menos volume favorece o lado com menos gás (2 mols contra 3), sem mudar a constante. E o enxofre passa de +4 a +6: perde elétrons e age como redutor."
+}
+},
+"v80-37": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "A amônia também é básica, e base não neutraliza base. E tem cheiro forte.",
+"B": "O nitrato de potássio é um sal neutro. Ele não reage com as aminas.",
+"C": "O hidróxido de sódio é base forte. As aminas, que são bases, não reagem com ele.",
+"D": "Certa. As aminas são bases. O ácido sulfúrico as transforma em sais de amônio, que ficam na água e não têm cheiro."
+}
+},
+"v80-38": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "O neônio tem Z = 10, e 97 + 10 = 107, e não 117. A massa também ficaria curta.",
+"B": "Certa. Massa: 293 + 4 – 249 = 48. Prótons: 117 – 97 (berquélio) = 20, que é o cálcio.",
+"C": "A massa 48 está certa, mas o titânio tem 22 prótons e formaria o elemento 119.",
+"D": "O ródio tem 45 prótons e massa 103, muito acima dos 20 prótons e da massa 48 que faltam."
+}
+},
+"v80-39": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. 100 de C₄H₁₀ dão 400 de carbono e 500 de H₂O. O oxigênio soma 1000 átomos, e sobram 500 para CO e CO₂. De x + y = 400 e x + 2y = 500 sai CO₂ = 100 e CO = 300: relação 3.",
+"B": "Com relação 2, CO seria 267 e CO₂, 133. Gastariam 533 de oxigênio, e só há 500.",
+"C": "Com partes iguais, 200 e 200, gastariam 600 de oxigênio, e só há 500.",
+"D": "Com relação 1/2, CO seria 133 e CO₂, 267. Gastariam 667 de oxigênio, e só há 500."
+}
+},
+"v80-40": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. A contagem dá C₁₄H₁₉NO₂. E o carbono que liga os dois anéis e o grupo éster tem quatro ligantes diferentes, logo é quiral.",
+"B": "A II está errada: 0,020 g ÷ 233 g/mol ≈ 8,6 × 10⁻⁵ mol, mais que 1,0 × 10⁻⁵.",
+"C": "A IV está errada: o grupo é –COO–CH₃, um éster, e não ácido carboxílico.",
+"D": "A III está certa, mas a IV troca éster por ácido carboxílico."
+}
+},
+"v80-41": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "É o contrário: o poeta duvida de que a poesia dure. “O tempo esqueceu minha incerta medalha.”",
+"B": "O soneto clássico é uma escolha de Claro Enigma, e não sinal de má qualidade.",
+"C": "O legado é tudo o que ele deixaria ao país. E do canto radioso ele diz que não deixará nenhum.",
+"D": "Certa. É um soneto com versos de doze sílabas, forma cara aos parnasianos. O último verso, que lembra “No meio do caminho”, fecha com chave de ouro."
+}
+},
+"v80-42": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "A tese é a oposta: Jacinto, cercado de máquinas em Paris, vive entediado e só fica feliz na serra.",
+"B": "Em Paris ele não era feliz: vivia aborrecido com tantas máquinas. A plenitude só vem no campo.",
+"C": "O romance tem uma segunda metade inteira em Tormes, onde Jacinto vive em contato com a natureza.",
+"D": "Certa. Zé Fernandes gosta da serra, Jacinto defende a cidade. É o amigo narrador que o acompanha e o ajuda a mudar."
+}
+},
+"v80-43": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. É o que não se pode afirmar: o trecho descreve cabelos, lábios, hálito e pés. Fala do corpo e da beleza, e não da alma ou da psicologia.",
+"B": "Pode-se afirmar: ela é “mais” que a graúna e a ema, e nem o mel a iguala. As comparações a idealizam.",
+"C": "Pode-se afirmar: as imagens e o ritmo aproximam o romance de um poema em prosa.",
+"D": "Pode-se afirmar: ela é descrita por fora, comparada com animais e plantas da mata."
+}
+},
+"v80-44": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Aconteceu: Brás Cubas o encontra como mendigo, no Passeio Público, e depois do abraço dá pela falta do relógio.",
+"B": "Aconteceu: com a herança do tio de Barbacena, ele escreve ao amigo e manda um relógio novo.",
+"C": "Certa. É a afirmação errada: ele cria o Humanitismo, mas não fica famoso. Queima o manuscrito e morre louco, sem reconhecimento.",
+"D": "Aconteceu: ele volta doido de Minas e morre em casa de Brás Cubas, repetindo que a dor é uma ilusão."
+}
+},
+"v80-45": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Não é só com frases nominais e gerúndios: há verbos como “balançam”, “bate”, “dança” e “vai”.",
+"B": "Certa. As quadras cantadas têm versos de sete sílabas, e a prosa segue ritmo parecido: “Boi bem bravo, bate baixo” tem sete, e “As ancas balançam” tem cinco.",
+"C": "As aliterações em “b”, “d” e “v” criam a música do trecho, em vez de impedi-la.",
+"D": "As quadras são cantadas pelos vaqueiros e fazem parte da cena. Não quebram o conto nem o pioram."
+}
+},
+"v80-46": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "As perguntas não têm enfeites de linguagem, e não se espera resposta imediata de ninguém.",
+"B": "Certa. A pergunta retórica dispensa resposta: serve para chamar a atenção do leitor e fazê-lo pensar no sigilo.",
+"C": "Os assuntos são, sim, questionados. E o leitor não é chamado a mandar resposta ao jornal.",
+"D": "O texto não pede que o leitor escreva ao jornal."
+}
+},
+"v80-47": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O texto não proíbe responder a pacientes por aplicativo. Diz como fazer isso.",
+"B": "O texto não trata de saber usar o aplicativo. Trata de não expor o paciente.",
+"C": "Certa. “Entre as exceções, figura o Alerta do Cremesp”: o médico pode orientar por aplicativo o paciente que já conhece, sem expô-lo em grupos.",
+"D": "O texto rejeita a ideia de reduzir a quebra de sigilo a “simples liberdade de expressão”."
+}
+},
+"v80-48": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "O trecho não suaviza nada. As aspas em “inocentemente” mostram crítica.",
+"B": "Certa. O comentário entre travessões, com “inocentemente” entre aspas, é irônico: o autor não acredita na inocência de quem repassa.",
+"C": "É o contrário: a ironia leva o leitor a desconfiar dessa inocência.",
+"D": "O texto defende o sigilo, e não a divulgação de assuntos médicos."
+}
+},
+"v80-49": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "O texto não dá direito de romper o sigilo “independentemente da causa”. Exige motivo justo, dever legal ou consentimento.",
+"B": "Certa. São a confidencialidade (partilhar com quem interessa e convém), a privacidade (guardar para si) e o compromisso do sigilo.",
+"C": "Falta a confidencialidade, que é o primeiro plano. E o juramento só reforça o sigilo.",
+"D": "O texto valoriza a privacidade, em vez de rejeitá-la, e admite exceções ao sigilo."
+}
+},
+"v80-50": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. “Mesmo” inclui as pessoas públicas, “Daí” tira uma decorrência, “acima de” dá prioridade e “Por conseguinte” traz a consequência.",
+"B": "“Mesmo” não indica fatos ao mesmo tempo, e “Por conseguinte” é consequência, e não oposição.",
+"C": "“Acima de” não indica lugar aqui, e sim o que vale mais. E “Por conseguinte” não é contradição.",
+"D": "“Mesmo” não compara, “Daí” não opõe, e “acima de” não é concessão."
+}
+}
+}
