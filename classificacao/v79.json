@@ -1,0 +1,252 @@
+{
+"v79-1": {
+"tema": "bio",
+"assunto": "Evolução convergente",
+"dificuldade": "Fácil"
+},
+"v79-2": {
+"tema": "bio",
+"assunto": "Sistema ABO e fenótipo Bombaim",
+"dificuldade": "Média"
+},
+"v79-3": {
+"tema": "bio",
+"assunto": "Espécie-chave e diversidade",
+"dificuldade": "Média"
+},
+"v79-4": {
+"tema": "bio",
+"assunto": "Doenças transmitidas pelo Aedes aegypti",
+"dificuldade": "Fácil"
+},
+"v79-5": {
+"tema": "bio",
+"assunto": "Vírus: papel do RNA",
+"dificuldade": "Média"
+},
+"v79-6": {
+"tema": "qui",
+"assunto": "Funções orgânicas e cadeias (THC)",
+"dificuldade": "Média"
+},
+"v79-7": {
+"tema": "qui",
+"assunto": "Densidade e efusão de gases",
+"dificuldade": "Fácil"
+},
+"v79-8": {
+"tema": "qui",
+"assunto": "Lei de Hess",
+"dificuldade": "Média"
+},
+"v79-9": {
+"tema": "qui",
+"assunto": "Cinética: temperatura e energia de ativação",
+"dificuldade": "Média"
+},
+"v79-10": {
+"tema": "qui",
+"assunto": "Estequiometria com pureza",
+"dificuldade": "Média"
+},
+"v79-11": {
+"tema": "mat",
+"assunto": "Conjuntos",
+"dificuldade": "Fácil"
+},
+"v79-12": {
+"tema": "fin",
+"assunto": "Juros simples e parcelas iguais",
+"dificuldade": "Média"
+},
+"v79-13": {
+"tema": "mat",
+"assunto": "Inequação do 2º grau",
+"dificuldade": "Média"
+},
+"v79-14": {
+"tema": "prob",
+"assunto": "Probabilidade em duas etapas",
+"dificuldade": "Fácil"
+},
+"v79-15": {
+"tema": "mat",
+"assunto": "Sistema linear",
+"dificuldade": "Média"
+},
+"v79-16": {
+"tema": "mat",
+"assunto": "Raízes de polinômio",
+"dificuldade": "Média"
+},
+"v79-17": {
+"tema": "mat",
+"assunto": "Média aritmética",
+"dificuldade": "Fácil"
+},
+"v79-18": {
+"tema": "geom",
+"assunto": "Potência de ponto e lei dos cossenos",
+"dificuldade": "Difícil"
+},
+"v79-19": {
+"tema": "geom",
+"assunto": "Pirâmide e prisma inscrito",
+"dificuldade": "Média"
+},
+"v79-20": {
+"tema": "geom",
+"assunto": "Circunferência e distância de ponto a reta",
+"dificuldade": "Média"
+},
+"v79-21": {
+"tema": "ele",
+"assunto": "Força entre fios paralelos",
+"dificuldade": "Fácil"
+},
+"v79-22": {
+"tema": "fis",
+"assunto": "Lente convergente e espelho côncavo",
+"dificuldade": "Média"
+},
+"v79-23": {
+"tema": "fis",
+"assunto": "Transformação isotérmica",
+"dificuldade": "Média"
+},
+"v79-24": {
+"tema": "fis",
+"assunto": "Plano inclinado com atrito",
+"dificuldade": "Média"
+},
+"v79-25": {
+"tema": "ele",
+"assunto": "Potência elétrica e calorimetria",
+"dificuldade": "Média"
+},
+"v79-26": {
+"tema": "geo",
+"assunto": "Regiões do meio técnico-científico-informacional",
+"dificuldade": "Média"
+},
+"v79-27": {
+"tema": "geo",
+"assunto": "Acordo de Paris",
+"dificuldade": "Fácil"
+},
+"v79-28": {
+"tema": "geo",
+"assunto": "Povo rohingya",
+"dificuldade": "Média"
+},
+"v79-29": {
+"tema": "geo",
+"assunto": "Crise financeira de 2008",
+"dificuldade": "Média"
+},
+"v79-30": {
+"tema": "geo",
+"assunto": "Saneamento no campo e na cidade",
+"dificuldade": "Fácil"
+},
+"v79-31": {
+"tema": "his",
+"assunto": "Independência da América espanhola",
+"dificuldade": "Média"
+},
+"v79-32": {
+"tema": "his",
+"assunto": "Reforma Protestante",
+"dificuldade": "Fácil"
+},
+"v79-33": {
+"tema": "his",
+"assunto": "Luta pelos direitos civis nos EUA",
+"dificuldade": "Média"
+},
+"v79-34": {
+"tema": "his",
+"assunto": "Gripe espanhola no Brasil",
+"dificuldade": "Fácil"
+},
+"v79-35": {
+"tema": "his",
+"assunto": "Revoltas regenciais",
+"dificuldade": "Fácil"
+},
+"v79-36": {
+"tema": "ling",
+"assunto": "Leitura de infográfico em inglês",
+"dificuldade": "Média"
+},
+"v79-37": {
+"tema": "ling",
+"assunto": "Leitura de infográfico em inglês",
+"dificuldade": "Fácil"
+},
+"v79-38": {
+"tema": "ling",
+"assunto": "Leitura de letra de música em inglês",
+"dificuldade": "Fácil"
+},
+"v79-39": {
+"tema": "ling",
+"assunto": "Leitura de notícia em inglês",
+"dificuldade": "Fácil"
+},
+"v79-40": {
+"tema": "ling",
+"assunto": "Interpretação de frase em inglês",
+"dificuldade": "Fácil"
+},
+"v79-41": {
+"tema": "ling",
+"assunto": "“A máquina do mundo”, de Drummond",
+"dificuldade": "Média"
+},
+"v79-42": {
+"tema": "ling",
+"assunto": "Romance “Iracema” e funções da linguagem",
+"dificuldade": "Média"
+},
+"v79-43": {
+"tema": "ling",
+"assunto": "Personagens de “Memórias Póstumas de Brás Cubas”",
+"dificuldade": "Fácil"
+},
+"v79-44": {
+"tema": "ling",
+"assunto": "“A cidade e as serras”, de Eça de Queirós",
+"dificuldade": "Média"
+},
+"v79-45": {
+"tema": "ling",
+"assunto": "“Duelo”, de Guimarães Rosa",
+"dificuldade": "Média"
+},
+"v79-46": {
+"tema": "ling",
+"assunto": "Uso das aspas",
+"dificuldade": "Fácil"
+},
+"v79-47": {
+"tema": "ling",
+"assunto": "Argumento de autoridade",
+"dificuldade": "Fácil"
+},
+"v79-48": {
+"tema": "ling",
+"assunto": "Compreensão de texto",
+"dificuldade": "Fácil"
+},
+"v79-49": {
+"tema": "ling",
+"assunto": "Comparação de posições no texto",
+"dificuldade": "Média"
+},
+"v79-50": {
+"tema": "ling",
+"assunto": "Elipse e retomada de termos",
+"dificuldade": "Média"
+}
+}
