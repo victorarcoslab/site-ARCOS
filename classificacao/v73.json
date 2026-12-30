@@ -1,0 +1,242 @@
+{
+"v73-2": {
+"tema": "ling",
+"assunto": "Vozes da narrativa",
+"dificuldade": "Média"
+},
+"v73-3": {
+"tema": "ling",
+"assunto": "Interpretação de texto",
+"dificuldade": "Fácil"
+},
+"v73-4": {
+"tema": "ling",
+"assunto": "Valor das conjunções",
+"dificuldade": "Fácil"
+},
+"v73-5": {
+"tema": "ling",
+"assunto": "Concordância verbal",
+"dificuldade": "Média"
+},
+"v73-6": {
+"tema": "lit",
+"assunto": "Vanguardas europeias",
+"dificuldade": "Fácil"
+},
+"v73-7": {
+"tema": "lit",
+"assunto": "Contexto histórico do poema",
+"dificuldade": "Média"
+},
+"v73-8": {
+"tema": "lit",
+"assunto": "Metalinguagem",
+"dificuldade": "Fácil"
+},
+"v73-9": {
+"tema": "ling",
+"assunto": "Voz passiva",
+"dificuldade": "Média"
+},
+"v73-10": {
+"tema": "lit",
+"assunto": "Movimentos literários",
+"dificuldade": "Fácil"
+},
+"v73-11": {
+"tema": "ing",
+"assunto": "Main idea",
+"dificuldade": "Média"
+},
+"v73-12": {
+"tema": "ing",
+"assunto": "Vocabulary in context",
+"dificuldade": "Média"
+},
+"v73-14": {
+"tema": "ing",
+"assunto": "Reading comprehension",
+"dificuldade": "Média"
+},
+"v73-15": {
+"tema": "ing",
+"assunto": "Reading comprehension",
+"dificuldade": "Média"
+},
+"v73-16": {
+"tema": "his",
+"assunto": "Idade Média: nobreza e violência",
+"dificuldade": "Fácil"
+},
+"v73-17": {
+"tema": "his",
+"assunto": "Economia açucareira",
+"dificuldade": "Fácil"
+},
+"v73-18": {
+"tema": "his",
+"assunto": "Construção da nação na República",
+"dificuldade": "Média"
+},
+"v73-19": {
+"tema": "his",
+"assunto": "Pan-africanismo",
+"dificuldade": "Fácil"
+},
+"v73-20": {
+"tema": "his",
+"assunto": "Ditadura militar",
+"dificuldade": "Fácil"
+},
+"v73-21": {
+"tema": "geo",
+"assunto": "Rede e hierarquia urbana",
+"dificuldade": "Média"
+},
+"v73-22": {
+"tema": "geo",
+"assunto": "Sequestro de carbono",
+"dificuldade": "Fácil"
+},
+"v73-23": {
+"tema": "geo",
+"assunto": "Relações de trabalho e neoliberalismo",
+"dificuldade": "Fácil"
+},
+"v73-24": {
+"tema": "geo",
+"assunto": "Climogramas e monções",
+"dificuldade": "Média"
+},
+"v73-25": {
+"tema": "geo",
+"assunto": "Cartografia social",
+"dificuldade": "Fácil"
+},
+"v73-26": {
+"tema": "bio",
+"assunto": "Platelmintos e osmose",
+"dificuldade": "Fácil"
+},
+"v73-27": {
+"tema": "bio",
+"assunto": "Hormônios",
+"dificuldade": "Fácil"
+},
+"v73-28": {
+"tema": "bio",
+"assunto": "Herança autossômica recessiva",
+"dificuldade": "Média"
+},
+"v73-29": {
+"tema": "bio",
+"assunto": "Inativação do cromossomo X",
+"dificuldade": "Média"
+},
+"v73-30": {
+"tema": "bio",
+"assunto": "Telômeros e telomerase",
+"dificuldade": "Média"
+},
+"v73-31": {
+"tema": "qui",
+"assunto": "Radioatividade",
+"dificuldade": "Fácil"
+},
+"v73-32": {
+"tema": "qui",
+"assunto": "Óxidos e ânions",
+"dificuldade": "Média"
+},
+"v73-33": {
+"tema": "qui",
+"assunto": "Gases ideais",
+"dificuldade": "Fácil"
+},
+"v73-34": {
+"tema": "qui",
+"assunto": "Concentração em massa",
+"dificuldade": "Fácil"
+},
+"v73-35": {
+"tema": "qui",
+"assunto": "Equilíbrio químico e fórmula molecular",
+"dificuldade": "Média"
+},
+"v73-36": {
+"tema": "fis",
+"assunto": "Força de atrito",
+"dificuldade": "Fácil"
+},
+"v73-37": {
+"tema": "fis",
+"assunto": "Termodinâmica",
+"dificuldade": "Média"
+},
+"v73-38": {
+"tema": "fis",
+"assunto": "Refração e reflexão total",
+"dificuldade": "Difícil"
+},
+"v73-39": {
+"tema": "fis",
+"assunto": "Ondas transversais",
+"dificuldade": "Fácil"
+},
+"v73-40": {
+"tema": "ele",
+"assunto": "Resistores e corrente",
+"dificuldade": "Média"
+},
+"v73-41": {
+"tema": "mat",
+"assunto": "Divisão proporcional",
+"dificuldade": "Fácil"
+},
+"v73-42": {
+"tema": "mat",
+"assunto": "Sistemas lineares",
+"dificuldade": "Fácil"
+},
+"v73-43": {
+"tema": "geom",
+"assunto": "Geometria analítica",
+"dificuldade": "Média"
+},
+"v73-44": {
+"tema": "mat",
+"assunto": "Função quadrática",
+"dificuldade": "Média"
+},
+"v73-45": {
+"tema": "fin",
+"assunto": "Juros compostos e logaritmo",
+"dificuldade": "Difícil"
+},
+"v73-46": {
+"tema": "geom",
+"assunto": "Ângulos na circunferência",
+"dificuldade": "Média"
+},
+"v73-47": {
+"tema": "geom",
+"assunto": "Área de polígonos",
+"dificuldade": "Difícil"
+},
+"v73-48": {
+"tema": "geom",
+"assunto": "Volume de pirâmides e semelhança",
+"dificuldade": "Difícil"
+},
+"v73-49": {
+"tema": "dados",
+"assunto": "Leitura de gráfico e porcentagem",
+"dificuldade": "Média"
+},
+"v73-50": {
+"tema": "mat",
+"assunto": "Sistemas de numeração",
+"dificuldade": "Média"
+}
+}

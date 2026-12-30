@@ -1,0 +1,387 @@
+{
+"v154-1": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Preto e branco somariam 14 m², mas o quadrado ABCD tem 18 m².",
+"B": "Certa. De B ao centro há 1 + 1 + 1 = 3 m, e a área é 6² ÷ 2 = 18. São claros os quatro quartos de círculo (π) e os quatro triângulos de área 1. Sobram 18 – (4 + π) = 14 – π escuros.",
+"C": "Os círculos são claros, e então π se soma à parte branca. Além disso, o total daria 14, e não 18.",
+"D": "O total está certo (18), mas os círculos são claros. O π se soma ao branco e se tira do preto.",
+"E": "O π não pode ser descontado das duas partes: os círculos pertencem à parte clara."
+}
+},
+"v154-2": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O quadrado é 6, só a soma dos quadrados. Faltou o dobro dos produtos.",
+"B": "O quadrado é 8, mas (x + y + z)² vale 18.",
+"C": "O quadrado é 12, que é só o dobro dos produtos. Faltou a soma dos quadrados.",
+"D": "Certa. (x + y + z)² = 6 + 2 × 6 = 18, e a soma pode ser √18 = 3√2.",
+"E": "O quadrado é 27, mas (x + y + z)² vale 18."
+}
+},
+"v154-3": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Para 12 segundos o volume restante seria 15,6√3 m³. Ele é 16√3.",
+"B": "Certa. O triângulo equilátero de altura 3 tem área 3√3: o tanque tem 18√3 m³. A água, de altura 1, ocupa 1/9 disso, 2√3. Faltam 16√3 ÷ 3√3 = 5,33 min, ou 5 min e 20 s.",
+"C": "0,33 minuto são 20 segundos, e não 33. É preciso multiplicar por 60.",
+"D": "Com 37 segundos ou mais entrariam 16,85√3 m³, acima dos 16√3 que faltam.",
+"E": "Perto de 6 minutos entrariam quase 18√3 m³, o tanque inteiro. Mas já havia água nele."
+}
+},
+"v154-4": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. A raiz décima é e elevado a 0,1. P(0,1) = (0,01 + 0,2 + 2) ÷ 2 = 2,21 ÷ 2 = 1,105.",
+"B": "Só a parte 1 + x já dá 1,1. O valor não pode ser menor que isso.",
+"C": "Como e é maior que 1, a raiz décima também é. Não pode ser menor que 1.",
+"D": "É menor que 1, e a raiz de um número maior que 1 é sempre maior que 1.",
+"E": "É a metade de 1,105. Dividiu-se por 2 uma vez a mais."
+}
+},
+"v154-5": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "É 4/14. Na segunda escolha só restam 3 moedas de 50 centavos, e não 4.",
+"B": "O denominador 25 não aparece: as escolhas são entre 8 e depois 7 moedas.",
+"C": "Certa. A primeira é de 50 com chance 4/8, e a última, com 3/7, pois já saiu uma. O produto é 12/56 = 3/14.",
+"D": "Vale 0,20, e a conta 4/8 × 3/7 dá cerca de 0,214.",
+"E": "É maior que 1, e nenhuma probabilidade passa de 1."
+}
+},
+"v154-6": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "É 1000 × 999, que conta também os pares com x menor que y.",
+"B": "Faltam 50. A conta 1000 × 999 ÷ 2 dá 499 500.",
+"C": "Certa. De 1 a 1999 há 1000 ímpares. Cada dupla forma um só par com x > y: 1000 × 999 ÷ 2 = 499 500.",
+"D": "É a metade do certo. A divisão por 2 já foi feita uma vez.",
+"E": "Fica perto de 500 × 999 ÷ 2, como se houvesse só 500 ímpares. São 1000."
+}
+},
+"v154-7": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O raio é 3√3 × tg 30º = 3, e não 2,5.",
+"B": "Vale cerca de 2,83, e o raio é 3√3 × tg 30º = 3.",
+"C": "Certa. O ângulo em A é 60º, logo OT = 6 × sen 60º = 3√3 e r faz 30º com o eixo x. Entre r e o eixo y há 60º, e o centro fica na bissetriz: raio = 3√3 × tg 30º = 3.",
+"D": "Vale cerca de 3,67, e o raio é 3√3 × tg 30º = 3.",
+"E": "Vale cerca de 1,63, e o raio é 3√3 × tg 30º = 3."
+}
+},
+"v154-8": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Faltam 3. Somando os casos de bases 1 e 5, 2 e 4, 4 e 2, 5 e 1 chega-se a 22.",
+"B": "Certa. A altura é 4, logo as bases somam 6. Bases de cima e de baixo: 1 e 5 dão 2 × 1; 2 e 4 dão 4 × 2; 4 e 2 dão 2 × 2; 5 e 1 dão 4 × 2. Total: 2 + 8 + 4 + 8 = 22.",
+"C": "Passa do total. Bases 3 e 3 não valem, porque formam paralelogramo, com dois pares de lados paralelos.",
+"D": "Passa do total. Só servem as bases diferentes que somam 6, e elas dão 22 casos.",
+"E": "Passa do total, mesmo que se somem os paralelogramos de bases 3 e 3, que não valem."
+}
+},
+"v154-9": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Cláudio é mais velho que André: a afirmação iv é verdadeira.",
+"B": "Certa. A falsa é a ii, pois com ela i, iii e iv não combinam. Então Cláudio > André > Bruno. Diego tem um ano a menos que André e não empata com Bruno, que fica por último.",
+"C": "Diego está só um ano abaixo de André. Bruno é mais novo que André e não pode ter a idade de Diego, logo está abaixo dele.",
+"D": "Isso é a afirmação ii, justamente a falsa.",
+"E": "Entre André e Diego só há um ano. Bruno, mais novo que André e diferente de Diego, é mais novo que os dois."
+}
+},
+"v154-10": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "Vale cerca de 4,93. A altura do conjunto passaria de 40 cm.",
+"B": "Vale cerca de 4,46. A altura passaria de 39 cm. O sinal do 1 está trocado.",
+"C": "Vale cerca de 4,20. A altura passaria de 37 cm.",
+"D": "Vale cerca de 3,20. A altura passaria de 28 cm.",
+"E": "Certa. Os centros formam um triângulo equilátero de lado 8r, com altura 4r√3. Com um raio em cima e outro embaixo: 4r√3 + 2r = 22. Então r = 11 ÷ (2√3 + 1) = 2√3 – 1 ≈ 2,46 cm."
+}
+},
+"v154-11": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Não têm geladeira 30%, celular 15% e automóvel 54,8%. No máximo 99,8% deixam de ter algum item. Sobra pelo menos 0,2% de 2000, ou seja, 4 pessoas.",
+"B": "6 pessoas são 0,3%, mas o mínimo é 100% – 99,8% = 0,2%.",
+"C": "8 pessoas são 0,4%, o dobro do mínimo de 0,2%.",
+"D": "10 pessoas são 0,5%, acima do mínimo de 0,2%.",
+"E": "12 pessoas são 0,6%, o triplo do mínimo de 0,2%."
+}
+},
+"v154-12": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Com 20 mulheres e 10 homens, seriam 80 cumprimentos contados por elas e 60 por eles.",
+"B": "Certa. Os cumprimentos contados pelos dois lados são iguais: 6h = 4m. Com h + m = 30, h = 12 e m = 18.",
+"C": "Com 16 mulheres e 14 homens, seriam 64 de um lado e 84 do outro.",
+"D": "Com 14 mulheres e 16 homens, seriam 56 de um lado e 96 do outro.",
+"E": "12 é o número de homens."
+}
+},
+"v154-13": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O determinante é 1 × (–4) × (–5), que é positivo e vale 20.",
+"B": "Só daria zero se duas razões fossem iguais. Elas são 2, 3 e –2.",
+"C": "Faltam 4: as diferenças entre as razões dão 1 × (–4) × (–5) = 20.",
+"D": "Certa. As linhas são (1, 2, 4), (1, 3, 9) e (1, –2, 4). O determinante é (3 – 2)(–2 – 2)(–2 – 3) = 1 × (–4) × (–5) = 20.",
+"E": "As parcelas da regra de Sarrus são 12 + 18 – 8 – 12 – 8 + 18 = 20, e não 36."
+}
+},
+"v154-14": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O valor depende de a e c, e só seria 1 se a – c fosse 4.",
+"B": "A soma a + c elimina justamente o elemento procurado. É preciso subtrair.",
+"C": "Só seria zero se a e c fossem iguais.",
+"D": "Certa. A 1ª linha dá x + 2y + 4z = a, e a 3ª, x – 2y + 4z = c. Subtraindo, 4y = a – c, e y = (a – c)/4.",
+"E": "O b vem da 2ª linha, que não é necessária. Com as outras duas, o y já fica definido."
+}
+},
+"v154-15": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "O ponto (4; 3,5; 3) tem z = 3, que é o limite do sólido. Ele está na borda, e não no interior.",
+"B": "x = 4 cabe entre 0 e 5, y = 3,5 entre 0 e 4, e z = 3 é o limite. O ponto não está fora.",
+"C": "A face ABFE tem z = 0, e o ponto tem z = 3. É a face oposta.",
+"D": "A face CBGF tem x = 5, e o ponto tem x = 4.",
+"E": "Certa. x = 3 + 1 = 4, y = 3 + 0,5 = 3,5 e z = 2,5 + 0,5 = 3. A face DCGH é a que tem z = 3."
+}
+},
+"v154-16": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. A faixa se divide em 10 paralelogramos de lados 10 e 10 e ângulo de 45º. Cada um tem 10 × 10 × sen 45º = 50√2 cm². O total é 500√2.",
+"B": "Seriam 9 paralelogramos de 50√2, mas a figura tem 10.",
+"C": "Seriam 8 paralelogramos de 50√2, mas a figura tem 10.",
+"D": "Seriam 7 paralelogramos de 50√2, mas a figura tem 10.",
+"E": "Seriam 6 paralelogramos de 50√2, mas a figura tem 10."
+}
+},
+"v154-17": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Gabriela tem um empate. Só pode ter sido com Elisa, que empatou duas vezes.",
+"B": "Certa. Os empates de Elisa foram com Camila e Gabriela, as únicas com empate. As derrotas foram para Ana e Bianca. Sem o jogo com Fernanda, sobra a vitória sobre Daniela.",
+"C": "Camila tem um empate, e ele foi com Elisa.",
+"D": "Bianca perdeu só uma vez, para Ana, que ganhou todas.",
+"E": "Ana ganhou as seis partidas, inclusive a de Elisa."
+}
+},
+"v154-18": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "Em x = 0 a diferença já é 0, maior que –0,5.",
+"B": "É o valor em x = 0, em que as duas curvas valem 1. Em outros pontos a diferença é maior.",
+"C": "É a diferença em x = 3π/4 aproximadamente. Ela ainda cresce até x = π.",
+"D": "A diferença passa de 1,5 perto de π e chega a 2.",
+"E": "Certa. Em x = π, cos 2x = 1 e cos x = –1. A diferença é 1 – (–1) = 2, a maior possível entre valores de –1 a 1."
+}
+},
+"v154-19": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Seria um trecho de 4π/12. No gráfico ele vai de 5π/6 a 5π/4, que são 5π/12.",
+"B": "O gráfico está dividido em 24 partes de π/12, e não em 25.",
+"C": "Certa. O seno fica acima do cosseno de π/4 a 5π/4, e abaixo de cos 2x, nesse trecho, a partir de 5π/6. Vale de 5π/6 a 5π/4: 5 partes de π/12 em 24.",
+"D": "Seria um trecho de 6π/12. A condição vale só em 5π/12.",
+"E": "São 24 partes, e não 25, e a condição vale em 5 delas."
+}
+},
+"v154-20": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Com nota 0 o produto é 0, e a média geométrica também.",
+"B": "Mesmo com 16 na outra prova, √(5,75 × 16) = √92, que é menor que 10.",
+"C": "Mesmo com 16 na outra prova, √(6 × 16) = √96, que é menor que 10.",
+"D": "Certa. Com a nota máxima na outra prova, √(16x) ≥ 10 pede 16x ≥ 100, ou x ≥ 6,25.",
+"E": "10 seria o mínimo se a outra nota também fosse 10. Com 16 na segunda, basta 6,25."
+}
+},
+"v154-21": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. A média harmônica é 2ab/(a + b) = A. Isolando a: a(2b – A) = Ab. Para a ser positivo, 2b – A precisa ser positivo, ou b > A/2.",
+"B": "A fórmula está certa, mas com b < A/2 o denominador é negativo, e a também seria.",
+"C": "O valor de a depende de b. Com a = A/2, a média só seria A no limite de b infinito.",
+"D": "O valor de a depende de b, e a condição não garante a média A.",
+"E": "Isso vale para a média aritmética, em que (a + b)/2 = A."
+}
+},
+"v154-22": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "20% é o aumento total, e não o de cada mês. Três aumentos de 20% dariam 72,8%.",
+"B": "Três aumentos de 14% dariam cerca de 48%, e o efeito total é de 20%.",
+"C": "Certa. 0,8 × 1,2 × 1,25 = 1,2. No gráfico, x³ = 1,2 em x perto de 1,06: três aumentos de 6%.",
+"D": "O preço final é 20% maior que o inicial, e descontos o fariam cair.",
+"E": "O preço final subiu. Descontos não podem produzir esse efeito."
+}
+},
+"v154-23": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Restaria 50% do valor, mas 0,95 elevado a 9 dá cerca de 63%.",
+"B": "Certa. No gráfico, 0,95³ ≈ 0,86 e 0,86³ ≈ 0,63. Resta 63% do valor: a perda é de cerca de 37%, e 40% é a opção mais próxima.",
+"C": "Uma perda de 30% ocorre em cerca de 7 anos, e não em 9.",
+"D": "Uma perda de 20% ocorre em pouco mais de 4 anos.",
+"E": "Dois anos já fazem o carro perder quase 10%."
+}
+},
+"v154-24": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O máximo é 1,625 + 1,25 = 2,875, e em janeiro (t = 0) o cosseno ainda não é 1.",
+"B": "O máximo é 2,875. E o início de março é t = 2, antes do pico.",
+"C": "O valor está certo, mas em t = 0 o cosseno é cos(–π/4) ≈ 0,71. O pico vem depois.",
+"D": "Certa. O cosseno vale no máximo 1, e a taxa chega a 1,625 + 1,25 = 2,875. Isso ocorre quando t – 3 = 0. Como t = 0 é o início de janeiro, t = 3 é o início de abril.",
+"E": "O início de junho é t = 5, quando a taxa já está caindo."
+}
+},
+"v154-25": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "Em t = 7 a taxa ainda é 1,625 + 1,25 × 0,5 = 2,25, bem acima de 1.",
+"B": "Em t = 8 o cosseno ainda é positivo, e a taxa passa de 1,625.",
+"C": "Em t = 9 a taxa é 1,625, como diz o texto. X ainda é menos valiosa.",
+"D": "Em t = 10 a taxa é cerca de 1,30, ainda acima de 1.",
+"E": "Certa. A taxa é 1 quando o cosseno vale –0,5, ou seja, π(t – 3)/12 = 2π/3, e t = 11. Do início de dezembro ao fim do ano passa 1 mês."
+}
+},
+"v154-26": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Com 4,8 ele foi aprovado só condicionalmente na 1ª prova. Para passar no curso, a frequência é avaliada e precisa ser de 70% ou mais.",
+"B": "Exatamente 70% já basta: só reprova quem tem menos de 70%.",
+"C": "Quem falta mais de 30% é reprovado. Ele pode não ter faltado a nenhuma aula.",
+"D": "Com mais de 30% de faltas ele teria sido reprovado.",
+"E": "A frequência só é dispensada para quem passa direto nas duas provas, e ele tirou 4,8 na primeira."
+}
+},
+"v154-27": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "P1 pode ser 5 ou mais: basta ele ir mal na segunda prova para ser reprovado.",
+"B": "Ele pode ter tirado de 2 a 5 na segunda e ido mal na avaliação suplementar. E P1 também pode ser menor que 5.",
+"C": "P1 não pode ser qualquer: com menos de 2 ele nem faria a 2ª prova.",
+"D": "Nenhuma das duas condições é certa: há reprovação também com P1 ≥ 5 e com P2 entre 2 e 5.",
+"E": "Certa. Ele fez a 2ª prova, logo P1 ≥ 2. Se P2 fosse 5 ou mais, com 80% de frequência ele passaria. Então P2 < 5."
+}
+},
+"v154-28": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Quem não é sábio também pode esperar, e então alcança.",
+"B": "Todo sábio espera, mas isso não quer dizer que só os sábios esperem.",
+"C": "Certa. Todo sábio espera, e quem espera sempre alcança. Logo, todo sábio sempre alcança.",
+"D": "As frases não dizem que só sábios alcançam.",
+"E": "É o contrário do que se conclui: o sábio espera, e por isso alcança."
+}
+},
+"v154-29": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Isso ocorreria em um corte paralelo ao lado da base. O plano passa pela diagonal, em que as esferas não se encostam.",
+"B": "A segunda camada também é cortada: dois de seus centros estão no plano da diagonal.",
+"C": "As esferas de camadas vizinhas se encostam, e os pontos de contato estão no plano do corte.",
+"D": "Certa. Na diagonal da base os centros ficam a 2√2R, mais que 2R: há espaço entre os círculos. Já entre camadas vizinhas as esferas se tocam, e os círculos também.",
+"E": "A diagonal da base tem três esferas, e a da segunda camada tem duas."
+}
+},
+"v154-30": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "É menor que 1, e a caixa não pode ser menor que o isopor que está dentro dela.",
+"B": "É 14 vezes maior que o certo: vale para uma só esfera, e são 14.",
+"C": "Vale cerca de 3,5. O raio da caixa não foi elevado ao quadrado como devia: (1 + 2√2)² = 9 + 4√2.",
+"D": "É menor que 1, e a caixa é maior que o conteúdo.",
+"E": "Certa. Do centro da base ao centro de E1 há 2√2R, e a caixa tem raio (2√2 + 1)R. Volume: π(9 + 4√2)R² × 6R. O isopor tem 14 × 4πR³/3 = 56πR³/3. A razão é 18(9 + 4√2)/56 = 9(9 + 4√2)/28."
+}
+},
+"v154-31": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "É menos que o preço de qualquer uma das partes, que custam R$ 37,50 cada.",
+"B": "Fica abaixo até do preço só do corte, que é R$ 37,50.",
+"C": "É o preço só do corte ou só da gravação. Falta somar o outro.",
+"D": "Certa. Corte: 15 + 30 + 8 + 20 + 2 = 75 cm, a R$ 0,50, dá R$ 37,50. Gravação: 150 + 3 × 25 ÷ 2 = 187,5 cm², a R$ 0,20, dá R$ 37,50. O total é R$ 75,00.",
+"E": "São R$ 2,00 a mais: é o que se paga ao incluir no corte o segmento HE, dos dois lados. Ele não é cortado."
+}
+},
+"v154-32": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O corte é um semicírculo em cima e duas retas que se encontram em (0, –2). A gravação tem o anel só do lado esquerdo e um quarto do círculo menor do lado direito. Só esta figura tem os dois.",
+"B": "O contorno de baixo são duas retas, e não outro semicírculo.",
+"C": "O anel gravado fica só onde x ≤ 0, no lado esquerdo. Aqui ele ocupa os dois lados.",
+"D": "Está de cabeça para baixo: o semicírculo é a parte de cima, com y ≥ 0.",
+"E": "O semicírculo fica em cima, e não à direita."
+}
+},
+"v154-33": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. m(x) = 1 + sen 2x – 2 = sen 2x – 1. O domínio encolhe para [0, π], e os valores vão de –2 a 0, começando em –1.",
+"B": "Os valores estão certos, mas falta o efeito do 2x: a curva deveria caber em [0, π].",
+"C": "É só f(2x). Faltou multiplicar por 2 e descer 2.",
+"D": "É 2f(x). Faltaram o 2x e a descida de 2.",
+"E": "É f(2x) – 2. Faltou multiplicar f por 2."
+}
+},
+"v154-34": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "A curva passa de 0, mas f nunca passa de 1, e o log₂ de números até 1 não é positivo.",
+"B": "Também tem valores positivos. E em 3π/2, onde f vale 0, o logaritmo não existe, em vez de ser 0.",
+"C": "Em x = 0 o valor é log₂ 0,5 = –1, e não 2.",
+"D": "A quebra está no lugar errado: f só zera em 3π/2.",
+"E": "Certa. h(0) = log₂ 0,5 = –1, h(π/2) = log₂ 1 = 0, e perto de 3π/2 f tende a zero e o logaritmo despenca. Em 2π volta a –1."
+}
+},
+"v154-35": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Para B igual a B₀ o tempo tem de ser zero, e aqui ele nunca chega a zero.",
+"B": "O tempo não pode começar em B₀, que é número de bactérias. E ele deve ser zero quando B = B₀.",
+"C": "Certa. No começo, t = 0 e B = B₀. Quanto menos bactérias restam, mais tempo passou, e B perto de zero pede um tempo cada vez maior.",
+"D": "Mostra tempo negativo e mais bactérias que no início.",
+"E": "Mostra as bactérias aumentando com o tempo, e elas diminuem."
+}
+}
+}

@@ -1,0 +1,247 @@
+{
+"v80-1": {
+"tema": "bio",
+"assunto": "Prevenção de parasitoses",
+"dificuldade": "Fácil"
+},
+"v80-2": {
+"tema": "bio",
+"assunto": "Biodiversidade e latitude",
+"dificuldade": "Fácil"
+},
+"v80-3": {
+"tema": "bio",
+"assunto": "Osmorregulação em peixes cartilaginosos",
+"dificuldade": "Média"
+},
+"v80-4": {
+"tema": "bio",
+"assunto": "Fenilcetonúria e herança recessiva",
+"dificuldade": "Fácil"
+},
+"v80-5": {
+"tema": "bio",
+"assunto": "Hormônios vegetais",
+"dificuldade": "Média"
+},
+"v80-6": {
+"tema": "ond",
+"assunto": "Frequência e comprimento de onda",
+"dificuldade": "Fácil"
+},
+"v80-7": {
+"tema": "fis",
+"assunto": "Alavanca e polias",
+"dificuldade": "Média"
+},
+"v80-8": {
+"tema": "fis",
+"assunto": "Densidade e volume do cilindro",
+"dificuldade": "Média"
+},
+"v80-9": {
+"tema": "fis",
+"assunto": "Potência térmica",
+"dificuldade": "Média"
+},
+"v80-10": {
+"tema": "ele",
+"assunto": "Resistência e força entre fios",
+"dificuldade": "Difícil"
+},
+"v80-11": {
+"tema": "geo",
+"assunto": "Cidades globais",
+"dificuldade": "Fácil"
+},
+"v80-12": {
+"tema": "geo",
+"assunto": "Refugiados sírios na Europa",
+"dificuldade": "Média"
+},
+"v80-13": {
+"tema": "geo",
+"assunto": "Rios voadores",
+"dificuldade": "Fácil"
+},
+"v80-14": {
+"tema": "geo",
+"assunto": "Regionalizações do Brasil",
+"dificuldade": "Média"
+},
+"v80-15": {
+"tema": "geo",
+"assunto": "Domínios morfoclimáticos",
+"dificuldade": "Fácil"
+},
+"v80-16": {
+"tema": "his",
+"assunto": "Medicina na Idade Média",
+"dificuldade": "Média"
+},
+"v80-17": {
+"tema": "his",
+"assunto": "Ideologia nazista no cinema",
+"dificuldade": "Fácil"
+},
+"v80-18": {
+"tema": "his",
+"assunto": "Elevação do Brasil a Reino Unido",
+"dificuldade": "Média"
+},
+"v80-20": {
+"tema": "his",
+"assunto": "Ditaduras na América Latina",
+"dificuldade": "Fácil"
+},
+"v80-21": {
+"tema": "ling",
+"assunto": "Leitura de notícia em inglês",
+"dificuldade": "Fácil"
+},
+"v80-22": {
+"tema": "ling",
+"assunto": "Leitura de notícia em inglês",
+"dificuldade": "Fácil"
+},
+"v80-23": {
+"tema": "ling",
+"assunto": "Leitura de notícia científica em inglês",
+"dificuldade": "Média"
+},
+"v80-24": {
+"tema": "ling",
+"assunto": "Leitura de texto em inglês sobre mapas",
+"dificuldade": "Fácil"
+},
+"v80-25": {
+"tema": "ling",
+"assunto": "Leitura de charge em inglês",
+"dificuldade": "Fácil"
+},
+"v80-26": {
+"tema": "mat",
+"assunto": "Operações com conjuntos",
+"dificuldade": "Média"
+},
+"v80-27": {
+"tema": "mat",
+"assunto": "Máximo divisor comum",
+"dificuldade": "Fácil"
+},
+"v80-28": {
+"tema": "mat",
+"assunto": "Média e soma",
+"dificuldade": "Média"
+},
+"v80-29": {
+"tema": "prob",
+"assunto": "Permutação e princípio multiplicativo",
+"dificuldade": "Fácil"
+},
+"v80-30": {
+"tema": "mat",
+"assunto": "Matriz triangular e produto",
+"dificuldade": "Média"
+},
+"v80-31": {
+"tema": "geom",
+"assunto": "Retas perpendiculares e área",
+"dificuldade": "Fácil"
+},
+"v80-32": {
+"tema": "geom",
+"assunto": "Lei dos cossenos e área",
+"dificuldade": "Média"
+},
+"v80-33": {
+"tema": "geom",
+"assunto": "Posições de retas e planos",
+"dificuldade": "Média"
+},
+"v80-34": {
+"tema": "mat",
+"assunto": "Função modular e quadrática",
+"dificuldade": "Média"
+},
+"v80-35": {
+"tema": "mat",
+"assunto": "Teorema do resto",
+"dificuldade": "Fácil"
+},
+"v80-36": {
+"tema": "qui",
+"assunto": "Equilíbrio químico",
+"dificuldade": "Média"
+},
+"v80-37": {
+"tema": "qui",
+"assunto": "Reação ácido-base com aminas",
+"dificuldade": "Fácil"
+},
+"v80-38": {
+"tema": "qui",
+"assunto": "Reação nuclear",
+"dificuldade": "Fácil"
+},
+"v80-39": {
+"tema": "qui",
+"assunto": "Estequiometria com pressões parciais",
+"dificuldade": "Média"
+},
+"v80-40": {
+"tema": "qui",
+"assunto": "Estrutura e funções orgânicas",
+"dificuldade": "Média"
+},
+"v80-41": {
+"tema": "ling",
+"assunto": "“Legado”, de Drummond",
+"dificuldade": "Média"
+},
+"v80-42": {
+"tema": "ling",
+"assunto": "“A cidade e as serras”, de Eça de Queirós",
+"dificuldade": "Média"
+},
+"v80-43": {
+"tema": "ling",
+"assunto": "“Iracema”: idealização e linguagem",
+"dificuldade": "Média"
+},
+"v80-44": {
+"tema": "ling",
+"assunto": "Quincas Borba em “Memórias Póstumas”",
+"dificuldade": "Média"
+},
+"v80-45": {
+"tema": "ling",
+"assunto": "“O burrinho pedrês”: prosa e poesia",
+"dificuldade": "Média"
+},
+"v80-46": {
+"tema": "ling",
+"assunto": "Pergunta retórica",
+"dificuldade": "Fácil"
+},
+"v80-47": {
+"tema": "ling",
+"assunto": "Compreensão de texto",
+"dificuldade": "Média"
+},
+"v80-48": {
+"tema": "ling",
+"assunto": "Uso dos travessões",
+"dificuldade": "Média"
+},
+"v80-49": {
+"tema": "ling",
+"assunto": "Compreensão de texto",
+"dificuldade": "Fácil"
+},
+"v80-50": {
+"tema": "ling",
+"assunto": "Valor dos conectivos",
+"dificuldade": "Média"
+}
+}

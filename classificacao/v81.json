@@ -1,0 +1,447 @@
+{
+"v81-1": {
+"tema": "bio",
+"assunto": "Herança ligada ao X",
+"dificuldade": "Média"
+},
+"v81-2": {
+"tema": "ling",
+"assunto": "Interpretação de texto",
+"dificuldade": "Fácil"
+},
+"v81-3": {
+"tema": "bio",
+"assunto": "Mutações somáticas e germinativas",
+"dificuldade": "Fácil"
+},
+"v81-4": {
+"tema": "ling",
+"assunto": "Ironia em tirinha",
+"dificuldade": "Média"
+},
+"v81-5": {
+"tema": "dados",
+"assunto": "Leitura de gráfico de dispersão",
+"dificuldade": "Difícil"
+},
+"v81-6": {
+"tema": "geo",
+"assunto": "Leitura de mapas temáticos",
+"dificuldade": "Fácil"
+},
+"v81-7": {
+"tema": "geo",
+"assunto": "Agricultura e conservação da água",
+"dificuldade": "Fácil"
+},
+"v81-8": {
+"tema": "bio",
+"assunto": "Sucessão ecológica",
+"dificuldade": "Média"
+},
+"v81-9": {
+"tema": "bio",
+"assunto": "Osmose em protozoários",
+"dificuldade": "Média"
+},
+"v81-10": {
+"tema": "bio",
+"assunto": "Eutrofização",
+"dificuldade": "Média"
+},
+"v81-11": {
+"tema": "bio",
+"assunto": "Ciclo celular e câncer",
+"dificuldade": "Fácil"
+},
+"v81-12": {
+"tema": "bio",
+"assunto": "Estômatos e fotossíntese",
+"dificuldade": "Média"
+},
+"v81-13": {
+"tema": "bio",
+"assunto": "Mutação e seleção natural",
+"dificuldade": "Média"
+},
+"v81-14": {
+"tema": "qui",
+"assunto": "História da ciência",
+"dificuldade": "Fácil"
+},
+"v81-15": {
+"tema": "hum",
+"assunto": "Filosofia: razão e sociedade",
+"dificuldade": "Média"
+},
+"v81-16": {
+"tema": "bio",
+"assunto": "Circulação sanguínea",
+"dificuldade": "Média"
+},
+"v81-17": {
+"tema": "ling",
+"assunto": "Conectivos e reescrita",
+"dificuldade": "Média"
+},
+"v81-18": {
+"tema": "ling",
+"assunto": "Adjunto adnominal",
+"dificuldade": "Fácil"
+},
+"v81-19": {
+"tema": "lit",
+"assunto": "Estrutura da narrativa",
+"dificuldade": "Média"
+},
+"v81-20": {
+"tema": "lit",
+"assunto": "Interpretação de poema",
+"dificuldade": "Média"
+},
+"v81-21": {
+"tema": "lit",
+"assunto": "Analogia em prosa",
+"dificuldade": "Média"
+},
+"v81-22": {
+"tema": "lit",
+"assunto": "Personagem em romance",
+"dificuldade": "Fácil"
+},
+"v81-23": {
+"tema": "lit",
+"assunto": "Poesia barroca",
+"dificuldade": "Média"
+},
+"v81-24": {
+"tema": "lit",
+"assunto": "Mensagem, de Fernando Pessoa",
+"dificuldade": "Difícil"
+},
+"v81-25": {
+"tema": "ling",
+"assunto": "Relação de causa e consequência",
+"dificuldade": "Fácil"
+},
+"v81-26": {
+"tema": "ling",
+"assunto": "Pronome relativo e referência",
+"dificuldade": "Média"
+},
+"v81-27": {
+"tema": "lit",
+"assunto": "Literatura e resistência",
+"dificuldade": "Média"
+},
+"v81-28": {
+"tema": "ling",
+"assunto": "Interpretação de texto",
+"dificuldade": "Fácil"
+},
+"v81-29": {
+"tema": "ling",
+"assunto": "Conectivos e advérbios",
+"dificuldade": "Fácil"
+},
+"v81-30": {
+"tema": "prob",
+"assunto": "Princípio multiplicativo",
+"dificuldade": "Fácil"
+},
+"v81-31": {
+"tema": "mat",
+"assunto": "Sistema de numeração posicional",
+"dificuldade": "Média"
+},
+"v81-32": {
+"tema": "mat",
+"assunto": "Grandezas inversamente proporcionais",
+"dificuldade": "Fácil"
+},
+"v81-33": {
+"tema": "dados",
+"assunto": "Porcentagem em tabelas",
+"dificuldade": "Fácil"
+},
+"v81-34": {
+"tema": "mat",
+"assunto": "Equação do 2º grau",
+"dificuldade": "Média"
+},
+"v81-35": {
+"tema": "mat",
+"assunto": "Soma da progressão aritmética",
+"dificuldade": "Média"
+},
+"v81-36": {
+"tema": "geom",
+"assunto": "Relação de Euler",
+"dificuldade": "Média"
+},
+"v81-37": {
+"tema": "geom",
+"assunto": "Lei dos cossenos",
+"dificuldade": "Difícil"
+},
+"v81-38": {
+"tema": "mat",
+"assunto": "Raízes de polinômio",
+"dificuldade": "Média"
+},
+"v81-39": {
+"tema": "geom",
+"assunto": "Comprimento de arcos e segmentos",
+"dificuldade": "Média"
+},
+"v81-40": {
+"tema": "mat",
+"assunto": "Razão e unidades de medida",
+"dificuldade": "Fácil"
+},
+"v81-41": {
+"tema": "mat",
+"assunto": "Escala logarítmica",
+"dificuldade": "Média"
+},
+"v81-42": {
+"tema": "ing",
+"assunto": "Interpretação de texto em inglês",
+"dificuldade": "Fácil"
+},
+"v81-43": {
+"tema": "ing",
+"assunto": "Interpretação de texto em inglês",
+"dificuldade": "Fácil"
+},
+"v81-44": {
+"tema": "ing",
+"assunto": "Interpretação de texto em inglês",
+"dificuldade": "Média"
+},
+"v81-45": {
+"tema": "ing",
+"assunto": "Interpretação de texto em inglês",
+"dificuldade": "Fácil"
+},
+"v81-46": {
+"tema": "ing",
+"assunto": "Interpretação de texto em inglês",
+"dificuldade": "Fácil"
+},
+"v81-47": {
+"tema": "ing",
+"assunto": "Vocabulário em inglês",
+"dificuldade": "Fácil"
+},
+"v81-48": {
+"tema": "ing",
+"assunto": "Poema em inglês",
+"dificuldade": "Fácil"
+},
+"v81-49": {
+"tema": "ing",
+"assunto": "Cartum em inglês",
+"dificuldade": "Fácil"
+},
+"v81-50": {
+"tema": "fis",
+"assunto": "Calorimetria",
+"dificuldade": "Fácil"
+},
+"v81-51": {
+"tema": "fis",
+"assunto": "Energia cinética e potencial",
+"dificuldade": "Fácil"
+},
+"v81-52": {
+"tema": "fis",
+"assunto": "Colisão elástica",
+"dificuldade": "Média"
+},
+"v81-53": {
+"tema": "fis",
+"assunto": "Equilíbrio e polia fixa",
+"dificuldade": "Fácil"
+},
+"v81-55": {
+"tema": "fis",
+"assunto": "Resistor ôhmico",
+"dificuldade": "Média"
+},
+"v81-56": {
+"tema": "fis",
+"assunto": "Gravitação e órbita circular",
+"dificuldade": "Média"
+},
+"v81-57": {
+"tema": "geo",
+"assunto": "Deriva continental e velocidade",
+"dificuldade": "Fácil"
+},
+"v81-58": {
+"tema": "geo",
+"assunto": "Correntes marítimas",
+"dificuldade": "Média"
+},
+"v81-59": {
+"tema": "geo",
+"assunto": "Escala cartográfica",
+"dificuldade": "Fácil"
+},
+"v81-60": {
+"tema": "geo",
+"assunto": "Rios e planície de inundação",
+"dificuldade": "Média"
+},
+"v81-61": {
+"tema": "geo",
+"assunto": "Leitura de mapa topográfico",
+"dificuldade": "Difícil"
+},
+"v81-62": {
+"tema": "geo",
+"assunto": "Pressão, ventos e marés",
+"dificuldade": "Média"
+},
+"v81-63": {
+"tema": "bio",
+"assunto": "Fogo no Cerrado",
+"dificuldade": "Fácil"
+},
+"v81-64": {
+"tema": "geo",
+"assunto": "Leitura de gráfico: trabalho de cuidado",
+"dificuldade": "Média"
+},
+"v81-65": {
+"tema": "his",
+"assunto": "Guerra civil em Ruanda",
+"dificuldade": "Média"
+},
+"v81-66": {
+"tema": "geo",
+"assunto": "Leitura de mapas: doenças negligenciadas",
+"dificuldade": "Média"
+},
+"v81-67": {
+"tema": "geo",
+"assunto": "Geopolítica dos semicondutores",
+"dificuldade": "Média"
+},
+"v81-68": {
+"tema": "qui",
+"assunto": "Raio iônico e estrutura do vidro",
+"dificuldade": "Média"
+},
+"v81-69": {
+"tema": "qui",
+"assunto": "Ésteres e fórmulas estruturais",
+"dificuldade": "Média"
+},
+"v81-70": {
+"tema": "qui",
+"assunto": "Soma de equações químicas",
+"dificuldade": "Fácil"
+},
+"v81-71": {
+"tema": "qui",
+"assunto": "Lei de Hess",
+"dificuldade": "Difícil"
+},
+"v81-72": {
+"tema": "fis",
+"assunto": "Efeito fotoelétrico",
+"dificuldade": "Fácil"
+},
+"v81-73": {
+"tema": "qui",
+"assunto": "Catálise e cinética química",
+"dificuldade": "Média"
+},
+"v81-74": {
+"tema": "qui",
+"assunto": "Produto de solubilidade",
+"dificuldade": "Média"
+},
+"v81-75": {
+"tema": "qui",
+"assunto": "Radioatividade e marcadores",
+"dificuldade": "Média"
+},
+"v81-76": {
+"tema": "qui",
+"assunto": "Hidróxido anfótero e pH",
+"dificuldade": "Média"
+},
+"v81-77": {
+"tema": "qui",
+"assunto": "Concentração e massa seca",
+"dificuldade": "Fácil"
+},
+"v81-78": {
+"tema": "qui",
+"assunto": "Solubilidade de sais",
+"dificuldade": "Média"
+},
+"v81-79": {
+"tema": "his",
+"assunto": "Revolução Industrial e fábrica",
+"dificuldade": "Média"
+},
+"v81-80": {
+"tema": "his",
+"assunto": "Arte e sociedade em Portinari",
+"dificuldade": "Fácil"
+},
+"v81-81": {
+"tema": "his",
+"assunto": "Canudos e Antônio Conselheiro",
+"dificuldade": "Fácil"
+},
+"v81-82": {
+"tema": "his",
+"assunto": "Sentido da colonização",
+"dificuldade": "Fácil"
+},
+"v81-83": {
+"tema": "his",
+"assunto": "Revolta dos Malês",
+"dificuldade": "Média"
+},
+"v81-84": {
+"tema": "his",
+"assunto": "Guerra do Peloponeso",
+"dificuldade": "Difícil"
+},
+"v81-85": {
+"tema": "his",
+"assunto": "Renascimento e o Homem Vitruviano",
+"dificuldade": "Fácil"
+},
+"v81-86": {
+"tema": "his",
+"assunto": "Conceito de ditadura na História",
+"dificuldade": "Média"
+},
+"v81-87": {
+"tema": "his",
+"assunto": "Vanguardas latino-americanas",
+"dificuldade": "Média"
+},
+"v81-88": {
+"tema": "his",
+"assunto": "Segunda Guerra Mundial em fotografias",
+"dificuldade": "Fácil"
+},
+"v81-89": {
+"tema": "soc",
+"assunto": "Democracia, agonismo e antagonismo",
+"dificuldade": "Média"
+},
+"v81-90": {
+"tema": "his",
+"assunto": "Patrimônio e memória da escravidão",
+"dificuldade": "Fácil"
+}
+}

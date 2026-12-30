@@ -1,0 +1,247 @@
+{
+"v71-1": {
+"tema": "ling",
+"assunto": "Interpretação de texto",
+"dificuldade": "Média"
+},
+"v71-2": {
+"tema": "ling",
+"assunto": "Linguagem formal e informal",
+"dificuldade": "Fácil"
+},
+"v71-3": {
+"tema": "ling",
+"assunto": "Discurso direto e indireto",
+"dificuldade": "Média"
+},
+"v71-4": {
+"tema": "ling",
+"assunto": "Ambiguidade e humor",
+"dificuldade": "Fácil"
+},
+"v71-5": {
+"tema": "ling",
+"assunto": "Transitividade verbal",
+"dificuldade": "Média"
+},
+"v71-6": {
+"tema": "ling",
+"assunto": "Interpretação de ensaio",
+"dificuldade": "Média"
+},
+"v71-8": {
+"tema": "ling",
+"assunto": "Voz passiva",
+"dificuldade": "Fácil"
+},
+"v71-9": {
+"tema": "ling",
+"assunto": "Sentido do diminutivo",
+"dificuldade": "Fácil"
+},
+"v71-10": {
+"tema": "lit",
+"assunto": "Modernismo",
+"dificuldade": "Média"
+},
+"v71-11": {
+"tema": "ing",
+"assunto": "Ideia principal do texto",
+"dificuldade": "Média"
+},
+"v71-12": {
+"tema": "ing",
+"assunto": "Interpretação de texto em inglês",
+"dificuldade": "Média"
+},
+"v71-13": {
+"tema": "ing",
+"assunto": "Interpretação de texto em inglês",
+"dificuldade": "Média"
+},
+"v71-14": {
+"tema": "ing",
+"assunto": "Interpretação de texto em inglês",
+"dificuldade": "Média"
+},
+"v71-15": {
+"tema": "ing",
+"assunto": "Leitura de gráfico em inglês",
+"dificuldade": "Fácil"
+},
+"v71-16": {
+"tema": "his",
+"assunto": "Roma Antiga: cidadania no Império",
+"dificuldade": "Média"
+},
+"v71-17": {
+"tema": "his",
+"assunto": "Brasil Colônia: Guerra dos Tamoios",
+"dificuldade": "Média"
+},
+"v71-18": {
+"tema": "his",
+"assunto": "Inconfidência Mineira",
+"dificuldade": "Média"
+},
+"v71-19": {
+"tema": "his",
+"assunto": "Revolução Industrial",
+"dificuldade": "Fácil"
+},
+"v71-20": {
+"tema": "his",
+"assunto": "Era Vargas: CLT",
+"dificuldade": "Média"
+},
+"v71-21": {
+"tema": "geo",
+"assunto": "Cadeias globais de produção",
+"dificuldade": "Média"
+},
+"v71-22": {
+"tema": "geo",
+"assunto": "Geopolítica: Estados Unidos e Europa",
+"dificuldade": "Média"
+},
+"v71-23": {
+"tema": "geo",
+"assunto": "Geologia do Brasil: escudos cristalinos",
+"dificuldade": "Média"
+},
+"v71-24": {
+"tema": "geo",
+"assunto": "Desmatamento e fronteira agrícola",
+"dificuldade": "Média"
+},
+"v71-25": {
+"tema": "geo",
+"assunto": "Tecnologias de localização",
+"dificuldade": "Fácil"
+},
+"v71-26": {
+"tema": "eco",
+"assunto": "Cadeia alimentar",
+"dificuldade": "Fácil"
+},
+"v71-27": {
+"tema": "eco",
+"assunto": "Magnificação trófica",
+"dificuldade": "Fácil"
+},
+"v71-28": {
+"tema": "bio",
+"assunto": "Citoesqueleto",
+"dificuldade": "Fácil"
+},
+"v71-29": {
+"tema": "gen",
+"assunto": "Mutação gênica",
+"dificuldade": "Média"
+},
+"v71-30": {
+"tema": "bio",
+"assunto": "Evolução humana",
+"dificuldade": "Média"
+},
+"v71-31": {
+"tema": "qui",
+"assunto": "Isótopos e número de nêutrons",
+"dificuldade": "Fácil"
+},
+"v71-32": {
+"tema": "qui",
+"assunto": "Concentração em massa",
+"dificuldade": "Fácil"
+},
+"v71-33": {
+"tema": "qui",
+"assunto": "Termoquímica",
+"dificuldade": "Média"
+},
+"v71-34": {
+"tema": "qui",
+"assunto": "Número de oxidação",
+"dificuldade": "Média"
+},
+"v71-35": {
+"tema": "qui",
+"assunto": "Indicadores ácido-base",
+"dificuldade": "Fácil"
+},
+"v71-36": {
+"tema": "fis",
+"assunto": "Equilíbrio de forças",
+"dificuldade": "Média"
+},
+"v71-37": {
+"tema": "fis",
+"assunto": "Transformação isotérmica",
+"dificuldade": "Fácil"
+},
+"v71-38": {
+"tema": "fis",
+"assunto": "Reflexão total e fibra óptica",
+"dificuldade": "Média"
+},
+"v71-39": {
+"tema": "fis",
+"assunto": "Ondas em cordas",
+"dificuldade": "Média"
+},
+"v71-40": {
+"tema": "ele",
+"assunto": "Associação de resistores e calor",
+"dificuldade": "Difícil"
+},
+"v71-41": {
+"tema": "mat",
+"assunto": "Porcentagem",
+"dificuldade": "Fácil"
+},
+"v71-42": {
+"tema": "mat",
+"assunto": "Média ponderada e sistema",
+"dificuldade": "Média"
+},
+"v71-43": {
+"tema": "mat",
+"assunto": "Inequação modular",
+"dificuldade": "Média"
+},
+"v71-44": {
+"tema": "geom",
+"assunto": "Parábola e área de triângulo",
+"dificuldade": "Média"
+},
+"v71-45": {
+"tema": "geom",
+"assunto": "Trigonometria no triângulo retângulo",
+"dificuldade": "Difícil"
+},
+"v71-46": {
+"tema": "mat",
+"assunto": "Sistemas lineares e trigonometria",
+"dificuldade": "Difícil"
+},
+"v71-47": {
+"tema": "geom",
+"assunto": "Triângulos e trigonometria",
+"dificuldade": "Difícil"
+},
+"v71-48": {
+"tema": "mat",
+"assunto": "Progressão geométrica e função quadrática",
+"dificuldade": "Média"
+},
+"v71-49": {
+"tema": "geom",
+"assunto": "Volume do cilindro",
+"dificuldade": "Difícil"
+},
+"v71-50": {
+"tema": "prob",
+"assunto": "Probabilidade condicional",
+"dificuldade": "Média"
+}
+}

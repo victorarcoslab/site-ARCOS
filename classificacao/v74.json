@@ -1,0 +1,252 @@
+{
+"v74-1": {
+"tema": "ling",
+"assunto": "Intertextualidade e metalinguagem",
+"dificuldade": "Média"
+},
+"v74-2": {
+"tema": "ling",
+"assunto": "Interpretação de texto",
+"dificuldade": "Média"
+},
+"v74-3": {
+"tema": "ling",
+"assunto": "Interpretação de texto",
+"dificuldade": "Fácil"
+},
+"v74-4": {
+"tema": "ling",
+"assunto": "Formação de palavras",
+"dificuldade": "Fácil"
+},
+"v74-5": {
+"tema": "ling",
+"assunto": "Interpretação de tirinha",
+"dificuldade": "Fácil"
+},
+"v74-6": {
+"tema": "ling",
+"assunto": "Discurso indireto livre",
+"dificuldade": "Média"
+},
+"v74-7": {
+"tema": "ling",
+"assunto": "Relações entre orações",
+"dificuldade": "Fácil"
+},
+"v74-8": {
+"tema": "ling",
+"assunto": "Voz passiva",
+"dificuldade": "Média"
+},
+"v74-9": {
+"tema": "ling",
+"assunto": "Classes de palavras: artigo e preposição",
+"dificuldade": "Difícil"
+},
+"v74-10": {
+"tema": "lit",
+"assunto": "Movimentos literários",
+"dificuldade": "Fácil"
+},
+"v74-11": {
+"tema": "ing",
+"assunto": "Reading comprehension",
+"dificuldade": "Fácil"
+},
+"v74-12": {
+"tema": "ing",
+"assunto": "Main idea",
+"dificuldade": "Média"
+},
+"v74-13": {
+"tema": "ing",
+"assunto": "Reading comprehension",
+"dificuldade": "Média"
+},
+"v74-14": {
+"tema": "ing",
+"assunto": "Reading comprehension",
+"dificuldade": "Média"
+},
+"v74-15": {
+"tema": "ing",
+"assunto": "Reading comprehension",
+"dificuldade": "Média"
+},
+"v74-16": {
+"tema": "his",
+"assunto": "Povoamento da América",
+"dificuldade": "Fácil"
+},
+"v74-17": {
+"tema": "his",
+"assunto": "Colonização e latifúndio",
+"dificuldade": "Média"
+},
+"v74-18": {
+"tema": "his",
+"assunto": "Independência do Brasil",
+"dificuldade": "Média"
+},
+"v74-19": {
+"tema": "his",
+"assunto": "Arte pop",
+"dificuldade": "Média"
+},
+"v74-20": {
+"tema": "his",
+"assunto": "Governo Figueiredo e redemocratização",
+"dificuldade": "Média"
+},
+"v74-21": {
+"tema": "geo",
+"assunto": "Globalização e conflitos",
+"dificuldade": "Média"
+},
+"v74-22": {
+"tema": "geo",
+"assunto": "População e municípios",
+"dificuldade": "Fácil"
+},
+"v74-23": {
+"tema": "geo",
+"assunto": "El Niño e La Niña",
+"dificuldade": "Média"
+},
+"v74-24": {
+"tema": "geo",
+"assunto": "Energia solar flutuante",
+"dificuldade": "Fácil"
+},
+"v74-25": {
+"tema": "mat",
+"assunto": "Escala",
+"dificuldade": "Média"
+},
+"v74-26": {
+"tema": "bio",
+"assunto": "Cadeia alimentar",
+"dificuldade": "Média"
+},
+"v74-27": {
+"tema": "bio",
+"assunto": "Sistemática e filogenia",
+"dificuldade": "Fácil"
+},
+"v74-28": {
+"tema": "bio",
+"assunto": "Controle do pH do sangue",
+"dificuldade": "Média"
+},
+"v74-29": {
+"tema": "bio",
+"assunto": "Ligação gênica",
+"dificuldade": "Difícil"
+},
+"v74-30": {
+"tema": "bio",
+"assunto": "Equilíbrio de Hardy-Weinberg",
+"dificuldade": "Média"
+},
+"v74-31": {
+"tema": "qui",
+"assunto": "Separação de misturas",
+"dificuldade": "Fácil"
+},
+"v74-32": {
+"tema": "qui",
+"assunto": "Solubilidade",
+"dificuldade": "Média"
+},
+"v74-33": {
+"tema": "qui",
+"assunto": "Catalisadores",
+"dificuldade": "Fácil"
+},
+"v74-34": {
+"tema": "qui",
+"assunto": "Fórmula molecular e funções orgânicas",
+"dificuldade": "Média"
+},
+"v74-35": {
+"tema": "qui",
+"assunto": "Reações orgânicas e isomeria",
+"dificuldade": "Média"
+},
+"v74-36": {
+"tema": "fis",
+"assunto": "Transmissão de movimento circular",
+"dificuldade": "Difícil"
+},
+"v74-37": {
+"tema": "fis",
+"assunto": "Equilíbrio e momento de força",
+"dificuldade": "Média"
+},
+"v74-38": {
+"tema": "fis",
+"assunto": "Gases ideais",
+"dificuldade": "Média"
+},
+"v74-39": {
+"tema": "fis",
+"assunto": "Lentes esféricas",
+"dificuldade": "Média"
+},
+"v74-40": {
+"tema": "ele",
+"assunto": "Campo elétrico uniforme",
+"dificuldade": "Fácil"
+},
+"v74-41": {
+"tema": "geom",
+"assunto": "Ângulos entre paralelas",
+"dificuldade": "Média"
+},
+"v74-42": {
+"tema": "geom",
+"assunto": "Área de polígonos",
+"dificuldade": "Média"
+},
+"v74-43": {
+"tema": "mat",
+"assunto": "Equações trigonométricas",
+"dificuldade": "Média"
+},
+"v74-44": {
+"tema": "mat",
+"assunto": "Criptoaritmética",
+"dificuldade": "Difícil"
+},
+"v74-45": {
+"tema": "mat",
+"assunto": "Sistemas lineares e retas paralelas",
+"dificuldade": "Média"
+},
+"v74-46": {
+"tema": "prob",
+"assunto": "Probabilidade condicional",
+"dificuldade": "Média"
+},
+"v74-47": {
+"tema": "prob",
+"assunto": "Contagem com restrições",
+"dificuldade": "Média"
+},
+"v74-48": {
+"tema": "geom",
+"assunto": "Geometria espacial e cosseno",
+"dificuldade": "Difícil"
+},
+"v74-49": {
+"tema": "mat",
+"assunto": "Notação científica",
+"dificuldade": "Média"
+},
+"v74-50": {
+"tema": "fin",
+"assunto": "Juros e comparação de pagamentos",
+"dificuldade": "Média"
+}
+}
