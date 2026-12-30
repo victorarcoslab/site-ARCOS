@@ -9,7 +9,8 @@
     "000007.json",
     "000008.json",
     "000009.json",
-    "000010.json"
+    "000010.json",
+    "000011.json"
   ],
   "ids": [
     "inep-enem-2024-regular-d2-azul7-115",
@@ -100,7 +101,17 @@
     "vunesp-unesp-2020-f1-v1-75",
     "vunesp-unesp-2020-f1-v1-76",
     "vunesp-unesp-2020-f1-v1-77",
-    "vunesp-unesp-2020-f1-v1-78"
+    "vunesp-unesp-2020-f1-v1-78",
+    "vunesp-unesp-2020-f1-v1-79",
+    "vunesp-unesp-2020-f1-v1-80",
+    "vunesp-unesp-2020-f1-v1-81",
+    "vunesp-unesp-2020-f1-v1-82",
+    "vunesp-unesp-2020-f1-v1-84",
+    "vunesp-unesp-2020-f1-v1-85",
+    "vunesp-unesp-2020-f1-v1-87",
+    "uerj-ve-2018-f2-biologia-01",
+    "uerj-ve-2018-f2-biologia-02",
+    "uerj-ve-2018-f2-biologia-03"
   ],
   "pendencias": [
     {
@@ -265,27 +276,29 @@
     }
   ],
   "retomada": {
-    "ano": 2019,
-    "edicao": "2020",
-    "banca": "Vunesp",
-    "instituicao": "Unesp",
-    "etapa": "1ª fase · Prova de Conhecimentos Gerais",
-    "caderno": "VNSP1901 · 001 · versão 1",
-    "prova": "https://vestibular.unesp.br/Home/2020/unesp_caderno_de_questoes_prova_de_conhecimentos_gerais_15_nov_2019__v1.pdf",
-    "gabarito": "https://vestibular.unesp.br/Home/2020/gabarito_apos_recursos_vnsp1901_prova_1a_fase_15nov2019.pdf",
-    "disciplina": "Química",
-    "ultimaQuestao": 78,
-    "proximaQuestao": 79,
-    "proximaPagina": 26,
-    "fimBloco": 82,
+    "ano": 2017,
+    "edicao": "2018",
+    "banca": "UERJ",
+    "instituicao": "UERJ",
+    "etapa": "2ª fase · Exame Discursivo",
+    "caderno": "Biologia",
+    "prova": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2018/provas_e_gabaritos/ed/provas/2018_ED_Biologia.pdf",
+    "gabarito": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2018/provas_e_gabaritos/ed/padrao_resposta/2018_ED_PR_Biologia.pdf",
+    "disciplina": "Biologia",
+    "fonteCarreira": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2018/ed_2018/edital/Manual_2fase_2018_Edital.pdf#page=5",
+    "ultimaQuestao": 3,
+    "proximaQuestao": 4,
+    "proximaPagina": 6,
+    "fimBloco": 10,
     "intervalosAnterioresSemRegistro": [],
-    "observacao": "Retomar no item 79, p. 26 (combustão e fusão do gelo), seguido de Física 80–82. Até 90, revisar as interdisciplinares 84 (modelos atômicos), 85 (velocidade média) e 87 (densidade de liga metálica) pelo conteúdo exigido e cruzar com Administração. Reservar as demais questões comuns fora de Natureza para Administração. Depois priorizar cadernos específicos de Biologia e Química da UERJ 2018 e de Ciências Biológicas e Saúde da Unicamp. Consultar também a reserva de Natureza da FUVEST 2027 V1 no índice de Administração.",
+    "observacao": "Retomar Biologia 04 na p. 6. Para figuras consultar também a Revista da UERJ, PDF 31. Unesp 2020 encerrada até 90. Após Química, priorizar Ciências Biológicas e Saúde da Unicamp e as reservas de Natureza da FUVEST 2027 V1 no índice de Administração.",
     "proximoCaderno": {
       "instituicao": "UERJ",
       "edicao": "2018",
       "etapa": "Exame Discursivo",
       "fonte": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2018/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
-      "observacao": "Conferir no edital as disciplinas de Medicina e consultar as provas e os padrões oficiais antes de incluir itens."
+      "observacao": "Medicina confirmada no edital, p. 5. Conferir caderno e padrão de respostas de Química desde 01.",
+      "caderno": "Química"
     }
   },
   "idsCanonicos": {
@@ -377,7 +390,17 @@
     "vunesp-unesp-2020-f1-v1-75": "vunesp-unesp-2020-f1-led-uvc-nitreto-aluminio-galio",
     "vunesp-unesp-2020-f1-v1-76": "vunesp-unesp-2020-f1-natacao-peito-area-velocidade-bracada",
     "vunesp-unesp-2020-f1-v1-77": "vunesp-unesp-2020-f1-kepler-periodo-orbital-marte",
-    "vunesp-unesp-2020-f1-v1-78": "vunesp-unesp-2020-f1-montanha-russa-cosseno-energia"
+    "vunesp-unesp-2020-f1-v1-78": "vunesp-unesp-2020-f1-montanha-russa-cosseno-energia",
+    "vunesp-unesp-2020-f1-v1-79": "vunesp-unesp-2020-f1-butano-entalpia-fusao-gelo",
+    "vunesp-unesp-2020-f1-v1-80": "vunesp-unesp-2020-f1-balao-camera-ampliacao-linear",
+    "vunesp-unesp-2020-f1-v1-81": "vunesp-unesp-2020-f1-foton-espectro-verde-500nm",
+    "vunesp-unesp-2020-f1-v1-82": "vunesp-unesp-2020-f1-poraque-raia-eletroplacas-potencia",
+    "vunesp-unesp-2020-f1-v1-84": "vunesp-unesp-2020-f1-modelos-atomicos-cronologia-escala",
+    "vunesp-unesp-2020-f1-v1-85": "vunesp-unesp-2020-f1-cet-trafego-tempo-bairro-centro",
+    "vunesp-unesp-2020-f1-v1-87": "vunesp-unesp-2020-f1-taca-ouro-18-quilates-densidade",
+    "uerj-ve-2018-f2-biologia-01": "uerj-ve-2018-f2-biologia-febre-amarela-primatas-sentinelas",
+    "uerj-ve-2018-f2-biologia-02": "uerj-ve-2018-f2-biologia-virus-dna-recombinante-enzimas",
+    "uerj-ve-2018-f2-biologia-03": "uerj-ve-2018-f2-biologia-pombos-cor-penas-dominancia-z"
   },
   "equivalencias": {
     "inep-enem-2024-regular-d2-amarelo5-91": "inep-enem-2024-regular-d2-azul7-115",
@@ -682,6 +705,40 @@
       ],
       "paginaGabarito": 1,
       "observacao": "A extração textual do padrão ainda indica BaSO₄(aq). Sem confirmação da imagem ou retificação que resolva a divergência com a precipitação de BaSO₄(s). Mantida fora do treino."
+    },
+    "vunesp-unesp-2020-f1-v1-79-90": {
+      "conferidoEm": "2026-12-30",
+      "prova": "https://vestibular.unesp.br/Home/2020/unesp_caderno_de_questoes_prova_de_conhecimentos_gerais_15_nov_2019__v1.pdf",
+      "gabaritos": [
+        "https://vestibular.unesp.br/Home/2020/gabarito_apos_recursos_vnsp1901_prova_1a_fase_15nov2019.pdf"
+      ],
+      "paginaGabarito": 1,
+      "observacao": "Versão 1, páginas 26–31. Conferidas as figuras e o gabarito após recursos. Respostas 61–78 mantidas. Compartilhadas com Administração 79–82, 84, 85 e 87. A 84 exige a ordem dos modelos, a 85 relaciona velocidade e tempo e a 87 exige densidade. Reservadas para Administração 83, 86 e 88–90, de Matemática. Revisão encerrada na 90.",
+      "reservadasAdministracao": [
+        83,
+        86,
+        88,
+        89,
+        90
+      ]
+    },
+    "uerj-ve-2018-f2-biologia-01-03": {
+      "conferidoEm": "2026-12-30",
+      "prova": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2018/provas_e_gabaritos/ed/provas/2018_ED_Biologia.pdf",
+      "gabaritos": [
+        "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2018/provas_e_gabaritos/ed/padrao_resposta/2018_ED_PR_Biologia.pdf"
+      ],
+      "paginaGabarito": 1,
+      "observacao": "Itens 01–03 nas páginas 3–5. Edital, p. 5, e padrão oficial de 03/12/2017. Figura da 03 conferida na Revista Eletrônica do Vestibular, PDF 31, p. 14. Percentuais recalculados sobre a prole total."
+    },
+    "pendencias-2026-12-30": {
+      "conferidoEm": "2026-12-30",
+      "gabaritos": [
+        "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+        "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-respostas-esperadas-quimica.pdf",
+        "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/padrao_resposta/2017_ED_PR_Quimica.pdf"
+      ],
+      "observacao": "Inep 2024 azul 7, 129 anulada na p. 1. FUVEST 2026 Q03 sem acesso visual aos desenhos. UERJ 2017 Química 06 ainda com divergência no estado físico do sulfato de bário na extração do padrão. Nenhuma liberada."
     }
   }
 }
