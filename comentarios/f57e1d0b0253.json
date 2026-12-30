@@ -1,0 +1,312 @@
+{
+ "f57e1d0b0253-1": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É uma notícia: conta ao leitor a mudança nas regras dos planos de saúde.",
+   "B": "Errada. O texto não conta uma história com personagens e enredo.",
+   "C": "Errada. O autor não defende uma tese própria.",
+   "D": "Errada. O texto não dá ordens ao leitor."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-2": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Houve\" é passado. No presente, o verbo haver fica \"há\".",
+   "B": "Errada. \"À\" é preposição com artigo, e não verbo.",
+   "C": "Errada. \"Á\" com acento agudo não existe sozinho nesse uso.",
+   "D": "Errada. \"Haverá\" é futuro."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-3": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. As duas expressões retomam o que foi dito e mostram o resultado.",
+   "B": "Errada. \"Apesar de\" indica concessão.",
+   "C": "Errada. \"Entretanto\" indica oposição.",
+   "D": "Errada. \"Subsequente\" quer dizer \"o que vem depois\"."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-4": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O trecho tem um erro em \"a partir de desta\", mas não a repetição de ideia que a questão pede.",
+   "B": "Errada. O trecho não diz a mesma coisa com duas expressões seguidas.",
+   "C": "Certa. \"Como\" e \"por exemplo\" juntos dizem a mesma coisa. Bastava um.",
+   "D": "Errada. O trecho só enumera exames, tratamentos e medicamentos."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-5": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 100 carros e 10 motos teriam 420 pneus.",
+   "B": "Errada. 90 carros e 20 motos teriam 400 pneus.",
+   "C": "Certa. 70 × 4 + 40 × 2 = 280 + 80 = 360 pneus, com 110 veículos.",
+   "D": "Errada. 65 carros e 45 motos teriam 350 pneus."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-6": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. São 2% de 4.500 = R$ 90,00 por mês. Em 48 meses, 90 × 48 = R$ 4.320,00.",
+   "B": "Errada. 4.400 não é múltiplo de R$ 90,00 por mês.",
+   "C": "Errada. R$ 4.500,00 é o preço do televisor, e daria 50 meses de juros.",
+   "D": "Errada. O valor passa do juro de 48 meses."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-7": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. R$ 1.326,00 são 85% do preço. 1.326 ÷ 0,85 = R$ 1.560,00.",
+   "B": "Errada. Com 15% de desconto, R$ 1.524,00 viram R$ 1.295,40.",
+   "C": "Errada. Com 15% de desconto, R$ 1.520,00 viram R$ 1.292,00.",
+   "D": "Errada. Com 15% de desconto, R$ 1.500,00 viram R$ 1.275,00."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-10": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O sistema operacional não é uma conversão de binário, e a ULA faz só contas e comparações.",
+   "B": "Certa. Ele comanda o computador e faz a ponte entre as peças e os programas.",
+   "C": "Errada. Ele também faz a ligação com os programas aplicativos.",
+   "D": "Errada. O gerenciador de arquivos é só uma parte do sistema."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-12": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A III também está correta: Média calcula a média.",
+   "B": "Errada. A II é falsa: MÍN devolve o menor valor.",
+   "C": "Errada. A II é falsa, e a IV é correta.",
+   "D": "Certa. As funções estão na guia Fórmulas (I), Média dá a média (III), e =SOMA(E7:F7) soma as células indicadas (IV)."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-13": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A primeira é falsa: município não tem Poder Judiciário.",
+   "B": "Errada. A segunda é verdadeira: o município cobra seus tributos e presta contas.",
+   "C": "Errada. A quarta é verdadeira: 5% do eleitorado pode propor emenda à Lei Orgânica.",
+   "D": "Certa. Só a primeira é falsa. O município tem só Executivo e Legislativo."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-14": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A primeira é verdadeira, e a quarta é falsa.",
+   "B": "Certa. Os dados das quedas estão certos (V, V). Guaíra não quer dizer \"águas violentas\", e sim lugar de difícil acesso (F). O lago de Itaipu cobriu as quedas em 1982 (F).",
+   "C": "Errada. A quarta é falsa: Sete Quedas ficou debaixo da água.",
+   "D": "Errada. A terceira é verdadeira, e a quarta é falsa."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-15": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Diana não era rainha e morreu em 1997.",
+   "B": "Certa. Elizabeth II morreu em setembro de 2022. Charles, o filho mais velho, virou rei, e William é o herdeiro.",
+   "C": "Errada. Harry é neto da rainha, e não o filho mais velho.",
+   "D": "Errada. William é neto, e o trono foi para Charles."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-16": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Com 5%, cada segmento pode vencer até 1,50 m. É admissível.",
+   "B": "Errada. Com 6,25%, cada segmento pode vencer até 1,00 m. É admissível.",
+   "C": "Certa. É a exceção. Acima de 6,25% e até 8,33%, cada segmento vence no máximo 0,80 m, menos que 0,90 m.",
+   "D": "Errada. Com 6%, cada segmento pode vencer até 1,00 m. É admissível."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-17": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A questão pede a incorreta. A verdade dos materiais é uma ideia moderna.",
+   "B": "Errada. O terraço-jardim é um dos cinco pontos de Le Corbusier.",
+   "C": "Errada. A planta livre também é um dos cinco pontos.",
+   "D": "Certa. É a incorreta. A arquitetura moderna mostra a estrutura, com pilotis e pilares soltos das paredes."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-18": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A fórmula é para escadas, e não para rampas.",
+   "B": "Certa. \"e\" é o espelho e \"p\" é o piso. Dois espelhos mais um piso devem dar entre 63 e 65 cm.",
+   "C": "Errada. \"E\" é espelho, e \"P\", piso.",
+   "D": "Errada. A fórmula não exige que um seja metade do outro."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-19": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Desenho técnico: Autocad (IV). BIM: Archicad (III). Modelagem 3D: Blender (I). Renderização: Twinmotion (II).",
+   "B": "Errada. Twinmotion e D5 servem para renderizar, e não para desenho técnico.",
+   "C": "Errada. Archicad é BIM, e não a resposta de desenho técnico.",
+   "D": "Errada. Twinmotion não é programa de desenho técnico, e Autocad não é o principal exemplo de BIM."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-20": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A questão pede a incorreta. O projeto executivo traz mesmo tudo para a obra.",
+   "B": "Errada. É aceitável: o estudo preliminar já traz medidas internas dos ambientes.",
+   "C": "Errada. O projeto legal vai para a prefeitura e deve seguir a lei local.",
+   "D": "Certa. É a incorreta. O anteprojeto vem depois do estudo preliminar."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-21": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Trimble é uma empresa, e não a tecnologia descrita.",
+   "B": "Errada. CAD é desenho por computador. Não é a metodologia colaborativa.",
+   "C": "Certa. BIM é a modelagem de informação da construção. A lista traz os termos certos, embora a segunda e a terceira lacunas apareçam trocadas na alternativa.",
+   "D": "Errada. Revit é um dos programas, e a própria frase o cita como exemplo."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-22": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Steel frame não é o indicado para grandes vãos.",
+   "B": "Certa. Metálica: grandes vãos (4). Pré-moldado: rápido e rígido (3). Steel frame: limpo e para poucos andares (2). Alvenaria: fácil e lenta (1).",
+   "C": "Errada. A alvenaria tradicional não é limpa nem rápida.",
+   "D": "Errada. A alvenaria não exige projeto rígido, e a metálica não é artesanal."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-23": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A segunda é falsa: 315 ÷ 16 não dá um número exato de degraus.",
+   "B": "Certa. 18 degraus de 17,5 cm vencem 3,15 m (V). Espelho de 16 cm não fecha a conta (F). Quatro rampas (V), elevador (V) e três lances de 5% (V) servem.",
+   "C": "Errada. A primeira é verdadeira: 315 ÷ 18 = 17,5 cm, dentro do permitido.",
+   "D": "Errada. A quarta é verdadeira: elevadores também vencem o desnível."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-24": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Briefing, viabilidade, estudo preliminar, anteprojeto e projeto executivo. Essa é a ordem comum.",
+   "B": "Errada. A primeira etapa é a conversa com o cliente, o briefing, e não o estudo preliminar.",
+   "C": "Errada. O executivo é a última etapa, e não a primeira.",
+   "D": "Errada. A última etapa é o executivo, e não o estudo de viabilidade."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-25": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A questão pede a incorreta. Monge criou mesmo a geometria descritiva.",
+   "B": "Errada. Está correta: Gropius fundou a Bauhaus em 1919.",
+   "C": "Certa. É a incorreta. Wright era dos Estados Unidos e fez arquitetura moderna orgânica, como a Casa da Cascata.",
+   "D": "Errada. Está correta: Vitrúvio escreveu o tratado De Architectura."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-26": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A espuma de poliuretano é bom isolante térmico.",
+   "B": "Errada. A lã de PET isola calor e som.",
+   "C": "Errada. O PIR é uma espuma isolante, parecida com o poliuretano.",
+   "D": "Certa. É a incorreta. O aço conduz muito bem o calor e transmite som."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-27": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A terceira é verdadeira: o teodolito mede ângulos na topografia.",
+   "B": "Errada. A segunda é verdadeira: a mangueira de nível funciona em casos simples.",
+   "C": "Errada. As três primeiras são verdadeiras.",
+   "D": "Certa. Só a quarta é falsa: o nível a laser é mais usado em obra. As curvas de nível saem do levantamento com estação total ou nível óptico."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-28": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Na épura, os dois planos ficam em uma só folha, depois do giro de um sobre o outro.",
+   "B": "Errada. A régua T é solta e se apoia na borda da mesa. A paralela corre presa por fios.",
+   "C": "Errada. A ABNT adota de preferência o 1º diedro.",
+   "D": "Errada. Planificar é abrir as faces de um sólido em um plano. Não trata de terrenos."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-29": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A questão pede a incorreta. Linhas de contorno e internas são contínuas na norma.",
+   "B": "Errada. Está correta: a norma usa traço e dois pontos nas linhas de projeção.",
+   "C": "Certa. É a incorreta. O tracejado é para o que está além do plano do desenho, e não para projeção.",
+   "D": "Errada. Está correta: eixos e coordenadas usam traço e ponto."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-30": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A terceira é falsa: extintor não pode ficar em escada.",
+   "B": "Certa. Dois extintores ABC no pavimento são aceitos (V), e um deles fica a até 5 m da entrada (V). Sprinkler não é exigido em todo prédio público (F).",
+   "C": "Errada. A primeira é verdadeira, e a segunda é falsa.",
+   "D": "Errada. A segunda é falsa: a exigência depende do uso, da área e da altura."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O DXF guarda camadas.",
+   "B": "Errada. O DWG é formato proprietário. O DXF é que é aberto para troca.",
+   "C": "Certa. Com o filtro, selecionam-se as linhas por cor e depois se passa cada grupo para a sua camada.",
+   "D": "Errada. Os dois formatos aceitam também desenhos em 3D."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A quarta é falsa: há tubos plásticos próprios para água quente, como CPVC e PPR.",
+   "B": "Errada. A segunda é falsa: o projeto arquitetônico pode precisar de ajustes.",
+   "C": "Errada. A segunda não é verdadeira: compatibilizar é ajustar os projetos entre si.",
+   "D": "Certa. Só a terceira é verdadeira: o BIM mostra os conflitos entre projetos antes da obra. Nem toda edificação é obrigada a ter complementares."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-34": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O conjunto de registros é a CAT, e não o RRT.",
+   "B": "Certa. CAT: acervo (4). Responsabilidade: dever de responder (3). Reserva técnica: prática ilegal (1). RRT: registro do responsável (2).",
+   "C": "Errada. O dever de responder é a responsabilidade técnica, e não o RRT.",
+   "D": "Errada. A primeira descrição é da CAT, e não da responsabilidade técnica."
+  },
+  "em": "2026-12-29"
+ },
+ "f57e1d0b0253-35": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Há mais de uma correta: a I, a V e a VI.",
+   "B": "Errada. Além de duas delas, há uma terceira correta.",
+   "C": "Certa. Corretas: I (circulação vertical), V (há rampas que dispensam o corrimão) e VI (2 × 17,5 + 29 = 64). A II, a III e a IV são falsas.",
+   "D": "Errada. A II, por exemplo, é falsa: 8,33% é um limite, e não a inclinação obrigatória."
+  },
+  "em": "2026-12-29"
+ }
+}

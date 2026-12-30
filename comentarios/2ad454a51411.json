@@ -1,0 +1,398 @@
+{
+ "2ad454a51411-51": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A I é verdadeira: o nível interno trata do armazenamento físico.",
+   "B": "A III é falsa: o nível conceitual é o \"lógico de comunidade\", e não o \"de usuário\".",
+   "C": "A II é falsa: o nome dado ao nível externo é o do conceitual.",
+   "D": "A II descreve bem o que é o nível externo, mas o chama de \"lógico de comunidade\", nome do conceitual.",
+   "E": "Certa. Só a I está correta. A II e a III trocaram os nomes: o externo é o lógico de usuário, e o conceitual é o lógico de comunidade."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-52": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Horizontal, vertical e mista são tipos de fragmentação de tabelas.",
+   "B": "São assuntos do projeto de um banco distribuído, e não as dimensões da classificação.",
+   "C": "São formas de arquitetura, isto é, resultados da combinação das dimensões.",
+   "D": "Certa. A classificação cruza três eixos: quanto cada banco é independente, como os dados se espalham e o quanto os sistemas são diferentes.",
+   "E": "São funções e problemas de um banco distribuído, e não dimensões do modelo."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-53": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A I é falsa: os conjuntos são processos de projeto e processos organizacionais. Não existe \"operacionais\".",
+   "B": "A II e a III estão com as definições trocadas, por isso a III também é falsa.",
+   "C": "A II é falsa: quem é executado para os projetos de software são os processos de projeto.",
+   "D": "A II dá aos processos organizacionais a definição dos processos de projeto.",
+   "E": "Certa. As três têm troca de nomes: a I inventa \"operacionais\", a II define os de projeto, e a III define os organizacionais."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-54": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Varchar2 guarda texto, e record agrupa campos de tipos diferentes. Nenhum é coleção.",
+   "B": "Procedures e functions são blocos de código, e não estruturas de dados.",
+   "C": "Cursor percorre resultados, e package agrupa código.",
+   "D": "Certa. São os três tipos de coleção do PL/SQL: tabela indexada, tabela aninhada e vetor de tamanho limitado (varray).",
+   "E": "São recursos da linguagem ligados a transações e desempenho, e não coleções."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-55": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. As visões prontas são Desenvolvimento, Serviços, Gerência de Fornecedores e Gerência de Pessoas.",
+   "B": "Não há visões chamadas Modelagem nem Infraestrutura entre as pré-definidas.",
+   "C": "Modelagem, Infraestrutura e Gerência de Processos não são visões pré-definidas.",
+   "D": "Metamodelagem e Gerência de Produtos não fazem parte da lista.",
+   "E": "\"Serviços Semânticos\" não existe. A visão se chama Serviços."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-56": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O pé de galinha está do lado errado. Assim, cada empregado teria vários departamentos.",
+   "B": "O \"muitos\" está do lado de DEP, e o diagrama original o coloca em EMP.",
+   "C": "O círculo ao lado de DEP indicaria que o empregado pode não ter departamento, mas o original exige um.",
+   "D": "O círculo cheio não é símbolo da notação pé de galinha, em que o zero é um círculo vazio.",
+   "E": "Certa. Dois traços em DEP significam exatamente um, o (1,1). Círculo vazio com pé de galinha em EMP significa zero ou muitos, o (0,n)."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-57": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A tolerância a falhas se mede pela chance de funcionar sem falhar, pelo tempo médio até a falha e pela parte do tempo em que o sistema está disponível.",
+   "B": "Computabilidade é tema da teoria da computação, e não medida de falha.",
+   "C": "Page fault é um evento normal da memória virtual, e não uma falha do sistema.",
+   "D": "Os tempos máximos e mínimos não servem de medida. O que se usa são médias.",
+   "E": "\"Confiança\" e \"tempo máximo até falha\" não são as métricas usadas."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-58": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A I e a II têm os números trocados.",
+   "B": "As duas são falsas: o máximo de chaves é 2d − 1, e o mínimo é d − 1.",
+   "C": "A I é falsa: um nó com 2d filhos tem 2d − 1 chaves, e não d − 1.",
+   "D": "Certa. Só a III vale: a raiz tem pelo menos uma chave, e um nó com k ponteiros tem k − 1 chaves.",
+   "E": "A II é falsa: o mínimo é d − 1 chaves, para d ponteiros."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-59": {
+  "resposta": "D",
+  "motivos": {
+   "A": "4 octetos é só uma linha do cabeçalho.",
+   "B": "12 octetos não chegam ao fim dos campos obrigatórios.",
+   "C": "16 octetos também deixariam campos de fora.",
+   "D": "Certa. Sem opções, o cabeçalho TCP tem 20 octetos: cinco linhas de 32 bits.",
+   "E": "32 octetos só ocorrem quando há opções no cabeçalho. O tamanho básico é 20."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-60": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A I é falsa: o identificador do protocolo ocupa os dois primeiros octetos.",
+   "B": "A I é falsa, e a III é verdadeira.",
+   "C": "A I é falsa, e a II e a III são verdadeiras.",
+   "D": "Certa. O RSTP elege uma bridge raiz, dá um papel a cada porta e se recupera rápido de falhas. O erro está só no octeto da I.",
+   "E": "A III é verdadeira: a recuperação rápida é o motivo de existir do RSTP."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-61": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A I é falsa: rádio é um meio não guiado.",
+   "B": "A I e a III são falsas, e a II é verdadeira.",
+   "C": "A I é falsa por incluir o rádio entre os meios guiados.",
+   "D": "A III é falsa: a fibra é imune à interferência eletromagnética, porque transmite luz.",
+   "E": "Certa. Só a II vale: o par trançado domina as redes locais, e a taxa depende da espessura do fio e da distância."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-62": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A extração lógica é completa ou incremental, e a física é on-line ou off-line. O que a III lista são técnicas para achar dados alterados, e não uma \"extração virtual\".",
+   "B": "A II é verdadeira, e a III é falsa.",
+   "C": "A II também é verdadeira.",
+   "D": "A I é verdadeira, e a III é falsa.",
+   "E": "A I é verdadeira: completa e incremental são os dois tipos lógicos."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-63": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O índice baseado em função guarda o resultado de um cálculo, como UPPER(nome).",
+   "B": "A chave reversa inverte os bytes para espalhar inserções em sequência.",
+   "C": "Particionar é dividir o índice em partes, algo que não depende de haver poucos valores.",
+   "D": "A árvore B é boa para colunas com muitos valores diferentes, como CPF.",
+   "E": "Certa. O bitmap usa um mapa de bits por valor. É ótimo para poucos valores, como sexo ou estado, e para contagens, mas ruim com muitas alterações."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-64": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O Profiler acompanha a execução em tempo real, grava rastreios para repetir o problema em outro servidor e apoia auditorias.",
+   "B": "A I e a II também são verdadeiras.",
+   "C": "A II e a III também são verdadeiras.",
+   "D": "A I é verdadeira: ele é a interface gráfica do SQL Trace.",
+   "E": "As três descrevem usos reais da ferramenta."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-65": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A primeira é verdadeira: satisfazer o cliente é o primeiro princípio do Manifesto Ágil.",
+   "B": "A segunda é falsa: o ágil surgiu como alternativa ao modelo em cascata.",
+   "C": "A terceira também é verdadeira.",
+   "D": "A primeira também é verdadeira.",
+   "E": "Certa. O ágil põe o cliente em primeiro lugar e confia em equipes motivadas que se organizam. Só a frase da cascata está errada."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-66": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A primeira é falsa: nessa fase se definem os objetivos gerais, e não os particulares.",
+   "B": "A segunda é falsa: cada ciclo entrega um incremento, algo a mais, e não um decremento.",
+   "C": "A primeira troca \"gerais\" por \"particulares\", por isso é falsa.",
+   "D": "Certa. Só a terceira está correta: a fase final encerra o projeto, completa a documentação e avalia as lições aprendidas.",
+   "E": "A terceira é verdadeira."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-67": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A primeira frase fala de grande quantidade de informação, o que pede ferramentas (4), e não identificação (1).",
+   "B": "Impacto e custo das mudanças são do gerenciamento de mudanças (2), e não da rastreabilidade (3).",
+   "C": "Certa. Muita informação: ferramentas de apoio (4). Impacto das mudanças: gerenciamento de mudanças (2). Relações entre requisitos: rastreabilidade (3). Identificação única: identificação (1).",
+   "D": "A primeira frase não trata de mudança (2), e sim do volume de informações.",
+   "E": "A última frase é a da identificação (1), e não da rastreabilidade (3)."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-68": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A segunda também é verdadeira.",
+   "B": "Certa. Cada objeto guarda seu estado e oferece operações, e o projeto define classes e relações. Por isso é mais fácil mudar um objeto sem mexer no resto, e a terceira é falsa.",
+   "C": "A primeira também é verdadeira.",
+   "D": "A primeira é verdadeira, e a terceira é falsa.",
+   "E": "A segunda é verdadeira, e a terceira é falsa: sistemas orientados a objetos são mais fáceis de mudar."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-69": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. IaaS dá a infraestrutura para o cliente configurar, e PaaS tira dele esse trabalho. A III descreve o PaaS, e não o SaaS.",
+   "B": "A III é falsa: no SaaS, o cliente usa o programa pronto e não desenvolve código.",
+   "C": "A III é falsa, e ficou de fora a I.",
+   "D": "A III é falsa: foco no código da aplicação é próprio do PaaS.",
+   "E": "A III é a única errada."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-70": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Há poucos conceitos para aprender, e os módulos podem ser trocados separadamente. A terceira é falsa: dividir em módulos facilita a manutenção.",
+   "B": "A segunda também é verdadeira.",
+   "C": "A primeira também é verdadeira.",
+   "D": "As duas primeiras são verdadeiras, e a terceira é falsa.",
+   "E": "A terceira é falsa: a pergunta trata de vantagens, e baixa manutenibilidade nem vantagem seria."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-71": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Objetos organizam o código, classes genéricas permitem reuso, e a grande oferta de bibliotecas orientadas a objetos ajuda a manter os sistemas.",
+   "B": "A terceira também é verdadeira: usar bibliotecas prontas reduz o que precisa ser mantido.",
+   "C": "A segunda é verdadeira: o reuso por classes genéricas é uma vantagem clássica.",
+   "D": "A primeira é verdadeira: reunir dados e funções em um objeto organiza o programa.",
+   "E": "A segunda e a terceira também são verdadeiras."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-72": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A segunda também é verdadeira.",
+   "B": "Certa. O HTML5 trouxe novas APIs para o JavaScript e manteve a compatibilidade com páginas antigas. A terceira é falsa, porque ele tem as marcas audio e video.",
+   "C": "A primeira também é verdadeira.",
+   "D": "A primeira é verdadeira, e a terceira é falsa.",
+   "E": "A terceira é falsa: áudio e vídeo tocam direto no navegador, sem plug-in."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-76": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A primeira é falsa porque o princípio se chama \"Foque no valor\", e não \"colaboração de valor\". Os outros dois estão corretos.",
+   "B": "A primeira é falsa, e a segunda é verdadeira.",
+   "C": "A primeira é falsa, e a terceira é verdadeira.",
+   "D": "A primeira traz a ideia certa com o nome errado: misturou dois princípios diferentes.",
+   "E": "A segunda também é verdadeira: \"Comece onde você está\" é um dos sete princípios."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-77": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A terceira também é verdadeira.",
+   "B": "Certa. O sistema de valor mostra como as partes criam valor juntas, e as quatro dimensões lembram o que considerar: pessoas, tecnologia, parceiros e processos.",
+   "C": "A segunda e a terceira também são verdadeiras.",
+   "D": "A primeira também é verdadeira: é a definição do sistema de valor de serviço.",
+   "E": "A segunda também é verdadeira."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-78": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A terceira também é verdadeira: HTTP usa a porta 80, e HTTPS, a 443.",
+   "B": "As três estão corretas.",
+   "C": "Certa. AD e OpenLDAP usam LDAP, o SMTP usa a porta 25 e tem as portas 587 e 465 para envio seguro, e a web usa 80 e 443.",
+   "D": "A segunda e a terceira também são verdadeiras.",
+   "E": "A primeira também é verdadeira."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-79": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O grep mostra as linhas que têm o padrão, e o pipe liga a saída de um programa à entrada do outro. A segunda é falsa: o & vai no fim do comando.",
+   "B": "A primeira e a terceira são verdadeiras, e a segunda é falsa.",
+   "C": "A segunda é falsa por causa da posição do símbolo.",
+   "D": "A primeira é verdadeira.",
+   "E": "A terceira é verdadeira, e a segunda é falsa."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-80": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A II é falsa, então não são todas.",
+   "B": "A II é falsa, e ficou de fora a III.",
+   "C": "Certa. A escolha depende da rede disponível e do número de usuários, e o modelo regional acompanha as ligações de longa distância.",
+   "D": "A II é falsa: as políticas refinadas permitem regras de senha diferentes no mesmo domínio e, assim, influenciam a escolha do domínio único.",
+   "E": "A III está certa, mas a I também."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-81": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A terceira é falsa: a GPU é boa em tarefas paralelas, e não serializáveis.",
+   "B": "A segunda também é verdadeira.",
+   "C": "A primeira e a segunda são verdadeiras, e a terceira é falsa.",
+   "D": "A primeira também é verdadeira: processador, memória e E/S são os componentes principais.",
+   "E": "Certa. A terceira trocou uma palavra: as aplicações da GPU são densamente paralelizáveis, com milhares de contas ao mesmo tempo."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-82": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A segunda e a terceira são falsas.",
+   "B": "A segunda é falsa: o endereço indica a posição, seja qual for o tipo de dado guardado ali.",
+   "C": "A terceira é falsa: a sequência pode ser alterada por desvios.",
+   "D": "Certa. Só a primeira vale: dados e instruções ficam na mesma memória. O acesso é pela posição, e a execução é sequencial, a não ser que haja um desvio.",
+   "E": "A primeira é verdadeira."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-83": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O sistema vê um disco lógico, e não um disco físico. A organização fica com o RAID.",
+   "B": "O RAID 0 só divide os dados, e o RAID 1 só espelha. Nenhum usa paridade.",
+   "C": "Certa. Vários discos físicos aparecem para o sistema como uma única unidade lógica.",
+   "D": "O RAID 0 não tem redundância: se um disco falha, os dados se perdem.",
+   "E": "A distribuição dos dados entre os discos se chama striping. Paridade e espelhamento servem para a redundância."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-85": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O primeiro código registra cliques e tela: é o screenlogger (3), e não o ransomware (2).",
+   "B": "Certa. Cliques e tela: screenlogger (3). Sequestro de dados: ransomware (2). Espionagem do dono: stalkerware (4). Uso geral em spam e golpes: malware (1).",
+   "C": "O primeiro não pede resgate, então não é o ransomware (2).",
+   "D": "O primeiro tem função específica de gravar a tela. Malware (1) é o nome geral.",
+   "E": "O primeiro não é o stalkerware (4), que espiona a pessoa de modo mais amplo e escondido."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-86": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Dois fatores reforçam a entrada. Já a senha de administrador não deve ser dada aos usuários, e no Port Knocking a sequência é combinada, e não aleatória.",
+   "B": "A segunda e a terceira são falsas.",
+   "C": "A primeira é verdadeira.",
+   "D": "A terceira é falsa: se a sequência fosse aleatória, o firewall não teria como reconhecê-la.",
+   "E": "A segunda é falsa: cada um deve ter só o privilégio de que precisa."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-87": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A I é falsa: o DNS usa o protocolo UDP. \"UTP\" é um tipo de cabo.",
+   "B": "Certa. Desligar o NetBIOS sobre TCP/IP, ou limitar o acesso à rede interna, impede que ele seja usado no ataque.",
+   "C": "A III é falsa: o atacante falsifica o endereço IP da vítima, e não o MAC.",
+   "D": "A II está certa, mas a I traz o protocolo errado.",
+   "E": "A II está certa, mas a III fala em MAC, quando o que se forja é o IP."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-88": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A primeira é falsa: \"TripleAES\" não existe. O que existe é o Triple DES.",
+   "B": "Certa. Só a terceira vale. As chaves de um par não precisam ter tamanhos diferentes, e o exemplo da primeira está errado.",
+   "C": "A primeira é falsa por causa do exemplo e da descrição da técnica.",
+   "D": "A segunda é falsa: não há obrigação de tamanhos diferentes.",
+   "E": "A primeira e a segunda são falsas."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-89": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Informações de planejamento suficientes: planejamento (3). Boa relação: partes interessadas (1). Processos apropriados: trabalho do projeto (4). Propriedade compartilhada: equipe (2).",
+   "B": "A primeira frase fala de planejamento (3), e não de trabalho do projeto (4).",
+   "C": "A primeira não é da equipe (2), e a propriedade compartilhada não é das partes interessadas (1).",
+   "D": "As duas últimas estão trocadas: processos são trabalho do projeto (4), e propriedade compartilhada é equipe (2).",
+   "E": "A primeira frase cita as partes interessadas, mas o resultado é do planejamento (3)."
+  },
+  "em": "2026-12-28"
+ },
+ "2ad454a51411-90": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. No PMBOK 7, a abordagem híbrida combina elementos ágeis e não ágeis e tem um resultado final não ágil.",
+   "B": "A II é falsa: na preditiva, escopo, tempo e custo são definidos nas fases iniciais.",
+   "C": "A I está certa, mas a II não.",
+   "D": "A III é falsa: na iterativa, a complexidade aumenta aos poucos, e não diminui.",
+   "E": "A II e a III são falsas."
+  },
+  "em": "2026-12-28"
+ }
+}

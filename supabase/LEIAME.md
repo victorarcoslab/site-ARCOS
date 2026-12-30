@@ -6,7 +6,7 @@ A montagem recusa chave secreta e para se faltar o Turnstile. Com `ARCOS_NUVEM_U
 
 ## No projeto do Supabase
 
-1. As três migrações `migrations/20261229*.sql` já foram aplicadas no projeto Arcos Lab em 28/12/2026. A migração `20261228000100_arcos_private.sql` era do servidor antigo e não é usada aqui.
+1. As migrações de `20261229000100` a `20261229000600` já foram aplicadas no projeto Arcos Lab em 28/12/2026. A migração `20261228000100_arcos_private.sql` era do servidor antigo e não é usada aqui.
 2. Authentication: e-mail com confirmação, senha de no mínimo 12 caracteres, entrada anônima desligada.
 3. Site URL `https://arcoslab.com/`. Em Redirect URLs, incluir a prévia com a barra final.
 4. SMTP próprio. Sem ele, o Supabase só envia para a equipe do projeto. Desligar o rastreamento de cliques no provedor.
@@ -32,11 +32,7 @@ Todas usam `aluno uuid`, que é `auth.users.id`, e somem quando a conta é exclu
 
 O nome completo fica em `auth.users.raw_user_meta_data->>'nome'`.
 
-## Ao juntar com o diagnóstico (PR 8)
+## Ações sem uso por enquanto
 
-- O texto do diagnóstico em “Ajuda e privacidade” diz que as respostas ficam no navegador. No mesmo commit em que `arcosDiagnostico` passar a sincronizar, trocar por um texto que diga que elas vão para a conta, incluindo horas de estudo, curso e notas de provas anteriores.
-- As horas de estudo (`arcosTempo`, PR 11) já são aceitas na sincronização. Ao juntar com o PR 11, manter as linhas de `apUnir(a,b)` em `mergeCloud` e `importGuest` e, no mesmo commit, trocar o parágrafo de privacidade de Minha área, que diz que as horas ficam no navegador.
-- A prova escolhida (`arcosProva`, PR 13) também já é aceita. Ao juntar com o PR 13, trocar no mesmo commit o texto de privacidade que diz que ela fica só no navegador. Com `prova.js` presente, o fim do cadastro abre a escolha da prova; sem ele, abre o diagnóstico.
-- Testar a volta de “Minhas cotas” para `#diagnostico` com o código real.
-- A ação `premium` de `nuvem.js` serve ao PR 14 e não é chamada enquanto a assinatura estiver desligada. Com ela ligada, uma conta com assinatura aberta só pode ser excluída depois do cancelamento da assinatura.
-- A ação `resultado` serve ao PR 15 (prova diagnóstica) e também está sem uso até o envio ser ligado. Os passos estão em `functions/resultado-diagnostica/LEIAME.md`, naquele PR.
+- `premium` serve ao PR 14 e `resultado` serve à prova diagnóstica. Nada as chama enquanto a cobrança e o envio do resultado estiverem desligados.
+- Com a assinatura ligada, uma conta com assinatura aberta só pode ser excluída depois do cancelamento.

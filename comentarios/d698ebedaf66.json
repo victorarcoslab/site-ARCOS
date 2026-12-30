@@ -1,0 +1,312 @@
+{
+ "d698ebedaf66-1": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. São doenças, e não vacinas.",
+   "B": "Errada. O texto fala em ameaça que pode voltar, mas elas são citadas como doenças, e não como \"casos\".",
+   "C": "Certa. São doenças erradicadas ou controladas que podem voltar com a queda da vacinação.",
+   "D": "Errada. Não são informações, e sim doenças."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-2": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O texto não trata do acesso da população à informação.",
+   "B": "Certa. \"O registro de dados simplesmente não funciona nesse país\", diz a médica.",
+   "C": "Errada. O texto cita a falta de equipes, mas ligada aos registros, e não à aplicação da vacina.",
+   "D": "Errada. O problema é registrar quem tomou, e não controlar o número de vacinas."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-3": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. \"Devido aos\" culpa os profissionais, o que o texto não diz.",
+   "B": "Errada. \"Por conta dos pesquisadores\" também muda o sentido.",
+   "C": "Errada. \"Sob comando de\" diz que eles mandaram cair. Isso não está no texto.",
+   "D": "Certa. Mantém a queda e diz que quem afirma isso são os profissionais e pesquisadores."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-4": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. As falas são de uma médica e do presidente do Conasems, pessoas da área.",
+   "B": "Errada. Nenhum morador é citado.",
+   "C": "Errada. Ninguém que deixou de se vacinar é citado.",
+   "D": "Errada. As falas são de uma médica e de um gestor de saúde, e não de pesquisadores."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-6": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. 40 × 12 daria 480 m².",
+   "B": "Errada. 36 × 12 daria 432 m².",
+   "C": "Errada. 32 × 12 daria 384 m².",
+   "D": "Certa. 360 ÷ 12 = 30 m."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-7": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Só um mês de juros já é R$ 90,00.",
+   "B": "Errada. O juro seria de R$ 800,00, menos que os 12 meses.",
+   "C": "Certa. 3% × 12 = 36%. 36% de 3.000 são 1.080. O total é R$ 4.080,00.",
+   "D": "Errada. O juro seria de R$ 1.880,00, bem acima do correto."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-8": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A soma dos cinco dias teria de ser R$ 410,00.",
+   "B": "Certa. A soma é R$ 355,00. Dividida por 5, dá R$ 71,00.",
+   "C": "Errada. R$ 70,00 é o lucro do último dia, e não a média.",
+   "D": "Errada. A soma teria de ser R$ 325,00."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-9": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Satélite é um tipo de banda larga.",
+   "B": "Errada. A DSL usa a linha telefônica, mas em alta velocidade. É banda larga.",
+   "C": "Certa. A discada é lenta e ocupa a linha do telefone. Não é banda larga.",
+   "D": "Errada. A fibra óptica é das mais rápidas."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-10": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A BIOS só dá a partida e testa as peças.",
+   "B": "Errada. A placa-mãe é uma peça, e não um programa.",
+   "C": "Certa. O sistema operacional, como Windows ou Linux, controla o computador.",
+   "D": "Errada. O banco de dados só guarda informações."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-11": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A terceira é falsa: o layout pode ser alterado.",
+   "B": "Errada. A primeira é verdadeira: a apresentação nova abre com o Slide de Título.",
+   "C": "Certa. Slide de Título é o inicial (V). Há campos para texto, imagem e vídeo (V). O layout pode ser mudado (F). A última trata mal o mestre: ele define a aparência, e não gerencia a apresentação (F).",
+   "D": "Errada. A segunda é verdadeira."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-13": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Há mais de uma: a I e a III.",
+   "B": "Certa. A I e a III são objetivos do art. 5º: reduzir a pobreza e promover o bem-estar sem preconceito.",
+   "C": "Errada. Pelo gabarito, a II e a IV não estão entre os objetivos do artigo.",
+   "D": "Errada. Administrar fundos financeiros não é objetivo fundamental do Município."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-14": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Há mais: da II à VII, todas estão corretas.",
+   "B": "Errada. São seis as corretas, e não cinco.",
+   "C": "Certa. Só a I e a VIII são falsas: município não tem Justiça própria e não legisla sobre previdência privada.",
+   "D": "Errada. Duas assertivas são falsas, e não uma."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-15": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A ponte fica sobre o rio Paraná, e Salto del Guairá é no Paraguai.",
+   "B": "Errada. O nome da ponte e a cidade estão errados.",
+   "C": "Errada. Mundo Novo fica em Mato Grosso do Sul.",
+   "D": "Certa. A Ponte Ayrton Senna cruza o rio Paraná entre Guaíra e Mundo Novo, em Mato Grosso do Sul."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-16": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a que diverge. Pela NR 1, quem impõe as penalidades é a autoridade regional competente.",
+   "B": "Errada. Está na norma: é o direito de recusa em caso de risco grave e iminente.",
+   "C": "Errada. Está na norma: vale para quem tem empregados pela CLT.",
+   "D": "Errada. Está na norma: outras leis e acordos também devem ser cumpridos."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-17": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A primeira é verdadeira: é a definição da norma.",
+   "B": "Errada. A terceira é falsa: quem age é o Auditor-Fiscal do Trabalho.",
+   "C": "Errada. A segunda é falsa: parar a obra é embargo, e não interdição.",
+   "D": "Certa. Só a primeira é verdadeira. Na quarta, a norma fala em medidas de urgência, e não de emergência."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-18": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Qualquer dos profissionais do SESMT pode coordenar.",
+   "B": "Errada. A norma pede quarenta e quatro horas por semana.",
+   "C": "Certa. É competência do SESMT na NR 4, em caso de risco grave e iminente.",
+   "D": "Errada. A norma compara o risco da atividade principal com o da preponderante, mas a principal é a do CNPJ, e não só \"a do CNAE\"."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-19": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Está na NR 5: o prazo da denúncia é de trinta dias.",
+   "B": "Errada. Está na NR 5: sem metade de participação, a votação continua no dia seguinte.",
+   "C": "Errada. Está na NR 5: nova votação em 10 dias, com as mesmas inscrições.",
+   "D": "Certa. É a que contraria. O acompanhamento dos candidatos é facultativo, e não obrigatório."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-20": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A I é falsa: a proteção coletiva é obrigatória onde há risco de queda.",
+   "B": "Errada. A II é falsa: a norma aceita emendas com a mesma resistência da rede.",
+   "C": "Errada. A I e a II são falsas.",
+   "D": "Certa. A III e a IV estão na NR 18. \"Defeso\" quer dizer proibido."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-21": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. \"Prescindem\" quer dizer dispensam, e o registro de liberação é exigido.",
+   "B": "Certa. A NR 18 dispensa o projeto nesse caso e manda seguir o manual.",
+   "C": "Errada. O limite de altura na norma é 1,5 m, e não 2,0 m.",
+   "D": "Errada. A norma exige suportar 3 vezes os esforços."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-22": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O prazo é até o primeiro dia útil seguinte. Em caso de morte, é imediato.",
+   "B": "Certa. Se a empresa não emitir, essas pessoas podem fazer a CAT a qualquer tempo, e a multa continua possível.",
+   "C": "Errada. A 3ª via é do sindicato, e não do Ministério Público do Trabalho.",
+   "D": "Errada. A CAT de óbito vem depois da CAT inicial, e não da de reabertura."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-24": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A II e a IV são falsas.",
+   "B": "Errada. A II é falsa: a faixa da norma é de 18 a 25 °C.",
+   "C": "Errada. A IV é falsa: o local de descanso deve ficar fora do ambiente de trabalho.",
+   "D": "Certa. A I e a III seguem a NR 17: dispensa da AET para as pequenas de risco 1 e 2 e programa de vigilância no teleatendimento."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-25": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Sem as informações do ponto, a NR 35 manda ensaiar e marcar.",
+   "B": "Errada. A inspeção deve ser feita em até 12 meses, e não 6.",
+   "C": "Errada. A norma exclui essas atividades.",
+   "D": "Errada. Esse dispositivo é o talabarte. Balaclava é um capuz."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-26": {
+  "resposta": "C",
+  "motivos": {
+   "A": "3.000 dias superam o valor da tabela para um olho. A perda da visão dos dois olhos, por sua vez, equivale a 6.000 dias.",
+   "B": "2.400 dias não correspondem à perda da visão de um olho no quadro de dias debitados da NBR 14280.",
+   "C": "A NBR 14280 fixa 1.800 dias debitados para a perda da visão de um olho. Esse número entra no cálculo da taxa de gravidade, mesmo que o afastamento real seja menor.",
+   "D": "1.200 dias ficam abaixo do débito previsto para essa lesão e reduziriam indevidamente a taxa de gravidade."
+  },
+  "em": "2026-12-28"
+ },
+ "d698ebedaf66-27": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Está na NR 16: o adicional é de 30% sobre o salário, sem gratificações.",
+   "B": "Certa. É a que está em desacordo. A responsabilidade é do empregador, por laudo técnico.",
+   "C": "Errada. Está na NR 16, com os limites de 200 litros e 135 quilos.",
+   "D": "Errada. Está na norma: o raio X móvel para diagnóstico não torna a área perigosa."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-28": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Está na NR 6: sem CA, o EPI não pode ser vendido nem usado.",
+   "B": "Errada. Está na NR 6: o cuidado com quem usa óculos de grau é sem custo.",
+   "C": "Certa. É a errada. \"Defeso\" quer dizer proibido, e a norma obriga a comprar só o aprovado.",
+   "D": "Errada. Está na NR 6: cada fabricante precisa do seu CA."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-30": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. É a definição de serviço de saúde da NR 32.",
+   "B": "Certa. É a que não está de acordo. A norma fala em \"reduzir\" o risco de acidente, e não em eliminar.",
+   "C": "Errada. Está no anexo: a comissão gestora multidisciplinar é obrigatória.",
+   "D": "Errada. Está no anexo, entre as medidas de controle."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-31": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Água é para a classe A. É proibida na B, líquidos inflamáveis, e na C, equipamentos elétricos ligados.",
+   "B": "Errada. Água espalha o fogo em líquidos da classe B.",
+   "C": "Errada. A lista de materiais é da classe A, e a dupla proibida pedida é B e C.",
+   "D": "Errada. Água em equipamento elétrico pode causar choque."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-32": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A terceira é verdadeira, e a quarta é falsa.",
+   "B": "Errada. A primeira é falsa: o exame de retorno vale a partir de 30 dias, com ASO.",
+   "C": "Errada. A primeira, a segunda e a quarta são falsas.",
+   "D": "Certa. Retorno: 30 dias (F). Químicos: acima de 10% do limite (F). Radiação: até os 75 anos e mínimo de 30 após sair (V). O PCMSO deve incluir atividades críticas (F)."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-33": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Está correta: acima de 1,25 m, é preciso liberação do profissional.",
+   "B": "Errada. Está correta: a ligação é feita com plugue e tomada.",
+   "C": "Certa. É a incorreta. A sinalização à noite é obrigatória, e não opcional.",
+   "D": "Errada. Está correta: 1 m livre de cargas na borda."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-34": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A norma diz \"qualquer pessoa não advertida\". Trocaram uma palavra.",
+   "B": "Errada. Eles devem ser suspensos de imediato quando houver perigo, sem esperar aprovação.",
+   "C": "Certa. É o texto da NR 10: em alta tensão, só com procedimento específico, detalhado e assinado.",
+   "D": "Errada. Sem especificação, os testes são anuais, e não semestrais."
+  },
+  "em": "2026-12-29"
+ },
+ "d698ebedaf66-35": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a incorreta. A NR 15 diz que é facultado pedir a perícia, e não obrigatório.",
+   "B": "Errada. Está no Anexo 2: são os limites de risco grave e iminente para impacto.",
+   "C": "Errada. Está no Anexo 3: a insalubridade por calor é de grau médio.",
+   "D": "Errada. Está no Anexo 11: 10 amostragens, com intervalo de 20 minutos."
+  },
+  "em": "2026-12-29"
+ }
+}

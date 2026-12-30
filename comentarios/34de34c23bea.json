@@ -1,0 +1,522 @@
+{
+ "34de34c23bea-52": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O desenho em linhas mostra bordas e contornos. O espaço em si não é desenhado, e quem lê precisa deduzi-lo.",
+   "E": "Errada. A linha não traz luz, textura ou sensação do ambiente. Isso fica por conta da leitura de quem vê."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-53": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Gaspard Monge criou a geometria descritiva no século XVIII, e ela deu a base para padronizar o desenho técnico.",
+   "E": "Errada. As vistas usadas até hoje vêm do sistema de projeções da geometria descritiva."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-54": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A perspectiva é uma projeção do espaço no plano. Com ela, o arquiteto passou a compor pensando em como a obra é vista.",
+   "E": "Errada. Explorar a terceira dimensão e usar projeções no plano não se opõem: a perspectiva faz as duas coisas."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-55": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Cada projetante é perpendicular ao plano em que desenha. Por isso, fica paralela aos outros planos de coordenadas.",
+   "E": "Errada. Nas vistas técnicas, as projetantes não são livres. A posição dos planos define a direção delas."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-56": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A linha com zigue-zague indica só interrupção ou limite de vistas e cortes parciais. Hachuras e chamadas usam linha contínua estreita.",
+   "E": "Certa. O item é falso. Ele junta em uma só linha usos que a norma separa em dois tipos."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-57": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Na cônica, o que está mais longe aparece menor. As medidas se deformam com a distância.",
+   "E": "Certa. O item é falso. Quem mantém proporção nos três eixos é a perspectiva isométrica."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-58": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Faltam etapas importantes, como o estudo preliminar e o projeto para licenciamento, e a ordem começa pelo passo errado.",
+   "E": "Certa. O item é falso. O levantamento de informações vem antes do programa, e a lista deixa fases de fora."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-59": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. No plano de massas se decidem volumes, cheios e vazios e se comparam formas de implantar no terreno.",
+   "E": "Errada. Não é hora de detalhes construtivos. Trabalha-se com esquemas e volumes básicos."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-60": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O programa organiza o que o contratante precisa, do lado humano, socioambiental e funcional, e orienta o projeto.",
+   "E": "Errada. Ele não é só uma lista de cômodos. Reúne todas as necessidades que a obra deve atender."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-62": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. No primeiro diedro as posições se invertem: a vista superior fica abaixo da frontal, e a lateral esquerda, à direita.",
+   "E": "Certa. O item é falso. A arrumação descrita é a do terceiro diedro."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-63": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A descritiva trabalha ponto a ponto, com coordenadas. O desenho técnico usa linha contínua larga para arestas e contornos visíveis.",
+   "E": "Errada. As duas partes do item estão certas. Arestas escondidas é que usam linha tracejada."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-64": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. No Brasil se usa o primeiro diedro: o observador vê o objeto, e o plano fica atrás dele.",
+   "E": "Errada. Quando o plano fica entre o observador e o objeto, trata-se do terceiro diedro, comum nos Estados Unidos."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-65": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Na projeção ortográfica as projetantes são paralelas e a face fica paralela ao plano, para sair em verdadeira grandeza.",
+   "E": "Certa. O item é falso. Projeção convergente é a cônica, e face oblíqua aparece deformada."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-66": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A Lei 9.785/1999 mudou a regra das desapropriações: imóvel para parcelamento popular não pode ter outro uso nem voltar ao antigo dono.",
+   "E": "Errada. A lei protege a finalidade social. O poder público não pode mudar o destino da área."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-67": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O limite do art. 3º da Lei 6.766 é de 30% de declividade, e não 20%.",
+   "E": "Certa. O item é falso só no número. A exceção com exigências das autoridades existe de fato."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-68": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A diferença é a abertura de vias. No loteamento surgem ruas novas, e no desmembramento se usam as que já existem.",
+   "E": "Certa. O item é falso. Os dois podem ser feitos por particular ou pelo poder público."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-69": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Na seção mista, a terra cortada de um lado enche o outro. Com menos terra para levar ou trazer, o custo cai.",
+   "E": "Errada. O desenho mostra corte e aterro de tamanho parecido em volta do eixo, sinal de compensação de volumes."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-70": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. À esquerda, no Pão de Açúcar, as curvas estão mais juntas e vão até 350. Isso indica terreno mais íngreme.",
+   "E": "Certa. O item é falso. Curvas próximas mostram subida forte, e curvas afastadas, como as da direita, subida suave."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-71": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O paisagista projeta o espaço, e o jardineiro planta e cuida das espécies escolhidas.",
+   "E": "Errada. São tarefas ligadas, mas diferentes: uma é de projeto, a outra é de execução e manutenção."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-72": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O paisagismo não substituiu a jardinagem. As duas atividades continuam a existir, cada uma com sua função.",
+   "E": "Certa. O item é falso em \"em substituição\". A cidade industrial, de fato, criou a procura por parques públicos."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-73": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A heliotérmica precisa de sol direto e forte. Em lugar sempre nublado, ela quase não funciona.",
+   "E": "Certa. O item é falso no clima indicado. Os quatro tipos de coletor citados estão corretos."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-74": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O painel fotovoltaico gera eletricidade, e o coletor solar aquece a água.",
+   "E": "Errada. São dois usos da mesma luz, com equipamentos diferentes, como o item descreve."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-75": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Silêncio, vento a favor, arquibancada inclinada, boas reflexões e fileiras que filtram ruído explicam a acústica desses teatros.",
+   "E": "Errada. Não havia um segredo único. Era a soma do lugar, da forma e dos degraus de pedra."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-77": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Quanto mais pesada a parede, menos ela vibra e menos som passa. É a lei da massa.",
+   "E": "Errada. Parede leve vibra com facilidade e deixa passar mais som, o que confirma a relação inversa."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-78": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A letra A está nas saídas altas, por onde o ar quente sobe e escapa: é o efeito chaminé. A cruzada é a B.",
+   "E": "Certa. O item é falso porque troca as letras da figura. A ideia de dois tipos de ventilação está correta."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-79": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O sol baixo da manhã e da tarde pede brise vertical. O sol alto do norte pede brise horizontal. O sul recebe pouco sol.",
+   "E": "Errada. A regra segue o caminho do sol no nosso hemisfério, que passa pelo lado norte na maior parte do ano."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-80": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Na carta, A, B e C ficam no lado frio. I e J ficam no lado quente. D e E ocupam a faixa do meio, de conforto.",
+   "E": "Errada. O eixo horizontal é a temperatura. Quem está à esquerda pede calor, e quem está à direita pede resfriamento."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-81": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A fibra de vidro ou plástico transparente leva os dados em forma de luz.",
+   "E": "Errada. Ela não usa corrente elétrica, como o fio de cobre. Por isso, não sofre interferência elétrica."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-82": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Os complementares detalham as instalações que fazem o prédio funcionar, junto com o projeto de arquitetura.",
+   "E": "Errada. Água, esgoto, luz e comunicação não são o projeto arquitetônico em si. Cada uma tem projeto próprio."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-83": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Fiação, tomadas e interruptores são do projeto elétrico. O luminotécnico define a luz de cada ambiente.",
+   "E": "Certa. O item é falso. Ele passa ao projeto de iluminação o que cabe à instalação elétrica."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-84": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O projeto pluvial cuida da água da chuva. Dejetos e fossa séptica são do projeto de esgoto.",
+   "E": "Certa. O item é falso. As duas redes devem até ficar separadas uma da outra."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-85": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O cabeamento estruturado reúne voz, dados, imagem, alarme e automação em uma mesma infraestrutura.",
+   "E": "Errada. O projeto não se limita a telefone e Internet. Segurança e controle usam a mesma rede."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-87": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A inclinação leva a água para longe da base do pilar e evita o apodrecimento da madeira.",
+   "E": "Errada. Piso plano junto do pilar formaria poças, e a umidade é a maior inimiga da madeira."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-88": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O aço facilita mudanças: as peças podem ser parafusadas, reforçadas, trocadas ou ampliadas.",
+   "E": "Certa. O item é falso. A flexibilidade é uma das vantagens conhecidas da estrutura metálica."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-89": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O projeto estrutural dimensiona o que sustenta o prédio: fundações, pilares, vigas e lajes.",
+   "E": "Certa. O item é falso. Uma tabela com áreas e materiais dos espaços lembra o programa ou o quadro de áreas."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-90": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O radier é uma laje rasa que apoia toda a construção no solo. A descrição lembra o tubulão.",
+   "E": "Certa. O item é falso. Radier é fundação superficial, e não cilíndrica e profunda."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-91": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Antecâmara de escada enclausurada é tema das normas de saída de emergência, e não das de elevador. No subsolo, a ventilação pode ser por dutos.",
+   "E": "Certa. O item é falso. Ele atribui a exigência à norma errada e pede uma abertura natural difícil no subsolo."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-92": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Condicionar o ar é cuidar, ao mesmo tempo, da temperatura, da umidade, do movimento e da renovação.",
+   "E": "Errada. Um aparelho que só esfria não faz condicionamento completo do ar."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-93": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Escadas, corredores e saídas precisam ser pensados desde o projeto, para que todos saiam depressa.",
+   "E": "Errada. Deixar a evacuação para depois torna a obra mais cara e o prédio mais perigoso."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-94": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A porta de emergência é o fim da rota de fuga. Seu lugar e sua largura dependem de quantas pessoas passam por ali.",
+   "E": "Errada. Porta e rota formam um só sistema. Uma porta estreita ou longe prende a saída."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-95": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Janela não é saída de emergência. Auditório reúne muita gente e precisa de portas próprias para isso.",
+   "E": "Certa. O item é falso. A janela pode ajudar a ventilar, mas não substitui a porta."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-96": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O alarme precisa estar ao alcance de quem está na bacia, no chuveiro ou caído no chão.",
+   "E": "Errada. A norma pensa também na queda. Por isso, o botão não pode ficar só em altura comum."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-97": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A NBR 9050 pede 0,90 m de largura para uma pessoa em cadeira de rodas andar em linha reta.",
+   "E": "Certa. O item é falso. Os 0,80 m são a medida do vão livre de portas e do espaço da cadeira parada."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-98": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. As medidas são as da NBR 9050: 0,73 m livres embaixo, tampo entre 0,75 m e 0,85 m e 0,50 m de profundidade. O \"cm\" no fim do item é erro de digitação.",
+   "E": "Errada. As alturas batem com a norma, e a banca manteve o item como certo apesar da unidade trocada em \"0,50 cm\"."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-99": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A NBR 9050 pede também a informação tátil, em relevo e em braille, nas portas e passagens.",
+   "E": "Certa. O item é falso. Sem relevo e braille, a pessoa cega ficaria sem a informação."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-100": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A NBR 9050 de 2020 fixa largura mínima de 0,75 m para o assento da pessoa obesa.",
+   "E": "Certa. O item é falso. O valor de 0,60 m não atende à largura mínima da norma."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-101": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Quem registra primeiro não vira responsável principal. Sem especificação de cada um, todos respondem juntos.",
+   "E": "Certa. O item é falso. A Lei 12.378 não cria hierarquia pela ordem do registro."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-102": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O art. 16 da Lei 12.378 permite que, com a morte do autor, outro profissional habilitado altere o projeto e assuma a responsabilidade.",
+   "E": "Errada. O projeto não fica congelado. Se houvesse coautor vivo, aí sim seria preciso falar com ele."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-103": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O art. 2º, parágrafo único, da Lei 12.378 lista interiores, paisagismo, planejamento urbano, topografia e materiais.",
+   "E": "Errada. A profissão vai além de projetar edifícios. Todos os campos citados estão na lei."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-104": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. As duas normas pedem corrimão nas escadas, para apoio e segurança de quem usa.",
+   "E": "Errada. O corrimão não é opcional, nem em escada curta: ele guia a pessoa e evita quedas."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-106": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A largura é calculada pelo pavimento com mais gente, e não pela média de todos.",
+   "E": "Certa. O item é falso. Usar a média deixaria a escada estreita para o andar mais cheio."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-107": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NBR 9050 pede piso de 0,28 m a 0,32 m e espelho de 0,16 m a 0,18 m. Os limites do item são esses.",
+   "E": "Errada. Os dois números estão nas faixas da norma: 0,32 m é o máximo do piso, e 0,16 m, o mínimo do espelho."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-108": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Em área seca, o piso fica em nível ou com caimento de até 0,5%, conforme a norma de piso cerâmico.",
+   "E": "Errada. Caimento maior é para área molhável, como o boxe, onde a água precisa ir ao ralo."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-109": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Tardoz é o verso da placa cerâmica, a face que recebe a argamassa. Não é uma camada do piso.",
+   "E": "Certa. O item é falso. A camada feita sobre o solo é o lastro."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-110": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O piso vem por último para não ser manchado nem quebrado pelos outros serviços, e a impermeabilização fica por baixo dele.",
+   "E": "Errada. Assentar antes obrigaria a refazer partes quando viessem parede, teto e caixilhos."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-111": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A exigência depende do porte. Obras pequenas têm tratamento mais simples na resolução, e o órgão citado não vale para todos os tribunais.",
+   "E": "Certa. O item é falso em \"independentemente do seu porte\". A resolução separa as obras em grupos pelo custo."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-112": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A resolução manda seguir os referenciais do CNJ e ter os projetos registrados e aprovados pelos órgãos competentes.",
+   "E": "Errada. Ser do Judiciário não livra a obra das aprovações que a lei exige de todos."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-113": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O art. 2º inclui também as diretrizes fixadas pelo CNJ. Não bastam o programa e o planejamento do tribunal.",
+   "E": "Certa. O item é falso por causa de \"apenas\". Falta uma das bases do plano de obras."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-114": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O art. 5º só deixa a obra entrar no orçamento com estudos preliminares e projetos básico e executivo prontos.",
+   "E": "Errada. A regra evita reservar dinheiro para obra que ainda não se sabe como será feita."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-115": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. No conjunto da estrutura física, a avaliação é por pontuação. A ponderação fica para a adequação à prestação jurisdicional.",
+   "E": "Certa. O item é falso só na forma de avaliar. Acessibilidade e transporte público são mesmo critérios desse conjunto."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-116": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A Resolução 401 torna a acessibilidade obrigatória nos portais do Judiciário, conforme as diretrizes adotadas no mundo.",
+   "E": "Errada. Não é recomendação. A pessoa com deficiência deve ter acesso pleno à informação."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-117": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O Departamento de Pesquisas Judiciárias faz o diagnóstico, e essas dimensões da acessibilidade entram nos indicadores.",
+   "E": "Errada. A avaliação não olha só rampas e elevadores. Comunicação e tecnologia também contam."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-118": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O conceito legal inclui informação e comunicação, além de espaços, mobiliário e transportes.",
+   "E": "Certa. O item é falso. Deixar a comunicação de fora excluiria, por exemplo, pessoas surdas e cegas."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-119": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O relatório anual está entre as tarefas da unidade de acessibilidade e inclusão, no art. 23, e não entre as da comissão.",
+   "E": "Certa. O item é falso. A resolução separa a unidade, que executa, da comissão, que orienta e propõe."
+  },
+  "em": "2026-12-28"
+ },
+ "34de34c23bea-120": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A definição de comunicação inclui línguas, Libras, braille, linguagem simples, escrita e oral, e sistemas auditivos.",
+   "E": "Errada. Comunicação não é só texto escrito ou fala. Os dois meios citados estão na definição."
+  },
+  "em": "2026-12-28"
+ }
+}

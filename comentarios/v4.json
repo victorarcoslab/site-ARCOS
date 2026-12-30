@@ -1,0 +1,712 @@
+{
+ "v4-1": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"Assistir\" no sentido de ver pede mesmo a preposição \"a\", mas \"ver\" não pede: diz-se \"ver o jogo\". A comparação com \"ver\" está errada.",
+   "B": "\"A fonte da discórdia\" explica quem é a TV na vida do casal. O termo que explica outro é o aposto.",
+   "C": "\"Amor\" é vocativo: serve para chamar a outra pessoa. Aposto explicaria um termo anterior.",
+   "D": "Em \"ver a novela\", \"a\" é artigo. \"Ver\" é transitivo direto e não pede preposição."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-2": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Onde\" deve retomar um lugar. No texto, retoma \"álbum de fotografias\", e \"passado\" é tempo, não lugar.",
+   "B": "\"Esquecidas\" se liga ao sujeito \"as imagens\" pelo verbo \"ficar\". É predicativo do sujeito, não do objeto.",
+   "C": "\"Em um\" junta a preposição \"em\" e o artigo indefinido \"um\", masculino e singular.",
+   "D": "\"Mas\" é conjunção e indica oposição. Não é advérbio de intensidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-3": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Os termos são definidos no sentido próprio, literal. Não há sentido figurado.",
+   "B": "Um glossário explica como a instituição usa cada palavra. Aqui, mostra o sentido dado pelo ACNUR.",
+   "C": "Não são sinônimos: o refugiado foge de perseguição, e o migrante busca melhores condições de vida.",
+   "D": "São situações diferentes, mas não contrárias. Antônimos teriam sentidos opostos, como \"sair\" e \"entrar\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-4": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Um artigo científico traria método, dados e referências. E o texto usa linguagem figurada, como \"O Sudão está sangrando\".",
+   "B": "O texto não vende nem promove um produto ou serviço. Informa sobre a crise no Sudão.",
+   "C": "Um relatório seria técnico e organizado em partes, com resultados. Aqui há um texto de imprensa.",
+   "D": "Traz fatos atuais e importantes ao público, em linguagem formal, com algumas frases figuradas. Entre as opções, é a notícia."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-6": {
+  "resposta": "A",
+  "motivos": {
+   "A": "\"O racismo a que os negros são submetidos\": eles são submetidos ao racismo. O \"que\" retoma \"racismo\".",
+   "B": "Cada pronome retoma um termo: \"que influencia\" se liga à herança, e \"a que\" se liga a \"racismo\".",
+   "C": "\"Os negros\" é o sujeito da oração. O \"que\" retoma aquilo a que eles são submetidos, o racismo.",
+   "D": "Quem influencia o racismo é \"o peso da herança deixada\", e não o período em si."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-7": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Está trocado: \"tome\" é a terceira pessoa (você), e \"toma\" é a segunda (tu).",
+   "B": "\"Este\" está certo, porque o remédio está na mão de quem fala.",
+   "C": "Há uma só oração: \"poderei comprar\" é uma locução verbal e vale por um verbo. O período é simples.",
+   "D": "O sujeito é mesmo desinencial (eu), mas \"novo\" é adjunto adnominal de \"barco\", que é objeto direto."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-8": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A pergunta de Hagar não é ambígua: ele quer saber do efeito no corpo. A surpresa está na resposta.",
+   "B": "\"Caro, porém eficiente\" opõe o preço à qualidade. Não diz que todo remédio barato é ruim.",
+   "C": "A tirinha produz humor, sim, justamente ao dar outro sentido a \"efeito colateral\".",
+   "D": "Espera-se um efeito no corpo, e a resposta fala do dinheiro que o vendedor vai ganhar. Daí vem o humor."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-9": {
+  "resposta": "A",
+  "motivos": {
+   "A": "\"Deixa\" é a forma de \"tu\". Na terceira pessoa (você), o imperativo é \"deixe\".",
+   "B": "\"Te\" vira mesmo \"lhe\", mas \"aceite\" já é a terceira pessoa. \"Aceites\" é a segunda.",
+   "C": "\"Diga\" já é a terceira pessoa. \"Digas\" seria a segunda.",
+   "D": "\"Se deleite\" já está na terceira pessoa do subjuntivo. \"Deleita\" não cabe nessa frase."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-10": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"Bastante\" aqui acompanha um substantivo e concorda com ele: \"bastantes produtos\".",
+   "B": "Em \"tal qual\", \"tal\" concorda com o primeiro termo (o filho) e \"quais\" com o segundo (os avós).",
+   "C": "Com o artigo \"a\", o adjetivo concorda: \"É proibida a entrada\".",
+   "D": "\"Quite\" concorda com o sujeito \"nós\": \"ficamos quites\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-12": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto diz que quem andava mais rápido tinha mais chance de ser homem, mas isso é um dado do estudo, não a opinião pedida.",
+   "B": "O texto não compara o risco entre jovens e idosos.",
+   "C": "Pell diz que existem remédios, mas que seria melhor prevenir. Não diz que eles são melhores.",
+   "D": "Pell afirma: \"The great thing about walking is that it is accessible to everyone\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-13": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O texto mostra um ofício antigo que atrai a Geração Z, criada com telas. Esse é o contraste central.",
+   "B": "O ofício é manual, e não automatizado. A alternativa inverte a ideia.",
+   "C": "A relojoaria está voltando a crescer (\"quiet resurgence\"), e não em queda.",
+   "D": "O texto a apresenta como profissão antiga, e não como moderna e mal compreendida."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-14": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto não diz que as micromarcas treinam relojoeiros. Quem treina são escolas e programas.",
+   "B": "Harilainen diz que os jovens \"want to create something of their own\", algo \"durable, not to be used and tossed away\".",
+   "C": "É o contrário da produção em massa: são marcas pequenas, de relojoeiros independentes.",
+   "D": "O texto não fala em preço menor nem em classe social."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-15": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto fala em cansaço das telas, mas não em desconfiança da tecnologia. Os jovens até usam TikTok e Twitch.",
+   "B": "O texto não cita salário alto nem menos horas de trabalho.",
+   "C": "O trabalho é manual, \"you can see the pieces\", e o jovem busca \"something that makes sense for them\".",
+   "D": "Não há menção à influência dos pais. A motivação é o sentido do trabalho."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-16": {
+  "resposta": "B",
+  "motivos": {
+   "A": "É o contrário: o conhecimento mudou, então não era permanente nem absoluto.",
+   "B": "O colesterol é o mesmo, mas a pesquisa mudou. A ciência revê as suas conclusões quando surgem novas evidências.",
+   "C": "A fala cita novos resultados de pesquisa, e não política ou opinião.",
+   "D": "Se as descobertas mudaram, foi porque a pesquisa continuou."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-17": {
+  "resposta": "A",
+  "motivos": {
+   "A": "\"Barter\" é troca sem dinheiro, \"purchase\" é compra com dinheiro, e \"treaty\" é um acordo, que pode nem ser comercial.",
+   "B": "\"Treaty\" é justamente um acordo, e \"purchase\" usa dinheiro. A frase nega as duas coisas.",
+   "C": "\"Barter\" é feito entre duas partes que negociam. Não é unilateral.",
+   "D": "As três formas são diferentes e não se usam uma no lugar da outra."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-18": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Smith não condena o interesse próprio. Ele mostra que esse interesse faz a sociedade funcionar.",
+   "B": "O trecho não diz que a moral deixa de ser necessária. Fala só do que move as trocas.",
+   "C": "O trecho cita a caridade, \"the charity of well-disposed people\". Não a trata como inútil.",
+   "D": "Cada um busca o próprio interesse, e com isso todos têm o jantar. O interesse próprio não é o mesmo que egoísmo como vício."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-19": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto não pede que se elimine o sentimento moral. Só diz que não se conta com ele para o jantar.",
+   "B": "O trecho não trata de pessoas sem conhecimento do interesse alheio. Ao contrário, fala em mostrar ao outro a vantagem dele.",
+   "C": "O padeiro faz o pão porque ganha com isso, e todos comem. O interesse próprio funciona melhor do que esperar bondade.",
+   "D": "Smith não propõe substituir o mercado. Ele explica como o mercado funciona."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-20": {
+  "resposta": "A",
+  "motivos": {
+   "A": "\"Buy a vowel\" é frase do programa de TV, em que se compram letras. No exame de vista, com letras no quadro, ela ganha outro sentido: é um trocadilho.",
+   "B": "Não há comparação com \"like\" ou \"as\".",
+   "C": "Não há exagero na frase. É só um pedido fora de lugar.",
+   "D": "Na ironia se diz o contrário do que se pensa. Aqui a graça vem do duplo contexto das letras."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-21": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O eu lírico é uma mulher, como mostra \"enlouquecida\". A alternativa diz que é um homem.",
+   "B": "Dizem que \"tudo passa\", e ela responde que o amado é \"Princípio e Fim\". Para ela, esse amor não acaba.",
+   "C": "\"A mesma história tantas vezes lida\" está no segundo quarteto, e não nos tercetos.",
+   "D": "O soneto segue a forma clássica e coloca em confronto a razão (tudo passa) e a emoção (o amor eterno)."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-22": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Adélia Prado também usa o cotidiano: o pai no serão, o pão, o café, o tacho no fogo.",
+   "B": "Os dois poetas não são da primeira geração. Drummond é da segunda, e Adélia publica a partir dos anos 1970.",
+   "C": "Adélia não critica a mãe. O gesto dela é mostrado como amor. O leiteiro não é só crítica ao trabalho braçal.",
+   "D": "A mãe não fala em amor, mas cuida do marido. Os dois poemas acham poesia nas coisas simples do dia a dia."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-23": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As metáforas mostram qualidades, como brancura, luz e graça, e não defeitos.",
+   "B": "As imagens de vida e de morte se misturam dentro das estrofes. A divisão indicada não está no poema.",
+   "C": "Jasmim, aurora, fonte e rosa viram cinza, pranto, barro e luto. A beleza é destruída pela morte.",
+   "D": "O último terceto não traz atributos novos. Ele retoma as mesmas imagens e as liga à morte."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-24": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O céu \"fecha-se violentamente\" sobre ele, e vêm as perguntas: o que tenho com meus irmãos? Sou responsável por eles?",
+   "B": "A primeira fase modernista buscou romper com o passado e fazer humor. Não é marcada por essa preocupação religiosa e social.",
+   "C": "Ele não é indiferente: \"vejo por todos, penso por todos, sofro por todos\".",
+   "D": "A dimensão espiritual é central: o poema começa com \"a face de Deus\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-25": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O expressionismo mostra angústia e deformação. Aqui há flashes de um dia na hípica.",
+   "B": "Não há sonho nem inconsciente. São cenas reais, mostradas em pedaços.",
+   "C": "O dadaísmo busca o absurdo, sem sentido. Aqui as imagens formam um ambiente que se entende.",
+   "D": "O poema corta e cola cenas: cavalos, jóqueis, magnatas, orquestra, chá. A sobreposição de imagens é marca do cubismo."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-26": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Discurso direto é a fala de um personagem com marcação. Aqui temos o pensamento solto da narradora.",
+   "B": "O leitor entra no meio do pensamento da personagem, sem explicação. É o fluxo de consciência.",
+   "C": "O trecho não tem palavras arcaicas, regionais nem inventadas. As palavras são simples.",
+   "D": "Os travessões mostram um pensamento que já vinha acontecendo. Não são uma recusa à gramática."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-27": {
+  "resposta": "A",
+  "motivos": {
+   "A": "\"Como longos ecos\" e \"vasta como a noite\" são comparações, que levam à frase \"os perfumes, as cores e os sons se correspondem\".",
+   "B": "O primeiro terceto fala dos perfumes. O \"transporte do espírito e dos sentidos\" está no fim do poema.",
+   "C": "O primeiro quarteto fala do templo e da floresta de símbolos. Perfumes, cores e sons só aparecem no segundo.",
+   "D": "É o contrário: a natureza é \"um templo\" com \"florestas de símbolos\", cheia de mistério."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-28": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O trecho não trata da vida social dos simbolistas nem confirma que fossem alienados.",
+   "B": "Há mistério, sim, mas isso é o contrário do cientificismo, que explica tudo pela razão.",
+   "C": "O Parnasianismo busca a forma perfeita e a objetividade. Aqui importam a sugestão e as sensações.",
+   "D": "Usar a intuição é olhar o mundo a partir de si, das próprias sensações. Por isso o poema é subjetivo."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-29": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Emma conta os dias à espera de um baile, em uma vida vazia. O Realismo mostra esse tédio e a falsidade da vida burguesa.",
+   "B": "Emma não vive em miséria nem trabalha. Ela sofre com o tédio.",
+   "C": "Não aparecem operários no trecho. O assunto é a vida de uma mulher burguesa.",
+   "D": "Não há digressão, que é quando o narrador sai da história para comentar. O trecho segue a ordem dos meses."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-30": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O trecho não mostra o leitor invalidando nem condenando Brás Cubas. É ele quem imagina a reação de uma leitora.",
+   "B": "Brás Cubas nega ser cínico e diz \"eu fui homem\": dentro dele havia o beija-flor e também o sapo e a lesma.",
+   "C": "A elite do Rio é o alvo central de Machado, e o narrador irônico está longe do modelo romântico.",
+   "D": "Ele não quer combater o preconceito. Quer se desculpar da própria crueldade."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-31": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O domínio das Araucárias é marcado pelos pinhais do Sul e tem, em boa parte, solos férteis de origem basáltica.",
+   "B": "Os Mares de Morros são áreas de morros arredondados e muito sujeitas à erosão, o contrário do texto.",
+   "C": "A Amazônia tem floresta densa e contínua, não uma paisagem com matas-galeria.",
+   "D": "Solo pobre, relevo favorável e matas-galeria ao longo dos rios são características do Cerrado."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-32": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O texto mostra os dois lados: mais deportações e, ao mesmo tempo, vistos EB-1 e EB-2 para atrair talentos.",
+   "B": "Os Estados Unidos buscam profissionais de várias áreas, e Elon Musk defendeu os vistos para trabalhadores qualificados.",
+   "C": "Os Estados Unidos têm a maior comunidade brasileira no exterior, à frente de Portugal.",
+   "D": "Os profissionais com visto estão em situação legal. A saída deles preocupa o Brasil, como diz o texto."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-33": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Quem analisa indivíduos e suas ações é a microeconomia.",
+   "B": "O texto liga a macroeconomia a PIB, inflação, juros e câmbio, que permitem analisar um país inteiro.",
+   "C": "O texto mostra o contrário: as duas áreas explicam bem a economia, cada uma na sua escala.",
+   "D": "Balança comercial e PIB são da macroeconomia, que olha o cenário amplo."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-34": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Terrorismo não está na lista do Estatuto de Roma, e faltam os crimes contra a humanidade.",
+   "B": "O Estatuto de Roma dá ao TPI quatro crimes: genocídio, contra a humanidade, de guerra e de agressão.",
+   "C": "Tráfico internacional não é da competência do TPI.",
+   "D": "Inclui o tráfico de drogas, que não é do TPI, e deixa de fora o crime de agressão."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-35": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Nas bacias sedimentares, restos de algas foram soterrados por sedimentos e viraram petróleo e gás.",
+   "B": "São montanhas jovens, como os Andes, formadas por dobramentos. Não é onde o petróleo se forma principalmente.",
+   "C": "São montanhas antigas e gastas, com rochas magmáticas e metamórficas, ricas em minérios metálicos.",
+   "D": "Crátons são blocos muito antigos de rochas cristalinas, sem as camadas de sedimento necessárias."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-36": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O El Niño costuma voltar a cada 2 a 7 anos, e não há sinal de que tenha ficado mais raro.",
+   "B": "A La Niña resfria o Pacífico, mas costuma aumentar a chuva no Nordeste, e não diminuir.",
+   "C": "O El Niño traz mais chuva ao Sul e a partes do Sudeste e seca ao Nordeste. A enchente gaúcha se liga a esse quadro.",
+   "D": "O excesso de chuva no Sul e a seca no Nordeste prejudicam as lavouras. O impacto é negativo."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-37": {
+  "resposta": "B",
+  "motivos": {
+   "A": "As formações mais recentes são os Andes, no oeste do continente. Goiás e Tocantins têm terrenos antigos.",
+   "B": "O intemperismo físico quebra a rocha em pedaços, sem mudar a sua composição.",
+   "C": "Bacias sedimentares são áreas calmas, de acúmulo de sedimentos, e muitas são antigas.",
+   "D": "A água é essencial no intemperismo químico: dissolve e altera os minerais."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-38": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Calor, pressão e tempo transformam uma rocha em outra, sem derretê-la. É o metamorfismo.",
+   "B": "Rochas de sedimentos são as sedimentares. As magmáticas vêm do resfriamento do magma.",
+   "C": "Rochas de vulcões são as magmáticas, como o basalto.",
+   "D": "Basalto e granito são rochas magmáticas, não sedimentares."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-39": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O efeito estufa é natural, mas os clorofluorcarbonos (CFC) são criados pela indústria, não pela natureza.",
+   "B": "A ação humana mudou tanto a Terra que cientistas propuseram o nome Antropoceno para o tempo atual.",
+   "C": "A camada de ozônio fica na estratosfera e foi danificada pelos CFC, não pelo metano.",
+   "D": "A exploração dos recursos naturais aumentou, e a fórmula do ozônio é O₃, não O₄."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-40": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O papa é escolhido pelos cardeais e governa como monarca absoluto. Não é uma democracia.",
+   "B": "O Vaticano não é membro da ONU. A Santa Sé participa como observadora, sem voto.",
+   "C": "A Santa Sé é o governo da Igreja, e o Estado da Cidade do Vaticano é o território, com caráter político.",
+   "D": "O Vaticano tem a Guarda Suíça. A influência dele vem da religião e da diplomacia."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "As antigas metrópoles não ajudaram a organizar os novos países. Muitos laços foram de dependência.",
+   "B": "Fronteiras traçadas pelos europeus juntaram povos rivais. Vieram golpes e guerras civis, como em Angola e na Nigéria.",
+   "C": "Não houve alinhamento de todos à União Soviética. Muitos países foram não alinhados ou próximos do Ocidente.",
+   "D": "Houve tentativas de união, mas o que marcou o período foram os conflitos."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-42": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A Constituição de 1917 trouxe direitos sociais, mas não era marxista nem criou um Estado comunista.",
+   "B": "Os revolucionários não lutaram para retomar o Texas e a Califórnia.",
+   "C": "A democracia era tema de Francisco Madero. O que unia Zapata e Villa era a terra.",
+   "D": "Os dois líderes tinham apoio de camponeses sem terra. A frase \"Terra e Liberdade\" marcou a luta pela reforma agrária."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-43": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Com as duas coroas unidas, o limite de Tordesilhas perdeu força, e os colonos avançaram. A administração quase não mudou.",
+   "B": "O território cresceu, não diminuiu. A Cisplatina é um assunto do século XIX.",
+   "C": "O Tratado de Tomar manteve a administração portuguesa. Não houve reforma profunda.",
+   "D": "As colônias continuaram separadas, cada uma com sua administração."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As guerras não foram o fator principal, e as máquinas no campo não são citadas na alternativa.",
+   "B": "A cólera atingia sobretudo as cidades, cheias e sem saneamento.",
+   "C": "Máquinas e concentração de terras tiraram trabalho do campo, e as fábricas ofereciam emprego nas cidades.",
+   "D": "O Estado não atraía pessoas com propaganda de segurança. O motivo era o trabalho."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-45": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Misturar povos de línguas diferentes dificultava conversar, se unir e organizar fugas e revoltas.",
+   "B": "Não havia respeito às identidades: os africanos eram batizados à força e perdiam o nome.",
+   "C": "A captura na África era feita por traficantes e reinos locais, não pelos cativos do Brasil.",
+   "D": "A mistura servia para controlar as pessoas, não para separá-las por produtividade."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-46": {
+  "resposta": "D",
+  "motivos": {
+   "A": "D. João não abriu escolas secundárias e faculdades em todas as províncias. As mudanças ficaram no Rio e em Salvador.",
+   "B": "As duas são da República: Manaus é de 1909, e a USP, de 1934.",
+   "C": "A Academia Militar é do período, mas a Escola Politécnica do Rio de Janeiro é de 1874.",
+   "D": "Em 1808 foram criadas as escolas de cirurgia de Salvador e do Rio, origem das duas faculdades de medicina."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-47": {
+  "resposta": "C",
+  "motivos": {
+   "A": "É o contrário: o Iluminismo reduziu o peso da teologia.",
+   "B": "A razão está no centro do Iluminismo. Ela não foi deixada de lado em favor da prática manual.",
+   "C": "Os iluministas confiavam na razão e na experiência para explicar o mundo, com menos influência da Igreja.",
+   "D": "A Contrarreforma é dos séculos XVI e XVII. O Iluminismo valorizou a ciência e a autonomia."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-48": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Houve contatos com os vizinhos, mas a principal mudança foi a aproximação com os Estados Unidos.",
+   "B": "A França inspirou o positivismo, mas não virou a prioridade da diplomacia.",
+   "C": "A Questão do Acre foi resolvida por acordo, o Tratado de Petrópolis, e não por expansão violenta.",
+   "D": "A República, com o Barão do Rio Branco, trocou a proximidade com Londres pela aproximação com Washington."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-49": {
+  "resposta": "B",
+  "motivos": {
+   "A": "As ideias iluministas só chegam com força no fim do século XVIII, e os panfletos não circulavam livremente.",
+   "B": "Portugal apertou os impostos e deu vantagens aos comerciantes portugueses, o que revoltou os colonos, como em Olinda contra os mascates.",
+   "C": "O Santo Ofício fez visitas ao Brasil, mas não foi a causa principal da crise.",
+   "D": "A influência inglesa cresceu sobre Portugal, mas as revoltas vieram dos impostos e dos privilégios."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-50": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Hayek defendia mercado livre, Estado pequeno e menos gasto social. Suas ideias inspiraram Thatcher e Reagan.",
+   "B": "Protecionismo é o contrário do que ele defendia: menos barreiras.",
+   "C": "Hayek era a favor do comércio livre, e não de barreiras.",
+   "D": "Ele criticava os gastos sociais, mas também os incentivos do Estado a setores da economia."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-51": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A solução 4 rompeu a célula com excesso de água, então é hipotônica, e mais do que a 3.",
+   "B": "Na solução 1 a hemácia murchou, perdendo água. Não houve lise, que é o rompimento.",
+   "C": "É o contrário: a solução 4 é mais hipotônica do que a 3, porque nela a célula chegou a romper.",
+   "D": "Na solução 2 a hemácia manteve a forma normal de disco. A água entra e sai na mesma medida."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-52": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O splicing age no RNA, não no DNA. O gene é transcrito inteiro, com íntrons e éxons.",
+   "B": "As enzimas cortam os íntrons do RNA recém-transcrito e unem os éxons, formando o RNAm maduro.",
+   "C": "Os íntrons são retirados, então não são traduzidos. E o ribossomo fica fora do núcleo.",
+   "D": "A tradução é outra etapa, feita pelos ribossomos no citoplasma."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-53": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Falta aldosterona, que segura o sódio nos rins, e sobram andrógenos, que dão características masculinas.",
+   "B": "Na doença o cortisol costuma estar baixo, e ele não explica a perda de sal.",
+   "C": "Se faltassem andrógenos, não haveria aumento de características masculinas.",
+   "D": "Muita aldosterona faria o corpo reter sal, e poucos andrógenos não causariam a masculinização."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-54": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A parede dos fungos é de quitina, não de celulose. E muitos são filamentosos, não leveduras.",
+   "B": "A digestão é mesmo externa, mas os ascósporos são células de reprodução. Não ajudam a absorver nutrientes.",
+   "C": "O micélio é o conjunto de hifas, não um tecido. E a absorção não é só por difusão passiva.",
+   "D": "Os fungos se reproduzem por esporos, de origem sexuada ou assexuada, e têm uso em alimentos, bebidas e remédios."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-55": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As trocas entre mãe e feto são feitas pela placenta. O âmnio protege contra choques e ressecamento.",
+   "B": "O alantoide se une ao cório para trocas de gases e guarda resíduos. A nutrição vem do saco vitelino ou da placenta.",
+   "C": "A placenta prende o embrião ao útero e permite as trocas com a mãe.",
+   "D": "Quem protege contra choques é o âmnio. O saco vitelino guarda alimento."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-56": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A toxina impede que o neurônio libere acetilcolina. Sem esse sinal, o músculo não contrai, e as rugas suavizam.",
+   "B": "O cálcio do retículo não é o alvo da toxina. Ela age antes, no neurônio.",
+   "C": "É o contrário: ela bloqueia a comunicação entre o neurônio e o músculo.",
+   "D": "A toxina não age sobre a actina e a miosina. O músculo só deixa de receber a ordem de contrair."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-57": {
+  "resposta": "B",
+  "motivos": {
+   "A": "As algas não vivem só associadas a hospedeiros. A maioria é livre, na água.",
+   "B": "As algas fazem fotossíntese e liberam grande parte do oxigênio do ar. Dele se forma o ozônio, que filtra os raios UV.",
+   "C": "Nem todas são haplobiontes: os ciclos de vida das algas variam bastante.",
+   "D": "O próprio texto cita algas pardas e vermelhas. Os compostos não são só das verdes (Chlorophyta)."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-58": {
+  "resposta": "A",
+  "motivos": {
+   "A": "As raízes do Cerrado são muito profundas. A maior parte da biomassa, com o carbono, fica embaixo da terra.",
+   "B": "A vegetação baixa não explica a captura, e evitar o acúmulo de carbono seria o contrário do que se pede.",
+   "C": "Os solos do Cerrado são, em geral, profundos, e a decomposição acontece normalmente.",
+   "D": "O Cerrado tem estações bem marcadas, com seca e chuva, e a localização não explica o carbono guardado."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-60": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Inverte os valores: em cis, os gametas AB e ab são os parentais e têm de ser os mais comuns.",
+   "B": "22% é a soma dos dois recombinantes, não o valor de cada um. E os parentais ficaram como os menos comuns.",
+   "C": "Cada recombinante teria 22%, o que somaria 44%, o dobro da distância de 22 unidades.",
+   "D": "A distância de 22 dá 22% de recombinantes: 11% Ab e 11% aB. Os 78% restantes se dividem em 39% AB e 39% ab."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-61": {
+  "resposta": "A",
+  "motivos": {
+   "A": "1/20 = 1/15 + 1/di, então di = −60 cm: virtual e direita. Aumento = −(−60)/15 = +4.",
+   "B": "O objeto está entre o foco e a lente (15 < 20). A imagem é virtual e direita, não real e invertida.",
+   "C": "Só seria real e invertida, com aumento negativo, se o objeto estivesse além dos 20 cm.",
+   "D": "Aumento negativo quer dizer imagem invertida. Isso não combina com imagem direita."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-63": {
+  "resposta": "B",
+  "motivos": {
+   "A": "1.800 N não bate com a conta: são 1.500 N para parar o boneco mais 600 N do peso.",
+   "B": "v = √(2 × 10 × 1,25) = 5 m/s. Para parar: 60 × 5/0,2 = 1.500 N. Somando o peso de 600 N, o solo faz 2.100 N.",
+   "C": "2.400 N somaria o peso uma vez e meia. Ele entra só uma vez.",
+   "D": "2.700 N somaria o peso duas vezes (1.500 + 1.200)."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-64": {
+  "resposta": "C",
+  "motivos": {
+   "A": "2 V é a tensão em R4, que tem 1 Ω e a mesma corrente de 2 A.",
+   "B": "3 V seria metade do valor: a corrente em R6 é 2 A, não 1 A.",
+   "C": "R1 e R2 em paralelo: 3 Ω. R4 + R5 + R6 = 6 Ω, em paralelo com R7: 3 Ω. Total: 3 + 3 + 3 + 3 = 12 Ω. Corrente de 4 A, 2 A em R6: 2 × 3 = 6 V.",
+   "D": "8 V não corresponde a 2 A em 3 Ω, que dão 6 V."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-66": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com 0,25 A, a força magnética seria só 0,1 N, menor do que o peso de 1 N.",
+   "B": "Com 0,50 A, a força seria 0,2 N. A barra ainda aceleraria.",
+   "C": "Com 1,50 A, a força seria 0,6 N, ainda abaixo do peso.",
+   "D": "Velocidade constante: a força magnética iguala o peso. B·i·ℓ = m·g, ou 0,80 × i × 0,50 = 1, logo i = 2,50 A."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-70": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Uma queda até 1,1 × 10⁵ exigiria velocidade bem maior do que 2,5 m/s.",
+   "B": "Também seria uma queda grande demais. A redução é de cerca de 3 × 10³ Pa.",
+   "C": "A velocidade sobe para 2,5 m/s (0,5 × 1,0/0,2). A pressão cai ½ × 1060 × (2,5² − 0,5²) ≈ 3,2 × 10³ Pa: fica em 1,57 × 10⁵, cerca de 1,6 × 10⁵ Pa.",
+   "D": "Onde o sangue anda mais rápido, a pressão cai. Ela não pode subir."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-73": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O iodo ganha elétrons e vira iodeto. Isso é redução, não oxidação.",
+   "B": "O zinco perde elétrons e os entrega ao iodo. Quem se oxida é o agente redutor.",
+   "C": "A cor volta porque o iodeto (I⁻) se oxida a iodo (I₂). Não é redução.",
+   "D": "Quem perde elétrons é o iodeto (I⁻), não o iodo (I₂), que é o produto dessa reação."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-74": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O hipoclorito vem de um ácido fraco e reage com a água formando OH⁻. O meio fica básico, e a fenolftaleína, rosa.",
+   "B": "O carbonato também forma OH⁻ na água. O pH fica acima de 7.",
+   "C": "O Mg²⁺ vem de uma base fraca, e o Cl⁻, de um ácido forte. A solução fica levemente ácida.",
+   "D": "O nitrato de cálcio também vem de ácido forte e base forte. Ele também não sofre hidrólise."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-75": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A sulfonação colocaria o grupo SO₃H na molécula. Aqui só entram hidrogênios, e não há álcool.",
+   "B": "Não há oxigênio molecular no esquema. O reagente é H₂, que reduz.",
+   "C": "A hidrogenação com H₂ está certa, mas o solvente do esquema é a água, não a dimetilformamida.",
+   "D": "A ligação dupla recebe hidrogênio (redução), com paládio de catalisador e água de solvente, como está na seta."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-76": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Por mol de CO₂, o etanol libera 683 kJ (1366,1/2), e a gasolina, 684 kJ (5471/8). São praticamente iguais.",
+   "B": "Etanol: 2(−394) + 3(−286) + 1366,1 ≈ −280. Gasolina: 8(−394) + 9(−242) + 5471 = 141 kJ/mol.",
+   "C": "O etanol é polar, e a gasolina é apolar. Eles se misturam porque o etanol tem também uma parte apolar.",
+   "D": "A semelhança na queima não é o motivo, e os valores de energia por mol são bem diferentes."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-77": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Carga: 10 A × 36.000 s = 360.000 C, ou 3,73 mol de elétrons. Cada Cu²⁺ usa 2: 1,87 mol × 63,5 ≈ 118 g.",
+   "B": "11,8 g é dez vezes menor, como se fosse 1 hora de corrente.",
+   "C": "1180 g é dez vezes maior. Exigiria 100 horas de corrente.",
+   "D": "1,18 g é cem vezes menor. Confira o tempo: 10 h são 36.000 s."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-79": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Quatro partículas α tirariam só 16 da massa. São precisos 28 (235 − 207).",
+   "B": "Oito partículas α tirariam 32 da massa, mais do que os 28.",
+   "C": "Cinco partículas α tirariam 20 da massa, faltando 8.",
+   "D": "A massa cai 28: 28 ÷ 4 = 7 α. O número atômico iria de 92 a 78, mas o chumbo tem 82, então são 4 β."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-80": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Em Cu(NO₃)₂ o cobre tem número de oxidação +2, pois cada nitrato vale −1. O nome é nitrato de cobre II, não I.",
+   "B": "O nitrogênio que forma NO₂ passa de +5 no HNO₃ para +4. Cada um ganha 1 elétron do cobre, e o ácido nítrico atua como oxidante.",
+   "C": "É uma oxirredução e o cobre se oxida, mas ele passa de 0 a +2. Perde 2 elétrons, um para cada NO₂ formado, e não 1.",
+   "D": "O gás é mesmo o dióxido de nitrogênio, mas ele é um óxido ácido: reage com água e forma ácidos, não bases."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-81": {
+  "resposta": "D",
+  "motivos": {
+   "A": "R$ 455,00 não é 30% da dívida de R$ 2.650,00.",
+   "B": "R$ 575,00 daria uma dívida de cerca de R$ 1.917, e 20% dela não são R$ 530.",
+   "C": "R$ 625,00 daria uma dívida de cerca de R$ 2.083, e 20% dela não são R$ 530.",
+   "D": "O segundo pagamento é 100% − 50% − 30% = 20% da dívida. Se 20% são 530, 30% são 530 × 1,5 = R$ 795,00."
+  },
+  "em": "2026-12-28"
+ },
+ "v4-86": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O 14º termo é −5 + 13 × 0,4 = 0,2.",
+   "B": "O 17º termo é −5 + 16 × 0,4 = 1,4.",
+   "C": "O 13º termo é −5 + 12 × 0,4 = −0,2.",
+   "D": "A razão é −4,6 − (−5) = 0,4. De −5 a 1 são 6, ou 15 passos de 0,4. Então 1 é o 16º termo."
+  },
+  "em": "2026-12-28"
+ }
+}

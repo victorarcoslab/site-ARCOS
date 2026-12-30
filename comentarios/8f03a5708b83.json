@@ -1,0 +1,200 @@
+{
+ "8f03a5708b83-21": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O seguro contra acidentes é encargo do empregador, conforme o art. 7º, XXVIII, da Constituição.",
+   "B": "Errada. O art. 154 da CLT diz que cumprir suas regras não livra a empresa das normas de estados e municípios.",
+   "C": "Errada. Aos 14 anos só se trabalha como aprendiz, e o trabalho insalubre é proibido antes dos 18.",
+   "D": "Errada. Instruir os empregados e facilitar a fiscalização são deveres da empresa, pelo art. 157 da CLT.",
+   "E": "Certa. O art. 7º, XXXIII, da Constituição proíbe trabalho noturno, perigoso ou insalubre a menores de 18 anos."
+  },
+  "em": "2026-12-28"
+ },
+ "8f03a5708b83-22": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O I está certo, mas o II lista princípios fundamentais da OIT, e não as diretrizes da PNSST.",
+   "B": "Certa. O I traz os princípios da PNSST, e o IV, o dever criado pela Convenção 155.",
+   "C": "Errada. O II é falso, e o III também: a Convenção inclui os funcionários públicos.",
+   "D": "Errada. O IV está certo, mas o III erra ao excluir os funcionários públicos.",
+   "E": "Errada. Só I e IV estão corretos. II e III têm erro de conteúdo."
+  },
+  "em": "2026-12-28"
+ },
+ "8f03a5708b83-23": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O auxílio-acidente é uma indenização paga a quem ficou com sequela que reduz a capacidade para o trabalho.",
+   "B": "Errada. A reabilitação é um serviço para voltar a trabalhar. Não é um pagamento de indenização.",
+   "C": "Errada. O auxílio-doença cobre o tempo em que a pessoa está incapaz, antes de a lesão se consolidar.",
+   "D": "Errada. A aposentadoria especial é para quem trabalhou exposto a agentes nocivos por certo tempo.",
+   "E": "Errada. A aposentadoria por invalidez exige incapacidade total e permanente, e não só redução."
+  },
+  "em": "2026-12-28"
+ },
+ "8f03a5708b83-24": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O PPP é o histórico do trabalhador, com atividades e exposição a agentes nocivos. Não é documento do empregador nem lista de cursos.",
+   "B": "Certa. O modelo de 2022 deixou de pedir os resultados de monitoração biológica.",
+   "C": "Errada. O trabalhador pode pedir a correção quando os dados não correspondem ao que ocorria no trabalho.",
+   "D": "Errada. O PPP passou a ser eletrônico, enviado pelo eSocial. O meio digital não é proibido.",
+   "E": "Errada. Preenchido por completo e com base em laudo, o PPP dispensa, em regra, a apresentação do laudo."
+  },
+  "em": "2026-12-28"
+ },
+ "8f03a5708b83-25": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Para agentes biológicos a avaliação é qualitativa, pela atividade. Não há limite a medir.",
+   "B": "Errada. Os percentuais são 10%, 20% e 40% e, pela CLT, incidem sobre o salário mínimo.",
+   "C": "Errada. O EPI adequado pode neutralizar a insalubridade, como prevê o art. 191 da CLT.",
+   "D": "Certa. Sem o risco à saúde, acaba o motivo do adicional. É a regra do art. 194 da CLT.",
+   "E": "Errada. O risco elétrico gera adicional de periculosidade, e não de insalubridade."
+  },
+  "em": "2026-12-28"
+ },
+ "8f03a5708b83-26": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Desenergizada, liberada e sem risco de religar, a instalação não gera o adicional.",
+   "B": "Errada. Trabalho sob ar comprimido é tratado na NR-15, como insalubre.",
+   "C": "Errada. A NR-16 exclui os equipamentos de extrabaixa tensão, pelo baixo risco.",
+   "D": "Certa. Trabalhar em instalações energizadas em alta tensão está no anexo da NR-16 sobre energia elétrica.",
+   "E": "Errada. Ruído acima do limite gera insalubridade, e não periculosidade."
+  },
+  "em": "2026-12-28"
+ },
+ "8f03a5708b83-27": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Tira a sinalização de impedimento antes de afastar as pessoas e remover o aterramento, o que é perigoso.",
+   "B": "Certa. É a ordem da NR-10: ferramentas, pessoas, aterramento, sinalização e, por fim, a religação.",
+   "C": "Errada. Começa pelas pessoas e remove o aterramento depois de religar, o que causaria um curto.",
+   "D": "Errada. Religar logo no início poria em risco quem ainda está no local.",
+   "E": "Errada. A sinalização só pode sair perto do fim, depois das pessoas e do aterramento."
+  },
+  "em": "2026-12-28"
+ },
+ "8f03a5708b83-28": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A prioridade é desenergizar. A tensão de segurança só entra se isso não for possível.",
+   "B": "Errada. Na falta de norma nacional, a NR-10 manda seguir as internacionais.",
+   "C": "Errada. É o contrário: a proteção coletiva vem primeiro.",
+   "D": "Errada. O projeto deve prever condições para o aterramento temporário. Não é opcional.",
+   "E": "Certa. A NR-10 pede que a roupa considere condução de corrente, risco de pegar fogo e influência eletromagnética."
+  },
+  "em": "2026-12-28"
+ },
+ "8f03a5708b83-29": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O HAZOP usa palavras-guia para achar desvios no processo, como mais fluxo ou menos pressão.",
+   "B": "Errada. A AET é a análise ergonômica do trabalho. Não estuda falhas de componentes.",
+   "C": "Errada. O What If levanta perguntas do tipo \"e se?\". Não calcula falha de cada peça.",
+   "D": "Certa. A FMEA estuda os modos de falha de cada componente, seus efeitos e como reduzi-los.",
+   "E": "Errada. O PGR é o programa que reúne a gestão dos riscos. Não é uma técnica de análise de falhas."
+  },
+  "em": "2026-12-28"
+ },
+ "8f03a5708b83-30": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Perguntas e suposições feitas por um grupo são do What If.",
+   "B": "Errada. Método dedutivo que calcula a chance de um evento final é a árvore de falhas.",
+   "C": "Certa. A APR é qualitativa e feita cedo, ainda no projeto, para prever os riscos e as medidas.",
+   "D": "Errada. A espinha de peixe é o diagrama de Ishikawa, usado para achar causas.",
+   "E": "Errada. Avaliar a extensão e a gravidade de um acidente é da análise de consequências."
+  },
+  "em": "2026-12-28"
+ },
+ "8f03a5708b83-35": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O IBUTG é calculado com as leituras de três termômetros. Não sai de um calorímetro.",
+   "B": "Errada. Umidade e temperatura de globo não têm essa relação. O globo responde ao calor radiante.",
+   "C": "Certa. Mais vento e ar mais seco aceleram a evaporação, que esfria o bulbo úmido.",
+   "D": "Errada. Os 30% estão certos para ambiente sem sol, mas o globo mede calor radiante, e não algo do metabolismo.",
+   "E": "Errada. O calor radiante que afeta o globo vem sobretudo do infravermelho, e não do ultravioleta."
+  },
+  "em": "2026-12-28"
+ },
+ "8f03a5708b83-36": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. \"Ergon\" significa trabalho, e \"nomos\", regras. A ergonomia não estuda só a postura.",
+   "B": "Errada. O ultrassom fica acima de 20 kHz, ou seja, 20.000 Hz. Vinte hertz é o limite de baixo da audição.",
+   "C": "Errada. O dB(A) mede o nível de som ajustado ao ouvido humano. Não é razão entre velocidades.",
+   "D": "Errada. São duas: hiperbárica e hipobárica. E a hiperbárica pode passar muito de 1,5 atm.",
+   "E": "Certa. A radiação ionizante tem energia para arrancar elétrons e quebrar o DNA."
+  },
+  "em": "2026-12-28"
+ },
+ "8f03a5708b83-37": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O I está certo, mas a infraestrutura que o trabalhador usa também faz parte da análise.",
+   "B": "Certa. A ergonomia olha o ambiente e os meios que a pessoa tem para trabalhar.",
+   "C": "Errada. Insumos à venda no mercado, do item III, são assunto de compras.",
+   "D": "Errada. O II está certo, mas o III não tem relação com o trabalho real das pessoas.",
+   "E": "Errada. O III não cabe. A análise estuda o trabalho, e não a oferta de insumos."
+  },
+  "em": "2026-12-28"
+ },
+ "8f03a5708b83-38": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A NR-23 não fixa uma saída para cada 100 pessoas. Pede saídas em número suficiente.",
+   "B": "Errada. A norma pede informar sobre os equipamentos existentes. Treinar com o que não há não faz sentido.",
+   "C": "Certa. A NR-23 proíbe trancar ou prender a saída de emergência durante a jornada.",
+   "D": "Errada. A medida segue a legislação estadual e as normas técnicas, além da NR-20 para combustíveis.",
+   "E": "Errada. O alarme detecta fumaça, calor ou chama. Não informa cores nem defeitos na estrutura."
+  },
+  "em": "2026-12-28"
+ },
+ "8f03a5708b83-39": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A classe K é de óleos e gorduras de cozinha.",
+   "B": "Errada. Líquidos e gases inflamáveis são da classe B. A classe A é de sólidos.",
+   "C": "Errada. Metais combustíveis são da classe D.",
+   "D": "Certa. A classe C é de equipamentos ligados à energia. O risco extra é o choque elétrico.",
+   "E": "Errada. Madeira, borracha e papel são da classe A."
+  },
+  "em": "2026-12-28"
+ },
+ "8f03a5708b83-40": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Medir serve para confirmar que o risco não existe ou saber quanto cada trabalhador está exposto.",
+   "B": "Errada. Medir ajuda a dimensionar o controle, mas informar possíveis danos à saúde é parte do reconhecimento do risco.",
+   "C": "Errada. A periculosidade não depende de medição de agentes ambientais.",
+   "D": "Errada. Caracterizar as atividades e o tipo de exposição é tarefa da etapa de reconhecimento.",
+   "E": "Errada. O fim da avaliação é prevenir, e não gerar adicional ou mapa de risco."
+  },
+  "em": "2026-12-28"
+ },
+ "8f03a5708b83-41": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Sabendo do ruído de mais de 200% de dose e sem agir, o engenheiro assume o risco do dano. Isso é dolo eventual.",
+   "B": "Errada. Indicar protetor sem estudar o ruído revela falta de técnica, ou seja, imperícia, e não a culpa descrita.",
+   "C": "Errada. Deixar de agir é negligência. Imprudência é agir sem cuidado.",
+   "D": "Errada. A condenação penal não gera, de forma automática, três punições. Cada responsabilidade é apurada à parte.",
+   "E": "Errada. Falhar na coleta da amostra é erro técnico, próprio da culpa, e não vontade de causar dano."
+  },
+  "em": "2026-12-28"
+ },
+ "8f03a5708b83-47": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A variância de I é 2,5. A de III é cerca de 0,055, pois os valores são muito próximos.",
+   "B": "Certa. IV é o conjunto I somado de 103. Somar um número fixo não muda a variância: as duas são 2,5.",
+   "C": "Errada. A variância de II é 4, e a de III, cerca de 0,055.",
+   "D": "Errada. A de II é 4, e a de IV, 2,5.",
+   "E": "Errada. A de III é cerca de 0,055, e a de IV, 2,5."
+  },
+  "em": "2026-12-28"
+ }
+}

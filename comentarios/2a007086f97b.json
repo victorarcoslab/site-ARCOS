@@ -1,0 +1,409 @@
+{
+ "2a007086f97b-1": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Willy não pediu nada. Ele se assusta ao ver a figura.",
+   "B": "Errada. Bertha responde com calma, \"Calma, Willy!\", sem mau humor.",
+   "C": "Certa. Em plena pandemia, ela se cobre com o lençol para não ter contato no Dia do Abraço.",
+   "D": "Errada. Ela diz que está arrumada para a data, e não que quer ficar em casa.",
+   "E": "Errada. Foi a roupa dela que causou o susto."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-2": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O verbo deveria estar no plural, \"existem fantasmas\", e a frase original não é pergunta.",
+   "B": "Errada. \"Têm\" com acento é plural, e \"nossa casa\" é singular. Falta também a vírgula antes de \"Bertha\".",
+   "C": "Certa. \"Há\" equivale a \"tem\" na norma-padrão, \"um fantasma\" foi mantido e a vírgula separa o chamamento.",
+   "D": "Errada. Passa para o plural e ainda põe vírgula entre o verbo e o sujeito.",
+   "E": "Errada. Falta a vírgula depois de \"Bertha\", e a exclamação virou pergunta."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-3": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A discussão não aparece como algo para dar sono a ele.",
+   "B": "Errada. Eles brigam a sério, com \"fervor\". Não é brincadeira.",
+   "C": "Errada. A velha quer provar que tem razão, e não cuidar da saúde dele.",
+   "D": "Errada. O texto fala em implicar um com o outro, e não em desprezar os costumes dele.",
+   "E": "Certa. O texto diz que os dois \"retomam com novo fervor uma discussão antiga\"."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-4": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O silêncio do começo da fita não tem importância na história.",
+   "B": "Certa. Sem a gravação, eles não ouviriam as vozes que combinam voltar no dia seguinte. Por isso a ideia foi infeliz.",
+   "C": "Errada. O ronco dela é descoberto, mas o texto não o chama de ensurdecedor, e o pior vem depois.",
+   "D": "Errada. O \"Rarrá!\" vingativo é uma reação passageira do velho.",
+   "E": "Errada. A fita acaba logo, mas isso não é a descoberta que torna a ideia infeliz."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-5": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Ela fala do marido como \"ele\", para uma terceira pessoa que não existe na casa. É como falar sozinha.",
+   "B": "Errada. Se falasse com o marido, diria \"você\". Ela o trata por \"ele\".",
+   "C": "Errada. Ele disse mesmo \"Não ronco\". Ela não inventou nada.",
+   "D": "Errada. O verbo \"comenta\" e o travessão mostram que ela fala em voz alta.",
+   "E": "Errada. Ela conta o que ele disse, sem imitar o jeito dele."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-6": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. \"Realmente\" confirma um fato. Não é o contrário de \"raramente\".",
+   "B": "Errada. \"Eventualmente\" é próximo de \"raramente\", e não o oposto.",
+   "C": "Certa. \"Raramente\" é poucas vezes e \"frequentemente\" é muitas vezes. As duas indicam tempo, com ideia de frequência.",
+   "D": "Errada. \"Ocasionalmente\" tem sentido parecido com o de \"raramente\".",
+   "E": "Errada. O sentido é quase oposto, mas nenhuma das duas indica meio."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-7": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. \"Visitar\" pede \"os\", e não \"lhes\". E \"gravar eles\" foge da norma-padrão.",
+   "B": "Errada. O pronome não pode ficar antes de \"raramente\", e \"roncos\" pede \"los\".",
+   "C": "Errada. \"Raramente\" atrai o pronome para antes do verbo, e a segunda frase não pode ter \"os\" antes de \"vou\".",
+   "D": "Errada. \"Visitam eles\" é uso informal, e \"lhes\" não substitui objeto direto.",
+   "E": "Certa. \"Raramente\" puxa o pronome: \"os visitam\". Depois do infinitivo, \"gravar\" + \"os\" vira \"gravá-los\"."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-8": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Criaram os filhos\" é direto, \"resta\" pede \"lhes\" e \"envolver-se\" pede \"em\". Tudo na norma.",
+   "B": "Errada. \"Discordar\" pede \"de\": \"discorda dela\".",
+   "C": "Errada. \"Dirigir-se\" pede \"a\": \"se dirigisse a uma terceira pessoa\".",
+   "D": "Errada. Sem o pronome \"se\", \"esquecer\" é direto: \"esqueceram o casal\" ou \"se esqueceram deles\".",
+   "E": "Errada. \"Ir\" pede \"a\": \"vai à casa do casal\"."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-9": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. \"Ante o\" quer dizer diante de, e não acima.",
+   "B": "Certa. \"Por cima de\" equivale a \"sobre\": o sussurro se ouve acima dos roncos.",
+   "C": "Errada. \"Com o\" indicaria companhia, sem a ideia de sobreposição.",
+   "D": "Errada. \"Sob\" é embaixo, o sentido contrário.",
+   "E": "Errada. \"Entre\" pede dois elementos ou um grupo, e muda a posição do som."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-10": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Falta a crase em \"chega à casa do casal\", e sobra em \"começa a ouvir\".",
+   "B": "Errada. Não há crase antes de \"ela\" nem antes do verbo \"ouvir\".",
+   "C": "Certa. \"Diz a ela\", sem crase antes de pronome. \"Chega à casa do casal\", com casa determinada. \"Começa a ouvir\", antes de verbo.",
+   "D": "Errada. As duas últimas estão certas, mas \"ela\" não aceita artigo, então não há crase.",
+   "E": "Errada. Antes do verbo \"ouvir\" não se usa crase."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-11": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 9.450 com mais 10% daria 10.395, abaixo dos 10.453.",
+   "B": "Certa. O número de 2022 é 1,10 vez o de 2021: 10.453 ÷ 1,10 ≈ 9.503.",
+   "C": "Errada. 9.550 com mais 10% já passaria de 10.500.",
+   "D": "Errada. 9.650 com 10% a mais dá 10.615, acima do informado.",
+   "E": "Errada. 9.750 com o aumento daria 10.725, longe dos 10.453."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-13": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. R$ 7.000 era o salário antigo de Sérgio.",
+   "B": "Errada. R$ 7.800 não é salário de nenhum dos três.",
+   "C": "Errada. R$ 8.100 era o salário antigo de Marcelo, que agora é de Sérgio.",
+   "D": "Errada. R$ 8.900 não fecha a soma de R$ 24.600.",
+   "E": "Certa. M + (M + 1.400) + (M − 1.100) = 24.600, e M = 8.100. Débora ganhava 8.100 + 1.400 = 9.500, novo salário de Marcelo."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-14": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Com 6 fichas para cada, seriam 7 técnicos e 42 fichas.",
+   "B": "Errada. Com 7, seriam 8 técnicos e 56 fichas.",
+   "C": "Errada. Com 9, seriam 10 técnicos e 90 fichas.",
+   "D": "Certa. n técnicos escrevem n × (n − 1) = 132 fichas, e n = 12. Cada um recebe dos outros 11.",
+   "E": "Errada. 12 é o número de técnicos. Ninguém escreve ficha sobre si mesmo."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-15": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 15 de agosto é 42 dias depois de 4 de julho, e 42 não é múltiplo de 4.",
+   "B": "Errada. 16 de agosto é 43 dias depois, que não é múltiplo de 3 nem de 4.",
+   "C": "Certa. Os três se encontram a cada 60 dias: a segunda vez é 2 de setembro. Carlos e Ana, a cada 12: 14 de setembro. Lúcia não vai nesse dia.",
+   "D": "Errada. 15 de setembro é 13 dias depois do encontro, e não 12.",
+   "E": "Errada. 16 de setembro é 14 dias depois, fora do ciclo de Carlos e Ana."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-17": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A página 1 tem só a primeira linha digitada.",
+   "B": "Errada. A página 2 é a da tabela.",
+   "C": "Certa. Cada CTRL+ENTER abre uma página: foram dois, então há 3. ENTER e SHIFT+ENTER só mudam de linha.",
+   "D": "Errada. Seria preciso um terceiro CTRL+ENTER para existir a página 4.",
+   "E": "Errada. ENTER e SHIFT+ENTER não criam páginas, por isso não se chega a 5."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-18": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O ponto e vírgula junta mais um valor à soma: 19 + 1 = 20.",
+   "B": "Errada. Somaria 20 aos 19 já existentes: resultado 39.",
+   "C": "Errada. 21 − 19 = 2.",
+   "D": "Errada. 19 + 20 = 39.",
+   "E": "Errada. Não basta tirar 20 no fim: a conta mexe no intervalo inteiro e não resulta em 20."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-19": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O quadrado foi mandado para trás depois do triângulo, então fica abaixo dele.",
+   "B": "Errada. A estrela foi para trás depois do quadrado e fica em terceiro, de cima para baixo.",
+   "C": "Errada. O círculo foi o último enviado para trás, e por isso fica no fundo.",
+   "D": "Certa. Cada forma vai para o fundo, e a próxima fica atrás dela. A primeira enviada, o triângulo, termina por cima.",
+   "E": "Errada. Quem fica abaixo de todas é o círculo, o último a ser enviado."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-20": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Salvar só guarda a mensagem, sem enviá-la.",
+   "B": "Errada. Excluir da Caixa de Saída cancela o envio.",
+   "C": "Errada. O Lixo Eletrônico guarda mensagens suspeitas recebidas e não afeta o envio.",
+   "D": "Errada. Mover à mão não envia. Itens Enviados só registra o que já saiu.",
+   "E": "Certa. A mensagem parada na Caixa de Saída espera conexão. Com internet, o Outlook a envia."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-21": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Na descentralização não há hierarquia entre quem transfere e quem recebe. Há apenas controle.",
+   "B": "Errada. Atuar direto, por órgãos próprios, é centralização.",
+   "C": "Certa. O Estado cria outra pessoa jurídica, como autarquia ou empresa pública, e passa a ela a tarefa.",
+   "D": "Errada. Dividir competências dentro da própria estrutura é desconcentração.",
+   "E": "Errada. Divisão interna em uma mesma pessoa jurídica também é desconcentração."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-22": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Sem fins lucrativos e com fim específico é a descrição de fundação.",
+   "B": "Errada. Fiscalizar e regular setores é papel das agências reguladoras.",
+   "C": "Errada. Capital todo público é marca da empresa pública.",
+   "D": "Errada. Serviço autônomo criado por lei para atividade típica é a autarquia.",
+   "E": "Certa. É a definição da Lei 13.303: direito privado, sociedade anônima e maioria das ações com voto nas mãos do poder público."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-23": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O sistema organiza os documentos, mas não é a autoridade que libera a eliminação.",
+   "B": "Certa. O art. 9º da Lei 8.159/1991 exige autorização da instituição arquivística pública, na sua esfera de competência.",
+   "C": "Errada. O Arquivo Nacional responde pela esfera federal. Estados e municípios têm os seus.",
+   "D": "Errada. Os arquivos centrais guardam documentos dos setores e não têm esse poder na lei.",
+   "E": "Errada. Identificar documentos de interesse social é outra coisa, e não autoriza eliminar."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-24": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O arquivo digital se copia e se envia em instantes, sem perder o original.",
+   "B": "Errada. Precisar de cópia de segurança é um cuidado, e não uma vantagem.",
+   "C": "Errada. Formato e aparelho que ficam velhos são uma desvantagem do digital.",
+   "D": "Errada. O digital costuma acelerar os processos, e não limitar.",
+   "E": "Errada. Padronização e transparência costumam aumentar com o digital."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-25": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O protocolo registra todos os documentos, e não só os sigilosos.",
+   "B": "Errada. Documentos em fase intermediária já saíram do uso corrente, onde o protocolo atua.",
+   "C": "Errada. Juntar documentos para autuação é só um passo, e não o objetivo.",
+   "D": "Certa. Receber, registrar, distribuir e acompanhar permitem saber onde o documento está.",
+   "E": "Errada. Recolhimento é a passagem ao arquivo permanente, fora do protocolo."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-26": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Consertar depois do defeito é manutenção corretiva.",
+   "B": "Certa. A preventiva segue um calendário e age antes, para reduzir a chance de falha.",
+   "C": "Errada. Monitorar variáveis do equipamento é manutenção preditiva.",
+   "D": "Errada. Agir na quebra inesperada é corretiva não planejada.",
+   "E": "Errada. Trabalhar com histórico de falhas e estratégias de confiabilidade é manutenção centrada em confiabilidade."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-27": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A boa comunicação interfere, sim, na produtividade e no resultado.",
+   "B": "Errada. O objetivo não é tornar o trabalho mecânico, e sim melhorar o entendimento.",
+   "C": "Certa. Quem ouve e fala com respeito resolve conflitos e lida melhor com opiniões diferentes.",
+   "D": "Errada. Ela importa para todos, e não só para chefes que dão ordens.",
+   "E": "Errada. A comunicação influencia bastante a motivação das pessoas."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-28": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Trocar informações mantém as tarefas andando e aproxima chefia e equipe.",
+   "B": "Errada. Ansiedade e desinteresse prejudicam o trabalho em grupo.",
+   "C": "Errada. Resistir a outras opiniões trava a relação.",
+   "D": "Errada. Se a instrução não ficou clara, o certo é perguntar, e não aumentar o erro.",
+   "E": "Errada. Quem se fecha dificulta a circulação do que os outros precisam saber."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-29": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Siglas, jargões e estrangeirismos dificultam a compreensão do cidadão.",
+   "B": "Errada. A resposta deve ser objetiva e baseada em fatos, e não em opinião.",
+   "C": "Errada. O tom deve ser cordial. Impor respeito pela formalidade afasta quem procura ajuda.",
+   "D": "Certa. Equidade é tratar cada um com justiça, o que gera confiança no serviço.",
+   "E": "Errada. Solução aleatória pode ser rápida, mas não resolve o problema."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-30": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A circular faz o contrário: sai de um órgão para vários destinatários.",
+   "B": "Errada. O memorando é comunicação interna, entre unidades do mesmo órgão.",
+   "C": "Errada. Opinião técnica é parecer. O atestado confirma um fato.",
+   "D": "Errada. A descrição de documento assinado por servidor para certificar um fato a favor de alguém é a do atestado.",
+   "E": "Certa. A certidão reproduz o que consta em registros públicos e serve de prova."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-31": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O cabeçalho vai só na primeira página, e não em todas.",
+   "B": "Errada. O assunto deve ser curto, dar a ideia geral do documento e ficar à margem esquerda.",
+   "C": "Errada. Está invertido: \"Respeitosamente\" é para autoridade superior e \"Atenciosamente\" para igual ou inferior.",
+   "D": "Certa. O endereçamento traz a forma de tratamento, o nome, o cargo e o endereço de quem recebe, à esquerda da página.",
+   "E": "Errada. O dia vai em numeral cardinal, menos o primeiro, que é ordinal. E o mês vai com inicial minúscula."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-32": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Precisão é articular bem a linguagem, comum ou técnica, para que a ideia seja entendida por inteiro, sem dupla leitura.",
+   "B": "Errada. Palavras simples e em sentido comum são regra da clareza.",
+   "C": "Errada. Ligar as ideias com palavras de conexão é coesão.",
+   "D": "Errada. Ordenar as ideias com lógica é coerência.",
+   "E": "Errada. Separar o principal do secundário e cortar excesso é objetividade."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-33": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A agenda ajuda a cumprir prioridades, e não a adiá-las.",
+   "B": "Certa. Com as tarefas marcadas, a pessoa usa melhor o tempo e evita ficar parada.",
+   "C": "Errada. As informações devem ser organizadas, e não distribuídas ao acaso.",
+   "D": "Errada. A agenda serve para otimizar o tempo, e não para restringir isso.",
+   "E": "Errada. Os prazos devem seguir critério, e não ser ajustados de forma aleatória."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-34": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Ligar arquivos e protocolo é um ponto específico, e não um objetivo geral.",
+   "B": "Errada. Escolher quais documentos priorizar não resume a gestão documental.",
+   "C": "Certa. A gestão coordena o sistema de arquivos e garante transferência, recolhimento e acesso.",
+   "D": "Errada. Estudar operações do órgão produtor descreve uma análise técnica, e não o objetivo geral.",
+   "E": "Errada. Classificar tipos documentais é uma etapa do trabalho."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-36": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Nem abstração nem trabalho multidisciplinar aparecem na situação descrita.",
+   "B": "Certa. Ser amável é cordialidade. Atender logo, sem espera, é capacidade de resposta.",
+   "C": "Errada. Afetividade é laço pessoal, e atenção seletiva é focar em um estímulo.",
+   "D": "Errada. Visão sistêmica é enxergar o todo, e não atender com rapidez.",
+   "E": "Errada. Orientação é explicar o caminho, e o texto fala em prontidão."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-37": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Isso é orientação sobre o campo \"assunto\", e não sobre o e-mail como gênero de texto.",
+   "B": "Errada. A extensão \"gov.br\" trata do endereço eletrônico, e não do gênero.",
+   "C": "Errada. Forma de envio de documentos é o e-mail visto como sistema de transmissão.",
+   "D": "Certa. Como gênero textual, o e-mail pode ser documento oficial, e a linguagem deve acompanhar isso.",
+   "E": "Errada. O manual desaconselha escrever em caixa alta."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-38": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Os bens reversíveis voltam ao Município, mas a lei exclui veículos, garagem e equipamentos de garagem.",
+   "B": "Errada. Bem reversível não fica com a empresa em troca de pagamento pelo preço de mercado.",
+   "C": "Errada. O valor do contrato também não dá à empresa o direito de ficar com esses bens.",
+   "D": "Errada. A frota de ônibus não é reversível, por regra expressa da lei.",
+   "E": "Errada. A garagem e suas instalações também estão fora dos bens reversíveis."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-39": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A atualização é mensal, e não a cada seis meses.",
+   "B": "Errada. A lei admite atraso de até dois meses e fala em meio eletrônico.",
+   "C": "Errada. A lei manda divulgar, em nome da transparência, e não pune quem divulga.",
+   "D": "Errada. A informação deve ser completa, e não resumida.",
+   "E": "Certa. É o art. 88 da Lei 13.303: meio eletrônico, atualização mensal e atraso máximo de dois meses."
+  },
+  "em": "2026-12-28"
+ },
+ "2a007086f97b-40": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O acesso é gratuito, mas o custo de cópias e materiais pode ser cobrado.",
+   "B": "Errada. Não existe taxa para obter a informação.",
+   "C": "Certa. A busca e o fornecimento são gratuitos. Só se cobra o custo de serviços e materiais, e quem não pode pagar fica isento.",
+   "D": "Errada. Não há taxa de expedição como condição, e a isenção segue lei federal, não estadual.",
+   "E": "Errada. A gratuidade é a regra e não depende da vontade da autoridade."
+  },
+  "em": "2026-12-28"
+ }
+}

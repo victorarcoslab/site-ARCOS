@@ -1,0 +1,192 @@
+{
+ "dd5eacd60781-31": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A ordem está trocada.",
+   "B": "Certa. O PC dá um feixe mais marcado. O Fresnel dá luz difusa e borda suave.",
+   "C": "Errada. Atmosfera suave é do Fresnel, o segundo da lista.",
+   "D": "Errada. A borda suave é do Fresnel, e não do PC."
+  },
+  "em": "2026-12-29"
+ },
+ "dd5eacd60781-32": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Isso é luz geral.",
+   "B": "Errada. O recorte tem limite bem claro.",
+   "C": "Certa. A luz de recorte marca só o ator, o objeto ou o lugar escolhido.",
+   "D": "Errada. O banho de luz é o oposto do recorte."
+  },
+  "em": "2026-12-29"
+ },
+ "dd5eacd60781-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Quem difunde é o filtro difusor.",
+   "B": "Errada. Quem muda a cor é a gelatina.",
+   "C": "Errada. Quem reduz a intensidade é o dimmer.",
+   "D": "Certa. O gobo é uma chapa vazada que projeta desenhos."
+  },
+  "em": "2026-12-29"
+ },
+ "dd5eacd60781-34": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Eles se movem. Não têm posição fixa.",
+   "B": "Certa. O mesmo aparelho muda de lugar, forma, cor e textura.",
+   "C": "Errada. A intensidade pode variar, e o ganho principal é o movimento.",
+   "D": "Errada. Refletores comuns já fazem isso."
+  },
+  "em": "2026-12-29"
+ },
+ "dd5eacd60781-35": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Cada aparelho começa logo depois do último canal do anterior.",
+   "B": "Certa. Vão de 1 a 16, 17 a 36, 37 a 52 e 53 a 60. Nada se repete.",
+   "C": "Errada. O canal 52 ainda é do Beam C.",
+   "D": "Errada. O canal 16 ainda é do Wash A."
+  },
+  "em": "2026-12-29"
+ },
+ "dd5eacd60781-36": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O mapa diz onde fica, para que serve e como se controla cada luz.",
+   "B": "Errada. Ele traz canal, circuito e dimmer, que são dados técnicos.",
+   "C": "Errada. Ele não substitui a planta do cenário.",
+   "D": "Errada. Mostra só uma parte das informações do mapa."
+  },
+  "em": "2026-12-29"
+ },
+ "dd5eacd60781-37": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A pino, a luz vem de cima.",
+   "B": "Errada. Se fosse frontal, veríamos o rosto iluminado.",
+   "C": "Errada. A geral frontal ilumina todo o palco pela frente.",
+   "D": "Certa. A luz vem de trás, e a pessoa vira silhueta."
+  },
+  "em": "2026-12-29"
+ },
+ "dd5eacd60781-38": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Caixas e monitores são de som.",
+   "B": "Errada. Lapela é microfone, e HDMI é de vídeo.",
+   "C": "Certa. Todos são itens de iluminação.",
+   "D": "Errada. As caixas PA são de som."
+  },
+  "em": "2026-12-29"
+ },
+ "dd5eacd60781-39": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Lente suja perde luz e esquenta. Limpar é manutenção.",
+   "B": "Errada. Trocar a difusão é escolha do desenho de luz.",
+   "C": "Errada. Resistência não é um item dessa manutenção.",
+   "D": "Errada. Storyboard é o desenho das cenas."
+  },
+  "em": "2026-12-29"
+ },
+ "dd5eacd60781-40": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Não é a norma de instalações de baixa tensão.",
+   "B": "Certa. A NBR 5410 trata das instalações elétricas de baixa tensão.",
+   "C": "Errada. O número não corresponde a essa norma.",
+   "D": "Errada. Também não é a norma pedida."
+  },
+  "em": "2026-12-29"
+ },
+ "dd5eacd60781-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Ele interfere, sim, na qualidade do som.",
+   "B": "Certa. Ele regula níveis, equalização e mistura.",
+   "C": "Errada. Ele não substitui artistas.",
+   "D": "Errada. Ele ajusta o som durante o show."
+  },
+  "em": "2026-12-29"
+ },
+ "dd5eacd60781-42": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O planejamento vem antes de tudo.",
+   "B": "Errada. A operação da mesa é a última etapa.",
+   "C": "Errada. O roteiro sonoro vem antes da montagem.",
+   "D": "Certa. Primeiro a ideia, depois os sons, os testes e a apresentação."
+  },
+  "em": "2026-12-29"
+ },
+ "dd5eacd60781-43": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O de mão aparece e ocupa a mão do ator.",
+   "B": "Errada. No pedestal, ele não acompanha o movimento.",
+   "C": "Certa. Fica perto da boca, é discreto e anda com o ator.",
+   "D": "Errada. Longe da boca, ele pega ruído e perde clareza."
+  },
+  "em": "2026-12-29"
+ },
+ "dd5eacd60781-44": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O dinâmico é menos sensível a voz baixa e ficaria visível.",
+   "B": "Errada. O estúdio já é silencioso. Não é preciso tanta rejeição.",
+   "C": "Errada. No pedestal, ele fica visível, e pega menos corpo da voz.",
+   "D": "Certa. É muito sensível, e a vara o mantém fora do quadro."
+  },
+  "em": "2026-12-29"
+ },
+ "dd5eacd60781-45": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Um canal não depende do ganho do outro.",
+   "B": "Certa. O condensador só funciona com alimentação.",
+   "C": "Errada. Equalizar não liga o microfone.",
+   "D": "Errada. Trocar não é preciso. Basta alimentar o que já está ali."
+  },
+  "em": "2026-12-29"
+ },
+ "dd5eacd60781-46": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Mais grave deixa a voz ainda mais abafada.",
+   "B": "Errada. Tirar os médios reduz a clareza.",
+   "C": "Certa. Médios e agudos trazem a clareza das palavras.",
+   "D": "Errada. Cortar acima de 2 kHz tira as consoantes."
+  },
+  "em": "2026-12-29"
+ },
+ "dd5eacd60781-47": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Altura depende da frequência.",
+   "B": "Certa. Quanto maior a amplitude, mais forte o som.",
+   "C": "Errada. O timbre depende da forma da onda.",
+   "D": "Errada. Reverberação depende da sala."
+  },
+  "em": "2026-12-29"
+ },
+ "dd5eacd60781-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O resistor limita a corrente nos dois sentidos.",
+   "B": "Errada. O capacitor guarda carga.",
+   "C": "Certa. O diodo só deixa a corrente passar para um lado.",
+   "D": "Errada. O transistor amplifica ou chaveia."
+  },
+  "em": "2026-12-29"
+ },
+ "dd5eacd60781-50": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O rider técnico não trata só de aparência.",
+   "B": "Certa. Com o equipamento e os níveis certos, há menos microfonia e distorção.",
+   "C": "Errada. Pode até ajudar no tempo, mas não é o principal.",
+   "D": "Errada. Não tem relação com o número de convidados."
+  },
+  "em": "2026-12-29"
+ }
+}

@@ -1,0 +1,508 @@
+{
+ "986e6eaadae5-1": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O texto conta o anúncio do Gemini Live, o assistente de voz por IA do Google, e explica o que ele faz.",
+   "B": "Errada. O texto fala de lançamento, não de cancelamento. O nome também está trocado: é Gemini Live, não \"Life\".",
+   "C": "Errada. A novidade é o Gemini Live, e a empresa é o Google, não a Microsoft.",
+   "D": "Errada. O Google Assistente é o produto antigo, que perdeu funções em janeiro. E não foi criado pelo \"Gemini Advance\".",
+   "E": "Errada. O Gemini Advanced aparece só como a assinatura que dá acesso aos recursos. O que foi lançado é o Gemini Live."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-2": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Não existe \"Gemini Offline\" no texto. Os recursos são para assinantes do Gemini Advanced.",
+   "B": "Certa. O texto diz que, por enquanto, os recursos estão disponíveis para assinantes do Gemini Advanced, e eles incluem conversa por voz e acesso aos aplicativos do celular.",
+   "C": "Errada. O Google Assistente é o serviço anterior, que perdeu o suporte a várias funções. O texto não fala em assinantes dele.",
+   "D": "Errada. Mountain View é a cidade da Califórnia onde foi feito o anúncio, não um serviço com assinantes.",
+   "E": "Errada. O Google Fotos é um dos aplicativos que a IA poderá acessar. Usar esse aplicativo não dá direito aos novos recursos."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-3": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O artigo de opinião defende um ponto de vista do autor. Aqui o objetivo é informar sobre um lançamento.",
+   "B": "Errada. A crônica trata de cenas do cotidiano com tom pessoal ou literário, o que não ocorre no texto.",
+   "C": "Certa. O texto informa um fato recente, com data, local, evento, dados e exemplos, em linguagem objetiva. É uma reportagem.",
+   "D": "Errada. A resenha descreve e avalia uma obra ou produto. O texto relata o anúncio, sem ter a avaliação como finalidade.",
+   "E": "Errada. A entrevista se organiza em perguntas e respostas, e não há isso no texto."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-4": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. \"Por exemplo\" introduz uma exemplificação, não uma conclusão.",
+   "B": "Errada. \"Por enquanto\" indica tempo: algo que vale neste momento e pode mudar.",
+   "C": "Errada. \"Mas\" é conjunção adversativa e marca oposição. A concessão usaria palavras como \"embora\" ou \"ainda que\".",
+   "D": "Certa. \"Além disso\" acrescenta mais uma informação ao que já foi dito, ou seja, tem sentido de adição.",
+   "E": "Errada. Nesse trecho, \"já\" tem valor de tempo: se a pessoa, naquele dia, já tem compromisso. Não indica intensidade."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-5": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Depois do nome \"Gemini\", os dois-pontos abrem a explicação do que ele é e de como funciona: um chat de voz que atua como assistente pessoal.",
+   "B": "Errada. O que vem depois não é um exemplo, e o título não fala de \"Google Advance\".",
+   "C": "Errada. Não há lista de funções no título, apenas uma explicação única.",
+   "D": "Errada. Os dois-pontos podem anunciar uma fala, mas não há diálogo nesse título.",
+   "E": "Errada. Não são dois temas separados. A segunda parte explica a primeira."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-6": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Turbidez é falta de transparência, como em água suja. Não descreve uma voz fluida.",
+   "B": "Errada. Volume é a altura do som. O texto fala do jeito de falar, parecido com o humano.",
+   "C": "Errada. Rigidez é o contrário de fluidez.",
+   "D": "Certa. Voz fluida é a que corre com naturalidade, sem travar. O próprio trecho completa: \"parecida com a de humanos\".",
+   "E": "Errada. Não há ideia de contraste. O termo aproxima a voz da IA da voz humana."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-7": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A vírgula não separa itens de uma lista. Ela vem antes de uma oração iniciada por \"que\".",
+   "B": "Certa. A vírgula introduz uma oração adjetiva explicativa, que acrescenta uma informação sobre os celulares Pixel 9: não estarão à venda no Brasil.",
+   "C": "Errada. Não há contraste marcado. A oração apenas informa algo a mais.",
+   "D": "Errada. A informação extra é sobre os celulares, e não sobre o evento.",
+   "E": "Errada. A oração adjetiva restritiva vem sem vírgula. Com vírgula, ela é explicativa."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-8": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. \"O Gemini Live\" é sujeito simples, pois tem um só núcleo.",
+   "B": "Certa. O predicado \"funciona como uma assistente pessoal\" tem como núcleo um verbo que indica ação, \"funciona\". Por isso é verbal.",
+   "C": "Errada. \"Como uma assistente pessoal\" indica o modo como ele funciona. É um adjunto adverbial, não um complemento nem um atributo.",
+   "D": "Errada. \"Uma espécie de chat de voz ao vivo\" é um aposto: explica o que é o Gemini Live. Não completa o predicado.",
+   "E": "Errada. O trecho se liga ao verbo \"funciona\", não ao sujeito."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-9": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A assertiva I está errada: \"mas não sem engasgar\" é outra parte, com ideia de contraste, e não integra a oração principal \"O recurso funcionou\". Além disso, faltam III e IV.",
+   "B": "Errada. Inclui a I, que está errada, e deixa de fora a IV, que está certa.",
+   "C": "Certa. A II está certa, pois o trecho acrescenta informação sobre o recurso. A III também, pois \"mas\" marca contraste. E a IV, porque as três tentativas mostram a dificuldade na demonstração.",
+   "D": "Errada. III e IV estão certas, mas a II também está.",
+   "E": "Errada. A IV está certa, mas não é a única: II e III também estão."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-10": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Só a I está correta. No sentido de ver, \"assistir\" é transitivo indireto e pede a preposição \"a\": assistir a um vídeo.",
+   "B": "Errada. A II se contradiz: um verbo que exige a preposição \"a\" é transitivo indireto, não direto.",
+   "C": "Errada. A II chama o verbo de transitivo direto, e a III usa a expressão \"intransitivo direto\", que não existe.",
+   "D": "Errada. A III e a IV chamam o verbo de \"intransitivo\", mas ele tem complemento: \"a um vídeo\".",
+   "E": "Errada. A IV acerta sobre a preposição, mas erra ao dizer \"intransitivo indireto\". O verbo é transitivo indireto."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-11": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Há 18 horas, M tinha x e R tinha 2x. Daqui a 9 horas serão 27 ações a mais: 2x + 27 = 1,25(x + 27). Então x = 9. Hoje, M tem 27 e R tem 36, no total de 63.",
+   "B": "Errada. 54 seria o dobro das 27 ações de M. Mas R tem 9 ações a mais que M, então o total é 63.",
+   "C": "Errada. 45 é o número de ações de R daqui a 9 horas (18 + 27), não o total atual.",
+   "D": "Errada. 36 é só a quantidade de R agora. Falta somar as 27 de M.",
+   "E": "Errada. 27 é só a quantidade de M agora, ou a soma dos dois há 18 horas."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-12": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. 20² + 25² = 1.025, e 30² = 900. Como não são iguais, não há ângulo reto.",
+   "B": "Errada. 15² + 25² = 850, e 35² = 1.225. O triângulo não é retângulo.",
+   "C": "Errada. 10² + 15² = 325, e 20² = 400. Os valores são diferentes.",
+   "D": "Errada. 10 + 20 = 30, então os três pedaços nem formam triângulo.",
+   "E": "Certa. 10² + 24² = 100 + 576 = 676, que é 26². Vale o teorema de Pitágoras, então o ângulo é reto."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-13": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Só os três primeiros aumentos já passam disso: 1,10 × 1,08 × 1,09 é cerca de 1,295, ou 29,5%.",
+   "B": "Errada. Somar as taxas dá 33%, mas aumentos seguidos se multiplicam, e o resultado fica maior.",
+   "C": "Errada. O valor exato passa de 36%: é de cerca de 37,3%.",
+   "D": "Certa. 1,10 × 1,08 × 1,09 × 1,06 é cerca de 1,3726. A valorização foi de cerca de 37,3%, entre 37% e 39%.",
+   "E": "Errada. A valorização acumulada é de cerca de 37,3%, abaixo de 40%."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-14": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Probabilidade nunca passa de 100%. Não se somam os dois 85%.",
+   "B": "Errada. A conta certa é 100% menos 15% de 15%, que dá 97,75%, e não 98,325%.",
+   "C": "Certa. O sistema só falha se os dois falharem: 0,15 × 0,15 = 0,0225, ou 2,25%. Então funciona em 100% − 2,25% = 97,75% dos casos.",
+   "D": "Errada. 92% não sai da conta: a chance de os dois falharem é de apenas 2,25%.",
+   "E": "Errada. 85% é a chance de um dispositivo sozinho. Com o reserva, a chance aumenta."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-15": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A soma dos 20 primeiros números ímpares é 20² = 400. Com 390 papéis faltariam 10.",
+   "B": "Certa. As fileiras têm 1, 3, 5... papéis. A 20ª tem 39. A soma é (1 + 39) × 20 ÷ 2 = 400.",
+   "C": "Errada. 410 passa do necessário. A questão pede a quantidade mínima, que é 400.",
+   "D": "Errada. 420 é 20 × 21, a soma dos 20 primeiros números pares. Aqui as fileiras têm números ímpares.",
+   "E": "Errada. 430 é maior que a soma das 20 fileiras, que dá 400."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-16": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A função é f(x) = 3x + 9. Então f(0) = 9, não 0.",
+   "B": "Errada. f(18) = 3 × 18 + 9 = 63, não 60.",
+   "C": "Errada. f(−2) = −6 + 9 = 3, não 16.",
+   "D": "Errada. f(100) = 300 + 9 = 309, não 100.",
+   "E": "Certa. De 12 para 15, a função sobe 9, então cresce 3 por unidade: f(x) = 3x + 9. Assim, f(−4,5) = −13,5 + 9 = −4,5."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-17": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Ele pode ter votado. Só sabemos que não ocorreram as duas coisas juntas: não votar e não justificar.",
+   "B": "Errada. Não dá para ter certeza de que votou. Pode não ter votado e ter justificado.",
+   "C": "Errada. Ele pode ter justificado. Nada nas premissas garante que não o fez.",
+   "D": "Errada. Também não é certo. Ele pode ter votado e, por isso, não ter justificado.",
+   "E": "Certa. Se a consequência é falsa, a condição também é: não é verdade que \"não votou e não justificou\". Negando esse \"e\", temos \"votou ou justificou\"."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-18": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O resultado foi contestado por muitos países e entidades, que pediram as atas de votação. Não houve validação por grande parte da comunidade internacional.",
+   "B": "Errada. Delcy Rodríguez era vice-presidente, não candidata nessa eleição.",
+   "C": "Errada. María Corina Machado foi impedida de concorrer. A oposição lançou Edmundo González.",
+   "D": "Errada. A oposição afirma que González venceu, mas o órgão eleitoral anunciou Maduro como eleito. Não houve golpe militar que o tirasse do cargo.",
+   "E": "Certa. O órgão eleitoral declarou Maduro reeleito para o terceiro mandato em julho de 2024, em meio a muitas denúncias de fraude e à falta de divulgação das atas."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-19": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A Revolta do Vintém foi um protesto no Rio de Janeiro, entre 1879 e 1880, contra a taxa dos bondes.",
+   "B": "Certa. O Cerco da Lapa, em 1894, foi um combate da Revolução Federalista (1893-1895). As tropas legalistas resistiram aos maragatos na cidade paranaense.",
+   "C": "Errada. A Revolução de 1930 aconteceu 36 anos depois e levou Getúlio Vargas ao poder.",
+   "D": "Errada. A Revolução Farroupilha ocorreu entre 1835 e 1845, no sul do país, bem antes de 1894.",
+   "E": "Errada. A revolta dos 18 do Forte foi em 1922, em Copacabana, ligada ao tenentismo."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-21": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A Lei das Estatais não exige a modalidade concorrência. Ela tem procedimento próprio e ainda permite dispensa para obras de pequeno valor.",
+   "B": "Certa. O art. 29, inciso I, dispensa a licitação para obras e serviços de engenharia de até R$ 100.000,00, desde que não sejam partes de uma mesma obra que possa ser feita junto.",
+   "C": "Errada. A contratação direta por notória especialização vale para serviços técnicos especializados listados na lei. Uma obra comum não se encaixa.",
+   "D": "Errada. Obra de pequeno valor é caso de dispensa, não de inexigibilidade. E o limite é de R$ 100 mil. R$ 50 mil é o valor para outros serviços e compras.",
+   "E": "Errada. Empreitada integral é um regime de execução, usado quando se contrata o empreendimento completo. Não é obrigatório para pequena obra comum."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-22": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A taxa de fiscalização anual não está na lista de receitas do art. 20 da lei, então a I está errada.",
+   "B": "Errada. II e III estão certas, mas a I não, e falta a IV.",
+   "C": "Errada. III e IV estão certas, mas falta a II: doações, legados e subvenções também são receitas.",
+   "D": "Errada. A I não consta na lei, e faltam II e III.",
+   "E": "Certa. O art. 20 inclui as doações e subvenções, a retribuição por serviços prestados a terceiros e os valores da venda ou aluguel de bens. A taxa anual de fiscalização não aparece."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-23": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. \"Núcleo urbano integrado\" não é o nome dado pela lei a essa rede. O termo fala de área urbana, não de rede de esgoto.",
+   "B": "Errada. Localidade de pequeno porte é o nome dado a vilas, povoados e lugarejos, não a um tipo de rede.",
+   "C": "Errada. Núcleo urbano informal consolidado é uma ocupação difícil de reverter, considerados o tempo e a natureza das construções.",
+   "D": "Certa. O texto é a definição legal de sistema condominial: a rede passa por dentro dos lotes e se liga à rede pública em um único ponto.",
+   "E": "Errada. Sistema unitário é o que recebe, na mesma rede, o esgoto sanitário e a água da chuva."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-24": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O art. 17 da lei põe no plano estadual as diretrizes para o planejamento e a gestão de resíduos de regiões metropolitanas, aglomerações urbanas e microrregiões.",
+   "B": "Errada. Identificar soluções consorciadas com outros Municípios é conteúdo do plano municipal, previsto no art. 19.",
+   "C": "Errada. Criar negócios, emprego e renda é item do plano municipal, e a lei fala em valorização dos resíduos, não em depreciação.",
+   "D": "Errada. O texto imita um item do plano municipal, que fala em poder público local, coleta seletiva e logística reversa.",
+   "E": "Errada. Revisão ligada ao plano plurianual municipal é regra do plano municipal. O estadual é revisto a cada 4 anos."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-25": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A questão pede a incorreta. Esta está de acordo com o art. 2º do ECA: adolescente é quem tem entre doze e dezoito anos.",
+   "B": "Errada. Está correta: o parágrafo único do art. 2º permite aplicar o Estatuto, em casos expressos em lei, a quem tem entre 18 e 21 anos.",
+   "C": "Errada. Está correta: o art. 8º garante assistência psicológica à gestante e à mãe antes e depois do parto.",
+   "D": "Certa. É a incorreta. O art. 14 do ECA diz que a vacinação das crianças é obrigatória nos casos recomendados pelas autoridades sanitárias, e não voluntária.",
+   "E": "Errada. Está correta: o art. 11 prevê essa formação para detectar sinais de risco no desenvolvimento psíquico."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-26": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Desenhos precisos para a obra: projeto executivo (3). Viabilidade e necessidades: estudos preliminares (1). Coordenação: gerenciamento (5). Concepção geral para aprovação: anteprojeto (2). Como montar cada elemento: detalhamentos (4).",
+   "B": "Errada. Troca o anteprojeto e o projeto executivo. A primeira descrição, com desenhos precisos para executar a obra, é do projeto executivo.",
+   "C": "Errada. Troca os estudos preliminares e o anteprojeto. Analisar viabilidade e necessidades do cliente vem primeiro, nos estudos preliminares.",
+   "D": "Errada. Troca as duas últimas. A concepção geral usada para aprovação é o anteprojeto, e o plano de cada elemento é o detalhamento.",
+   "E": "Errada. Começa com detalhamentos, mas a primeira descrição é do projeto executivo. Só o gerenciamento está no lugar certo."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-27": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Folhas maiores que A0 são difíceis de manusear e guardar, e fogem dos formatos padronizados.",
+   "B": "Errada. Detalhe construtivo precisa de escala maior, para ser lido com clareza. Reduzir demais prejudica a obra.",
+   "C": "Errada. O formato digital ajuda, mas não é exigido com exclusividade pela norma.",
+   "D": "Certa. A alternativa segue a norma de representação de projetos: papéis da série A, de A0 a A4, com desenho legível e documentos organizados.",
+   "E": "Errada. O carimbo é indispensável, pois identifica o projeto, o autor, a escala, a data e a revisão."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-28": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Cumprir o prazo sem olhar o custo é má gestão. Prazo, custo e qualidade precisam ser controlados juntos.",
+   "B": "Errada. Escolher só pelo menor preço, sem avaliar a qualidade, pode gerar retrabalho e custo maior.",
+   "C": "Certa. Um sistema de informações integra planejamento, execução e controle de qualidade, e permite corrigir o rumo durante a obra.",
+   "D": "Errada. Os investidores são partes interessadas e devem participar do planejamento, sobretudo da viabilidade financeira.",
+   "E": "Errada. O encerramento serve para conferir a entrega, fechar contratos e registrar o que foi aprendido. Não deve ser pulado."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-29": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A norma trata de acesso e uso por todas as pessoas, não de baratear a construção.",
+   "B": "Errada. A aparência dos espaços não é o objetivo da NBR 9050.",
+   "C": "Errada. Materiais recicláveis são assunto de sustentabilidade, não de acessibilidade.",
+   "D": "Certa. A NBR 9050 traz critérios para que edificações, mobiliário e espaços urbanos possam ser usados com autonomia e segurança, inclusive por quem tem deficiência ou mobilidade reduzida.",
+   "E": "Errada. A norma não obriga o uso de automação em prédios públicos."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-30": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A questão pede a incorreta. Esta está certa: a perícia identifica problemas e pode servir a processos judiciais.",
+   "B": "Errada. Está correta: o laudo aponta causas, consequências e correções das patologias.",
+   "C": "Certa. É a incorreta. Patologias podem surgir em qualquer idade, até em prédios novos, por falha de projeto, material ou execução. Não existe essa regra de 50 anos.",
+   "D": "Errada. Está correta: vistoria, coleta de dados, ensaios, diagnóstico e relatório são etapas do laudo.",
+   "E": "Errada. Está correta: a NBR 13752 trata das perícias de engenharia na construção civil."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-32": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Área operacional e área de vivência têm usos diferentes e devem ficar separadas. Misturá-las para poupar espaço traz risco.",
+   "B": "Errada. A norma não pede tratamento avançado de esgoto com biofiltros por causa do tempo da obra.",
+   "C": "Errada. É o contrário: os caminhos até banheiros e refeitório devem evitar as áreas de operação, para não expor os trabalhadores.",
+   "D": "Certa. Deixar as áreas de vivência fora das áreas de operação, com acesso controlado, reduz acidentes e não atrapalha o serviço.",
+   "E": "Errada. Automação de acesso e de ambiente pode ser usada, mas não é exigência para todas as instalações do canteiro."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Água da chuva não pode ser ligada à rede de esgoto. No Brasil, os sistemas são separados.",
+   "B": "Errada. A alternativa fala de esgoto, e a pergunta é sobre água potável. Além disso, 0,5% é pouca inclinação para os tubos prediais comuns, que pedem 1% ou 2%.",
+   "C": "Errada. Também trata de esgoto, não de água potável. A ventilação comum leva os gases para acima da cobertura, sem exigir filtro de carvão.",
+   "D": "Certa. É a única que garante água potável em emergência: reserva para dois dias e bombas em dobro, para uma cobrir a falha da outra.",
+   "E": "Errada. Pressão variável não impede o retorno de água contaminada. Isso se evita com separação física e dispositivos próprios contra refluxo."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-34": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Primeiro se prepara o terreno com a terraplanagem. Depois vem a drenagem, que é infraestrutura. Por fim, o paisagismo integra o espaço visualmente.",
+   "B": "Errada. A última lacuna fala de harmonia visual, e drenagem não cumpre esse papel.",
+   "C": "Errada. Compactação é serviço de solo. Não promove harmonia visual do espaço.",
+   "D": "Errada. A drenagem vem depois de o terreno estar conformado pela terraplanagem. A ordem está trocada.",
+   "E": "Errada. O paisagismo é etapa final, e não a primeira ação no terreno."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-36": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O piso permeável ajuda a água a infiltrar. A alternativa erra ao ligar isso ao aumento do albedo, que é a reflexão da luz do sol.",
+   "B": "Certa. Árvores nativas bem posicionadas dão sombra e barram o vento, o que melhora o conforto. Por serem adaptadas ao clima local, também pedem menos manutenção.",
+   "C": "Errada. Espécies exóticas em excesso podem prejudicar o ambiente local. E a meta citada é estética, não térmica.",
+   "D": "Errada. Só orientar caminhos para o sul não controla o microclima do jardim. A sombra das plantas é bem mais eficaz.",
+   "E": "Errada. Telhados verdes ajudam, mas ficam nos prédios em volta. A pergunta é sobre a técnica usada no próprio jardim."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-37": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Produzir mais projetos pode ser um efeito, mas não é o objetivo da compatibilização.",
+   "B": "Errada. Quantitativos precisos ajudam no custo, mas o ganho principal de compatibilizar é achar conflitos.",
+   "C": "Certa. Compatibilizar é sobrepor os projetos e resolver choques, como uma viga no lugar de uma porta. Isso evita improviso e retrabalho na obra.",
+   "D": "Errada. Criar formas complexas é recurso de modelagem, não o benefício da compatibilização entre arquitetura e estrutura.",
+   "E": "Errada. A aprovação na prefeitura depende do atendimento às normas, não da apresentação feita no programa."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-38": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Resolver interferências serve justamente para evitar mudanças depois do início da obra.",
+   "B": "Errada. Nenhuma mudança estrutural pode ser feita sem o engenheiro responsável.",
+   "C": "Certa. Quando o conflito é achado no projeto, ele é resolvido no papel. Assim a obra não para por surpresas nem atrasa.",
+   "D": "Errada. A supervisão técnica continua necessária durante a execução.",
+   "E": "Errada. Programas ajudam na análise, mas depender mais deles não é o efeito buscado."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-39": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. As repartições no exterior não seguem só a lei local. Os princípios da lei brasileira continuam valendo.",
+   "B": "Certa. O art. 1º, § 2º, manda essas contratações obedecerem às peculiaridades locais e aos princípios básicos da lei, conforme regulamentação específica.",
+   "C": "Errada. A lei admite adaptação às peculiaridades do lugar, então não é aplicada por inteiro sem ajustes.",
+   "D": "Errada. Acordos internacionais aparecem em outra regra, a dos recursos de empréstimo ou doação de organismos estrangeiros.",
+   "E": "Errada. A lei não prevê pareceres de agências estrangeiras como base para essas contratações."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-40": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Interesse público, justiça social e respeito ao patrimônio são deveres da profissão. A II falha por pôr o lucro acima do social, e a V, por permitir não colaborar com o CAU em caso de discordância.",
+   "B": "Errada. A II e a V são justamente as afirmativas erradas.",
+   "C": "Errada. A I está certa, mas a II e a V não estão.",
+   "D": "Errada. III e IV estão certas, mas a V não: discordar do CAU não dispensa o dever de colaborar com a fiscalização.",
+   "E": "Errada. I, III e IV estão certas. A V estraga a lista com a exceção \"quando discordam\", que não existe."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-41": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O Sisnama reúne União, Estados, Distrito Federal e Municípios. O ministério não age sozinho.",
+   "B": "Errada. É o contrário: o ministério é o órgão central do sistema.",
+   "C": "Errada. O órgão consultivo e deliberativo é o Conama. O ministério planeja, coordena e supervisiona.",
+   "D": "Certa. A Lei nº 6.938/1981 dá ao órgão central a tarefa de planejar, coordenar, supervisionar e controlar a política nacional do meio ambiente.",
+   "E": "Errada. O ministério é federal. No nível municipal atuam os órgãos locais."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-42": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A questão pede a incorreta. Esta segue o art. 4º, que fala em compatibilizar desenvolvimento e preservação e em definir áreas prioritárias.",
+   "B": "Errada. Está de acordo com o art. 6º: o Conama é consultivo e deliberativo, e a lei cita a Secretaria do Meio Ambiente da Presidência como órgão central.",
+   "C": "Errada. Está correta: padrões de qualidade, avaliação de impactos e licenciamento são instrumentos do art. 9º.",
+   "D": "Errada. Está de acordo com o art. 8º, que dá ao Conama essas competências.",
+   "E": "Certa. É a incorreta. O licenciamento é dividido entre União, Estados, Distrito Federal e Municípios. O Ibama cuida só dos casos federais."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-43": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O LEED é reconhecido no mundo todo, mas a própria alternativa admite que não se adapta perfeitamente ao Brasil.",
+   "B": "Errada. O Procel Edifica avalia a eficiência energética. Não cobre a gestão do projeto nem todos os temas ambientais pedidos.",
+   "C": "Certa. O AQUA, adaptado do HQE francês para o Brasil, avalia as duas coisas que a empresa quer: a gestão do empreendimento e a qualidade ambiental do edifício.",
+   "D": "Errada. O texto diz que o LEED exigiria modificações para se ajustar ao Brasil, e a empresa quer um selo já adequado.",
+   "E": "Errada. Baixo consumo de energia é só parte do pedido. Faltam a gestão do projeto e os demais aspectos ambientais."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-44": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A lei não prevê \"taxa de ocupação\" crescente. O que cresce é o IPTU, e só numa segunda etapa.",
+   "B": "Errada. Incentivo fiscal não é o primeiro instrumento previsto no art. 182 para imóvel sem uso.",
+   "C": "Errada. Não há essa pena direta. A desapropriação só vem depois de cinco anos de IPTU progressivo.",
+   "D": "Errada. A desapropriação com títulos é a última etapa, nunca a primeira.",
+   "E": "Certa. O primeiro passo é notificar o proprietário para parcelar, edificar ou utilizar o imóvel. Se ele não cumprir, vêm o IPTU progressivo e, por fim, a desapropriação."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-45": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Aumento do IPTU: 3. Obras com recursos privados: operação consorciada, 5. Prioridade de compra: preempção, 2. Construir a mais pagando: outorga onerosa, 4. Efeitos na vizinhança: EIV, 1.",
+   "B": "Errada. A primeira definição fala do aumento progressivo do IPTU, item 3, e não da outorga onerosa.",
+   "C": "Errada. O direito de preempção (2) é a prioridade de compra, terceira definição, e não a primeira.",
+   "D": "Errada. O EIV (1) é a avaliação dos efeitos na vizinhança, última definição, e não a primeira.",
+   "E": "Errada. Começa com a outorga onerosa, que é a quarta definição, a do direito de construir a mais mediante pagamento."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-46": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A questão pede a que não se qualifica. O manejo de resíduos entre vários municípios é função de interesse comum.",
+   "B": "Certa. É a resposta. Um projeto pago e gerido por um só município, sem depender dos outros, é de interesse local e não exige cooperação.",
+   "C": "Errada. Transporte que liga várias cidades é exemplo clássico de função de interesse comum.",
+   "D": "Errada. Estratégia econômica conjunta envolve todos os municípios da região, então depende de cooperação.",
+   "E": "Errada. Saneamento em várias cidades ao mesmo tempo exige ação integrada, por isso é de interesse comum."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Eles existem em obras de todo porte e incluem água fria, água quente, esgoto e água da chuva.",
+   "B": "Errada. O foco é o funcionamento, não a estética. Sem água e esgoto, o complexo não opera.",
+   "C": "Certa. O projeto hidrossanitário cuida da água que chega e do esgoto que sai, o que afeta diretamente a saúde e a segurança de quem usa o prédio.",
+   "D": "Errada. Fornecimento de energia é assunto do projeto elétrico.",
+   "E": "Errada. Ar-condicionado e aquecimento de ambientes ficam no projeto de climatização."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Trocar tudo de imediato é caro e pode ser desnecessário. Antes é preciso conferir o que está errado.",
+   "B": "Errada. Deixar para depois aumenta o risco e o custo da correção.",
+   "C": "Certa. Primeiro se compara o que foi montado com os planos de instalação e, então, se pede a correção dos pontos errados.",
+   "D": "Errada. Aprovar instalação incorreta para ganhar tempo põe a segurança em risco.",
+   "E": "Errada. O arquiteto foi encarregado da supervisão, então deve agir, e não só esperar ordens."
+  },
+  "em": "2026-12-29"
+ },
+ "986e6eaadae5-50": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A paralisação imediata é medida extrema. O enunciado descreve falta de documentos, que pode ser regularizada em prazo definido.",
+   "B": "Certa. O fiscal registra a irregularidade e notifica os profissionais, com prazo para apresentar a documentação e a responsabilidade técnica.",
+   "C": "Errada. O fiscal não pode ignorar uma irregularidade que constatou.",
+   "D": "Errada. Uma reunião pode ajudar, mas não substitui o registro e a notificação formal.",
+   "E": "Errada. A auditoria completa vai além do caso. A falha já foi identificada e pede notificação direta."
+  },
+  "em": "2026-12-29"
+ }
+}

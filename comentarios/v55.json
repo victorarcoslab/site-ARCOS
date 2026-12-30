@@ -1,0 +1,827 @@
+{
+ "v55-1": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com 1,0 cm passam cerca de 150 J/s, mais que os 100 J/s do limite de conforto.",
+   "B": "Certa. 90 kcal/h = 360.000 J em 3.600 s = 100 J/s. No gráfico, 100 J/s corresponde a 1,5 cm.",
+   "C": "Com 2,2 cm a perda fica abaixo de 100 J/s. Serve, mas não é a menor espessura.",
+   "D": "2,8 cm é mais grosso que o necessário: a perda ali é de cerca de 53 J/s.",
+   "E": "Com 3,9 cm a perda é de cerca de 40 J/s, muito abaixo do limite. A pergunta pede a menor espessura."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-2": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Com o sensor a 1 mm, muito antes do foco de 20 mm, a imagem não se formaria.",
+   "B": "5 mm é um quarto da distância focal. A imagem real se forma depois do foco.",
+   "C": "10 mm é metade da distância focal. Nenhuma imagem real se forma antes do foco.",
+   "D": "15 mm ainda fica antes do foco, que está a 20 mm.",
+   "E": "Certa. 1/20 = 1/2000 + 1/p’, o que dá p’ ≈ 20,2 mm. Um objeto distante forma imagem praticamente no foco."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-4": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A queda leva √(2 · 45/10) = 3 s. O som sobe os 45 m em 45/360 ≈ 0,13 s. O total é cerca de 3,1 s.",
+   "B": "4,3 s daria 1,3 s para o som, tempo de percorrer 468 m, e não 45 m.",
+   "C": "5,2 s é bem mais que os 3 s de queda. O som acrescenta só um décimo de segundo.",
+   "D": "6,2 s é o dobro do valor correto.",
+   "E": "7,0 s suporia que o som leva 4 s, mais tempo que a queda."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-5": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Para 8 m, a velocidade teria de cair a cerca de um sexto. Ela cai pela metade.",
+   "B": "12 m seria cerca de um quarto de 50, a razão entre as profundidades. O que vale é a razão entre as velocidades.",
+   "C": "Certa. A frequência não muda, então o comprimento acompanha a velocidade. De 4 m para 1 m, ela cai de 6,3 para 3,2 m/s, metade: 25 m.",
+   "D": "35 m corresponderia a uma velocidade de cerca de 4,4 m/s, a de uma profundidade de 2 m.",
+   "E": "50 m só se mantém se a velocidade não mudar. Em água mais rasa ela diminui."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-6": {
+  "resposta": "E",
+  "motivos": {
+   "A": "10 é a velocidade do conjunto em m/s logo após a batida. Falta achar a da caminhonete e passar para km/h.",
+   "B": "15 é a velocidade da caminhonete em m/s. A pergunta pede em km/h.",
+   "C": "36 km/h é a velocidade dos dois carros juntos depois da batida. Antes, a caminhonete ia mais rápido.",
+   "D": "48 km/h são 13,3 m/s, o que daria ao conjunto 8,9 m/s, menos que os 10 m/s da frenagem.",
+   "E": "Certa. Na frenagem, v² = 2 · 5 · 10, logo v = 10 m/s. Na batida, 2.000 · V = 3.000 · 10, então V = 15 m/s = 54 km/h."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-7": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A corda I, de 4.200 N, não alcança os 9.240 N exigidos.",
+   "B": "A corda II, de 7.500 N, ainda fica abaixo dos 9.240 N.",
+   "C": "Certa. No ponto mais baixo, T = mg + 2mgh/L = 600 + 720 = 1.320 N. Vezes 7 dá 9.240 N. Servem III, IV e V.",
+   "D": "A corda III, de 12.400 N, também passa dos 9.240 N e não pode ser excluída.",
+   "E": "Não é preciso chegar a 29.000 N. A III e a IV também suportam a carga."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-8": {
+  "resposta": "B",
+  "motivos": {
+   "A": "3,1% seria após cinco meias-vidas, ou 150 anos.",
+   "B": "Certa. 120 anos são quatro meias-vidas de 30 anos. A fração é (1/2)⁴ = 1/16 ≈ 6,3%.",
+   "C": "12,5% é o que resta após três meias-vidas, ou 90 anos.",
+   "D": "25% é o que resta após duas meias-vidas, ou 60 anos.",
+   "E": "50% é o que resta após uma só meia-vida, em 30 anos."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-9": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A I está certa, mas a II também: a variação de energia não depende da trajetória.",
+   "B": "A II está certa, mas a I também: a energia é 1,6 · 10⁻¹⁹ · 2,0 · 10⁴ = 3,2 · 10⁻¹⁵ J.",
+   "C": "A III é falsa. A força elétrica é conservativa, e o trabalho é igual nas duas trajetórias.",
+   "D": "Certa. A I sai do produto da carga pela diferença de potencial. A II vale porque o trabalho só depende dos pontos inicial e final.",
+   "E": "A I é verdadeira, mas a III não: o caminho mais longo não aumenta o trabalho."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-10": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O LED usa 8 W em 4 V, então a corrente é 2 A. Sobram 6 − 4 = 2 V para o resistor: R = 2/2 = 1 Ω.",
+   "B": "2,0 Ω é a razão 4 V ÷ 2 A do LED. A do resistor usa os 2 V que sobram.",
+   "C": "3,0 Ω usa os 6 V da fonte inteira sobre 2 A. Parte dessa tensão fica no LED.",
+   "D": "Com 4,0 Ω e 2 V, a corrente seria 0,5 A, e o LED precisa de 2 A.",
+   "E": "Com 5,0 Ω e 2 V, a corrente seria 0,4 A, muito menor que a nominal."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-11": {
+  "resposta": "C",
+  "motivos": {
+   "A": "R$ 90,00 é o gasto total com a fluorescente (70 de energia e 20 da lâmpada), e não a economia.",
+   "B": "R$ 140,00 fica abaixo até da economia só de energia, que é 250 − 70 = R$ 180,00.",
+   "C": "Certa. Em 10.000 h, as incandescentes custam 250 de energia + 40 de dez lâmpadas = 290. A fluorescente, 70 + 20 = 90. A economia é 200.",
+   "D": "R$ 250,00 é só a energia gasta pelas incandescentes: 1.000 kWh · 0,25.",
+   "E": "R$ 290,00 é o gasto total com as incandescentes. Falta descontar o da fluorescente."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-12": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Não há nitrogênio nos reagentes, então não se forma amônia.",
+   "B": "O etanol tem fórmula C₂H₆O. Pelo balanço dos átomos, o composto 1 é C₂H₄O₂.",
+   "C": "O acetato de etila tem quatro carbonos, e o perácido tem só dois.",
+   "D": "Não há cloro em nenhuma das substâncias da equação.",
+   "E": "Certa. CH₃CO₃H + H₂O forma H₂O₂ e CH₃COOH. É o ácido acético, de cheiro de vinagre."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-13": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O H₃CCl ferve a −23,8 °C, então é gás a 25 °C e não está no líquido. E a fase é única, sem o que decantar.",
+   "B": "A técnica está certa, mas o CCl₄ tem o maior ponto de ebulição e sai por último.",
+   "C": "Todos os componentes do líquido só congelam bem abaixo de zero. Cristalizar não é o método adequado.",
+   "D": "Certa. Os líquidos se misturam e fervem em temperaturas diferentes. O primeiro a sair é o H₂CCl₂, que ferve a 39,6 °C.",
+   "E": "Decantação separa fases diferentes, e aqui há uma só."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-15": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A reação entre ácido e base é neutralização, e não oxidação. E a acidez calculada não é de semifino.",
+   "B": "Certa. São 0,020 · 0,035 = 7 · 10⁻⁴ mol de base. O ácido oleico tem 282 g/mol: 0,197 g em 20 g de azeite, ou cerca de 1,0%.",
+   "C": "O tipo está certo, mas a reação de titulação é neutralização.",
+   "D": "Extra virgem exige menos de 0,8%, e a amostra tem cerca de 1,0%.",
+   "E": "Semifino exige mais de 1,5%, acima do 1,0% encontrado."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-16": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A I é falsa: o enxofre está acima do selênio no mesmo grupo, então tem massa menor.",
+   "B": "A III está certa, mas a I não, porque o selênio tem mais prótons e nêutrons.",
+   "C": "Certa. O enxofre faz duas ligações, formando H₂S. E, por estar mais à direita que o sódio no mesmo período, segura melhor seus elétrons.",
+   "D": "A II está certa, mas a IV não: o enxofre recebe dois elétrons e forma Na₂S, e não Na₃S.",
+   "E": "A III está certa, mas a fórmula do composto com sódio é Na₂S."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-17": {
+  "resposta": "E",
+  "motivos": {
+   "A": "−1.305 soma os valores sem dobrar a combustão do etanol, e o sinal também está errado: a fotossíntese absorve energia.",
+   "B": "+1.305 usa a combustão de um só mol de etanol. A glicose gera dois.",
+   "C": "+2.400 vem de 2.470 − 70. As duas etapas liberam energia, então os valores se somam.",
+   "D": "O número está certo, mas a fotossíntese absorve energia, e o sinal é positivo.",
+   "E": "Certa. Queimar a glicose libera 70 + 2 · 1.235 = 2.540 kJ/mol. A fotossíntese é a reação inversa: +2.540 kJ/mol."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-18": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O metal de sacrifício deve se oxidar mais fácil que o ferro. Na linha do FeCl₃, só alumínio e zinco reagem.",
+   "B": "O estanho não reage com o sal de ferro. Ele se oxida com mais dificuldade que o ferro e não o protege.",
+   "C": "O alumínio serve, mas o estanho não: na tabela, é o ferro que reage com o sal de estanho.",
+   "D": "O alumínio serve, mas o zinco também reagiu com FeCl₃.",
+   "E": "O zinco serve, mas o estanho não, pois não reagiu com FeCl₃."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-20": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O sistema 4 tem um só tipo de molécula, então é substância pura, e não mistura.",
+   "B": "O sistema 5 tem dois tipos de átomos isolados, portanto é uma mistura.",
+   "C": "Certa. O 2 tem só moléculas de dois átomos iguais. O 5 tem átomos isolados de dois elementos, como em uma mistura de gases nobres.",
+   "D": "O 6 é mesmo molecular e gasoso, mas o 4 tem átomos de tamanhos diferentes na molécula: é substância composta.",
+   "E": "O 1 tem moléculas com dois elementos, logo é composta. O 5 é mistura."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-22": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Na etapa 2 sai o CO₂H como CO₂, e na 3 se forma NH–CO–CH₃, uma amida. A luz degrada a enzima 3 e atrasa a formação da melatonina.",
+   "B": "A III é falsa: mais triptofano fornece mais matéria-prima para a melatonina, o que ajuda o sono.",
+   "C": "A II está certa, mas a III não, pois mais triptofano não retarda o sono.",
+   "D": "A III é justamente a única falsa. A I e a II se confirmam no esquema.",
+   "E": "A III não vale: o triptofano é o ponto de partida da melatonina."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-23": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O trecho fala dos elementos, que o autor via como fixos, e não de ligações químicas.",
+   "B": "Certa. A esfera superficial governa a reatividade: é a eletrosfera. A mais profunda, que muda a identidade do átomo, é o núcleo.",
+   "C": "Mudar elétrons internos não troca o elemento. A identidade depende do núcleo, isto é, dos prótons.",
+   "D": "“Relativamente pequenas” são as energias químicas usuais. As da radioatividade são muito maiores.",
+   "E": "Ligar-se a outros átomos não muda a identidade do elemento. O autor fala de um elemento virar outro."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-24": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com 8 brancas, haveria 4 amarelas e 8 vermelhas. Não daria para retirar 12 vermelhas.",
+   "B": "Com 10 brancas, haveria 6 amarelas e 12 vermelhas. Tiradas as vermelhas, restam 10 brancas em 16, e não metade.",
+   "C": "Certa. V = 2A. Da II, B = A + 4. Da III, B = 3A − 12. Logo A = 8, V = 16 e B = 12.",
+   "D": "Com 14 brancas, seriam 10 amarelas e 20 vermelhas. Tirando 12 vermelhas, ficam 14 brancas em 32, menos que a metade.",
+   "E": "Com 16 brancas, seriam 12 amarelas e 24 vermelhas. Tirando 12 vermelhas, ficam 16 em 40, menos que a metade."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-26": {
+  "resposta": "D",
+  "motivos": {
+   "A": "200 desconta 20 trios de 220, mas só 8 trios estão em linha reta.",
+   "B": "204 desconta 16 trios, o dobro do necessário.",
+   "C": "208 desconta 12 trios. Só dois segmentos têm quatro pontos, e cada um tira 4 trios.",
+   "D": "Certa. Há C(12, 3) = 220 trios. Dois segmentos têm 4 pontos alinhados, e cada um dá C(4, 3) = 4 trios sem triângulo: 220 − 8 = 212.",
+   "E": "220 é o total de trios de pontos. Falta tirar os que estão alinhados."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-27": {
+  "resposta": "E",
+  "motivos": {
+   "A": "44 deixa cinco pessoas de fora. Os que falharam em ao menos uma matéria são 29, e não 24.",
+   "B": "46 suporia 26 reprovados em alguma matéria. A conta correta dá 29.",
+   "C": "47 esquece de somar de volta os 2 que falharam nas três matérias.",
+   "D": "48 suporia 28 reprovados em alguma matéria, um a menos do que o correto.",
+   "E": "Certa. Falharam em pelo menos uma: 14 + 16 + 12 − 5 − 3 − 7 + 2 = 29. Com os 20 aprovados em todas, são 49."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-29": {
+  "resposta": "B",
+  "motivos": {
+   "A": "180° é a soma das pontas de uma estrela de cinco pontas comum, e não desta.",
+   "B": "Certa. Cada ponta une dois lados prolongados com outros dois entre eles, e vale 180° menos três ângulos externos seguidos. A soma é 8 · 180° − 3 · 360° = 360°.",
+   "C": "540° é a soma dos ângulos internos de um pentágono. Não corresponde às pontas desta estrela.",
+   "D": "720° seria a soma se cada ponta unisse lados com um só lado entre eles. Na figura há dois.",
+   "E": "900° é a soma dos ângulos internos de um heptágono, sem relação com as pontas da estrela."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com 1.450,20, sobram 950,20 após a primeira parcela, e o rendimento não alcança as duas de 500.",
+   "B": "Com 1.480,20, aplicam-se 980,20. No fim faltariam cerca de 5 reais na última parcela.",
+   "C": "Certa. É preciso ter 500 + 500/1,01 + 500/1,01² = 500 + 495,05 + 490,15 = R$ 1.485,20.",
+   "D": "Com 1.495,20, sobraria dinheiro no fim. O enunciado diz que não sobra um centavo.",
+   "E": "Com 1.490,20, sobrariam cerca de 5 reais após a última parcela."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-34": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com 1.000 m, no primeiro encontro um teria corrido 800 m e o outro 200 m. No segundo, 1.500 m e 1.500 m: a proporção não se mantém.",
+   "B": "1.300 m é só a soma 800 + 500, mas até o segundo encontro os dois já deram voltas.",
+   "C": "Com 1.600 m, os dois teriam a mesma velocidade, e o segundo encontro também seria no meio, a 800 m de B.",
+   "D": "Certa. Até o primeiro encontro os dois somam uma pista. Até o segundo, três. Quem saiu de A correu 3 · 800 = 2.400 m = pista + 500, logo a pista tem 1.900 m.",
+   "E": "Com 2.100 m, quem saiu de A teria corrido 2.600 m até o segundo encontro, e não o triplo de 800."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-35": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Insetos e aves excretam ácido úrico, que economiza água. A lula, animal aquático, excreta amônia, que se dilui no mar.",
+   "B": "A lula não excreta ureia, e a amônia na avestruz exigiria muita água.",
+   "C": "A borboleta, terrestre e pequena, não pode gastar água para eliminar amônia. E a lula não usa ácido úrico.",
+   "D": "A avestruz está certa, mas a borboleta não excreta amônia, nem a lula, ureia.",
+   "E": "Lula e avestruz estão certas, mas a borboleta, como os outros insetos, excreta ácido úrico."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-36": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A veia cava superior chega ao átrio direito, e não ao esquerdo.",
+   "B": "Certa. A veia cava inferior traz sangue pobre em oxigênio da parte de baixo do corpo para o átrio direito.",
+   "C": "A artéria pulmonar leva sangue pobre em oxigênio aos pulmões.",
+   "D": "As veias pulmonares chegam ao átrio esquerdo.",
+   "E": "A aorta sai do ventrículo esquerdo."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-37": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Fungos não fazem açúcar a partir de CO₂. Eles decompõem matéria orgânica pronta.",
+   "B": "Há fungos parasitas, mas todos os fungos são eucariontes, com núcleo organizado.",
+   "C": "Os cogumelos comestíveis são justamente corpos de frutificação.",
+   "D": "Certa. Nas micorrizas, o fungo ajuda a raiz a absorver água e minerais, e a planta fornece açúcares.",
+   "E": "Fungos não fazem fotossíntese em nenhuma condição."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-38": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A I está certa, mas a II e a III também estão.",
+   "B": "Falta a II: o aumento de CO₂ acelera a respiração.",
+   "C": "A III está certa, mas não é a única.",
+   "D": "Falta a I: a inspiração começa quando o diafragma e os músculos intercostais se contraem.",
+   "E": "Certa. Nervos comandam os músculos, o CO₂ ajusta o ritmo pelo bulbo, e podemos prender a respiração por um tempo."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-40": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Folhas pequenas e estômatos embaixo reduzem a perda de água. Pelos claros refletem a luz, a cutícula impede a evaporação e o parênquima aquífero guarda água.",
+   "B": "Folha grande perde mais água, e o parênquima aerífero, que guarda ar, é de plantas aquáticas.",
+   "C": "Estômatos na parte de cima ficam expostos ao sol e perdem mais água. E faltam os tricomas que refletem a luz.",
+   "D": "Folhas grandes, sem cera e sem pelos perderiam água demais em ambiente seco.",
+   "E": "Estômatos em cima e parênquima aerífero são comuns em plantas de folhas flutuantes, e não em plantas de lugares secos."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-41": {
+  "resposta": "D",
+  "motivos": {
+   "A": "As células do embrião fazem mitose, e não meiose. O número de cromossomos não cai para 4.",
+   "B": "Quatro cromossomos com 8 cromátides é o quadro da segunda divisão da meiose, e não da mitose.",
+   "C": "Oito cromátides seria o caso sem duplicação. Antes de se dividir, a célula já duplicou o DNA.",
+   "D": "Certa. Sem o fuso, a divisão para com os cromossomos duplicados e as cromátides unidas: 8 cromossomos, 16 cromátides.",
+   "E": "Dezesseis cromossomos só surgiriam se as cromátides se separassem, o que não ocorre com a divisão parada."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-42": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A I está certa, mas a II e a III também.",
+   "B": "Falta a III: a transpiração das plantas é parte importante do ciclo da água.",
+   "C": "Falta a I: a respiração e as queimadas devolvem CO₂ ao ar.",
+   "D": "A III está certa, mas não é a única.",
+   "E": "Certa. As três descrevem bem os ciclos do carbono, do nitrogênio e da água."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-43": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A toxina age na comunicação entre nervo e músculo. O quadro descrito vem dela, não de uma infecção espalhada pelo corpo.",
+   "B": "O bloqueio neuromuscular não rompe vasos nem altera a coagulação, então não explica hemorragia.",
+   "C": "A toxina botulínica paralisa músculos. Diarreia intensa com desidratação é mecanismo de outras doenças.",
+   "D": "O acidente vascular decorre de obstrução ou ruptura de vaso no cérebro. A toxina atua na junção entre nervo e músculo.",
+   "E": "Sem o estímulo do nervo, os músculos não se contraem. Quando a paralisia flácida atinge o diafragma e os músculos intercostais, a respiração para."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A fermentação não ocorre nas mitocôndrias. E o vinagre depende de bactérias que oxidam o etanol.",
+   "B": "Cerveja e pão estão certos, mas a fermentação se passa no citosol.",
+   "C": "Certa. A fermentação ocorre no citosol. O etanol serve para a cerveja, e o gás carbônico faz o pão crescer.",
+   "D": "O iogurte vem da fermentação láctica, feita por bactérias.",
+   "E": "A mitocôndria participa da respiração com oxigênio, e o iogurte não é feito com essa levedura."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-45": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Todos dourados só ocorreria se ambos os pais fossem ee.",
+   "B": "Certa. BbEe × bbee dá quatro tipos iguais: BbEe (preto), bbEe (chocolate), Bbee e bbee (dourados). Em 36: 9, 9 e 18.",
+   "C": "Pretos são só os BbEe, um quarto do total, e não metade.",
+   "D": "Existem filhos bbEe, que são chocolate. O número deles não é zero.",
+   "E": "Metade dos filhos é ee e não deposita pigmento. Portanto há dourados."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-47": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. No mapa, as manchas escuras ficam no centro dos giros do Pacífico norte e sul, onde a água circula pouco e o lixo se acumula.",
+   "B": "As manchas estão no meio do oceano, e não junto ao litoral.",
+   "C": "A causa é o movimento circular dos giros, e não a temperatura. E a corrente do Peru é do hemisfério sul.",
+   "D": "As manchas têm tamanhos diferentes nos dois hemisférios. A do norte é maior.",
+   "E": "As correntes de Humboldt e de Madagascar são do hemisfério sul e não explicam o acúmulo no norte."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-48": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Trump anunciou em 2017 a saída dos Estados Unidos do Acordo de Paris, dizendo que prejudicava a economia. Merkel critica o isolacionismo.",
+   "B": "A fala critica o isolacionismo, então não é elogio ao Brexit.",
+   "C": "A I está certa, mas a III não: a França defendia o acordo e não é citada.",
+   "D": "Nenhuma das duas vale: não há elogio ao Reino Unido nem crítica à França.",
+   "E": "Só a I combina com o discurso. A II e a III não têm apoio nos trechos."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-49": {
+  "resposta": "D",
+  "motivos": {
+   "A": "No início dos anos 1970 o preço subiu muito, com o choque de 1973.",
+   "B": "Juscelino governou de 1956 a 1961, e não no fim dos anos 1930.",
+   "C": "O petróleo já era usado como energia no século XIX, com a exploração comercial nos Estados Unidos a partir de 1859.",
+   "D": "Certa. As “Sete Irmãs” formaram um cartel, a partir do acordo de 1928, que controlou o setor por décadas.",
+   "E": "Nenhum país tem reservas ilimitadas, e os Estados Unidos já importaram muito petróleo."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-50": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A I está certa, mas a III também: o contato direto ajuda a formar preços mais justos.",
+   "B": "O circuito curto favorece produtores e consumidores próximos, e não as grandes indústrias.",
+   "C": "A I está certa, mas a II não, pois o objetivo não é aumentar o lucro das grandes indústrias.",
+   "D": "A III está certa, mas a II contraria a ideia de no máximo um intermediário.",
+   "E": "Certa. Menor distância significa menos transporte e menos CO₂. O contato direto aproxima as pessoas e permite preços justos."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-51": {
+  "resposta": "B",
+  "motivos": {
+   "A": "W se forma sobre a Amazônia, no continente. É a Massa Equatorial Continental, e não a Atlântica.",
+   "B": "Certa. Y vem do extremo sul: é a Massa Polar Atlântica, fria, que no inverno chega ao Centro-Oeste e até à Amazônia (friagem).",
+   "C": "Z é a Tropical Continental, mas ela é quente e seca, e o inverno do Centro-Oeste é seco.",
+   "D": "X vem do oceano: é a Equatorial Atlântica, quente e úmida.",
+   "E": "V é a Tropical Atlântica, quente e úmida."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-52": {
+  "resposta": "D",
+  "motivos": {
+   "A": "As buscas, os vídeos e as vendas cresceram entre 2015 e 2017. Não houve estagnação.",
+   "B": "Há governos que censuram e restringem a internet.",
+   "C": "Poucas empresas concentram os dados, e não há igualdade entre os países.",
+   "D": "Certa. Uber, Spotify e Amazon cresceram, enquanto e-mails e tweets caíram. O cenário muda depressa.",
+   "E": "O entretenimento também cresceu: o Spotify passou de 13.300 para 46.875 músicas por minuto, e o YouTube também subiu."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-53": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A imigração japonesa começou em 1908, no século XX.",
+   "B": "A primeira favela carioca surgiu no fim do século XIX, no Morro da Providência, com ex-combatentes de Canudos e pessoas expulsas dos cortiços.",
+   "C": "Certa. Em São Paulo, os cortiços ficavam perto do centro, junto ao comércio, às fábricas e às ferrovias.",
+   "D": "As primeiras favelas são do Rio de Janeiro, e não do centro industrial de São Paulo.",
+   "E": "No Vale do Paraíba, o café usava sobretudo trabalho escravizado em fazendas. Cortiços eram típicos das cidades grandes."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-54": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Formar rochas é criar material, e não deslocar material já alterado.",
+   "B": "Oxidação é intemperismo químico: altera a rocha no lugar, sem transporte.",
+   "C": "Certa. A água da chuva carrega partículas do solo e abre sulcos. Há transporte e uma forma erosiva típica.",
+   "D": "Concreções se formam por acúmulo de minerais no solo, sem remoção de material.",
+   "E": "O vulcanismo vem do interior da Terra, e não de agentes como água, vento ou gelo."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-55": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A revolução verde foi desenvolvida sobretudo com pesquisas e fundações dos Estados Unidos, com experiências no México.",
+   "B": "Ela reduziu a variedade de espécies, e as sementes passaram a depender de grandes empresas.",
+   "C": "As grandes monoculturas prejudicaram a biodiversidade. Ela não era o objetivo.",
+   "D": "O consumo rural nessas regiões continuou bem abaixo do das metrópoles, e muitos agricultores empobreceram.",
+   "E": "Certa. Sementes melhoradas, máquinas e insumos químicos elevaram a produção de grãos em grandes áreas de uma só cultura."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-56": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A recuperação ainda é possível, e o mapa mostra áreas nativas. A expansão ali se liga à pecuária e à soja, e não ao eucalipto.",
+   "B": "Certa. No mapa, o parque conserva a vegetação nativa, enquanto em volta quase tudo foi desmatado. Ele funciona como barreira.",
+   "C": "O Xingu corre de sul para norte, é da margem direita do Amazonas e liga o Cerrado à Amazônia, e não a Caatinga.",
+   "D": "Os indígenas não praticam monocultura de babaçu, e o desmatamento está fora do parque.",
+   "E": "Na região, o avanço se deve à pecuária e à soja, e não à cana e à laranja."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-58": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Os impérios helenísticos reduziram a autonomia das cidades-estado.",
+   "B": "Esses impérios surgiram das conquistas de Alexandre, da Macedônia, e não de Esparta.",
+   "C": "Os romanos admiravam e absorveram a cultura grega. O grego continuou a ser a língua do Oriente.",
+   "D": "Certa. A crise do escravismo atingiu mais o Ocidente. O Oriente, mais urbano e rico, ganhou peso, e Constantinopla virou capital.",
+   "E": "A Grécia não estava em seu apogeu quando Roma a conquistou, no século II a.C. Já estava enfraquecida."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-59": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O cristianismo se espalhou primeiro nas cidades do Império Romano, no Oriente. O texto diz que ele nasceu “ao abrigo das palmeiras”.",
+   "B": "Certa. No texto, clareiras em meio à floresta e oásis em meio ao deserto são os pontos onde as pessoas se reuniam, produziam e trocavam.",
+   "C": "A Cristandade tinha cidades e comércio, ainda que menores que os do mundo islâmico.",
+   "D": "Os muçulmanos são monoteístas, e não pagãos. Os pagãos citados eram os das florestas do Ocidente.",
+   "E": "O avanço sobre as florestas ocorreu no Ocidente cristão. O Islã se expandiu em regiões secas."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-60": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A II é falsa. A base do Peru colonial era a mineração de prata, com trabalho indígena, e não plantations escravistas.",
+   "B": "A III e a IV estão certas, mas a II não descreve a economia do Peru.",
+   "C": "Certa. A guerra entre os irmãos ajudou Pizarro. O quadro opõe mulheres contidas à esquerda e a solenidade à direita, e dá traços europeus aos incas.",
+   "D": "A I está certa, mas a II não: a riqueza vinha das minas, como as de Potosí.",
+   "E": "A III e a IV estão certas, mas falta a I, sobre a disputa entre Atahualpa e Huáscar."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-61": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A pecuária nordestina surgiu ligada ao açúcar, bem antes da mineração.",
+   "B": "Foi a mineração que criou uma rede de vilas e cidades. O açúcar se concentrava nos engenhos.",
+   "C": "Certa. O ouro vale muito e pesa pouco, então compensava transportá-lo de longe. Isso permitiu ocupar o interior.",
+   "D": "Os indígenas foram mais usados no início da produção de açúcar. Nas minas predominou o africano escravizado.",
+   "E": "A mineração estimulou muito mais o mercado interno, com alimentos e animais vindos de várias regiões."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-62": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A Revolução Pernambucana ocorreu no Nordeste, e o texto fala do que ocorre na América.",
+   "B": "A Revolução do Porto foi em 1820, dois anos depois do texto.",
+   "C": "O texto fala de intrigas europeias em geral e da “nova ordem de coisas” na América. Não trata de pressões da Santa Aliança sobre o Prata.",
+   "D": "Certa. Em 1818, as colônias espanholas lutavam pela independência. O autor avalia como isso afetaria o domínio português no Brasil.",
+   "E": "Em 1818 não havia projeto de tornar D. Pedro imperador. A independência só veio em 1822."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-63": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A Era das Revoluções e o fim do tráfico são do século XIX, e não da segunda metade do XX.",
+   "B": "Portugal participou da Conferência de Berlim e manteve suas colônias africanas.",
+   "C": "As independências vieram após longas guerras, de 1961 a 1974 em Angola.",
+   "D": "Angola foi um dos palcos da Guerra Fria, com apoio soviético e cubano de um lado e norte-americano do outro.",
+   "E": "Certa. O desgaste das guerras na África levou militares à Revolução dos Cravos, em 1974, que derrubou o regime criado por Salazar."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-64": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Essa é a Declaração dos Direitos do Homem e do Cidadão, de 1789. O texto fala de um consenso dos governos do mundo.",
+   "B": "O texto diz que o fato é novo, ocorrido “pela primeira vez na história”. Não o compara ao cristianismo.",
+   "C": "Não se trata de lei dos Estados Unidos. E o abolicionismo é do século XIX, anterior à Declaração.",
+   "D": "Certa. A Declaração Universal dos Direitos Humanos foi aprovada pela ONU em 1948 e serviu de base às lutas por direitos nos anos 1960.",
+   "E": "A Declaração é do século XX. As ideias iluministas influenciaram, mas não é delas que o texto fala."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-65": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Allende nacionalizou o cobre, e não privatizou minas. Soberania aqui é controle nacional das riquezas.",
+   "B": "Não houve luta armada do governo contra a democracia cristã nem contra os indígenas.",
+   "C": "A Unidade Popular chegou ao poder por eleição. O golpe foi o de Pinochet, contra ela, em 1973.",
+   "D": "Certa. Allende foi eleito em 1970 e queria chegar ao socialismo pelas instituições, sem revolução armada.",
+   "E": "Os Estados Unidos eram contrários a Allende e apoiaram seus opositores."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-66": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O fascismo exaltava o passado romano, e não o via como causa de falência.",
+   "B": "O futurismo não tratava de bens de consumo nem de bem-estar social.",
+   "C": "O futurismo rejeitava o passado, mas o fascismo valorizava os monumentos romanos.",
+   "D": "O fascismo combateu socialistas e anarquistas.",
+   "E": "Certa. Marinetti celebrava a guerra e a velocidade das máquinas, e o fascismo exaltava a força militar e a técnica."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-67": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A tatuagem doía e dizia, sem palavras, “daqui não sairão mais”: era um sinal permanente de condenação.",
+   "B": "O texto afirma que o significado estava claro para todos, e não só para alguns grupos.",
+   "C": "Não havia remuneração. Os prisioneiros eram escravizados.",
+   "D": "O autor diz que a violência era gratuita, “pura ofensa”. Não havia sentido estético.",
+   "E": "O trabalho nos campos era forçado, e a marca não aproximava os prisioneiros."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-68": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A I é falsa: o heliocentrismo contrariava a Igreja Católica, que pôs a obra de Copérnico no Index. A II também é falsa.",
+   "B": "A II é falsa: Newton era religioso, e os revolucionários puritanos também eram.",
+   "C": "A III e a IV estão certas, mas a I não: Copérnico não reforçou a doutrina católica.",
+   "D": "As duas são falsas: nem Copérnico apoiava a doutrina, nem Newton era ateu.",
+   "E": "Certa. Franklin estudou a eletricidade e ajudou na independência dos Estados Unidos. Lavoisier usou medidas e razão, no espírito iluminista."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-69": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O problema é justamente a diferença entre as línguas, e não a semelhança.",
+   "B": "O aparelho não atrapalha a conversa. Os dois se entendem.",
+   "C": "O turista sabe usar o GPS. O que ele diz é que o aparelho não resolve o problema da língua.",
+   "D": "Certa. O GPS diz onde eles estão, mas não os ajuda a falar francês. A palavra “localização” ganha outro sentido.",
+   "E": "Eles estão diante da Torre Eiffel, e não há dúvida sobre o lugar."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-70": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto diz que nós damos à obra um significado. Ele não está pronto nela.",
+   "B": "O autor afirma que o ponto de vista mais recente não é mais eficiente que os anteriores.",
+   "C": "O texto defende o contrário: cada geração vê a obra sob um ângulo novo.",
+   "D": "Certa. O significado para uma geração “é o resultado de uma série completa de interpretações anteriores”.",
+   "E": "O texto diz que não explicamos a obra, mas nos ajustamos a ela. Não há explicação definitiva."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-71": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. “De fato” é “realmente”, e “deste modo” introduz conclusão, como “portanto”.",
+   "B": "“Invariavelmente” significa sempre, e “ainda” não indica conclusão.",
+   "C": "“Com efeito” serve, mas “todavia” indica oposição.",
+   "D": "“Com segurança” muda o sentido, e “também” soma, em vez de concluir.",
+   "E": "“Possivelmente” indica dúvida, o oposto de “de fato”."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-72": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Brás tem malícia, mas Helena não é ingênua: responde à mãe com esperteza.",
+   "B": "Brás não é solidário, e Helena se preocupa em ajudar a família.",
+   "C": "Certa. Brás lista o que não fez e se contenta em não ter trabalhado. Helena rejeita ficar à toa e quer agir.",
+   "D": "Brás não se rebela, apenas constata. E Helena discorda do que todos dizem, o que não é conformismo.",
+   "E": "Brás fecha o livro com pessimismo, e Helena é animada. A ordem está invertida."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-73": {
+  "resposta": "C",
+  "motivos": {
+   "A": "“É todo de negativas” é uma afirmação simples, e a outra frase é uma negação. Não há recurso comum.",
+   "B": "A primeira repete “não” para dar ênfase. A segunda só expressa estranheza, sem essa repetição.",
+   "C": "Certa. As duas usam “é que” para dar destaque: “Verdade é que” e “Ser obrigada a ficar à toa é que seria castigo”.",
+   "D": "As frases usam “que” como simples conjunção, sem efeito de destaque.",
+   "E": "A primeira repete a negação para enfatizar. A segunda é uma hipótese, sem esse recurso."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-74": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A tristeza com as pessoas é um sentimento comum, sem ligação com duas culturas.",
+   "B": "O trecho fala de inveja dos irmãos e de um medo. Não mostra dois modos de ver o mundo.",
+   "C": "Certa. Ela raciocina de forma prática e independente, vendendo o broche, e ao mesmo tempo quer conversar com Nossa Senhora, o que é católico.",
+   "D": "Aqui aparece só o lado católico, com a culpa por faltar à missa.",
+   "E": "O trecho apenas relata uma procissão, sem conflito entre culturas."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-75": {
+  "resposta": "B",
+  "motivos": {
+   "A": "“A bem dizer” enfraquece a ideia: o conflito “apenas se esboça”.",
+   "B": "Certa. O crítico fala em formação “britânica, protestante, liberal”, que ecoa no modo de ser de Helena.",
+   "C": "O ambiente era “mal saído do regime de trabalho escravo”, portanto próximo dele, e não alheio.",
+   "D": "Helena é “inteiramente identificada” com seu meio. Ela o critica, mas não o rejeita.",
+   "E": "As contradições se equilibram e tornam o eu harmonioso. A lucidez não é abalada."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-76": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O trecho está cheio de sons, cheiros e sensações: zunzum, gargalhadas, gritos, lama, prazer de respirar.",
+   "B": "O cortiço é mostrado com barulho, lama e confusão, sem idealização.",
+   "C": "A comparação com plantas serve para aproximar as pessoas do instinto, e não para louvar a natureza.",
+   "D": "O trecho não destaca a raça dos moradores.",
+   "E": "O destaque é o coletivo: as vozes viram “um só ruído compacto”."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-77": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O trecho segue a norma culta, na voz do narrador.",
+   "B": "A voz passiva com “se” e a concordância no plural são da norma culta.",
+   "C": "A expressão é do narrador e tem tom literário.",
+   "D": "A inversão “gritou ela” é comum na escrita literária.",
+   "E": "Certa. Na norma culta seria “bata à porta”. “Bater na porta” é a forma da fala do dia a dia, usada por Isaura."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-78": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Baleia sonha com algo melhor. Isso é o oposto de conformismo.",
+   "B": "Certa. Na carta, Graciliano diz que todos desejamos um mundo cheio de preás, isto é, com fartura, e que ele o quer em vida. O sonho é coletivo.",
+   "C": "Baleia sonha com Fabiano e as crianças no mesmo lugar feliz. Os desejos não se opõem.",
+   "D": "O autor diz não se importar se cachorro tem alma e quer os preás “antes do sono”, nesta vida.",
+   "E": "Baleia deseja um mundo melhor. Não há desdém."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-79": {
+  "resposta": "D",
+  "motivos": {
+   "A": "“Será que há mesmo” mostra dúvida, mas “acordaria feliz” mostra desejo.",
+   "B": "“Precisava vigiar” é necessidade, mas “procurei adivinhar” é tentativa.",
+   "C": "“Andar pelas ribanceiras” indica lugar, mas “no fundo” aqui quer dizer “na verdade”.",
+   "D": "Certa. “Pretende” e “queria” expressam vontade, a intenção de alcançar algo.",
+   "E": "“Desejamos” é vontade e “dormiam” é um fato. Nenhum indica possibilidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-83": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A I e a II estão certas, mas faltam a III e a IV.",
+   "B": "A IV também está certa: a imagem do piche e dos resíduos letais é de forte pessimismo.",
+   "C": "A II e a IV estão certas, mas a I e a III também.",
+   "D": "A II também está certa: o título “Os bens e o sangue” mostra a herança familiar de que o poeta não escapa.",
+   "E": "Certa. Os antepassados ironizam o poeta “inapto”, a herança pesa sobre ele, as oligarquias ruíram, e a poesia aparece como piche letal."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-84": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Em I, “para” completa “inapto” e vem antes de nomes, sem verbo. Não é oração.",
+   "B": "Nem I nem II têm verbo depois de “para”. São nomes: “cavalhadas” e “tristeza”.",
+   "C": "Em III, “para o fim” não tem verbo, então não forma oração.",
+   "D": "A III não é oração. Só a IV tem verbo.",
+   "E": "Certa. “Para melhor servir-nos” tem o verbo “servir” e indica a finalidade de o poeta recusar a família."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-85": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Na linguagem formal, “legal” é o que está dentro da lei. Na informal, é o que é bom.",
+   "B": "“Aceito” e “regulado” são ambos próximos do sentido formal. Falta o informal.",
+   "C": "“Requintado” não é sentido formal de “legal”.",
+   "D": "“Viável” quer dizer possível, e não dentro da lei.",
+   "E": "As duas palavras são do campo da lei. Falta o sentido informal de coisa boa."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-86": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A cabeça está em exposição e o corpo guardado. O texto não fala em restauração.",
+   "B": "A importância não vem de resistir ao clima, e sim da explosão que sofreu.",
+   "C": "Há muitas estátuas de Vitória, mas não é isso que a torna importante.",
+   "D": "O texto não diz que foi a primeira a retratar uma mulher no poder.",
+   "E": "Certa. O historiador diz que “o fato de estar danificada é o que a torna tão importante”."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-87": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O texto fala em “ar de solene e severa solidez” (“solemn, severe solidity”), ou seja, firmeza.",
+   "B": "O texto não trata da fala nem dos discursos da rainha.",
+   "C": "O texto não comenta a duração de sua vida ou de seu reinado.",
+   "D": "A descrição não destaca beleza, e sim seriedade.",
+   "E": "A maternidade aparece ligada à mãe de Deus, e não à rainha Vitória."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-88": {
+  "resposta": "B",
+  "motivos": {
+   "A": "As alegóricas são 110 das 158 femininas, mas o número serve para mostrar como há poucas mulheres reais.",
+   "B": "Certa. De 925 estátuas públicas, só 158 são de mulheres sozinhas. O dado mostra como são raras.",
+   "C": "O texto não critica estátuas de corpo inteiro.",
+   "D": "O texto fala de estátuas em locais públicos, e não de falta de espaço em museus.",
+   "E": "O texto não aponta preferência por figuras de batalha. Cita só alguns ícones de guerra."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-89": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto cita financiamento da casa (“mortgage”), e não cartão de crédito.",
+   "B": "Fala-se da bolsa de valores, e não do livre mercado como exemplo.",
+   "C": "Receitas de cozinha aparecem como tipo de algoritmo, mas o texto não fala em dieta.",
+   "D": "O jogo citado é o jogo da velha (“noughts and crosses”), e não o xadrez.",
+   "E": "Certa. O texto diz que os algoritmos decidem os preços mostrados nas lojas on-line (“online shops”)."
+  },
+  "em": "2026-12-28"
+ },
+ "v55-90": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto não fala em memorizar. Basta seguir passos simples.",
+   "B": "Não há menção a detectar erros. O segredo é seguir o procedimento à risca.",
+   "C": "Os passos são precisos e levam a um resultado. O texto não fala em número infinito.",
+   "D": "Certa. Cada passo deve ser livre de ambiguidade. Instruções vagas como “cozinhe até ficar macio” exigem interpretação.",
+   "E": "O algoritmo não pede grande esforço mental em nenhum passo. Por isso é chamado de “brainless”."
+  },
+  "em": "2026-12-28"
+ }
+}

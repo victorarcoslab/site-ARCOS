@@ -1,0 +1,409 @@
+{
+ "51c635952f7d-7": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Depois desse \"se\", não cabe o futuro \"avançarão\". Com \"resolveriam\", o certo seria \"avançassem\".",
+   "B": "Errada. \"Avançassem\" combina com \"resolveriam\", e não com o futuro \"resolverão\".",
+   "C": "Errada. \"Avançarem\" aponta para o futuro, mas \"resolveram\" está no passado.",
+   "D": "Errada. \"Avançam\" pede \"resolvem\" ou \"resolverão\". \"Resolvessem\" não fecha a frase.",
+   "E": "Certa. O futuro do subjuntivo, \"avançarem\", combina com o futuro do presente, \"resolverão\"."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-8": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Quem pode esquecer é a moça. O eu lírico pede um lugar até no esquecimento dela.",
+   "B": "Errada. Ele não pede que ela fique. Ele aceita a partida e pede para ser levado.",
+   "C": "Errada. \"Moça branca\", \"menina branca de neve\" e \"moça de sonho\" são a mesma pessoa.",
+   "D": "Certa. A cada estrofe ele pede \"me leve\": pela mão, no coração, no lembrar e, por fim, no esquecimento.",
+   "E": "Errada. O poema não fala em volta. Só trata do momento em que ela for embora."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-9": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. \"Quando\" indica o tempo da partida.",
+   "B": "Errada. \"Se acaso\" indica condição.",
+   "C": "Errada. O verso é um pedido, com \"no coração\" indicando o lugar.",
+   "D": "Errada. \"Por acaso\" quer dizer \"porventura\". Traz ideia de hipótese, e não de motivo.",
+   "E": "Certa. \"Por tanta coisa que leve\" é o motivo de ela talvez não poder guardá-lo na lembrança."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-10": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Aí\" retoma o último pedido da estrofe anterior: \"me leve no seu lembrar\".",
+   "B": "Errada. O coração já foi descartado antes, em \"Se no coração não possa\".",
+   "C": "Errada. A mão aparece na segunda estrofe, bem antes, e já foi substituída por outros pedidos.",
+   "D": "Errada. \"Pensamento\" vem depois de \"aí\", dentro da explicação de por que ela não poderia.",
+   "E": "Errada. O esquecimento é o pedido seguinte, para o caso de \"aí\" também não ser possível."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-11": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Com média tão baixa, C faria soma menor que a de B e ficaria em 1º lugar.",
+   "B": "Errada. Até 5 min 1 s nas duas voltas, C ainda venceria B.",
+   "C": "Errada. Com 5 min 10 s, C soma 974 s, ainda menos que os 975 s de B: 1º lugar.",
+   "D": "Certa. A soma 1.027 s e B soma 975 s. C já tem 354 s, então precisa de 310,5 s a 336,5 s por volta: de 5 min 11 s a 5 min 36 s.",
+   "E": "Errada. Com 5 min 37 s, C soma 1.028 s, mais que A, e cai para 3º."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-12": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. 2 é o número de homens que entraram no segundo embarque, e não a diferença.",
+   "B": "Errada. 9 é só um termo da razão 4/9.",
+   "C": "Errada. 16 não fecha: seriam 8 homens no segundo embarque, e o total pediria 32.",
+   "D": "Certa. No primeiro: 78 pessoas, 24 homens. No fim: 104 pessoas, 26 homens. Entraram 2 no segundo. Diferença: 24 − 2 = 22.",
+   "E": "Errada. 24 é o total de homens do primeiro embarque, sem descontar os 2 do segundo."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-13": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Somando 2.749 a 59.095 chega-se a 61.844, que não é palíndromo.",
+   "B": "Certa. Depois de 58.900 vêm 58.985 e 59.095. Antes de 62.020 vem 61.916. A diferença é 61.916 − 59.095 = 2.821.",
+   "C": "Errada. 59.095 + 2.843 = 61.938, que lido ao contrário muda.",
+   "D": "Errada. 59.095 + 2.917 = 62.012, que não é palíndromo.",
+   "E": "Errada. 59.095 + 2.975 = 62.070, já maior que 62.020."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-15": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Lena tem 21, Kátia 42, Jairo 17 e Marcos 33. Mais velhos: 42 + 33 = 75. Mais novos: 21 + 17 = 38. Diferença: 37.",
+   "B": "Errada. 39 não sai das idades 17, 21, 33 e 42, únicas que cumprem as quatro falas.",
+   "C": "Errada. 41 pediria mais velhos somando 79, e eles somam 75.",
+   "D": "Errada. 43 deixaria os mais novos com 32 anos juntos, e eles têm 38.",
+   "E": "Errada. 49 está longe da conta: 75 − 38."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-17": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. 524 placas em 4 fileiras dariam 131 colunas, só 104,8 m.",
+   "B": "Errada. 528 placas dão 132 colunas, ou 105,6 m de muro.",
+   "C": "Errada. 532 placas dão 133 colunas, ou 106,4 m.",
+   "D": "Errada. 536 placas dão 134 colunas, ou 107,2 m, e falta uma coluna.",
+   "E": "Certa. Cada placa tem 0,80 m por 0,40 m. São 108 ÷ 0,8 = 135 colunas e 1,60 ÷ 0,4 = 4 fileiras: 540 placas."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-18": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 10% é só a taxa do tipo C. Os outros tipos têm taxa bem maior.",
+   "B": "Errada. 20% de 81 seriam 16 parafusos, e há 18 com defeito.",
+   "C": "Certa. São 9 do tipo A, 4 do B e 5 do C: 18 com defeito em 81 parafusos, cerca de 22,2%.",
+   "D": "Errada. Esse valor sai da média simples das taxas, (60 + 25 + 10) ÷ 3 = 31,7%, que ignora as quantidades.",
+   "E": "Errada. Para passar de 40%, seriam mais de 32 parafusos com defeito."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-19": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Os totais ficam muito próximos: 58, 59 e 58. Não há 7 votos de folga.",
+   "B": "Errada. 5 é a diferença entre as duplas B e C e A e C, e não entre os candidatos.",
+   "C": "Errada. 4 é a vantagem de A sobre B só nos votos simples.",
+   "D": "Errada. 3 é a diferença entre as duplas A e B e A e C.",
+   "E": "Certa. Votos simples: A 31, C 29, B 27. Duplas: AC 12, AB 15, BC 17. Totais: A 58, B 59, C 58. B vence por 1."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-21": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O item 5.2.2 da NBR 6484:2020 pede o tubo de revestimento a, no mínimo, 100 mm acima da cota de ensaio.",
+   "B": "Errada. 50 mm é metade do mínimo da norma. O tubo ficaria perto demais do trecho ensaiado.",
+   "C": "Errada. 45 mm não é valor da norma e não garante o afastamento pedido.",
+   "D": "Errada. 30 mm fica muito abaixo dos 100 mm exigidos.",
+   "E": "Errada. 25 mm quase encosta na cota de ensaio, o que a norma quer evitar."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-22": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A NBR 12102 manda expressar o grau de compactação e o desvio de umidade com aproximação de 0,1%.",
+   "B": "Errada. 0,2% é menos preciso que o arredondamento da norma.",
+   "C": "Errada. 0,3% não aparece na expressão dos resultados do método de Hilf.",
+   "D": "Errada. 1% seria grosseiro demais para controlar a umidade, em que décimos fazem diferença.",
+   "E": "Errada. 2% pode ser faixa de tolerância em obra, mas não a aproximação do resultado."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-23": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. É metade do valor: consideraria só cerca de 50 cm² de área.",
+   "B": "Certa. Áreas pagas: 20 + 25 + 27 + 29 = 101 cm². Cada cm² vale 50 m × 100 m³ = 500 m³·dam. São 50.500 × 0,75 = R$ 37.875.",
+   "C": "Errada. É uma vez e meia o valor certo e não corresponde às áreas pagas.",
+   "D": "Errada. É o dobro. O erro vem de usar 1.000 m³·dam por cm², e não 500.",
+   "E": "Errada. É quatro vezes o valor certo, por erro na escala do diagrama."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-24": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A NBR 11682 só dispensa sondagem em casos muito simples, com talude de até 3 m, solo homogêneo, sem água e sem sobrecarga.",
+   "B": "Errada. 4 m já passa do limite, e a sondagem volta a ser obrigatória.",
+   "C": "Errada. Com 5 m, o risco de ruptura é maior e a norma não admite a dispensa.",
+   "D": "Errada. 6 m é o dobro do limite da norma.",
+   "E": "Errada. 7 m está bem longe da situação \"muito simples\" que a norma descreve."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-25": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A caçamba e o cilindro são componentes. Não formam os critérios da classificação por tipo.",
+   "B": "Errada. Acerta a posição do motor, mas mandíbula e tamanho da caçamba não definem o tipo da máquina.",
+   "C": "Certa. O tipo depende do material rodante, de rodas ou esteiras, da posição do motor e dos sistemas de direção e tração.",
+   "D": "Errada. O cilindro de descarga é uma peça do sistema hidráulico, e não um critério de tipo.",
+   "E": "Errada. Borda cortante e lâmina lembram outros equipamentos, como o trator de lâmina."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-26": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. N = 365 × 10 × 500 × 2,40 × 3,00 × 0,7 = 9.198.000, ou 91,98 × 10⁵. Com 600 mm de chuva, o FR é 0,7.",
+   "B": "Errada. 38,32 × 10⁵ sai quando se esquece o fator de eixo, 2,40.",
+   "C": "Errada. 30,66 × 10⁵ sai quando se esquece o fator de carga, 3,00.",
+   "D": "Errada. 23,14 × 10⁵ não resulta da fórmula com os dados da questão.",
+   "E": "Errada. 13,14 × 10⁶ sai quando se esquece o fator climático, 0,7."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-27": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A NBR 6122 só pede nova verificação se a excentricidade passar de 10% da menor dimensão da estaca.",
+   "B": "Errada. Um desvio de 8% ainda está dentro do que a norma aceita sem reavaliar.",
+   "C": "Errada. 6% é mais rígido que a norma e faria revisar estacas sem necessidade.",
+   "D": "Errada. 5% é metade do limite previsto.",
+   "E": "Errada. 3% é um desvio pequeno, comum na execução e já coberto pelo projeto."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-29": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A NBR 14931 aceita ± 5 mm na posição do eixo de cada pilar para liberar os gastalhos.",
+   "B": "Errada. 8 mm já passa da tolerância da norma.",
+   "C": "Errada. 12 mm é mais que o dobro do permitido nessa etapa.",
+   "D": "Errada. 15 mm deslocaria o pilar em relação ao projeto e aos andares seguintes.",
+   "E": "Errada. 25 mm é cinco vezes a tolerância."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-30": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A norma não obriga a instrumentação só por o talude passar de 10 m.",
+   "B": "Errada. 15 m aparece na norma como limite de altura entre banquetas, e não para o monitoramento.",
+   "C": "Errada. 20 m ainda está abaixo da altura que torna o monitoramento obrigatório.",
+   "D": "Errada. 25 m também não chega ao limite da norma.",
+   "E": "Certa. A NBR 11682 obriga o monitoramento em obras de estabilização de taludes com mais de 30 m em área urbana."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-32": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. DN 40 serve para peças menores, como lavatório e chuveiro.",
+   "B": "Certa. A NBR 8160 fixa DN 50 como mínimo para a pia de cozinha residencial, que recebe gordura e restos.",
+   "C": "Errada. DN 60 não é o mínimo da tabela para essa peça.",
+   "D": "Errada. DN 75 é maior que o mínimo pedido para uma pia comum.",
+   "E": "Errada. DN 100 é o mínimo do vaso sanitário."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-33": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A válvula de bloqueio automática corta a passagem do gás. Ela não descarrega a pressão.",
+   "B": "Errada. A manual também só fecha o fluxo, e depende de alguém para acioná-la.",
+   "C": "Certa. A válvula de alívio abre e solta o excesso quando a pressão passa do máximo, baixando-a depressa.",
+   "D": "Errada. O regulador mantém a pressão de uso constante. Não é o dispositivo de descarga rápida.",
+   "E": "Errada. \"Ajuste de prumada\" não é dispositivo de segurança de pressão."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-34": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A de amortecimento protege contra esforços por cima, e a drenante leva a água embora.",
+   "B": "Errada. A separadora evita que duas camadas grudem, e o berço corresponde ao item I, não ao II.",
+   "C": "Certa. O berço apoia e protege a camada impermeável do que vem do substrato. A imprimação ajuda a aderência.",
+   "D": "Errada. A imprimação é o item II, e não o I. O amortecimento não dá aderência.",
+   "E": "Errada. Amortecimento absorve impactos, e separadora impede a aderência, o contrário do item II."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-35": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. 110 m é mais que o dobro da distância recomendada.",
+   "B": "Errada. 85 m obrigaria a pessoa a um percurso longo demais.",
+   "C": "Errada. 80 m não é o valor da norma de acessibilidade.",
+   "D": "Errada. 70 m ainda passa do recomendado.",
+   "E": "Certa. A NBR 9050 recomenda até 50 m de qualquer ponto da edificação ao sanitário acessível."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-36": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Base cimentada com capa asfáltica é o pavimento semirrígido.",
+   "B": "Errada. Lajes de concreto que absorvem quase toda a tensão formam o pavimento rígido.",
+   "C": "Errada. No flexível a deformação considerada é elástica, e não plástica, e placas de cimento não são exemplo dele.",
+   "D": "Certa. Todas as camadas se deformam de modo elástico e dividem a carga, como base de brita com capa asfáltica.",
+   "E": "Errada. Base com cal e camada de elevada rigidez em cima não descreve o flexível."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-37": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Na penetração direta, espalha-se primeiro o agregado e depois o betume.",
+   "B": "Certa. Na penetração invertida, vem primeiro o betume e depois o agregado. É o caso dos tratamentos superficiais.",
+   "C": "Errada. No pré-misturado a frio, betume e agregado são misturados antes de ir para a pista.",
+   "D": "Errada. No pré-misturado a quente, a mistura é feita em usina, com aquecimento.",
+   "E": "Errada. Revestimento rígido é o de concreto de cimento, sem camadas de betume."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-38": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Corrugação são ondas atravessadas na pista.",
+   "B": "Errada. Liquefação é a perda de resistência de solo saturado, e não um defeito do revestimento.",
+   "C": "Certa. Na exsudação, o ligante sobe e forma manchas brilhantes e escorregadias na superfície.",
+   "D": "Errada. Fendilhamento é o aparecimento de trincas.",
+   "E": "Errada. Solevamento é a elevação de um trecho do pavimento."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-39": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Com menos de 90º, a placa vira para o lado do motorista e reflete mais os faróis.",
+   "B": "Errada. Perto de 90º, o reflexo especular ainda atrapalha a leitura.",
+   "C": "Errada. A faixa inclui ângulos menores que 93º, que não evitam bem o brilho.",
+   "D": "Certa. O manual de sinalização manda deixar a placa entre 93º e 95º com o fluxo, voltada para fora da via, para evitar reflexo.",
+   "E": "Errada. Acima de 95º, a placa fica virada demais e perde leitura."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-41": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Estudo de viabilidade de projeto urbanístico é etapa de projeto, e não licença ambiental.",
+   "B": "Errada. Estudo preliminar de estruturas trata da engenharia da obra.",
+   "C": "Errada. \"Licença arquitetônica\" não é etapa do licenciamento ambiental.",
+   "D": "Certa. O EIA/RIMA apoia o pedido da Licença Prévia, na fase de planejamento, que atesta a viabilidade ambiental.",
+   "E": "Errada. Levantamento de dados é o começo do projeto de arquitetura."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-42": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. No dia 21, a folga usada seria de 3 dias, e A ainda pode esperar mais um.",
+   "B": "Certa. O caminho crítico B-C-G-J dura 2 + 8 + 3 + 6 = 19 dias. A-D-I dura 15. A folga é 4: 18 + 4 = 22 de março.",
+   "C": "Errada. No dia 23, o caminho A-D-I terminaria um dia depois do prazo.",
+   "D": "Errada. 1º de abril é 14 dias depois do início, muito além da folga de 4.",
+   "E": "Errada. Em 2 de abril, a obra atrasaria 11 dias."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-44": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O desconto seria de mais de 100 m², e os vãos grandes somam só 17,76 m².",
+   "B": "Errada. Esse valor não sai do critério dado, que manda descontar 17,76 m².",
+   "C": "Errada. Aqui também se descontaram as janelas de 1,54 m², que ficam abaixo de 2,5 m².",
+   "D": "Certa. Fachada: 504 m². Descontam-se 3 janelas de 3,52 m² e 2 portas de 3,60 m²: 504 − 10,56 − 7,20 = 486,24 m².",
+   "E": "Errada. Descontou menos do que os vãos maiores que 2,5 m² somam."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-45": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O \"#\" indica coordenada absoluta quando a entrada dinâmica está ligada.",
+   "B": "Errada. O \"@\" vem antes, para dizer que a coordenada é relativa ao último ponto.",
+   "C": "Errada. O sinal de igual não separa distância e ângulo.",
+   "D": "Errada. O sinal é parecido, mas virado para o outro lado.",
+   "E": "Certa. Digita-se distância<ângulo, como 50<45. O \"<\" lembra o desenho de um ângulo."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-46": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 72% passa do que está pronto: a etapa 4 só cumpriu 20% até a quarta semana.",
+   "B": "Certa. Etapas 1 e 2 completas: 10 + 20. Etapa 3: 80% de 40 = 32. Etapa 4: 20% de 30 = 6. Total: 68%.",
+   "C": "Errada. 38% é a soma só das etapas 3 e 4. Faltam os 30% das duas primeiras.",
+   "D": "Errada. 32% é o acumulado apenas da etapa 3.",
+   "E": "Errada. 30% é o custo só das etapas 1 e 2."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-47": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. R$ 518.000 são 70% do orçamento, percentual da lei de licitações anterior.",
+   "B": "Certa. O art. 59, § 4º, da Lei 14.133 considera inexequível a proposta abaixo de 75% do orçado: 0,75 × 740.000 = 555.000.",
+   "C": "Errada. R$ 592.000 são 80%, acima do limite legal.",
+   "D": "Errada. R$ 629.000 são 85%, faixa ligada à garantia adicional, e não à exequibilidade.",
+   "E": "Errada. R$ 666.000 são 90%, bem mais que o mínimo da lei."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 40% fica abaixo do limite dado pelo Plano Diretor.",
+   "B": "Errada. 45% não é o percentual previsto para HIS 1.",
+   "C": "Certa. Para HIS 1, a área destinada a HIS é não computável até 50% da área computável máxima permitida.",
+   "D": "Errada. 35% reduziria o incentivo à habitação social previsto na lei.",
+   "E": "Errada. 30% também está abaixo do que o plano concede."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-49": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. 1,00 m e 500 m³ são menores que os limites do Código de Obras.",
+   "B": "Errada. 1,20 m e 750 m³ não são os números da lei.",
+   "C": "Errada. 1,25 m e 850 m³ também não aparecem na definição.",
+   "D": "Certa. O art. 3º, XVI, fala em mais de 1,50 m de desnível ou 1.000 m³ de volume.",
+   "E": "Errada. O desnível de 2,00 m é maior que o da lei, e o volume de 900 m³ é menor."
+  },
+  "em": "2026-12-28"
+ },
+ "51c635952f7d-50": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O item I está certo, mas II e III também estão no decreto.",
+   "B": "Errada. O prazo de 30 dias do item II está certo, mas não é o único item correto.",
+   "C": "Errada. Deixa de fora os relatórios semestrais, que o decreto exige.",
+   "D": "Errada. Deixa de fora a estrutura analítica do plano de ação, também exigida.",
+   "E": "Certa. O decreto pede os três: a estrutura do plano, os relatórios semestrais em 30 dias e os do biênio em 90 dias."
+  },
+  "em": "2026-12-28"
+ }
+}

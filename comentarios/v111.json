@@ -1,0 +1,486 @@
+{
+ "v111-136": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com 14,4%, a média ficaria em R$ 11.491,20. O aumento ainda pode ser maior.",
+   "B": "Com 20,7%, a média ficaria perto de R$ 11.794. Ainda não chega ao limite.",
+   "C": "Com 22%, a média ficaria em R$ 11.856. Ainda não chega ao limite.",
+   "D": "Os mestres passam a R$ 10.000 e somam 600.000. O total permitido é 100 · 12.240 = 1.224.000. Sobram 624.000 para 40 doutores, ou R$ 15.600 cada, um aumento de 3.600 em 12.000: 30%.",
+   "E": "Com 37,5%, a média ficaria em R$ 12.600, acima do limite."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-137": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com 0,125 mL, os 1.800 acionamentos gastariam só 225 mL.",
+   "B": "60 dias têm 86.400 minutos. Dividindo por 48, são 1.800 acionamentos. Cada um libera 360 ÷ 1.800 = 0,2 mL.",
+   "C": "4,8 não é o volume por acionamento. Com ele, o frasco duraria só 75 acionamentos.",
+   "D": "6 mL é o gasto por dia (360 ÷ 60), que se divide em 30 acionamentos.",
+   "E": "Com 12 mL, o frasco duraria só 30 acionamentos, ou um dia."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-138": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O ano de Z dura metade do ano da Terra: 182,5 dias terrestres. Cada dia de Z vale 73 deles. 182,5 ÷ 73 = 2,5.",
+   "B": "10 vem de tomar o ano de Z como o dobro do ano da Terra. Ele é a metade.",
+   "C": "730 são os dias de dois anos terrestres. O ano de Z é menor que o da Terra.",
+   "D": "13.322,5 é 182,5 · 73. É preciso dividir, e não multiplicar.",
+   "E": "53.290 é 730 · 73, com dois erros: o ano é a metade, e a conta é de divisão."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-139": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O carro da reta preta chega por último. Nos dois cruzamentos do gráfico, é ele quem vai na frente e é passado pelos outros. Ele não ultrapassa ninguém.",
+   "B": "Nos dois cruzamentos com a reta preta, a outra curva vem de baixo e passa para cima. Quem ultrapassa é o outro carro.",
+   "C": "2 é o número de vezes em que ele é ultrapassado, e não em que ultrapassa.",
+   "D": "Só há dois cruzamentos com a reta preta depois da largada, e nos dois ele é ultrapassado.",
+   "E": "Os outros quatro chegam antes dele. Ele não passa nenhum."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-140": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O preço normal é R$ 1.100. Com 2% de desconto, dá R$ 1.078. A cliente calculou R$ 1.080. A diferença é de R$ 2,00 a menos.",
+   "B": "A diferença não é de 100. Esse é o aumento do preço promocional para o normal.",
+   "C": "O valor da loja é R$ 1.078, só R$ 2,00 abaixo dos R$ 1.080.",
+   "D": "O valor da loja é menor que o calculado, e não maior: 1.078 contra 1.080.",
+   "E": "80 é o acréscimo que a cliente calculou, e não a diferença entre os dois valores."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-141": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O primeiro cruzamento pede virar à direita, mas no segundo se segue em frente. Aqui são duas viradas seguidas.",
+   "B": "Depois de descer, o carro vira à esquerda para ir à direita da figura. Aqui aparece um D a mais nesse lugar.",
+   "C": "Subindo de P: direita (D), em frente (F), esquerda para subir (E), em frente (F), direita (D), direita para descer (D), esquerda (E), esquerda para subir (E), em frente duas vezes (F, F) e direita até Q (D).",
+   "D": "A primeira virada é à direita, e não à esquerda. Esta sequência troca todos os lados.",
+   "E": "A primeira virada é à direita, e não à esquerda."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-142": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O modelo I tem volume A · P, metade do modelo V.",
+   "B": "O modelo II tem 2P · A/2 = A · P, igual ao modelo I.",
+   "C": "O modelo III tem metade do raio, então um quarto da área: 2P · A/4 = A · P/2, o menor.",
+   "D": "O modelo IV tem P/2 · 2A = A · P, igual ao modelo I.",
+   "E": "Dobrar o raio multiplica a área por 4. O volume é P/2 · 4A = 2 · A · P, o maior de todos."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-143": {
+  "resposta": "B",
+  "motivos": {
+   "A": "2005: 630/90.000 = 0,7%, menos que em 2007.",
+   "B": "2007: 960/120.000 = 0,8%, a maior razão entre aluguel e valor do imóvel.",
+   "C": "2009: 1.350/270.000 = 0,5%.",
+   "D": "2011: 1.800/450.000 = 0,4%, a menor de todas.",
+   "E": "2013: 3.240/540.000 = 0,6%. O aluguel é o maior, mas o valor do imóvel também."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-144": {
+  "resposta": "E",
+  "motivos": {
+   "A": "135.000 são cento e trinta e cinco mil.",
+   "B": "1.350.000 é 1,35 milhão, mil vezes menos.",
+   "C": "13.500.000 são 13,5 milhões.",
+   "D": "135.000.000 são 135 milhões, dez vezes menos.",
+   "E": "1 bilhão tem nove zeros. 1,35 · 1.000.000.000 = 1.350.000.000."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-145": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Em I (20), a distância é 40 + √(30² + 20²) ≈ 40 + 36,1 = 76,1 km.",
+   "B": "Em II (30), a distância é √1.700 + √800 ≈ 41,2 + 28,3 = 69,5 km.",
+   "C": "Em III (35), a distância é √1.825 + √625 ≈ 42,7 + 25 = 67,7 km.",
+   "D": "Refletindo B no eixo x, tem-se (50, −20). A reta de A (20, 40) até esse ponto cruza o eixo em x = 40. É o caminho mais curto: √2.000 + √500 ≈ 67,1 km.",
+   "E": "Em V (50), a distância é √2.500 + 20 = 70 km."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-146": {
+  "resposta": "A",
+  "motivos": {
+   "A": "120 · 8 = R$ 960, o menor gasto.",
+   "B": "180 · 6 = R$ 1.080. É rápido, mas a hora é a mais cara.",
+   "C": "170 · 6 + 20 = R$ 1.040.",
+   "D": "110 · 9 + 10 = R$ 1.000.",
+   "E": "110 · 10 = R$ 1.100. A hora é barata, mas ele demora mais."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-147": {
+  "resposta": "E",
+  "motivos": {
+   "A": "2 é a razão entre os diâmetros. O volume cresce com o cubo dela.",
+   "B": "3 é quantas vezes o pedido passa dos 50 docinhos. Falta contar que cada um é maior.",
+   "C": "6 multiplica 3 pela razão entre os diâmetros, 2. É preciso usar 2³ = 8.",
+   "D": "12 multiplica 3 pela razão entre as áreas, 4. O volume é 8 vezes maior.",
+   "E": "Com o dobro do diâmetro, cada docinho tem 2³ = 8 vezes o volume. São 150 · 8 = 1.200 docinhos pequenos, e 1.200 ÷ 50 = 24 porções."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-148": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com raio 1,52, o volume cairia mais de 80%. É preciso reduzir só 19%.",
+   "B": "3,24 é 4 · 0,81. A redução de 19% vale para o quadrado do raio, e não para o raio.",
+   "C": "Com a mesma altura, o volume varia com r². Então r² = 0,81 · 4² = 12,96 e r = 3,6 cm.",
+   "D": "6,48 é maior que o raio original, de 4 cm. O volume aumentaria.",
+   "E": "7,20 é o novo diâmetro, e não o raio."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-149": {
+  "resposta": "C",
+  "motivos": {
+   "A": "16.514 viria de dividir 28.900 por 1,75. A queda foi de 75%, então 2012 teve bem mais vagas.",
+   "B": "86.700 é 3 · 28.900, o tamanho da queda. Falta somar as 28.900 que sobraram.",
+   "C": "As 28.900 vagas são os 25% que restaram. 28.900 ÷ 0,25 = 115.600.",
+   "D": "441.343 é cerca de um quarto dos desligamentos, e a pergunta é sobre vagas criadas.",
+   "E": "448.568 é um quarto das admissões, e a pergunta é sobre vagas criadas."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-150": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Isso conta a ordem dos dois apartamentos. Comprar o 11 e o 12 é o mesmo que comprar o 12 e o 11.",
+   "B": "Em cada andar servem os finais 1 a 6. Escolher 2 entre 6 dá 6!/(4!2!), e são 9 andares.",
+   "C": "Isso usa só os 4 apartamentos com um quarto de sol pela manhã. Os finais 1 e 2 também servem.",
+   "D": "Isso usa só os finais 1 e 2. Os finais 3 a 6 também servem.",
+   "E": "Isso tira só o par 7 e 8. Pares como 1 e 7 também não servem, porque o 7 só tem sol à tarde."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-151": {
+  "resposta": "E",
+  "motivos": {
+   "A": "1 conta uma só passagem por T = 2. O gráfico passa duas vezes por 2 e toca três vezes em −2.",
+   "B": "2 conta só as passagens por T = 2. Faltam as de T = −2.",
+   "C": "3 conta só as vezes em T = −2. Faltam as duas em T = 2.",
+   "D": "4 deixa de fora uma das cinco vezes: duas em T = 2 e três em T = −2.",
+   "E": "V = 0 quando T² = 4, ou T = 2 ou T = −2. O gráfico passa por 2 na descida e na subida final e toca −2 três vezes. São 5."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-152": {
+  "resposta": "C",
+  "motivos": {
+   "A": "35/64 deixa de fora casos em que o time vence 3 ou mais das outras partidas.",
+   "B": "40/64 não corresponde à contagem. Os casos favoráveis são 42.",
+   "C": "Quem venceu a primeira precisa de pelo menos 3 vitórias em até 6 partidas. Supondo as 6 jogadas, são 20 + 15 + 6 + 1 = 42 casos em 64.",
+   "D": "44/64 passa da contagem: C(6,3) + C(6,4) + C(6,5) + C(6,6) = 42.",
+   "E": "52/64 passa da contagem, que dá 42 casos em 64."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-153": {
+  "resposta": "D",
+  "motivos": {
+   "A": "1,5 é a mediana das diferenças dos 12 meses, com os prejuízos incluídos. A pergunta é só sobre os lucros.",
+   "B": "2 é o terceiro dos oito lucros em ordem. A mediana fica entre o quarto e o quinto.",
+   "C": "2,9 é próximo da média dos lucros, 23 ÷ 8. A pergunta é a mediana.",
+   "D": "Os lucros são 3, 1, 5, 3, 2, 4, 1 e 4. Em ordem: 1, 1, 2, 3, 3, 4, 4, 5. Os dois centrais são 3 e 3, e a mediana é 3.",
+   "E": "5,5 é maior que o maior lucro, que foi 5."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-154": {
+  "resposta": "E",
+  "motivos": {
+   "A": "50.000 deixaria o pacote com 150.000 moedas para 10.000 gemas, 15 por gema. A proporção é 50 por gema.",
+   "B": "100.000 é o que o pacote básico já tem. O especial precisa de 500.000 no total.",
+   "C": "200.000 são as moedas de dois pacotes básicos. Com 10.000 gemas, o total deve ser 500.000.",
+   "D": "300.000 é o que faltaria em relação a dois pacotes básicos. O gabarito oficial conta o acréscimo a partir de um só.",
+   "E": "O especial tem 2 · 2.000 + 6.000 = 10.000 gemas. Com 50 moedas por gema, precisa de 500.000 moedas. O gabarito oficial conta o que se acrescenta às 100.000 do pacote básico: 400.000."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-155": {
+  "resposta": "E",
+  "motivos": {
+   "A": "10 voltas não chegam ao maior número possível. Com 5 maiores e 10 menores já são 15.",
+   "B": "13 não é o maior: com 400a + 300b = 5.000, 11 no maior e 2 no menor dão 13, mas há opção com 16.",
+   "C": "14 voltas é possível, com 8 no maior e 6 no menor, mas não é o maior número.",
+   "D": "15 voltas é possível, com 5 no maior e 10 no menor, mas não é o maior número.",
+   "E": "De 3M + 2m = 1.800 e 2M + m = 1.100 vem M = 400 e m = 300. Para 5.000 m com mais voltas, usa-se o circuito menor o máximo possível: 2 · 400 + 14 · 300 = 5.000. São 16 voltas."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-156": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O aumento passa bem de 60%: as compras foram de 15 para 36.",
+   "B": "O aumento foi de 140%, acima da faixa regular, que vai até 100%.",
+   "C": "Na primeira vez, A teve 300 cliques e 9 compras, e B, 300 cliques e 6 compras: 15. Com R$ 300 a mais, A tem 3 vezes mais (27) e B, 1,5 vez (9): 36. O aumento é (36 − 15)/15 = 140%, na faixa \"bom\".",
+   "D": "O aumento de 140% fica abaixo da faixa que começa acima de 150%.",
+   "E": "O aumento de 140% fica bem abaixo da faixa que começa acima de 190%."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-157": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com 8 cores são 896 configurações, menos que 1.000.",
+   "B": "Os opcionais dão 2³ = 8 combinações. Sem a cor, são 7 · 2 · 8 = 112. Com 9 cores, 1.008, o primeiro valor acima de 1.000.",
+   "C": "Com 11 cores são 1.232, mas 9 já bastam.",
+   "D": "18 seria necessário se os opcionais dessem só 4 combinações. São 8, contando incluir nenhum.",
+   "E": "24 seria necessário com só 3 escolhas de opcionais. Eles podem ser combinados, e são 8."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-158": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A posição do terceiro quadrado está no quadrado certo, mas no canto errado. Esse canto não se une ao vértice comum.",
+   "B": "Ao montar o cubo, esse canto fica num vértice diferente daquele em que os dois primeiros se encontram.",
+   "C": "O canto inferior direito do primeiro quadrado da linha de baixo vai para outro vértice do cubo.",
+   "D": "Montando o cubo, o último quadrado da linha de baixo fica junto às bordas de cima dos dois primeiros. O canto inferior direito dele encosta no vértice onde as duas partes escuras se encontram.",
+   "E": "O canto inferior esquerdo desse quadrado vai para outro vértice, na borda externa do primeiro quadrado."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-159": {
+  "resposta": "C",
+  "motivos": {
+   "A": "0 não resulta da regra: 11 − 4 = 7.",
+   "B": "6 viria de usar 10 em vez de 11 na subtração.",
+   "C": "S = 5 · 0 + 4 · 1 + 3 · 0 + 2 · 0 = 4. O resto de 4 por 11 é 4. Então N₅ = 11 − 4 = 7.",
+   "D": "8 viria do resto 3, que ocorreria se o 1 estivesse na terceira posição (0010).",
+   "E": "9 viria do resto 2, que ocorreria se o 1 estivesse na quarta posição (0001)."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-160": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O espaço real tem 3,8 · 50 = 190 cm de altura e 1,6 · 50 = 80 cm de largura. Tirando 10 cm em cima e 10 de cada lado, sobram 1,80 m e 0,60 m.",
+   "B": "A largura de 0,70 desconta 10 cm de um só lado. São dois lados.",
+   "C": "1,90 e 0,80 são as medidas do espaço, sem as folgas.",
+   "D": "2,00 e 0,90 somam as folgas em vez de descontar.",
+   "E": "2,00 e 1,00 somam as folgas, e o refrigerador nem caberia no espaço."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-161": {
+  "resposta": "B",
+  "motivos": {
+   "A": "22 dias dariam só 3 dias de intervalo entre os jogos. São precisos 3 dias de descanso, o que dá 4 dias de um jogo ao outro.",
+   "B": "A equipe campeã joga 3 partidas no grupo e mais 4 (oitavas, quartas, semifinal e final): 7 jogos. São 6 intervalos de 4 dias mais o dia do primeiro jogo: 6 · 4 + 1 = 25.",
+   "C": "28 é 7 · 4, que conta descanso também depois da final.",
+   "D": "48 é o número de partidas da fase de grupos, e não o de dias.",
+   "E": "64 é o número total de partidas do torneio. Várias podem ocorrer no mesmo dia."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-162": {
+  "resposta": "E",
+  "motivos": {
+   "A": "1/45 seria a chance na segunda rodada se só faltasse o 12, sem contar que ele não saiu antes nem os outros caminhos.",
+   "B": "Isso conta só um dos pares de dois números. Falta sair o 12 na segunda rodada e o outro par.",
+   "C": "8/(46 · 45) não conta os 45 casos em que o 12 sai só na segunda rodada.",
+   "D": "43 não conta todos os casos: são 45 com o 12 na segunda rodada, mais 2 e mais 2 dos dois pares.",
+   "E": "Pode sair o 12 na próxima (1/46). Ou sair outro e depois o 12 (45 casos). Ou completar a diagonal com 11 e 19 (2 casos) ou a última coluna com 05 e 45 (2 casos). São 45 + 4 = 49 casos em 46 · 45."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-163": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Os lóbulos ficam voltados para os lados, e não para os cantos: o ponto M é o meio de um lado do quadrado.",
+   "B": "O furo seria um círculo se o centro do arco fosse O. O centro é R, afastado de O.",
+   "C": "O arco tem centro em R, no segmento que vai do centro O ao meio do lado. Ao desdobrar, ele se repete nas quatro direções dos lados, com quatro lóbulos.",
+   "D": "O corte se repete igual nas quatro direções. Uma elipse deitada teria só duas iguais.",
+   "E": "O corte passa por quatro partes do papel, e o furo é um só, em volta do centro."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-164": {
+  "resposta": "B",
+  "motivos": {
+   "A": "74,23 é o valor de 2013. A esperança de vida continua subindo.",
+   "B": "2013 é a média de 2012 e 2014: 74,23 = (73,95 + x)/2. Então x = 148,46 − 73,95 = 74,51.",
+   "C": "75,07 soma três vezes o aumento de 0,28 ao valor de 2013. É um só.",
+   "D": "75,23 soma 1 ano. O aumento anual é de 0,28.",
+   "E": "78,49 supõe um salto de mais de 4 anos. O aumento anual é de 0,28."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-165": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Os caminhos passam só por dois quartos do equador, e não por ele todo. E os meridianos se projetam como retas.",
+   "B": "Vistos de cima, os meridianos são linhas retas que saem do polo. Eles não aparecem curvos.",
+   "C": "Os lados internos aparecem encurvados para fora. Como cada meridiano está num plano que passa pelo polo e é perpendicular a α, sua projeção é um segmento reto.",
+   "D": "Só dois quartos do equador fazem parte dos caminhos. A circunferência não fica completa.",
+   "E": "O polo se projeta no centro, e cada meridiano, num raio reto. Cada caminho vira um quarto de círculo, e os dois ficam em lados opostos."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-166": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Para média 18 em cinco jogos são precisos 90 pontos. O jogador I tem 77 e precisa de 13, o menor número.",
+   "B": "O jogador II tem 71 e precisa de 19.",
+   "C": "O jogador III tem 71 e precisa de 19.",
+   "D": "O jogador IV tem 75 e precisa de 15.",
+   "E": "O jogador V tem 75 e precisa de 15."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-167": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Projeto I: paredes 1,8 · 54 = 97,2 e fundo 50. Total 147,2 m².",
+   "B": "Projeto II: paredes 2 · 28 = 56 e fundo 45. Total 101 m², o menor.",
+   "C": "Projeto III: paredes 1 · 42 = 42 e fundo 90. Total 132 m². A piscina rasa pede um fundo grande.",
+   "D": "Projeto IV: paredes 1,5 · 38 = 57 e fundo 60. Total 117 m².",
+   "E": "Projeto V: paredes 2,5 · 30 = 75 e fundo 36. Total 111 m²."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-168": {
+  "resposta": "D",
+  "motivos": {
+   "A": "200 é o total de vagas, e não de candidatos.",
+   "B": "400 seriam 2 candidatos por vaga. Todos os cursos têm 4 ou mais.",
+   "C": "1.200 é 200 vagas vezes 6, a média simples das razões. Os cursos têm números de vagas diferentes.",
+   "D": "30 · 6 + 40 · 6 + 50 · 7 + 30 · 8 + 25 · 4 + 25 · 5 = 180 + 240 + 350 + 240 + 100 + 125 = 1.235.",
+   "E": "7.200 multiplica as 200 vagas por 36, a soma das razões."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-169": {
+  "resposta": "D",
+  "motivos": {
+   "A": "800 são os volumes comparados sem o 1/6 da esfera: o cilindro tem 800π cm³.",
+   "B": "1.200 não corresponde à conta. Cada esfera tem π/6 cm³.",
+   "C": "2.400 é metade do correto.",
+   "D": "O cilindro tem π · 16 · 50 = 800π cm³. Cada esfera, de raio 0,5, tem (4/3)π · 0,125 = π/6 cm³. 800π ÷ (π/6) = 4.800.",
+   "E": "6.400 viria de dividir 800 por 1/8, o cubo do raio, sem o fator 4/3."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-170": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Em 30 minutos a perda seria de 0,75 kg, e a água recomendada, 1,05 L.",
+   "B": "Em 45 minutos a recomendação seria de cerca de 1,58 L, menos que 1,7.",
+   "C": "Por hora de atividade a recomendação é 1,4 · 1,5 = 2,1 L. Para 1,7 L, o tempo foi 1,7 ÷ 2,1 ≈ 0,81 h, cerca de 49 minutos.",
+   "D": "Em 60 minutos a recomendação já seria de 2,1 L. Um valor perto de 68 minutos aparece quando se esquecem os 40% a mais.",
+   "E": "Em 70 minutos a recomendação seria de 2,45 L, bem mais que 1,7."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-171": {
+  "resposta": "C",
+  "motivos": {
+   "A": "26 fileiras não ocupam todo o espaço permitido, que tem 27,6 m.",
+   "B": "27 é o número de intervalos de 1 m que cabem. O de fileiras é um a mais.",
+   "C": "A primeira fila fica a 0,6 · 12 = 7,2 m, e a última pode ir até 2,9 · 12 = 34,8 m. São 27,6 m, ou 27 intervalos de 1 m. Com a primeira, 28 fileiras.",
+   "D": "Com 29 fileiras, a última ficaria a 35,2 m da tela, além do limite de 34,8.",
+   "E": "35 arredonda a distância máxima de 34,8 m. As poltronas só começam a 7,2 m da tela."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-172": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O fator da temperatura é 2⁴ = 16, maior que a perda do raio. E fica mais luminosa que F.",
+   "B": "1/4 é só o efeito do raio. Falta o fator 16 da temperatura.",
+   "C": "Os efeitos não se anulam: o raio dá 1/4 e a temperatura dá 16.",
+   "D": "L_E = c · (R/2)² · (2T)⁴ = (1/4) · 16 · c · R² · T⁴ = 4 · L_F.",
+   "E": "8 vem de dividir 16 por 2. O raio entra ao quadrado, e a divisão é por 4."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-173": {
+  "resposta": "B",
+  "motivos": {
+   "A": "1 é o valor da 500ª família. Com 1.000 famílias, a mediana é a média da 500ª e da 501ª.",
+   "B": "Até 1 criança são 100 + 400 = 500 famílias. A 500ª tem 1 e a 501ª tem 2. A mediana é (1 + 2)/2 = 1,5.",
+   "C": "1,9 é a média de crianças por família. A pergunta é a mediana.",
+   "D": "2,1 não corresponde às posições centrais, que têm 1 e 2 crianças.",
+   "E": "2,5 é a média simples dos valores de 0 a 5, sem as frequências."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-174": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A bola chega a cerca de 21,7 m. Passa também dos tetos de 18, 19 e 21 m.",
+   "B": "A bola passa também dos 19 e dos 21 m.",
+   "C": "Quem esquece de somar 1,5 m acha cerca de 20,2 m e deixa de fora o ginásio de 21 m. A altura certa é 21,7.",
+   "D": "O vértice está em x = −7: y = −49/6 + 49/3 + 12 ≈ 20,2 m. Somando 1,5 m do eixo até o piso, são cerca de 21,7 m. A bola atinge os tetos de 17, 18, 19 e 21 m.",
+   "E": "O teto de 40 m fica bem acima dos 21,7 m da bola."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-176": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Em t = 2 são 40 infectados, menos que os 49 de t = 5.",
+   "B": "Em t = 4 são 48 infectados, menos que em t = 5.",
+   "C": "O vértice de p(t) está em t = 10/2 = 5, com 49 infectados. O período 5 ≤ t ≤ 6 inclui esse mês.",
+   "D": "Em t = 7 são 45 infectados, e o número já está caindo.",
+   "E": "Em t = 10 são 24 infectados, e o número já está bem menor."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-177": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A semana começa no 6º dia do ciclo, que é de repouso, e não no de T3.",
+   "B": "24 semanas são 168 dias. A 24ª vai do dia 162 ao 168. Como o ciclo tem 13 dias, e 162 = 12 · 13 + 6, ela vai do 6º ao 12º dia: R, T3, R, T4, R, R, T5.",
+   "C": "Essa sequência vai do 8º dia ao 1º do ciclo seguinte, dois dias adiantada.",
+   "D": "Essa sequência começa no 10º dia do ciclo. A semana começa no 6º.",
+   "E": "Essa sequência começa no 11º dia do ciclo. A semana começa no 6º."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-178": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O robô vai de cima para a direita, passa ao fundo e desce ao centro da base. Depois vai para a esquerda, passa à frente e volta ao topo. Visto de cima, contorna o quarto do fundo à direita e o da frente à esquerda.",
+   "B": "O trajeto não contorna o quarto da frente à direita. As conversões se alternam, e ele passa por lados opostos.",
+   "C": "O trajeto passa também pela esquerda e não se limita às duas partes da direita.",
+   "D": "O trajeto passa também pela frente e não se limita às duas partes de trás.",
+   "E": "O trajeto não contorna três partes. São duas, em cantos opostos."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-179": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A área na planta é 16 · 5 + 4 · (18,4 − 5) = 80 + 53,6 = 133,6 cm². Cada cm² vale 0,5 · 0,5 = 0,25 m². A área real é 133,6 · 0,25 = 33,4 m².",
+   "B": "66,8 multiplica a área por 0,5. A escala entra ao quadrado, com 0,25.",
+   "C": "89,24 não corresponde à varanda. A área na planta é 133,6 cm².",
+   "D": "133,6 é a área na planta, em cm², sem conversão.",
+   "E": "534,4 multiplica por 4, quando se deve dividir por 4."
+  },
+  "em": "2026-12-28"
+ },
+ "v111-180": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A venda dos três períodos soma 66.000. Faltam 11.000, e não 5.000.",
+   "B": "7.000 é a venda do setor infantil no dia 20, e não o que falta.",
+   "C": "Pelo gráfico, os dez primeiros dias somam 18.000 + 8.000 = 26.000, e os dez seguintes, 15.000 + 7.000 = 22.000. Na mesma tendência, os últimos dez somam 12.000 + 6.000 = 18.000. O total é 66.000, e faltam 11.000 para 77.000.",
+   "D": "18.000 é a venda prevista para os últimos dez dias, e não o que falta.",
+   "E": "29.000 é o que faltaria no dia 20 (77.000 − 48.000), sem contar os últimos dez dias."
+  },
+  "em": "2026-12-28"
+ }
+}

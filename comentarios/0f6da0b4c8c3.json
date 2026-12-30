@@ -1,0 +1,442 @@
+{
+ "0f6da0b4c8c3-1": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Somar as partes menores da EAP é a estimativa bottom-up.",
+   "B": "Chamar alguém experiente é a opinião especializada.",
+   "C": "A média de otimista, pessimista e mais provável é a estimativa de três pontos.",
+   "D": "Usar um projeto parecido como base é a estimativa análoga.",
+   "E": "Certa. A estimativa paramétrica usa uma conta com dados históricos e parâmetros, como horas por metro quadrado vezes a área."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-2": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Lobby é tentar influenciar decisões de governantes e legisladores.",
+   "B": "Pôster é um cartaz para o público, não um texto para jornalistas.",
+   "C": "Certa. O press-release é um texto curto enviado à imprensa para que ela divulgue a notícia.",
+   "D": "Media training é o treino de quem vai dar entrevistas.",
+   "E": "Gross rating point é uma medida de audiência de propaganda."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-3": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Escolher a combinação de programas e projetos é papel da gestão de portfólio.",
+   "B": "Orientar investimentos também é tarefa do portfólio.",
+   "C": "Garantir o alinhamento do portfólio à estratégia está um nível acima do programa.",
+   "D": "Aumentar o retorno sobre o investimento também é objetivo do portfólio.",
+   "E": "Certa. O programa junta projetos ligados entre si. Cabe a ele resolver restrições e conflitos que atingem vários desses projetos."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-4": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Está correto: são falhas internas, ou seja, fraquezas.",
+   "B": "Certa. Restrição orçamentária e dificuldade para firmar parcerias atrapalham. São ameaças, e não oportunidades. Aí está o erro.",
+   "C": "A banca aceitou a lista como ameaças: são fatores que podem prejudicar a organização.",
+   "D": "Está correto: são qualidades internas, isto é, forças.",
+   "E": "Está correto: crescimento profissional é força interna, falta de cultura de planejamento é fraqueza e boas práticas da gestão pública são oportunidade."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-5": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Sentir prazer no que faz e ter curiosidade são motivos que vêm de dentro. É a motivação intrínseca.",
+   "B": "A frase se contradiz: quem atribui o comportamento a si mesmo tem locus de controle interno alto, não baixo.",
+   "C": "Dinheiro e promoções são recompensas de fora, próprias da motivação extrínseca.",
+   "D": "Importar-se mais com o pagamento do que com o trabalho é motivação extrínseca.",
+   "E": "Depender do reconhecimento dos outros também é motivação extrínseca."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-6": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A auditoria de gestão emite opinião sobre as contas. Aqui se trata de acompanhar o uso do crédito.",
+   "B": "A auditoria operacional avalia o desempenho de programas, por trabalho específico.",
+   "C": "A tomada de contas especial serve para apurar dano e responsáveis.",
+   "D": "Certa. Usar o crédito em outros contratos e não cumprir o programa de trabalho é assunto do controle da execução orçamentária.",
+   "E": "A fidelidade funcional trata da conduta dos agentes com bens e valores. O caso é sobre cumprir o programa de trabalho."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-7": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O inventário é uma lista pronta de eventos comuns ao setor. Pode não alcançar o que é próprio desse objetivo.",
+   "B": "Alçadas e limites são formas de controle, não de identificar eventos.",
+   "C": "A análise de fluxo olha as etapas de um processo. Serve para outro tipo de evento.",
+   "D": "Indicadores preventivos avisam que algo está para acontecer. Vêm depois de conhecer o evento.",
+   "E": "Certa. O guia COSO usa este mesmo caso como exemplo: um seminário com a equipe contábil para levantar eventos que afetem a divulgação financeira externa."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-8": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A lei não prevê 180 dias. O prazo é de 20 dias, com mais 10.",
+   "B": "O próprio órgão decide sobre o pedido. Não precisa mandar ao ministério.",
+   "C": "Certa. O Decreto 7.724, no art. 13, não obriga a atender pedidos que exijam trabalho adicional de análise ou tratamento de dados. Aqui seria preciso reconstituir os processos.",
+   "D": "A lei proíbe exigir o motivo do pedido.",
+   "E": "A lei não cria essa opção de atender se a pessoa aceitar esperar."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-9": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Isso descreve etapas de venda de um produto.",
+   "B": "Certa. A gestão estratégica começa com a análise, passa pelo planejamento, pela execução e termina no acompanhamento.",
+   "C": "Essas são etapas da gestão de pessoas.",
+   "D": "Essas são atividades de operação e de apoio, não da estratégia.",
+   "E": "Essas são decisões de negócio possíveis, não as etapas do processo."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-10": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. São muitos parceiros e realidades diferentes. A parceria precisa se ajustar ao longo do tempo.",
+   "B": "Rigidez impede mudar o que não funciona.",
+   "C": "Uma relação restritiva reduz a cooperação entre as partes.",
+   "D": "Critérios subjetivos geram insegurança, e a limitação enfraquece a parceria.",
+   "E": "Hierarquia não combina com parceria entre entes que têm autonomia."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-11": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O abastecimento de água leva a água até a casa. Não coleta efluentes.",
+   "B": "Limpeza urbana trata de lixo e varrição.",
+   "C": "Certa. Ligar o imóvel à rede de esgoto e lançar o efluente por emissário são etapas do esgotamento sanitário.",
+   "D": "Controle de vetores é ação de saúde contra mosquitos e ratos.",
+   "E": "A drenagem cuida da água da chuva, e não do esgoto."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-12": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O art. 33 da Lei 12.305 lista pilhas e baterias, pneus, lâmpadas, eletrônicos, óleos lubrificantes e agrotóxicos.",
+   "B": "Roupas e alimentos não estão na lista da lei.",
+   "C": "Alimentos perecíveis não estão na lista, e faltam os pneus e as lâmpadas.",
+   "D": "Alimentos perecíveis não têm logística reversa obrigatória.",
+   "E": "Roupas de poliéster não estão na lista, e faltam as pilhas e baterias."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-13": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O IPTU está entre os institutos tributários e financeiros.",
+   "B": "O plano plurianual é instrumento de planejamento municipal.",
+   "C": "O incentivo fiscal também é instituto tributário e financeiro.",
+   "D": "Certa. O Estatuto da Cidade, no art. 4º, V, inclui o tombamento de imóveis ou de mobiliário urbano entre os institutos jurídicos e políticos.",
+   "E": "A gestão orçamentária participativa é instrumento de planejamento municipal."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-14": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Falta um requisito: o herdeiro precisava já morar no imóvel quando o pai morreu.",
+   "B": "O prazo é de 5 anos, e Z tinha 8. Não é esse o problema.",
+   "C": "O limite é de 250 metros quadrados. Com 200, o imóvel serve.",
+   "D": "O herdeiro pode, sim, continuar a posse, se já morava ali.",
+   "E": "Certa. O art. 9º, § 3º, do Estatuto da Cidade só deixa o herdeiro continuar a posse se já morava no imóvel na abertura da sucessão. W morava de aluguel em outro lugar."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-15": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Portos, aeroportos e fronteiras são da instância central, a União.",
+   "B": "Certa. O trânsito entre estados é fiscalizado pela instância intermediária, em geral o órgão estadual.",
+   "C": "Manter o sistema de informações epidemiológicas é tarefa da instância central.",
+   "D": "Representar o Brasil lá fora só pode ser da União.",
+   "E": "Fixar normas nacionais de campanhas é da instância central."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-16": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Não houve poluição no caso. O erro está na conduta do agente no licenciamento.",
+   "B": "Não se trata de obra ou patrimônio urbano, e o ganho em dinheiro não atenua.",
+   "C": "\"Contra o meio ambiente\" é o nome geral. A categoria certa é a administração ambiental, e a vantagem agrava a pena.",
+   "D": "A agravante está certa, mas o crime não é contra o ordenamento urbano.",
+   "E": "Certa. O agente liberou licença em desacordo com as normas (art. 67 da Lei 9.605). Agir para obter vantagem em dinheiro agrava a pena."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-17": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O polo é um ambiente industrial e tecnológico, com empresas de uma mesma região, e não um complexo planejado único.",
+   "B": "Certa. A lei define parque tecnológico como o complexo planejado de desenvolvimento empresarial e tecnológico, com empresas e ICTs.",
+   "C": "O núcleo de inovação cuida da política de inovação de uma ICT.",
+   "D": "Extensão tecnológica é levar soluções ao mercado e às pessoas, não um lugar.",
+   "E": "A incubadora apoia empresas que estão nascendo. É menor que um complexo."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-18": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O Estatuto da Terra não exige número de habitantes nem porcentagem de área rural.",
+   "B": "Certa. O art. 6º do Estatuto da Terra permite que União, estados, Distrito Federal e municípios juntem esforços e recursos por acordos ou convênios.",
+   "C": "Os municípios têm autonomia e podem firmar convênio.",
+   "D": "A lei inclui também o Distrito Federal e os municípios.",
+   "E": "O Incra atua no tema, mas a lei permite a cooperação com outros entes."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-19": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O registro não garante a concessão, que depende de licitação.",
+   "B": "Não há convênio que crie essa preferência.",
+   "C": "A posição do terreno não muda a regra.",
+   "D": "Certa. O art. 28 da Lei 9.427 diz que fazer estudos e registrar o projeto não gera direito de preferência na concessão.",
+   "E": "A lei também não dá pontos extras na licitação."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-20": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A Resolução 237 não fixa 2 anos para a Licença Prévia.",
+   "B": "O limite não é de 3 anos.",
+   "C": "Certa. O art. 18 da Resolução 237 fixa até 5 anos para a Licença Prévia. O prazo de 4 anos cabe.",
+   "D": "Dez anos é o máximo da Licença de Operação.",
+   "E": "A resolução não prevê 15 anos para nenhuma dessas licenças."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-21": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O art. 18, III, da Lei 9.279 permite patentear micro-organismo transgênico que tenha novidade, atividade inventiva e aplicação industrial.",
+   "B": "Obra artística e científica é protegida por direito autoral, não por patente.",
+   "C": "Método comercial ou contábil não pode ser patenteado.",
+   "D": "Descoberta e teoria científica não são invenção para a lei.",
+   "E": "Método terapêutico ou de diagnóstico não é patenteável, e a bactéria trata a água."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-22": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Baterias de lítio guardam energia, mas não são o que aquecia a água nas casas.",
+   "B": "A energia do mar quase não é usada no Brasil.",
+   "C": "A nuclear gera eletricidade para a rede, não é uso direto nas casas.",
+   "D": "Certa. O aquecedor solar substitui o gás de cozinha (GLP) usado para aquecer água nas casas, e assim evita emissões. O gráfico mostra que o uso residencial é o maior.",
+   "E": "A parafina não é fonte importante de aquecimento nas casas."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-24": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Sucumbência é a regra de que quem perde o processo paga as despesas.",
+   "B": "Responsabilidade trata de quem deve reparar o dano que causou.",
+   "C": "Certa. O princípio da precaução pede cautela quando a ciência ainda não tem certeza sobre o risco.",
+   "D": "O poluidor-pagador manda quem polui arcar com o custo.",
+   "E": "Contraditório é o direito de se defender em um processo."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-25": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Está invertido: a fissão nuclear não é renovável e a biomassa é.",
+   "B": "As duas são renováveis: o carvão vegetal vem de árvores, e a hídrica vem da água.",
+   "C": "Certa. O biogás vem de restos orgânicos, que se renovam. O carvão mineral levou milhões de anos para se formar.",
+   "D": "Gás natural e xisto são ambos não renováveis.",
+   "E": "Biodiesel e marés são ambos renováveis."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-27": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O plantio direto guarda carbono no solo. É uma prática a adotar, não a abandonar.",
+   "B": "A técnica correta é a integração lavoura-pecuária-floresta, e não a desintegração.",
+   "C": "A fixação biológica reduz o uso de adubo. É uma das técnicas do plano.",
+   "D": "A terminação intensiva encurta a vida do gado e reduz o metano. O plano a incentiva.",
+   "E": "Certa. Recuperar pastagens degradadas guarda carbono no solo e aumenta a produção sem desmatar."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-28": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Emissões medem o que a empresa solta no ar, não a condição do ambiente.",
+   "B": "Resíduos no local são indicador da operação da empresa.",
+   "C": "Efluente por cliente também mede o desempenho operacional.",
+   "D": "O progresso da remediação mostra uma ação da gestão, não o estado da natureza.",
+   "E": "Certa. Contar as espécies da fauna em uma área mostra diretamente a condição da biodiversidade."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-29": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A I está certa, mas a II também está.",
+   "B": "A II está certa, mas falta a I.",
+   "C": "Certa. A servidão pode ser paga ou gratuita, por tempo certo ou para sempre, e pode ser vendida ou cedida. A III erra, porque a lei exclui justamente a APP e a reserva legal mínima.",
+   "D": "A III está errada: a servidão não se aplica a essas áreas.",
+   "E": "A III está errada, e a I, que está certa, ficou de fora."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-30": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Governança corporativa é seguir as normas, ser transparente, prestar contas e agir com ética social e ambiental.",
+   "B": "Isso descreve a filantropia, feita de forma voluntária.",
+   "C": "Isso descreve a responsabilidade econômica: produzir e ter lucro.",
+   "D": "Isso descreve a responsabilidade legal: cumprir as leis ao buscar o lucro.",
+   "E": "Isso é a responsabilidade social no sentido amplo, e não a governança."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Esse valor não corresponde à área da ponte, que é de 390 m².",
+   "B": "R$ 860 mil daria uns 287 m². A ponte é maior.",
+   "C": "Certa. O comprimento é 3 + 20 + 3 = 26 m. A área é 26 × 15 = 390 m². O custo é 390 × 3.000 = R$ 1.170.000, abaixo do limite.",
+   "D": "R$ 1.380.000 daria 460 m², mais do que a área calculada.",
+   "E": "Esse valor daria mais de 490 m², longe dos 390 m²."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-32": {
+  "resposta": "D",
+  "motivos": {
+   "A": "66 milhões não respeita os 30% das fundações, que custaram 6 milhões.",
+   "B": "60 milhões seria tratar 600 mil como 1% do total. O correto é 10% de F1.",
+   "C": "Com 30 milhões, F1 seria 9 milhões, e 10% dela daria 900 mil.",
+   "D": "Certa. 600 mil são 10% de F1, então F1 é 6 milhões. Isso é 30% do total: 6 ÷ 0,3 = 20 milhões.",
+   "E": "6 milhões é só a fase das fundações."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-33": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A categoria de risco olha a própria barragem: características técnicas, estado de conservação e plano de segurança.",
+   "B": "Perda de vidas faz parte do dano potencial associado.",
+   "C": "O impacto econômico também mede o dano potencial, e não o risco de romper.",
+   "D": "O impacto social entra no dano potencial associado.",
+   "E": "O impacto ambiental também entra no dano potencial associado."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-34": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A escada sobe cerca de 1 metro em menos de 2 de comprimento. A rampa ficaria muito mais inclinada que o limite da norma, de 8,33%.",
+   "B": "O item III também falha: o número colorido e a placa em braile não podem ser um \"ou\" outro, pois a informação deve ser visual e tátil.",
+   "C": "Além da rampa íngreme, o piso de alerta vai só no início e no fim, não em toda a rampa.",
+   "D": "O alerta em todo o piso confunde a pessoa cega, e o item III oferece só uma das duas formas de aviso.",
+   "E": "Certa. As três sugestões falham: rampa íngreme demais, piso de alerta no lugar errado e placa sem garantir as duas formas, visual e tátil."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-35": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Escada dentro do prédio não é barreira urbanística, e a exclusão do colega surdo não é natural.",
+   "B": "Certa. Falta de Libras é barreira na comunicação. Ocupar a vaga e excluir o colega são atitudes. Escada e piso sem sinal são barreiras do prédio.",
+   "C": "Escada não é atitude, e excluir alguém de uma dança não é barreira digital.",
+   "D": "Escada não é meio de transporte, e piso sem sinal não é barreira digital.",
+   "E": "A palestra era presencial e oral. Não há barreira digital nem tecnológica nos casos."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-36": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Portos estão na lei, mas não são os únicos.",
+   "B": "Energia está na lei, mas faltam portos e irrigação.",
+   "C": "Irrigação está na lei, mas faltam portos e energia.",
+   "D": "Falta a irrigação, que a lei também inclui.",
+   "E": "Certa. O art. 2º da Lei 11.488 cita transportes, portos, energia, saneamento básico e irrigação."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-40": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A I está certa, mas o cessionário também é impedido.",
+   "B": "A III está errada: quem pode pagar menos recebe mais.",
+   "C": "Certa. A Lei 11.124, no art. 23, impede o benefício para proprietários e cessionários de imóvel residencial. Os valores são inversamente proporcionais à capacidade de pagamento.",
+   "D": "A II está certa, mas a III não.",
+   "E": "A III troca \"inversamente\" por \"diretamente\"."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-42": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Dados com restrição de acesso são um caso especial, não a definição de metadados.",
+   "B": "Certa. Metadados são dados sobre os dados: quem fez, como, com que qualidade e onde estão. Eles permitem achar e usar a informação.",
+   "C": "A rede de servidores descreve o Diretório Brasileiro de Dados Geoespaciais.",
+   "D": "Dados com localização na Terra são os próprios dados geoespaciais.",
+   "E": "Imagens de aeronaves e drones são uma forma de coleta."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-43": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A rotação da Terra desloca as linhas da imagem. O desenho não mostra giro nenhum.",
+   "B": "O desenho não mostra barras de detetores, só um ponto no alto do terreno.",
+   "C": "O deslocamento entre bandas ocorre entre cores da imagem, o que a figura não traz.",
+   "D": "Também não há detetores lado a lado no desenho.",
+   "E": "Certa. O ponto P está no alto de um morro. A linha de visada passa por ele e chega ao chão em A', fora do lugar. O desvio dy vem do relevo."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-44": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Ligação conjugada é um processo de elétrons, comum em pigmentos.",
+   "B": "Certa. A luz entra na gota e muda de direção. Cada cor desvia um pouco diferente, e assim surge o arco-íris.",
+   "C": "Vibração molecular absorve energia no infravermelho, sem separar as cores.",
+   "D": "Vibração iônica também é absorção, dentro dos minerais.",
+   "E": "Transferência de carga ocorre entre átomos e dá cor a minerais."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-45": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Dois satélites não bastam. Além disso, o método mede distâncias, e não ângulos.",
+   "B": "As coordenadas são o resultado, e hoje se usam várias constelações.",
+   "C": "Certa. O receptor calcula a distância até pelo menos quatro satélites: três para a posição e um para corrigir o relógio.",
+   "D": "As efemérides dizem onde estão os satélites. São um dado, não o princípio.",
+   "E": "O sistema dá altitude em relação ao elipsoide, não direto ao nível do mar."
+  },
+  "em": "2026-12-28"
+ },
+ "0f6da0b4c8c3-50": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Na aleatória simples, o sorteio seria entre as famílias, uma a uma.",
+   "B": "Na estratificada, sorteiam-se famílias em todos os grupos, e não só em alguns.",
+   "C": "Certa. Sortearam-se grupos inteiros, as comunidades, e todas as famílias delas foram ouvidas. Isso é amostragem por conglomerados.",
+   "D": "Na sistemática, escolhe-se um a cada tantos em uma lista.",
+   "E": "Houve sorteio, então a amostra é probabilística."
+  },
+  "em": "2026-12-28"
+ }
+}

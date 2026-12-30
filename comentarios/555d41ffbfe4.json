@@ -1,0 +1,277 @@
+{
+ "555d41ffbfe4-71": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Circulante e não circulante é a divisão por prazo, dentro do ativo e do passivo.",
+   "B": "Corrente e capital é a divisão das receitas e despesas.",
+   "C": "Orçamentária e extraorçamentária é a divisão das entradas e saídas de recursos.",
+   "D": "Certa. O PCASP separa as contas em três naturezas de informação: orçamentária, patrimonial e de controle.",
+   "E": "Essa divisão não é a do PCASP."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-72": {
+  "resposta": "D",
+  "motivos": {
+   "A": "7.700 seria descontar os 8.000 das portas velhas, que não têm relação com as novas.",
+   "B": "8.000 é só o preço. Faltam o frete e a instalação.",
+   "C": "8.100 deixa de fora a instalação.",
+   "D": "Certa. O custo é 80.000 + 1.000 + 4.000 = 85.000. Sem valor residual, porque serão doadas: 85.000 ÷ 10 = 8.500.",
+   "E": "9.300 soma os 8.000 da venda das antigas, o que está errado."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-73": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O valor residual muda a conta, mesmo com custo e vida útil iguais.",
+   "B": "O valor residual diminui a despesa, e não aumenta.",
+   "C": "Certa. Deprecia-se o custo menos o valor residual. Quem não desconta nada tem a despesa maior.",
+   "D": "O tipo de uso já está na vida útil, que é a mesma.",
+   "E": "A conclusão está certa, mas o motivo é o valor residual, e não o desgaste."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-74": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Não é receita corrente: não houve entrada de dinheiro.",
+   "B": "Também não é receita de capital.",
+   "C": "\"Financeira\" não é a classificação que a lei usa aqui.",
+   "D": "\"Permanente\" não é tipo de receita nesse balanço.",
+   "E": "Certa. É o artigo 103, parágrafo único: entram como receita extraorçamentária para compensar a despesa que foi incluída sem ser paga."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-75": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A previsão é só a estimativa.",
+   "B": "Certa. A receita pertence ao exercício em que é arrecadada (Lei 4.320, art. 35).",
+   "C": "O fato gerador interessa ao enfoque patrimonial.",
+   "D": "O lançamento identifica quem deve e quanto.",
+   "E": "O recolhimento é a passagem do dinheiro ao Tesouro, depois da arrecadação."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-76": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A III também está certa.",
+   "B": "A II está errada: o contratado não pode compartilhar as pessoas com outros contratos.",
+   "C": "Certa. O pessoal fica à disposição no local do contratante, que pode fiscalizar (art. 6º, XVI).",
+   "D": "A II está errada, e ficou de fora a I.",
+   "E": "A II é o contrário do que a lei exige."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-77": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Acompanhar e fiscalizar é o modelo de gestão do contrato.",
+   "B": "Objeto, quantidade e prazo são a definição do objeto.",
+   "C": "Produzir os resultados do começo ao fim é o modelo de execução.",
+   "D": "Preços unitários e memórias de cálculo são a estimativa do valor.",
+   "E": "Certa. A fundamentação remete aos estudos técnicos preliminares (art. 6º, XXIII, b)."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-78": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Vender ao maior lance é o leilão.",
+   "B": "Bens e serviços comuns são contratados por pregão.",
+   "C": "Certa. O concurso escolhe um trabalho técnico, científico ou artístico e dá prêmio ou remuneração.",
+   "D": "Chamar interessados para se cadastrar é o credenciamento, que nem é modalidade.",
+   "E": "Conversar com licitantes para achar a solução é o diálogo competitivo."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-79": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Quem executa a lei deve pertencer à administração.",
+   "B": "Certa. O artigo 7º, I, dá preferência a servidor efetivo ou empregado público do quadro permanente.",
+   "C": "Auditor de empresa privada não é agente do órgão.",
+   "D": "Também é pessoa de fora, sem vínculo com o órgão.",
+   "E": "O vínculo temporário ou terceirizado é o oposto do que a lei prefere."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-80": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A União tem limite de 50%, e os Estados, de 60%.",
+   "B": "A União tem limite menor que os outros dois.",
+   "C": "Certa. Nos Municípios o limite é de 60%, e na União, de 50% da receita corrente líquida (LRF, art. 19).",
+   "D": "Estados e Municípios têm o mesmo limite, 60%.",
+   "E": "Estados e Municípios é que são iguais. A União é diferente."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-81": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a definição do artigo 29, V: emitir títulos para pagar o principal com a correção.",
+   "B": "Assumir ou confessar dívida se compara a operação de crédito.",
+   "C": "Títulos do Banco Central entram na dívida mobiliária, e não no refinanciamento.",
+   "D": "Operações de curto prazo que passaram pelo orçamento entram na dívida consolidada.",
+   "E": "Obrigações assumidas por leis e contratos são a dívida consolidada."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-82": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As operações de crédito autorizadas também entram (art. 3º).",
+   "B": "A lei proíbe dotações globais (art. 5º).",
+   "C": "Certa. É o princípio do orçamento bruto, no artigo 6º: valores totais, sem descontos.",
+   "D": "Entram também as despesas feitas por intermédio dos órgãos (art. 4º).",
+   "E": "A autorização vale para qualquer mês do exercício (art. 7º, II)."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-83": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Obras públicas são investimentos.",
+   "B": "Certa. O artigo 13 da lei põe a concessão de empréstimos entre as inversões financeiras.",
+   "C": "Auxílio para obras é transferência de capital.",
+   "D": "Amortizar a dívida é transferência de capital.",
+   "E": "Auxílio para equipamentos é transferência de capital."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-84": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O artigo 33, c, proíbe dar dinheiro a um serviço que ainda não foi criado.",
+   "B": "A lei não fala em serviço essencial.",
+   "C": "A falta de receita própria não é o motivo previsto nessa proibição.",
+   "D": "Emprego não é critério da lei.",
+   "E": "Desigualdade social não é critério dessa proibição."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-85": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Os suplementares são autorizados por lei antes de abertos por decreto.",
+   "B": "Certa. Em guerra, calamidade ou comoção, o Executivo abre por decreto e avisa logo o Legislativo (art. 44).",
+   "C": "Os dois precisam de autorização em lei.",
+   "D": "Os especiais precisam de lei antes.",
+   "E": "Os suplementares precisam de lei antes."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-86": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A importância exata está na lei.",
+   "B": "O objeto do pagamento está na lei.",
+   "C": "A origem também está na lei.",
+   "D": "Certa. É a exceção: o artigo 63 não pede que se avaliem os benefícios da despesa.",
+   "E": "A quem pagar está na lei."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-87": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Diferida é despesa que se espalha por períodos futuros.",
+   "B": "\"A realizar\" não é o nome usado nesse caso.",
+   "C": "Antecipada é paga antes de ocorrer. Aqui é o contrário.",
+   "D": "Financeira se refere a juros e encargos.",
+   "E": "Certa. O credor cumpriu sua parte em ano anterior, mas o empenho foi anulado. Paga-se agora como despesa de exercícios anteriores."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-88": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O item I está certo, mas a alternativa deixa de fora os direitos de apresentar alegações (II) e de ter advogado (III), também previstos no art. 3º.",
+   "B": "I e II estão corretos, mas falta o item III: a assistência por advogado é facultativa, salvo quando a lei a torna obrigatória.",
+   "C": "I e III estão corretos, mas falta o item II: o administrado pode alegar e juntar documentos antes da decisão, e o órgão deve considerá-los.",
+   "D": "II e III estão corretos, mas falta o item I: ciência da tramitação, vista dos autos, cópias e conhecimento das decisões.",
+   "E": "Os três itens reproduzem direitos do art. 3º da Lei nº 9.784/1999: ciência e vista do processo, alegações antes da decisão e assistência facultativa de advogado."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-89": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O processo começa por iniciativa do órgão ou do interessado, com modelos padronizados. Pedidos iguais podem vir juntos.",
+   "B": "A segunda é verdadeira: é o artigo 7º da Lei 9.784.",
+   "C": "A primeira é verdadeira, e a terceira é falsa.",
+   "D": "A segunda também é verdadeira.",
+   "E": "A primeira é verdadeira: é o artigo 5º."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-90": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O recurso não suspende o processo (art. 21).",
+   "B": "A omissão é falta grave (art. 19).",
+   "C": "Deve comunicar e também parar de atuar.",
+   "D": "Certa. É o texto do artigo 20.",
+   "E": "Quem está em litígio com o interessado é impedido (art. 18, III)."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-91": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A reincidência não tem relação com a firma.",
+   "B": "Certa. A lei evita exigências sem necessidade. Só pede firma reconhecida se houver dúvida (art. 22, § 2º).",
+   "C": "O valor do processo não é critério.",
+   "D": "O local não é critério.",
+   "E": "A presença de estrangeiros não é critério."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-92": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É o artigo 3º, § 1º: só responde quem participou e teve benefício direto, no limite da sua participação.",
+   "B": "A responsabilidade é limitada à participação, e não integral.",
+   "C": "A lei exige participação própria, e não ato de subordinado.",
+   "D": "Erra no motivo e na extensão da responsabilidade.",
+   "E": "Negligência não basta. É preciso participação e benefício direto."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-93": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Eles respondem, mas com limite.",
+   "B": "O dever não é integral: para na herança.",
+   "C": "A multa não passa para o herdeiro.",
+   "D": "Improbidade não leva a detenção do herdeiro.",
+   "E": "Certa. É o artigo 8º: repara-se até o valor da herança ou do patrimônio recebido."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-94": {
+  "resposta": "C",
+  "motivos": {
+   "A": "No começo do julgamento, ainda não há decisão.",
+   "B": "A denúncia é só o início.",
+   "C": "Certa. É o artigo 20: só depois de não caber mais recurso.",
+   "D": "Descobrir o fato não basta para punir.",
+   "E": "A data em que a infração cessa serve para contar a prescrição."
+  },
+  "em": "2026-12-28"
+ },
+ "555d41ffbfe4-95": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É o artigo 23-B, § 2º: quem perde a ação só paga honorários se agiu de má-fé.",
+   "B": "O valor alto não é o critério.",
+   "C": "Prova fraca leva à improcedência, mas não a honorários.",
+   "D": "A demora não é critério.",
+   "E": "O tipo de ato não é critério."
+  },
+  "em": "2026-12-28"
+ }
+}

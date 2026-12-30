@@ -1,0 +1,542 @@
+{
+ "v58-1": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A escala menor está certa, mas ela traz muita generalização, e não pouca.",
+   "B": "Certa. Quem estuda impactos precisa de detalhes do lugar. A escala maior mostra uma área menor, com mais informação e menos generalização.",
+   "C": "Atlas escolares usam escala menor, para caber o mundo ou o país. E seu público é variado, não especializado.",
+   "D": "Escala menor traz menos informação, e não mais. O estudo de impacto pede escala maior."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-2": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Muros e cercas podem marcar a fronteira, mas não são sua essência. Ela vem de um acordo entre países.",
+   "B": "Certa. A fronteira nasce de disputas e acordos. O caso de Essequibo mostra que ela pode voltar a ser contestada.",
+   "C": "Rios e montanhas às vezes servem de marco, mas quem decide a fronteira são os Estados.",
+   "D": "Fronteira não é só técnica nem depende de acordos locais. Ela é definida em acordos internacionais e envolve poder."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-4": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As rochas estão certas, mas petróleo e gás ficam em bacias sedimentares.",
+   "B": "Os escudos não são sedimentares. E petróleo e gás são da indústria petroquímica, e não da siderúrgica.",
+   "C": "Certa. Os escudos são de rochas ígneas e metamórficas antigas. Neles há ferro, manganês e outros minerais metálicos usados na siderurgia.",
+   "D": "Os escudos não são sedimentares, e minerais metálicos são usados na siderurgia, e não na petroquímica."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-5": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A frente fria não avançou por causa da Alta Pressão, e não da Baixa Pressão.",
+   "B": "A Alta Pressão deixa o tempo seco. Ela dificulta a formação de nuvens de tempestade.",
+   "C": "No mapa, o centro da Alta Pressão é a área mais quente. A chuva veio com a frente fria no Sul.",
+   "D": "Certa. O ar desce na Alta Pressão, o que traz tempo seco e calor. Ela também segurou a frente fria sobre o Rio Grande do Sul."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-6": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O município sozinho não tem recursos para isso. A questão pede uma ação de alcance nacional.",
+   "B": "Certa. União, estados e municípios precisam agir juntos, com participação popular e respeito à função social da cidade.",
+   "C": "A responsabilidade não é só dos estados. Eles não podem deixar a gestão para organizações contratadas.",
+   "D": "A ação não deve ser só federal. O Estatuto da Metrópole não prevê levar a população para áreas rurais."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-7": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O Brasil tem direitos exclusivos no Mar Territorial, que está dentro da faixa em que o país é soberano.",
+   "B": "Na figura, a plataforma vai além das 200 milhas da ZEE. A exploração não é livre em toda a extensão dela.",
+   "C": "O alto mar não pertence a nenhum país. A ONU não dá ao Brasil o controle dessas águas.",
+   "D": "Certa. Até 12 milhas o Brasil é soberano. Até 200 milhas, na ZEE, tem o direito de explorar e usar os recursos."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-9": {
+  "resposta": "B",
+  "motivos": {
+   "A": "256,6 m/s é o raio dividido pelo tempo em segundos. Falta multiplicar por 2π.",
+   "B": "Certa. v = 2πr ÷ T = 2 · 3 · 1,848 · 10⁶ ÷ 7 200 = 1 540 m/s.",
+   "C": "3696 km/s é mais de mil vezes maior que a velocidade real, de 1,54 km/s.",
+   "D": "O número 5544 aparece em 2πr ÷ 2 h, que dá 5 544 km por hora. A unidade km/s está errada."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-12": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O valor é 50 vezes menor que o do gráfico. Com ele, a barra encolheria só 0,00001 mm em 50 °C.",
+   "B": "Certa. De 0 a 50 °C, L cai de 2,0000 para 1,9995 mm. α = −0,0005 ÷ (2 · 50) = −5,0 · 10⁻⁶ °C⁻¹.",
+   "C": "2,5 · 10⁻⁴ é a variação relativa do comprimento, −0,0005 ÷ 2. Falta dividir por 50 °C.",
+   "D": "Esse valor faria a barra encolher 4 mm em 50 °C, mais que o próprio tamanho dela."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-13": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. i = P ÷ U. No painel, 462 ÷ 42 = 11 A. Na bateria, 462 ÷ 12 = 38,5 A. A potência é a mesma.",
+   "B": "A corrente do painel está certa. Mas, com tensão menor na bateria, a corrente dela tem de ser maior.",
+   "C": "O painel tem 462 W e 42 V, o que dá 11 A, e não 134,75 A.",
+   "D": "Nenhuma das duas correntes, multiplicada pela tensão, dá 462 W."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-15": {
+  "resposta": "B",
+  "motivos": {
+   "A": "“Under fire” quer dizer “sob críticas”, e não sob ameaças. E o homem não foi preso, houve só a ameaça.",
+   "B": "Certa. A polícia foi criticada por ameaçar prender Falter e por dizer que ele estava provocando os manifestantes.",
+   "C": "A Scotland Yard é que foi criticada: “Scotland Yard criticised”.",
+   "D": "A Scotland Yard é a própria polícia de Londres. Ela recebeu a crítica, não a fez."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-16": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O que se destaca são gírias da geração Z, e não verbos frasais.",
+   "B": "Há palavras encurtadas, como “sus”, mas a médica não dá mais informações sobre o caso.",
+   "C": "As gírias não tornam o diagnóstico mais preciso. A fratura exposta deixa até de ser citada.",
+   "D": "Certa. “Bro”, “finna” e “no cap” são da fala dos jovens. Com elas, a médica conta o que vai fazer: cuidar da perna da paciente."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-18": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O pesadelo é a situação vivida pelos afro-americanos. A escassez de autores é que causa espanto.",
+   "B": "O texto não diz que é um protesto. O autor acha o fato difícil de entender.",
+   "C": "Não se trata de um movimento com esse objetivo. O apagamento da história é algo que os negros sofreram.",
+   "D": "Certa. O autor acha o fato “perplexing”: eles vivem um pesadelo de ficção científica, mas poucos escrevem esse gênero."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-19": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O poema manda aprender com o passado, “let the past teach you”, mas avisa: “What was cannot come again”.",
+   "B": "O poema cita líderes e pensadores, mas não fala de líderes religiosos nem faz disso uma condição.",
+   "C": "O poema fala do que o passado ensina, e não do seu apagamento.",
+   "D": "O poema não manda esquecer. Primeiro é preciso conhecer o passado, e depois deixá-lo ir."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-21": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Os autores não culpam os locais vulneráveis. Pedem atenção às causas sociais e políticas da vulnerabilidade.",
+   "B": "É o contrário: pôr o clima no centro pode esconder outras causas.",
+   "C": "O texto diz que o público pode cobrar do governo a falta de investimento em prevenção.",
+   "D": "Certa. Atribuir tudo ao clima tira de vista fatores sociais e políticos, que são causas centrais do sofrimento nos desastres."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-22": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A ideia do Bem é avistada “a custo”, no limite do que se pode conhecer. Ela não é prontamente visível.",
+   "B": "Os habitantes da caverna só veem sombras. Eles ainda não conhecem o Bem para se orientar por ele.",
+   "C": "Certa. É difícil avistar o Bem, mas “é preciso vê-la para se ser sensato na vida particular e pública”.",
+   "D": "O Bem está no limite do cognoscível, mas pode ser visto, com esforço."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-23": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O alvo da crítica não é o absolutismo. É a exclusão das mulheres na nova Constituição.",
+   "B": "Ela não admite que as mulheres sejam menos racionais. Desafia os homens a provar isso.",
+   "C": "O texto não diz que as mulheres já tinham conquistado esses direitos. Ela critica o fato de estarem excluídas.",
+   "D": "Certa. “Prove antes [...] que elas são desprovidas de razão”: sem essa prova, a exclusão é injusta e mostra a tirania do homem."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-24": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Krenak usa “monocultura” em sentido figurado. O trecho não trata de latifúndios.",
+   "B": "Certa. A monocultura é a ideia de um modelo só para todos. Ela se liga ao dano colonial de “afirmar que somos todos iguais”.",
+   "C": "O trecho não fala de produção agrícola. A palavra indica um modo único de viver.",
+   "D": "O texto não apresenta a monocultura como resultado da necropolítica. A crítica é à recusa da vida plural."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-25": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto diz que a revisão desses conceitos veio depois dos anos 2000, e não no século XIX.",
+   "B": "O texto mostra que as mulheres atuavam na vida pública e desempenhavam funções cívicas.",
+   "C": "Elas passaram a ser vistas como cidadãs, mas “tinham limitações de voto”.",
+   "D": "Certa. Depois de 2000, os estudos repensaram política e cidadania. As filhas de pai e mãe atenienses também podem ser vistas como cidadãs."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-26": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Os processos não acabaram com a escravidão no século XVIII. Ela durou até o século XIX na América espanhola.",
+   "B": "Os africanos não foram passivos. O caso de Juana é um exemplo de resistência.",
+   "C": "O excerto não mostra a decisão do tribunal. Mostra que havia um caminho legal e até um “procurador de pobres”.",
+   "D": "Certa. Juana Antonia foi à Justiça para que a sua alforria verbal fosse reconhecida. Muitos escravizados usaram esse caminho."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-27": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O porto do Rio de Janeiro funcionava e era importante, inclusive para o ouro de Minas Gerais.",
+   "B": "Certa. Lavradio acha feias as serras que hoje são admiradas. O olhar dele depende da época e do seu cargo no governo colonial.",
+   "C": "A corte só veio ao Brasil em 1808, por causa de Napoleão. A beleza da paisagem não foi o motivo.",
+   "D": "O texto não cita arcos nem técnicas indígenas. Ele fala das serras e da pobreza."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-28": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O destaque é das vítimas, iluminadas. Os soldados franceses estão de costas, sem rosto.",
+   "B": "O quadro não mostra apoio da Igreja a Napoleão. As vítimas são espanhóis que resistiram à ocupação.",
+   "C": "A cena é da ocupação da Espanha por Napoleão, em 1808, e não da Revolução Francesa.",
+   "D": "Certa. O homem de camisa branca abre os braços como Cristo na cruz. A luz sobre ele realça o horror do fuzilamento."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-30": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Ele não queria voltar às fronteiras dos antigos reinos. Lutava pela unidade de Guiné e Cabo Verde.",
+   "B": "Ele não exaltava as etnias. Dizia que, no partido, “não há papel, nem fula, nem mandinga”.",
+   "C": "O excerto não fala em adotar línguas locais nem em rejeitar as europeias.",
+   "D": "Certa. Para vencer Portugal, a unidade nacional vinha antes das diferenças étnicas: “cada dia nos unimos mais”."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-31": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto não mostra oposição às Mães e Avós. O líder pede a inclusão dos povos originários.",
+   "B": "Certa. O líder não quer que os indígenas sejam só acrescentados ao museu: “Queremos fazer parte da história nacional”.",
+   "C": "Eles não querem apagar a memória. Querem ampliá-la.",
+   "D": "Eles não protestam contra o museu nem pedem que ele trate de menos temas."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-32": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A reforma do texto 1 cria cozinhas comuns e creches. Ela não reforça o lar isolado.",
+   "B": "A reforma do texto 2 deixou as mães dependentes dos pais das crianças. Ela reduziu a autonomia delas.",
+   "C": "A reforma do texto 2 não favorece a vida coletiva nem a autonomia.",
+   "D": "Certa. Gilman propõe dividir com a coletividade as tarefas de cuidado. A reforma de Clinton devolve essa carga à família."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-33": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto 2 não separa os dois conceitos. Ele liga a cidadania ao direito à diferença e às relações sociais.",
+   "B": "Certa. A Constituição reconheceu o direito à diferença e redefiniu a cidadania. A charge mostra muita gente montando junta a bandeira.",
+   "C": "A Constituição não limitou a igualdade. Ela combate o uso das diferenças para discriminar.",
+   "D": "Diversidade não é desigualdade. O texto quer que as diferenças não virem base para a desigualdade."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-34": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O homem cordial leva a lógica da casa para a vida pública. Ele age pelos laços pessoais e pela emoção.",
+   "B": "A cordialidade não é solidária nem coletiva. Ela reforça sentimentos particularistas e antipolíticos.",
+   "C": "Ele se defende da sociedade e não aceita bem a impessoalidade.",
+   "D": "O apego ao ambiente doméstico está certo. Mas a casa é o lugar dos afetos, e não da concorrência entre cidadãos."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-35": {
+  "resposta": "B",
+  "motivos": {
+   "A": "As frases não falam de forma explícita em luta feminina. Predominam verbos em primeira pessoa.",
+   "B": "Certa. “Me li”, “eu falo”, “moro dentro de mim”: a artista fala de si. A mão com o spray revela quem escreve.",
+   "C": "Não há predomínio de adjetivos. O que se destaca são os verbos e os pronomes de primeira pessoa.",
+   "D": "O que marca a subjetividade é a primeira pessoa, e não o fato de substantivos e verbos estarem no singular."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-36": {
+  "resposta": "C",
+  "motivos": {
+   "A": "No texto 2, a expressão mantém o sentido comum. O texto só acrescenta que ela tem um lado que ninguém conhece.",
+   "B": "O texto 1 muda o sentido da expressão. Ele não o preserva.",
+   "C": "Certa. “E vou com as outras” vira união entre mulheres. Na canção, Maria segue as outras, mas tem “um particular” que a torna única.",
+   "D": "O texto 1 muda o sentido. E ele valoriza ir com as outras, e não ficar longe delas."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-37": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O homem encolhe, mas o rapaz não passa a ter autoridade.",
+   "B": "Só um dos dois muda de tamanho. O rapaz continua igual.",
+   "C": "O tamanho dele não acompanha o que ele diz. Ele fala de poder e fica menor.",
+   "D": "Certa. Quanto mais ele se gaba de dinheiro, cargo e amigos, menor ele fica."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-38": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Para Bispo, a pessoa importante “se acha ótima, mas não serve”. É o homem da tira, que se gaba do que tem.",
+   "B": "Ele se considera importante e exibe cargo, dinheiro e títulos. É esse o tipo criticado por Bispo.",
+   "C": "Bispo separa importante de necessário. O homem pode ser desnecessário, mas justamente por ser do tipo importante.",
+   "D": "Ele não se diz útil. Pessoas importantes acham que os outros existem para servi-las."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-39": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O sujeito não está escondido: “é a Veveta que tá no comando”.",
+   "B": "A repetição dá ritmo ao refrão, mas não muda o sentido do verbo.",
+   "C": "“Macetando” continua sendo verbo, e não adjetivo.",
+   "D": "Certa. O verbo é transitivo e pede complemento. A canção não diz o que é macetado, e o sentido fica em aberto."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-40": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A palavra “mais” indica só que a ação parou. O duplo sentido não está nela.",
+   "B": "Certa. “Ligar para alguém” é telefonar e também se importar. O autor critica os dois: ninguém telefona e ninguém se importa.",
+   "C": "“Ninguém” tem o mesmo sentido nas duas vezes. Quem muda de sentido é o verbo.",
+   "D": "O “para” acompanha o verbo nos dois casos. O sentido que varia é o de “ligar”."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-41": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O encontro não é de afeto. Alice se aproxima com cuidado, por causa das garras e dos dentes.",
+   "B": "O trecho não destaca o susto diante do gato. O foco é a conversa e a lógica das respostas.",
+   "C": "Alice não domina a situação. Ela está perdida e pede ajuda.",
+   "D": "Certa. O gato leva as palavras ao pé da letra. Alice precisa explicar o que quis dizer, pois “onde” não significa o mesmo para os dois."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-42": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Gonzaga de Sá não atrapalha o serviço. Ele responde à consulta “muito seriamente”.",
+   "B": "Ele não impõe sua fé. Apenas cumpre a tarefa da seção.",
+   "C": "Certa. A repartição é ridícula, com a consulta sobre as setas do santo. Gonzaga de Sá, porém, é um homem culto, que o narrador admira.",
+   "D": "Ele não busca subir na carreira. O romance mostra um funcionário sem essa ambição."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-43": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O abraço da mãe é de proteção na chuva. Os trechos tratam da dor das mulheres, e não de ecologia.",
+   "B": "Olhar-se no espelho não é vaidade: a personagem procura entender seu sofrimento.",
+   "C": "As mulheres sofrem e choram, mas isso não é submissão. E o tema não é ecológico.",
+   "D": "Certa. Nos dois livros, o choro mostra a solidão de mulheres em sociedades desiguais. Em Evaristo, a chuva se mistura às lágrimas."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-44": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. “Andava” conta o que o “eu” vivia de fato. “Queria que ele pensasse” traz o que ele imagina do outro.",
+   "B": "Falta o subjuntivo “pensasse”, que mostra o “ele” imaginado. O “eu não queria” e o “eu andava” falam só do “eu”.",
+   "C": "“Andava” aparece quase sempre como verbo auxiliar, “andava bebendo”. O contraste não vem dos sentidos de “andar”.",
+   "D": "Os gerúndios não criam o contraste. Ele vem da oposição entre o que é e o que o outro pensaria."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-45": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As “frestas de entendimento” são algo positivo para Krenak. Elas não causam o trauma.",
+   "B": "O trecho não diz que os brancos reconhecem falhas em seu sistema.",
+   "C": "Certa. O modo indígena de “observar e pensar” se opõe à ação predatória dos brancos. Ele pode ensinar outra relação com a natureza.",
+   "D": "O pajé sonhou com a terra desolada, e não com o fim das ameaças."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-46": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Ele não acredita na alegria do canto para si. Seu “único defeito” é viver pensando no que não realizou.",
+   "B": "O pensamento dele não é sonho feliz. É peso e tristeza.",
+   "C": "Certa. Ele mudaria seu pensar se pudesse. O cipreste e a cruz lembram o cemitério e a morte.",
+   "D": "Quem é levado pelo vento é o pensamento, e não o eu-lírico. E a imagem que fecha a canção é a do cipreste e da cruz."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-49": {
+  "resposta": "B",
+  "motivos": {
+   "A": "R$ 1.896,00 seria um desconto de 5,2%. O desconto total, depois dos aumentos, é de 3,2%.",
+   "B": "Certa. 2.000 · 1,1 · 1,1 = 2.420. Com 20% de desconto, 2.420 · 0,8 = R$ 1.936,00.",
+   "C": "Somar 10 + 10 − 20 não funciona. Cada porcentagem é aplicada sobre um valor diferente.",
+   "D": "R$ 2.052,00 é mais que o preço inicial. Os dois aumentos não compensam o desconto."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-52": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As condições dão x entre 0 e 4 e y entre 2 e 4. Como y é no mínimo 2, x² + y² é no mínimo 4 e nunca chega a 1.",
+   "B": "O maior valor possível de x + y é 4 + 4 = 8. A soma nunca alcança 10.",
+   "C": "|x − 2| ≤ 2 dá 0 ≤ x ≤ 4, e |y − 3| ≤ 1 dá 2 ≤ y ≤ 4. Somando os máximos, x + y ≤ 8.",
+   "D": "O maior valor de x² + y² é 16 + 16 = 32, menor que 36. A desigualdade nunca ocorre."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-55": {
+  "resposta": "B",
+  "motivos": {
+   "A": "121/20 = 6,05 cm. A altura no ponto E é 7,4 · 3/4 = 5,55 cm.",
+   "B": "Certa. O ângulo em A tem tangente 3/4, e AD = 5. Então AE = 5 + 3 · 4/5 = 7,4. O lado é 7,4 · 3/4 = 5,55 = 111/20.",
+   "C": "102/15 = 6,8 cm. É maior que a altura da reta AB em E, que é 5,55 cm.",
+   "D": "98/15 é cerca de 6,53 cm, também maior que 5,55 cm."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-57": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com c = −4, o produto 6 pediria a · b = −1,5. Os pontos dão a · b = −2,25.",
+   "B": "Com c = −4, o produto 7 pediria a · b = −1,75, e o valor certo é −2,25.",
+   "C": "Com c = −4, o produto 8 pediria a · b = −2, e o valor certo é −2,25.",
+   "D": "Certa. P dá c = −4. Q e M dão 4a + 2b = 3 e 4a − 2b = 9, logo a = 3/2 e b = −3/2. O produto é 9."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-59": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O verde combina com o nome EcoRide e a camiseta do planeta. Mas a ideia de transição energética está errada: a energia vem de uma usina poluente.",
+   "B": "Certa. Tudo no conjunto se diz ecológico, então o verde combina. Mas a bicicleta é carregada por uma usina que solta fumaça.",
+   "C": "O cinza não combina com EcoRide nem com a camiseta do planeta. E a concepção não está correta.",
+   "D": "A concepção está mesmo incorreta. Mas o cinza não combina com os elementos ecológicos da bicicleta e da roupa."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-60": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A gordura dá 2,25 vezes mais energia por grama. Então 52% da energia vem de cerca de 32,5% da massa. Os outros dois sobem.",
+   "B": "Os três não podem subir juntos. Os percentuais somam 100% nos dois casos.",
+   "C": "Está invertido: a gordura concentra energia, então pesa menos na massa.",
+   "D": "Os três não podem cair ao mesmo tempo, porque a soma continua 100%."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-61": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O gás do biogás é o metano, e não o butano, que vem do petróleo.",
+   "B": "O gás está certo. Mas a biodigestão consome matéria orgânica e por isso reduz a demanda de oxigênio.",
+   "C": "O gás é o metano, e a demanda de oxigênio diminui.",
+   "D": "Certa. As bactérias transformam a matéria orgânica em metano. Sobra menos matéria para decompor, e a demanda de oxigênio cai."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-62": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Destilar só separa a água do sal, não gera O₂. E o CO₂, que é ácido, não é absorvido por solução ácida.",
+   "B": "Certa. A corrente elétrica quebra a água em H₂ e O₂. O CO₂ é um óxido ácido e reage com a solução básica.",
+   "C": "A solução básica está certa, mas a destilação não produz O₂.",
+   "D": "A eletrólise direta da água do mar pode formar cloro, que é tóxico. E solução ácida não absorve CO₂."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-63": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A proporção de uma para uma está certa, mas a massa molar dá 279, e não 140.",
+   "B": "Certa. São 42,4 − 37,5 = 4,9 mg de HCl para 37,5 mg de venlafaxina. Com 36,5 g de HCl, são 37,5 · 36,5 ÷ 4,9 ≈ 279 g.",
+   "C": "Com duas moléculas de HCl, a massa molar seria cerca de 559 g/mol.",
+   "D": "140 é metade de 279. Com duas moléculas de HCl a massa molar dobraria, e não cairia pela metade."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-64": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Verde e azul trocam o DMSO depressa. Por isso são os menos eficientes.",
+   "B": "O vermelho é mesmo o mais eficiente. Mas a linha sólida é a do fármaco, e a tracejada é a do DMSO livre.",
+   "C": "Verde e azul são os que trocam mais rápido. E as linhas estão invertidas.",
+   "D": "Certa. A curva vermelha cai devagar: a troca é lenta. A linha sólida é o DMSO ligado à platina, e a outra, o que se soltou."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-65": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A transflutrina mata os mosquitos a partir de 0,1 mg: a mortalidade chega a 100.",
+   "B": "O óleo de cravo também repele, até cerca de 85. E a transflutrina é inseticida.",
+   "C": "Certa. Os três repelem os mosquitos. Só a transflutrina tem mortalidade acima de zero.",
+   "D": "O óleo de cravo também tem ação repelente. São três, e não duas."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-66": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A obra mostra as raízes expostas e os caranguejos do manguezal. O solo ali é alagado, salgado, com pouco oxigênio e muitos nutrientes.",
+   "B": "Quem forma a base da cadeia são os produtores, e não os caranguejos. E áreas lodosas são do manguezal, e não da restinga.",
+   "C": "Plantas xerófitas são de lugares secos. A restinga tem solo arenoso e pobre, e não lodoso.",
+   "D": "Caranguejos são crustáceos, do grupo dos artrópodes, e não moluscos."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-67": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O que fica inativo são os genes do cromossomo, que não são transcritos. E o código genético não é o que se molda.",
+   "B": "X e Y são cromossomos sexuais, e não autossomos. E o que se molda é o genoma.",
+   "C": "Certa. X e Y têm só partes semelhantes. Os genes do X compactado não viram RNA. O genoma funciona de outro modo, sem mudar.",
+   "D": "X e Y não são autossomos. E a inativação impede primeiro a transcrição."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-68": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Os cílios não absorvem, eles se movem. E na infecção o movimento diminui.",
+   "B": "A seta mostra cílios, que são longos e se movem. Microvilosidades servem para absorver.",
+   "C": "Certa. Os cílios empurram o muco. Com o vírus, sobram poucos, e a amplitude cai de cerca de 300 para 100. O muco se acumula.",
+   "D": "Microvilosidades não têm motilidade. E, se o transporte fosse mais rápido, o muco não se acumularia."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-70": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Deriva genética é mudança ao acaso e costuma reduzir a diversidade. Ela não vem do fluxo de genes.",
+   "B": "Certa. A seleção natural age com ou sem barreira geográfica. Populações na mesma área também podem se adaptar a ambientes diferentes.",
+   "C": "A seleção que separa espécies é a divergente. A convergente deixa seres diferentes mais parecidos.",
+   "D": "O isolamento geográfico não é obrigatório. Pode surgir espécie nova na mesma área, a especiação simpátrica."
+  },
+  "em": "2026-12-28"
+ },
+ "v58-71": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O alto endemismo indica que as espécies só ocorrem ali. E as caravelas são diblásticas.",
+   "B": "Certa. Endêmico quer dizer restrito a um lugar. Águas-vivas e corais são cnidários: simetria radial, tecidos verdadeiros e dois tipos de reprodução.",
+   "C": "As espécies são endêmicas, e não espalhadas. E camarões e lagostas são triblásticos.",
+   "D": "Os polvos são moluscos. A medusa é uma forma dos cnidários, como a água-viva."
+  },
+  "em": "2026-12-28"
+ }
+}

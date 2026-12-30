@@ -1,0 +1,474 @@
+{
+ "e56a89b1d8f9-51": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. É o que pede a NR-18: solo, cargas, riscos aos trabalhadores e medidas de prevenção.",
+   "E": "Errada. O projeto não é só cálculo de terra. A segurança de quem trabalha ali faz parte dele."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-53": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O radier espalha a carga por toda a área e é útil em solo fraco. Em solo pouco compressível, bastam sapatas.",
+   "E": "Certa. O item é falso. Em terreno firme e seco, o radier costuma ser gasto desnecessário."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-54": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Com juntas a prumo, os tijolos não se travam. É preciso pôr armaduras na argamassa para ligá-los.",
+   "E": "Certa. O item é falso em \"dispensável\". Sem amarração nem ferro, a parede pode se abrir na junta."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-55": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A tinta asfáltica forma uma película que impede a umidade do solo de subir pela viga.",
+   "E": "Errada. O uso é comum e barato. Sem impermeabilizar o baldrame, a parede mofa embaixo."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-56": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NBR 8160 permite ventilar uma fila de bacias por um tubo de circuito, ligado entre a coluna de ventilação e o ramal.",
+   "E": "Errada. Não é preciso um ventilador para cada bacia. O circuito atende ao conjunto."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-57": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Quem recebe os tubos de queda é o subcoletor. O ramal de esgoto recebe os ramais de descarga dos aparelhos.",
+   "E": "Certa. O item é falso porque troca o nome das tubulações."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-58": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A água forma uma película que afasta os grãos, e a areia ocupa mais volume. Areia fina incha mais.",
+   "E": "Errada. O efeito é real e muda a dosagem. Por isso, a umidade deve ser considerada ao medir em volume."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-59": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A pega é medida na pasta de cimento, com o aparelho de Vicat, e não na massa de concreto.",
+   "E": "Certa. O item é falso. O ensaio de consistência do concreto é o abatimento, e mede outra coisa."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-60": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Barras são fixadas no solo e a face recebe concreto projetado. O maciço fica firme.",
+   "E": "Errada. A técnica serve aos dois casos: segurar escavações e estabilizar encostas."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-61": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O trado mostra as camadas, mas o índice de resistência à penetração vem do ensaio SPT.",
+   "E": "Certa. O item é falso na segunda parte. Furar com trado não mede golpes de martelo."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-62": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A areia quase não tem coesão. O que segura o solo é o atrito entre os grãos.",
+   "E": "Errada. A coesão é importante nas argilas. Na areia, o atrito é que conta."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-65": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Na pré-tração, o cabo é esticado antes de concretar. Na pós-tração, depois que o concreto endurece.",
+   "E": "Errada. Os dois momentos existem, e a escolha depende do tipo de peça e do local."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-66": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A armadura positiva fica na face inferior, onde a laje é tracionada no meio do vão.",
+   "E": "Certa. O item é falso. Na face superior fica a armadura negativa, junto aos apoios."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-67": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Manchas brancas são eflorescência. A reação álcali-agregado faz o concreto inchar e abre fissuras em forma de mapa.",
+   "E": "Certa. O item é falso porque descreve o sinal de outro problema."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-68": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O método levanta as quantidades de cada serviço e seus custos para chegar ao custo do imóvel.",
+   "E": "Errada. Ele não usa preço de venda de imóveis parecidos. Parte do orçamento da própria construção."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-69": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A retração costuma causar fissuras verticais ou que seguem as juntas. A diagonal é típica de recalque.",
+   "E": "Certa. O item é falso na direção. Reconhecer a direção ajuda a achar a causa."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-70": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Deterioração vem do mau uso ou da manutenção ruim. O desgaste normal pela idade é decrepitude.",
+   "E": "Errada. O item não fala de imóvel ultrapassado, que seria obsoletismo, e sim de componentes desgastados por descuido."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-71": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A licença prévia aprova o local e a concepção. Não autoriza operar.",
+   "E": "Certa. O item é falso. O texto sobre planos, programas e projetos é da licença de instalação, e operar pede outra licença."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-72": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A composição mostra quanto de material, mão de obra e equipamento cada serviço consome.",
+   "E": "Errada. Sem esses coeficientes, o custo seria um palpite. São eles que explicam o preço."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-73": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O projeto completo inclui também estrutura, instalações, memoriais e especificações.",
+   "E": "Certa. O item é falso porque reduz tudo aos desenhos de arquitetura e urbanismo."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-74": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O recebimento definitivo não apaga a responsabilidade do projetista por danos vindos de falha do projeto.",
+   "E": "Errada. A Lei 14.133, no art. 140, § 5º, mantém essa responsabilidade mesmo depois do aceite."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-75": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O art. 92 da Lei 14.133 exige que o contrato traga os critérios e a periodicidade da medição.",
+   "E": "Certa. O item é falso. Deixar tudo a critério do fiscal criaria incerteza para as duas partes."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-76": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O contratado faz o projeto básico na contratação integrada. Na semi-integrada, faz só o executivo.",
+   "E": "Certa. O item é falso porque troca os dois regimes."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-77": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O art. 67 da Lei 14.133 permite outros documentos, como indicação de pessoal e equipamentos e prova de requisitos especiais.",
+   "E": "Certa. O item é falso em \"limita-se\". O atestado do profissional é uma das exigências possíveis."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-78": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NR-18 proibiu o tubulão de ar comprimido, pelo risco grave à saúde de quem trabalha sob pressão.",
+   "E": "Errada. O método foi usado por muito tempo, mas a norma atual não o permite mais."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-79": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O art. 32 da Lei 14.133 só admite o diálogo competitivo em casos definidos, como inovação tecnológica.",
+   "E": "Errada. A modalidade não é de livre escolha. É preciso mostrar que o caso cabe nas condições da lei."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-80": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Na empreitada integral, o sobrepreço é visto no valor global do objeto, e não em cada item.",
+   "E": "Certa. O item é falso. O exame item a item vale para a licitação por preços unitários, pelo art. 6º, LVI."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-81": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O projeto executivo reúne o detalhe necessário para executar a obra por completo.",
+   "E": "Errada. Ele vai além do projeto básico: detalha soluções, materiais e serviços."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-82": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Na contratação integrada, o contratado faz os dois projetos, a partir de um anteprojeto do órgão.",
+   "E": "Certa. O item é falso. O projeto básico feito pelo órgão é próprio da semi-integrada."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-83": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O sintético resume: mostra serviços, quantidades e preços. O detalhe minucioso é do orçamento analítico.",
+   "E": "Certa. O item é falso porque dá ao sintético a descrição do analítico."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-84": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A composição mostra tudo o que entra em uma unidade do serviço, como 1 m² de parede.",
+   "E": "Errada. Os três grupos citados, materiais, mão de obra e equipamentos, formam mesmo o custo unitário."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-85": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A curva ABC ordena os serviços pelo peso no custo. Assim, confere-se com mais cuidado o que pesa mais.",
+   "E": "Errada. Em geral, poucos itens somam a maior parte do valor. Verificá-los melhora muito o orçamento."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-86": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Encargos sociais incidem sobre a mão de obra: férias, 13º, FGTS e contribuições.",
+   "E": "Certa. O item é falso. Administração central e lucro fazem parte do BDI."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-87": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O BDI não é um serviço. É um percentual aplicado sobre os custos diretos para chegar ao preço.",
+   "E": "Certa. O item é falso. Não há quantidade de BDI para multiplicar por preço de tabela."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-88": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O SINAPI mede o custo do metro quadrado no canteiro, com materiais e salários. Projetos e terreno ficam fora.",
+   "E": "Errada. As exclusões existem mesmo. Projetos, licenças e lucro da construtora não entram."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-89": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O IBGE separa: preços e custos ajudam a elaborar e avaliar orçamentos, e os índices servem para atualizar valores.",
+   "E": "Certa. O item é falso porque dá aos índices a função dos preços e custos."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-90": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Obra grande tem centenas de tarefas ligadas entre si. O programa organiza prazos, recursos e mudanças.",
+   "E": "Errada. Fazer isso à mão levaria tempo demais e geraria erros a cada alteração do plano."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-91": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A qualidade é tarefa de todos: operários, mestres, fornecedores, engenheiros e fiscalização.",
+   "E": "Certa. O item é falso em \"exclusiva\". Quem executa o serviço é o primeiro a controlar o resultado."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-92": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O valor agregado compara o planejado, o executado e o gasto. Mostra atraso e estouro de custo.",
+   "E": "Errada. A técnica junta prazo e custo em uma só análise, e é esse o seu ponto forte."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-93": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O ajuste deve ser contínuo. Esperar o fim da fase impede corrigir a tempo.",
+   "E": "Certa. O item é falso em \"somente\". O acompanhamento frequente evita surpresas no caixa."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-94": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Recursos e cronograma são definidos juntos. A quantidade de equipes muda a duração das tarefas.",
+   "E": "Certa. O item é falso em \"apenas após\". Um cronograma sem olhar os recursos pode ser impossível de cumprir."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-95": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O Gantt mostra cada atividade como uma barra no tempo. É fácil de ler por toda a equipe.",
+   "E": "Errada. O diagrama é um dos mais usados em obras, justamente pela clareza."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-96": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O caminho crítico reúne as atividades sem folga. Qualquer atraso nelas atrasa a obra.",
+   "E": "Certa. O item é falso. O foco da técnica é achar o que não pode atrasar."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-97": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O PERT usa três prazos, o otimista, o provável e o pessimista, para lidar com a incerteza.",
+   "E": "Errada. O CPM é que trabalha com um só prazo. O PERT admite que a duração pode variar."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-98": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A medição precisa de registro: boletins, memórias de cálculo e fotos. Acordo verbal não comprova nada.",
+   "E": "Certa. O item é falso. Sem documento, não há como justificar o pagamento."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-99": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Mede-se o que foi feito e paga-se por isso. Assim, o dinheiro acompanha a obra.",
+   "E": "Errada. Pagar sem medir poderia adiantar valores por serviço que ainda não existe."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-100": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Técnicos, auxiliares e fiscais designados também podem medir, com a supervisão devida.",
+   "E": "Certa. O item é falso em \"apenas\". A tarefa não é privativa do engenheiro responsável."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-101": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A medição mostra quanto é devido em cada período. Isso evita pagar antes ou depois da hora.",
+   "E": "Errada. Sem ela, a empresa poderia receber por serviço não feito ou esperar demais."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-102": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. É preciso também ensaiar materiais, controlar processos e conferir documentos.",
+   "E": "Certa. O item é falso em \"suficientes\". Um concreto fraco pode parecer perfeito e ter as medidas certas."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-103": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Um setor depende do outro. A boa comunicação evita retrabalho, atraso e erro.",
+   "E": "Errada. Cada equipe isolada pode fazer bem sua parte e, mesmo assim, o conjunto dar errado."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-104": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Toda fatura precisa ser conferida com a medição e o contrato, venha de quem vier.",
+   "E": "Certa. O item é falso. Mesmo um fornecedor de confiança pode errar um valor."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-105": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O sistema calcula, avisa prazos e guarda registros. Com isso, há menos erro e mais rapidez.",
+   "E": "Errada. O item diz que \"pode reduzir\", e não que elimina os erros. A afirmação é correta."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-106": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A assinatura mostra quem responde pelo que foi anotado. Sem ela, o registro perde força.",
+   "E": "Certa. O item é falso. O diário serve de prova, e prova sem autor é frágil."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-107": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Risco à vida ou falha grave não pode esperar. O fiscal precisa poder parar o serviço.",
+   "E": "Errada. Sem essa autonomia, a fiscalização só registraria o problema, sem evitar o dano."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-108": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O esgoto e a água da chuva seguem em redes separadas. Misturar pode causar retorno e poluição.",
+   "E": "Errada. A norma não deixa escolha. O sistema predial de esgoto deve ser separado do pluvial."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-109": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A NBR 14931 trata da execução das estruturas de concreto. O projeto segue a NBR 6118.",
+   "E": "Certa. O item é falso ao incluir o projeto, que tem norma própria."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-110": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A NBR 9050 pede um círculo de 1,50 m de diâmetro para girar 360° sem sair do lugar.",
+   "E": "Certa. O item é falso no número. Com 1,20 m, a cadeira só faz giro de 90°, em área de 1,20 m por 1,20 m."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-111": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Tecnologia assistiva são recursos e equipamentos que ajudam a pessoa a fazer as coisas com autonomia.",
+   "E": "Errada. O ganho não é só físico. Poder circular e usar serviços também inclui a pessoa na vida social."
+  },
+  "em": "2026-12-28"
+ },
+ "e56a89b1d8f9-112": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A informação deve chegar por pelo menos dois sentidos: visão e tato, ou visão e audição.",
+   "E": "Errada. Se só houver placa escrita, quem não enxerga fica sem saber. Por isso, a norma pede dois sentidos."
+  },
+  "em": "2026-12-28"
+ }
+}

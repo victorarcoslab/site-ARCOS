@@ -1,0 +1,387 @@
+{
+ "v150-1": {
+  "resposta": "A",
+  "motivos": {
+   "A": "As médias iguais dão g/p = p³/g, ou seja, g² = p⁴. Como os números são positivos, g = p² e p = √g.",
+   "B": "p = ∛g equivale a g = p³. Nesse caso A teria média p², e B teria média 1, valores diferentes para p maior que 1.",
+   "C": "Se p = 2g, a média de A seria 1/2 e a de B seria 8g². Não podem ser iguais.",
+   "D": "p = g² inverte a relação. O correto é g = p², pois g² = p⁴.",
+   "E": "Se p = g³, A teria média menor que 1 e B teria média muito maior que 1. A igualdade não se mantém."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-2": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Entre 90° e 120°, o seno é maior que √3/2. P ficaria acima do retângulo.",
+   "B": "P está dentro do retângulo, então o seno é menor que √3/2 (α maior que 2π/3) e o cosseno é maior que −√2/2 (α menor que 3π/4).",
+   "C": "Entre 135° e 150°, o cosseno é menor que −√2/2. P ficaria à esquerda do retângulo.",
+   "D": "Entre 150° e 180°, P estaria ainda mais à esquerda, fora do lado BC.",
+   "E": "Acima de π, P estaria no 3º quadrante. O enunciado o coloca no 2º."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-3": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A frase é verdadeira, mas é fraca e não expressa a regra: sem seleção, todos os quatro deixaram de se virar, não apenas um. A conclusão completa é a de que nenhum se virou.",
+   "B": "A regra é “se pelo menos um se vira, o candidato é selecionado”. Sua contrapositiva diz que, se não foi selecionado, nenhum jurado se virou.",
+   "C": "Um jurado pode não se virar e outro se virar. Nesse caso o candidato é selecionado.",
+   "D": "Um jurado pode ficar de costas mesmo com o candidato selecionado por outro. A equivalência não vale.",
+   "E": "Basta um jurado virado para haver seleção. Não é preciso que todos se virem."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-4": {
+  "resposta": "D",
+  "motivos": {
+   "A": "4 conta apenas os casos em que um único jurado se vira.",
+   "B": "6 conta apenas os pares de jurados. Faltam os grupos de um, três e quatro.",
+   "C": "12 não corresponde ao total de grupos: são 4 + 6 + 4 + 1.",
+   "D": "Cada jurado se vira ou não: 2⁴ = 16 conjuntos. Tirando o caso em que ninguém se vira, restam 15.",
+   "E": "24 é 4!, que conta ordens. Aqui importa só quem se virou, não a ordem."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-5": {
+  "resposta": "E",
+  "motivos": {
+   "A": "XᵗX é 5 × 5, mas P ainda é multiplicada por X à esquerda e Xᵗ à direita, o que resulta em 7 × 7. E PX tem o tamanho de X, não de Xᵗ.",
+   "B": "O produto PX = X está certo, mas P tem tamanho 7 × 7. Com 5 × 5, nem seria possível multiplicar P por X.",
+   "C": "P é quadrada: começa com as 7 linhas de X e termina com as 7 colunas de Xᵗ.",
+   "D": "O tamanho está certo, mas PX = X(XᵗX)⁻¹(XᵗX) = X. O resultado não é a transposta.",
+   "E": "(7×5)(5×5)(5×7) dá 7 × 7. E, em PX, o produto (XᵗX)⁻¹(XᵗX) é a identidade, sobrando X."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-6": {
+  "resposta": "C",
+  "motivos": {
+   "A": "É uma função do 1º grau. O gráfico seria uma reta, e a curva dada desacelera.",
+   "B": "É uma parábola que cai cada vez mais depressa e corta o eixo x. No gráfico, a queda fica cada vez mais lenta.",
+   "C": "Em x = 0 vale 60 e, a cada 10 reais a mais, é multiplicada por 0,9. Decresce e se aproxima de zero sem tocar o eixo, como no gráfico.",
+   "D": "O logaritmo de base 1,5 é crescente. O percentual aumentaria com o preço.",
+   "E": "O cosseno começa caindo devagar e depois corta o eixo em x = 300. A curva do gráfico não corta o eixo."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-7": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O raio AC mede 2√3 e o ângulo CAE é 60°. O setor tem π × 12 ÷ 6 = 2π. Os triângulos ABC e AFE têm √3 cada um. Total: 2π + 2√3.",
+   "B": "π corresponderia a um setor de 30°. O ângulo entre AC e AE é de 60°.",
+   "C": "Além de reduzir o setor à metade, considera só um dos dois triângulos.",
+   "D": "O setor está certo, mas falta um triângulo. São dois, ABC e AFE, com √3 cada.",
+   "E": "3π seria um setor de 90°, e √3 conta só um triângulo."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-8": {
+  "resposta": "E",
+  "motivos": {
+   "A": "2v é a distância percorrida só no primeiro trecho, de A a B.",
+   "B": "√5 seria o resultado se o ângulo em B fosse reto. O desvio α tem cosseno 3/4, então ABC é obtuso.",
+   "C": "√6 exigiria cos α = 1/4 na lei dos cossenos. O valor dado é 3/4.",
+   "D": "√7 exigiria cos α = 1/2, ou seja, um desvio de 60°.",
+   "E": "AB = 2v, BC = v e o ângulo ABC é 180° − α. Então AC² = 4v² + v² + 2 · 2v · v · 3/4 = 8v², e AC = 2√2 v."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-9": {
+  "resposta": "A",
+  "motivos": {
+   "A": "De y = 1 + 3^(1−∛x) vem log₃(y − 1) = 1 − ∛x. Logo ∛x = 1 − log₃(y − 1). Elevando ao cubo e trocando x por y, chega-se a esta lei.",
+   "B": "O sinal do logaritmo está trocado. Ao isolar ∛x, o logaritmo fica subtraído.",
+   "C": "O cubo deve atingir toda a expressão 1 − log₃(x − 1), não apenas o logaritmando.",
+   "D": "Há dois problemas: o sinal do logaritmo e o cubo aplicado só a x − 1.",
+   "E": "O cubo está em x, dentro do logaritmo. Na inversa ele aparece por último, sobre a expressão inteira."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-10": {
+  "resposta": "D",
+  "motivos": {
+   "A": "4√3 ≈ 6,9 km é bem mais que o necessário. O enunciado pede o mínimo.",
+   "B": "4√2 ≈ 5,7 km também protege, mas não é o menor raio.",
+   "C": "3√3 ≈ 5,2 km faz as regiões se cruzarem com folga. O mínimo é quando elas só se tocam.",
+   "D": "Radares vizinhos, como A e B, estão a 6√2 km. Os círculos se tocam quando 2R = 6√2, isto é, R = 3√2 km.",
+   "E": "Com R = 4 a soma dos raios é 8 km, menor que 6√2 ≈ 8,5 km. As regiões não se tocam."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-11": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O raio cresce de 3 m para 6 m em 4 m de altura. Pelo teorema de Pitágoras, AB = √(3² + 4²) = 5 m. Com BC = 30 m, são 35 m.",
+   "B": "38 m daria 8 m ao trecho inclinado. Ele mede 5 m.",
+   "C": "40 m supõe AB = 10 m, o dobro do valor correto.",
+   "D": "42 m soma os 30 m ao diâmetro de 12 m, que não faz parte do caminho da trança.",
+   "E": "45 m supõe AB = 15 m, o triplo do comprimento real."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-12": {
+  "resposta": "C",
+  "motivos": {
+   "A": "36 exigiria que ABT tivesse 18 cm². A área cresce com o quadrado da razão entre os lados, não com a própria razão.",
+   "B": "42 daria ABT = 21 cm², que não corresponde a (3/2)² × 12.",
+   "C": "QT/TA = 2/3, e PQT é semelhante a BAT. As áreas estão na razão 4/9, então ABT = 27 cm². O retângulo tem o dobro: 54 cm².",
+   "D": "72 exigiria ABT = 36 cm², o triplo de PQT. A razão correta é 9/4.",
+   "E": "108 é o dobro do valor correto. ABT ocupa metade do retângulo, não um quarto."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-13": {
+  "resposta": "D",
+  "motivos": {
+   "A": "16 não é a soma: só o quadrado de 5 já vale 25.",
+   "B": "25 considera apenas a raiz 5. Faltam os quadrados de −2 e 2.",
+   "C": "29 soma 25 + 4 e deixa uma das raízes de fora. São −2, 2 e 5.",
+   "D": "Trocar x por x − 3 aumenta cada raiz em 3: −5, −1 e 2 viram −2, 2 e 5. Os quadrados somam 4 + 4 + 25 = 33.",
+   "E": "41 não resulta das raízes −2, 2 e 5, cujos quadrados são 4, 4 e 25."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-14": {
+  "resposta": "B",
+  "motivos": {
+   "A": "28 blocos deslocam 28 × 192 = 5 376 cm³, mais que 4,8 litros.",
+   "B": "De xy = 48, yz = 32 e xz = 24, o volume é √(48 × 32 × 24) = 192 cm³. Como 4,8 L são 4 800 cm³, são 4 800 ÷ 192 = 25 blocos.",
+   "C": "24 blocos deslocam 4 608 cm³. Falta o volume de um bloco.",
+   "D": "20 blocos deslocam 3 840 cm³, menos que os 4 800 cm³ pedidos.",
+   "E": "18 blocos deslocam só 3 456 cm³."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-15": {
+  "resposta": "B",
+  "motivos": {
+   "A": "15 sairia com A = 1, B = 2 e C = 2. C não pode ser 2, porque a coluna dele já tem um prédio de 2 andares.",
+   "B": "As vistas de 1 prédio fixam os quatro prédios de 4 andares. As demais pistas levam a A = 1, B = 2 e C = 3. Assim, 3 + 8 + 6 = 17.",
+   "C": "18 sairia, por exemplo, com A = B = C = 2. A e C estão na mesma linha e não podem ser iguais.",
+   "D": "19 sairia com A = 1, B = 2 e C = 4. O 4 da última coluna já está na 2ª linha, onde a vista da direita mostra só 1 prédio.",
+   "E": "24 sairia com A = 2, B = 3 e C = 3. Com B = 3, quem olha de cima a 3ª coluna não veria exatamente 2 prédios."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-16": {
+  "resposta": "D",
+  "motivos": {
+   "A": "P(−5) não é positivo. O coeficiente principal é negativo, e à esquerda de −3 o gráfico fica abaixo do eixo.",
+   "B": "Os três sinais estão invertidos. Seria o caso de um polinômio com coeficiente principal positivo.",
+   "C": "P(4) é positivo. Entre 1 e 5 não há troca de sinal, e P(2) já é positivo.",
+   "D": "P(0) e P(2) positivos mostram que 1 é raiz dupla. Assim, P(x) = a(x + 3)(x − 1)²(x − 5) com a negativo: P(−5) < 0, P(4) > 0 e P(6) < 0.",
+   "E": "P(6) é negativo, porque o sinal muda ao passar pela raiz simples 5."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-17": {
+  "resposta": "D",
+  "motivos": {
+   "A": "435 está na 9ª linha. A linha que se sobrepõe à 41ª é a 10ª.",
+   "B": "436 também está na 9ª linha, e na coluna 36.",
+   "C": "484 está na linha certa, a 10ª, mas na coluna 34. A coluna simétrica à 16ª é a 35ª.",
+   "D": "2016 está na linha 41, coluna 16. Na dobra, a linha 41 encontra a 10 (somam 51), e a coluna 16 encontra a 35. O número da linha 10, coluna 35 é 450 + 35 = 485.",
+   "E": "536 está na 11ª linha, coluna 36. As duas posições estão deslocadas em uma unidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-18": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com 8/π ≈ 2,5, a curva seria longa demais. Cada semicircunferência mede π/2 ≈ 1,57 vez o seu diâmetro.",
+   "B": "O comprimento deve ser proporcional a x. Aqui x está no denominador, e a curva encurtaria com AB maior.",
+   "C": "Cada semicircunferência mede π/2 vezes o seu diâmetro. Como os diâmetros somam x, a curva mede πx/2, seja qual for o número de arcos.",
+   "D": "πx/4 é menor que x. A curva não pode ser mais curta que o segmento reto AB.",
+   "E": "4x/π ≈ 1,27x fica abaixo de πx/2 ≈ 1,57x, o valor obtido somando os arcos."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-19": {
+  "resposta": "E",
+  "motivos": {
+   "A": "√3 x₀² seria a área do retângulo de base x₀ e altura √3 x₀. A figura é um triângulo, metade disso.",
+   "B": "1/2 x₀² vale para ângulo de 45°. No triângulo equilátero o ângulo em A é 60°.",
+   "C": "√2/2 não aparece aqui. A altura do triângulo depende de tg 60° = √3.",
+   "D": "√3/3 é a tangente de 30°. O ângulo da base é 60°.",
+   "E": "A região é um triângulo retângulo de base x₀ e altura x₀ · tg 60° = √3 x₀. A área é √3 x₀²/2."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-20": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Ao fim de dois meses, I deixa 4 000 × 1,02² = R$ 4.161,60, II deixa R$ 3.040,00 e III deixa R$ 3.080,40. I vence a pior, II, por R$ 1.121,60.",
+   "B": "I é mesmo a melhor, mas a diferença para a pior opção é 4.161,60 − 3.040,00 = R$ 1.121,60.",
+   "C": "II é a pior das três: sobra R$ 3.040,00, porque não há desconto nenhum.",
+   "D": "II não é a melhor. Os juros ganhos com o adiamento não compensam o desconto de 4% da opção I.",
+   "E": "III supera II por apenas R$ 40,40 e fica atrás de I, que deixa R$ 4.161,60."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-21": {
+  "resposta": "C",
+  "motivos": {
+   "A": "7,3 seria o resultado de uma leitura imprecisa da reta. Ela passa exatamente por (3; 70) e (5; 65).",
+   "B": "Com 7,4, o valor ideal em t = 4 seria 67,6. A reta dá 67,5.",
+   "C": "A reta cai 2,5 batimentos por hora. Em t = 4, o ideal é 67,5, e o aluno tem 75: 7,5 a mais. Em t = 2 a diferença é 3,5, e em t = 8 é 2,5.",
+   "D": "7,6 exigiria um ideal de 67,4 em t = 4, abaixo do que a reta indica.",
+   "E": "7,7 exigiria um ideal de 67,3. O ponto médio entre 70 e 65 é 67,5."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-22": {
+  "resposta": "E",
+  "motivos": {
+   "A": "30 é a soma usando só 2, 3, 5 e 1. Juntar um 2 com um 3 em um dado 6 aumenta o total.",
+   "B": "31 vem de trocar os dois 2 por um 4. Usar dois 6 rende mais.",
+   "C": "32 vem de usar um único 6. Ainda dá para formar o segundo com o outro 2.",
+   "D": "33 não é o máximo: com dois 6 a soma chega a 34.",
+   "E": "Os dois 5 são obrigatórios. O melhor é formar dois 6, com três 3 e três 1: 10 + 12 + 9 + 3 = 34, em dez dados."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-23": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Em 5, os planos têm uma reta comum. Em 7, dois coincidem e o terceiro os corta em uma reta. Em 8, os três coincidem. Nos três casos há infinitos pontos comuns.",
+   "B": "Em 1 há planos paralelos, e em 3 os planos se cortam só dois a dois. Nenhum ponto pertence aos três.",
+   "C": "Em 4 e 6 há planos paralelos distintos, então o sistema não tem solução. Só 8 serve.",
+   "D": "Em 2 os planos se encontram em um único ponto. O sistema tem solução única.",
+   "E": "1 e 3 não têm solução e 2 tem só uma. A lista também deixa de fora o caso 8."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-24": {
+  "resposta": "E",
+  "motivos": {
+   "A": "30 gotas para o mais novo exigiriam 4 aplicações, mas 3 bastam. E 40 para o mais velho somariam só 160 das 180 gotas.",
+   "B": "Com 35 gotas, o mais novo não chega a 120 por dia em 3 aplicações e passa disso em 4.",
+   "C": "35 não atinge a dose do mais novo, e 40 × 4 = 160 fica abaixo das 180 do mais velho.",
+   "D": "A dose do mais velho está certa, mas o mais novo pode receber 120 gotas em 3 aplicações de 40, o mínimo possível.",
+   "E": "O mais novo precisa de 120 gotas: 3 × 40. O mais velho precisa de 180: em 3 aplicações seriam 60, acima do limite, então são 4 × 45."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-25": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com 11 fichas ainda é possível evitar três consecutivas, por exemplo pulando um número a cada dois.",
+   "B": "Com 14 ainda dá para evitar: 1, 2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19 e 20.",
+   "C": "Entre 1 e 18 há seis trios, e só dois números de cada podem sair sem formar sequência: 12. Com 19 e 20, são 14. A 15ª ficha garante três consecutivos.",
+   "D": "Com 16 a garantia existe, mas não é o menor número. Com 15 ela já vale.",
+   "E": "Com 18 também há certeza, mas três fichas antes ela já existia."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-26": {
+  "resposta": "C",
+  "motivos": {
+   "A": "5 dias só servem se os dois prazos forem mínimos, 3 + 2. É 1 caso em 36.",
+   "B": "8 dias resultam de 4 combinações em 36. Há uma soma mais frequente.",
+   "C": "São 6 prazos possíveis em cada etapa, todos com a mesma chance. A soma 10 é a mais comum, com 6 combinações em 36, de 3 + 7 a 8 + 2.",
+   "D": "12 dias também resultam de 4 combinações em 36, menos que as 6 da soma 10.",
+   "E": "15 dias exigem os dois prazos máximos, 8 + 7. É 1 caso em 36."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-27": {
+  "resposta": "B",
+  "motivos": {
+   "A": "8% ficaria abaixo até do reajuste do salário, que já é de 8,5%.",
+   "B": "O total atual é 2.000 + 310 = R$ 2.310. O aumento é 170 + 40 = R$ 210. E 210 ÷ 2.310 ≈ 9,1%.",
+   "C": "10% fica perto de 210 ÷ 2.000, que ignora a cesta básica no valor inicial.",
+   "D": "11% também resulta de comparar com o salário sozinho e arredondar para cima.",
+   "E": "12% exigiria um aumento de cerca de R$ 277. O pedido soma R$ 210."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-28": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com 44%, bastaria aumentar a equipe em cerca de 24% no período final. No Maracanã ela dobrou.",
+   "B": "Com 55%, o ritmo final teria de ser cerca de 1,4 vez o normal, ainda longe do dobro.",
+   "C": "Com 66%, o ritmo final seria cerca de 1,6 vez o normal.",
+   "D": "Na greve, 70% continuam trabalhando. Depois, a equipe dobra: 0,7p + 2(1 − p) = 1. Daí 1,3p = 1 e p ≈ 77%.",
+   "E": "Com 88%, seria preciso mais que triplicar a equipe para terminar no prazo."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-29": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com 50 bilhetes vendidos, R$ 30.000 corresponderiam a um preço de R$ 600. Nesse dia o preço é R$ 1.000.",
+   "B": "R$ 40.000 dariam R$ 800 por bilhete. Em t = 250 o preço é 2000 − 1000 = R$ 1.000.",
+   "C": "v = 0,0002t(2000 − 4t) é máxima no meio entre as raízes 0 e 500, em t = 250. O preço é R$ 1.000 e v = 50. A arrecadação é R$ 50.000.",
+   "D": "R$ 60.000 exigiriam 60 bilhetes a R$ 1.000. O máximo da função é 50.",
+   "E": "R$ 70.000 exigiriam 70 bilhetes por esse preço, acima da venda máxima."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-30": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Ângulos de 18° a 27° são os que os feixes formam com o chão, não com o eixo y.",
+   "B": "Um ângulo de 27° com o eixo y atingiria o chão a cerca de 10 m, antes do palco.",
+   "C": "Com 45°, a luz cairia a 20 m do eixo. O palco começa a 40 m.",
+   "D": "Com 54°, a luz chegaria a menos de 30 m. O palco vai de 40 m a 60 m.",
+   "E": "As tangentes com o eixo y são 4/2 = 2 e 6/2 = 3, ângulos de cerca de 63° e 72°. É o complemento dos 27° e 18° que se obtêm da tabela."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-31": {
+  "resposta": "E",
+  "motivos": {
+   "A": "2 é a área em unidades do plano. Cada unidade equivale a 10 m, então cada quadrado vale 100 m².",
+   "B": "4 esquece a divisão por 2 do triângulo e também a escala.",
+   "C": "20 aplica a escala uma única vez. Em área, o fator é 10² = 100.",
+   "D": "40 junta dois enganos: não divide por 2 e usa a escala 10 em vez de 100.",
+   "E": "O triângulo tem base de 20 m, o palco, e altura de 20 m. A área é 20 × 20 ÷ 2 = 200 m²."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-32": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O salário não é constante: cada carro vendido aumenta a comissão.",
+   "B": "Aqui o crescimento desacelera. Na regra do enunciado, o percentual aumenta e o salário sobe cada vez mais depressa.",
+   "C": "A reta valeria para um percentual fixo. Ele sobe 0,02 ponto a cada carro.",
+   "D": "Com x carros, o salário é 1 000 + 150x + 30x². É uma parábola que passa por 1.000 em 0, 5.500 em 10 e 16.000 em 20.",
+   "E": "O gráfico é decrescente. Vender mais não reduz o salário."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-33": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A parte 3√3 está certa, mas a outra não é 6: é √(12² − 10²) = 2√11 ≈ 6,6.",
+   "B": "C está a 7 + 6·cos 60° = 10 cm da reta AD e a 6·sen 60° = 3√3 cm da reta AB. No triângulo de hipotenusa 12 e cateto 10, o outro cateto é 2√11. AD = 2√11 + 3√3.",
+   "C": "A altura de C é 6 · √3/2 = 3√3, e não 2√3.",
+   "D": "9√3 ≈ 15,6 cm supera o valor correto, de cerca de 11,8 cm. As duas partes não têm o mesmo radical.",
+   "E": "12√3 ≈ 20,8 cm é maior que a soma do lado CD com a altura de C, o que é impossível."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-34": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O intervalo exigido permite no máximo um turno a cada 2 dias. Folgar na segunda ou na quarta limita o mês a 13 turnos. Nos outros dias da semana, é possível fazer 14.",
+   "B": "A folga na quarta reduz o total, mas na terça não: ainda cabem 14 turnos.",
+   "C": "Tanto na terça quanto na sexta é possível chegar a 14 turnos. Nenhum dos dois dias atrapalha.",
+   "D": "A quarta deve ser evitada, mas o sábado não. Com folga no sábado cabem 14 turnos.",
+   "E": "Sexta e domingo permitem 14 turnos cada um, o máximo do mês."
+  },
+  "em": "2026-12-28"
+ },
+ "v150-35": {
+  "resposta": "B",
+  "motivos": {
+   "A": "2838 é 43 × 66, que supera a diferença correta em 43. Isso ocorre ao incluir o próprio 43 na soma.",
+   "B": "A soma de 1 a 86 é 86 × 87 ÷ 2 = 3 741, e a de 1 a 43 é 43 × 44 ÷ 2 = 946. A diferença é 2 795.",
+   "C": "2730 fica 65 abaixo do valor. A soma vai de 44 a 86, com 43 parcelas de média 65, e uma delas não foi contada.",
+   "D": "1764 é 42², que não corresponde à soma dos 43 números de 44 a 86.",
+   "E": "1365 é próximo da metade do valor correto. A média das parcelas é 65, e há 43 delas."
+  },
+  "em": "2026-12-28"
+ }
+}

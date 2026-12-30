@@ -34,6 +34,26 @@ Em certo ou errado, as opções são `C` e `E`, com `conteudo` vazio. Blocos: `p
 
 `publicar.cjs` interrompe a publicação se houver questão incompleta, sem conferência, sem permissão ou com gabarito diferente do catálogo.
 
+## Explicação de cada alternativa
+
+As explicações novas ficam em `comentarios/<lote>.json`, fora de `questoes/`, para sobreviver a uma nova transcrição do caderno:
+
+```
+{"v7-124": {"resposta": "C", "em": "AAAA-MM-DD", "motivos": {"A": "...", "B": "...", "C": "...", "D": "...", "E": "..."}}}
+```
+
+1. Resolva a questão sem olhar o gabarito e só depois compare. Se a resposta divergir, não escreva a explicação.
+2. Diga por que cada alternativa está errada, com o motivo específico dela, e por que a correta está certa. Veja a figura original, não só a descrição.
+3. Confira lei, norma e regimento na fonte. O que não puder ser conferido vai para `relatorios/explicacoes-pendentes.json`, com o motivo.
+
+A compilação junta as explicações aos lotes publicados e para se faltar alternativa, se houver texto repetido ou se o gabarito mudou.
+
+## Página de cada questão
+
+`ferramentas/paginas-questao.cjs` roda na compilação do Cloudflare e gera `/questao/<id>/` para cada questão conferida, mais `sitemap-questoes.xml`. O id não muda, porque é o do histórico. Questão igual em mais de um caderno tem uma página só; os outros endereços redirecionam. O visual da questão vem das regras `.qNativa` de `index.html`; a moldura fica em `pagina-questao.css`. O plano gratuito do Pages aceita 20.000 arquivos, e a compilação para em 19.500.
+
+`node testes/paginas.cjs [pasta-das-capturas]` abre as páginas em 360, 390, 768 e 1440 px, responde e confere gabarito e explicações.
+
 ## Prova nova de vestibular
 
 Provas que não estão em `examLists` entram em `provas-medicina.js` ou `provas-administracao.js`, uma por linha:
@@ -80,3 +100,13 @@ O que a revisão decidiu fica em `transcrever/dados/`:
 - `ajustes.json`, por lote: `apoio` confirma (`ok`) ou descarta (`fora`) um texto sem faixa de questões, `pendente` segura uma questão, `libera` aceita um aviso já olhado, `tira_inicio` remove o número de página colado no texto.
 - `vistas.json`: divergências do OCR já olhadas no original. Uma divergência nova deixa a questão pendente.
 - `vocab.json`: palavras dos cadernos, usadas para desfazer hífen de fim de linha.
+
+`node testes/gratis.cjs [capturas]` percorre a prova diagnóstica, as 5 questões do dia e o limite. `node testes/email-diagnostica.mjs` testa o e-mail do resultado com serviços simulados, sem enviar nada.
+
+## Simulado de sábado
+
+`node ferramentas/simulados.cjs [semanas]` acrescenta sábados a `simulado/semanas.json` (o padrão são 26 à frente). Rode quando a montagem avisar que restam menos de 5. Sábado já gravado nunca muda, para que todos façam a mesma prova. Só entram questões reais com texto conferido, e uma questão só volta depois que as outras do grupo já saíram.
+
+`simulado/cortes.json` guarda as notas de corte oficiais, com órgão, ano e endereço da fonte. As do Sisu vêm da planilha "Inscrições e notas de corte", listada em `sisu.mec.gov.br/static/pdf/json_arquivos.json`. As da CDHU e do IFSP são só o mínimo do edital: trocar quando sair o resultado das provas de 2027. Atualize a cada edição, só com o documento da banca. Sem corte publicado, a tela diz isso em vez de estimar. A tabela do Enem foi calculada com os microdados de 2024 do Inep: nota mediana e faixa de 80% dos participantes para cada proporção de acertos, por área.
+
+`node publicar.cjs && node testes/simulado.cjs [pasta]` testa em quatro larguras. O ranking semanal está em `ranking/`, bloqueado e fora do site.
