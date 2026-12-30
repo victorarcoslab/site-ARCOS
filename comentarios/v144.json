@@ -1,0 +1,332 @@
+{
+ "v144-1": {
+  "resposta": "E",
+  "motivos": {
+   "A": "2021 − 3 = 2018 não é múltiplo de 9, então 2021 não pertence à sequência.",
+   "B": "2022 − 3 = 2019 não é múltiplo de 9.",
+   "C": "2024 − 3 = 2021 não é múltiplo de 9.",
+   "D": "2026 − 3 = 2023 não é múltiplo de 9.",
+   "E": "Os termos são 3 + 9k. Como 3 + 9k > 2020 pede k ≥ 225, o termo é 3 + 9 · 225 = 2028."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-2": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Com média 11/2, a + b seria 11, e a soma dos cinco números daria 34, e não 85.",
+   "B": "Com média 15/2, a + b seria 15, e a soma dos cinco daria 38, e não 85.",
+   "C": "23 é a soma de 4, 7 e 12, e não a média de a e b.",
+   "D": "Com média 29/2, a + b seria 29, e a soma dos cinco daria 52, e não 85.",
+   "E": "A soma dos cinco números é 5 · 17 = 85. Então a + b = 85 − 23 = 62, e a média é 31."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-3": {
+  "resposta": "D",
+  "motivos": {
+   "A": "4.000 km é quanto cada pneu ficou parado como reserva.",
+   "B": "5.000 km é 20.000 dividido por 4, mas quatro pneus rodam ao mesmo tempo.",
+   "C": "Com 12.000 km por pneu, o total seria 60.000, e os quatro pneus em uso somam 80.000.",
+   "D": "Quatro pneus rodam ao mesmo tempo, num total de 4 · 20.000 = 80.000 km. Dividido por 5 pneus, dá 16.000 km cada.",
+   "E": "Se cada um dos cinco rodasse 20.000 km, nenhum teria ficado de reserva."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-4": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com x = 5/8, 1/(2x) vale 4/5, e não 7/8.",
+   "B": "O lado direito vale 5/2 − 7/8 = 13/8. Tirando 3/4, sobra 1/(2x) = 7/8. Então 2x = 8/7 e x = 4/7.",
+   "C": "Com x = 1/2, 1/(2x) vale 1, e não 7/8.",
+   "D": "Com x = 2/5, 1/(2x) vale 5/4, e não 7/8.",
+   "E": "Com x = 1/4, 1/(2x) vale 2, e não 7/8."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-5": {
+  "resposta": "C",
+  "motivos": {
+   "A": "4 é a área de cada uma das duas partes em que o raio OF divide a região comum.",
+   "B": "6 não corresponde à figura: a região comum tem duas partes de área 4.",
+   "C": "Sendo O o centro, cada triângulo como AOF tem área 48/6 = 8. BF corta o triângulo AOF ao meio, e DF corta FOE ao meio. A região comum soma 4 + 4 = 8.",
+   "D": "12 seria 1/4 do hexágono. A região comum é 1/6 dele.",
+   "E": "16 é a área de cada triângulo inteiro, ADF ou BEF, e não a da parte comum."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-6": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O coeficiente m muda de uma reta para outra. Elas não são paralelas entre si.",
+   "B": "O ponto comum é (1, −2), que tem ordenada negativa. Não está no 1º quadrante.",
+   "C": "O ponto comum é (1, −2). No 2º quadrante a abscissa seria negativa e a ordenada, positiva.",
+   "D": "O ponto comum é (1, −2), de abscissa positiva. Não está no 3º quadrante.",
+   "E": "Com x = 1, y = m + h = −2 para qualquer reta do conjunto. Todas passam por (1, −2), no 4º quadrante."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-7": {
+  "resposta": "E",
+  "motivos": {
+   "A": "20 não é a diferença: os ângulos medem 65° e 25°.",
+   "B": "25° é a medida do ângulo DAB, e não a diferença.",
+   "C": "30 não é a diferença: 65 − 25 = 40.",
+   "D": "35 não é a diferença: 65 − 25 = 40.",
+   "E": "Como BD = DC, o ângulo CBD também mede 65°. Como BD = DC = AD, B está na circunferência de diâmetro AC, e o ângulo B é reto. Então DAB = 90 − 65 = 25°. A diferença é 40°."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-8": {
+  "resposta": "B",
+  "motivos": {
+   "A": "2 é menos que o total: servem 5048, 5049 e 5050.",
+   "B": "A primeira inequação dá x < 2021. A segunda, x > (2m − 1)/5. Para sobrar só 2020, é preciso 2019 ≤ (2m − 1)/5 < 2020, ou 10.095 ≤ 2m − 1 < 10.100. Servem m = 5048, 5049 e 5050: três valores.",
+   "C": "4 incluiria um valor fora da faixa: m = 5051 daria (2m − 1)/5 = 2020,2 e excluiria o 2020.",
+   "D": "5 passa do total. A faixa para 2m tem só cinco unidades, de 10.096 a 10.100, com três números pares.",
+   "E": "6 passa do total. Só m = 5048, 5049 e 5050 servem."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-9": {
+  "resposta": "A",
+  "motivos": {
+   "A": "No interior cabem 8 cubinhos vermelhos escondidos. Sobram 25 à vista: 24 nos centros das faces, com 1 face cada, e 1 numa aresta, com 2 faces. São 26 cm² de 96, ou 13/48.",
+   "B": "9/16 seriam 54 cm² vermelhos, bem mais que o mínimo de 26.",
+   "C": "25/64 divide os 25 vermelhos à vista pelos 64 cubinhos. A pergunta é sobre a área da superfície.",
+   "D": "21/32 seriam 63 cm² vermelhos, bem mais que o mínimo de 26.",
+   "E": "25/96 conta só uma face para cada vermelho à vista. Só há 24 lugares no centro das faces, e o 25º fica numa aresta, com 2 faces."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-10": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com 16 bolas, elas podem ser de várias cores.",
+   "B": "Com 23 bolas, ainda se pode ter, por exemplo, 15 vermelhas e 8 amarelas.",
+   "C": "46 é 30 + 16, mas ainda se pode ter as 30 brancas, pretas e azuis e só 16 divididas entre vermelhas e amarelas.",
+   "D": "No pior caso saem todas as 7 brancas, 10 pretas e 13 azuis, mais 15 vermelhas e 15 amarelas, num total de 60. A 61ª completa 16 da mesma cor.",
+   "E": "66 passa do mínimo: com 61 bolas a certeza já existe."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-11": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As raízes são π/6, π/2 e 5π/6. Somam 3π/2, e não 2π.",
+   "B": "Nenhuma combinação das raízes π/6, π/2 e 5π/6 dá 7π/4.",
+   "C": "Ou cos x = 0, com x = π/2, ou 3 sen x = 1 + sen x, com sen x = 1/2, x = π/6 e x = 5π/6. A soma é π/2 + π = 3π/2.",
+   "D": "Nenhuma combinação das raízes π/6, π/2 e 5π/6 dá 5π/4.",
+   "E": "π é a soma só de π/6 e 5π/6. Falta π/2, que se perde ao dividir a equação por cos x."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-12": {
+  "resposta": "C",
+  "motivos": {
+   "A": "4 conta só os pontos com o ângulo reto em A e em B. Faltam os que têm o ângulo reto em C.",
+   "B": "6 deixa de fora dois casos: há 4 pontos com ângulo reto em A ou B e 4 com ângulo reto em C.",
+   "C": "A área 24 pede altura 4 em relação a AB. Com ângulo reto em A há 2 pontos, e em B, mais 2. Com ângulo reto em C, ele fica na circunferência de raio 6, que corta as retas a 4 cm de AB em 4 pontos. São 8.",
+   "D": "Há só duas retas a 4 cm de AB, com 4 pontos em cada. O total é 8, e não 10.",
+   "E": "Seriam 6 pontos em cada reta a 4 cm de AB. São só 4 em cada uma."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-13": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Fazem as duas disciplinas 75% de 48 = 36 alunos. Dos 60 de Cálculo, 60 − 36 = 24 não fazem Modelagem: 24/60 = 40%.",
+   "B": "50% seriam 30 alunos. Só 24 estão apenas em Cálculo.",
+   "C": "72% não corresponde aos dados. A fração dos que fazem as duas é 36/60 = 60%, e a dos que não fazem é 40%.",
+   "D": "36 é o número de alunos que fazem as duas disciplinas, e não a porcentagem pedida.",
+   "E": "25% é a chance de um aluno de Modelagem não fazer Cálculo. A pergunta é a contrária."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-14": {
+  "resposta": "D",
+  "motivos": {
+   "A": "1010 conta só metade dos números. Os pares que não são potência de 2 também dão f ímpar.",
+   "B": "2007 descontaria 13 números. Só 11 potências de 2 vão até 2020.",
+   "C": "2008 descontaria 12 números. As potências de 2 até 2020 vão de 1 a 1024, e são 11.",
+   "D": "f(2n) tem a mesma paridade de f(n), e f(2n + 1) é sempre ímpar. Só dá par quando x é potência de 2, a partir de f(1) = 0. São 11 potências até 1024, e 2020 − 11 = 2009.",
+   "E": "2010 descontaria 10 números. Falta contar o 1 = 2⁰, que também dá f par."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-15": {
+  "resposta": "E",
+  "motivos": {
+   "A": "5! conta só a ordem das vogais entre si, sem a posição das minúsculas e maiúsculas.",
+   "B": "10!/(5!5!) conta as maneiras de escolher 5 posições entre 10, e não a ordem das letras.",
+   "C": "10!/(2!5!) não corresponde às restrições. São cinco pares, e cada um divide o total por 2.",
+   "D": "10!/5! dividiria por 120. As cinco condições dividem o total por 2⁵ = 32.",
+   "E": "Há 10! ordens. Em cada par, a minúscula vem antes da maiúscula em metade delas. São cinco pares independentes: 10!/(2!)⁵."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-16": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A revolta reclamava do monopólio da Companhia de Comércio do Maranhão e da falta de mão de obra, e não de impostos sobre manufaturas.",
+   "B": "Quilombolas e ataques indígenas não foram o estopim da revolta.",
+   "C": "Os colonos queriam escravizar indígenas e entraram em choque com os jesuítas, que se opunham a isso. Os rebeldes chegaram a expulsá-los.",
+   "D": "A Inquisição não foi o motivo da revolta.",
+   "E": "A sede do governo em Salvador não motivou o levante. O Maranhão era, aliás, um Estado separado do Brasil."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-17": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A conquista não se explica só por fragilidade sanitária. As doenças foram trazidas pelos europeus e se somaram a outros fatores.",
+   "B": "O relato descreve a epidemia que matou muitos astecas. Ela se somou às alianças dos espanhóis com povos rivais e às armas.",
+   "C": "A epidemia se espalhou com a chegada dos europeus, e não por um plano de guerra bacteriológica.",
+   "D": "Não existe superioridade étnica ou racial. Isso é ideologia, e não explicação histórica.",
+   "E": "A conquista foi violenta e acabou com a independência asteca."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-18": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Os cercamentos, que vinham desde o século XVI, tiraram camponeses das terras e formaram mão de obra e capital para as fábricas inglesas.",
+   "B": "Mercantilismo e livre comércio são opostos: o primeiro defende a intervenção e o protecionismo do Estado.",
+   "C": "A posição insular e a marinha ajudaram, mas não explicam a Revolução sozinhas. A transformação agrária foi decisiva.",
+   "D": "O ensino público universal só chegou à Inglaterra no fim do século XIX, depois da Revolução.",
+   "E": "A Revolução não veio da exportação de produtos agrícolas para manufaturas de outros países."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-19": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A carta mostra racismo no esporte, e não a continuação da escravidão.",
+   "B": "Não houve programa de inclusão após a abolição. A própria exigência da liga mostra exclusão.",
+   "C": "A liga exigia excluir atletas negros, trabalhadores e analfabetos. Isso mostra que o preconceito seguia forte 36 anos depois da abolição.",
+   "D": "A carta não compara o Rio com outras cidades.",
+   "E": "O episódio mostra o contrário: o futebol também tinha preconceito racial e social."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-20": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A frase \"os homens nascem e permanecem livres e iguais em direitos\" abre a Declaração de 1789. Os direitos naturais e imprescritíveis são ideia do Iluminismo.",
+   "B": "A Declaração americana é de 1776, anterior à Constituição francesa, que não poderia influenciá-la.",
+   "C": "A República francesa foi proclamada em 1792. O texto citado é de 1789.",
+   "D": "A Declaração é de 1789, anterior ao Terror, e defende a propriedade. Não é socialista.",
+   "E": "A Declaração é um texto leigo, baseado em direitos naturais, e não na Bíblia."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-21": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A II e a III também estão certas, como mostram o recuo da mEc e a chegada da Pa no mapa de inverno.",
+   "B": "A III também está certa: a massa polar chega ao Centro-Oeste no inverno, com chuvas curtas e depois tempo seco e frio.",
+   "C": "A II também está certa: com o recuo da mEc, a mTa chega já seca ao interior.",
+   "D": "A I também está certa: a mEc quente e úmida se expande no verão e traz chuvas de convecção.",
+   "E": "As três estão certas: no verão a mEc traz chuva, depois a mTa chega seca, e no inverno a polar traz chuva rápida e queda da temperatura."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-22": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A afirmação é correta: a área é cultivada por poucos anos e descansa por muito mais tempo.",
+   "B": "A afirmação é correta: a prática aparece entre as causas do desmatamento, mas por trás dela há causas políticas e sociais.",
+   "C": "É a incorreta: a mata que volta depois do pousio é secundária. Ela não recupera logo a riqueza nem a mesma composição da floresta primária.",
+   "D": "A afirmação é correta: com pouca gente e pousio longo, a mata tem tempo de se refazer.",
+   "E": "A afirmação é correta: as cinzas dão nutrientes a solos em geral pobres."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-23": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A afirmação é correta: dívida externa, fuga de capitais e inflação alta marcaram a \"década perdida\".",
+   "B": "A afirmação é correta: o Plano Real derrubou a inflação, e houve abertura comercial e privatizações.",
+   "C": "A afirmação é correta: a demanda da China por commodities puxou o crescimento.",
+   "D": "É a incorreta: a crise de 2008 reduziu o crédito e tirou capital do país. O PIB brasileiro caiu em 2009, em vez de acelerar.",
+   "E": "A afirmação é correta para a banca: a recessão de 2014 a 2016 veio com desequilíbrio das contas públicas e crise política."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-24": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Os cinco países reduziram a pobreza nas últimas décadas, mas seguem com desigualdade alta, como no Brasil e na África do Sul.",
+   "B": "A educação básica não chega a toda a população em idade escolar em todos eles, e nem todos são democracias.",
+   "C": "O crescimento de China e Índia, por exemplo, veio com forte poluição. Não segue de modo geral um modelo sustentável.",
+   "D": "Rússia e China têm natalidade baixa. As altas taxas não são comuns aos cinco.",
+   "E": "A renda por pessoa desses países é média, e a da Índia é baixa, bem abaixo da dos países ricos."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-25": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A II também está certa: o conceito é usado para falar de identidades que não dependem da nação e do desgaste das fronteiras.",
+   "B": "A I está certa, porque empresas e fluxos se descolam de um lugar fixo. A II também, porque as identidades e o poder se desligam do território do Estado.",
+   "C": "A III está errada: ampliar a soberania sobre um território é reforçar o laço com ele, o contrário de desterritorializar.",
+   "D": "A III está errada, e falta a I.",
+   "E": "A III está errada: descreve a expansão territorial do Estado, e não a perda do vínculo com o território."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-26": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A interrupção do fluxo de insumos afeta a oferta, e não a demanda.",
+   "B": "A falta de insumos atinge a produção (oferta), a queda das bolsas atinge as finanças, e a perda de renda das famílias reduz o consumo (demanda).",
+   "C": "A interrupção de insumos não é um efeito financeiro, e sim de oferta.",
+   "D": "A queda das ações é um efeito financeiro, e não de demanda.",
+   "E": "A primeira é de oferta e a segunda é de finanças. A ordem está trocada."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-27": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A II e a III também estão certas: houve concentração de poder na Hungria e nas Filipinas e limites a protestos na Europa.",
+   "B": "A I e a III também estão certas, pois tratam de medidas adotadas nos Estados Unidos e na Europa.",
+   "C": "A II também está certa: Orbán e Duterte ganharam poderes excepcionais na pandemia.",
+   "D": "A I também está certa: os Estados Unidos tiveram confinamento e uso de dados de movimentação.",
+   "E": "As três mostram como a pandemia levou governos a restringir direitos: confinamento e dados nos Estados Unidos, poderes excepcionais na Hungria e nas Filipinas e limites a manifestações na Europa."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-28": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A Casa da Moeda fabrica o dinheiro impresso (V). O BNDES é banco de desenvolvimento, e não comercial (F). O Conselho Monetário Nacional formula a política da moeda e do crédito (V).",
+   "B": "A segunda é falsa: o BNDES é um banco público de desenvolvimento, voltado sobretudo a projetos de empresas brasileiras. A terceira é verdadeira.",
+   "C": "A primeira é verdadeira e a segunda é falsa. A ordem está invertida.",
+   "D": "A primeira é verdadeira, e a segunda é falsa.",
+   "E": "A segunda é falsa: o BNDES não é banco comercial e tem como foco o desenvolvimento do Brasil."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-29": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A III também está certa: movimentos que não se encaixam nos dois polos perdem espaço.",
+   "B": "A I está errada: essa direita se apresentou contra a \"velha política\" e as instituições, e não junto delas.",
+   "C": "A I está errada, porque a direita mais radical prosperou com o discurso antissistema.",
+   "D": "A II está certa, porque a esquerda passou a defender as instituições. A III também, porque a divisão em dois polos tira espaço de movimentos comunitários e territoriais.",
+   "E": "A I está errada: associa a direita à \"velha política\", que ela dizia combater."
+  },
+  "em": "2026-12-28"
+ },
+ "v144-30": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A II e a III também estão certas: as duas obras falam de solidão urbana e mostram pessoas anônimas.",
+   "B": "A III também está certa: as figuras são anônimas, em gestos comuns, e passam desolação.",
+   "C": "A II também está certa: as obras mostram o lado oposto do progresso, o isolamento na cidade.",
+   "D": "A I também está certa: a luz das janelas no escuro leva o olhar para dentro dos apartamentos.",
+   "E": "As três valem para as duas obras: janelas iluminadas na noite, solidão na cidade e pessoas anônimas em gestos comuns."
+  },
+  "em": "2026-12-28"
+ }
+}

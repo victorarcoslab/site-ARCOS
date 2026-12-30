@@ -1,0 +1,915 @@
+{
+ "84cd04d89c4c-1": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A democracia não impede tratar grupos de forma diferente quando há motivo justo.",
+   "B": "Igualdade não é tratar todos de modo idêntico. Quem está em desvantagem pode precisar de apoio maior.",
+   "C": "A União não é livre para escolher sem critério. Ela precisa justificar a escolha.",
+   "D": "Certa. A escolha não pode ser arbitrária, mas compensar grupos historicamente excluídos promove a igualdade real.",
+   "E": "Representar toda a população não impede políticas voltadas a grupos específicos."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-2": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Essa justiça não apaga o passado. Ela busca revelar a verdade.",
+   "B": "Certa. Ela repara a vítima, pacifica a sociedade e garante o direito à memória, para que os fatos não se repitam.",
+   "C": "O foco é reparar violações de direitos, e não suprir carências para o desenvolvimento.",
+   "D": "Os objetivos coletivos são essenciais, como a verdade e a memória.",
+   "E": "Ela valoriza a memória. O direito ao esquecimento vai no sentido contrário."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-3": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Segundo o texto, os antigos exerciam o poder de forma direta, em praça pública. A representação não cabia nesse modelo.",
+   "B": "Para os modernos, os direitos do indivíduo vêm primeiro.",
+   "C": "Para os modernos, a liberdade individual é a principal. A política serve para garanti-la.",
+   "D": "Os antigos aceitavam a sujeição completa do indivíduo ao conjunto, como diz o texto.",
+   "E": "Os antigos não buscavam direitos individuais. Só os modernos o fazem."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-4": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A divisão entre governo e oposição afeta também o Executivo, que depende de apoio para governar.",
+   "B": "O conflito entre os blocos faz parte da governabilidade. Ela não vem só da divisão de competências.",
+   "C": "Certa. A formação e a força dos blocos moldam a relação entre os Poderes. Se o governo cresce demais, o controle pode enfraquecer.",
+   "D": "As alianças da eleição não uniformizam os interesses depois dela. O apoio é negociado durante o governo.",
+   "E": "João diz justamente que a divisão entre os blocos influencia o controle."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-5": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto diz que as duas liberdades nem sempre andam juntas. Não é contradição.",
+   "B": "Certa. Mesmo com direitos fundamentais escritos, a maioria pode oprimir a minoria. A proteção pode falhar na prática.",
+   "C": "Democracia não garante, por si só, liberdade, igualdade e solidariedade efetivas.",
+   "D": "O texto alerta que a maioria pode ser tirana. O pleno desenvolvimento da pessoa não é automático.",
+   "E": "Ter separação de poderes e direitos no papel não assegura que eles sejam cumpridos."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-7": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O impacto só pode ser medido depois que a política produz efeitos. Antes disso, só há estimativas.",
+   "B": "A árvore do problema mostra causas e consequências. Não mede eficiência econômica.",
+   "C": "Certa. O monitoramento acompanha a execução o tempo todo. A avaliação julga resultados e valor. Podem ocorrer juntos, mas são diferentes.",
+   "D": "A comparação com outras políticas é útil, mas a justificativa dada não trata da eficiência operacional.",
+   "E": "O TCU participa, mas não é o único. Outros órgãos também avaliam a governança."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-8": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Os ministérios podem trabalhar juntos sem uma lei específica para cada caso.",
+   "B": "Órgãos transversais, como os de mulheres e de igualdade racial, ajudam a levar o tema a todo o governo.",
+   "C": "Quando as pautas entram na agenda, a transversalidade fica ainda mais necessária.",
+   "D": "Certa. Capacitar agentes e criar mecanismos de gestão entre ministérios leva o tema para todas as áreas.",
+   "E": "Ouvir a sociedade não substitui o diálogo entre os órgãos do governo."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-9": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A transformação é gradual, com etapas e prioridades.",
+   "B": "Nenhum sistema garante proteção total. A lei também prevê dados abertos.",
+   "C": "Certa. A lei do governo digital busca facilitar o contato com o cidadão e a troca de dados entre órgãos.",
+   "D": "A regra é a transparência, e não o sigilo.",
+   "E": "O esperado é o ganho de eficiência, e não o prejuízo."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-10": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O comitê acompanha e monitora. Quem executa são os órgãos responsáveis.",
+   "B": "Ser intersetorial significa justamente reunir representantes de vários ministérios.",
+   "C": "Certa. Por ser nacional, o comitê pode recomendar medidas a estados e municípios, sem obrigá-los.",
+   "D": "O comitê não escolhe quem recebe a política. Seu papel é acompanhar e propor.",
+   "E": "A sociedade civil participa do comitê, inclusive com representantes da população em situação de rua."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-11": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A I e a III são falsas. O sigilo é a exceção, e não a regra.",
+   "B": "A I é falsa. As informações pessoais podem ser pedidas ao poder público pelo próprio titular e, em certos casos, por terceiros.",
+   "C": "Certa. Só a II está correta: a autoridade avalia o caso e classifica dentro dos critérios da Lei de Acesso à Informação.",
+   "D": "As duas são falsas. A lei dá acesso como regra e trata das informações pessoais que estão com o Estado.",
+   "E": "A III é falsa. A regra é a publicidade, e o pedido não precisa de justificativa."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-12": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Pedro ainda tem caminhos dentro da administração, antes ou além da Justiça.",
+   "B": "Além do recurso, ele pode pedir reconsideração a quem decidiu.",
+   "C": "Certa. A Lei nº 8.112/1990 permite um pedido de reconsideração, que não pode ser renovado, e recursos contra as decisões seguintes.",
+   "D": "O recurso não exige provar ilegalidade ou abuso. Basta discordar da decisão.",
+   "E": "O pedido de reconsideração só pode ser feito uma vez."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-13": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A filiação a sindicato é dado pessoal sensível. Não deve ser divulgada.",
+   "B": "A sanção de demissão ou de cassação também é pública. Consta do cadastro de expulsões.",
+   "C": "Certa. O salário é pago com dinheiro público, e a punição interessa à sociedade. Já a filiação sindical é protegida.",
+   "D": "A filiação sindical não pode ser publicada sem consentimento.",
+   "E": "A remuneração deve ser divulgada, como já decidiu o STF, e a filiação, não."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-14": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Limitar atividades paralelas, exigir declaração de bens e melhorar a quarentena ajudam a evitar conflito de interesses.",
+   "B": "Existe um sistema de gestão da ética, com a Comissão de Ética Pública, que acompanha as comissões dos órgãos.",
+   "C": "Os órgãos podem ter códigos próprios, além do código geral.",
+   "D": "Mentoria e desenvolvimento ajudam a formar uma cultura íntegra. Têm relação, sim.",
+   "E": "A formação em ética deve ser contínua e alcançar todos, e não só os novos."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-15": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Equidade não é proteger agentes públicos de responsabilização. É tratar as partes interessadas de forma justa.",
+   "B": "Prestar contas não depende de cobrança. E a confiabilidade reduz a insegurança do cidadão.",
+   "C": "Os programas de integridade devem se adaptar aos riscos e ao contexto de cada órgão.",
+   "D": "A capacidade de resposta também se liga à participação, porque depende de ouvir a sociedade.",
+   "E": "Certa. Quando os interessados participam de verdade, as decisões consideram mais pontos de vista e ficam mais justas."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-16": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A acessibilidade é um direito. Não depende de provar prejuízo.",
+   "B": "Mandar Mariana para outro município não é alternativa razoável. Cria mais uma barreira.",
+   "C": "Prédios antigos também precisam ser adaptados.",
+   "D": "O direito não depende de aviso prévio. O prédio deve estar pronto para receber todos.",
+   "E": "Certa. A Convenção obriga o Estado a garantir acessibilidade e adaptações razoáveis, para que a pessoa exerça seus direitos em igualdade."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-17": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O STF decidiu, em 2018, que a cirurgia não é necessária.",
+   "B": "O nome e o sexo podem ser alterados no registro. O direito vai além do nome social.",
+   "C": "A mudança pode ser feita direto no cartório, sem juiz.",
+   "D": "Certa. Pela decisão do STF e pelas regras do CNJ, basta a autodeclaração da pessoa no cartório.",
+   "E": "Não se exigem laudos. A identidade é declarada pela própria pessoa."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-18": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A comunidade não precisa de vínculo com entidade cultural para ter acesso às políticas.",
+   "B": "A educação quilombola não depende da terra já regularizada.",
+   "C": "O objetivo é respeitar a identidade da comunidade, e não assimilá-la.",
+   "D": "Existem diretrizes federais de saúde para a população negra e quilombola no SUS.",
+   "E": "Certa. A Constituição garante a propriedade das terras. A Fundação Palmares certifica a comunidade, e o Incra faz a titulação."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-19": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O gênero é só um dos fatores. Sozinho, não explica a trajetória.",
+   "B": "A raça também conta, mas junto com outros fatores.",
+   "C": "A idade em que começou a trabalhar mostra a vulnerabilidade, mas não é a causa central.",
+   "D": "A classe social pesa, mas não atua sozinha.",
+   "E": "Certa. Joana é mulher, negra e pobre. Os três fatores se somam e aumentam a desigualdade."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-20": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A Lei Maria da Penha vale também para relações entre mulheres.",
+   "B": "Controlar o dinheiro da companheira e exigir justificativa para cada gasto é violência patrimonial.",
+   "C": "Certa. Empurrões são violência física; humilhações e ameaças, psicológica; e o controle do dinheiro, patrimonial.",
+   "D": "A proteção alcança mulheres trans, como já decidiu o STJ.",
+   "E": "A violência psicológica não depende de diagnóstico médico."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-21": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Os sistemas estruturantes podem ser usados também por outros órgãos e poderes, por acordo.",
+   "B": "Certa. Eles reúnem em plataformas comuns, sob um órgão central, a gestão de pessoal do governo federal.",
+   "C": "Nem todos os entes da administração indireta são obrigados a aderir.",
+   "D": "O foco é a gestão de pessoas, e não a correspondência entre gastos e dotações.",
+   "E": "São sistemas de tecnologia para gestão de pessoal, e não projetos conjuntos entre órgãos."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-22": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O art. 165, § 14, da Constituição permite que a lei orçamentária anual traga previsão de despesas para exercícios seguintes.",
+   "B": "O plano plurianual também prevê o projeto, mas não é o único lugar possível.",
+   "C": "A lei de diretrizes orçamentárias define metas e prioridades. Não é a única a tratar do tema.",
+   "D": "Créditos adicionais servem para despesas não previstas ou insuficientes. Aqui a despesa já é conhecida.",
+   "E": "Não há essa proibição desde a mudança constitucional de 2019."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-23": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A campanha era informativa e sem promoção pessoal. Não fere a moralidade.",
+   "B": "Divulgar política pública é permitido e até necessário.",
+   "C": "Certa. O art. 37, § 1º, da Constituição permite publicidade educativa e informativa, sem promoção pessoal. O objetivo era informar os beneficiários.",
+   "D": "Não havia nome nem imagem do gestor em destaque. A impessoalidade foi respeitada.",
+   "E": "O gestor não tem plena liberdade. A publicidade deve seguir os limites da Constituição."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-24": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Além de direção, eles servem também para chefia e assessoramento.",
+   "B": "Cargo em comissão pode ser ocupado por pessoa de fora. Só a função de confiança é exclusiva de servidor efetivo.",
+   "C": "Certa. O art. 37, V, da Constituição manda a lei fixar os casos, condições e percentuais mínimos para servidores de carreira.",
+   "D": "É o contrário: a função de confiança só pode ser exercida por servidor efetivo.",
+   "E": "Essa preferência estava no texto original de 1988. A Emenda nº 19 a trocou pelo percentual mínimo."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-25": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A sustentabilidade também vale para as contas públicas.",
+   "B": "Certa. Dívida sustentável é a que caminha para os limites da lei. A Constituição, no art. 163, VIII, prevê regras sobre isso.",
+   "C": "A Constituição prevê, sim, a sustentabilidade da dívida desde 2021.",
+   "D": "A sustentabilidade limita a escolha do governo, mas não a elimina.",
+   "E": "Mais dívida reduz recursos para políticas públicas. Crédito adicional não resolve isso, pois também precisa de recursos."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-26": {
+  "resposta": "C",
+  "motivos": {
+   "A": "No programa de gestão federal, é o participante quem providencia e paga a estrutura no teletrabalho.",
+   "B": "O regime pode ser parcial ou integral, e o controle é por entregas, e não por tempo.",
+   "C": "Certa. O teletrabalho só cabe quando a atividade permite e o serviço não é prejudicado.",
+   "D": "O acordo é entre as duas partes, e não unilateral. E não se exige um aplicativo específico.",
+   "E": "A avaliação continua. O desempenho é medido pelas entregas."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-27": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O modelo híbrido alterna dias na organização e dias fora dela.",
+   "B": "No remoto, todo o trabalho é feito fora da organização.",
+   "C": "Síncrono quer dizer ao mesmo tempo. Não trata do lugar.",
+   "D": "Assíncrono quer dizer em horários diferentes. Também não trata do lugar.",
+   "E": "Home office é trabalhar de casa. Não prevê a alternância."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-28": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O prompt é o comando que se dá à IA para dizer o que ela deve fazer.",
+   "B": "Big data é um conjunto enorme de dados.",
+   "C": "Helpdesk é um serviço de suporte ao usuário.",
+   "D": "Low-code é um modo de criar programas com pouco código.",
+   "E": "O corretor só aponta erros. Aqui a IA reescreveu o texto a partir de um comando."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-29": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O orquestrador gerencia e agenda vários robôs. José só dá um clique para iniciar a tarefa.",
+   "B": "Certa. O robô assistido trabalha ao lado da pessoa e depende dela para começar.",
+   "C": "O robô não assistido roda sozinho, sem alguém iniciar.",
+   "D": "Modelo de imagem serve para gerar ou reconhecer imagens.",
+   "E": "No aprendizado de máquina, o sistema aprende com dados. Aqui ele só repete passos programados."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-30": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O trabalho é de atendimento e decisão. Modelos de imagem não tratam desse risco.",
+   "B": "Deixar a decisão toda para a máquina aumenta o risco.",
+   "C": "Certa. A IA ajuda, mas pode errar. Pedro deve revisar o resultado e responder pela decisão.",
+   "D": "A técnica usada não elimina o risco de erro.",
+   "E": "O controle de acesso protege o sistema, mas não garante uma boa decisão."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Esperar a falha custaria R$ 200 mil de reparo e mais dez dias parado.",
+   "B": "A corretiva é feita depois da falha. Aqui a falha ainda não ocorreu.",
+   "C": "Certa. Vibração, temperatura e partículas de metal mostram desgaste. Agir agora custa R$ 45 mil e dois dias, bem menos que a falha.",
+   "D": "Só monitorar não impede a quebra, que já dá sinais claros.",
+   "E": "Noventa dias é tempo demais para uma máquina já fora do limite seguro."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-32": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O ganho de resistência depois de 28 dias é pequeno. Não se pode contar com ele para seguir a obra.",
+   "B": "Reforçar sem reavaliar e sem parar as atividades mantém o risco.",
+   "C": "Ensaiar elementos futuros não resolve o problema dos pilares já feitos.",
+   "D": "Trocar só alguns pilares sem estudar toda a estrutura é arriscado.",
+   "E": "Certa. O concreto tem 18 MPa, e o projeto pedia 25 MPa. É preciso evitar novas cargas e reavaliar a estrutura inteira."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A II também está correta: o contexto inclui fatores internos, externos e partes interessadas.",
+   "B": "A I é falsa. O risco inerente é 8 × 8 = 64, e o residual é 64 × 0,6 = 38,4.",
+   "C": "A I é falsa, pois o resultado é 38,4, e não 48. E faltou a II.",
+   "D": "Certa. A II e a III estão corretas. A bow tie mostra causas de um lado, consequências do outro e os controles entre eles.",
+   "E": "A I tem erro de conta: 64 × (1 − 0,4) dá 38,4 pontos."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-34": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com 52 Hz, a reatância do capacitor seria de cerca de 4,8 Ω, e a corrente ficaria abaixo de 20 A.",
+   "B": "Certa. A impedância é 130 ÷ 20 = 6,5 Ω. A reatância é √(6,5² − 5,2²) = 3,9 Ω. Então f = 1 ÷ (2π · C · 3,9) ≈ 64 Hz.",
+   "C": "Com 72 Hz, a reatância cairia para cerca de 3,5 Ω, e a corrente passaria de 20 A.",
+   "D": "Com 114 Hz, a reatância seria de cerca de 2,2 Ω, longe dos 3,9 Ω necessários.",
+   "E": "128 Hz é o dobro do valor correto. A reatância cairia à metade."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-35": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A temperatura muda a capacidade do cabo. As condições não são iguais.",
+   "B": "Certa. No calor, o cabo dissipa menos e conduz menos corrente com segurança. Para a mesma corrente, precisa de seção maior.",
+   "C": "O XLPE suporta mais calor, mas não é obrigatório.",
+   "D": "O EPR também é uma opção, e não uma exigência.",
+   "E": "O PVC é o que suporta menos temperatura. Não há motivo para exigi-lo."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-37": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Primeiro vêm os estudos preliminares (II), depois o diagnóstico e as alternativas (IV), a coleta em campo (V), as obras e custos (III) e a análise econômica (I).",
+   "B": "A análise econômica (I) consolida tudo. Não pode vir antes dos custos (III).",
+   "C": "A fase I é a última, porque depende das etapas anteriores.",
+   "D": "Não dá para definir obras e custos (III) antes de levantar os dados.",
+   "E": "A III não pode ser a primeira fase. Ela depende dos dados e das alternativas."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-39": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Com o valor de junho de 2024 como base, aplicam-se os índices de julho a maio, um sobre o outro. O fator é cerca de 1,06176, o que dá R$ 212.351,69.",
+   "B": "Esse valor soma todos os percentuais, inclusive o de junho, sem multiplicar um sobre o outro.",
+   "C": "Esse valor inclui a variação de junho. Mas o preço já é o de junho.",
+   "D": "O valor passa do acumulado dos índices da tabela, mesmo incluindo junho.",
+   "E": "O reajuste seria de mais de 8%, bem acima do acumulado da tabela."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-40": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O valor fica abaixo da soma. Só a tela e a mão de obra já dão R$ 134,50, e o mourão soma mais R$ 26,00.",
+   "B": "Faltam R$ 26,00, que é o custo do mourão (0,5 × R$ 52,00).",
+   "C": "A soma correta é maior. Algum insumo ficou de fora.",
+   "D": "Certa. A mão de obra custa R$ 50,50 e os materiais, R$ 124,02. O total é R$ 174,52.",
+   "E": "O valor passa da soma de todos os insumos."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O X vale R$ 3.240,00 e o XVIII, R$ 8.872,50. São itens pequenos.",
+   "B": "Certa. VI, XX, XXIII e XIV somam R$ 497.400,00, quase 80% do total. O limite de 80% é R$ 498.400,00.",
+   "C": "O XV vale só R$ 1.260,00. Está na classe C.",
+   "D": "O XVI, de R$ 34.300,00, passa do limite de 80%. E faltou o XXIII, que é maior.",
+   "E": "Faltou o XIV. Com ele, a soma ainda fica dentro dos 80%."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-42": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Vence o menor preço válido, e não o mais próximo do orçamento.",
+   "B": "Certa. Em obras, propostas abaixo de 75% do orçamento são inexequíveis. O limite é R$ 397.500,00, e III e IV ficam abaixo dele.",
+   "C": "A proposta III, de R$ 365.300,00, também está abaixo de R$ 397.500,00.",
+   "D": "A proposta IV é inexequível, e o preço baixo não gera dispensa de licitação.",
+   "E": "Preço acima do orçamento é motivo de desclassificação, e não de vitória."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-43": {
+  "resposta": "E",
+  "motivos": {
+   "A": "As praias são de uso comum do povo, com acesso livre. A indústria não pode restringi-lo.",
+   "B": "Além de reparar o dano, o causador sofre as penalidades previstas em lei.",
+   "C": "O caso é de impacto significativo. O estudo e o relatório são exigidos.",
+   "D": "A lei prevê, sim, a criação de unidades de conservação na zona costeira.",
+   "E": "Certa. A Lei nº 7.661/1988 exige o EIA/RIMA no licenciamento, obriga a reparar o dano e manda comunicar as sentenças ao CONAMA."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-45": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A titulação é gratuita e definitiva. Não é concessão paga.",
+   "B": "Não há arrendamento nem taxa anual.",
+   "C": "O título é coletivo, e não individual, e não tem prazo de validade.",
+   "D": "Certa. O decreto prevê título coletivo, sem divisão em partes, que não pode ser vendido, penhorado nem perdido com o tempo.",
+   "E": "O caso é de comunidade quilombola. A usucapião urbana é outro instituto, com regras próprias."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-46": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Além da área dos lotes, falta infraestrutura: esgoto e drenagem.",
+   "B": "O empreendimento tem falhas. Não pode ser aprovado como está.",
+   "C": "A lei fala em águas pluviais, e não fluviais. E faltaria ainda o esgoto.",
+   "D": "Faltaria também a drenagem das águas da chuva, ainda mais em terreno que inunda.",
+   "E": "Certa. O mínimo da lei é 125 m² por lote, e a infraestrutura básica deve incluir esgoto e drenagem da chuva, mesmo em zona de interesse social."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-47": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A criação não cabe à União, e sim ao estado.",
+   "B": "Medida provisória federal não cria região metropolitana.",
+   "C": "Certa. O art. 25, § 3º, da Constituição dá aos estados o poder de criar regiões metropolitanas, por lei complementar.",
+   "D": "O município polo não pode criar a região sozinho. A competência é estadual.",
+   "E": "Os municípios não criam a região por acordo entre si. É preciso lei complementar do estado."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Esse valor usa a metade da distância. A diferença dos fios deve ser multiplicada por 100.",
+   "B": "A conta não corresponde à fórmula. O resultado correto é quase o dobro.",
+   "C": "Certa. A diferença entre os fios é 0,90 m. Então DH = 100 × 0,90 × 0,95 = 85,50 m.",
+   "D": "90 m seria a distância com a luneta na horizontal. Falta multiplicar por cos² α.",
+   "E": "O valor passa de 90 m. A inclinação reduz a distância, e não a aumenta."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Esse valor é menor que o original. Mas a escala atual é maior, e o desenho cresce.",
+   "B": "O resultado inverte a conta: 2,5 × 5 ÷ 6,5 = 1,92.",
+   "C": "Certa. No terreno, são 2,5 × 6.500.000 = 16.250.000 cm. Dividindo por 5.000.000, dá 3,25 cm.",
+   "D": "A conta foi invertida e ainda há erro de dez vezes.",
+   "E": "Há um erro de dez vezes. O valor correto é 3,25 cm."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-51": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O Plano Diretor é o instrumento básico, e não complementar.",
+   "B": "Certa. É a regra do art. 29 do Estatuto da Cidade: a alteração de uso do solo pode ser permitida com contrapartida.",
+   "C": "O plano deve englobar o município como um todo, e não em duas partes separadas.",
+   "D": "É o contrário: o plano plurianual e os orçamentos é que devem incorporar as diretrizes do Plano Diretor.",
+   "E": "O coeficiente básico pode ser único ou diferenciado, mas só para a zona urbana."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-52": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O levantamento deve ter georreferenciamento.",
+   "B": "A lei pede a planta do perímetro do núcleo informal, e não uma comparação entre dois núcleos.",
+   "C": "Certa. O art. 35 da lei exige essa proposta de soluções ambientais, urbanísticas e de reassentamento, quando for o caso.",
+   "D": "A lei pede projeto urbanístico e memoriais. Não exige projeto arquitetônico.",
+   "E": "O levantamento deve mostrar também as construções já existentes."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-53": {
+  "resposta": "E",
+  "motivos": {
+   "A": "\"Recursos hídricos\" não é um dos quatro serviços de saneamento básico.",
+   "B": "A adução pertence ao abastecimento de água, e a ordem também não confere.",
+   "C": "Drenagem urbana não faz parte do esgotamento sanitário.",
+   "D": "Adução de água não é manejo de águas da chuva. E recursos hídricos não são serviço de saneamento.",
+   "E": "Certa. Aduzir água bruta é parte do abastecimento de água potável. A drenagem está no manejo das águas pluviais urbanas."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-54": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A diretriz é a integração entre os modos de transporte, e não a distinção.",
+   "B": "A prioridade é dos não motorizados, como andar a pé e de bicicleta.",
+   "C": "Certa. É uma das diretrizes do art. 6º da lei: reduzir os custos ambientais, sociais e econômicos dos deslocamentos.",
+   "D": "A lei manda integrar também as políticas setoriais, como habitação e saneamento.",
+   "E": "A lei fala só do transporte público coletivo de passageiros. Não inclui o individual nem as cargas."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-56": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O estudo preliminar traz só as primeiras ideias. Não permite executar a obra.",
+   "B": "O anteprojeto ainda é anterior ao projeto básico. Falta muito detalhe.",
+   "C": "Voltar atrás sem necessidade atrasa o trabalho e as entregas já combinadas.",
+   "D": "Certa. A lei exige, como regra, o projeto executivo para fazer a obra. Ele traz todos os detalhes necessários.",
+   "E": "Completar o projeto durante a obra gera erros, aditivos e custos maiores."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-57": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O prédio tombado também deve ser acessível, mas com soluções que respeitem seu valor histórico.",
+   "B": "A acessibilidade precisa incluir a entrada e toda a circulação, e não só as áreas internas.",
+   "C": "A dificuldade técnica exige buscar alternativas. Não dispensa a adaptação.",
+   "D": "A entrada lateral é uma saída extrema. O certo é buscar primeiro o acesso principal.",
+   "E": "Trocar elementos originais pode descaracterizar o prédio protegido."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-58": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Dimensões só para o pedido imediato do cliente dificultam padronizar e adaptar depois.",
+   "B": "Perder compatibilidade entre os sistemas é o oposto da coordenação modular.",
+   "C": "Os vãos devem combinar com a estrutura. É isso que evita cortes e desperdício.",
+   "D": "A dimensão segue o módulo e a padronização, e não só a estética.",
+   "E": "Certa. O módulo básico é de 100 mm. Usá-lo faz as peças se encaixarem com menos perda."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-59": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A ART deve ser registrada antes ou no início da atividade, e não depois.",
+   "B": "O contrato particular não substitui a ART, que é obrigatória.",
+   "C": "Cada contrato precisa da sua ART. Não se juntam obras diferentes só por estarem no mesmo município.",
+   "D": "O número da ART é único e ligado a um contrato. Não pode ser reaproveitado.",
+   "E": "Certa. Entre as alternativas, é a que segue a regra: a responsabilidade por projeto e por execução deve ficar registrada em ART."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-60": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Condições do subsolo são assunto do projeto de engenharia.",
+   "B": "Certa. A norma do IPHAN exige, na avaliação de impacto, a proposta de Projeto Integrado de Educação Patrimonial.",
+   "C": "Circulação de veículos é tema de estudo de tráfego.",
+   "D": "Compensação ambiental é tratada pelo órgão ambiental. O IPHAN cuida dos bens culturais.",
+   "E": "A norma pede a análise dos bens culturais protegidos, e não das construções vizinhas em geral."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-61": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Deixar os conflitos para a construtora leva o problema para a obra, onde corrigir é mais caro.",
+   "B": "O modelo em três dimensões ajuda a ver as interferências antes da obra.",
+   "C": "Certa. Quanto mais cedo as equipes trabalham juntas, menos tubos, dutos e fios se chocam na obra.",
+   "D": "Projetistas isolados geram mais conflitos entre os projetos.",
+   "E": "Esperar a arquitetura ficar pronta deixa os conflitos para o fim, quando mudar é difícil."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-62": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A tensão média já é 6,25 kPa. A máxima não pode ser menor que ela.",
+   "B": "Essa seria a situação sem momento. O momento aumenta um lado e reduz o outro.",
+   "C": "A tensão mínima não chega a zero. Ela fica em 2,5 kPa.",
+   "D": "Certa. A média é 100 ÷ 16 = 6,25 kPa. O momento dá 40 ÷ (4³ ÷ 6) = 3,75 kPa. Somando e subtraindo: 10,0 e 2,5 kPa.",
+   "E": "A média entre os dois valores seria 8,75 kPa, e não 6,25 kPa."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-63": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com 8 cm, a tensão seria de mais de 150 MPa, muito acima do limite.",
+   "B": "Com 12 cm, a tensão chegaria a cerca de 69 MPa.",
+   "C": "Com 16 cm, a tensão ficaria perto de 39 MPa, ainda acima de 25 MPa.",
+   "D": "Certa. O momento máximo é 20 × 4 ÷ 4 = 20 kN·m. Fazendo 6M ÷ (b·h²) = 25 MPa, h² = 0,04 m² e h = 20 cm.",
+   "E": "Com 24 cm a viga resiste, mas não é a altura mínima."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-64": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A carga vertical dá −4 MPa. O momento na base é 1 × 3² ÷ 2 = 4,5 kN·m e dá ±8 MPa. O resultado é 4 e −12 MPa.",
+   "B": "A média desses valores é −2 MPa, mas a compressão da carga é de 4 MPa.",
+   "C": "Esses valores consideram só o momento. Falta a compressão da carga vertical.",
+   "D": "A média é positiva, como se a carga puxasse o pilar. Ela comprime.",
+   "E": "Os sinais estão trocados. A compressão aumenta o lado negativo."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-65": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O aço é dez vezes mais rígido. A área equivalente é 210 + 10 × 15 = 360 cm². O concreto fica com −10 MPa e o aço, com −100 MPa.",
+   "B": "Os materiais se deformam juntos, mas têm rigidez diferente. As tensões não são iguais.",
+   "C": "Os valores estão trocados. O aço, mais rígido, recebe a tensão maior.",
+   "D": "Os valores estão trocados, e a carga é de compressão, com sinal negativo.",
+   "E": "Os números estão certos, mas o sinal não. A carga comprime o pilar."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-66": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O RVT é o formato próprio do Revit. Não é aberto.",
+   "B": "O MVD define qual parte do modelo será trocada. Não é o formato do arquivo.",
+   "C": "O PDF é aberto, mas guarda documentos, e não o modelo da construção.",
+   "D": "Certa. O IFC é o formato aberto que permite trocar modelos BIM entre programas diferentes.",
+   "E": "O DOCX é formato de texto."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-67": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A falta de zinco costuma aparecer nas folhas novas, que ficam pequenas.",
+   "B": "A falta de cálcio atinge primeiro as partes novas, pois ele não se move na planta.",
+   "C": "O alumínio não é nutriente. Em excesso, é tóxico para a raiz.",
+   "D": "Certa. O nitrogênio se move das folhas velhas para as novas. Por isso, as velhas amarelam primeiro, e a planta cresce pouco.",
+   "E": "O hidrogênio vem da água. Não causa esse sintoma."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-68": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O silte tem partículas maiores, entre 0,002 mm e cerca de 0,05 mm.",
+   "B": "A areia tem grãos bem maiores e retém pouca água.",
+   "C": "Certa. Partículas menores que 0,002 mm são argila. Elas retêm muita água.",
+   "D": "Laminar é um tipo de estrutura do solo, e não de textura.",
+   "E": "Granular também descreve a estrutura, isto é, como as partículas se juntam."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-69": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Não é causada por vírus.",
+   "B": "Certa. O mal das folhas é causado por um fungo do gênero Microcyclus, hoje chamado Pseudocercospora ulei.",
+   "C": "Bactérias não são o agente dessa doença.",
+   "D": "Nematoides atacam principalmente as raízes.",
+   "E": "Protozoários não causam essa doença."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-70": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O valor é cem vezes menor que o correto.",
+   "B": "O valor é dez vezes menor. Houve erro na conversão das unidades.",
+   "C": "Certa. Cada centímetro vale 2,5 km. A área é 10 km × 25 km = 250 km², ou 25.000 hectares.",
+   "D": "O valor é o dobro do correto.",
+   "E": "O valor é quatro vezes maior que o correto."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-71": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A cessão é para o uso de espaços em águas da União. Não é o que autoriza a atividade do aquicultor.",
+   "B": "Certa. A Lei nº 11.959/2009 prevê a licença para o aquicultor, dada depois da análise dos requisitos.",
+   "C": "A permissão é usada em outros casos, como a de transferência de permissão de pesca para embarcações.",
+   "D": "A concessão trata da exploração por infraestrutura e de terrenos e águas públicas.",
+   "E": "A autorização se aplica a outras situações da lei, e não ao exercício comum da aquicultura."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-72": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O limite geral é de quatro módulos fiscais. Cinco ou seis passam do limite.",
+   "B": "Seis módulos também passam do limite de quatro.",
+   "C": "Não há mínimo de três módulos, e o máximo é quatro.",
+   "D": "Certa. A Lei nº 11.326/2006 fixa o limite de quatro módulos. No condomínio, o que conta é a parte de cada proprietário.",
+   "E": "A regra da fração é a mesma nas formas coletivas, mas o limite é quatro, e não seis."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-73": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Vender importado irregular tem multa de até R$ 100 mil, e dificultar a fiscalização, de até R$ 10 mil.",
+   "B": "A multa por misturar orgânicos e não orgânicos vai só até R$ 100 mil.",
+   "C": "Deixar de apresentar documentos tem multa de até R$ 20 mil.",
+   "D": "Usar equipamentos irregulares tem multa de até R$ 100 mil.",
+   "E": "Certa. O art. 94 do Decreto nº 6.323/2007 prevê multa de até R$ 1 milhão para esse caso. É a única da lista que permite uma multa de R$ 300 mil."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-74": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A autoridade que trata da construção é a marítima, e não a portuária.",
+   "B": "A cooperativa não está dispensada por esse motivo.",
+   "C": "Certa. A licença de construção é dada pela autoridade marítima, e antes é preciso a Permissão Prévia de Pesca.",
+   "D": "Não há dispensa para cooperativas em barco de médio porte de pesca comercial.",
+   "E": "O registro não substitui a Permissão Prévia de Pesca."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-76": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Se os critérios de desempate não resolvem, o sorteio define o escolhido de forma imparcial.",
+   "B": "A consulta pública não serve para escolher entre dois concorrentes empatados.",
+   "C": "Não há etapa de negociação para dividir a área.",
+   "D": "Ser cooperativa não garante a preferência depois de aplicados os critérios.",
+   "E": "A ANA cuida do uso da água. Não escolhe quem fica com a área."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-77": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O programa não mira a exportação, e sim a pesca artesanal.",
+   "B": "O critério é social, e não só técnico e econômico.",
+   "C": "O orçamento limita as ações, mas não é o fundamento da prioridade.",
+   "D": "Certa. O programa dá prioridade a territórios com mais pescadores e maior vulnerabilidade social.",
+   "E": "Atrair investimento externo não é o critério do programa."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-78": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A regra não libera o equipamento no mar.",
+   "B": "Certa. O Ministério da Pesca lista o slingshot entre os petrechos permitidos na pesca amadora, mas só em lagoas marginais.",
+   "C": "A condição é o local da pesca, e não o tipo de ponta do dardo.",
+   "D": "A permissão não depende de competição nem de fim científico.",
+   "E": "Quem organiza competições precisa de cadastro, mas isso não é a condição para usar o equipamento."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-79": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A LO é a última licença. Não pode ser obtida direto só com estudos prontos.",
+   "B": "A área já desmatada não dispensa a Licença Prévia, que avalia o local e a viabilidade.",
+   "C": "As medidas de controle precisam estar definidas para a Licença de Instalação.",
+   "D": "Certa. A operação só é liberada depois de verificado que as exigências das fases anteriores foram cumpridas.",
+   "E": "As licenças são pedidas por etapas. Não há obrigação de pedir as três juntas."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-80": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O licenciamento não depende de consulta ao CONAMA nem do aval dos três entes.",
+   "B": "O financiamento não substitui a licença. Aliás, o financiador deve exigi-la.",
+   "C": "Certa. A Lei nº 6.938/1981 exige licença para toda atividade que possa poluir, com ou sem apoio financeiro.",
+   "D": "A lei não prevê essa comissão tripartite.",
+   "E": "Não há exigência geral de audiência em todas as localidades nem de seguro ambiental."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-81": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O pagamento pelo uso não depende de dolo. Não é uma punição.",
+   "B": "A lei já prevê a contribuição. Não se exige decreto do presidente para cada caso.",
+   "C": "Certa. É o princípio do usuário-pagador, no art. 4º, VII, da lei: quem usa o recurso com fim econômico contribui, mesmo sem dano.",
+   "D": "A lei não exige estudo do IBAMA aprovado pelo CONAMA para isso.",
+   "E": "A contribuição vale para qualquer usuário com fim econômico, e não só para a atividade rural."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-82": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A política trata também de adaptação e de incentivo. Não depende de um limite de emissão.",
+   "B": "O Protocolo de Quioto é entre países. Município não adere a ele.",
+   "C": "Certa. A lei prevê crédito e outros incentivos para práticas sustentáveis, sem exigir emissão significativa.",
+   "D": "Ela alcança vários setores, inclusive o transporte.",
+   "E": "A lei não exige plano individual aprovado pelo ministério para participar."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-83": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Nenhuma mutilação é aceita, nem pequena. E a pintura também precisa de autorização.",
+   "B": "A autorização vale para reparar, pintar ou restaurar. A mutilação é sempre proibida.",
+   "C": "Certa. O art. 17 do decreto-lei proíbe destruir ou mutilar o bem em qualquer caso. Pintar e restaurar exigem autorização prévia.",
+   "D": "A pintura não é isenta de autorização, e a mutilação não pode ser autorizada.",
+   "E": "Não existe exceção para a mutilação."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-84": {
+  "resposta": "B",
+  "motivos": {
+   "A": "As formações geológicas não são obra da cultura. São patrimônio natural.",
+   "B": "Certa. Esculturas, conjuntos arquitetônicos e sítios arqueológicos são patrimônio cultural. Só as formações geológicas são patrimônio natural.",
+   "C": "Nem toda obra humana é patrimônio da humanidade, e os sítios arqueológicos são culturais.",
+   "D": "O sítio arqueológico guarda vestígios humanos. Não é formação espontânea da natureza.",
+   "E": "Os monumentos de escultura são obras humanas. Não pertencem ao patrimônio natural."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-85": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A definição de irrigação está certa, mas a ANA não conduz a Política Nacional de Irrigação.",
+   "B": "Certa. É a definição da lei do saneamento: drenar, transportar, deter ou reter para reduzir cheias, tratar e dar destino final à água da chuva.",
+   "C": "Muitos açudes são geridos por outros órgãos, como o DNOCS e os estados.",
+   "D": "O tratamento faz parte do manejo previsto em lei. Não se pode dizer que nunca ocorre.",
+   "E": "Os açudes são típicos de regiões com pouca chuva, como o semiárido."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-86": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A lei incentiva a participação dos catadores, com emprego, renda e inclusão social.",
+   "B": "A ordem está invertida. Primeiro vem não gerar, e a disposição final é a última.",
+   "C": "A lei manda acabar com os lixões. O destino correto é o aterro sanitário.",
+   "D": "A logística reversa envolve também distribuidores, comerciantes e consumidores, e ajuda a reduzir os resíduos.",
+   "E": "A responsabilidade também é dos consumidores. Eles não são só beneficiários."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-87": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É um dos objetivos da Lei nº 9.478/1997, incluído pela Lei do Combustível do Futuro, de 2024.",
+   "B": "A lei protege o consumidor quanto a preço, qualidade e oferta, mas não traz o trecho sobre o fim do governo.",
+   "C": "O combate à pobreza energética é importante, mas esse texto não está entre os objetivos da lei.",
+   "D": "Ampliar o acesso ao gás de cozinha é tema de programas próprios.",
+   "E": "A lei incentiva os biocombustíveis, mas não manda restringir a exportação."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-88": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A lei exige independência do transporte, mas a regulação cabe principalmente à ANP, e não ao ministério.",
+   "B": "A mudança foi a inversa: a concessão deu lugar à autorização.",
+   "C": "A lei buscou reduzir o domínio da Petrobras e abrir o acesso a outras empresas.",
+   "D": "A lei proíbe essa relação de controle entre transportadoras e empresas dos outros elos da cadeia.",
+   "E": "Certa. O transporte passou a ser por autorização, com contratação de capacidade por entrada e saída nos gasodutos."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-89": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O selo Procel indica os aparelhos elétricos que gastam menos energia.",
+   "B": "O selo Conpet indica eficiência em aparelhos a gás. É bom usá-los.",
+   "C": "Trocar aparelhos tão cedo gera gasto e lixo, sem garantir economia.",
+   "D": "A certificação do Inmetro trata sobretudo de segurança. Sozinha, não garante baixo consumo.",
+   "E": "O split, em geral, é mais eficiente que os modelos de janela."
+  },
+  "em": "2026-12-28"
+ },
+ "84cd04d89c4c-90": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com mais calor, os peixes ficam mais ativos e consomem mais oxigênio.",
+   "B": "Certa. A água turva barra a luz. Sem luz, o fitoplâncton faz menos fotossíntese e cresce menos.",
+   "C": "O vento agita a água e ajuda o oxigênio a entrar. Menos vento, menos oxigênio.",
+   "D": "Durante o dia, essas algas produzem oxigênio pela fotossíntese. O consumo ocorre à noite.",
+   "E": "As plantas submersas liberam o oxigênio na água, e não no ar."
+  },
+  "em": "2026-12-28"
+ }
+}

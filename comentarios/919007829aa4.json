@@ -1,0 +1,464 @@
+{
+ "919007829aa4-3": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Não é um monólogo. A autora fala com o leitor e o inclui, com \"não podemos\", \"gostaríamos\", \"não desperdicemos\".",
+   "B": "Certa. O texto usa palavras do dia a dia, como \"crush\" e \"pra valer\", e a primeira pessoa do plural, que aproxima o leitor.",
+   "C": "Errada. Há muita opinião, por exemplo sobre o governo e o consumo.",
+   "D": "Errada. O texto referencial só informa. Este traz sentimentos, opiniões e conselhos.",
+   "E": "Errada. A linguagem é pessoal e cheia de julgamentos."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-5": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. \"Infelizmente\" não diz quando algo ocorre.",
+   "B": "Errada. Advérbio de dúvida seria \"talvez\" ou \"possivelmente\".",
+   "C": "Certa. Na classificação tradicional, os advérbios terminados em \"-mente\", como \"infelizmente\", costumam entrar entre os de modo: \"de forma infeliz\".",
+   "D": "Errada. Intensidade seria \"muito\", \"pouco\", \"bastante\".",
+   "E": "Errada. Afirmação seria \"certamente\" ou \"sim\"."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-6": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. \"Haveremos\" é futuro do presente do indicativo.",
+   "B": "Certa. O imperfeito do subjuntivo tem a terminação \"-sse\": \"se nós houvéssemos\".",
+   "C": "Errada. \"Houvemos\" é pretérito perfeito do indicativo.",
+   "D": "Errada. \"Havemos\" é presente do indicativo.",
+   "E": "Errada. \"Houvermos\" é futuro do subjuntivo: \"quando nós houvermos\"."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-8": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. \"Está\" não tem objeto direto. \"Mais azul\" é uma característica do céu.",
+   "B": "Errada. Não há complemento com preposição.",
+   "C": "Errada. O verbo não pede nenhum objeto.",
+   "D": "Errada. O verbo intransitivo tem sentido completo sozinho. Aqui falta dizer como o céu está.",
+   "E": "Certa. \"Está\" liga o sujeito \"o céu\" à característica \"mais azul\". É verbo de ligação."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-9": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. As vírgulas isolam um trecho inteiro, não separam dois verbos.",
+   "B": "Errada. O núcleo do trecho é o substantivo \"evento\". Não é uma oração reduzida.",
+   "C": "Errada. Não há uma lista de itens.",
+   "D": "Certa. \"Evento transmitido ao vivo em 18 de abril\" explica o que é o One World. É um aposto, que fica entre vírgulas.",
+   "E": "Errada. Vocativo é um chamado, como em \"Maria, venha cá\". Não é o caso."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-11": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A soma dos quatro grupos dá 500. Não se conta ninguém duas vezes.",
+   "B": "Errada. 375 são só os que jogam alguma coisa. Faltam os 125 que não jogam.",
+   "C": "Errada. 425 deixa de fora os 75 que jogam somente vôlei.",
+   "D": "Errada. 300 soma apenas os 100 do futebol e os 200 dos dois esportes.",
+   "E": "Certa. Os grupos não se misturam: 75 + 100 + 200 + 125 = 500 alunos."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-12": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Negar só a primeira parte não nega a condicional.",
+   "B": "Errada. Isso não é a negação. Para negar \"se A, então B\", o A precisa ser verdadeiro.",
+   "C": "Certa. A negação de \"se A, então B\" é \"A e não B\": mora em São Paulo e não é paulista.",
+   "D": "Errada. Falta manter a primeira parte: Jorge mora em São Paulo.",
+   "E": "Errada. Negar as duas partes gera outra condicional, e não a negação."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-13": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 44 é o número de atletas de vôlei ou tênis, não a porcentagem.",
+   "B": "Certa. Tênis: 110 − 66 − 33 = 11. Vôlei ou tênis: 33 + 11 = 44. E 44 ÷ 110 = 0,40, ou 40%.",
+   "C": "Errada. 33 é o número de jogadores de vôlei, não uma porcentagem.",
+   "D": "Errada. 11 é o número de jogadores de tênis.",
+   "E": "Errada. 66 é o número de jogadores de futebol, que não entram na conta."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-14": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Se todos ali são felizes, nenhum pode ser mal-humorado.",
+   "B": "Errada. É o contrário: quem é mal-humorado com certeza não mora lá.",
+   "C": "Errada. Contraria as duas premissas juntas.",
+   "D": "Certa. Todos os habitantes são felizes, e nenhum mal-humorado é feliz. Logo, não há mal-humorados na cidade.",
+   "E": "Errada. Nada se diz sobre quem mora em outros lugares. Pode haver gente feliz fora dali."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-15": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A primeira parte está certa, mas a III é verdadeira, então Caio é colega de Clara.",
+   "B": "Errada. Como a II é falsa, Carlos é amigo de Caio e não é irmão de Clara.",
+   "C": "Errada. A condicional II só é falsa se a segunda parte for falsa: ele não é irmão de Clara.",
+   "D": "Certa. II falsa: Carlos é amigo de Caio e não é irmão de Clara. III verdadeira: Caio é primo de Charles e colega de Clara.",
+   "E": "Errada. A III é verdadeira com \"e\", então as duas partes são verdadeiras: Caio é primo de Charles."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-16": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A proibição repete a do art. 19 da Constituição: nenhum ente pode criar distinções entre brasileiros nem preferências entre si.",
+   "B": "Errada. Dar acesso à cultura, à educação e à ciência é dever do Município, não proibição.",
+   "C": "Errada. Preservar florestas, fauna e flora também é tarefa do Município.",
+   "D": "Errada. Organizar a defesa civil é uma ação esperada do Município.",
+   "E": "Errada. Fomentar a produção e o abastecimento é competência comum dos entes."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-17": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Diferença de tributo por causa da origem ou destino do bem é proibida, e não uma competência.",
+   "B": "Certa. Está na lista de competências comuns do art. 23 da Constituição, que a lei orgânica repete.",
+   "C": "Errada. Cobrar ou aumentar tributo sem lei é proibido.",
+   "D": "Errada. Cuidar dos bens municipais é competência só do Município, não comum aos três.",
+   "E": "Errada. Organizar os serviços locais também é assunto próprio do Município."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-18": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Garantir a regularidade dos trabalhos é tarefa da Mesa.",
+   "B": "Errada. Representar sobre a economia interna da Câmara também cabe à Mesa.",
+   "C": "Certa. Como no art. 58 da Constituição, as comissões podem fazer audiências públicas com entidades da sociedade.",
+   "D": "Errada. Contratar pessoal é ato de gestão, e não de comissão.",
+   "E": "Errada. Dirigir os trabalhos da Câmara é papel da Mesa."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-19": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O trecho vem de outra parte da lei, a que trata do recurso contra a negativa de acesso.",
+   "B": "Errada. Também é caso de recurso à Controladoria-Geral da União, e não um meio de garantir o acesso.",
+   "C": "Errada. Negar o acesso não o assegura. É outra hipótese de recurso.",
+   "D": "Certa. O art. 9º prevê duas formas: o serviço de informações ao cidadão e as audiências ou consultas públicas, com incentivo à participação popular.",
+   "E": "Errada. É um direito de quem teve o pedido negado, previsto no art. 14."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-20": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A avaliação especial por comissão é condição para adquirir a estabilidade, e não para perdê-la.",
+   "B": "Errada. A Constituição não prevê perda do cargo por estruturação do órgão gestor.",
+   "C": "Errada. Mudança de regime de previdência não faz o servidor perder o cargo.",
+   "D": "Errada. Falta a defesa: a avaliação periódica só pode levar à perda do cargo com ampla defesa.",
+   "E": "Certa. O art. 41, § 1º, prevê a perda do cargo por sentença judicial transitada em julgado, por processo administrativo ou por avaliação periódica, com ampla defesa."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-22": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Cumprir as normas é o correto. Improbidade é descumpri-las.",
+   "B": "Certa. Na redação em vigor na data da prova, o art. 11 citava \"negar publicidade aos atos oficiais\" como improbidade contra os princípios.",
+   "C": "Errada. O ato ímprobo era deixar de cumprir a exigência de acessibilidade.",
+   "D": "Errada. O ato ímprobo é deixar de prestar contas quando há obrigação.",
+   "E": "Errada. Conceder benefício com as formalidades legais é regular."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-23": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O caso previsto é a incapacidade civil absoluta, e não a capacidade.",
+   "B": "Errada. O que suspende direitos políticos é a improbidade, e não a probidade.",
+   "C": "Certa. É o inciso I do art. 15: cancelamento da naturalização por sentença transitada em julgado.",
+   "D": "Errada. É preciso condenação criminal transitada em julgado. Investigação sem julgamento não basta.",
+   "E": "Errada. O problema é recusar-se a cumprir a obrigação de todos ou a prestação alternativa."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-24": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Publicidade como regra é uma das diretrizes do art. 3º, e não do art. 6º.",
+   "B": "Errada. Divulgar sem esperar pedido também é diretriz do art. 3º.",
+   "C": "Errada. O controle social da administração está no art. 3º.",
+   "D": "Certa. O art. 6º, inciso I, fala em gestão transparente da informação, com amplo acesso e divulgação.",
+   "E": "Errada. O uso de meios de tecnologia está entre as diretrizes do art. 3º."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-25": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A Câmara organiza os próprios serviços internos, e não os externos.",
+   "B": "Errada. Quem pode propor a criação de seus cargos também pode propor a extinção.",
+   "C": "Errada. Cobrar tributo sem lei é proibido a qualquer ente.",
+   "D": "Errada. Igualdade tributária é regra de limitação ao poder de tributar, não atribuição da Câmara.",
+   "E": "Certa. Cabe à Câmara dar licença ao Prefeito, ao Vice e aos Vereadores. É ato de controle do Legislativo sobre os mandatos."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-26": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Ninguém proíbe o que promove a higiene. O código quer isso.",
+   "B": "Errada. Disciplinar o uso dos recursos naturais é bom, então não seria proibido.",
+   "C": "Certa. O enunciado pede o que deve ser fiscalizado e proibido. Entre as opções, só prejudicar a fauna e a flora é algo nocivo.",
+   "D": "Errada. Comunicação e educação não são atividades nocivas.",
+   "E": "Errada. Promover a saúde é objetivo do poder público."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-27": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Levar animais pelo passeio ou pelos jardins atrapalha e põe em risco os pedestres, por isso é proibido.",
+   "B": "Errada. Se o local é destinado à patinação, a prática é permitida ali.",
+   "C": "Errada. Condição de higiene não é conduta que atrapalhe o trânsito.",
+   "D": "Errada. Cuidar dos bens públicos não incomoda pedestres.",
+   "E": "Errada. A rua é o lugar dos veículos. Problema seria conduzi-los pelo passeio."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-28": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Linguagem correta é qualidade. Proibido seria o texto com erros.",
+   "B": "Errada. O que se proíbe são dizeres ofensivos a pessoas, crenças ou instituições.",
+   "C": "Errada. O que se proíbe é prejudicar a paisagem, e não favorecê-la.",
+   "D": "Certa. Cartazes em excesso ou mal distribuídos estragam as fachadas. É a única situação negativa da lista.",
+   "E": "Errada. Proíbe-se o que atrapalha o trânsito, não o que o favorece."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-29": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A Prefeitura não precisa saber o lucro para licenciar o funcionamento.",
+   "B": "Errada. O que importa é o local do estabelecimento, e não a casa do requerente.",
+   "C": "Errada. As normas de higiene estão na lei. Não são algo que o interessado declara no pedido.",
+   "D": "Certa. A licença autoriza uma atividade. Por isso o pedido precisa dizer com clareza qual é o ramo de comércio ou indústria.",
+   "E": "Errada. O gabarito não inclui os sócios. O pedido identifica a atividade."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-31": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Lugares e equipamentos de uso público fazem parte da higiene pública e são fiscalizados.",
+   "B": "Errada. Habitações particulares e coletivas também entram na fiscalização sanitária.",
+   "C": "Errada. A limpeza das vias é o exemplo mais direto de higiene pública.",
+   "D": "Errada. Estábulos e pocilgas podem espalhar doenças, por isso são fiscalizados.",
+   "E": "Certa. É a exceção. Fogos de artifício são questão de segurança, por risco de explosão, e não de fiscalização sanitária."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-33": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Eficiência é trabalhar com rapidez, qualidade e bom uso do dinheiro, para ter o melhor resultado.",
+   "B": "Errada. Divulgar atos e permitir que se conheça a conduta interna é o princípio da publicidade.",
+   "C": "Errada. A eficiência entrou de forma expressa em 1998, com a Emenda Constitucional nº 19.",
+   "D": "Errada. Só fazer o que a lei permite é o princípio da legalidade.",
+   "E": "Errada. O princípio é um dever da Administração em toda a sua atuação. A alternativa o reduz às obras contratadas."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-34": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A lei pede formas simples, que deem certeza e segurança, e não formas complexas.",
+   "B": "Certa. É o art. 2º, parágrafo único, inciso III: objetividade e proibição de promoção pessoal de agentes.",
+   "C": "Errada. A lei proíbe cobrar despesas processuais, salvo as previstas em lei. Não libera a cobrança.",
+   "D": "Errada. O começo está certo, mas a lei não busca dissenso entre pares.",
+   "E": "Errada. O critério da lei é atuar segundo padrões éticos de probidade, decoro e boa-fé."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-35": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O art. 241 não cita ministério algum.",
+   "B": "Errada. A Casa Civil não aparece nesse artigo.",
+   "C": "Errada. A regra trata de entes federados, e não de sociedade anônima.",
+   "D": "Certa. A transferência de encargos, pessoal e bens serve para que os serviços transferidos não parem.",
+   "E": "Errada. O artigo trata de cooperação interna, sem relação com o Ministério das Relações Exteriores."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-36": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É o art. 5º, inciso II: financiar ou patrocinar, de modo comprovado, a prática dos atos ilícitos da lei.",
+   "B": "Errada. A frase trata de responsabilidade, não de um ato lesivo, e ainda troca pessoa jurídica por física.",
+   "C": "Errada. Não é ato lesivo, e está errado: a responsabilidade da empresa não exclui a dos dirigentes.",
+   "D": "Errada. É o contrário: a responsabilidade da pessoa jurídica é objetiva.",
+   "E": "Errada. É uma regra verdadeira, do art. 4º, mas não descreve um ato lesivo."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-37": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Suspender ou interditar atividades é uma sanção judicial, e não um critério para dosar a pena.",
+   "B": "Certa. O art. 7º manda levar em conta a cooperação da empresa na apuração, além da gravidade e da vantagem obtida.",
+   "C": "Errada. Aplicar as sanções juntas ou separadas é uma regra do art. 6º.",
+   "D": "Errada. Não é critério do art. 7º. O art. 19 prevê a proibição de receber incentivos e subsídios públicos.",
+   "E": "Errada. A dissolução é uma sanção, prevista no art. 19."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-38": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O valor de referência é só um dado do edital. O princípio trata de critérios claros para julgar.",
+   "B": "Errada. Os fatores são concretos e estão no edital. Nada de abstrato.",
+   "C": "Certa. O julgamento segue critérios objetivos do edital, para que gostos e impressões pessoais não decidam.",
+   "D": "Errada. Quem fixa o critério é a Administração, no edital, e não os proponentes.",
+   "E": "Errada. Quem deve se prender ao critério são os julgadores, e não as concorrentes."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-39": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Essa é a definição de compra.",
+   "B": "Errada. Essa é a definição de seguro-garantia.",
+   "C": "Errada. Essa é a definição de execução direta.",
+   "D": "Errada. Essa é a definição de serviço, que inclui a demolição.",
+   "E": "Certa. O art. 6º, inciso I, define obra como construção, reforma, fabricação, recuperação ou ampliação."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-40": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Na execução indireta, a Administração contrata terceiros. Um dos regimes é a empreitada por preço unitário.",
+   "B": "Errada. Empreitada por preço global é regime da execução indireta, e não da direta.",
+   "C": "Errada. Não existe empreitada por preço percentual na lei.",
+   "D": "Errada. Tarefa também é um regime da execução indireta.",
+   "E": "Errada. Empreitada integral é contratar o empreendimento completo, então é execução indireta."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Alterar o projeto é motivo para prorrogar prazos, e não cláusula obrigatória.",
+   "B": "Certa. O art. 55, inciso V, exige que o contrato indique o crédito que pagará a despesa, com a classificação e a categoria econômica.",
+   "C": "Errada. Aumento de quantidades é outra hipótese de prorrogação, do art. 57.",
+   "D": "Errada. Interromper a execução também é motivo de prorrogação do prazo.",
+   "E": "Errada. É a regra do art. 57 sobre como fazer a prorrogação."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-42": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Cumprir o contrato não é motivo para rescindi-lo.",
+   "B": "Certa. O art. 78, inciso II, prevê a rescisão pelo cumprimento irregular das cláusulas, projetos e prazos.",
+   "C": "Errada. Só o atraso injustificado no início é motivo de rescisão.",
+   "D": "Errada. A paralisação que leva à rescisão é a feita sem justa causa e sem aviso à Administração.",
+   "E": "Errada. O motivo é a Administração não liberar a área ou o local."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-43": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Comunicabilidade não está na lista do art. 20.",
+   "B": "Errada. Capacidade intelectual já foi avaliada no concurso e não consta no artigo.",
+   "C": "Errada. Probidade é dever de todo servidor, mas não está entre os cinco fatores.",
+   "D": "Certa. O art. 20 lista assiduidade, disciplina, capacidade de iniciativa, produtividade e responsabilidade.",
+   "E": "Errada. Interatividade não aparece na lei."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-44": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O servidor precisava ser estável quando estava na ativa.",
+   "B": "Errada. Ser imprescindível não é requisito da lei.",
+   "C": "Errada. É preciso que haja cargo vago.",
+   "D": "Errada. A aposentadoria precisa ter sido voluntária.",
+   "E": "Certa. O art. 25, inciso II, exige que a aposentadoria tenha ocorrido nos cinco anos anteriores ao pedido, entre outras condições."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-45": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. \"A juízo da autoridade\" é a exoneração de cargo em comissão, do art. 35.",
+   "B": "Errada. A exoneração ocorre quando o servidor não entra em exercício no prazo.",
+   "C": "Errada. Ser nomeado para chefia não faz perder o cargo efetivo.",
+   "D": "Errada. Sair do cargo em comissão não atinge o cargo efetivo.",
+   "E": "Certa. Quem não é aprovado no estágio probatório é exonerado de ofício, conforme o art. 34."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-46": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Apresentar relatório anual ao Presidente é atribuição de Ministro de Estado.",
+   "B": "Errada. Expedir instruções para executar leis também é tarefa de Ministro.",
+   "C": "Certa. É o art. 23, inciso V: União, estados, Distrito Federal e municípios devem dar acesso à cultura, à educação e à ciência.",
+   "D": "Errada. Atos delegados pelo Presidente cabem aos Ministros, pelo art. 87.",
+   "E": "Errada. Supervisionar órgãos federais é papel de Ministro de Estado."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-47": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É o art. 24, inciso XIV: proteção e integração social das pessoas com deficiência.",
+   "B": "Errada. O art. 24 não traz custos nem contabilidade gerencial.",
+   "C": "Errada. O artigo fala em procedimentos em matéria processual, e não em atos e fatos administrativos.",
+   "D": "Errada. O art. 24 cita as juntas comerciais, mas não o registro de pessoas físicas nelas.",
+   "E": "Errada. O inciso trata das polícias civis, e não dos policiais militares."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O mandato é de quatro anos, e não de cinco.",
+   "B": "Errada. A posse é em 1º de janeiro, e não em fevereiro.",
+   "C": "Certa. O art. 29, inciso VIII, protege as opiniões, palavras e votos do vereador, no mandato e dentro do Município.",
+   "D": "Errada. A cooperação das associações é no planejamento municipal, e não no federal.",
+   "E": "Errada. A Câmara não pode gastar mais de 70% da receita com a folha."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-49": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A frase descreve o poder vinculado, em que a lei fixa os requisitos do ato.",
+   "B": "Errada. Ter certa liberdade para escolher a melhor solução é o poder discricionário.",
+   "C": "Errada. Ordenar e rever a atuação dos agentes é o poder hierárquico.",
+   "D": "Errada. Punir infrações de servidores é o poder disciplinar.",
+   "E": "Certa. O poder de polícia limita direitos individuais em favor de todos, por meio de ordens, proibições e apreensões."
+  },
+  "em": "2026-12-29"
+ },
+ "919007829aa4-50": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A Polícia Sanitária age diante de perigo presente ou futuro à saúde e à segurança da comunidade, com normas e medidas próprias.",
+   "B": "Errada. Poder administrativo é uma expressão geral, sem ligação específica com a saúde.",
+   "C": "Errada. Ato administrativo é a decisão em si, não quem cuida da saúde coletiva.",
+   "D": "Errada. A Polícia Judiciária investiga crimes.",
+   "E": "Errada. A Polícia Militar cuida do policiamento nas ruas e da ordem pública."
+  },
+  "em": "2026-12-29"
+ }
+}

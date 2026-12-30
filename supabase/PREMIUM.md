@@ -16,7 +16,7 @@ Uma conta com assinatura aberta não pode ser excluída, para não deixar um car
 
 ## Ligação com as contas
 
-`premium.js` usa `arcosNuvem.call('premium', { acao })`. Falta incluir em `actions`, no `nuvem.js` do login novo:
+`premium.js` usa `arcosNuvem.call('premium', { acao })`. O login novo já traz esta ação no `nuvem.js`:
 
 ```js
  async premium({acao}){

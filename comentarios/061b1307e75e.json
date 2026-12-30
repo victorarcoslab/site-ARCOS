@@ -1,0 +1,452 @@
+{
+ "061b1307e75e-1": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O texto critica o desperdício e diz que o luxo mudou.",
+   "B": "Errada. A variedade aparece como causa do exagero.",
+   "C": "Certa. Antes luxo era fartura. Agora é \"atenção, qualidade e cuidado\".",
+   "D": "Errada. O texto afirma que \"o conceito de luxo evoluiu\"."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-3": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Ninguém carrega peso nessa frase.",
+   "B": "Errada. O self-service não conduz pessoas a um lugar.",
+   "C": "Errada. Nada é transportado.",
+   "D": "Certa. O self-service causa porções exageradas."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-4": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O texto não cita especialistas.",
+   "B": "Certa. Ele mostra os efeitos: resíduos, danos à natureza e exploração do trabalho.",
+   "C": "Errada. O termo \"fast fashion\" não aparece.",
+   "D": "Errada. Não há história de trabalhadores."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-5": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O texto não dá ordens nem instruções.",
+   "B": "Errada. Não conta acontecimentos.",
+   "C": "Certa. Ele explica o que é moda sustentável e também a defende.",
+   "D": "Errada. Há uma pergunta ao leitor, mas não uma conversa."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-6": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. É o contrário: ela não incentiva esse consumo.",
+   "B": "Certa. Quem não incentiva o descartável critica esse hábito.",
+   "C": "Errada. O texto não fala de preço.",
+   "D": "Errada. O tom é sério, sem ironia."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-7": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O texto liga os quilombos a lutas atuais.",
+   "B": "Errada. O texto mostra práticas do dia a dia, não só símbolo.",
+   "C": "Errada. O texto diz que o quilombo vai \"para além de um refúgio físico\".",
+   "D": "Certa. O texto cita resistência, cuidado com a terra, pertencimento e autonomia."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-8": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Não se comparam duas coisas.",
+   "B": "Errada. Não há exagero.",
+   "C": "Certa. O sentido de \"cuidar da terra\" fica maior do que só preservar.",
+   "D": "Errada. Não se diz uma coisa para significar outra."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-9": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Inspira o quê? \"Lutas sociais e raciais\", sem preposição.",
+   "B": "Errada. Não há \"em\" ligando o verbo ao complemento.",
+   "C": "Errada. Também não há \"a\".",
+   "D": "Errada. Não há \"por\" na frase."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-10": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O \"que\" retoma as comunidades. A oração vem entre vírgulas e só explica.",
+   "B": "Errada. Ela não indica causa.",
+   "C": "Errada. A restritiva não leva vírgulas e separa uma parte do grupo.",
+   "D": "Errada. Ela não é sujeito de outra oração."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-12": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Cinco pessoas levariam 9,6 dias.",
+   "B": "Certa. O trabalho é 4 × 12 = 48. Em 8 dias: 48 ÷ 8 = 6.",
+   "C": "Errada. Sete é mais do que o necessário.",
+   "D": "Errada. Oito pessoas terminariam em 6 dias."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-13": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. É menor que a média das três maiores.",
+   "B": "Errada. É só uma das notas.",
+   "C": "Errada. Falta descartar o 3,0 e somar de novo.",
+   "D": "Certa. (6,5 + 5,5 + 7,5) ÷ 3 = 6,5."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-14": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. 20.000 × 1,05³ = 20.000 × 1,157625 = 23.152,50.",
+   "B": "Errada. Difere em centavos do valor exato.",
+   "C": "Errada. Tem 20 reais a mais.",
+   "D": "Errada. Também passa do valor exato."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-15": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 30% de 1.750 é 525.",
+   "B": "Errada. 32% de 1.750 é 560.",
+   "C": "Certa. 612,50 ÷ 1.750 = 0,35.",
+   "D": "Errada. 38% de 1.750 é 665."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-17": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Impressão tem configuração própria.",
+   "B": "Errada. Margem é do layout da página.",
+   "C": "Errada. Senha é recurso de segurança.",
+   "D": "Certa. O estilo aplica o mesmo formato a todos os títulos ou parágrafos."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-18": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Isso é formatação condicional.",
+   "B": "Certa. A validação só aceita o que a regra permite, como números de 1 a 10.",
+   "C": "Errada. Gráficos são outro recurso.",
+   "D": "Errada. Isso é classificação."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-19": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O gerenciador cuida de filas, permissões e drivers, tarefa de administração.",
+   "B": "Errada. O visualizador só mostra a página antes de imprimir.",
+   "C": "Certa. Na fila, dá para pausar, retomar ou cancelar.",
+   "D": "Errada. As propriedades guardam as preferências da impressora."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-21": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O prejuízo só é exigido nos atos que causam lesão ao erário.",
+   "B": "Errada. A vantagem só é exigida no enriquecimento ilícito.",
+   "C": "Errada. A lei alcança também quem atua de forma transitória.",
+   "D": "Certa. Sem dolo não há improbidade."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-22": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A vantagem volta para a pessoa jurídica lesada, que pode ser outra.",
+   "B": "Certa. O juiz homologa o acordo, feito antes ou depois da ação.",
+   "C": "Errada. O dano deve ser ressarcido por inteiro.",
+   "D": "Errada. O ente lesado pode ser ouvido antes ou depois da ação."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-23": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Os motivos devem ser justificados.",
+   "B": "Errada. A competência avocada é a do órgão inferior. Ela é necessária.",
+   "C": "Certa. A lei permite a avocação em caráter excepcional e temporário.",
+   "D": "Errada. Avocar é puxar a competência de quem está abaixo."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-24": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Indicar os fundamentos é obrigatório.",
+   "B": "Certa. Quem invalida um ato deve indicar as consequências jurídicas e administrativas.",
+   "C": "Errada. Se a base são valores abstratos, indicar as consequências é obrigatório.",
+   "D": "Errada. Concordar com parecer anterior é uma possibilidade, não um dever."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-25": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O pedido pode ser feito por qualquer meio legítimo, até pela internet.",
+   "B": "Errada. A lei proíbe exigir os motivos.",
+   "C": "Errada. A identificação não pode ter exigências que impeçam o pedido.",
+   "D": "Certa. O pedido identifica a pessoa e especifica a informação."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-26": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O dado pessoal já é restrito pela própria lei.",
+   "B": "Errada. Risco à defesa nacional precisa ser classificado.",
+   "C": "Errada. Informação sigilosa de outro Estado também passa por classificação.",
+   "D": "Errada. Prejuízo à pesquisa também é hipótese de classificação."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-27": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O sindicato defende os interesses coletivos e individuais da categoria.",
+   "B": "Errada. A lei não pode exigir autorização do Estado.",
+   "C": "Errada. Só pode haver um sindicato da categoria na mesma base.",
+   "D": "Errada. A participação do sindicato na negociação é obrigatória."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-28": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Proteger bens culturais é tarefa comum de todos os entes.",
+   "B": "Errada. Produção agropecuária também é competência comum.",
+   "C": "Certa. Está no artigo 21, das competências da União.",
+   "D": "Errada. O gás canalizado local é dos estados."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-30": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A Constituição não dá essa prioridade às estatais.",
+   "B": "Certa. O artigo 218 fala em problemas brasileiros e no sistema produtivo nacional e regional.",
+   "C": "Errada. Não se fala em reduzir o papel do poder público.",
+   "D": "Errada. O foco é nacional e regional, não global."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A IA ajuda, mas não substitui toda a análise humana.",
+   "B": "Errada. Testes subjetivos não são o uso eficaz citado.",
+   "C": "Certa. Ela lê muitos currículos e separa os que combinam com a vaga.",
+   "D": "Errada. Cultura não se define com precisão por dados."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-32": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A rapidez é uma vantagem.",
+   "B": "Certa. Mensagem demais cansa e atrapalha.",
+   "C": "Errada. Falar em tempo real é uma vantagem.",
+   "D": "Errada. Poder rastrear também ajuda."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. É preciso conferir antes de assinar.",
+   "B": "Errada. O julgamento humano não pode ser dispensado.",
+   "C": "Errada. Espalhar dados obtidos no trabalho fere o sigilo.",
+   "D": "Certa. Avisar que a IA influenciou a decisão é ser transparente."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-34": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Na preparatória, a Administração planeja a contratação.",
+   "B": "Certa. Na habilitação, conferem-se os documentos e a capacidade do licitante.",
+   "C": "Errada. No julgamento, comparam-se as propostas.",
+   "D": "Errada. Na homologação, a autoridade confirma o resultado."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-35": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a matriz de alocação de riscos: quem responde por cada evento.",
+   "B": "Errada. A análise econômica não divide responsabilidades.",
+   "C": "Errada. O nome na lei não é esse.",
+   "D": "Errada. Classificar riscos não é dizer quem responde por eles."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-36": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 20% de 50 mil seriam 10 mil.",
+   "B": "Errada. 23% seriam 11,5 mil.",
+   "C": "Certa. O ganho foi 13 mil. E 13 ÷ 50 = 26%.",
+   "D": "Errada. 29% seriam 14,5 mil."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-37": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O quadrado de 2,6 é 6,76, menor que a variância.",
+   "B": "Errada. O quadrado de 2,8 é 7,84, ainda menor.",
+   "C": "Certa. Média 6. Soma dos quadrados: 36. Dividida por 4: 9. A raiz é 3.",
+   "D": "Errada. O quadrado de 3,2 é 10,24, maior que a variância."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-38": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O custo elevado é um ponto fraco.",
+   "B": "Certa. Inovar é uma qualidade interna da empresa.",
+   "C": "Errada. Ela tem dificuldade de conseguir dinheiro.",
+   "D": "Errada. O investidor está fora da empresa. Seria uma oportunidade."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-39": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Não são os nomes das funções clássicas.",
+   "B": "Errada. Nenhuma das três é a forma clássica.",
+   "C": "Errada. Também não são essas.",
+   "D": "Certa. Alocar recursos, distribuir renda e estabilizar a economia."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-40": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O organograma mostra cargos e hierarquia.",
+   "B": "Errada. O fluxograma mostra as etapas de um processo.",
+   "C": "Errada. Diagrama é um nome genérico.",
+   "D": "Errada. O cronograma mostra prazos."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-41": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A formalização é elevada, segundo o caso.",
+   "B": "Errada. Com padrão e regras, há pouca improvisação.",
+   "C": "Errada. O modelo orgânico é flexível, o oposto da ZX.",
+   "D": "Certa. Regras, especialização e produção padronizada são do modelo mecânico."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-42": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Metas têm a ver com eficácia.",
+   "B": "Errada. Olhar o cliente também é eficácia.",
+   "C": "Certa. Eficiência é gastar menos para fazer o mesmo.",
+   "D": "Errada. Avaliar resultados é ligado à eficácia."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-43": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Cumprir metas não leva, por si, a inovar.",
+   "B": "Certa. Quem inova precisa tentar o novo e aceitar o risco de errar.",
+   "C": "Errada. Estabilidade vai contra a mudança.",
+   "D": "Errada. Detalhe favorece precisão, não inovação."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-44": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A GUT dá notas de gravidade, urgência e tendência e mostra o que vem primeiro.",
+   "B": "Errada. A SWOT faz o diagnóstico da organização.",
+   "C": "Errada. A BCG analisa a carteira de produtos.",
+   "D": "Errada. A de Eisenhower organiza tarefas por urgência e importância."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-45": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A ISO 14001 é norma de gestão ambiental.",
+   "B": "Errada. A ACV avalia o impacto de um produto em seu ciclo de vida.",
+   "C": "Errada. O BSC é ferramenta de gestão interna.",
+   "D": "Certa. O relatório ESG presta contas do ambiental, do social e da governança."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-46": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Projeto é único, e não repetido.",
+   "B": "Certa. Todo projeto tem começo e fim.",
+   "C": "Errada. Pode ser caro ou barato.",
+   "D": "Errada. Nem todo projeto traz inovação."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-47": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Planejar é definir objetivos.",
+   "B": "Certa. Organizar é montar departamentos, cargos e funções.",
+   "C": "Errada. Dirigir é orientar as pessoas.",
+   "D": "Errada. Controlar é acompanhar e corrigir."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A divisional separa por produto ou região.",
+   "B": "Errada. A linear concentra a autoridade no topo.",
+   "C": "Certa. Na matricial, chefes de área e de projeto dividem a autoridade.",
+   "D": "Errada. A funcional separa por especialidade."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-49": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O operacional trata das tarefas do dia a dia.",
+   "B": "Errada. O tático é de cada área, no médio prazo.",
+   "C": "Errada. O estratégico é da organização toda, no longo prazo.",
+   "D": "Errada. Gerencial é outro nome para o nível tático."
+  },
+  "em": "2026-12-29"
+ },
+ "061b1307e75e-50": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Produzir mais não leva a menos carbono.",
+   "B": "Errada. Reduzir custos pode ajudar, mas não é o motivo principal.",
+   "C": "Errada. A falta de tecnologia dificultaria a mudança.",
+   "D": "Certa. Clientes, investidores e sociedade cobram essas ações."
+  },
+  "em": "2026-12-29"
+ }
+}

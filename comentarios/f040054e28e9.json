@@ -1,0 +1,102 @@
+{
+ "f040054e28e9-31": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Meta mais rígida só em casos escolhidos. Ele usa glibenclamida, que pode causar hipoglicemia.",
+   "B": "Certa. A diretriz recomenda A1c abaixo de 7% para a maioria dos adultos.",
+   "C": "Errada. Meta de 7,5% é para idosos saudáveis, por exemplo.",
+   "D": "Errada. Meta de 8% é para idosos frágeis ou com muitas doenças."
+  },
+  "em": "2026-12-29"
+ },
+ "f040054e28e9-32": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A claudicação é leve, sem ferida. O tratamento é clínico: parar de fumar, remédios e caminhada orientada.",
+   "B": "Errada. Não há urgência nem indicação de anticoagulação plena.",
+   "C": "Errada. Angioplastia não é rotina em quem anda 800 m antes da dor.",
+   "D": "Errada. Urgência é para isquemia grave, com dor em repouso ou ferida."
+  },
+  "em": "2026-12-29"
+ },
+ "f040054e28e9-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. 120 mg/dl ao acaso não é diabetes.",
+   "B": "Errada. 180 mg/dl não atinge o corte da diretriz.",
+   "C": "Errada. O corte é outro, e com sintomas não é preciso repetir.",
+   "D": "Certa. Com sintomas típicos, basta uma glicemia ao acaso de 200 mg/dl ou mais."
+  },
+  "em": "2026-12-29"
+ },
+ "f040054e28e9-34": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A varfarina passa pela placenta e pode causar malformação.",
+   "B": "Errada. A dabigatrana não é recomendada na gravidez.",
+   "C": "Errada. O AAS é antiagregante. Não trata a trombose venosa.",
+   "D": "Certa. A heparina de baixo peso não atravessa a placenta e é eficaz."
+  },
+  "em": "2026-12-29"
+ },
+ "f040054e28e9-35": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A dose está pela metade.",
+   "B": "Certa. A lesão recente e indolor é sífilis primária. Trata-se com 2.400.000 UI em dose única.",
+   "C": "Errada. Duas semanas não é o esquema da sífilis recente.",
+   "D": "Errada. Três semanas é para a sífilis tardia ou de duração desconhecida."
+  },
+  "em": "2026-12-29"
+ },
+ "f040054e28e9-36": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Não há indicação de cirurgia na forma leve.",
+   "B": "Errada. Antibiótico não é usado de rotina, só em caso de infecção.",
+   "C": "Errada. O soro indicado é o cristaloide, como o ringer, e não há por que dar antibiótico.",
+   "D": "Certa. O tratamento é hidratar, tirar a dor e controlar o vômito, com jejum curto no início."
+  },
+  "em": "2026-12-29"
+ },
+ "f040054e28e9-37": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O diabetes aumenta o risco de a doença aparecer. Por isso, trata-se.",
+   "B": "Certa. É infecção latente, sem doença ativa: isoniazida por nove meses.",
+   "C": "Errada. Essa combinação não é esquema para infecção latente.",
+   "D": "Errada. O RIPE é para a doença ativa."
+  },
+  "em": "2026-12-29"
+ },
+ "f040054e28e9-38": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Albendazol 400 mg em dose única trata a ascaridíase.",
+   "B": "Errada. A ivermectina por três dias não é a primeira escolha.",
+   "C": "Errada. A dose única basta. Não é preciso repetir por três semanas.",
+   "D": "Errada. Esse esquema não é o indicado para ascaridíase."
+  },
+  "em": "2026-12-29"
+ },
+ "f040054e28e9-39": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Uma dose é para adultos de 30 a 59 anos que não são da saúde.",
+   "B": "Certa. Até 29 anos, e para quem trabalha na saúde, são duas doses, com 30 dias entre elas.",
+   "C": "Errada. A vacina é indicada bem depois dos 24 anos.",
+   "D": "Errada. Não é preciso fazer sorologia antes. Sem comprovante, vacina-se."
+  },
+  "em": "2026-12-29"
+ },
+ "f040054e28e9-40": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A cirurgia de Hartmann é para casos com perfuração e peritonite.",
+   "B": "Errada. O caso é leve, sem necessidade de jejum e internação.",
+   "C": "Certa. Sem complicação e sem outras doenças, trata-se em casa, com acompanhamento.",
+   "D": "Errada. Não há indicação de cirurgia em quadro leve."
+  },
+  "em": "2026-12-29"
+ }
+}

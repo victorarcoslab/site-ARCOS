@@ -1,0 +1,202 @@
+{
+ "6a8ef0e4394c-31": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Dá para mexer em qualquer ponto, sem seguir a ordem da gravação.",
+   "B": "Errada. Isso é arquivamento e busca.",
+   "C": "Errada. Cortar e colar fita é edição linear.",
+   "D": "Errada. Usar tecnologia moderna não define a edição não linear."
+  },
+  "em": "2026-12-29"
+ },
+ "6a8ef0e4394c-32": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Panning distribui o som entre esquerda e direita.",
+   "B": "Errada. Distorção altera a forma da onda.",
+   "C": "Certa. Equalizar é ajustar graves, médios e agudos.",
+   "D": "Errada. Delay é repetir o som com atraso."
+  },
+  "em": "2026-12-29"
+ },
+ "6a8ef0e4394c-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Isso é podcast.",
+   "B": "Errada. Não é preciso combinar interfaces.",
+   "C": "Errada. Isso é rádio e TV pelo ar.",
+   "D": "Certa. O conteúdo toca enquanto os dados chegam, sem baixar tudo."
+  },
+  "em": "2026-12-29"
+ },
+ "6a8ef0e4394c-34": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. LOC é a fala do locutor, e VH é vinheta.",
+   "B": "Errada. Fade in é som que entra aos poucos.",
+   "C": "Certa. TEC é a instrução ao técnico. BG é o som de fundo.",
+   "D": "Errada. Music out é a saída da música."
+  },
+  "em": "2026-12-29"
+ },
+ "6a8ef0e4394c-35": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O grave tem onda longa e contorna obstáculos. O agudo é barrado mais fácil.",
+   "B": "Errada. Comprimento de onda não define timbre nem intensidade.",
+   "C": "Errada. Mistura conceitos e fala em obstáculos \"condensados\".",
+   "D": "Errada. Crista e vale são partes da onda, não lugares da sala."
+  },
+  "em": "2026-12-29"
+ },
+ "6a8ef0e4394c-36": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Ganho é o nível do sinal.",
+   "B": "Errada. Broadcaster é quem transmite.",
+   "C": "Errada. O player só toca o áudio.",
+   "D": "Certa. O codec comprime e descomprime."
+  },
+  "em": "2026-12-29"
+ },
+ "6a8ef0e4394c-37": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O ADC transforma o sinal analógico em números.",
+   "B": "Errada. DAW é o programa de edição.",
+   "C": "Errada. Esse componente não existe.",
+   "D": "Errada. Quem parte do digital faz o caminho inverso."
+  },
+  "em": "2026-12-29"
+ },
+ "6a8ef0e4394c-38": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O DVI-A leva vídeo analógico.",
+   "B": "Errada. O VGA também é analógico e só leva vídeo.",
+   "C": "Certa. O HDMI leva áudio e vídeo digitais no mesmo cabo.",
+   "D": "Errada. O RCA comum é analógico."
+  },
+  "em": "2026-12-29"
+ },
+ "6a8ef0e4394c-39": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O Inkscape é de desenho vetorial.",
+   "B": "Certa. Os dois são programas profissionais de áudio.",
+   "C": "Errada. São editores simples, não os profissionais da área.",
+   "D": "Errada. CapCut e Filmora são de vídeo."
+  },
+  "em": "2026-12-29"
+ },
+ "6a8ef0e4394c-40": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O compressor aproxima os sons fortes dos fracos.",
+   "B": "Errada. O filtro corta frequências.",
+   "C": "Errada. O reverb cria sensação de espaço.",
+   "D": "Errada. A redução tira chiados."
+  },
+  "em": "2026-12-29"
+ },
+ "6a8ef0e4394c-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. No esquema, o Rec recebe o som da mesa, não direto do microfone.",
+   "B": "Certa. Rec vem de \"recording\". É a gravação na sala de controle.",
+   "C": "Errada. Não é abreviação de \"my rec\".",
+   "D": "Errada. Não tem relação com \"recycler\"."
+  },
+  "em": "2026-12-29"
+ },
+ "6a8ef0e4394c-42": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Decupagem é anotar os trechos da gravação.",
+   "B": "Errada. Descrever é só uma parte do processo.",
+   "C": "Errada. O ponto de acesso é um termo de busca.",
+   "D": "Certa. Catalogar é descrever e organizar para achar depois."
+  },
+  "em": "2026-12-29"
+ },
+ "6a8ef0e4394c-43": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O cardioide capta a frente e reduz o resto.",
+   "B": "Errada. O omnidirecional capta todos os lados.",
+   "C": "Errada. O bidirecional capta a frente e o fundo.",
+   "D": "Errada. Não existe padrão triangular."
+  },
+  "em": "2026-12-29"
+ },
+ "6a8ef0e4394c-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O lugar do público não causa microfonia.",
+   "B": "Errada. A distância ajuda, mas o balanço de cada canal não.",
+   "C": "Certa. Posição e volume das caixas, ganho e equalização evitam que o som volte ao microfone.",
+   "D": "Errada. \"Bidirecionalidade dos canais\" não trata do problema."
+  },
+  "em": "2026-12-29"
+ },
+ "6a8ef0e4394c-45": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Internet e sintonizador não são o básico do som ao vivo.",
+   "B": "Certa. Microfone, mesa, amplificador e caixa formam o caminho do som.",
+   "C": "Errada. Playout e cabos RF são de rádio.",
+   "D": "Errada. Switcher e placa de captura são de vídeo."
+  },
+  "em": "2026-12-29"
+ },
+ "6a8ef0e4394c-46": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. \"Footswitch\" é pedal, não jeito de enrolar.",
+   "B": "Errada. Desengripante pode danificar o contato.",
+   "C": "Errada. Enrolar no cotovelo torce o cabo.",
+   "D": "Certa. O over-under evita torção, e a inspeção acha o defeito cedo."
+  },
+  "em": "2026-12-29"
+ },
+ "6a8ef0e4394c-47": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. MKV é um recipiente de arquivo.",
+   "B": "Certa. O AAC tem boa qualidade com pouco dado e toca em quase tudo.",
+   "C": "Errada. Ableton Live é programa de música.",
+   "D": "Errada. Não é um codec de áudio."
+  },
+  "em": "2026-12-29"
+ },
+ "6a8ef0e4394c-48": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O cubo aponta para o músico, para ele se ouvir. O público ouve as caixas PA.",
+   "B": "Errada. Aparência não define a posição.",
+   "C": "Errada. A posição não é para evitar reverberação.",
+   "D": "Errada. Ele não é reserva das PAs, pois nem aponta para o público."
+  },
+  "em": "2026-12-29"
+ },
+ "6a8ef0e4394c-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Mesa de corte é de vídeo.",
+   "B": "Errada. Plugin de código aberto não é necessário.",
+   "C": "Certa. Capta, monitora, processa e envia a uma plataforma ao vivo.",
+   "D": "Errada. \"Mstream\" e interface de edição não são itens necessários."
+  },
+  "em": "2026-12-29"
+ },
+ "6a8ef0e4394c-50": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Impedância é uma medida elétrica.",
+   "B": "Errada. O estéreo trata de esquerda e direita.",
+   "C": "Errada. Equilibrar é só parte do trabalho.",
+   "D": "Certa. Mixar é juntar e balancear as fontes em um sinal."
+  },
+  "em": "2026-12-29"
+ }
+}

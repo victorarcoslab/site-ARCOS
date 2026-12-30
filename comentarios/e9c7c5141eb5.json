@@ -1,0 +1,202 @@
+{
+ "e9c7c5141eb5-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O fluxo laminar protege a amostra, e não o técnico, dos vapores.",
+   "B": "Errada. A classe I é para agentes biológicos.",
+   "C": "Certa. A capela puxa os vapores tóxicos para fora.",
+   "D": "Errada. Na bancada, o técnico respira os vapores."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c7c5141eb5-32": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Juntos, eles podem reagir, pegar fogo ou explodir.",
+   "B": "Errada. Frascos grandes na frente escondem os pequenos.",
+   "C": "Errada. Guardar tudo junto aproxima produtos incompatíveis.",
+   "D": "Errada. Prateleira alta e chão aumentam o risco de queda."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c7c5141eb5-33": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A metodologia diz como a pesquisa será feita.",
+   "B": "Certa. A hipótese é a resposta provisória, que será testada.",
+   "C": "Errada. A discussão interpreta os resultados.",
+   "D": "Errada. O objetivo é o que se quer alcançar."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c7c5141eb5-34": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Daria uma solução dez vezes mais fraca.",
+   "B": "Certa. 0,010 L × 1 mol/L × 58,44 g/mol = 0,584 g.",
+   "C": "Errada. Seria para 100 ml.",
+   "D": "Errada. Seria para 1 litro."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c7c5141eb5-35": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A proveta tem precisão média.",
+   "B": "Errada. O béquer só dá um valor aproximado.",
+   "C": "Certa. O balão é calibrado para um volume exato.",
+   "D": "Errada. O Erlenmeyer serve para misturar e titular."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c7c5141eb5-36": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O sangue é \"esfregado\" na lâmina em camada fina.",
+   "B": "Errada. Usa anticorpos para marcar proteínas no tecido.",
+   "C": "Errada. É o exame que conta as células do sangue.",
+   "D": "Errada. É a cultura para achar bactérias no sangue."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c7c5141eb5-37": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A autoclave esteriliza com vapor.",
+   "B": "Errada. A estufa esteriliza com calor seco.",
+   "C": "Errada. A balança mede massa.",
+   "D": "Certa. O pHmetro mede o pH."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c7c5141eb5-38": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O nucléolo não tem membrana.",
+   "B": "Certa. A carioteca tem duas membranas, um espaço entre elas e poros.",
+   "C": "Errada. O lisossomo tem uma só membrana.",
+   "D": "Errada. A mitocôndria tem duas membranas, mas não esses poros nem espaço perinuclear."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c7c5141eb5-39": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A mitose não reduz os cromossomos.",
+   "B": "Errada. Células n vêm da meiose.",
+   "C": "Errada. A mitose não aumenta o número de conjuntos.",
+   "D": "Certa. As células filhas são iguais à célula-mãe: 2n."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c7c5141eb5-40": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O fuso é feito de microtúbulos, que puxam os cromossomos.",
+   "B": "Errada. A actina age na divisão do citoplasma.",
+   "C": "Errada. Eles dão resistência à célula.",
+   "D": "Errada. Nucleotídeos formam o DNA e o RNA."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c7c5141eb5-41": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Base: 0,003 mol. O ácido gasta 2 NaOH, então são 0,0015 mol em 0,025 L.",
+   "B": "Errada. Esquece que o ácido libera 2 H⁺.",
+   "C": "Errada. É o triplo do valor correto.",
+   "D": "Errada. Multiplica por 2, em vez de dividir."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c7c5141eb5-42": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Devolver a sobra pode contaminar o frasco todo.",
+   "B": "Errada. Resíduo químico não vai para a pia.",
+   "C": "Certa. A ficha mostra os riscos e os cuidados do produto.",
+   "D": "Errada. Misturar desconhecidos pode causar acidente."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c7c5141eb5-43": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O inventário não serve para fazer menos experimentos.",
+   "B": "Errada. Beleza não é o objetivo.",
+   "C": "Certa. Mostra o que existe, onde está e quando vence.",
+   "D": "Errada. Ele não impede o compartilhamento."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c7c5141eb5-44": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A solução deixa passar mais luz, então é mais diluída que o padrão.",
+   "B": "Errada. Também é maior que a do padrão.",
+   "C": "Errada. Ainda é maior que 2,0 × 10⁻⁴.",
+   "D": "Certa. Absorbâncias: 0,5 e 0,3. Então c = 2,0 × 10⁻⁴ × 0,3 ÷ 0,5 = 1,2 × 10⁻⁴."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c7c5141eb5-45": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A coluna não serve para aumentar a pressão.",
+   "B": "Certa. O vapor condensa e evapora várias vezes na coluna.",
+   "C": "Errada. A separação é pelo ponto de ebulição.",
+   "D": "Errada. Quem resfria o vapor é o condensador."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c7c5141eb5-46": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O cátodo é feito do elemento analisado e emite a luz que ele absorve.",
+   "B": "Errada. Quem aquece é a chama ou o forno.",
+   "C": "Errada. Transformar em átomos também é papel da chama ou do forno.",
+   "D": "Errada. A luz dela é de linhas estreitas, não contínua."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c7c5141eb5-47": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O AlCl₃ não recebe próton.",
+   "B": "Errada. Ele não tem próton para doar.",
+   "C": "Errada. Quem aceita elétrons é ácido, não base.",
+   "D": "Certa. Ele aceita um par de elétrons e ativa o grupo acila."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c7c5141eb5-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O Al sobra. Não é ele que limita.",
+   "B": "Errada. O limitante está certo, mas a sobra é outra.",
+   "C": "Certa. 60 g de Br₂ são 0,375 mol e pedem 0,25 mol de Al, ou 6,75 g. Sobram 3,25 g.",
+   "D": "Errada. O Br₂ acaba primeiro, então não sobra."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c7c5141eb5-49": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O SO₂ tem um par livre no S e dobra. O NH₃ tem um par livre no N e vira pirâmide.",
+   "B": "Errada. O par livre impede o SO₂ de ser linear.",
+   "C": "Errada. O NH₃ está certo, mas o SO₂ não é linear.",
+   "D": "Errada. O par livre impede o NH₃ de ser plano."
+  },
+  "em": "2026-12-29"
+ },
+ "e9c7c5141eb5-50": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. É a ordem inversa.",
+   "B": "Certa. O mais polar gruda na sílica e sobe menos. O ácido é o mais polar, e o tolueno, o menos.",
+   "C": "Errada. O tolueno é o que mais sobe.",
+   "D": "Errada. O ácido benzoico é o que menos sobe."
+  },
+  "em": "2026-12-29"
+ }
+}

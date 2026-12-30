@@ -1,0 +1,376 @@
+{
+ "197513995cde-51": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A III também está certa.",
+   "B": "A II é falsa: a preventiva é feita antes de aparecerem falhas, em datas programadas.",
+   "C": "A III está certa, mas a I também.",
+   "D": "Certa. A preditiva acompanha o estado da máquina e evita paradas sem necessidade. A corretiva é feita depois da quebra, sem data marcada.",
+   "E": "A II é falsa, e ficou de fora a I."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-52": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Os valores foram trocados: 8,5 é o tempo entre falhas e 1,5 é o de reparo.",
+   "B": "2,5 não sai de nenhuma das contas, e 8,5 não é o tempo de reparo.",
+   "C": "Certa. Entre falhas: (100 − 15) ÷ 10 = 8,5. Reparo: 15 ÷ 10 = 1,5.",
+   "D": "O reparo está certo, mas o tempo entre falhas não pode passar de 100 ÷ 10 = 10.",
+   "E": "10 seria o resultado sem descontar a manutenção, e o reparo não é 10,5."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-53": {
+  "resposta": "E",
+  "motivos": {
+   "A": "0,49 é a demanda média dividida pela carga instalada, que não é nenhum dos dois fatores.",
+   "B": "Os valores estão trocados entre si.",
+   "C": "0,65 é o fator de carga, e não o de demanda.",
+   "D": "O fator de demanda está certo, mas o de carga usa a demanda máxima: 390 ÷ 600.",
+   "E": "Certa. Demanda: 600 ÷ 800 = 0,75. Carga: demanda média sobre a máxima, 390 ÷ 600 = 0,65."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-54": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A equipotencialização integra o sistema interno e as medidas contra surtos, mas não o externo.",
+   "B": "Certa. O aterramento leva a corrente do raio para o solo, no sistema externo, e também faz parte das medidas de proteção contra surtos.",
+   "C": "As interfaces isolantes são só das medidas contra surtos.",
+   "D": "Os captores são só do sistema externo: recebem o raio.",
+   "E": "A blindagem magnética é só das medidas contra surtos."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-55": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Aproveitar luz e ventilação naturais desde o projeto evita, antes que aconteça, o gasto de energia e o impacto dele.",
+   "B": "Corretiva seria a medida para reparar um impacto que já ocorreu.",
+   "C": "Compensatória seria oferecer algo em troca de um dano que não pôde ser evitado.",
+   "D": "Potencializadora aumenta um efeito bom que já existe. Aqui a ideia é evitar um impacto ruim.",
+   "E": "\"Alternativa\" não é o nome dessa classe de medida."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-56": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com 5 m, a queda seria de 1,5 V, ou 0,7%. Dá para ir bem mais longe.",
+   "B": "Com 16 m, a queda seria de 4,8 V, ou 2,2%, ainda abaixo do limite.",
+   "C": "Certa. A corrente é 6.600 ÷ 220 = 30 A, e a queda admitida é 3% de 220 = 6,6 V. Então 10 × 30 × L = 6,6, e L = 0,022 km = 22 m.",
+   "D": "Com 28 m, a queda seria de 8,4 V, ou 3,8%.",
+   "E": "Com 33 m, a queda seria de 9,9 V, ou 4,5%."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-57": {
+  "resposta": "D",
+  "motivos": {
+   "A": "8 kVA suporia fator de potência 0,5, mas ele é 0,8.",
+   "B": "7,5 kVA suporia fator de potência de cerca de 0,53.",
+   "C": "6 kVA suporia fator de potência de cerca de 0,67.",
+   "D": "Certa. A resistência é √(500² − 300²) = 400 Ω, e o fator de potência, 400 ÷ 500 = 0,8. Potência aparente: 4 ÷ 0,8 = 5 kVA.",
+   "E": "4,8 kVA suporia fator de potência de cerca de 0,83."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-58": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Com 5,6 m, cada captor protegeria um raio de 3,2 m, e são necessários 5 m.",
+   "B": "Com 6,7 m, o raio seria de 3,9 m.",
+   "C": "Com 7,4 m, o raio seria de 4,3 m.",
+   "D": "Com 8,6 m, o raio seria de 4,97 m, um pouco menos que o necessário.",
+   "E": "Certa. Cada captor cobre um quarto da área, 6 m por 8 m, cujo ponto mais distante fica a 5 m do centro. Altura: 5 ÷ tg 30° ≈ 8,66 m, ou 8,7 m."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-59": {
+  "resposta": "C",
+  "motivos": {
+   "A": "No TT, a corrente de falta passa pela terra e fica pequena. Corrente alta é do sistema TN.",
+   "B": "Como a corrente é pequena, o disjuntor pode não atuar. É preciso usar o dispositivo DR.",
+   "C": "Certa. No TT, as massas dos equipamentos têm aterramento próprio, separado do aterramento da fonte.",
+   "D": "O supervisor de isolamento é usado no sistema IT.",
+   "E": "A tensão de contato pode ser alta no TT, e por isso se exige o DR."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-61": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Em 60 Hz, o motor de quatro polos tem velocidade síncrona de 1.800 rpm. Com 4% de escorregamento: 1.800 × 0,96 = 1.728 rpm.",
+   "B": "1.760 rpm não é velocidade síncrona em 60 Hz: elas são 3.600, 1.800, 1.200, 900...",
+   "C": "Está invertido: o rotor gira mais devagar que o campo.",
+   "D": "1.690 rpm não é velocidade síncrona, e o rotor não pode girar mais rápido que o campo.",
+   "E": "O rotor apareceria a 1.800 rpm, acima do campo girante, o que não ocorre no motor."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-62": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O PVC trabalha em regime permanente a 70 °C. Os 90 °C são do EPR e do XLPE.",
+   "B": "O EPR suporta 130 °C em sobrecarga. Os 250 °C são para curto-circuito.",
+   "C": "Certa. No curto-circuito, que dura muito pouco, o XLPE suporta até 250 °C.",
+   "D": "A I é falsa, porque o PVC não suporta 90 °C de forma contínua.",
+   "E": "A II é falsa: troca o limite de sobrecarga pelo de curto-circuito."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-63": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O fator está certo, mas 4,5 kVA suporia fator de potência igual a 1.",
+   "B": "O fator de potência é 4,5 ÷ 6 = 0,75, e não 0,70.",
+   "C": "A potência corrigida está certa, mas o fator inicial é 0,75.",
+   "D": "O fator está certo, mas 6 kVA é a potência antes da correção.",
+   "E": "Certa. Antes: 4,5 ÷ 6,0 = 0,75. Depois da correção: 4,5 ÷ 0,9 = 5 kVA."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-64": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O capacitor na entrada resolve o que a concessionária mede. Dentro da instalação, os cabos continuam levando a corrente reativa até os equipamentos.",
+   "B": "Os condutores internos só são aliviados se o capacitor ficar junto do equipamento.",
+   "C": "O fator visto pela concessionária é justamente o que muda. O alívio interno é que não ocorre.",
+   "D": "A corrente na concessionária diminui, mas a dos condutores dos equipamentos não.",
+   "E": "É o contrário nas duas partes: a corrente da concessionária cai e a interna continua igual."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-66": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A chave faca não tem como apagar o arco de um curto. Quem abre é o disjuntor.",
+   "B": "Certa. As lâminas ficam à vista. Quem faz manutenção enxerga que o circuito está aberto, o que não se vê no disjuntor.",
+   "C": "Ela não substitui o disjuntor, pois não pode abrir sob carga.",
+   "D": "Ela não identifica nem interrompe corrente de retorno.",
+   "E": "Ela não trava o disjuntor. Só acrescenta uma separação visível em série."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-67": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A I é falsa: a repetidora tem em geral três cartuchos e permite mais de um religamento.",
+   "B": "A II está certa, mas a III também.",
+   "C": "A III está certa, mas a II também.",
+   "D": "A I é falsa, porque limita a um só religamento.",
+   "E": "Certa. A repetidora é boa contra faltas passageiras, como o toque de um galho. A convencional, ao queimar, só volta com a troca do elo."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-68": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A perda no rotor é o escorregamento vezes a potência que chega a ele. Quanto maior o escorregamento, maior o calor.",
+   "B": "Se fossem iguais, não haveria corrente induzida no rotor, nem torque.",
+   "C": "O fator de potência muda com a carga e, portanto, com a velocidade.",
+   "D": "Perto da velocidade síncrona, o escorregamento é pequeno e as perdas no rotor caem.",
+   "E": "O campo girante segue a frequência da fonte. A que muda é a frequência no rotor."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-69": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Dois circuitos misturariam iluminação, tomadas e aparelhos de alta potência.",
+   "B": "Com três, os dois aparelhos de ar e o chuveiro não teriam circuitos próprios.",
+   "C": "Com quatro, faltaria separar um dos aparelhos de uso específico.",
+   "D": "Certa. Um para iluminação, um para as tomadas de uso geral (onde se liga o ferro), dois para os aparelhos de ar e um para o chuveiro: cinco.",
+   "E": "O sexto seria só para o ferro, que pode ser ligado numa tomada de uso geral. A pergunta pede o mínimo."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-70": {
+  "resposta": "C",
+  "motivos": {
+   "A": "15 lux é menos do que a fórmula do cosseno ao cubo indica.",
+   "B": "25 lux é a metade do valor correto.",
+   "C": "Certa. E = I × cos³θ ÷ h² = 6.400 × 0,125 ÷ 16 = 50 lux.",
+   "D": "75 lux passa do valor calculado em metade.",
+   "E": "90 lux não corresponde à conta com ângulo de 60° e altura de 4 m."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-71": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Com 100 Ω, a resistência em paralelo é alta e o circuito oscila: é subamortecido.",
+   "B": "70 Ω também está acima do limite de 10 Ω.",
+   "C": "55 Ω também está acima do limite.",
+   "D": "19 Ω ainda está acima de 10 Ω, e o circuito é subamortecido.",
+   "E": "Certa. No RLC paralelo, o superamortecimento exige R menor que ½√(L/C) = ½√(0,01 ÷ 0,000025) = 10 Ω. Só 7 Ω atende."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-72": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com 250/3π Hz, a reatância seria de 60 Ω, e a corrente, menor que 4 A.",
+   "B": "Certa. A impedância é 200 ÷ 4 = 50 Ω, e a reatância, √(50² − 40²) = 30 Ω. A frequência é 1 ÷ (2π × 30 × 0,0001) = 500/3π Hz.",
+   "C": "Com 750/3π Hz, a reatância seria de 20 Ω.",
+   "D": "Com 900/3π Hz, a reatância seria de cerca de 16,7 Ω.",
+   "E": "Com 950/3π Hz, a reatância seria de cerca de 15,8 Ω."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-74": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O material precisa ser bem dúctil, para ser esticado em fios.",
+   "B": "Nos metais, a resistência aumenta com a temperatura.",
+   "C": "O alumínio precisa de seção maior, mas ainda assim pesa cerca de metade do cobre.",
+   "D": "É o contrário: o cobre conduz melhor e pode ter seção menor.",
+   "E": "Certa. O alumínio é menos resistente à tração. Por isso cabos longos de alumínio costumam ter alma de aço."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-75": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A falta monofásica aterrada usa também a sequência zero.",
+   "B": "A falta trifásica equilibrada só usa a sequência positiva.",
+   "C": "A falta de uma fase envolve a terra e, com ela, a sequência zero.",
+   "D": "Certa. No curto entre duas fases, a terra não participa. Restam só as sequências positiva e negativa.",
+   "E": "Na trifásica há equilíbrio, e só a sequência positiva aparece."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-76": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A redução não pode ser tão grande: o consumo total antigo é de 5.000 Wh, e o novo, de 3.125 Wh.",
+   "B": "2.770 Wh não corresponde à diferença entre 5.000 e 3.125.",
+   "C": "Certa. A energia útil é 20.000 × 10 × 45 = 9 MJ, ou 2.500 Wh. Com 50% são 5.000 Wh, e com 80%, 3.125 Wh. A diferença é 1.875 Wh.",
+   "D": "1.650 Wh está abaixo da diferença calculada.",
+   "E": "1.555 Wh está abaixo da diferença calculada."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-79": {
+  "resposta": "C",
+  "motivos": {
+   "A": "0,6 pu é a tensão de pré-falta, e não a soma das reatâncias.",
+   "B": "1,2 pu levaria a uma corrente de 0,5 pu, o dobro da informada.",
+   "C": "Certa. A corrente em pu é 15 ÷ 60 = 0,25. A soma das reatâncias é a tensão dividida pela corrente: 0,6 ÷ 0,25 = 2,4 pu.",
+   "D": "3,0 pu levaria a uma corrente de 0,2 pu, ou 12 kA.",
+   "E": "6,6 pu levaria a uma corrente de cerca de 0,09 pu, bem abaixo da informada."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-80": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A I é falsa: na carga equilibrada, as três potências complexas são iguais.",
+   "B": "A II está certa, mas a III também.",
+   "C": "A III está certa, mas a II também.",
+   "D": "A I é falsa: tensão e corrente giram juntas 120°, e o ângulo da potência não muda.",
+   "E": "Certa. As correntes são defasadas em 120°, e a tensão de linha fica 30° à frente da tensão de fase na ligação em estrela."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-81": {
+  "resposta": "D",
+  "motivos": {
+   "A": "1% seriam 2 V, mas a queda é de 10 V.",
+   "B": "3% seriam 6 V, menos que a queda calculada.",
+   "C": "4% seriam 8 V, menos que a queda calculada.",
+   "D": "Certa. A corrente é 10.000 ÷ 200 = 50 A. A queda é 10 × 50 × 0,02 km = 10 V, que são 5% de 200 V.",
+   "E": "7% seriam 14 V, mais que a queda calculada."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-83": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A III também está certa.",
+   "B": "A II é falsa: ela atribui às medidas individuais o planejamento que a NR-10 prevê para as coletivas.",
+   "C": "A III está certa, mas a I também.",
+   "D": "Certa. A proteção coletiva vem primeiro, e todos no local precisam seguir os procedimentos. A individual só entra quando a coletiva não basta.",
+   "E": "A II é falsa, e ficou de fora a I, a prioridade das medidas coletivas."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-84": {
+  "resposta": "C",
+  "motivos": {
+   "A": "No radial, a energia vem por um só caminho. Com mais de uma alimentação, já não é radial.",
+   "B": "O anel é mais flexível, mas custa mais e pede mais proteção, e não menos.",
+   "C": "Certa. No primário seletivo há dois circuitos, e a carga pode passar de um para o outro se houver falha.",
+   "D": "O reticulado forma uma malha, com vários circuitos ligados entre si, e não circuitos radiais separados.",
+   "E": "O spot-network é um reticulado concentrado em um só ponto, como um prédio grande."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-85": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Duas em série dão a tensão U, mas só 10 A.",
+   "B": "Quatro baterias dariam 20 A na tensão U.",
+   "C": "Oito baterias dariam 40 A, ainda abaixo de 50 A.",
+   "D": "Certa. São duas em série para chegar à tensão U e cinco conjuntos em paralelo para chegar a 50 A: 2 × 5 = 10.",
+   "E": "Doze baterias dariam 60 A. Atendem, mas não são a quantidade mínima."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-86": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O UTP de categoria 3 alcança só 100 m em rede de dados.",
+   "B": "O UTP de categoria 4 tem o mesmo limite de 100 m.",
+   "C": "O UTP de categoria 5 também para em 100 m.",
+   "D": "A fibra 62,5/125 tem mais dispersão e, por isso, alcance menor que a 50/125.",
+   "E": "Certa. O núcleo mais fino, de 50 µm, espalha menos o sinal e permite distância maior. É a mais adequada entre as opções."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-87": {
+  "resposta": "D",
+  "motivos": {
+   "A": "0,64 é menor que 1, e o fator de diversidade nunca é menor que 1.",
+   "B": "0,80 é o fator de demanda dado no enunciado.",
+   "C": "0,83 é o inverso do valor pedido, 200 ÷ 240, chamado fator de coincidência.",
+   "D": "Certa. Cada prédio demanda 75 × 0,8 = 60 kW, e os quatro somam 240 kW. Diversidade: 240 ÷ 200 = 1,2.",
+   "E": "1,40 exigiria que as demandas somassem 280 kW, e elas somam 240 kW."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-88": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A I é falsa: a vazio, a corrente é pequena, e o que se mede são as perdas do núcleo.",
+   "B": "A II é falsa: em curto-circuito, a tensão é baixa, e se medem as perdas do cobre.",
+   "C": "Certa. A vazio, a corrente é quase toda de magnetização. Daí se calculam Rc e Xm.",
+   "D": "As duas estão com as perdas trocadas entre os ensaios.",
+   "E": "A II é falsa, porque as perdas do núcleo se medem no ensaio a vazio."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-89": {
+  "resposta": "B",
+  "motivos": {
+   "A": "1.750 W suporia fator de potência igual a 1, sem reatância.",
+   "B": "Certa. A impedância é √(4² + 3²) = 5 Ω, e o fator de potência, 4 ÷ 5 = 0,8. Potência ativa: 1.750 × 0,8 = 1.400 W.",
+   "C": "1.050 é a potência reativa: 1.750 × 0,6.",
+   "D": "1.000 W não corresponde ao fator de potência de 0,8.",
+   "E": "950 W também fica abaixo do valor calculado."
+  },
+  "em": "2026-12-28"
+ },
+ "197513995cde-90": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A corrente de linha na partida cai para um terço, e não na razão de √3.",
+   "B": "O torque também cai para um terço, porque depende do quadrado da tensão.",
+   "C": "Certa. Em estrela, cada enrolamento recebe a tensão de linha dividida por √3. Em triângulo, recebe a tensão de linha inteira.",
+   "D": "É preciso ter os seis terminais acessíveis para trocar a ligação.",
+   "E": "Com o torque reduzido a um terço, o motor pode não vencer a carga. A chave é indicada para partida em vazio ou com carga leve."
+  },
+  "em": "2026-12-28"
+ }
+}

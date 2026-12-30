@@ -1,0 +1,242 @@
+{
+ "6e84661dc5d5-4": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A II está correta e serve para mostrar o erro da I.",
+   "B": "Errada. A I é falsa, pois não há ditongo em \"balanço\".",
+   "C": "Certa. São 7 letras, 6 sons e 3 sílabas, mas \"an\" é dígrafo, e não ditongo. A I erra nisso, e a II acerta.",
+   "D": "Errada. A I é falsa, então a II não a justifica."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-5": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A primeira é verdadeira: \"público\" é proparoxítona.",
+   "B": "Errada. A segunda é falsa: não há crase antes de verbo.",
+   "C": "Certa. \"Público\" (V). Antes de verbo não há crase (F). \"Ministérios\" e \"Saúde\" (V). \"A fim de\" separado está certo (F).",
+   "D": "Errada. A terceira é verdadeira, e a quarta é falsa."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-7": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Em dezembro\" fica entre vírgulas (I). Como o trecho está no fim da frase, um travessão substitui os parênteses (IV).",
+   "B": "Errada. A III é falsa: a oração \"dadas as peculiaridades\" vem antes e pede vírgula.",
+   "C": "Errada. A II é falsa: \"por exemplo\" deve ser separado por vírgula.",
+   "D": "Errada. A V é falsa: a vírgula é obrigatória entre itens de uma lista."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-9": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A I é verdadeira: a oração é o sujeito de \"é argumentável\".",
+   "B": "Certa. \"Que o equipamento pode estar sendo sucateado é argumentável\": é sujeito. Por isso, a II erra ao falar em objeto direto.",
+   "C": "Errada. É o contrário: a I é verdadeira, e a II, falsa.",
+   "D": "Errada. A II é falsa e contradiz a I."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-10": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A primeira é verdadeira, e a terceira é falsa.",
+   "B": "Errada. A primeira e a segunda são verdadeiras.",
+   "C": "Certa. \"Surpreendeu\" vem de surpreender (V). \"Que recebeu\" retoma a Emgepron (V). \"A fim de\" é locução prepositiva (F). No 10º, \"que\" é conjunção integrante (F).",
+   "D": "Errada. A segunda é verdadeira, e a quarta é falsa."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-11": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Aposto explica um termo anterior. Aqui ele completa os verbos.",
+   "B": "Errada. Complemento nominal completa um nome, e não um verbo.",
+   "C": "Errada. As prioridades não praticam a ação. Elas é que são repensadas.",
+   "D": "Certa. Repensar e explicar o quê? As prioridades. É objeto direto."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-12": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Infraestrutura\" é junto (I), \"escassez\" é com z (III), e nome de empresa leva maiúscula (IV).",
+   "B": "Errada. A V é falsa: nome de mês é com minúscula.",
+   "C": "Errada. A II é falsa: o certo é \"anti-inflamatório\", com hífen entre vogais iguais.",
+   "D": "Errada. A II e a V são falsas."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-14": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A II é verdadeira: é o papel das conjunções integrantes.",
+   "B": "Errada. A I é falsa: a oração não pode ser substantiva e adverbial ao mesmo tempo.",
+   "C": "Certa. \"Permitir que militares se aposentem\" é substantiva, objeto direto. A I erra ao dizer \"adverbial\".",
+   "D": "Errada. Só a II é verdadeira."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-15": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A segunda é falsa: \"de esguelha\" quer dizer de lado, e não de repente.",
+   "B": "Certa. \"Até mesmo\" indica inclusão (F). \"De esguelha\" é outra coisa (F). \"Inopinada\" é inesperada (V). \"Equivale\" vem de equivaler, 2ª conjugação (V).",
+   "C": "Errada. A primeira e a segunda são falsas.",
+   "D": "Errada. A primeira é falsa: \"até\" não marca limite de tempo ali."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-16": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Ctrl+Shift+N cria uma nova pasta.",
+   "B": "Errada. O atalho é criado pelo menu do botão direito.",
+   "C": "Errada. O Explorador não cria programas.",
+   "D": "Errada. O arquivo de texto é criado pelo menu Novo."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-17": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. SSD é um tipo de armazenamento.",
+   "B": "Errada. Disco rígido guarda dados. Não é o Core i7.",
+   "C": "Certa. Core i7 é uma linha de processadores da Intel.",
+   "D": "Errada. Memória RAM é outra peça, medida em GB."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-19": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A caixa \"Régua\" fica na guia Exibir, no grupo Mostrar.",
+   "B": "Errada. Layout tem margens, orientação e colunas.",
+   "C": "Errada. Design tem temas, cores e marca-d'água.",
+   "D": "Errada. Formatar só aparece com uma imagem ou forma selecionada."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-26": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Prêmio para trabalho técnico ou artístico é concurso, e não concorrência.",
+   "B": "Errada. Tomada de preços não oferece prêmio, e leilão não é para grandes obras.",
+   "C": "Errada. Convite não é para trabalho artístico com prêmio.",
+   "D": "Certa. Prêmio: concurso (4). Grande valor: concorrência (1). Menor valor, com três convidados: convite (3)."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-27": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A questão pede o que não aumenta. Um ambiente hostil dificulta.",
+   "B": "Errada. Não controlar o ambiente aumenta a incerteza.",
+   "C": "Certa. Planejar com etapas e indicadores reduz a incerteza.",
+   "D": "Errada. Público grande e variado aumenta a complexidade."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-28": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Qualidade é satisfazer o cidadão (V), e a voz dele importa (V). O desempenho do servidor conta (F), e a avaliação nunca para (F).",
+   "B": "Errada. A segunda é falsa: o servidor faz parte da excelência.",
+   "C": "Errada. A primeira é verdadeira.",
+   "D": "Errada. A primeira também é verdadeira."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-29": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A questão pede o que não é. Motivar e qualificar é da área.",
+   "B": "Errada. Políticas éticas também são objetivo da área.",
+   "C": "Certa. Público-alvo é assunto de marketing.",
+   "D": "Errada. Qualidade de vida no trabalho é da área."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-30": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A primeira é falsa, e a segunda, verdadeira.",
+   "B": "Certa. As falhas afetam, sim, a qualidade e a eficiência (I falsa). Gerenciar é cumprir tempo, recursos e escopo (II verdadeira).",
+   "C": "Errada. A primeira é falsa: falha de risco e de comunicação prejudica o projeto.",
+   "D": "Errada. As duas não são verdadeiras. A primeira erra ao dizer que \"não afetam\"."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-34": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Falta o imóvel rural.",
+   "B": "Certa. O art. 9º do Estatuto da Cidade diz: \"desde que não seja proprietário de outro imóvel urbano ou rural\".",
+   "C": "Errada. A lei não limita ao mesmo município.",
+   "D": "Errada. O tamanho do outro imóvel não importa."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-35": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Transversal: até 2% dentro e 3% fora (F). Reforma, 0,075 m: de 10% a 12,5% (F). 0,80 m: até 8,33% (V). 1,50 m: só com 5% (F). Largura de 1,50 m, mínimo de 1,20 m (V).",
+   "B": "Errada. A primeira é falsa: os limites citados são maiores que os da norma.",
+   "C": "Errada. A primeira e a segunda são falsas.",
+   "D": "Errada. A terceira e a quinta são verdadeiras."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-36": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A Casa Schroeder é de 1924, e a Vila Savoye, de 1929 a 1931. Estão trocadas.",
+   "B": "Errada. A Pont du Gard é romana, de 20 a 16 a.C., e não a Catedral de Chartres.",
+   "C": "Errada. A primeira é a Casa Schroeder, e a terceira, a Pont du Gard.",
+   "D": "Certa. Schroeder (4), Savoye (1), Pont du Gard (2), Chartres (5), São Paulo (7), Ur (6) e Gisé (3)."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-37": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A II é falsa: a paisagem humana, ao nível dos olhos, é a escala pequena.",
+   "B": "Certa. A grande escala é a cidade como um todo (I), e as três devem se unir para convidar as pessoas (V).",
+   "C": "Errada. A III é falsa: para Gehl, a escala humana é a mais importante.",
+   "D": "Errada. A IV é falsa: Gehl usa Brasília como exemplo de cidade ruim ao nível dos olhos."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-38": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A primeira é verdadeira: o braço usado é de um robô comum na indústria de carros.",
+   "B": "Errada. A segunda é falsa: foi criado na ETH de Zurique, na Suíça.",
+   "C": "Certa. Robô industrial (V), criado em Zurique, e não em Londres (F), levado em contêiner (V), sem depender de ajuste manual (F) e feito para inovar (V).",
+   "D": "Errada. A terceira e a quinta são verdadeiras."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-39": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. \"Brownlands\" não é o termo usado.",
+   "B": "Errada. \"Urban sprawl\" é a cidade que se espalha.",
+   "C": "Errada. \"Urban clusters\" são agrupamentos urbanos.",
+   "D": "Certa. São áreas centrais que perderam o uso produtivo, como antigas fábricas."
+  },
+  "em": "2026-12-29"
+ },
+ "6e84661dc5d5-40": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A II troca os papéis: o aço resiste à tração, e o concreto, à compressão.",
+   "B": "Errada. A I também está correta.",
+   "C": "Errada. A II e a V são falsas.",
+   "D": "Certa. Aço resistente à corrosão custa mais (I), madeira é renovável (III), e mais carbono deixa o aço forte e quebradiço (IV)."
+  },
+  "em": "2026-12-29"
+ }
+}

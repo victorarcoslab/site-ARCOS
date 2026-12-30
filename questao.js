@@ -5,7 +5,7 @@
 const BASE='/questoes/'
 const IMAGEM=/^\/questoes\/img\/[\w-]+\.(?:webp|png|jpg|svg)$/
 const LOTE=/^(?:[0-9a-f]{12}|v\d{1,3})$/
-let indice={},lotes=new Map(),serie=0
+let indice={},repetidas=new Set(),lotes=new Map(),serie=0
 
 function criar(tag,classe,texto){
  const no=document.createElement(tag)
@@ -18,8 +18,9 @@ async function iniciar(){
   const r=await fetch(BASE+'indice.json',{signal:AbortSignal.timeout(3000)})
   if(!r.ok)throw Error()
   const dados=await r.json()
+  repetidas=new Set(dados.repetidas||[])
   indice=Object.fromEntries(Object.entries(dados.lotes||{}).map(([k,v])=>[k,new Set(v.map(String))]))
- }catch{indice={}}
+ }catch{indice={};repetidas=new Set()}
 }
 const chave=(n,idioma)=>String(n)+(idioma?'-'+idioma:'')
 function tem(lote,n,idioma){return !!indice[lote]?.has(chave(n,idioma))}
@@ -136,5 +137,5 @@ function montar(alvo,q,op){
   if(comentarios&&origem)form.append(criar('small','qOrigem',origem))
  }}
 }
-window.ArcosQuestao={iniciar,tem,buscar,montar,textoPlano,contar:lote=>indice[lote]?.size||0,total:()=>Object.values(indice).reduce((s,x)=>s+x.size,0)}
+window.ArcosQuestao={iniciar,tem,repetida:id=>repetidas.has(id),buscar,montar,textoPlano,contar:lote=>indice[lote]?.size||0,total:()=>Object.values(indice).reduce((s,x)=>s+x.size,0)}
 })()

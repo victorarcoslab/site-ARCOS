@@ -1,0 +1,387 @@
+{
+ "v14-91": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Altura é a frequência do som, definida pela fonte, que é a voz. O tamanho do barbante não a muda.",
+   "B": "O período é o inverso da frequência. Como a fonte é a mesma, ele não muda.",
+   "C": "Ao percorrer um barbante mais longo, a onda perde mais energia. A amplitude diminui e o som chega mais fraco.",
+   "D": "A velocidade depende do material e da tensão do barbante. As demais condições foram mantidas.",
+   "E": "O comprimento de onda é velocidade dividida por frequência. As duas ficam iguais, e ele também."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-92": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O violeta tem o menor comprimento de onda do visível, perto de 400 nm. Com ele a difração atrapalha menos e as cavidades podem ser menores.",
+   "B": "O azul tem comprimento de onda pequeno, mas ainda maior que o do violeta.",
+   "C": "O verde fica no meio do espectro, perto de 530 nm. As cavidades teriam de ser maiores.",
+   "D": "O vermelho tem o maior comprimento de onda entre as cores visíveis. É o que mais limita o visível.",
+   "E": "O infravermelho tem comprimento de onda maior ainda que o do vermelho. Seria a pior escolha da lista."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-95": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O vapor não está sendo formado na parte oca. Ele está virando líquido.",
+   "B": "A condensação libera a maior parte da energia, mas o vapor entra a 120 °C e antes esfria até 100 °C.",
+   "C": "Há calor sensível, mas a mudança de estado do vapor é de gás para líquido, e não vaporização.",
+   "D": "O vapor esfria de 120 °C a 100 °C, liberando calor sensível, e depois se condensa a 100 °C, liberando calor latente de condensação.",
+   "E": "A vaporização da água do doce consome energia. Ela é o destino dessa energia, e não a fonte."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-96": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O n-decano tem cadeia normal, sem ramificações. Entra em ignição cedo demais na compressão.",
+   "B": "O n-heptano tem cadeia normal e só 7 carbonos, fora da faixa de 8 a 12.",
+   "C": "O 2,2,4-trimetilpentano tem 8 carbonos, cadeia saturada e três ramificações. É tudo o que o texto pede.",
+   "D": "O 3-etil-4-metilex-1-eno é ramificado, mas tem ligação dupla. Não é saturado.",
+   "E": "O 3-etil-2-metilpentan-1-ol tem um grupo OH. É um álcool, e não um hidrocarboneto."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-98": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Os brilhos só ficariam iguais se a corrente total não mudasse. Ela muda, porque a resistência do circuito aumentou.",
+   "B": "Para brilhar mais, as lâmpadas precisariam de mais corrente. A resistência maior faz o contrário.",
+   "C": "Sem L2, o conjunto dela fica só com o resistor R, e a sua resistência aumenta. A corrente total cai, e L1 e L3 brilham menos.",
+   "D": "L1 e L3 estão em conjuntos iguais, ligados em série. O que acontece com uma acontece com a outra.",
+   "E": "A corrente é a mesma nos conjuntos em série. Não há como L1 ganhar brilho e L3 perder."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-99": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A capa de lipídios protege o RNAm e o ajuda a entrar na célula. Não é ela que ensina a defesa a reconhecer o vírus.",
+   "B": "O RNAm não captura vírus. Ele leva uma informação para o ribossomo.",
+   "C": "No citoplasma, os ribossomos traduzem o RNAm em proteína do vírus. O corpo a reconhece como antígeno e produz defesa.",
+   "D": "A vacina é dada antes da infecção. Ela não disputa ribossomos com o RNA do vírus.",
+   "E": "O RNAm fica no citoplasma e logo se degrada. Não entra no genoma."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-100": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O pronúcleo masculino só se forma depois que o espermatozoide entra. O bloqueio aconteceu antes.",
+   "B": "Sem fecundação não há zigoto para se dividir. É uma consequência, e não o efeito direto do inibidor.",
+   "C": "O ovócito termina a segunda meiose quando o espermatozoide entra. Também é uma etapa posterior.",
+   "D": "As enzimas do acrossomo abrem caminho pela corona radiata e pela zona pelúcida. Inibidas, o espermatozoide não passa.",
+   "E": "A fusão das membranas vem depois de atravessar a zona pelúcida, o que não chegou a ocorrer."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-101": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Radiação é transferência de energia por ondas. Não é ela que cria a corrente no fundo da panela.",
+   "B": "Na condução, o calor passa por contato. No fogão por indução, o calor nasce na própria panela.",
+   "C": "A bobina do fogão age pela variação do seu campo magnético. É ela que induz a corrente.",
+   "D": "A bobina gera um campo magnético que varia no tempo. Pela lei de Faraday, isso induz corrente no metal da panela.",
+   "E": "O aquecimento vem do efeito Joule da corrente induzida, e não de ressonância."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-103": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O abacate libera etileno, o gás que acelera o amadurecimento. No recipiente fechado ele se acumula.",
+   "B": "O recipiente fechado retém a água que o fruto perde. A umidade aumenta em vez de cair.",
+   "C": "O CO2 aumenta pela respiração, mas em excesso ele retarda o amadurecimento.",
+   "D": "A luz não comanda esse amadurecimento. Quem faz isso é o etileno.",
+   "E": "O oxigênio é necessário à respiração do fruto. Falta de oxigênio atrasaria o processo."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-104": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O cloroplasto não serve à lesma para obter DNA ou RNA.",
+   "B": "Os cloroplastos fazem fotossíntese, que usa luz, água e CO2 para produzir açúcares, que são carboidratos.",
+   "C": "Proteínas exigem nitrogênio e outra via de produção. Não são o produto direto da fotossíntese.",
+   "D": "Vitaminas não são o produto principal da fotossíntese.",
+   "E": "Lipídios podem ser feitos depois, a partir dos açúcares. Não são o primeiro produto."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-105": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O vetor não se contamina pela urina. Ele pica o animal.",
+   "B": "A leishmaniose não passa pela saliva do cão, como acontece com a raiva.",
+   "C": "As fezes transmitem outros parasitas, como vermes. A Leishmania depende do mosquito.",
+   "D": "O mosquito-palha pica o cão, suga o sangue com o protozoário e o transmite ao picar uma pessoa.",
+   "E": "A conjuntivite é um sintoma. O contato com a secreção dos olhos não transmite a doença."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-106": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A velocidade é nula no topo, mas a aceleração é a da gravidade, que aponta para baixo.",
+   "B": "No ponto mais alto a esfera para por um instante. E a gravidade nunca deixa de agir.",
+   "C": "No topo a velocidade se anula por um instante, e a gravidade continua puxando a esfera para baixo.",
+   "D": "Velocidade para cima só existe durante a subida. E a aceleração não aponta para cima.",
+   "E": "Essa combinação vale para a descida, e não para o instante da altura máxima."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-107": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Se não há gravidez, o corpo lúteo regride no fim do ciclo. Ele é quem produz progesterona e estrógeno nessa fase, e os dois caem.",
+   "B": "A ocitocina age no parto e na amamentação. Não controla os hormônios do ovário.",
+   "C": "A ovulação ocorre no meio do ciclo e dá origem ao corpo lúteo, que aumenta a progesterona.",
+   "D": "LH e FSH estimulam o ovário. O aumento deles não faria a produção cair.",
+   "E": "A adrenalina está ligada ao estresse e não regula o ciclo menstrual."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-108": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O hexanal é um aldeído. Oxidado, ele vira ácido hexanoico.",
+   "B": "O hexan-1-ol é álcool primário. A oxidação dá aldeído e depois ácido.",
+   "C": "O hexan-3-ol é um álcool secundário, com OH no carbono 3. Oxidado, forma C=O nesse carbono: a hexan-3-ona.",
+   "D": "O grupo OH está no carbono 1. A oxidação não levaria a um C=O no carbono 3.",
+   "E": "O ácido hexanoico já está muito oxidado na ponta da cadeia e não vira cetona."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-109": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O fruto protege e espalha as sementes. Ele aparece depois da fecundação.",
+   "B": "O esporo já existia em musgos e samambaias, que ainda dependem da água para fecundar.",
+   "C": "A semente protege o embrião e resulta da fecundação. Não leva o gameta até a oosfera.",
+   "D": "O tubo polínico leva o gameta masculino até a oosfera por dentro da planta. Dispensa a água.",
+   "E": "O vaso condutor leva seiva. As samambaias o têm e ainda precisam de água para a fecundação."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-110": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Deixar passar luz não altera o equilíbrio entre o alumínio do vidro e o da solução.",
+   "B": "O gluconato se liga ao alumínio dissolvido e desloca o equilíbrio. Quanto mais gluconato, mais alumínio sai do vidro.",
+   "C": "A troca ocorre na superfície do vidro. A espessura não aumenta o contato.",
+   "D": "A esterilização é feita antes. O que dissolve o alumínio é a substância que se liga a ele.",
+   "E": "O texto não dá dados de calor da reação. O risco citado depende da ligação com o alumínio."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-111": {
+  "resposta": "E",
+  "motivos": {
+   "A": "As folhas continuam a fazer fotossíntese por um tempo, pois o xilema segue levando água.",
+   "B": "A transpiração ocorre pelas folhas, que continuam ligadas ao xilema.",
+   "C": "As trocas de gases acontecem sobretudo nas folhas, e não na casca retirada.",
+   "D": "Brotos podem até surgir acima do corte. O problema está abaixo dele.",
+   "E": "O anel retira o floema, que leva a seiva com açúcares até as raízes. Sem alimento, elas morrem, e depois a árvore."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-112": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Sem a parte polar, a molécula não se ligaria à água e deixaria de ser detergente.",
+   "B": "O anel não é citado como obstáculo. O texto aponta as ramificações da cadeia.",
+   "C": "Trocar a carga muda o tipo de detergente, mas a cadeia ramificada continuaria lá.",
+   "D": "Um detergente catiônico com a mesma cadeia ramificada também não seria degradado.",
+   "E": "Os microrganismos \"não são capazes de quebrar moléculas ramificadas\". Com cadeia normal, conseguem."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-115": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Ondas de rádio não são som. Nenhuma das duas é audível.",
+   "B": "O rádio recebe sinais de potências diferentes. O que ele separa é a frequência.",
+   "C": "O receptor está sintonizado numa frequência. Só ondas nessa mesma frequência entram e atrapalham.",
+   "D": "Intensidades iguais não bastam. Se a frequência for outra, o rádio não a capta.",
+   "E": "No ar, todas as ondas eletromagnéticas têm praticamente a mesma velocidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-116": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A saliva é quase só água, e o Aldrin é pouco polar. As enzimas não o acumulam.",
+   "B": "O sangue é principalmente aquoso. As células citadas não são reservas de gordura.",
+   "C": "A lágrima é água com sais, ambiente polar.",
+   "D": "A ureia é polar e está dissolvida em água. O Aldrin não se mistura a esse meio.",
+   "E": "O Aldrin tem baixa polaridade e se dissolve em gordura. O leite é o fluido mais gorduroso da lista."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-117": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Metade do copo é plástico \"não biodegradável\". Ele não se degrada por inteiro.",
+   "B": "Ele não esquenta por fora justamente porque conduz mal o calor.",
+   "C": "A primeira parte está certa, mas aumentar resíduo na natureza não é vantagem.",
+   "D": "Ele não esquenta por fora, sinal de baixa condutividade. E, por ser reutilizável, evita o descarte de copos plásticos.",
+   "E": "A condutividade é baixa, e o plástico da mistura não se degrada no ambiente."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-118": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A lata tem o mesmo volume, mas o comum leva muito açúcar dissolvido. Mais massa no mesmo volume é maior densidade.",
+   "B": "Açúcar dissolvido deixa o líquido mais viscoso, e não menos.",
+   "C": "As duas versões têm os mesmos aditivos. O texto não aponta mais gás no comum.",
+   "D": "O comum tem grande massa de açúcar. Os adoçantes do diet têm massa muito pequena.",
+   "E": "Mais soluto abaixa a temperatura de congelamento."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-119": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A pressão não fica parada para depois despencar. Ela cai junto com a temperatura.",
+   "B": "Pressão constante com temperatura menor exigiria redução de volume, e ele não muda.",
+   "C": "Com menos temperatura, a pressão não pode subir. E a relação é uma reta, e não uma curva.",
+   "D": "É uma reta, mas mostra a pressão subindo enquanto o pneu esfria.",
+   "E": "Com volume e quantidade de gás fixos, a pressão é proporcional à temperatura em kelvin. Ao ir de T0 para T, ela cai em linha reta."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-120": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Cada pai também pode formar gametas com dois cromossomos 21. Nem todos os zigotos serão normais.",
+   "B": "Metade dos gametas de cada um pode ter só um cromossomo 21. Nem todos os zigotos terão quatro.",
+   "C": "Falta o caso em que um gameta tem um cromossomo e o outro tem dois, o que dá três.",
+   "D": "Falta o caso em que os dois gametas têm um só cromossomo 21, o que dá um zigoto normal.",
+   "E": "Cada um forma gametas com um ou com dois cromossomos 21. As somas possíveis são 2, 3 ou 4."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-123": {
+  "resposta": "D",
+  "motivos": {
+   "A": "As plantas não afastam os predadores das abelhas.",
+   "B": "As bombas têm sementes, adubo e argila. Não mudam o uso de pesticidas nas lavouras.",
+   "C": "A maioria das plantas que nascem dá flores, e não abrigo para colmeias.",
+   "D": "As sementes viram plantas nativas com flores, que dão néctar e pólen às abelhas.",
+   "E": "A reprodução acontece na colmeia. O ganho direto é de comida."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-124": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O ferro não trata diarreia. Nela o cuidado principal é repor água e sais.",
+   "B": "A palidez é sinal de anemia. O ferro é parte da hemoglobina, e a comida enriquecida ajuda a evitar a doença.",
+   "C": "As verminoses se evitam com higiene e saneamento.",
+   "D": "O raquitismo vem da falta de vitamina D e de cálcio.",
+   "E": "A febre amarela é causada por vírus e se previne com vacina."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-125": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Os resíduos são radioativos por muito tempo e de difícil destino.",
+   "B": "Uma usina nuclear ocupa pouca área. Desmatamento não é marca dessa fonte.",
+   "C": "A chuva ácida vem de óxidos de enxofre e nitrogênio da queima de combustíveis. No reator não há queima.",
+   "D": "O reator não lança gases de combustão. O que sai das torres é vapor de água.",
+   "E": "O calor vem da fissão do urânio. Não é preciso queimar carvão, petróleo ou gás."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-126": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Sulfato e carbonato de cálcio são pouco solúveis e formam as crostas. Medir o cálcio mostra o risco.",
+   "B": "Cloretos comuns são muito solúveis e não formam essas incrustações.",
+   "C": "Turbidez mede partículas em suspensão. As crostas vêm de sais dissolvidos.",
+   "D": "Coliformes indicam contaminação por fezes. Não formam sais.",
+   "E": "Sólidos sedimentáveis já se depositam sozinhos. O problema são sais que se formam na tubulação."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-127": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Manobras rápidas dependem mais dos músculos brancos, de contração veloz.",
+   "B": "Com muito sangue chega muito oxigênio. O músculo vermelho mantém a respiração celular alta por horas, como pede a migração.",
+   "C": "A forma do corpo e das penas é que define a aerodinâmica.",
+   "D": "Velocidade alta em trecho curto é tarefa das fibras brancas. A migração exige resistência.",
+   "E": "Voar alto não é a função que o texto liga a esses músculos. O ponto é a longa distância."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-128": {
+  "resposta": "D",
+  "motivos": {
+   "A": "14% não corresponde às duas moléculas de água. O ganho é 36 g sobre 111 g.",
+   "B": "16% considera só uma molécula de água: 18 dividido por 111.",
+   "C": "24% é a parte de água no produto final: 36 dividido por 147. O ganho se mede sobre a massa inicial.",
+   "D": "Entram duas moléculas de água, 36 g, em 111 g de sal. 36 dividido por 111 dá cerca de 32%.",
+   "E": "Para ganhar 75%, seriam precisos uns 83 g de água por mol de sal."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-130": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Ao acelerar, a carga precisa de 200 · 3 = 600 N para a frente. O atrito dá 400 N, e a corda 2 dá 200 N. Ao frear, são 1 000 N para trás: 400 N do atrito e 600 N da corda 1.",
+   "B": "Na frenagem o atrito ajuda a segurar. A conta é 1 000 − 400, e não 1 000 + 400.",
+   "C": "600 N é a força total para acelerar. É preciso descontar os 400 N do atrito.",
+   "D": "Ao acelerar, a carga tende a ficar para trás, e quem a puxa para a frente é a corda 2, e não a 1.",
+   "E": "As cordas estão trocadas, e o atrito máximo é 0,2 · 2 000 = 400 N, valor que essas contas não usam."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-131": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Metais são elementos. Enzimas não os quebram.",
+   "B": "O aguapé absorve os metais e os guarda nos tecidos. Por isso as plantas precisam ser retiradas depois.",
+   "C": "Pelos estômatos saem vapor de água e gases, e não metais.",
+   "D": "A planta não tem glândulas que transformem o metal em outra coisa.",
+   "E": "Metais tóxicos não dão energia. A planta a obtém dos açúcares."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-132": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A etapa 1 é a fixação do nitrogênio do ar, feita por bactérias fixadoras.",
+   "B": "A seta 2 leva dos detritos à amônia. São os decompositores que quebram a matéria orgânica morta.",
+   "C": "A etapa 3 transforma amônia em nitrito, trabalho de bactérias nitrificantes.",
+   "D": "A etapa 4, de nitrito a nitrato, também é feita por bactérias nitrificantes.",
+   "E": "A etapa 5 devolve o nitrogênio ao ar, por ação de bactérias desnitrificantes."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-133": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Em cruzeiro são 80% de 1 000 h: 800 h. A dose é 800 · 2 = 1 600 μSv, ou 1,6 mSv. Dividida por 0,2 mSv, dá 8.",
+   "B": "10 aparece quando se usam as 1 000 horas inteiras. A dose dada vale só para a fase de cruzeiro.",
+   "C": "80 vem de um erro de dez vezes na troca de microsievert para milisievert.",
+   "D": "100 usaria todas as horas e ainda erraria a unidade por dez vezes.",
+   "E": "1 000 é o limite de horas de trabalho por ano, e não um número de radiografias."
+  },
+  "em": "2026-12-28"
+ },
+ "v14-135": {
+  "resposta": "B",
+  "motivos": {
+   "A": "30 min é só o tempo parado nas 10 praças. Falta comparar os tempos de viagem.",
+   "B": "O carro leva 4,8 h, ou 288 min, mais 30 min de pedágio: 318 min. O caminhão leva 6 h, ou 360 min. A diferença é 42 min.",
+   "C": "72 min é a diferença sem contar as paradas do carro: 360 − 288.",
+   "D": "288 min é o tempo do carro na estrada, sem os pedágios.",
+   "E": "360 min é o tempo total do caminhão, e não a diferença."
+  },
+  "em": "2026-12-28"
+ }
+}

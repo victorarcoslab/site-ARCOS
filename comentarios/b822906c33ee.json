@@ -1,0 +1,262 @@
+{
+ "b822906c33ee-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Modelagem e planejamento estratégico não são áreas do guia.",
+   "B": "Errada. Elicitação e colaboração é uma área, mas gerenciar projetos não.",
+   "C": "Certa. São duas das seis áreas de conhecimento.",
+   "D": "Errada. Gestão de portfólio não é uma área do guia."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-32": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A ágil foca em mudança rápida e entregas curtas.",
+   "B": "Errada. BI foca em transformar dados em informação.",
+   "C": "Errada. A de TI foca em sistemas.",
+   "D": "Certa. A arquitetura de negócios liga a estratégia às operações."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-33": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Dividir por projetos é da estrutura por projetos.",
+   "B": "Certa. O processo atravessa áreas, e todas colaboram.",
+   "C": "Errada. Separar por função é da estrutura tradicional.",
+   "D": "Errada. Hierarquia rígida também é da tradicional."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-34": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O atendimento digital reduz as idas ao balcão.",
+   "B": "Errada. Com sistemas, há mais dados para analisar.",
+   "C": "Errada. A informática ajuda a quebrar os silos.",
+   "D": "Certa. A pessoa acessa o serviço de casa."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-35": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O júri é definido em lei.",
+   "B": "Errada. O processo padroniza, em vez de personalizar.",
+   "C": "Certa. Passos padronizados deixam as decisões mais parecidas e previsíveis.",
+   "D": "Errada. Competência só muda por lei."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-37": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Ganhar eficiência agora não garante o longo prazo.",
+   "B": "Certa. O plano liga o dia a dia aos objetivos futuros.",
+   "C": "Errada. A governança ajuda, mas não define o rumo.",
+   "D": "Errada. Centralizar afasta a decisão da sociedade."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-38": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O benchmarking compara com outros órgãos.",
+   "B": "Errada. O TQM é uma filosofia ampla.",
+   "C": "Errada. O FMEA prevê falhas possíveis.",
+   "D": "Certa. O gráfico mostra logo quando o processo sai do padrão."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-39": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O indicador mostra se a ação trouxe resultado.",
+   "B": "Errada. O Ishikawa procura causas.",
+   "C": "Errada. O ERP integra dados, mas não avalia sozinho.",
+   "D": "Errada. Comparar com outros não mede o ganho interno."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-40": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Pareto mostra as causas mais frequentes.",
+   "B": "Certa. Ele usa raias e mostra o que cada área faz e quando passa adiante.",
+   "C": "Errada. Gantt mostra prazos.",
+   "D": "Errada. O BSC mede a estratégia."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-41": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Hierarquia aparece no organograma.",
+   "B": "Errada. O físico não trata de uso de recursos, e sim de lugar.",
+   "C": "Certa. Um mostra a informação passando pelas áreas. O outro, o caminho no espaço.",
+   "D": "Errada. O físico não mostra conexão de dados."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-42": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A linha do tempo mostra onde o processo fica parado.",
+   "B": "Errada. O julgamento virtual ajuda só em uma parte.",
+   "C": "Errada. Precedentes padronizam decisões, mas não medem o tempo.",
+   "D": "Errada. O treino ajuda, mas não mostra os gargalos."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-43": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Limite de controle não é meta.",
+   "B": "Errada. Tendência é outra leitura da carta.",
+   "C": "Certa. Dentro dos limites, a variação é natural. Fora deles, há uma causa especial.",
+   "D": "Errada. Atender às especificações é análise de capacidade."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-44": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Ferramenta se compra. O obstáculo maior é humano.",
+   "B": "Errada. Ler gráficos se aprende.",
+   "C": "Errada. Planejar mal atrapalha, mas não é a maior barreira.",
+   "D": "Certa. Sem o apoio das pessoas, a mudança não pega."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-46": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O funcional diz o que o sistema faz em cada situação.",
+   "B": "Errada. É vago e lembra condições de operação.",
+   "C": "Errada. Segurança e desempenho são não funcionais.",
+   "D": "Errada. Normas da organização também são não funcionais."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-47": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Um site precisa de várias tecnologias juntas.",
+   "B": "Errada. Muita gente acessa pelo celular.",
+   "C": "Certa. O site pode mudar de um navegador para outro, então se testa.",
+   "D": "Errada. O framework costuma facilitar."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-48": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Só com colchetes, o dado vai em um sentido.",
+   "B": "Errada. As chaves só mostram o valor.",
+   "C": "Errada. Só insere HTML no elemento.",
+   "D": "Certa. Colchetes e parênteses juntos ligam nos dois sentidos."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-49": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O nav é o menu de navegação.",
+   "B": "Certa. O article faz sentido sozinho, como um post.",
+   "C": "Errada. O section é uma parte do conteúdo.",
+   "D": "Errada. O aside é conteúdo ao lado."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-50": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Flexbox é flexível, não de largura fixa.",
+   "B": "Errada. Posição absoluta é outra propriedade.",
+   "C": "Certa. Ele divide o espaço e alinha os itens.",
+   "D": "Errada. Isso é border-radius e box-shadow."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-51": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A classe alert cria a caixa de aviso.",
+   "B": "Errada. A classe message não existe no Bootstrap.",
+   "C": "Errada. A classe notification também não existe.",
+   "D": "Errada. O warning é só a variação de cor: alert-warning."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-52": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Acha o elemento pelo ID e registra a função para o clique.",
+   "B": "Errada. O \"onClick\" com função não existe no JavaScript puro.",
+   "C": "Errada. O cifrão é do jQuery.",
+   "D": "Errada. Falta o \"document\", e o click() só dispara o clique."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-53": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Esse recurso não existe com esse nome.",
+   "B": "Certa. Escreve-se \"falar() {}\" no objeto, sem a palavra function.",
+   "C": "Errada. O objeto literal já existia antes.",
+   "D": "Errada. A herança por protótipo é antiga na linguagem."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-54": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A final não pode ter filhas.",
+   "B": "Errada. O static é para membros da classe.",
+   "C": "Errada. O private restringe o acesso a membros.",
+   "D": "Certa. A abstract só serve de base."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-55": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O LEFT JOIN mantém todos os clientes, com ou sem pedido.",
+   "B": "Errada. O RIGHT mantém todos os pedidos.",
+   "C": "Errada. O JOIN simples tira quem não tem pedido.",
+   "D": "Errada. O MySQL não tem FULL OUTER JOIN."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-56": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. 500 é erro do servidor.",
+   "B": "Errada. 404 é página não encontrada.",
+   "C": "Errada. 302 é redirecionamento.",
+   "D": "Certa. 200 é sucesso."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-57": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Essa função foi retirada no PHP 7.",
+   "B": "Certa. O PDO recebe o endereço do banco, o usuário e a senha.",
+   "C": "Errada. É do MySQLi, e não do PDO.",
+   "D": "Errada. Essa função não existe no PHP."
+  },
+  "em": "2026-12-29"
+ },
+ "b822906c33ee-59": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O arquivo do banco só guarda a conexão.",
+   "B": "Errada. O modelo cuida dos dados.",
+   "C": "Certa. O arquivo de rotas liga cada endereço ao controlador.",
+   "D": "Errada. A visão só mostra a página."
+  },
+  "em": "2026-12-29"
+ }
+}

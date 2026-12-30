@@ -1,0 +1,321 @@
+{
+ "v142-1": {
+  "resposta": "E",
+  "motivos": {
+   "A": "R$ 20,00 é mais da metade da corrida de R$ 36,00, mas a parte de Tereza é a menor: 24 em 60.",
+   "B": "R$ 12,50 não corresponde à fração 24/60 de R$ 36,00.",
+   "C": "R$ 21,10 passa da metade da corrida, e Tereza gastaria menos que João se fosse sozinha.",
+   "D": "R$ 18,00 é a divisão ao meio. O acordo é dividir de forma proporcional a 24 e 36.",
+   "E": "A corrida custa R$ 36,00 e é dividida na proporção 24 para 36. Tereza paga 24/60 do total: 0,4 · 36 = R$ 14,40."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-2": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A área do quadrado é 351 − 255 + 73 = 169 cm². O lado é 13 cm e o perímetro é 4 · 13 = 52 cm.",
+   "B": "Com perímetro 51, o lado seria 12,75 cm e a área cerca de 162,6 cm², e não 169.",
+   "C": "Com perímetro 48, o lado seria 12 cm e a área 144 cm², e não 169.",
+   "D": "73 é a área da parte sobreposta, e não o perímetro.",
+   "E": "Com perímetro 72, o lado seria 18 cm e a área 324 cm², e não 169."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-3": {
+  "resposta": "C",
+  "motivos": {
+   "A": "10 não satisfaz as três condições, que levam a a = −7/2, b = −3/2 e c = 1/4.",
+   "B": "A soma não é positiva: Ana e Beatriz pensaram em números negativos, −7/2 e −3/2, e Clara em 1/4.",
+   "C": "Temos a = 3b + 1, b = 2c − 2 e c = a/2 + 2. Das duas últimas, b = a + 2. Então a = 3a + 7, a = −7/2, b = −3/2 e c = 1/4. A soma é −19/4.",
+   "D": "A soma de −7/2, −3/2 e 1/4 é −19/4 = −4,75, e não −6,5.",
+   "E": "A soma de −7/2, −3/2 e 1/4 é −4,75, e não −3."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-4": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O robô para a 13 m numa direção e 6 m na outra. A distância é √205 ≈ 14,3 m, bem menor que 21.",
+   "B": "A soma dos trechos na mesma direção não vale, porque o robô inverte o sentido. A distância é cerca de 14,3 m.",
+   "C": "√205 fica abaixo de 15, pois 15² = 225.",
+   "D": "A distância ficaria entre 17 e 18 se a soma dos quadrados passasse de 289. Aqui ela é 205.",
+   "E": "Os trechos medem 1, 2, 4, 8 e 16 m, com giros de 90°. Numa direção: 1 − 4 + 16 = 13. Na outra: 2 − 8 = −6. A distância é √(169 + 36) = √205, entre 14 e 15."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-5": {
+  "resposta": "E",
+  "motivos": {
+   "A": "90 m exigiriam média de 4,5 m por segundo. A média entre 0,30 m e 7,90 m é 4,1 m.",
+   "B": "88 m não corresponde à soma da progressão, que dá 8.200 cm.",
+   "C": "Os 86 m usariam um último termo maior. Ele é 30 + 19 · 40 = 790 cm.",
+   "D": "84 m aparecem se o primeiro termo for 40 cm. Ele é 30 cm.",
+   "E": "As distâncias formam uma progressão aritmética de 30 cm e razão 40 cm. O 20º termo é 30 + 19 · 40 = 790 cm. A soma é (30 + 790) · 20/2 = 8.200 cm = 82 m."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-6": {
+  "resposta": "E",
+  "motivos": {
+   "A": "33% suporia que os três restos são igualmente prováveis, e eles não são.",
+   "B": "Com 8 casos possíveis, as probabilidades são múltiplas de 12,5%. O 30% não aparece.",
+   "C": "50% seriam 4 dos 8 casos. Ana ganha só em 2.",
+   "D": "Com 8 casos possíveis, 36% não pode ocorrer.",
+   "E": "São 2³ = 8 casos. O resto é 0 só quando a soma é 0 (todas fechadas) ou 3 (todas abertas). São 2 casos em 8, ou 25%."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-7": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com 2/5 em B, a média seria 9 · 3/5 + 6 · 2/5 = 7,8.",
+   "B": "Com 3/4 em B, a média seria 9/4 + 18/4 = 6,75.",
+   "C": "Com 5/8 em B, a média seria 27/8 + 30/8 = 7,125.",
+   "D": "Sendo p a fração da turma B, 6p + 9(1 − p) = 7. Então 3p = 2 e p = 2/3.",
+   "E": "Com 4/5 em B, a média seria 9/5 + 24/5 = 6,6."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-8": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Em 3 anos o planeta A volta ao mesmo ponto, mas B já andou 3/5 de volta.",
+   "B": "O planeta A ganha 1/3 − 1/5 = 2/15 de volta por ano sobre B. O próximo alinhamento ocorre quando ele ganha uma volta inteira: 15/2 = 7,5 anos.",
+   "C": "Em 6 anos A ganhou só 12/15 de volta sobre B. Ainda não o alcançou.",
+   "D": "Em 5,5 anos A ganhou 11/15 de volta sobre B, e não uma volta inteira.",
+   "E": "Em 4,5 anos A ganhou 9/15 de volta sobre B, e não uma volta inteira."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-9": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com 1,9 rad, o arco mediria 1,9 km, menos que os 2 km pela praça.",
+   "B": "Com 1,3 rad, o arco mediria 1,3 km, bem menos que os 2 km pela praça.",
+   "C": "Com 1,5 rad, o arco mediria 1,5 km, menos que os 2 km pela praça.",
+   "D": "Pela praça são dois raios: 1 + 1 = 2 km. O arco mede raio vezes ângulo, ou 1 · θ. Os percursos são iguais quando θ = 2 rad.",
+   "E": "Com 2,1 rad, o arco mediria 2,1 km, mais que os 2 km pela praça."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-10": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Até o 23 há 12² = 144 termos. O termo central é o 221º.",
+   "B": "Até o 25 há 13² = 169 termos, menos que 221.",
+   "C": "Até o 27 há 14² = 196 termos. O 221º vem depois.",
+   "D": "Há 1 + 3 + 5 + ... + 41 = 21² = 441 termos, e o central é o 221º. Até o 27 são 196 termos, e até o 29 são 225. A mediana é 29.",
+   "E": "O 31 começa só no 226º termo, depois da posição central."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-11": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com d = 5, a corda de 46 e as de 54 dariam raios diferentes: 27² + 2,5² e 23² + 7,5² não são iguais.",
+   "B": "Com d = 8, 27² + 4² = 745 e 23² + 12² = 673. Os raios seriam diferentes.",
+   "C": "As cordas iguais ficam a d/2 do centro, uma de cada lado, e a de 46 fica a 3d/2. Então 27² + d²/4 = 23² + 9d²/4, o que dá 2d² = 200 e d = 10.",
+   "D": "Com d = 16, 27² + 8² = 793 e 23² + 24² = 1.105. Os raios seriam diferentes.",
+   "E": "23 é a metade da corda de 46, e não a distância entre as retas."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-12": {
+  "resposta": "B",
+  "motivos": {
+   "A": "36 inclui valores que não satisfazem f(f(n)) = 8. As únicas soluções são 26 e 4.",
+   "B": "f(m) = 8 dá m = 14 (par) ou m = 3 (ímpar). f(n) = 14 dá n = 26, e f(n) = 3 dá n = 4. Nos dois casos, n ímpar não serve. A soma é 26 + 4 = 30.",
+   "C": "32 contaria o 6, que não serve: 6 é par, e f(6) = 4. As soluções são 26 e 4.",
+   "D": "29 é 26 + 3, mas 3 é valor de f(n), e não de n: f(f(3)) = f(8) = 5.",
+   "E": "17 é a soma 14 + 3 dos valores de f(n), e não dos valores de n."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-14": {
+  "resposta": "B",
+  "motivos": {
+   "A": "5/12 é a probabilidade do contrário: o número do cubo ser menor ou igual ao do tetraedro.",
+   "B": "São 4 · 6 = 24 pares. Para o tetraedro em 1, 2, 3 e 4, o cubo ganha em 5, 4, 3 e 2 casos. São 14 em 24, ou 7/12.",
+   "C": "2/3 seriam 16 dos 24 pares. São só 14.",
+   "D": "1/2 ignoraria que o cubo tem faces maiores que 4, o que aumenta a chance dele.",
+   "E": "3/4 seriam 18 dos 24 pares, número que inclui os 4 empates. O número do cubo precisa ser maior."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-15": {
+  "resposta": "C",
+  "motivos": {
+   "A": "41 é a soma 20 + 21 do ponto final, que a rotação não mantém.",
+   "B": "36 é a soma das coordenadas do centro (17, 19), e não as de P.",
+   "C": "Desfazendo a reflexão, o ponto era (21, 20). Em relação ao centro (17, 19), o vetor é (4, 1). Girando 90° no sentido horário, vira (1, −4). Então P = (18, 15) e a + b = 33.",
+   "D": "32 não confere: o ponto P é (18, 15), com soma 33.",
+   "E": "29 não confere: girando (18, 15) em torno de (17, 19) se chega a (21, 20), e a soma de P é 33."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-16": {
+  "resposta": "C",
+  "motivos": {
+   "A": "É uma ideia comum sobre o período, mas o texto não fala de transição. Fala do que os renascentistas deviam à Idade Média.",
+   "B": "O texto mostra a continuidade com o período medieval, e não a contraposição.",
+   "C": "Burke diz que os renascentistas \"deviam mais do que julgavam à 'Idade Média'\". A cultura medieval seguia presente nas suas obras.",
+   "D": "O texto diz que eles subestimavam a distância até a Antiguidade que admiravam. Não diz que se afastavam dela.",
+   "E": "O texto não fala em enfrentar o cristianismo, e a arte do período tem muitos temas religiosos."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-17": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A abertura dos portos favoreceu as nações amigas, sobretudo a Inglaterra, e não todas as nações europeias e latino-americanas.",
+   "B": "O Banco do Brasil foi criado em 1808 por D. João para financiar a corte e a atividade econômica, que cresceu com a sua chegada.",
+   "C": "A corte manteve a escravidão e o tráfico. O tráfico só foi extinto em 1850, e a escravidão, em 1888.",
+   "D": "Foram criadas escolas superiores e militares para formar quadros, e não uma rede de ensino para a população.",
+   "E": "Ocorreu o contrário: a abertura dos portos e a elevação a Reino Unido, em 1815, enfraqueceram a condição colonial."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-18": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Os bolcheviques defendiam o internacionalismo operário, e não o nacionalismo.",
+   "B": "A guerra acabou com os impérios Austro-Húngaro, Russo, Alemão e Otomano. Não lhes deu sobrevida.",
+   "C": "O fim dos impérios multinacionais deu lugar a vários Estados novos, como Polônia, Tchecoslováquia, Iugoslávia e os países bálticos.",
+   "D": "O texto aponta a queda dos impérios e a Revolução Russa, e não uma reação ao islamismo otomano.",
+   "E": "Em 1914, a maior parte dos partidos operários apoiou os governos dos seus países na guerra e deixou o internacionalismo de lado."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-19": {
+  "resposta": "B",
+  "motivos": {
+   "A": "As revoltas regionais contra o centro marcaram o período regencial, e não o fim da Monarquia, em 1889.",
+   "B": "A abolição sem indenização, em 1888, tirou da Monarquia o apoio de donos de terras e escravos, que se somaram a militares e republicanos descontentes.",
+   "C": "A crise foi sobretudo interna, com as questões militar, religiosa e da escravidão. Não houve pressão externa para mudar o regime.",
+   "D": "A queda da Monarquia teve pouca participação popular. Foi conduzida por militares e elites.",
+   "E": "Foi um golpe militar, chefiado por Deodoro da Fonseca, com apoio de cafeicultores paulistas, e não um golpe parlamentar do Norte e Nordeste."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-20": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Weffort diz que o populismo era \"sensível às pressões populares\" e buscava \"conduzir\" as massas. Elas passaram a participar da política, ainda que de forma tutelada.",
+   "B": "Houve ganhos reais, como as leis trabalhistas. O próprio texto o descreve como sensível às pressões populares.",
+   "C": "O texto fala dos \"líderes de massas da democracia do após-guerra (1945-1964)\". O populismo não acabou em 1945.",
+   "D": "O texto liga o populismo à crise da oligarquia e aos líderes de massas, e não a um projeto das Forças Armadas.",
+   "E": "O texto inclui a ditadura Vargas (1937-1945), período sem eleições. Não dependia só do jogo eleitoral."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-21": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A II e a III também estão certas: o Cerrado mais seco e a estiagem no Nordeste são efeitos previstos.",
+   "B": "A III também está certa: menos chuva no semiárido prejudica a agricultura de subsistência e força a migração.",
+   "C": "A II também está certa: a seca maior no Cerrado afeta o agronegócio e as nascentes.",
+   "D": "A I também está certa: áreas muito desmatadas da Amazônia passam a emitir mais carbono do que absorvem.",
+   "E": "As três são efeitos previstos: áreas da Amazônia que viram fonte de carbono, seca maior no Cerrado e migração forçada no Nordeste."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-22": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Boa rede de transporte facilita a chegada dos insumos e a saída dos produtos. É uma vantagem típica da concentração de fábricas.",
+   "B": "O investimento público em transporte reduz os custos das empresas, em vez de elevá-los.",
+   "C": "Um mercado de trabalho diversificado atrai trabalhadores, em vez de criar barreiras.",
+   "D": "A proximidade reduz fretes e custos, mas tende a aumentar o volume de produção, e não a reduzi-lo.",
+   "E": "Fusões e monopólio são concentração de capital, e não vantagem da aglomeração no espaço."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-23": {
+  "resposta": "B",
+  "motivos": {
+   "A": "É característica dessas cidades: elas reúnem universidades, centros de pesquisa e empresas inovadoras.",
+   "B": "É a exceção: as megacidades reúnem culturas diversas, mas nenhuma política pública elimina as fronteiras culturais, e a segregação continua.",
+   "C": "É característica: a concentração de empresas e pessoas estimula novas tecnologias e a circulação de informações.",
+   "D": "É característica: as linhas do mapa ligam as grandes cidades, que são nós das redes mundiais.",
+   "E": "É característica: elas abrigam sedes de empresas, bolsas e bancos que comandam a economia global."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-24": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A II também está certa: o Golfo da Guiné fica perto da Europa e dos Estados Unidos por mar e reduz a dependência do Golfo Pérsico.",
+   "B": "A I está certa porque o petróleo no mar fica longe dos conflitos em terra. A II, porque europeus e americanos buscam diversificar seus fornecedores.",
+   "C": "A III está errada: as reservas do Golfo Pérsico não estão esgotadas.",
+   "D": "A III está errada, porque não há esgotamento no Golfo Pérsico, e falta a I.",
+   "E": "A III está errada: a China busca diversificar o abastecimento, e não compensar o fim das reservas do Golfo Pérsico."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-25": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A segunda é verdadeira: as ZEEs atraíram multinacionais com incentivos fiscais, infraestrutura e mão de obra numerosa.",
+   "B": "A segunda é verdadeira, e a terceira foi dada como falsa pela banca.",
+   "C": "A primeira é verdadeira: os Tigres Asiáticos se industrializaram com foco na exportação.",
+   "D": "Tigres e China estão descritos corretamente. A terceira é falsa: a produção flexível, o toyotismo, trabalha com lotes menores e variados, conforme a demanda, e não com a produção em grande escala do fordismo.",
+   "E": "A terceira é falsa: a produção flexível se opõe à produção padronizada em escala, típica do fordismo."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-26": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A data de 5 de outubro de 1988 está certa, mas a tese fala de terras ocupadas pelos indígenas naquele dia, e não de terras já demarcadas.",
+   "B": "A crítica usual é que a tese ignora expulsões ocorridas antes de 1988, e não depois.",
+   "C": "A tese restringe o direito originário. Quem o reafirma são os indígenas, como diz a faixa.",
+   "D": "Que as terras indígenas são bens da União está na Constituição. Não é o conteúdo da tese.",
+   "E": "A tese exige provar a ocupação em 5 de outubro de 1988. É difícil, porque há poucos registros e os indígenas eram tutelados pelo Estado até então."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-27": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A III também está certa: a discussão é sobre o Banco Central ser instituição de Estado, protegida do governo e do mercado.",
+   "B": "A II está errada: o Banco Central cuida da política monetária, e não da fiscal nem do orçamento.",
+   "C": "A I resume o argumento a favor: decisões de longo prazo, sem depender das eleições. A III resume o princípio em debate: instituição de Estado, e não de governo ou de mercado.",
+   "D": "A II está errada: receitas e despesas do governo continuam com o Executivo e o Congresso.",
+   "E": "A II está errada, pois confunde política monetária com política fiscal."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-28": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto não diz que as atividades cognitivas ficarão só com humanos. Ele fala em equipes de humanos com IA.",
+   "B": "O texto diz que será difícil trocar de emprego em 2050 sem novas habilidades. Quem conseguir se ajustar rapidamente às mudanças terá lugar.",
+   "C": "O texto não propõe ensinar às pessoas as mesmas habilidades da IA, nem trata de saúde mental.",
+   "D": "O texto dá exemplos de cooperação, como a \"equipe humanos-IA\" e as equipes dos drones, e não de disputa.",
+   "E": "O texto não diz que o trabalho humano ficará irrelevante: cada operação com drones exige dezenas de pessoas capacitadas."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-29": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O Acordo de Paris não prevê eliminar as emissões até 2025.",
+   "B": "O hidrogênio verde depende de energia renovável para a eletrólise. Tirar investimento da solar e da eólica o inviabilizaria.",
+   "C": "O hidrogênio verde vem da água, com energia renovável, e o seu uso libera vapor de água, sem CO₂. A foto mostra essa troca de \"CO2\" por \"H2\".",
+   "D": "China e Estados Unidos estão entre os maiores emissores e não são líderes da descarbonização. O texto cita a Europa como interessada.",
+   "E": "Termelétricas emitem CO₂ e contrariam a ideia de hidrogênio verde. A água da eletrólise também não exige grandes reservatórios."
+  },
+  "em": "2026-12-28"
+ },
+ "v142-30": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A obra não apaga nem destrói o monumento. Ela dialoga com ele do outro lado do lago.",
+   "B": "As serpentes trazem grafismos e a narrativa de Îkîimî e ficam \"prontas para dar um bote em Pedro Álvares Cabral\". É uma crítica à cultura dominante no espaço público.",
+   "C": "O artista usa a linguagem da arte para levar a visão indígena, e não para submetê-la à arte ocidental.",
+   "D": "Nenhum monumento foi substituído. As serpentes foram colocadas no lago, diante do monumento já existente.",
+   "E": "O texto fala em redescobrir o idioma, mas a posição de ataque a Cabral mostra uma crítica dirigida a todos, e não só aos povos nativos."
+  },
+  "em": "2026-12-28"
+ }
+}

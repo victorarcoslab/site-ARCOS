@@ -1,0 +1,651 @@
+{
+ "a2c5af8aab69-1": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A I é falsa: o texto atribui a superficialidade à pressa, e não à aleatoriedade da doença.",
+   "B": "Errada. A I troca a causa, e a III contraria o texto, que fala em amizade definitiva e gratidão.",
+   "C": "Certa. O vínculo pode virar amizade ou ser esquecido (II), e os candidatos de olhos secos eram dispensados apesar do bom currículo (IV).",
+   "D": "Errada. A III é falsa: nada no texto diz que essas relações são infrutíferas.",
+   "E": "Errada. A IV está certa, mas a III não tem apoio no texto."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-2": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A II é falsa: o autor critica quem não ouve nem olha para o paciente, não quem usa só a experiência prática.",
+   "B": "Errada. A II não é verdadeira, pois o texto não trata de conhecimento empírico.",
+   "C": "Certa. A charge critica o falso médico (I), mas o texto fala de atenção ao paciente, não de falta de formação (II).",
+   "D": "Errada. A I é verdadeira: o título \"Falso médico\" e o diagnóstico absurdo deixam a crítica clara.",
+   "E": "Errada. A I é verdadeira, então as duas não são falsas."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-3": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Antes de \"executivos\", palavra masculina no plural, não há crase: o certo é \"a\".",
+   "B": "Errada. \"A menos que\" não leva crase, pois não há artigo feminino antes de \"menos\".",
+   "C": "Errada. Na linha 01, algo é atribuído \"à pressa\", com crase, e antes de \"executivos\" ela não cabe.",
+   "D": "Certa. \"À pressa tem sido atribuída\" (a + a); \"candidatos a executivos\" (só preposição); \"A menos que\" (locução sem crase).",
+   "E": "Errada. A primeira lacuna pede crase, e a terceira não."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-4": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A I pode ser feita, mas a II e a III também.",
+   "B": "Errada. \"Desenlace\" é sinônimo de \"desfecho\", mas não é a única troca possível.",
+   "C": "Errada. Falta a III: \"tão superficial quanto o que resulta\" está correto.",
+   "D": "Errada. Falta a I: \"da falta dela\" e \"da sua falta\" querem dizer o mesmo, a falta da capacidade de ouvir.",
+   "E": "Certa. As três trocas mantêm o sentido e a correção da frase."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-5": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O primeiro \"que\" retoma \"relações especiais\", então é pronome relativo (2).",
+   "B": "Errada. O último \"que\" retoma \"conquista ou eventual repulsa\": é relativo, não conjunção.",
+   "C": "Errada. As duas primeiras estão trocadas, e a última é pronome relativo.",
+   "D": "Certa. O (1) e o (4) retomam nomes: relativos. O (2) e o (3) ligam o que foi concluído: conjunções integrantes.",
+   "E": "Errada. O terceiro \"que\" introduz outra coisa que \"concluímos\": é conjunção integrante."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-6": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A segunda é verdadeira (\"singela\" cabe no contexto), e a terceira é falsa.",
+   "B": "Certa. \"Parecer\" é verbo de ligação, então o termo é predicativo (F); \"singela\" serve (V); a palavra vem de \"pretensiosa\" com o prefixo \"des-\" (F).",
+   "C": "Errada. A primeira é falsa, pois não há objeto direto com o verbo \"parecer\".",
+   "D": "Errada. O termo é predicativo do sujeito, não objeto direto.",
+   "E": "Errada. Não há parassíntese: \"pretensiosa\" já existe sem o prefixo."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-7": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O \"que\" atrai o pronome para antes do verbo: \"que o forçou\".",
+   "B": "Errada. \"O início\" é objeto direto: seria \"quando o revisamos\", não \"lhes\".",
+   "C": "Errada. A banca não aceita essa forma; com infinitivo, o mais usual seria \"não dá para fazê-las\".",
+   "D": "Errada. \"Um poderoso zoom\" é objeto direto: seria \"colocando-o\".",
+   "E": "Certa. \"A prescrição\" é objeto direto feminino (\"a\"), e \"quando\" puxa o pronome para antes do verbo."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-8": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A terceira é falsa: há só uma oração substantiva.",
+   "B": "Errada. São quatro orações, então a primeira é verdadeira, e a principal não é a de \"abriu\".",
+   "C": "Certa. Os verbos são \"revisamos\", \"serão guardadas\", \"concluímos\" e \"abriu\" (V). A principal é \"concluímos\" (F), e só \"que a primeira entrevista abriu o caminho\" é substantiva (F).",
+   "D": "Errada. A primeira é verdadeira, e a terceira conta uma substantiva a mais.",
+   "E": "Errada. \"Abriu\" está na oração subordinada, que completa \"concluímos\"."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-9": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Revisamos\" pede objeto direto (\"o início\"), e dá para dizer \"o início é revisado por nós\".",
+   "B": "Errada. \"Ser\" é verbo de ligação e não forma voz passiva.",
+   "C": "Errada. \"Ouve com os olhos\" não tem objeto direto; \"com os olhos\" indica o modo ou meio.",
+   "D": "Errada. \"São\" é verbo de ligação, com o predicativo \"imprescindíveis\".",
+   "E": "Errada. \"Importa\" não tem objeto direto que possa virar sujeito da passiva."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-10": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Só a I: \"com certeza\" é um termo curto intercalado, e as vírgulas ao redor podem sair.",
+   "B": "Errada. A II é falsa: o nome do curso é um aposto e poderia ficar entre travessões.",
+   "C": "Errada. A I está certa, mas a II não, pois travessões também isolam aposto.",
+   "D": "Errada. A III é falsa: a vírgula antes de \"mas\" é exigida quando ele liga orações em contraste.",
+   "E": "Errada. Só a primeira afirmação se sustenta."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-11": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. \"Lhe\" é objeto indireto: ofereci a mão a ela.",
+   "B": "Errada. \"A prescrição\" completa \"entreguei\" sem preposição: é objeto direto.",
+   "C": "Errada. As duas primeiras funções estão trocadas, e \"me\" é objeto direto.",
+   "D": "Certa. Entreguei o quê? A prescrição (direto). Ofereci a quem? \"Lhe\" (indireto). Surpreendeu quem? \"Me\" (direto).",
+   "E": "Errada. \"A prescrição\" e \"me\" não vêm de complemento com preposição."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-12": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. \"Qualquer\" é pronome indefinido.",
+   "B": "Errada. \"Algo\" é pronome indefinido.",
+   "C": "Errada. \"Nos\" é pronome pessoal oblíquo.",
+   "D": "Errada. \"Poucas\" é pronome indefinido, pois indica quantidade vaga.",
+   "E": "Certa. \"Ambos\" quer dizer \"os dois\" e é classificado como numeral."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-13": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. \"Inflexível\" tem prefixo (\"in-\"), não é derivação regressiva.",
+   "B": "Errada. \"Desprovidos\" virou substantivo pelo artigo \"os\", o que é derivação imprópria.",
+   "C": "Certa. \"Os desprovidos\": adjetivo usado como nome (4); \"conquista\" vem de \"conquistar\" (3); \"in-\" + \"flexível\" (1); \"corpo\" + \"-al\" (2).",
+   "D": "Errada. As duas primeiras estão trocadas: quem vem de verbo por redução é \"conquista\".",
+   "E": "Errada. \"Corporal\" é formada com sufixo, não por derivação regressiva."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-14": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. É orientação correta: siglas devem ser usadas com moderação e, em normas, só as previstas em lei.",
+   "B": "Errada. A banca considera correta essa regra: primeiro o nome por extenso, depois a sigla, separados por travessão.",
+   "C": "Errada. É orientação correta, como em \"Anac\".",
+   "D": "Errada. É orientação correta, como em ONU, que traduz o nome original.",
+   "E": "Certa. É a incorreta: a sigla de partido pode dispensar o nome por extenso quando já é usada como o próprio nome."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-15": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. É regra correta: cidade seguida de vírgula, sem a sigla do estado.",
+   "B": "Certa. É a incorreta: o Manual diz para não usar linha acima do nome do signatário.",
+   "C": "Errada. É regra correta: cargo com iniciais maiúsculas e preposições em minúsculas.",
+   "D": "Errada. É regra correta: pode-se imprimir frente e verso, com margem espelho.",
+   "E": "Errada. É regra correta: o destaque se faz com negrito, sem abuso."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-16": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O Código diz o contrário: a vida particular pode aumentar ou diminuir o bom conceito do servidor.",
+   "B": "Errada. Trabalhar com rapidez, perfeição e rendimento é dever, não direito.",
+   "C": "Certa. O Código manda abster-se \"de forma absoluta\" de usar a função para fim estranho ao interesse público, mesmo sem violar a lei de modo expresso.",
+   "D": "Errada. O Código diz que a comissão \"deverá\" ser criada; não é uma escolha.",
+   "E": "Errada. A Comissão de Ética só pode aplicar a pena de censura."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-17": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A autonomia da universidade inclui a gestão financeira e patrimonial (art. 207).",
+   "B": "Errada. A Constituição diz \"na forma da lei\", e não dos regulamentos de cada universidade.",
+   "C": "Errada. Aceitar doações e subvenções faz parte da autonomia financeira e patrimonial, não da administrativa.",
+   "D": "Certa. É a estrutura da UFRGS prevista no Estatuto: unidades universitárias, hospital, institutos, centros e órgãos superiores.",
+   "E": "Errada. Segundo o gabarito, essa competência não é do Conselho Universitário; o tema acadêmico cabe ao Conselho de Ensino, Pesquisa e Extensão."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-18": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É o texto da Lei 8.112: suspensão prescreve em 2 anos (art. 142), e o fato é registrado (art. 170). Vale saber que o STF já considerou inconstitucional esse registro.",
+   "B": "Errada. Pai e mãe dependentes têm direito, mas entre os outros parentes só o irmão dependente, nas condições da lei.",
+   "C": "Errada. O descanso é de uma hora, que pode ser dividida em dois períodos de meia hora.",
+   "D": "Errada. Ele pode, sim, ser tratado em instituição privada, à conta de recursos públicos, quando não houver meios na rede pública.",
+   "E": "Errada. A simples alegação de injustiça não basta: a revisão exige fatos novos."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-19": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Está na lei: o cidadão pode obter o resultado de inspeções e auditorias, inclusive de anos anteriores.",
+   "B": "Errada. Está na lei: negar sem explicar pode gerar medida disciplinar.",
+   "C": "Errada. A banca aceita como correta: entidades que recebem dinheiro público precisam divulgar informações sobre seu uso e seu pessoal.",
+   "D": "Errada. Está na lei: o prazo de recurso é de 10 dias.",
+   "E": "Certa. É a que contraria a lei: a informação ultrassecreta pode ficar em sigilo por até 25 anos, não 30."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-20": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A LGPD não se aplica ao uso particular e sem fim econômico.",
+   "B": "Certa. É a definição da lei: o operador trata os dados em nome do controlador.",
+   "C": "Errada. Agentes de tratamento são só o controlador e o operador; o encarregado faz a comunicação.",
+   "D": "Errada. A lei pede a anonimização \"sempre que possível\", não em qualquer circunstância.",
+   "E": "Errada. A lei proíbe, mas traz exceções, como a execução descentralizada de atividade pública."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-21": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Está na lei: a capacitação inclui a formação específica e a geral.",
+   "B": "Errada. Está na lei: há cinco níveis, de A a E.",
+   "C": "Errada. Está na lei: as instituições podem conceder essas bolsas.",
+   "D": "Errada. Está na lei: é a definição de nível de classificação.",
+   "E": "Certa. É a incorreta: o concurso pode ser de provas ou de provas e títulos."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-22": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A lei alcança também o particular que recebe recursos por convênio, parceria, termo de cooperação ou ajuste equivalente.",
+   "B": "Errada. Agir ilicitamente na arrecadação de tributo é ato que causa prejuízo ao erário.",
+   "C": "Certa. Pelo art. 12, II, as penas podem vir isoladas ou juntas, e a suspensão dos direitos políticos vai até 12 anos.",
+   "D": "Errada. Aceitar emprego ou consultoria de quem tem interesse no cargo é enriquecimento ilícito.",
+   "E": "Errada. A lei exige participação e benefícios diretos, não indiretos."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-23": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A contratação direta exige, sim, a justificativa de preço.",
+   "B": "Certa. O diálogo segue até a Administração identificar, em decisão fundamentada, a solução que atende às suas necessidades.",
+   "C": "Errada. Compra de alimentos perecíveis pelo preço do dia é caso de dispensa, não de inexigibilidade.",
+   "D": "Errada. As estatais seguem a Lei 13.303, mas os crimes em licitações valem também para elas.",
+   "E": "Errada. Essa é a definição de estudo técnico preliminar."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-24": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O Plano Plurianual é lei de iniciativa do Poder Executivo.",
+   "B": "Errada. A comissão mista que examina o orçamento é permanente.",
+   "C": "Errada. Essa é a função do Plano Plurianual, não da LDO.",
+   "D": "Certa. A emenda precisa indicar de onde sai o dinheiro, com anulação de despesa, e não pode mexer no serviço da dívida. A Constituição também protege pessoal e transferências obrigatórias.",
+   "E": "Errada. A autorização para operações de crédito vale \"ainda que por antecipação de receita\"; a frase diz \"salvo\"."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-25": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a incorreta: a lei manda dar prioridade a veículos, imóveis, móveis, semoventes e outros bens; o bloqueio de contas vem por último.",
+   "B": "Errada. Está na LGPD: a tutela da saúde só autoriza o tratamento por profissionais, serviços de saúde ou autoridade sanitária.",
+   "C": "Errada. Está na Lei 8.112: a reserva é de até 20% das vagas.",
+   "D": "Errada. Está na Lei de Improbidade: evita punir a empresa duas vezes pelo mesmo ato.",
+   "E": "Errada. Está na Lei 8.112: são 15 dias a partir da posse."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-26": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Luva e jaleco não bastam sempre (F); inflamável fica longe do calor (V); não se provoca vômito (F); produtos incompatíveis ficam separados (V).",
+   "B": "Errada. A última é verdadeira: guardar juntos inflamáveis e oxidantes pode causar incêndio.",
+   "C": "Errada. A primeira é falsa: podem ser necessários óculos, máscara e capela.",
+   "D": "Errada. A segunda é verdadeira, e provocar vômito (terceira) queima de novo a garganta.",
+   "E": "Errada. A primeira e a terceira são falsas, e a última é verdadeira."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-27": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 4 L é o valor aproximado do número de mols, não do volume.",
+   "B": "Errada. 18 L é a metade do resultado.",
+   "C": "Certa. V = nRT ÷ P = 4,24 × 0,082 × 311 ÷ 3 ≈ 36 L, com 38 °C = 311 K.",
+   "D": "Errada. 45 L passa do valor da conta, cerca de 36 L.",
+   "E": "Errada. 54 L seria o volume a uma pressão de 2 atm, não de 3."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-28": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A IV também está certa: poluentes resistentes pedem processos avançados.",
+   "B": "Errada. A V é falsa, e faltam a II e a III.",
+   "C": "Errada. A I também está certa: os sais metálicos neutralizam as cargas das partículas.",
+   "D": "Certa. As quatro primeiras descrevem bem o tratamento. A V erra, pois sem coagulação e floculação a decantação perde muita eficiência.",
+   "E": "Errada. A V não pode entrar: reduzir a coagulação prejudica a qualidade da água."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-29": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A III também está certa: o vento leva esses compostos para longe.",
+   "B": "Errada. A I também está certa: eles se degradam devagar e se acumulam.",
+   "C": "Errada. A IV é falsa: incêndios florestais e vulcões também liberam HPA.",
+   "D": "Certa. Os HPA persistem (I), vêm da queima de combustíveis (II) e viajam longe (III).",
+   "E": "Errada. A IV nega as fontes naturais, que existem."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-30": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A IV também está certa, segundo o gabarito: é o crime do art. 56 da mesma lei.",
+   "B": "Errada. A III também está certa: é a forma qualificada do art. 54, § 2º, V.",
+   "C": "Errada. A pena básica do art. 54 é de 1 a 4 anos (I), e a forma culposa é de 6 meses a 1 ano (II).",
+   "D": "Certa. A III traz a pena de 1 a 5 anos do art. 54, § 2º, e a IV repete o art. 56, com 1 a 4 anos e multa.",
+   "E": "Errada. A I erra a pena: não existe a faixa de 2 a 5 anos nesse artigo."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-31": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. É preciso ter registro no Conselho Regional de Química.",
+   "B": "Certa. A Lei 2.800/1956 criou o Conselho Federal e os Conselhos Regionais de Química, que registram e fiscalizam.",
+   "C": "Errada. A lei não exige dois anos de experiência para assumir responsabilidade técnica.",
+   "D": "Errada. O próprio conselho aplica as penas em processo administrativo, sem depender da Justiça.",
+   "E": "Errada. O químico não precisa de um biólogo coordenando suas análises."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-32": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A LDB não manda seguir a ordem histórica das descobertas.",
+   "B": "Certa. A BNCC pede um ensino ligado à vida, à sociedade, à tecnologia e ao ambiente.",
+   "C": "Errada. A BNCC integra as áreas no próprio currículo, em Ciências da Natureza, e não só em projetos optativos.",
+   "D": "Errada. A prática com participação dos alunos é incentivada, não proibida.",
+   "E": "Errada. Temas ambientais e de materiais podem e devem aparecer no ensino médio."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-33": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O titânio é forte, resiste à corrosão e é bem aceito pelo corpo, por isso está em próteses e implantes dentários.",
+   "B": "Errada. Polímeros são muito usados em implantes, como o polietileno em próteses de quadril.",
+   "C": "Errada. A hidroxiapatita é parecida com o mineral do osso e é muito usada em enxertos.",
+   "D": "Errada. A resistência à corrosão muda conforme a liga e o tratamento da superfície.",
+   "E": "Errada. Compósitos misturam materiais diferentes, não são feitos principalmente de metal."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-34": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Na escala nano, tamanho, forma e área de superfície mudam muito as propriedades.",
+   "B": "Errada. Os nanotubos têm estrutura organizada e podem conduzir muito bem a eletricidade.",
+   "C": "Certa. A prata em nanopartículas libera íons Ag⁺, que matam microrganismos, e é usada em superfícies hospitalares.",
+   "D": "Errada. Já há usos em saúde, energia e meio ambiente.",
+   "E": "Errada. Partículas menores têm mais área de superfície e ficam mais reativas."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-35": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A decomposição ocorre no injetor quente, e não no detector.",
+   "B": "Certa. A HPLC trabalha com líquido e perto da temperatura ambiente, por isso não estraga compostos sensíveis ao calor.",
+   "C": "Errada. Compostos polares e pesados são pouco voláteis e não são bons para a CG.",
+   "D": "Errada. O gás de arraste só transporta a amostra; não muda a ordem de saída por afinidade química.",
+   "E": "Errada. Na HPLC contam a polaridade e a fase estacionária, não a volatilidade."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-36": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A I é falsa: a HPLC é justamente indicada para compostos não voláteis ou sensíveis ao calor.",
+   "B": "Errada. A IV também está certa: mais solvente orgânico faz o composto hidrofóbico sair antes.",
+   "C": "Errada. Inclui a I, que é falsa, e deixa de fora a pré-coluna (II).",
+   "D": "Certa. A pré-coluna protege a principal (II), o índice de refração exige temperatura fixa (III) e mais acetonitrila encurta a retenção (IV).",
+   "E": "Errada. A I impede que sejam todas."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-37": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O carbonato de sódio seco é padrão primário, usado para padronizar o HCl.",
+   "B": "Errada. Com EDTA usam-se indicadores de metal, como o negro de eriocromo T; a fenolftaleína é de ácido-base.",
+   "C": "Certa. O permanganato é roxo e fica incolor ao reagir; a cor que sobra marca o fim. Ele é padronizado com oxalato de sódio em meio ácido.",
+   "D": "Errada. Titulação ácido-base usa indicador ácido-base, como o alaranjado de metila.",
+   "E": "Errada. O EDTA forma complexos solúveis com o cálcio, e o pH 10 é o usual para medir cálcio e magnésio."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-38": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A I e a III também estão certas.",
+   "B": "Errada. A IV também está certa: metais não se degradam, e o metilmercúrio se acumula nos peixes.",
+   "C": "Errada. A II também está certa: o DDT aumenta a cada nível da cadeia alimentar.",
+   "D": "Errada. A I também está certa: há acúmulo quando entra mais do que sai.",
+   "E": "Certa. As quatro descrevem corretamente a bioacumulação, os organoclorados, os fármacos e os metais pesados."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-40": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Medir a quantidade é análise quantitativa.",
+   "B": "Errada. Identificar o que existe na amostra é análise qualitativa.",
+   "C": "Certa. AgNO₃ forma AgCl branco com cloreto, e BaCl₂ forma BaSO₄ branco com sulfato.",
+   "D": "Errada. A extração líquido-líquido separa justamente pela diferença de solubilidade e serve também para análise quantitativa.",
+   "E": "Errada. O pH influencia muito a formação do precipitado."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-41": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A IV também está certa: a massa/carga ajuda a achar a massa molar e a estrutura.",
+   "B": "Errada. A III também está certa: a absorção atômica mede metais por átomos livres.",
+   "C": "Certa. A I, a III e a IV estão corretas; a II erra, pois o infravermelho causa vibração das ligações.",
+   "D": "Errada. Inclui a II, que troca vibração por transição eletrônica.",
+   "E": "Errada. A II é falsa, então não são todas."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-42": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A II também está certa: do lado dos produtos há menos mols de gás (2 contra 3).",
+   "B": "Errada. A IV é falsa: ΔH negativo indica reação exotérmica.",
+   "C": "Errada. A I também está certa: esfriar favorece a reação que libera calor.",
+   "D": "Errada. A II está certa, mas a IV contraria o sinal de ΔH.",
+   "E": "Certa. Frio favorece a reação exotérmica (I), pressão favorece o lado com menos gás (II) e catalisador não muda Kc (III)."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-43": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A primeira é verdadeira: a tabela segue o número atômico.",
+   "B": "Errada. A segunda e a terceira são falsas, e a primeira é verdadeira.",
+   "C": "Certa. A ordem é pelo número atômico (V); a energia de ionização aumenta para a direita e diminui para baixo (F); Bohr só explica bem átomos de um elétron (F); n define a energia no hidrogênio (V).",
+   "D": "Errada. O modelo de Bohr falha com vários elétrons, e a última é verdadeira.",
+   "E": "Errada. A segunda inverte as tendências da energia de ionização."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-44": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. LDB e DCNEM pedem autonomia, pensamento crítico e ciência ligada à história, à sociedade e à tecnologia.",
+   "B": "Errada. A BNCC trata os temas sociais e ambientais como centrais, não complementares.",
+   "C": "Errada. As diretrizes valorizam a flexibilidade e o contexto local.",
+   "D": "Errada. As políticas não recomendam limitar a experimentação por custo.",
+   "E": "Errada. A BNCC foca competências e investigação, não treino para provas."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-45": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A II é falsa: no [Cu(NH₃)₄]²⁺ o número de coordenação é 4.",
+   "B": "Errada. Inclui a II, que erra o número de ligantes, e deixa de fora a I e a III.",
+   "C": "Errada. A I também está certa: o metal recebe pares de elétrons, como um ácido de Lewis.",
+   "D": "Errada. A II é falsa, e falta a IV, sobre o cianeto.",
+   "E": "Certa. O metal é ácido de Lewis (I), o Δ depende do ligante e da geometria (III) e o cianeto, ligante forte, favorece baixo spin (IV)."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-46": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A I é falsa (o NaOH absorve água e CO₂), e a IV erra a conta.",
+   "B": "Certa. A II define solubilidade. Na III, 1,0 × V = 0,010 × 500 dá V = 5,0 mL.",
+   "C": "Errada. A IV é falsa: 0,200 × 58,5 = 11,7 g/L, não 17,5.",
+   "D": "Errada. A I é falsa: o NaOH não serve como padrão primário.",
+   "E": "Errada. A I e a IV são falsas, embora a II esteja certa."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-47": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A I também está certa: BeCl₂ é linear, com hibridização sp.",
+   "B": "Errada. A IV é falsa: o N₂ tem ligação tripla, ordem 3.",
+   "C": "Certa. BeCl₂ linear (I), BF₃ plano com orbital vazio (II) e O₂ paramagnético por dois elétrons desemparelhados (III).",
+   "D": "Errada. Inclui a IV e deixa de fora a II.",
+   "E": "Errada. A IV erra a ordem de ligação do N₂."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-48": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A III também está certa: o inventário mostra o que há, onde e quanto.",
+   "B": "Errada. A I também está certa: a ventilação evita acúmulo de vapores.",
+   "C": "Errada. A IV é falsa: o treinamento das pessoas é indispensável.",
+   "D": "Certa. Ventilar (I), separar incompatíveis (II) e manter inventário (III) são medidas corretas.",
+   "E": "Errada. A IV dispensa a capacitação, o que aumenta o risco de acidentes."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A hidrogenação de óleos é uma redução, mas o catalisador usual é um metal como níquel, paládio ou platina, não organolítio.",
+   "B": "Na polimerização por adição, os monômeros se somam sem perder átomos. Formar água, HCl ou CO₂ como subproduto é próprio da condensação.",
+   "C": "Na condensação, os grupos funcionais se unem por adição e em seguida eliminam uma molécula pequena, como água. A repetição desse par de etapas forma o polímero e o subproduto.",
+   "D": "A esterificação está bem descrita até a última parte. O carbono da carbonila tem carga parcial positiva e atua como eletrófilo. O nucleófilo é o álcool.",
+   "E": "Na transesterificação, um éster reage com um álcool e gera outro éster e outro álcool. Não se forma água."
+  },
+  "em": "2026-12-28"
+ },
+ "a2c5af8aab69-50": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A borracha natural é o cis-1,4-poliisopreno, formado por unidades de isopreno.",
+   "B": "Errada. Esses três álcoois formam a lignina, da madeira.",
+   "C": "Errada. O isopreno é a base dos terpenos, mas as poliolefinas vêm de alcenos simples, como eteno e propeno.",
+   "D": "Errada. O polímero do eteno é o polietileno.",
+   "E": "Errada. O isopreno se polimeriza por adição, não por condensação."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-51": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. No imidazol, os dois nitrogênios ficam separados por um carbono.",
+   "B": "Certa. O anel tem cinco membros, é aromático e tem dois nitrogênios vizinhos: é um pirazol (4-metilpirazol).",
+   "C": "Errada. O pirrol tem só um nitrogênio no anel.",
+   "D": "Errada. A piridina tem anel de seis membros com um nitrogênio.",
+   "E": "Errada. A pirrolidina é um anel saturado, com um só nitrogênio."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-52": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O etanol tem dois carbonos iguais para o OH; não há outra posição.",
+   "B": "Errada. O metanol não tem isômero de função, e o etanol tem só um, o éter dimetílico.",
+   "C": "Errada. Aldeído e cetona têm menos hidrogênios; o isômero de função do propanol é o éter metiletílico.",
+   "D": "Errada. Há só dois álcoois com essa fórmula: propan-1-ol e propan-2-ol.",
+   "E": "Certa. Metanol, formaldeído e ácido fórmico têm um só carbono; não há como formar esses isômeros."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-53": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O isômero cis é dobrado, as moléculas se encaixam mal e o ponto de fusão é mais baixo.",
+   "B": "Errada. O isômero trans tem ponto de fusão mais alto, e por isso a gordura fica sólida.",
+   "C": "Errada. No trans as moléculas se encaixam melhor, e as interações são mais fortes.",
+   "D": "Errada. Nas proteínas dos seres vivos, os aminoácidos são da forma L.",
+   "E": "Certa. Na glicina, o carbono central tem dois hidrogênios iguais, então não é quiral."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-54": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. É frase correta: enantiômeros são imagens no espelho, com os mesmos pontos de fusão e ebulição.",
+   "B": "Errada. É frase correta: R e S seguem as regras de prioridade de Cahn-Ingold-Prelog.",
+   "C": "Errada. É frase correta: em partes iguais, os desvios da luz se anulam.",
+   "D": "Certa. É a incorreta: R ou S não diz para que lado a luz gira. Isso só se descobre medindo.",
+   "E": "Errada. É frase correta: o corpo diferencia os enantiômeros, e a talidomida é o exemplo clássico."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-55": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A acetona tem três carbonos e não se forma do metanol, que tem um.",
+   "B": "Errada. O formaldeído é o primeiro produto, mas o seguinte não é acetona.",
+   "C": "Errada. O ácido fórmico é o segundo produto, mas antes dele vem o formaldeído.",
+   "D": "Errada. O ácido fórmico vem no fim, e acetona não participa.",
+   "E": "Certa. O metanol vira formaldeído e depois ácido fórmico, que é o que mais lesa a visão."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-56": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A cerâmica é moldada, secada e sinterizada, isto é, aquecida até as partículas se unirem.",
+   "B": "Errada. Os termorrígidos têm cadeias presas em rede e não amolecem de novo com o calor.",
+   "C": "Errada. Os termoplásticos têm cadeias soltas e podem ser remoldados.",
+   "D": "Errada. Alumina e carbeto de silício resistem muito bem ao calor.",
+   "E": "Errada. Os polímeros são leves e fundem a temperaturas mais baixas que os metais."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-57": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Água corrente em abundância retira o ácido, e tirar a roupa contaminada evita que ele continue queimando.",
+   "B": "Errada. A soda também queima, e a neutralização libera calor.",
+   "C": "Errada. Pomada prende o produto na pele e atrapalha a avaliação.",
+   "D": "Errada. A água deve ser usada logo e em grande volume; ela dilui e remove o ácido.",
+   "E": "Errada. Depois de lavar, é preciso procurar atendimento médico."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-58": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A III e a IV também estão certas.",
+   "B": "Errada. A II e a III também estão certas.",
+   "C": "Errada. A IV também está certa: é o enunciado da terceira lei.",
+   "D": "Errada. A I também está certa: mais desordem, mais entropia.",
+   "E": "Certa. As quatro estão corretas: entropia, segunda lei, conservação da energia e terceira lei."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-59": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A I é falsa: na reação exotérmica, a formação das ligações libera mais energia do que se gasta para quebrar as antigas.",
+   "B": "Errada. A IV também está certa: a solução de NH₄Cl esfria.",
+   "C": "Errada. A I inverte o balanço de energia, e falta a III.",
+   "D": "Certa. O sinal de ΔH define o tipo de processo (II), o calor favorece o lado endotérmico (III) e dissolver NH₄Cl absorve calor (IV).",
+   "E": "Errada. A I é falsa, então não são todas."
+  },
+  "em": "2026-12-29"
+ },
+ "a2c5af8aab69-60": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A II é falsa: a centrifugação separa pela diferença de densidade.",
+   "B": "Certa. O vácuo acelera a filtração (I), e um erro no preparo não é corrigido pelo aparelho (IV).",
+   "C": "Errada. As duas são falsas: a centrifugação não usa solubilidade, e o calor pode alterar a amostra.",
+   "D": "Errada. Inclui a II e a III, que são falsas.",
+   "E": "Errada. A IV está certa, mas a II e a III não."
+  },
+  "em": "2026-12-29"
+ }
+}

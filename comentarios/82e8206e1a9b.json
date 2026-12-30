@@ -1,0 +1,272 @@
+{
+ "82e8206e1a9b-31": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. É um problema social, mas não a base dessa teoria.",
+   "B": "Errada. Também não é o ponto de partida neoclássico.",
+   "C": "Errada. Crescimento é um objetivo.",
+   "D": "Certa. Os recursos são poucos para tantos desejos. É preciso escolher."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-32": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A quantidade teria de mudar mais que o preço, em porcentagem.",
+   "B": "Errada. A quantidade teria de mudar menos.",
+   "C": "Certa. O preço cai 20% e a quantidade sobe 20%. A razão é 1.",
+   "D": "Errada. Bem inferior tem a ver com a renda."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-33": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O custo médio cai até 160 e depois sobe para 165.",
+   "B": "Certa. O custo médio cai sempre: 180, 175, 170 e 165.",
+   "C": "Errada. O custo médio sobe: 120, 125, 130 e 135.",
+   "D": "Errada. O custo médio fica em 150. São retornos constantes."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-36": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A demanda é inclinada e só toca o custo médio na parte em que ele ainda cai.",
+   "B": "Errada. Ali a firma produziria acima do ponto mínimo, o que não ocorre.",
+   "C": "Errada. O mínimo é da concorrência perfeita.",
+   "D": "Errada. A curva não tem um ponto máximo de equilíbrio."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-37": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Fica abaixo do custo marginal.",
+   "B": "Errada. É o preço da concorrência perfeita.",
+   "C": "Errada. Seria o preço com elasticidade −3.",
+   "D": "Certa. P = 10 ÷ (1 − 1/2) = 20."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-38": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O nome engana: a margem é que cobre os custos fixos e o lucro.",
+   "B": "Certa. Parte-se do custo variável médio e soma-se uma margem.",
+   "C": "Errada. A pesquisa mostrou que os empresários não usam o custo marginal.",
+   "D": "Errada. O custo de oportunidade não entra nessa regra prática."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-39": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Se há falha, o modelo admite a ação do Estado.",
+   "B": "Errada. A conduta também pode ser corrigida.",
+   "C": "Errada. A estrutura também pode ser alterada.",
+   "D": "Certa. O Estado pode agir em um ou nos dois."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-40": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Fica 80 abaixo do que a conta mostra.",
+   "B": "Errada. Esquece o déficit externo: 500 − 250 − 10 = 240.",
+   "C": "Certa. Governo: 135 − 85 = 50; gasto 10. Investimento: 500 − 250 − 10 + 50 = 290. Menos estoques: 280.",
+   "D": "Errada. É o investimento total, com os 10 de estoques."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-41": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Com menos poupança interna e mais investimento, a diferença vem de fora, e o saldo externo cai.",
+   "B": "Errada. O saldo só aumentaria se a poupança crescesse mais que o investimento.",
+   "C": "Errada. A entrada de capitais tende a crescer, não a cair.",
+   "D": "Errada. O déficit também pode ser pago com reservas, então não é necessário."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-42": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Menos gasto público reduz a demanda agregada. Com oferta positivamente inclinada, o nível de preços cai em vez de subir.",
+   "B": "O nível de preços de fato cai, mas a taxa de juros não sobe: com renda menor, diminui a demanda por moeda, e os juros recuam.",
+   "C": "O corte de gastos desloca a IS e a demanda agregada para a esquerda. A renda menor reduz os juros, e a oferta positivamente inclinada faz os preços caírem também.",
+   "D": "Juros e preços subindo juntos seria o efeito de um aumento dos gastos públicos, que desloca a IS e a demanda agregada para a direita."
+  },
+  "em": "2026-12-28"
+ },
+ "82e8206e1a9b-43": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O efeito sobre os juros é maior.",
+   "B": "Certa. O imposto deixa a IS mais inclinada: a renda muda pouco e os juros caem mais.",
+   "C": "Errada. O impacto sobre a renda é menor.",
+   "D": "Errada. Só o efeito nos juros é maior."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-44": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Com desemprego abaixo do natural, os preços sobem.",
+   "B": "Errada. A deflação viria com desemprego acima do natural.",
+   "C": "Errada. A curva não leva a isso nesse caso.",
+   "D": "Errada. Seria zero se o desemprego fosse igual ao natural."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-45": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. As empresas passaram a comprar partes de fora.",
+   "B": "Errada. O processo usa tecnologia nova.",
+   "C": "Errada. A tendência é usar mais tecnologia.",
+   "D": "Certa. Cada parte do produto é feita em um país."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-46": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O Plano de Metas, de JK, buscava crescer rápido.",
+   "B": "Errada. O Trienal, de 1963, não fez essas reformas.",
+   "C": "Certa. O PAEG, de 1964, combateu a inflação e reformou os impostos e os bancos.",
+   "D": "Errada. O I PND, dos anos 1970, buscava crescimento."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-48": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O governo corrige a falha e realoca os recursos.",
+   "B": "Errada. A estabilizadora cuida de inflação e emprego.",
+   "C": "Errada. Não é uma das três funções clássicas.",
+   "D": "Errada. A distributiva cuida da renda."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-49": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O Estado diminuiu, sem ampliar esse papel.",
+   "B": "Certa. Houve privatizações e abertura ao comércio e às finanças.",
+   "C": "Errada. Produtividade não foi a causa principal.",
+   "D": "Errada. Essas políticas chegaram ao Brasil por volta de 1990."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-50": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O resultado já era negativo e piora com os juros.",
+   "B": "Errada. Somar juros não vira superávit.",
+   "C": "Errada. O operacional tira a correção monetária.",
+   "D": "Certa. Déficit primário mais juros e correção é o déficit nominal."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-51": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O IDH mede saúde, educação e renda média.",
+   "B": "Errada. O PIB per capita é só uma média.",
+   "C": "Certa. O Gini mede a concentração da renda.",
+   "D": "Errada. O de Williamson compara regiões."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-52": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Setores mais modernos ficam no Sudeste e pagam mais.",
+   "B": "Errada. Isso explicaria salários nas outras regiões.",
+   "C": "Errada. Os programas sociais atendem mais as regiões pobres.",
+   "D": "Errada. A lei trabalhista é nacional, não estadual."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-53": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. No progressivo, quem ganha mais paga mais.",
+   "B": "Errada. No neutro, o peso seria igual.",
+   "C": "Certa. No regressivo, o pobre paga uma parte maior da renda.",
+   "D": "Errada. Eficiência não é o que o texto descreve."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-54": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Isso é a lei orçamentária anual.",
+   "B": "Certa. A LDO define metas e prioridades e a política fiscal.",
+   "C": "Errada. Isso é o plano plurianual.",
+   "D": "Errada. Isso são os créditos adicionais."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-55": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A China compra soja, ferro e petróleo, não carros.",
+   "B": "Errada. O Brasil compra trigo da Argentina, e não vende.",
+   "C": "Errada. A indústria de transformação não puxou o crescimento de 2023.",
+   "D": "Certa. O campo e a extração de minério e petróleo puxaram as vendas."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-56": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. As projeções ajudam muito nesse cálculo.",
+   "B": "Certa. Mais idosos aumentam os gastos de toda a seguridade.",
+   "C": "Errada. Envelhecimento e emprego mudam essa relação.",
+   "D": "Errada. A previdência pública e solidária não foi abandonada."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-57": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Os dados mostram renda menor para mulheres e para não brancos.",
+   "B": "Errada. O desemprego é maior entre mulheres e não brancos.",
+   "C": "Errada. A discriminação explica parte da diferença.",
+   "D": "Errada. Há diferença de renda entre brancos e não brancos."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-58": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Em 2021 eram 20,6%. O valor 24,7% é de 2010.",
+   "B": "Errada. A base está estreitando, e o topo, alargando.",
+   "C": "Certa. Os jovens caíram de 52 para 44 milhões, e os idosos passaram de 14 para 31 milhões.",
+   "D": "Errada. A tabela mostra queda dos jovens e alta dos idosos."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-59": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A dívida líquida é o que já se deve.",
+   "B": "Errada. A dívida bruta também é um estoque acumulado.",
+   "C": "Errada. É o gasto, e não o que falta.",
+   "D": "Certa. É o que o setor público precisa captar para fechar as contas."
+  },
+  "em": "2026-12-29"
+ },
+ "82e8206e1a9b-60": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Nesse período a produção se concentrou no Sudeste.",
+   "B": "Certa. Entre 1970 e 1980 a indústria começou a ir para outras regiões.",
+   "C": "Errada. Nos anos 1990 houve privatização.",
+   "D": "Errada. As regiões menos desenvolvidas não passaram a se especializar nesses produtos."
+  },
+  "em": "2026-12-29"
+ }
+}

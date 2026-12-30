@@ -1,0 +1,497 @@
+{
+ "v118-136": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O total era R$ 11.000. Os aumentos são 270 + 160 + 75 = R$ 505. 505 ÷ 11.000 ≈ 4,6%.",
+   "B": "13,3 é a média simples dos três percentuais. Cada um incide sobre um valor diferente.",
+   "C": "21,8 não corresponde a 505 ÷ 11.000.",
+   "D": "23,9 não corresponde a 505 ÷ 11.000.",
+   "E": "38,6 é próximo da soma dos percentuais, que não podem ser somados."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-137": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A mesa I acomoda 6 pessoas, mas tem cerca de 0,94 m².",
+   "B": "A mesa II acomoda 6 pessoas, mas tem 0,78 m².",
+   "C": "A mesa III acomoda 6 pessoas, mas tem 0,72 m².",
+   "D": "A mesa IV tem 4 lados de 60 cm e só acomoda 4 pessoas.",
+   "E": "Cada lado de 120 cm recebe 2 pessoas: são 6. A área é 1,44 · √3/4 ≈ 0,62 m², a menor entre as que servem."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-138": {
+  "resposta": "B",
+  "motivos": {
+   "A": "54 min e 47 s conta um minuto a mais.",
+   "B": "O primeiro tempo foi até os 47 min: faltavam 29 min 15 s. Somam-se 15 min de intervalo e 9 min 32 s do segundo tempo, que começa em 45. Total: 53 min 47 s.",
+   "C": "51 min e 47 s esquece os 2 minutos de acréscimo.",
+   "D": "38 min e 47 s esquece os 15 minutos de intervalo.",
+   "E": "36 min e 47 s é só a diferença dos cronômetros, sem intervalo nem acréscimo."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-139": {
+  "resposta": "B",
+  "motivos": {
+   "A": "370 é o resultado com 9 duplicações. São 8.",
+   "B": "Em 2 horas há 2 ÷ 0,25 = 8 duplicações. 189.440 ÷ 2⁸ = 189.440 ÷ 256 = 740.",
+   "C": "1.480 é o resultado com 7 duplicações.",
+   "D": "11.840 é o resultado com 4 duplicações.",
+   "E": "23.680 divide por 8. São 8 duplicações, ou 2⁸."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-140": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Até 200 m o valor é fixo. A reta não começa a subir no zero.",
+   "B": "Até 200 m o valor é fixo, e em 600 m são R$ 12,50.",
+   "C": "Em 600 m são 400 m adicionais: 4,50 + 8,00. O gráfico mostra só os 8,00.",
+   "D": "Até 200 m são R$ 4,50. Depois, 400 m a R$ 0,02 somam 8,00: R$ 12,50 em 600 m.",
+   "E": "16,50 cobra os 600 m inteiros. Os primeiros 200 estão na bandeirada."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-141": {
+  "resposta": "B",
+  "motivos": {
+   "A": "De 1 L são 8 unidades: R$ 15,92.",
+   "B": "São precisos 12 · 0,6 = 7,2 L. De 1,5 L são 5 unidades: 5 · 2,19 = R$ 10,95, o menor gasto.",
+   "C": "De 2 L são 4 unidades: R$ 11,56.",
+   "D": "De 2,5 L são 3 unidades: R$ 11,07.",
+   "E": "De 3 L são 3 unidades: R$ 13,17. Sobra refrigerante."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-142": {
+  "resposta": "C",
+  "motivos": {
+   "A": "11.960 tira os aprovados dos 12.000 inscritos antes da prorrogação.",
+   "B": "11.970 não corresponde a 16.000 − 40.",
+   "C": "300v + 4.000 = 400v, então v = 40 vagas. São 16.000 candidatos e 40 aprovados: 15.960 reprovados.",
+   "D": "15.970 não corresponde a 16.000 − 40.",
+   "E": "19.960 soma os 4.000 outra vez."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-143": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Três zeros são 5 mil.",
+   "B": "Seis zeros são 5 milhões.",
+   "C": "Nove zeros são 5 bilhões.",
+   "D": "Um trilhão é 10¹². 5 trilhões se escrevem com 5 seguido de 12 zeros.",
+   "E": "Quinze zeros são 5 quatrilhões."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-144": {
+  "resposta": "B",
+  "motivos": {
+   "A": "40 é o sexto valor em ordem. Com 12 valores, a mediana é a média do sexto e do sétimo.",
+   "B": "Em ordem: 20, 25, 30, 35, 35, 40, 45, 50, 55, 60, 65, 70. (40 + 45)/2 = 42,5.",
+   "C": "45 é o sétimo valor em ordem.",
+   "D": "47,5 é a média de junho e julho, os meses do meio. Os dados precisam estar em ordem.",
+   "E": "50 é o oitavo valor em ordem."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-145": {
+  "resposta": "E",
+  "motivos": {
+   "A": "As vistas frontal e de perfil têm lados retos. Aqui eles são curvos.",
+   "B": "Os lados são curvos, e falta a borda no topo.",
+   "C": "Falta o furo no topo. A vista superior mostra duas circunferências pequenas.",
+   "D": "A vista superior mostra uma circunferência na base, e não um quadrado.",
+   "E": "Os lados são retos, como nos trapézios, e a base é circular. O topo tem uma borda com furo, que dá as duas circunferências pequenas."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-146": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As escolhas dos vagões e das agentes se multiplicam, e não se somam.",
+   "B": "C(6,3) inclui vagões vizinhos e não distingue as agentes.",
+   "C": "Os 3 vagões vazios criam 4 espaços, e escolhem-se 3 deles: C(4,3). As três agentes são pessoas diferentes e se trocam de 3! modos.",
+   "D": "A(6,3) inclui vagões vizinhos.",
+   "E": "A(4,3) já conta a ordem das agentes. Multiplicar por 3! conta duas vezes."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-147": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A roleta tem 12 regiões iguais e só uma com 10%, o maior desconto. 1 ÷ 12 ≈ 8,3%.",
+   "B": "10% é o valor do desconto, e não a chance.",
+   "C": "12,5% seria uma região em oito.",
+   "D": "16,6% seriam duas regiões em doze, como as de 7%. O máximo é 10%.",
+   "E": "50% seriam seis regiões em doze."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-148": {
+  "resposta": "A",
+  "motivos": {
+   "A": "400.000 ÷ 300 ≈ 1.333 habitantes por km², de longe a maior densidade.",
+   "B": "200 milhões ÷ 9 milhões ≈ 22 habitantes por km². Tem a maior população, mas o maior território.",
+   "C": "120 milhões ÷ 2 milhões = 60 habitantes por km².",
+   "D": "2 milhões ÷ 820 mil ≈ 2,4 habitantes por km².",
+   "E": "1.841 ÷ 35 ≈ 53 habitantes por km²."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-149": {
+  "resposta": "D",
+  "motivos": {
+   "A": "2,25 usa o raio ampliado, 1,5 m, como lado da parede. O círculo tem 3 m de largura.",
+   "B": "6 não corresponde ao quadrado de lado 3 m.",
+   "C": "7,06 é a área do círculo ampliado. A parede é retangular e precisa contê-lo.",
+   "D": "O raio vira 6 · 25 = 150 cm, e o diâmetro, 3 m. A menor parede retangular é um quadrado de 3 m de lado: 9 m².",
+   "E": "36 é o quadrado do raio do desenho, em cm²."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-150": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A soma é 84 + 84 + 79 = 247, a maior. A média é cerca de 82,3%.",
+   "B": "A soma é 85 + 82 + 79 = 246.",
+   "C": "A soma é 86 + 80 + 77 = 243. Começa com o maior valor, mas cai muito.",
+   "D": "A soma é 82 + 82 + 80 = 244.",
+   "E": "A soma é 85 + 85 + 76 = 246."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-151": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com 2 gols a equipe B chega a 54. A média da A é 58.",
+   "B": "Com 6 gols a equipe B só empata com a média, 58.",
+   "C": "A média da A é 348 ÷ 6 = 58. Para ultrapassar, B precisa de 59: 59 − 52 = 7.",
+   "D": "9 passa do mínimo. Bastam 7.",
+   "E": "10 passa do mínimo. Bastam 7."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-152": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com R$ 0,11, B receberia R$ 31. A recebe 60.",
+   "B": "Com R$ 0,14, B receberia R$ 34. A recebe 60.",
+   "C": "Com R$ 0,30, B receberia R$ 50. A recebe 60.",
+   "D": "A recebe 50 + 100 · 0,10 = R$ 60. B precisa de 20 + 100c ≥ 60, então c ≥ R$ 0,40.",
+   "E": "R$ 0,41 atende, mas não é o mínimo."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-153": {
+  "resposta": "B",
+  "motivos": {
+   "A": "30 soma a junho o acréscimo de abril para maio, que é 20. O maior é o de março para abril.",
+   "B": "O maior acréscimo é de março para abril: 70 − 30 = 40 mm. Junho teve 10: 10 + 40 = 50 mm.",
+   "C": "70 não corresponde a 10 + 40.",
+   "D": "80 é a queda de maio para junho. Pede-se um acréscimo.",
+   "E": "90 é o maior valor do gráfico."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-154": {
+  "resposta": "E",
+  "motivos": {
+   "A": "1.350 é o consumo de um só dia.",
+   "B": "2.700 é o consumo de dois dias.",
+   "C": "20.250 conta um banho por pessoa. São dois.",
+   "D": "20.520 conta cerca de metade dos banhos.",
+   "E": "São 10 banhos de 15 min por dia: 2,5 horas. 2,5 · 540 = 1.350 L por dia, e 30 dias dão 40.500 L."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-155": {
+  "resposta": "D",
+  "motivos": {
+   "A": "H1 custa 180 + 6 + 17,50 = R$ 203,50. É a menor diária, mas o táxi é caro.",
+   "B": "H2 custa 200 + 6 + 4 = R$ 210,00.",
+   "C": "H3 custa 199 + 6 + 11,25 = R$ 216,25.",
+   "D": "H4 custa 190 + 6 + 3,75 = R$ 199,75, o menor custo.",
+   "E": "H5 custa 205 + 6 + 3 = R$ 214,00. É o mais perto, mas a diária é a mais alta."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-156": {
+  "resposta": "A",
+  "motivos": {
+   "A": "São 4 embalagens de 250 mL: 4 · 23 = R$ 92,00, o menor gasto.",
+   "B": "Com 4 embalagens da I já se completa 1 L.",
+   "C": "4 embalagens da II têm 32 fl oz, menos que as 33,81 de 1 L.",
+   "D": "Da II são precisas 5 embalagens: R$ 92,50, um pouco mais que os 92 da I.",
+   "E": "Da III são R$ 93,00."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-157": {
+  "resposta": "D",
+  "motivos": {
+   "A": "800 é só o valor da comida. Falta o couvert dos 30 clientes.",
+   "B": "810 soma um só couvert.",
+   "C": "820 soma só dois couverts.",
+   "D": "A diferença de 200 g custou R$ 16: o quilo sai por R$ 80, e o couvert, 50 − 40 = R$ 10. São 10 · 80 + 30 · 10 = R$ 1.100.",
+   "E": "2.700 não corresponde a 800 de comida mais 300 de couvert."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-158": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O I gasta 0,875 + 0,39 = R$ 1,265 por hora. Usa menos energia, mas mais água.",
+   "B": "O II gasta 0,66 + 0,60 = R$ 1,26 por hora.",
+   "C": "O III gasta 0,80 + 0,45 = R$ 1,25 por hora.",
+   "D": "O IV gasta 0,75 + 0,51 = R$ 1,26 por hora.",
+   "E": "O V gasta 0,69 + 0,54 = R$ 1,23 por hora, o menor valor."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-159": {
+  "resposta": "A",
+  "motivos": {
+   "A": "359 = 17 · 20 + 19. Em cima vai o 17 (dois pontos e três barras) e embaixo, o 19 (quatro pontos e três barras).",
+   "B": "Isso escreve os algarismos 3, 5 e 9 em símbolos maias. O sistema agrupa de 20 em 20.",
+   "C": "Aqui estão 16 e 9: 16 · 20 + 9 = 329.",
+   "D": "São três figuras. Números menores que 360 usam só duas.",
+   "E": "São três figuras separadas. O 17 é uma figura só, com os pontos acima das barras."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-160": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Hoje são 750 ÷ 5 = 150 m³ e base de 75 m²: 3r² = 75, r = 5. Com 900 peixes, 180 m³ e base de 90 m²: r = √30. O aumento é √30 − 5.",
+   "B": "Isso divide o aumento por 2. O raio já foi calculado, e não o diâmetro.",
+   "C": "√5 é a raiz da diferença entre 30 e 25. As raízes é que se subtraem.",
+   "D": "5/2 é metade do raio atual, bem mais que o aumento, de cerca de 0,5 m.",
+   "E": "15/2 passa até do novo raio, cerca de 5,5 m."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-161": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Isso é o imposto de uma só etapa.",
+   "B": "Na segunda etapa o imposto incide sobre um preço já aumentado. Falta uma parte.",
+   "C": "Isso é o preço final, e não só os impostos.",
+   "D": "Isso inclui o preço C e trata os dois impostos como se incidissem sobre C.",
+   "E": "O preço final é C(1 + 0,0365)². Tirando C, sobram 2C · 0,0365 + C · 0,0365²."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-162": {
+  "resposta": "C",
+  "motivos": {
+   "A": "64 é 190 − 126: conta os jogos de um só turno.",
+   "B": "74 não corresponde a 380 − 126.",
+   "C": "São 20 · 19 = 380 jogos nos dois turnos. 380 − 126 = 254 tiveram vencedor.",
+   "D": "274 usa 400 jogos, como se cada time jogasse também contra si mesmo.",
+   "E": "634 passa do total de jogos, que é 380."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-163": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com lado 1,6 m o quadrado de 1 m não caberia. O lado mínimo é cerca de 2,2 m.",
+   "B": "O quadrado tem lado 1. De cada lado da base sobra 1/tan 60° = 1/√3 ≈ 0,59 m. O lado mede 1 + 2 · 0,59 ≈ 2,18 m. A opção mais próxima é 2,1.",
+   "C": "2,4 daria um quadrado com área maior que 1 m².",
+   "D": "3,7 é próximo de 2 + √3. A sobra de cada lado é 1/√3, e não √3/2 ou mais.",
+   "E": "6,4 daria um quadrado de quase 3 m de lado."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-164": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Os primeiros 30 km levaram 20 min, e os 40 seguintes, 30 min. Sobram 40 min para os 30 km finais: 30 ÷ (2/3) = 45 km/h.",
+   "B": "67 é a velocidade média da viagem toda (100 ÷ 1,5).",
+   "C": "Com 77 km/h, o último trecho levaria cerca de 23 min.",
+   "D": "85 é a média das duas primeiras velocidades.",
+   "E": "Com 113 km/h, o último trecho levaria cerca de 16 min."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-165": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Em 2012 a taxa seria 16,8.",
+   "B": "Em 2013 a taxa seria 14,9.",
+   "C": "Em 2014 a taxa seria 13,0.",
+   "D": "A queda é (22,5 − 18,7)/2 = 1,9 por ano. Em 2015 seriam 11,1, e em 2016, 9,2: passa de 10 nesse período.",
+   "E": "Em 2017 a taxa já estaria abaixo de 10 havia mais de um ano."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-166": {
+  "resposta": "C",
+  "motivos": {
+   "A": "1 km é um só lado do hexágono.",
+   "B": "4 km são quatro lados. O hexágono tem seis.",
+   "C": "Na escala, 5 cm são 5 · 20.000 = 100.000 cm = 1 km. Os seis lados somam 6 km.",
+   "D": "20 vem da escala, e não do perímetro.",
+   "E": "24 é quatro vezes o perímetro."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-167": {
+  "resposta": "E",
+  "motivos": {
+   "A": "5 é o número de variedades. Os trios são 10.",
+   "B": "15 multiplica as variedades pelas vagas, o que não conta os trios.",
+   "C": "Isso conta a ordem das flores, que não importa.",
+   "D": "Isso é 5!/(2!2!) = 30. O segundo fatorial deve ser o das 3 escolhidas.",
+   "E": "São combinações de 5 variedades, 3 a 3: 5!/((5 − 3)!3!) = 10."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-168": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Essa é a vista de frente. A projeção sobre a mesa é a vista de cima.",
+   "B": "Essa é a vista de lado. De cima, BCD é uma semicircunferência.",
+   "C": "De cima, A a B é um segmento. BCD é meia volta da borda, uma semicircunferência. D a E, no mesmo plano perpendicular à mesa, é um segmento para dentro.",
+   "D": "De cima, o arco BCD aparece como semicircunferência, e não como segmento.",
+   "E": "D e E estão no mesmo plano vertical que A e B. De cima, o arco DE vira um segmento reto."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-169": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Falta o trecho de 20 a 25 min, em que a torneira cai a zero e o ralo continua em 10.",
+   "B": "O volume diminui quando sai mais do que entra. De 15 a 20 min o ralo passa de 5 para 10, e a torneira fica em 5. De 20 a 25, a torneira cai a zero.",
+   "C": "De 0 a 5 min a torneira ainda supera o ralo, e o volume cresce.",
+   "D": "De 5 a 15 min a torneira supera o ralo, e o volume cresce.",
+   "E": "Isso marca os trechos em que a vazão da torneira cai. O que importa é a comparação com o ralo."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-170": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O ângulo vem de dividir o comprimento do arco pelo raio. A diferença dos raios não o fornece.",
+   "B": "Com R₁ maior que R₂, isso é negativo. A ordem está invertida.",
+   "C": "Os arcos medem L − l. Os ângulos são (L − l)/R₂ e (L − l)/R₁. A diferença, dividida por L − l, é 1/R₂ − 1/R₁.",
+   "D": "O inverso da diferença não é igual à diferença dos inversos.",
+   "E": "Os ângulos se subtraem, e não se somam: P₂ĈP₁ é o que um percorre a mais que o outro."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-171": {
+  "resposta": "E",
+  "motivos": {
+   "A": "1/8 é metade de 1/4 e não compara homens com o total.",
+   "B": "3/11 é a fração de mulheres.",
+   "C": "11/24 é a média de 1/4 e 2/3.",
+   "D": "2/3 é a parte das mulheres com ensino médio.",
+   "E": "Os dois grupos com ensino médio são iguais: H/4 = 2M/3, então M = 3H/8. H/(H + 3H/8) = 8/11."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-172": {
+  "resposta": "B",
+  "motivos": {
+   "A": "402 é o total dos dois estados. Já se sabe que o docente trabalha em São Paulo.",
+   "B": "Entre os 239 docentes de São Paulo, 60 são espanhóis: 60/239.",
+   "C": "60/100 é a chance de um espanhol trabalhar em São Paulo. A condição está invertida.",
+   "D": "100 inclui os espanhóis do Rio de Janeiro.",
+   "E": "279/402 junta os docentes de São Paulo e os espanhóis do Rio. É a chance de um ou outro."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-173": {
+  "resposta": "A",
+  "motivos": {
+   "A": "πR² = L², então R² = L²/π e R = L/√π.",
+   "B": "O fator 2 não aparece: a área do círculo é πR².",
+   "C": "Falta tirar a raiz, e o 2 vem do comprimento da circunferência.",
+   "D": "A área do quadrado é L², e não 2L.",
+   "E": "Isso dá πR² = 4L, que não é a área do quadrado."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-174": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A relação é direta, e não uma raiz cúbica. 2 m³ são 2.000 L.",
+   "B": "A relação é uma reta, e não uma curva.",
+   "C": "1 m³ não é igual a 1 L. São 1.000 L.",
+   "D": "A reta está certa, mas 1 m³ são 1.000 L, e não 100.",
+   "E": "1 m³ são 1.000 L. A relação é uma reta que passa por (2; 2.000) e (4; 4.000)."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-175": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Na divisão os expoentes se subtraem: −5 − (−9) = 4, e não −14.",
+   "B": "Os expoentes se subtraem, e não se dividem.",
+   "C": "Um expoente positivo de 5/9 vem de dividir −5 por −9. Na divisão de potências, os expoentes se subtraem.",
+   "D": "(6 · 10⁻⁵) ÷ 10⁻⁹ = 6 · 10⁴. O fio de cabelo é 60 mil vezes mais grosso.",
+   "E": "Os expoentes se subtraem, e não se multiplicam."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-176": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Um círculo de 200 m² teria raio de cerca de 8 m. O do pátio é cerca de 18 m.",
+   "B": "Um círculo de 400 m² teria raio de cerca de 11,5 m. O do pátio é cerca de 18 m.",
+   "C": "Um círculo de 700 m² teria raio de cerca de 15 m. O do pátio é cerca de 18 m.",
+   "D": "A diferença entre os raios é 12/tan 60° = 12/1,7 ≈ 7 m. O raio menor é 25 − 7 ≈ 18 m. A área é 3 · 18² ≈ 970 m².",
+   "E": "1.000 a 1.100 pede um raio de mais de 18,2 m, um pouco acima do obtido."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-177": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O minuto não está ao quadrado. Divide-se por 60 uma só vez.",
+   "B": "Centímetro para metro: vezes 10⁻². Por minuto para por segundo: dividir por 60. O fator é 10⁻² · 60⁻¹.",
+   "C": "De minuto para segundo no denominador, divide-se por 60, e não se multiplica.",
+   "D": "10⁻³ é de milímetro para metro. A medida está em centímetros.",
+   "E": "10⁻³ é de milímetro para metro, e o 60 deve dividir."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-178": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A loja 1 soma 3 · 82 + 134 + 2 · 202 = R$ 784, o menor total e o menor preço médio.",
+   "B": "A loja 2 soma 240 + 122 + 428 = R$ 790. A T1 é a mais barata, mas a T3 é a mais cara.",
+   "C": "A loja 3 soma 255 + 115 + 418 = R$ 788.",
+   "D": "A loja 4 soma 264 + 132 + 398 = R$ 794.",
+   "E": "A loja 5 soma 270 + 116 + 404 = R$ 790."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-179": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Com 9,20 a receita sairia por R$ 7,80, menos que os 8,40 de antes.",
+   "B": "Com 9,75 a receita sairia por R$ 8,24.",
+   "C": "9,80 desconta do amendoim os R$ 0,20 do quilo do açúcar. As quantidades são diferentes.",
+   "D": "Com 9,84 a receita sairia por cerca de R$ 8,31.",
+   "E": "O custo era 0,8 · 10 + 0,2 · 2 = 8,40. Com o açúcar a 2,20, sobram 8,40 − 0,44 = 7,96 para o amendoim: 7,96 ÷ 0,8 = R$ 9,95."
+  },
+  "em": "2026-12-28"
+ },
+ "v118-180": {
+  "resposta": "B",
+  "motivos": {
+   "A": "No alvejante, A custa 0,375 por litro, e B, 0,333. No detergente, A sai por menos que B.",
+   "B": "Sabão: A, 2,00 contra 2,04. Alvejante: B, 0,33 contra 0,38. Amaciante: A, 0,64 contra 0,83. Detergente: A, 0,53 contra 0,55.",
+   "C": "No sabão, A custa 2,00 por litro, e B, 2,04. No amaciante, A também sai por menos.",
+   "D": "B só tem o menor custo por litro no alvejante.",
+   "E": "No sabão, A custa 2,00 por litro, e B, 2,04."
+  },
+  "em": "2026-12-28"
+ }
+}

@@ -1,0 +1,546 @@
+{
+ "c59b358d2c4a-51": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. BLOCK junta vários objetos em um só, para repetir no desenho, como uma porta ou um móvel.",
+   "E": "Certa. O item é falso. A palavra lembra \"bloquear\", mas o comando não impede o uso de nada."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-52": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A opção WINDOW seleciona o que está totalmente dentro da janela, e não fora.",
+   "E": "Certa. O item é falso na palavra \"exterior\". O resto descreve bem os dois pontos da janela."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-53": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Faltam ao menos a vista posterior e a superior. Em prédio assimétrico, cada lado é diferente.",
+   "E": "Certa. O item é falso em \"suficientes\". Três fachadas não mostram os fundos nem a cobertura."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-54": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O corte é feito por um plano vertical, ao longo do prédio ou de través, e mostra o interior.",
+   "E": "Errada. O plano horizontal gera a planta, e não o corte. O item usa o plano correto."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-55": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. É o art. 2º, XX, do Estatuto da Cidade, incluído pela Lei Padre Júlio Lancellotti, em 2022.",
+   "E": "Errada. A diretriz está na lei, que também proíbe a arquitetura hostil nos espaços públicos."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-56": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Os arts. 39 e 40 do Estatuto pedem lei municipal e revisão a cada dez anos, no máximo.",
+   "E": "Errada. O plano não é um estudo técnico qualquer. Precisa ser aprovado como lei."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-57": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. É o contrário: escala compara o tamanho com um padrão, e proporção é a relação harmoniosa entre as partes.",
+   "E": "Certa. O item é falso porque troca as definições de escala e proporção."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-58": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A forma é que inclui massa e volume. O formato é o contorno característico do objeto.",
+   "E": "Certa. O item é falso porque troca os dois termos."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-59": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Grandes interiores, arcos, abóbadas e aquedutos são marcas de Roma. A Grécia usava pilares e vigas de pedra.",
+   "E": "Certa. O item é falso porque dá aos gregos o que foi obra dos romanos."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-60": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A descrição é do templo grego, cercado por colunas e feito para ser visto de fora.",
+   "E": "Certa. O item é falso porque atribui aos romanos uma ideia que é grega."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-61": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Le Corbusier propôs torres altas e afastadas, com grandes avenidas e muito verde entre elas.",
+   "E": "Errada. Ele criticava as ruas estreitas e a cidade baixa e apertada. O item resume bem sua visão."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-62": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Jane Jacobs defendia usos misturados, quadras curtas, prédios de várias idades e bastante gente.",
+   "E": "Errada. As quatro condições estão no seu livro sobre as grandes cidades. Elas mantêm a rua viva e segura."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-63": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. As dimensões mínimas são fixadas por lei federal e municipal, e não pelo mercado.",
+   "E": "Certa. O item é falso. A Lei 6.766, por exemplo, pede lote de no mínimo 125 m², salvo exceções."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-64": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Planejar a cidade é tarefa do município, pelos arts. 30 e 182 da Constituição.",
+   "E": "Certa. O item é falso porque inverte os papéis. O estado pode apoiar, mas não faz a gestão direta."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-65": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O planejador propõe, e a prefeitura decide e aplica. Os dois precisam trabalhar juntos.",
+   "E": "Errada. O plano só sai do papel com a autoridade local, que faz as leis e as obras."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-66": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O planejamento cuida de moradia, transporte, trabalho, ambiente e serviços. Embelezar é só um aspecto.",
+   "E": "Certa. O item é falso em \"primordialmente\". Uma cidade bonita pode funcionar mal."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-67": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. As regras de uso do solo definem onde se mora, trabalha e preserva. Isso afeta toda a vida da cidade.",
+   "E": "Errada. Sem regras, surgem conflitos, enchentes e bairros sem serviços."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-68": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Cada cidade tem clima, calçadas, cultura e costumes próprios. Um modelo único não serve a todas.",
+   "E": "Certa. O item é falso em \"qualquer cidade\". O mobiliário precisa ser adaptado ao lugar."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-69": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O licenciamento ambiental existe para isso: o poder público avalia antes de a obra começar.",
+   "E": "Errada. Avaliar depois seria tarde, pois muitos danos ao ambiente não têm volta."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-70": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Escolas e postos precisam ficar a uma distância razoável de todos. Por isso, conta o tamanho da área a atender.",
+   "E": "Errada. O número de moradores também importa, mas a banca considera a extensão do território um critério válido."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-71": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O art. 1º do Estatuto fala em bem coletivo, segurança, bem-estar dos cidadãos e equilíbrio ambiental.",
+   "E": "Certa. O item é falso em \"unicamente\". A lei limita o interesse individual em favor do coletivo."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-72": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Orientar sobre materiais e locais de aplicação é do caderno de especificações. O de encargos fixa condições do contrato.",
+   "E": "Certa. O item é falso porque troca os dois cadernos, que a resolução define em separado."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-73": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O art. 11 da Lei 12.378 só permite os termos se houver arquiteto entre os sócios ou empregados permanentes.",
+   "E": "Errada. A regra protege o público, que espera encontrar um arquiteto em empresa com esse nome."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-75": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O terciário só é usado quando é preciso remover nutrientes ou outros poluentes específicos.",
+   "E": "Certa. O item é falso em \"sempre\". Em muitos casos, o tratamento secundário já basta."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-76": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Separar vias de trânsito rápido, arteriais, coletoras e locais organiza o fluxo.",
+   "E": "Errada. Sem hierarquia, o trânsito pesado passaria por ruas de moradia."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-77": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A rede é feita para durar décadas. Deve atender também quem vai chegar.",
+   "E": "Errada. Projetar só para hoje faria faltar água em poucos anos."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-78": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A drenagem é calculada para chuvas fortes, com certa chance de ocorrer. Senão, haveria enchentes.",
+   "E": "Errada. A chuva média não basta. O problema aparece nos dias de chuva intensa."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-79": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Mapas e coordenadas servem também para lotes, cadastros, parques e projetos pequenos.",
+   "E": "Certa. O item é falso em \"exclusivamente\"."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-80": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Cortes e aterros mudam o terreno. Se a estabilidade não for estudada, pode haver deslizamento.",
+   "E": "Errada. Além do custo, o movimento de terra envolve segurança. Os dois pesam no projeto."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-81": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O intervalo entre as curvas é constante e definido pela escala do mapa.",
+   "E": "Certa. O item é falso. Com intervalos aleatórios, não se poderia ler a inclinação do terreno."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-82": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O coletor aquece água também com pouco sol. Rende menos, mas pode ter apoio elétrico ou a gás.",
+   "E": "Certa. O item é falso em \"inviáveis\". Países de clima frio usam muito essa tecnologia."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-83": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A Agenda Habitat trata de moradia adequada e de cidades sustentáveis para todos.",
+   "E": "Errada. O desenvolvimento sustentável dos assentamentos é um dos seus temas centrais."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-84": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A cisterna guarda água da chuva, e assim se gasta menos água tratada.",
+   "E": "Errada. O exemplo combina com a ideia: usar menos recurso natural com solução simples."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-85": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A Agenda 21 trata também de pobreza, saúde, consumo e participação social.",
+   "E": "Certa. O item é falso em \"exclusivamente\". Ela une ambiente, sociedade e economia."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-86": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Muitos jardins antigos tinham função religiosa, simbólica ou de prazer, e não só de alimento.",
+   "E": "Certa. O item é falso em \"sempre\". A beleza não dependia da necessidade de sobreviver."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-87": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Ao dominar o plantio, cada povo criou jardins conforme sua fé e seu gosto. Por isso, eles contam sua cultura.",
+   "E": "Errada. O jardim não é igual em toda parte. O persa, o japonês e o francês mostram valores diferentes."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-88": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O paisagismo planeja o espaço, dentro ou fora, para que seja confortável, útil e bonito.",
+   "E": "Errada. Ele não é só decoração. Funcionalidade e conforto fazem parte do objetivo."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-89": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Arquitetura e plantas compõem o espaço em três dimensões, e não uma representação bidimensional.",
+   "E": "Certa. O item é falso em \"bidimensional\". Quem usa o lugar percebe volumes, alturas e profundidade."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-90": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Mesmo um canto pequeno pode ficar bonito e útil com um bom projeto de paisagismo.",
+   "E": "Errada. O tamanho não impede. Pracinhas e jardins de bolso são exemplos disso."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-91": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A vida social muda, e as necessidades mudam com ela. Os condicionantes não são estáveis.",
+   "E": "Certa. O item é falso em \"estáveis\". O programa de uma casa de hoje é diferente do de cem anos atrás."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-92": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O programa reúne o lado artístico, de forma e significado, e o lado prático, de uso.",
+   "E": "Errada. Arquitetura não é só utilidade nem só arte. O programa precisa atender às duas."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-93": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A sinalização básica tem quatro tipos: proibição, alerta, orientação e salvamento, e equipamentos. Som e iluminação são outros sistemas.",
+   "E": "Certa. O item é falso porque mistura a sinalização com o alarme e a iluminação de emergência."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-94": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A sinalização orienta o combate e a saída e mostra onde estão os equipamentos.",
+   "E": "Errada. Ela não serve só para achar a porta. Também avisa dos riscos e ajuda quem faz o resgate."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-95": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O alarme não faz parte da sinalização básica, e a complementar não se limita aos trajetos horizontais.",
+   "E": "Certa. O item é falso. A complementar também marca obstáculos, escadas e mudanças de direção."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-96": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Esses sistemas seguem normas próprias da ABNT, do projeto aos ensaios.",
+   "E": "Errada. Nada fica a gosto de quem instala. Em um incêndio, o equipamento precisa funcionar."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-97": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Luminância não é a distribuição de luz no espaço. É o brilho que uma superfície envia para quem olha.",
+   "E": "Certa. O item é falso nessa definição. Os demais fatores, como iluminância e tipo de luz, influenciam o conforto."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-98": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NBR 5410 exige o dispositivo DR nas tomadas externas e nas internas que possam alimentar algo lá fora.",
+   "E": "Errada. Do lado de fora há umidade e contato com o solo. O risco de choque é maior, e por isso a regra."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-99": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A potência de saída é menor que a consumida. Para achar a absorvida, usa-se o rendimento e o fator de potência.",
+   "E": "Errada. Ignorar as perdas levaria a fios e disjuntores menores que o necessário."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-100": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. No desenho há um só condutor, o PEN, para neutro e proteção. Isso é TN-C.",
+   "E": "Certa. O item é falso. No TN-S, os dois condutores seriam separados desde a fonte."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-101": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Usa-se a maior das seções encontradas, para atender a todos os critérios ao mesmo tempo.",
+   "E": "Certa. O item é falso em \"menor\". Com ela, algum critério ficaria sem ser atendido, e o fio poderia aquecer."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-102": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NBR 5410 pede esses dados da fonte: corrente, frequência, tensão, curto-circuito e capacidade de atender à demanda.",
+   "E": "Errada. Sem conhecer a fonte, não dá para escolher os condutores nem a proteção."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-103": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NBR 9077 limita a rampa externa a 10%, o mesmo que subir 1 m a cada 10 m.",
+   "E": "Errada. A inclinação maior cansaria e faria escorregar em uma fuga. O valor do item é o da norma."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-104": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A tolerância da norma é de 0,05 cm, e não de 0,5 cm. As outras medidas conferem.",
+   "E": "Certa. O item é falso por um zero. Meio centímetro de diferença entre degraus já faz a pessoa tropeçar."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-105": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O andar com mais gente define a largura mínima, e ela segue no sentido da saída.",
+   "E": "Errada. Usar a média deixaria a escada estreita justamente onde passa mais gente."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-106": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Na fórmula N = P/C, a população é dividida pela capacidade da unidade de passagem.",
+   "E": "Certa. O item é falso porque inverte a fração e o significado das letras."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-107": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O pé-direito mínimo dos acessos é de 2,50 m. Os 2,00 m são só para vigas e vergas.",
+   "E": "Certa. O item é falso no primeiro número. O segundo confere com a norma."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-108": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NBR 9077 pede que a escada não enclausurada seja incombustível e resista ao fogo por pelo menos duas horas.",
+   "E": "Errada. Como ela não tem paredes de proteção, a própria estrutura precisa aguentar mais."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-109": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Com a ART, o engenheiro assume por escrito a responsabilidade técnica pelo serviço.",
+   "E": "Errada. A ART não é só um papel de taxa. É ela que liga o serviço ao responsável."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-110": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O orçamento analítico abre cada serviço em materiais, mão de obra e equipamentos.",
+   "E": "Errada. O resumido é o sintético. O analítico é o mais detalhado."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-111": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A fiscalização ambiental olha resíduos, ruído, água, solo e licenças. Prazo de entrega é outro assunto.",
+   "E": "Certa. O item é falso porque confunde controle do ambiente com controle do cronograma."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-112": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O canteiro é provisório. É desmontado quando a obra acaba.",
+   "E": "Certa. O item é falso em \"permanência definitiva\". Definitivo é o prédio, e não o canteiro."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-113": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A folha gira em um eixo horizontal: um lado sobe e o outro desce, como uma gangorra.",
+   "E": "Errada. O exemplo das garagens e dos banheiros é o uso mais conhecido desse tipo."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-114": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. No detalhamento, a planta mostra onde vai cada luminária, qual é e quanto consome.",
+   "E": "Errada. Esses dados são necessários para comprar e instalar. É a função dessa planta."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-115": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Impermeabilizar é aplicar mantas, pinturas ou argamassas que barram a água.",
+   "E": "Errada. O objetivo é bem esse: evitar infiltração, que mancha, mofa e enfraquece a construção."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-117": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A parede de concreto armado é, em geral, moldada na própria obra, dentro de fôrmas.",
+   "E": "Certa. O item é falso. O que vem pronto da fábrica é o painel pré-moldado."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-118": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. No acompanhamento, o profissional visita a obra de tempos em tempos e verifica se segue as normas e o projeto.",
+   "E": "Errada. Presença diária é da execução ou da residência de obra. Acompanhar não exige estar lá o tempo todo."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-119": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Avaliar um imóvel é estimar seu valor. Diagnosticar o ambiente em uso é a avaliação pós-ocupação.",
+   "E": "Certa. O item é falso porque troca os dois tipos de avaliação."
+  },
+  "em": "2026-12-28"
+ },
+ "c59b358d2c4a-120": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A ART vale para as profissões do sistema CREA, como agronomia e geologia. Arquitetos usam o RRT, e técnicos, o TRT.",
+   "E": "Certa. O item é falso em \"somente\" e nos exemplos citados."
+  },
+  "em": "2026-12-28"
+ }
+}

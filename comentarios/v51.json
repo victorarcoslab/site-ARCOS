@@ -1,0 +1,827 @@
+{
+ "v51-1": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Os dados mostram mulheres negras em pior situação: rendimento médio de R$ 1.617 e subutilização de 40,9%. Homens negros têm R$ 1.968 e 26,9%.",
+   "B": "Raça e gênero se somam, e é isso que o texto chama de interseccionalidade. As mulheres negras ganham menos que os homens negros.",
+   "C": "O impacto não é igual. Mulheres negras recebem R$ 1.617, e as não negras, R$ 2.674.",
+   "D": "Certa. As mulheres negras têm a menor renda, a maior subutilização e só 1,9% dos cargos de direção. Nelas se cruzam as discriminações de gênero e de raça.",
+   "E": "Os dados mudam muito conforme gênero e raça. Homens não negros ganham R$ 3.471, mais que o dobro das mulheres negras."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-2": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As legislaturas não são equilibradas: as mulheres são só 15% dos parlamentares do Congresso.",
+   "B": "Não houve retrocesso: o texto diz que a participação feminina na Câmara e no Senado cresceu.",
+   "C": "Certa. \"Muita coisa mudou\" desde 1927, mas a participação das mulheres \"ainda é irrisória\": 52% dos votantes e 15% do Congresso.",
+   "D": "O cenário não reflete a população. A maioria das mulheres é negra, e a maioria das parlamentares, não.",
+   "E": "A autora ainda pede \"transparência na distribuição dos recursos do fundo partidário\". Ou seja, isso não está resolvido."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-3": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O patriarcalismo não acabou com a República. O texto diz que os costumes \"se apoiam em preconceitos e tradições\".",
+   "B": "A educação feminina seguia as convenções. A dúvida da época era se a mulher devia ser educada para o casamento.",
+   "C": "O trabalho feminino fora de casa é que sofria resistência: os costumes \"não admitem ainda a mulher que trabalha\".",
+   "D": "Certa. O texto diz que \"as professoras já lograram subir um pouco na cotação social\". O magistério abriu caminho para outros papéis.",
+   "E": "O preconceito não acabou em 1934. E o texto, de 1906, fala de avanços lentos, com professoras e médicas."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-4": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Os substantivos aparecem em lista, sem hierarquia clara. E o gramofone situa a família no começo do século XX, depois da escravidão.",
+   "B": "Certa. O poema é quase todo de nomes, sem ação. Só a mulher \"trata\" de tudo, e o verso repetido mostra que a casa depende do trabalho dela.",
+   "C": "O homem não é citado, mas a família segue patriarcal. A mulher aparece servindo, e não como protagonista social.",
+   "D": "O agiota, o leiteiro e o bilhete de loteria sempre \"branco\", sem prêmio, sugerem dinheiro curto.",
+   "E": "O poema mostra a mulher presa às tarefas da casa. A \"felicidade\" do fim soa irônica, e não como realização plena."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-5": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O texto fala em \"linguagem aparentemente libertadora\", que dá a impressão de que o trabalhador se emancipou e esconde a exploração.",
+   "B": "Quem vigia, segundo o texto, passa a ser o próprio colega de trabalho, e não o Estado.",
+   "C": "O texto critica a troca de palavras por esconder a exploração. Ele não fala de laços do trabalhador com o Estado.",
+   "D": "A palavra serve ao mercado e ao patrão. Ela faz parte da lógica neoliberal, em vez de rejeitá-la.",
+   "E": "O texto diz que se difunde a cultura do empreendedorismo. Não há impedimento a empreender."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-6": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A voz passiva analítica usa o verbo \"ser\" mais particípio, como \"é passada\". Aqui o verbo vem com \"se\".",
+   "B": "Esse \"se\" acompanha o verbo e não liga orações. Conjunção integrante introduz oração, como em \"não sei se vou\".",
+   "C": "Certa. \"Passa-se a impressão\" e \"tenta-se exaltar\" não dizem quem faz a ação. O \"se\" dá um tom impessoal ao texto.",
+   "D": "O texto é um ensaio, com linguagem formal. A forma com \"se\" não é marca de informalidade.",
+   "E": "Reciprocidade seria um agindo sobre o outro, como em \"eles se abraçam\". Não é o caso."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-7": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Só \"avariar\" é mais formal. \"Detonar\", nesse sentido, é gíria e não aparece na linguagem jurídica.",
+   "B": "Os dois têm sentido próximo, de causar dano. Não se contradizem.",
+   "C": "\"Detonar\" é informal, mas \"avariar\" não é. A frase não vale para os dois.",
+   "D": "Nenhum é inadequado. Cada um combina com quem fala e com a situação.",
+   "E": "Certa. O filho usa \"detonar\", do dia a dia. O pai responde com \"avariar\", mais formal, ao falar de regra e crime."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-8": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A pergunta do menino não é inócua. Ela mostra que o pai pensou só em lixeiras e placas.",
+   "B": "A tira amplia essa ideia: o menino inclui hospitais, universidades, florestas e estatais.",
+   "C": "O pai diz que danificar lixeiras e placas é crime justamente porque elas são patrimônio público.",
+   "D": "Certa. Com a pergunta, o menino leva a concluir que, se quebrar lixeira é crime, destruir hospitais, universidades, florestas e estatais também deveria ser.",
+   "E": "Os dois concordam que não se deve destruir o patrimônio. O menino só estende a ideia a outros bens."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-9": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Topos aplainados e terraços são áreas planas e mais altas que a planície. Ainda assim, cheias maiores podem chegar aos terraços, e os topos podem ter nascentes.",
+   "B": "Áreas de grande declive, com risco de desabamento, não são favoráveis. E os terraços, com sedimentos consolidados, são mais firmes.",
+   "C": "A planície fluvial fica sujeita a inundações, e o sopé das encostas pode ser atingido por deslizamentos.",
+   "D": "A planície tem sedimentos soltos e inunda com as cheias. E o rio da figura faz curvas, não é retilíneo.",
+   "E": "Encostas inclinadas têm risco de deslizamento. São das áreas menos favoráveis à ocupação."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-10": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O Estado, para Weber, tem o uso legítimo da violência. As milícias usam a violência ilegalmente, então não são iguais.",
+   "B": "As milícias não reforçam o monopólio do Estado, elas o quebram. E vivem da extorsão dos moradores.",
+   "C": "Certa. Para Weber, só o Estado pode usar a força de modo legítimo no território. As milícias dominam áreas com ameaça e tortura, e assim desafiam esse monopólio.",
+   "D": "O texto diz que elas comandam \"com tirania\" e \"à base de ameaças\", como os traficantes. Não há atuação pacífica.",
+   "E": "Milícias e traficantes não têm legitimidade. Segundo Weber, a única fonte do \"direito\" à violência é o Estado."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-12": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A interação mais forte é a de maior energia: SO₃ com NMe₃, perto de 29 kcal/mol. Com MeCN são só cerca de 8.",
+   "B": "Certa. A reta do gráfico sobe: quanto maior a energia de interação, maior a distância S=O. Vai de 1,437 Å, com HCN, a 1,451 Å, com NMe₃.",
+   "C": "A que mais alonga a ligação é a de NMe₃, com 1,451 Å. Com NH₃, a distância é de 1,444 Å.",
+   "D": "O gráfico mostra o contrário: com mais energia de interação, a ligação S=O fica mais longa.",
+   "E": "Com HCN, a energia é de cerca de 4 kcal/mol; com NH₃, de cerca de 18."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-13": {
+  "resposta": "C",
+  "motivos": {
+   "A": "T é a temperatura inicial do lado mais frio. Ao se misturar com gás a 4T, a temperatura final tem de ser maior.",
+   "B": "Com 3T/2, a energia final seria de 3 × 3T/2 = 4,5T, menor que a inicial, de 6T (em unidades de 3R/2).",
+   "C": "Certa. A energia se conserva: 1 × 4T + 2 × T = 3 × Tm. Logo 6T = 3Tm, e Tm = 2T.",
+   "D": "5T/2 é a média simples de 4T e T. Mas há mais gás no lado frio, então a média precisa considerar os mols.",
+   "E": "4T é a temperatura inicial do lado mais quente. Ele perde energia para o gás frio e esfria."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-15": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A figura mostra só os peixes, sem dados sobre algas ou produtividade primária. O que mudou foi quem sobreviveu.",
+   "B": "No momento III, há mais peixes que no II. A quantidade se recuperou em parte; o que mudou foi o tamanho.",
+   "C": "A figura não mostra estresse. Os peixes grandes foram retirados pela pesca e, por isso, não se reproduziram.",
+   "D": "Houve impacto: os peixes grandes sumiram, mesmo depois de alguns ciclos de reprodução.",
+   "E": "Certa. A pesca tirou os maiores. Os pequenos sobreviveram, se reproduziram e passaram seus genes, e a população ficou menor de tamanho."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-16": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Águas frias e ricas em nutrientes têm muito peixe. É por isso que a frota pesca perto dali.",
+   "B": "Certa. Muitos navios juntos geram lixo e óleo. E a pesca em excesso tira os peixes mais rápido do que eles se reproduzem.",
+   "C": "O texto mostra a preocupação das autoridades com a proximidade da frota. O risco de sobrepesca não é baixo.",
+   "D": "O texto mostra que os navios vão até lá, principalmente com bandeira chinesa. A atividade compensa, mesmo longe.",
+   "E": "Volume alto de pesca ameaça os estoques. Ele dificulta a reposição natural em vez de garanti-la."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-17": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Os POPs têm Kow alto, e não baixo. Eles se dissolvem bem no octanol, que é orgânico.",
+   "B": "Octanol e água quase não se misturam e formam duas fases. É isso que permite medir o Kow.",
+   "C": "Magnificar ao longo da teia significa aumentar a cada nível. A concentração é maior nos predadores do topo.",
+   "D": "O NaCl é um sal inorgânico, muito solúvel em água. Não é um poluente orgânico.",
+   "E": "Certa. Kow = concentração no octanol dividida pela concentração na água. Como os POPs se dissolvem em gordura e pouco em água, o valor é alto."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-18": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. As lavouras ficam no topo, o divisor das duas bacias. A água infiltrada leva agrotóxicos pelo subsolo, e o divisor do relevo não impede esse fluxo para os dois lados.",
+   "B": "A imagem mostra as lavouras no lado da Bahia, no topo plano do Chapadão, e não no Tocantins.",
+   "C": "A água não vai só para a Bahia. Um divisor de águas separa fluxos para os dois lados.",
+   "D": "As lavouras estão no próprio topo, onde começam as drenagens das duas bacias. Elas não estão distantes.",
+   "E": "Os divisores não convergem para o Tocantins. As duas bacias recebem água do Chapadão."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-19": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Commodities como a soja vêm de grandes propriedades, com alta tecnologia e produtividade, e não de pequenas com baixa.",
+   "B": "Lavouras muito mecanizadas usam pouca mão de obra. E a produção não se concentra no Norte nem tem baixo impacto ambiental.",
+   "C": "A soja, maior consumidora, com 40%, vai principalmente para exportação. E o Nordeste não é a principal região.",
+   "D": "Certa. Soja, milho e cana somam 69% do uso. São lavouras mecanizadas, fortes no Centro-Sul, e a soja é produto de exportação.",
+   "E": "A produção se concentra no Centro-Oeste, Sul e Sudeste, e não no Norte e Nordeste."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-20": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto fala em fixar nitrogênio, e não em resistir a herbicidas. E inserir genes não cria uma nova espécie.",
+   "B": "Certa. Plastos e mitocôndrias surgiram de bactérias, segundo a teoria endossimbiótica, e têm DNA próprio. São as organelas mais parecidas com elas.",
+   "C": "As bactérias não são melhoradas. Elas só fornecem os genes para a planta.",
+   "D": "São transferidos genes, e não células inteiras de bactérias.",
+   "E": "Comer genes não traz risco por si só: já ingerimos DNA de muitos seres, e ele é digerido."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-22": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Esse valor é R$ 354 menor que o correto. Do total de R$ 4.536 só se tira a 19ª parcela, de R$ 228.",
+   "B": "Isso equivaleria a descontar R$ 510 do total, mais que o dobro da 19ª parcela.",
+   "C": "Seria descontar R$ 336. A 19ª parcela é 120 + 18 × 6 = R$ 228.",
+   "D": "Certa. A última parcela é 120 + 23 × 6 = 258. O total é (120 + 258) × 24 ÷ 2 = 4.536. Tirando a 19ª, de 228, sobram R$ 4.308.",
+   "E": "Seria descontar R$ 154, que nem é valor de uma parcela. A 19ª é de R$ 228."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-23": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O ouro tem potencial próximo ao do carbono, mas é pesado (19,3 g/cm³) e caríssimo (R$ 3,2 × 10⁵ por kg).",
+   "B": "Certa. O titânio tem potencial próximo ao da fibra de carbono, então quase não sofre corrosão. É leve (4,5 g/cm³) e bem mais barato que ouro e prata.",
+   "C": "A prata é pesada (10,49 g/cm³) e custa R$ 4.000 por kg. O titânio é melhor nos dois pontos.",
+   "D": "O cádmio custa o mesmo que o titânio, mas é mais pesado (8,65 g/cm³) e tem potencial distante do carbono, o que favorece a corrosão.",
+   "E": "O zinco é barato, mas é o que tem potencial mais distante do carbono. Seria corroído mais que o alumínio."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-24": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com e = 5 e g = 8, André paga 346 e Bianca, 310. A diferença é de cerca de 11,6%, e não 10%.",
+   "B": "Certa. 18e + 32g = 1,1 × (30e + 20g) = 33e + 22g. Então 10g = 15e, e e/g = 10/15 = 2/3.",
+   "C": "Com e = 7 e g = 10, André paga 446 e Bianca, 410. A diferença é de cerca de 8,8%.",
+   "D": "Com e = 3 e g = 4, André paga 182 e Bianca, 170. A diferença é de cerca de 7%.",
+   "E": "Com e = 4 e g = 5, André paga 232 e Bianca, 220. A diferença é de cerca de 5,5%."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-25": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Esse valor é metade da diferença de enxofre. Mas a massa de SO₂ é o dobro da massa de S, e não a metade.",
+   "B": "490 mg é a diferença de enxofre, 500 − 10. Falta passar para SO₂, que tem o dobro da massa.",
+   "C": "Certa. A diferença é de 490 mg de S por kg. Cada 32 g de S formam 64 g de SO₂, o dobro. Logo, 980 mg/kg.",
+   "D": "Seria multiplicar 490 por 4. A razão entre as massas de SO₂ e S é 64 ÷ 32 = 2.",
+   "E": "Seria multiplicar 490 por 8. Cada mol de S forma só 1 mol de SO₂, com o dobro da massa."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-26": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A região I tem SO₂ alto. Esse gás reage com a água e o oxigênio do ar e forma ácido sulfúrico, que cai com a chuva e danifica a floresta.",
+   "B": "O CO₂ é moderado nas duas regiões, então não explica a diferença entre elas.",
+   "C": "As geadas são menos frequentes na região I. O frio afetaria mais a região II.",
+   "D": "A região I tem alta disponibilidade de água no solo. Não falta água ali.",
+   "E": "O verão é mais quente na região II, que está menos degradada."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-27": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Quanto maior a altitude, menor a temperatura. O mapa mostra mais geadas no leste, na Serra da Mantiqueira, a parte alta do estado.",
+   "B": "O Vale do Ribeira é baixo e próximo do mar. No mapa, essa área tem poucas geadas.",
+   "C": "A maritimidade deixa a temperatura mais estável. O litoral é onde menos ocorre geada.",
+   "D": "O Planalto Ocidental tem poucos dias de geada no mapa. As cores mais fortes estão no leste.",
+   "E": "A falta de vegetação existe em boa parte do estado, mas as geadas se concentram nas áreas altas."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-29": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Os espinhos reduzem a perda de água, mas não a guardam. A pergunta é sobre o acúmulo.",
+   "B": "Menos fotossíntese não armazena água. E, no cacto, ela é feita no caule verde.",
+   "C": "Certa. O caule do cacto tem parênquima aquífero, tecido com células que guardam muita água. É o \"miolo de xiquexique\" citado no texto.",
+   "D": "A raiz ajuda a captar a água, mas não é onde ela se acumula. O caule é que a armazena.",
+   "E": "As folhas do cacto viraram espinhos e não guardam água. Isso ocorre em plantas como a babosa."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-30": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A frase tenta acertar um ano exato, 1910 ou 1911. Isso é tempo de calendário.",
+   "B": "Os galos marcam o tempo de fora, como os relógios. É uma medida externa.",
+   "C": "A frase mostra a imagem de alguém que some. Não fala de tempo.",
+   "D": "Certa. \"Mas no tempo não havia horas\" mostra o tempo sentido por dentro, que o relógio não mede.",
+   "E": "É uma referência à Bíblia, sobre a criação do mundo. Não trata de como a pessoa sente o tempo."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Não saber de onde vêm os sonhos não mostra a ligação entre sensação e ideia.",
+   "B": "Lembrar com facilidade é sobre a memória. Hume fala da origem das ideias.",
+   "C": "Certa. Para Hume, toda ideia é cópia de uma impressão. Quem nunca provou guaraná não teve a sensação e, por isso, não tem a ideia do sabor.",
+   "D": "O cavalo alado mostra que a mente mistura ideias, mas a frase só trata de quanto tempo ele fica na mente.",
+   "E": "A frase fala só da sensação de comer. Falta a ligação com a ideia que nasce dela."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-32": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto não avalia a complexidade do pop. Cita o K-pop só como exemplo de música ouvida sem entender a letra.",
+   "B": "Certa. O texto cita \"marketers\", que usam o som para criar nomes de marcas, e música rápida, popular para correr.",
+   "C": "O texto não trata de poesia nem de pesquisas sobre ela. Fala de música, marcas e sensações.",
+   "D": "O texto diz que o marketing usa o som para criar nomes atraentes. Não chama isso de enganoso.",
+   "E": "O texto termina dizendo o contrário: \"Music, after all, is the universal language\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-33": {
+  "resposta": "E",
+  "motivos": {
+   "A": "\"Avoid\" é evitar. A frase diz que as técnicas passam certos estados de espírito, não que os evitam.",
+   "B": "\"Struggle\" é lutar ou ter dificuldade. Não faz sentido antes de \"certain moods\".",
+   "C": "\"Diminish\" é diminuir, o que mudaria o sentido da frase.",
+   "D": "\"Popularize\" é tornar popular. As técnicas expressam sensações, não as tornam famosas.",
+   "E": "Certa. \"Convey\" significa transmitir, passar. As técnicas musicais transmitem alegria ou melancolia, como no exemplo das escalas."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-34": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Simbolismo é significado, e respiração é reação do corpo. Não são aspectos físicos do som.",
+   "B": "Letra e idioma são da língua, e não propriedades físicas do som.",
+   "C": "Certa. O texto cita \"pitch, melody, harmony, timbre, and amplitude\". Timbre se liga à forma da onda, e amplitude, à intensidade do som.",
+   "D": "\"Brighter\" aparece no texto para a sensação que a escala maior passa. Não é uma medida física do som.",
+   "E": "Discurso e mensagem tratam de sentido. O texto usa \"discourse\" para a relação entre os elementos musicais."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-35": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Through\", \"tough\", \"thorough\", \"thought\" e \"though\" têm escrita parecida e sons bem diferentes. É por isso que o cartaz chama o inglês de \"weird\" (estranho).",
+   "B": "O cartaz não trata de tempo ou modo. Ele junta palavras de grafia parecida.",
+   "C": "A ordem das palavras não é o tema. A graça está em como se escrevem e se pronunciam.",
+   "D": "As palavras são de classes diferentes, como preposição, adjetivo e substantivo. Não formam locuções adjetivas.",
+   "E": "Não há erro de concordância: \"English is\" e \"It can be\" estão corretos."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-37": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A afirmação I está certa, mas a II também está.",
+   "B": "A II está certa, mas a I também: \"ano passado\" e \"esse ano\" criam o contraste.",
+   "C": "Certa. Na I, passado e presente se opõem em sentido figurado. Na II, \"apesar de\" quebra o esperado de alguém \"muito moço\". A III é falsa: \"morri\" é figurado.",
+   "D": "A III é falsa. Quem canta está vivo, então \"morri\" quer dizer que sofreu muito, e não a morte real.",
+   "E": "A III não vale, pois \"morri\" e \"morro\" têm sentido conotativo."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-38": {
+  "resposta": "D",
+  "motivos": {
+   "A": "É o descontentamento que move a pessoa: \"Ser descontente é ser homem\". A felicidade acomoda.",
+   "B": "A felicidade, no poema, leva a \"ter por vida a sepultura\". Ela não vence a morte.",
+   "C": "O destino heroico pede sonho e inquietação, como em D. Sebastião. Quem é feliz fica parado em casa.",
+   "D": "Certa. \"Triste de quem é feliz! Vive porque a vida dura.\" O feliz só segue vivendo, contente com o lar, sem sonho. Para o poema, isso é mediocridade.",
+   "E": "A finalidade, no poema, é ir além, pela \"visão que a alma tem\". A felicidade é vista como parada."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-39": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O poema cita o passado, mas olha para o futuro: \"A terra será teatro do dia claro\".",
+   "B": "O lar confortável é criticado. \"Triste de quem vive em casa, contente com o seu lar\".",
+   "C": "Certa. Depois de Grécia, Roma, Cristandade e Europa, viria o Quinto Império, espiritual, ligado ao mito de D. Sebastião. É uma visão de profecia.",
+   "D": "O poema rejeita aceitar só o ciclo de viver e morrer, \"a lição da raiz\".",
+   "E": "O sonho tem valor espiritual e coletivo no poema. O tempo é o da história de Portugal, e não o da mente de alguém."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-40": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto não fala em supremacia indígena, e o Brasil não defendia a Revolução Mexicana.",
+   "B": "Certa. O México levou a figura de Cuauhtémoc, e Vasconcelos voltou com \"mitos nacionais brasileiros\". Os dois celebravam a nação e trocavam símbolos.",
+   "C": "O imperador asteca representa o México. Não há reconhecimento de que ele seja superior.",
+   "D": "As identidades nacionais foram celebradas. O evento tinha o objetivo de exaltar o \"ideal nacional\".",
+   "E": "O texto mostra cooperação: o México veio à festa brasileira e deixou um presente."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O personagem não é autônomo nem resistente. Ele busca qualquer trabalho na porta \"de gente rica\".",
+   "B": "Certa. É um índio \"pela metade\", que \"não é nada\": está nas ruas todos os dias, \"à vista de toda gente e ninguém vê\", em serviços mal reconhecidos.",
+   "C": "Não houve emancipação. Ele não é aceito nem como indígena, nem como branco.",
+   "D": "O texto diz que ele não é \"nem equatoriano, nem estrangeiro\". Trata-se de um indígena do próprio país.",
+   "E": "Ele faz serviços como jardineiro e caseiro, sem prestígio. E o texto fala de invisibilidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-42": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O autor chama os vadios de úteis em Minas. Se vivessem apenas na ociosidade, a exceção que ele defende não faria sentido.",
+   "B": "O texto diz que as regras comuns não se aplicam ao território de Minas. Não descreve uma proibição de entrada na região.",
+   "C": "O desembargador afirma que ali eles “são úteis” e, por isso, a lei comum não deve valer. A utilidade vinha de serviços que apoiavam a mineração, o que explica a tolerância.",
+   "D": "O excerto não menciona contratadores nem revolta de trabalhadores especializados. Trata da utilidade dos vadios para a administração.",
+   "E": "Contrabando e repressão policial não aparecem no trecho. A posição expressa é de tolerância, não de perseguição."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-43": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto II critica justamente trazer de fora \"nossas formas de convívio\". Copiar modelos nos deixa \"desterrados\".",
+   "B": "Importar uma estética é o problema apontado. O texto I pede uma arte de expressão nacional.",
+   "C": "O texto I diz que precisamos de \"uma arte de expressão nacional\". Não se trata de abolir o caráter nacional.",
+   "D": "Os textos não propõem dominar outros povos. Falam de cultura própria.",
+   "E": "Certa. O texto I pede sinceridade e arte nacional; o II lamenta instituições e ideias importadas. Os dois defendem uma cultura autêntica."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-44": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O poema imita a \"Canção do exílio\", de Gonçalves Dias, em tom de brincadeira. Não descreve a semelhança entre as duas paisagens.",
+   "B": "A oralidade aparece como piada, e não como homenagem à contribuição literária dos imigrantes.",
+   "C": "Não há revolta nem fazendas de café. O poema fala de palmeiras, sabiá e rios.",
+   "D": "O tom é de paródia, e não de emoção sincera ou pedido de aceitação.",
+   "E": "Certa. O autor, Alexandre Marcondes Machado, brasileiro, mistura português e italiano de modo exagerado para fazer rir da fala dos imigrantes."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-45": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O texto exalta \"a grande pátria italiana\", que tinha \"renascido como um só país\". A unificação se completou em 1870, e o livro ajudava a criar o sentimento nacional nas escolas.",
+   "B": "Vittorio Emanuele II foi o rei da unificação. A divisão em sete estados é apresentada como o passado ruim.",
+   "C": "A Itália unificada era uma monarquia. O próprio texto homenageia seu \"primeiro rei\".",
+   "D": "O texto lamenta a pátria \"despedaçada em sete estados e oprimida por estrangeiros\". Não os celebra.",
+   "E": "O Panteão, em Roma, é só o lugar do funeral. O texto fala do novo país, e não de refazer o Império romano."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-46": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O poder não é de poucos: passa \"de um grupo a outro, de um indivíduo a outro\".",
+   "B": "O texto diz que comandar e obedecer, \"em vez de se oporem como dois absolutos\", fazem parte da mesma relação.",
+   "C": "Na democracia representativa, o povo elege quem decide. Na pólis, os próprios cidadãos participavam e se revezavam.",
+   "D": "Certa. Isonomia é igualdade perante a lei. Sem hierarquia, os cidadãos se alternam entre comandar e obedecer.",
+   "E": "A soberania existe. O texto diz que ela circula entre os cidadãos."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-47": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A Declaração fortalece o Parlamento: o rei precisa do consentimento dele.",
+   "B": "É o contrário: suspender ou executar leis sem o Parlamento passa a ser ilegal.",
+   "C": "Certa. O rei não pode suspender leis nem manter exército em tempo de paz sem o Parlamento. É a base da monarquia parlamentar inglesa.",
+   "D": "O exército permanente é possível, desde que \"com o consentimento do Parlamento\".",
+   "E": "A Inglaterra continuou monarquia. O texto limita o rei, mas não acaba com a Coroa."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-48": {
+  "resposta": "D",
+  "motivos": {
+   "A": "As fotos mostram uma multidão com faixas e cartazes, sinal de forte participação popular.",
+   "B": "O comício aconteceu, como provam as próprias fotos.",
+   "C": "O cartaz diz \"Jango! Defenderemos as suas reformas a bala\". Família, religião e propriedade eram lemas da Marcha da Família, contrária ao governo.",
+   "D": "Certa. As faixas pedem \"reformas de base\", e os metalúrgicos prometem defendê-las. No comício, Jango anunciou medidas de reforma agrária e do petróleo.",
+   "E": "Os manifestantes apoiavam o governo. O pedido de intervenção veio de grupos contrários a Jango."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-49": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto mostra crise: as repúblicas proclamavam a própria soberania. Não havia tranquilidade.",
+   "B": "O texto trata de 1990, antes da independência. E a charge mostra o símbolo quebrado, e não reconstruído.",
+   "C": "O texto não é otimista. Ele pergunta qual seria o destino do poder central.",
+   "D": "O texto descreve as repúblicas, sem criticá-las. E, na charge, Gorbachev observa os pedaços com ar desolado, sem festa.",
+   "E": "Certa. O texto mostra a perda de força do poder central em 1990. Na charge, de 1991, a foice e o martelo estão em pedaços: é o fim da União Soviética."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-50": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Desligar\" pode ser apagar a TV ou se afastar do assunto. Quem assiste pode fazer isso; quem vive a guerra, não.",
+   "B": "Os pronomes marcam a diferença entre quem vê e quem sofre. Não indicam ideias em comum.",
+   "C": "A imagem ajuda a conscientizar, ao pôr a guerra no lugar da tela de TV.",
+   "D": "Em \"Eles não\", falta \"podem desligar\". A frase deixa o leitor do lado de quem só observa.",
+   "E": "Imagem e frase dependem uma da outra. Sem a imagem da \"TV\", o verbo \"desligar\" perde o sentido."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-51": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Nascimentos seriam maiores em países muito populosos, como Índia e China. No mapa, a Síria é a maior.",
+   "B": "Com o PIB, os Estados Unidos e a Europa apareceriam enormes. Aqui, quase somem.",
+   "C": "A população urbana aumentaria China, Índia, Estados Unidos e Brasil, e não a Somália e a Síria.",
+   "D": "A produção de petróleo destacaria Arábia Saudita, Rússia e Estados Unidos. Afeganistão e Somália não aparecem entre os grandes produtores.",
+   "E": "Certa. Em 2015, Síria, Afeganistão e Somália eram os países de onde mais saíam refugiados, por causa das guerras. São os maiores do mapa."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-52": {
+  "resposta": "E",
+  "motivos": {
+   "A": "As duas primeiras causas existem, mas o Sahel não tem alto desenvolvimento tecnológico. É uma das regiões mais pobres do mundo.",
+   "B": "Há separatistas e desigualdade, mas o que marca o Sahel é a escassez: clima semiárido, pouca água e pouca terra fértil, o que gera disputas.",
+   "C": "A escassez e a diversidade étnica estão certas. O alto desenvolvimento tecnológico, não.",
+   "D": "A produção agrícola é baixa e sofre com as secas. Isso agrava a fome e a instabilidade.",
+   "E": "Certa. Água e terras férteis são disputadas, e as fronteiras herdadas da colonização juntaram povos diferentes no mesmo país. Isso alimenta conflitos e golpes."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-53": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Os escravizados levados à América vieram sobretudo da África Ocidental e Central. E o mapa não trata do tráfico.",
+   "B": "O mapa mostra fronteiras, e não guerras. E existem Estados nacionais no Chifre da África, como Etiópia e Somália.",
+   "C": "Certa. No norte, o mapa tem menos divisões étnicas que no centro e no oeste. A região é marcada pela língua árabe e pelo islã.",
+   "D": "É o contrário: as linhas pretas, das etnias, são muito mais numerosas que as vermelhas, dos países.",
+   "E": "As linhas vermelhas cortam os territórios das etnias. As fronteiras vieram das divisões feitas pelos europeus."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-54": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com areia seca, o coeficiente é 0,57. Há valores menores na tabela.",
+   "B": "Com 1,5% de água, o coeficiente é 0,54. Já ajuda, mas não é o menor.",
+   "C": "Certa. Com 3,2%, o coeficiente é 0,50, o menor da tabela. Menos atrito significa menos força para puxar o trenó.",
+   "D": "Com 7,4%, o coeficiente sobe para 0,61, o maior. Água demais atrapalha.",
+   "E": "A tabela mostra que a água muda o atrito, de 0,50 a 0,61. Portanto, ela afeta o transporte."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-55": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Aristóteles não limita o saber às sensações. Ele usa a visão como sinal da tendência ao conhecimento.",
+   "B": "O trecho não define o que é tender ao saber. Ele dá um motivo para acreditar nisso.",
+   "C": "O amor às sensações não contraria a tese. Ele aparece como \"sinal disso\".",
+   "D": "A visão vem como prova da tese, e não como consequência dela.",
+   "E": "Certa. Preferimos a visão porque ela \"nos proporciona mais conhecimento\". Isso reforça a tese de que tendemos ao saber."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-56": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O carbono já está bem concentrado na madeira. Isso não impede nem inicia o fogo.",
+   "B": "O fogo libera calor, que mantém a reação. Ele a favorece.",
+   "C": "O CO₂ é produto da combustão. Ele até ajuda a apagar o fogo.",
+   "D": "Os átomos de carbono são os mesmos. O que muda é a energia que as moléculas têm quando estão quentes.",
+   "E": "Certa. A reação libera energia, mas precisa de um empurrão inicial, como uma faísca. Depois, o calor liberado ativa as partes vizinhas, e o fogo se espalha."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-57": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A proporção muda. Os combustíveis fósseis lançam carbono quase sem ¹⁴C, que já decaiu.",
+   "B": "O carbono fóssil tem milhões de anos, muito mais que a meia-vida de 5.700 anos. Quase não resta ¹⁴C nele.",
+   "C": "As quantidades nunca são iguais. O ¹²C é muito mais abundante, e no combustível fóssil o ¹⁴C praticamente sumiu.",
+   "D": "Certa. Em milhões de anos, o ¹⁴C dos fósseis decaiu. A queima lança quase só ¹²CO₂, e a razão ¹²C/¹⁴C do ar aumenta.",
+   "E": "A queima lança quase só ¹²CO₂. E o aquecimento vem do CO₂ em geral, e não do que tem ¹⁴C."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-58": {
+  "resposta": "D",
+  "motivos": {
+   "A": "De 1 a 5 bilhões não chega nem à emissão de 1950 sozinha, que foi de cerca de 5 bilhões.",
+   "B": "100 bilhões em 40 anos dariam média de 2,5 por ano. O gráfico mostra de 5 a 22.",
+   "C": "300 bilhões em 40 anos dariam média de 7,5 por ano. O gráfico passa disso já nos anos 1950.",
+   "D": "Certa. O total é a área sob a curva. A emissão vai de cerca de 5 a 22 em 40 anos: (5 + 22) ÷ 2 × 40 = 540 bilhões de toneladas.",
+   "E": "800 bilhões em 40 anos dariam média de 20 por ano. Esse valor só foi atingido no fim do período."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-59": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Há muita reciclagem de matéria orgânica, mas retirar nutrientes para fertilizantes destruiria o manguezal.",
+   "B": "Certa. O texto cita o \"sequestro de carbono\" e a \"segurança alimentar às populações costeiras\", que vivem da pesca e da coleta de caranguejos e mariscos.",
+   "C": "A produtividade é alta, mas a exploração de madeira derruba o mangue. Não é sustentável.",
+   "D": "O manguezal é uma vegetação estável do litoral. E proteger a costa é um serviço da natureza, e não uma atividade econômica.",
+   "E": "O carbono está certo, mas a expansão imobiliária é justamente a ameaça citada no texto."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-60": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A agropecuária tem a maior fatia, 33,2%. No estômago dos bois, microrganismos fermentam a celulose e produzem metano, eliminado principalmente pelo arroto.",
+   "B": "Resíduos agrícolas liberam sobretudo metano e óxido nitroso, na decomposição. Cloretos e sulfetos não são os gases de efeito estufa em questão.",
+   "C": "A indústria responde por só 6,4% e emite principalmente CO₂. Metano de micróbios vem da matéria orgânica, e não de compostos nitrogenados.",
+   "D": "O uso da terra soma 27,1%, cerca de um quarto. E a emissão vem sobretudo de queimadas e desmatamento.",
+   "E": "Nem toda geração de energia emite esses gases do mesmo modo. No Brasil, boa parte da eletricidade vem de hidrelétricas, eólicas e solares."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-61": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Na cidade predominam as plantas azuis, sem defesa. Se elas vivem bem ali, é porque há menos animais comendo-as. Na floresta, a defesa é vantajosa.",
+   "B": "Se houvesse mais herbívoros na cidade, as plantas com defesa seriam maioria ali. Ocorre o contrário.",
+   "C": "As plantas aparecem também na área de floresta, principalmente as amarelas.",
+   "D": "Todas são da mesma espécie. A competição entre elas seria intraespecífica.",
+   "E": "O enunciado diz que são \"indivíduos de uma espécie\". Produzir ou não o composto é uma variação dentro dela."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-62": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Um competidor reduziria o crescimento da população A, que na verdade acelerou.",
+   "B": "Um parasita prejudicaria a A. E um comensal não faria a B diminuir, pois não a afeta.",
+   "C": "O competidor não explica o crescimento da A, embora o parasita explicasse a queda da B.",
+   "D": "Certa. A cresce mais rápido com o mutualista, relação em que os dois ganham. B diminui com o herbívoro, que come a planta.",
+   "E": "O comensal não ajuda nem atrapalha a A. E o mutualista faria a B crescer, não diminuir."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-64": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O mapa tem mais espécies na Amazônia e na Mata Atlântica, que são florestas. Caatinga e Pampa, de vegetação aberta, têm menos.",
+   "B": "O Nordeste é tropical e tem poucas espécies no mapa. A diversidade não é igual nas regiões tropicais.",
+   "C": "O litoral do Sudeste fica no leste e tem muitas espécies. A regra não vale.",
+   "D": "O Nordeste é muito quente e tem poucas espécies. O calor sozinho não explica o mapa.",
+   "E": "A Amazônia ocidental fica longe do mar e tem os maiores valores."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-65": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O vento move areia em pouco tempo e em pequena área (1). O vulcanismo muda áreas de quilômetros, com erupções ao longo de séculos a milhares de anos (2). Montanhas se erguem em milhões de anos (3).",
+   "B": "Depósitos minerais levam muito tempo para se formar, e não cerca de um ano. E as erupções não têm a escala de mil quilômetros do número 3.",
+   "C": "Cavernas se formam muito devagar, pela dissolução da rocha. Não cabem no número 1, de cerca de um ano.",
+   "D": "Erupções atingem áreas maiores que o metro indicado no número 1. E abalos sísmicos duram segundos, não mil anos.",
+   "E": "A ação do vento e as montanhas combinam com 1 e 3. Mas uma caverna costuma levar de dezenas de milhares a milhões de anos, mais que os mil anos do número 2."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-66": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A tensão é 10⁴ V/m × 100 m = 10⁶ V. A energia é 30 C × 10⁶ V = 3 × 10⁷ J. Em 10⁻³ s, a potência é 3 × 10¹⁰ W = 30 GW.",
+   "B": "3 GW é dez vezes menos. Apareceria com um raio de 10 m, mas ele tem 100 m.",
+   "C": "300 MW é cem vezes menos. Seria o resultado sem multiplicar pelos 100 m.",
+   "D": "30 MW lembra a energia, de 30 milhões de joules. Falta dividir pelo tempo de um milésimo de segundo.",
+   "E": "3 MW é dez mil vezes menos que o correto. A conta é 10⁶ V × 30 C ÷ 10⁻³ s."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-68": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto fala de falta de sol e de vento em certos períodos. Não atribui isso ao aquecimento global.",
+   "B": "O custo aparece ligado às baterias e às usinas de bombeamento, e não à expressão.",
+   "C": "Energia nuclear e debates entre grupos não são citados no texto.",
+   "D": "Certa. São \"the lulls when solar panels and wind turbines are thwarted by clouds, night, or still air\": pausas em que não há sol ou vento para gerar energia.",
+   "E": "O texto não fala de comunidades rurais. O problema é gerar, e não distribuir a energia."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-69": {
+  "resposta": "E",
+  "motivos": {
+   "A": "\"Improves\" é melhora. Todo dono de celular sabe que a bateria piora com o uso.",
+   "B": "\"Directs\" é direciona, e não combina com a capacidade da bateria.",
+   "C": "\"Propagates\" é propaga ou espalha. A frase fala de algo que encolhe.",
+   "D": "\"Breaks\" é quebra. A capacidade não quebra de uma vez, ela cai aos poucos.",
+   "E": "Certa. \"Dwindles\" significa diminui aos poucos. A capacidade da bateria cai a cada recarga."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-70": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto não cita energia nuclear como solução.",
+   "B": "Transformar movimento em calor não gera eletricidade. O texto fala de girar uma turbina.",
+   "C": "Certa. A água é bombeada para o alto e, ao descer, \"spins a turbine, generating power\". A energia mecânica da água vira elétrica.",
+   "D": "A falta de sol é o próprio problema. A solução descrita usa a água guardada no alto.",
+   "E": "Essa é a conversão feita pelas baterias. O texto diz que elas duram poucas horas e saem caras para períodos longos."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-72": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Luz visível, micro-ondas e laser vermelho têm fótons com energia bem menor que 10 eV. Não arrancam elétrons das moléculas do corpo.",
+   "B": "É o contrário: E = hc/λ. Quanto maior o comprimento de onda, menor a energia do fóton.",
+   "C": "Luz visível é radiação eletromagnética. Ela só não é ionizante.",
+   "D": "No efeito fotoelétrico, a radiação arranca elétrons do material. Tirar elétrons é o que o texto liga à radiação ionizante.",
+   "E": "Perder elétrons muda as ligações e a reatividade da molécula. É por isso que essa radiação pode danificar o DNA."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-73": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Se os índices fossem iguais, as três cores se desviariam do mesmo modo, e a luz não se separaria.",
+   "B": "Certa. O raio da cor 1 é o que mais se desvia, então tem o menor ângulo de refração e o maior índice. Depois vêm a 2 e a 3. No vidro, todos passam de 1.",
+   "C": "A ordem está invertida. Quem mais se desvia, a cor 1, tem o maior índice.",
+   "D": "Com índice menor que 1, a luz se afastaria da normal ao entrar no vidro. A figura mostra que ela se aproxima.",
+   "E": "A ordem está certa, mas os índices do vidro são maiores que o do ar, que vale 1."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-75": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Metáfora é usar uma palavra em sentido figurado por semelhança. O riso vem do duplo sentido de \"reaction\".",
+   "B": "Certa. \"Reaction\" pode ser reação química ou reação emocional. O aluno responde \"surprised\" e \"astonished\" (surpreso e espantado), como se fosse a segunda.",
+   "C": "Sinédoque é usar a parte pelo todo. Não há isso na folha.",
+   "D": "Eufemismo é suavizar algo desagradável. As respostas não suavizam nada.",
+   "E": "Não há comparação entre duas coisas. Há uma palavra com dois sentidos."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-76": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O lagarto empurra a água para baixo e para trás. Pela terceira lei de Newton, a água o empurra para cima e para a frente, e a parte vertical equilibra o peso.",
+   "B": "Pelo princípio de Arquimedes, o empuxo depende do volume mergulhado. As patas afundam pouco, e o lagarto parado afundaria.",
+   "C": "Viscosidade causa resistência, e não falta dela. E o lagarto não flutua: ele se sustenta pelas patadas.",
+   "D": "O enunciado não cita sal, e esses lagartos correm sobre rios e lagos de água doce.",
+   "E": "A tensão superficial sustenta insetos leves. O lagarto é pesado demais e precisa correr."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-80": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com muito O₂, o equilíbrio vai para a direita e favorece a HbO₂, e não a forma protonada.",
+   "B": "Com o consumo de O₂, o equilíbrio vai para a esquerda. A HbO₂ solta o oxigênio.",
+   "C": "Com menos CO₂ no sangue, há menos H⁺. O equilíbrio vai para a direita e favorece a HbO₂.",
+   "D": "Certa. O CO₂ forma ácido carbônico e libera H⁺. Com mais H⁺, o equilíbrio vai para a esquerda: forma-se HbH⁺, e o O₂ é entregue ao tecido.",
+   "E": "O CO₂ aumenta o H⁺, o que desfaz a HbO₂. Por isso ela não é favorecida ali."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-81": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Nos três gráficos, a linha vermelha contínua, dos idosos, sobe e desce menos que a azul pontilhada, dos jovens.",
+   "B": "De dia, a melatonina é baixa em todos, e a dos jovens fica ainda menor. O pico ocorre à noite.",
+   "C": "Só a melatonina tem pico à noite e se liga ao sono. O cortisol tem pico de dia e ajuda a manter a pessoa acordada.",
+   "D": "À noite, quem tem a menor temperatura são os jovens, com a curva pontilhada mais baixa.",
+   "E": "O cortisol também sobe de dia e cai à noite. Ele tem ritmo circadiano, como as outras variáveis."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-83": {
+  "resposta": "D",
+  "motivos": {
+   "A": "1 em 50 é só a chance de o parceiro ter um alelo mutante. Falta considerar a mulher e a transmissão pelos dois.",
+   "B": "1 em 100 não inclui a chance de a mulher ser portadora do alelo nem a de os dois o transmitirem.",
+   "C": "1 em 200 supõe que a mulher tem o alelo com certeza: 1/50 × 1/4. Mas essa chance é de 2/3.",
+   "D": "Certa. Os pais dela são Aa. Como ela não tem AME, a chance de ser Aa é 2/3. O parceiro é Aa com chance 1/50, e o filho é aa em 1/4. Total: 2/3 × 1/50 × 1/4 = 1/300.",
+   "E": "1 em 600 seria usar 1/3 como chance de a mulher ser Aa. Entre AA, Aa e Aa, a chance é de 2/3."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-84": {
+  "resposta": "E",
+  "motivos": {
+   "A": "42 não é múltiplo de 28, o número de escolhas de Física. O total tem de ser 3 × 28.",
+   "B": "54 não vem de combinação das duas escolhas. São 3 modos em Matemática e 28 em Física.",
+   "C": "62 fica longe do produto 3 × 28. As escolhas são independentes, então se multiplicam.",
+   "D": "72 seria 3 × 24, mas há 28 modos de escolher 6 entre 8 questões de Física.",
+   "E": "Certa. Matemática: C(3, 2) = 3. Física: C(8, 6) = 28. Multiplicando, 3 × 28 = 84 provas."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-86": {
+  "resposta": "B",
+  "motivos": {
+   "A": "128π seria um aumento de 2 cm na altura da água. O aumento foi de 3,5 cm.",
+   "B": "Certa. O volume da pedra é o da água que subiu: π × 8² × (23,5 − 20) = 64π × 3,5 = 224π cm³.",
+   "C": "240π seria um aumento de 3,75 cm. A água subiu de 20 para 23,5 cm.",
+   "D": "282π daria um aumento de cerca de 4,4 cm, mais do que mostra a figura.",
+   "E": "320π seria um aumento de 5 cm. A diferença é de 3,5 cm."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-87": {
+  "resposta": "C",
+  "motivos": {
+   "A": "2.300 = 2² × 5² × 23. Repete fatores e não tem o 3, então não é um primorial.",
+   "B": "2.305 é ímpar. Todo primorial com n ≥ 2 tem o fator 2.",
+   "C": "Certa. 7# = 2 × 3 × 5 × 7 = 210, menor que 2.000. O próximo primo é 11: 210 × 11 = 2.310.",
+   "D": "2.312 = 2³ × 17². Não é o produto dos primeiros primos.",
+   "E": "2.322 não é divisível por 5. Um primorial desse tamanho teria os fatores 2, 3, 5, 7 e 11."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-88": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Falta o hexágono, que aparece em todo vértice do piso. E só há um triângulo em cada um.",
+   "B": "Em cada vértice há um só triângulo, e não dois, e há dois quadrados.",
+   "C": "Cada vértice tem um hexágono e dois quadrados, e não três quadrados.",
+   "D": "Os polígonos são esses, mas a ordem não. Os dois quadrados não ficam lado a lado: o hexágono está entre eles.",
+   "E": "Certa. Dando a volta em um vértice, há triângulo (3), quadrado (4), hexágono (6) e quadrado (4). Os ângulos somam 60 + 90 + 120 + 90 = 360 graus."
+  },
+  "em": "2026-12-28"
+ },
+ "v51-90": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. 2 = log₂(3a + b) dá 3a + b = 4. 4 = log₂(5a + b) dá 5a + b = 16. Subtraindo, 2a = 12, a = 6 e b = −14. A soma é −8.",
+   "B": "Com a = 6, b teria de ser −12. Mas 3 × 6 − 12 = 6, e não 4.",
+   "C": "A soma zero pediria b = −6. Aí 3 × 6 − 6 = 12, e não 4.",
+   "D": "4 é o valor de 3a + b, e não de a + b.",
+   "E": "Troca de sinal: b vale −14, então 6 − 14 = −8, e não 8."
+  },
+  "em": "2026-12-28"
+ }
+}

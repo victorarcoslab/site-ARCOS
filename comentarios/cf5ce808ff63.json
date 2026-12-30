@@ -1,0 +1,262 @@
+{
+ "cf5ce808ff63-1": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Aqui é \"se não\" separado: \"se não fosse verão\".",
+   "B": "Errada. Também é \"se não\": condição mais negação.",
+   "C": "Certa. \"Senão\" junto quer dizer \"caso contrário\": abriu a janela, caso contrário ele ficaria.",
+   "D": "Errada. Também é \"se não\": \"se não tivesse as mãos leves\"."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-2": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É um nome com uma só forma. O sexo é indicado por \"macho\" ou \"fêmea\".",
+   "B": "Errada. Não é o artigo que indica o sexo do animal.",
+   "C": "Errada. A palavra nomeia a espécie, mas também tem gênero gramatical.",
+   "D": "Errada. A banca recusou por \"apenas\": para dizer o sexo, junta-se \"macho\" ou \"fêmea\"."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-3": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. \"Passarinho\" fala de tamanho, e \"apressadinho\" mostra carinho.",
+   "B": "Errada. \"Apressadinho\" não indica tamanho.",
+   "C": "Certa. O bater do coração não tem tamanho. O diminutivo mostra afeto.",
+   "D": "Errada. Para a banca, os dois têm sentido parecido: algo pequeno e querido."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-4": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. \"De súbito\" é o contrário de previsto.",
+   "B": "Errada. O voo não era esperado naquele instante.",
+   "C": "Errada. O voo não foi planejado.",
+   "D": "Certa. \"De súbito\" quer dizer de repente."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-5": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A aflição dela não era o sabiá ficar na sala.",
+   "B": "Certa. O texto diz que um gesto súbito o assustaria \"quase mortalmente\". Ela temia isso ao pegá-lo.",
+   "C": "Errada. Ela sentia o coração dele bater, mas isso não é dado como a causa.",
+   "D": "Errada. Nas costas, o sabiá \"parecia estar muito bem\"."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-6": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. \"Era verão, o vestido não tinha costas\" não é aposto. É uma explicação em frases.",
+   "B": "Errada. Não há fala de outra pessoa.",
+   "C": "Certa. O travessão dá destaque ao final, que explica as costas nuas.",
+   "D": "Errada. A função pedida é destacar, e não só separar."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-7": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O texto trata de um sabiá, e não de todas as aves do estado.",
+   "B": "Errada. O caso abre a notícia, mas o texto vai além dele.",
+   "C": "Errada. A diferença é só uma parte do texto.",
+   "D": "Certa. O texto explica as causas possíveis e as dificuldades da ave na natureza."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-8": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. \"Pôr do sol\" não leva mais hífen.",
+   "B": "Certa. \"Couve-flor\" leva hífen, pois é nome de planta, como \"sabiá-laranjeira\" é de animal.",
+   "C": "Errada. O certo é \"autoescola\", tudo junto.",
+   "D": "Errada. O certo é \"sociocultural\", tudo junto."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-10": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A questão pede a incorreta. \"Sa-ú-de\" está certo: é hiato.",
+   "B": "Certa. É a incorreta. O certo é \"au-sên-cia\", com os ditongos juntos.",
+   "C": "Errada. \"Pig-men-ta-ção\" está certo.",
+   "D": "Errada. \"Es-pe-ci-a-lis-tas\" está certo: \"i\" e \"a\" ficam separados."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-12": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. 23 + 48 + 34 = 105 minutos, ou 1h45. Das 8h, chega-se às 9h45.",
+   "B": "Errada. Seriam 115 minutos, 10 a mais.",
+   "C": "Errada. Seriam 125 minutos, 20 a mais.",
+   "D": "Errada. Seriam 135 minutos, 30 a mais."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-14": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 3,2 m não chega a 3,37 m.",
+   "B": "Certa. Só 3,4 m passa de 3,37 m.",
+   "C": "Errada. 3,32 m é menor que 3,37 m.",
+   "D": "Errada. 3,28 m é menor que 3,37 m."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-15": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Alan trabalhou antes de alguém, então não foi à noite.",
+   "B": "Errada. Quem trabalhou de manhã limpou o banheiro.",
+   "C": "Errada. O banheiro foi limpo de manhã, e não à noite.",
+   "D": "Certa. Ciro ficou com a tarde. Alan veio antes da cozinha, então foi de manhã, no banheiro."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-16": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. É o contrário: o 7 está na 1ª classe, e o 1, na 2ª.",
+   "B": "Certa. O 1 vale 10.000, uma dezena de milhar. O 7 vale 70, sete dezenas.",
+   "C": "Errada. O 1 é de 5ª ordem, e o 7, de 2ª ordem.",
+   "D": "Errada. Eles têm valores diferentes. O número é ímpar por causa do 9."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-17": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A, B, D, E, P, S: a ordem do alfabeto.",
+   "B": "Errada. \"Alvejante\" vem antes de \"balde\", e \"pano\", antes de \"sabão\".",
+   "C": "Errada. \"Balde\" e \"detergente\" vêm antes de \"esponja\".",
+   "D": "Errada. \"Detergente\" não vem antes de \"alvejante\" e \"balde\"."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-18": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 250 ml × 50 dão 12,5 litros.",
+   "B": "Errada. 280 ml × 50 dão 14 litros.",
+   "C": "Certa. 15 litros são 15.000 ml. 15.000 ÷ 50 = 300 ml.",
+   "D": "Errada. 325 ml × 50 passam de 16 litros."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-20": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Falta uma: são 4 terças e 4 quintas.",
+   "B": "Certa. Terças: 3, 10, 17 e 24. Quintas: 5, 12, 19 e 26. São 8.",
+   "C": "Errada. O mês termina na segunda-feira, dia 30, sem outra terça.",
+   "D": "Errada. Seriam 5 terças e 5 quintas, e não há tantas."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-21": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Monocultura intensiva é o oposto do sistema descrito.",
+   "B": "Errada. O semiárido tem pouca água. Gastar mais não é sustentável.",
+   "C": "Errada. O texto fala em fortalecer a agricultura familiar.",
+   "D": "Certa. O sistema usa o que as famílias sabem, cuida do solo e da água e melhora a vida delas."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-22": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A guerra atrapalha a produção e o transporte de grãos e gás. Os preços sobem.",
+   "B": "Errada. A guerra costuma destruir a produção local.",
+   "C": "Errada. Falta comida, e o preço sobe, em vez de cair.",
+   "D": "Errada. Em área de conflito, o transporte fica pior."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-23": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A obra tem Cristo, a Compadecida e o diabo.",
+   "B": "Errada. A linguagem é popular, como \"deixe de chicana, João\".",
+   "C": "Certa. A peça faz rir e, ao mesmo tempo, critica a pobreza e a injustiça.",
+   "D": "Errada. João Grilo resolve tudo com esperteza, e não com violência."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-24": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O planeta está aquecendo, e não esfriando.",
+   "B": "Certa. O aquecimento torna chuvas e secas mais fortes e frequentes.",
+   "C": "Errada. O sal do mar não é a causa direta de enchentes e secas.",
+   "D": "Errada. A ligação direta pedida é com o clima global, e não com correntes mais fortes."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-25": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Compostagem é deixar restos de comida virarem adubo.",
+   "B": "Errada. Desperdício é jogar fora sem usar.",
+   "C": "Errada. Incinerar é queimar.",
+   "D": "Errada. Restos de comida não são papel nem plástico."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-26": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Em 7 de setembro de 1822, o Brasil se separou de Portugal.",
+   "B": "Errada. Brasília virou capital em 21 de abril de 1960.",
+   "C": "Errada. A abolição foi em 13 de maio de 1888.",
+   "D": "Errada. O Brasil era ligado a Portugal, e não à Espanha."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-27": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Desmatar não é condição para ter energia renovável.",
+   "B": "Errada. Isso não mantém rios cheios. Sol e vento nem usam água assim.",
+   "C": "Errada. A solar, por exemplo, é produzida de dia.",
+   "D": "Certa. Sol, vento e água substituem combustíveis que poluem."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-28": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A norma não reduziu a jornada.",
+   "B": "Errada. A norma não obriga a dar plano de saúde.",
+   "C": "Errada. A norma não trata de aumento de salário.",
+   "D": "Certa. A atualização da NR 1 incluiu os riscos psicossociais, como estresse e assédio, na avaliação da empresa."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-29": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Compartilhar espalha o golpe.",
+   "B": "Errada. Responder mostra ao golpista que o número é ativo.",
+   "C": "Certa. Não passar dados, bloquear e denunciar protege você e outras pessoas.",
+   "D": "Errada. Ignorar ajuda, mas não impede novo contato. A banca quis a medida mais completa."
+  },
+  "em": "2026-12-29"
+ },
+ "cf5ce808ff63-30": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Isso é crescimento da população.",
+   "B": "Errada. Número de escolas mede a educação.",
+   "C": "Errada. O número de estados não muda com a economia.",
+   "D": "Certa. É o aumento de tudo o que o país produz, medido pelo PIB."
+  },
+  "em": "2026-12-29"
+ }
+}

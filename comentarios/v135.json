@@ -1,0 +1,662 @@
+{
+ "v135-1": {
+  "resposta": "A",
+  "motivos": {
+   "A": "AB é vertical e mede 8 – 3 = 5. Com área 15, a altura h cumpre 5h/2 = 15, então h = 6. Como x < 4, x = 4 – 6 = –2.",
+   "B": "Com x = 1, a altura seria 3 e a área, 5·3/2 = 7,5.",
+   "C": "Com x = –1, a altura seria 5 e a área, 12,5.",
+   "D": "Com x = 2, a altura seria 2 e a área, 5.",
+   "E": "Com x = 0, a altura seria 4 e a área, 10."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-2": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O triângulo ABF tem área 9·6/2 = 27 e o quadrado, 6² = 36. Como GE é paralelo a AB, os triângulos ABF e EGF são semelhantes: FG/FE = 6/9, então FG = 4 e a área de FEG é 6·4/2 = 12. Total: 27 + 36 + 12 = 75.",
+   "B": "Para dar 72, o triângulo FEG teria área 9 e FG = 3, mas a semelhança dá FG = 4.",
+   "C": "Para dar 73, FEG teria área 10, o que não respeita a razão 6/9 entre os catetos.",
+   "D": "Para dar 71, FEG teria área 8, mas o paralelismo de GE e AB leva a 12.",
+   "E": "Para dar 74, FEG teria área 11, e não 12, como resulta da semelhança."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-3": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Essa diferença exigiria mínimo de 55 com máximo de 100, mas é possível terminar com apenas 50.",
+   "B": "Para dar 40, o mínimo teria de ser 60. Dobrar primeiro e depois somar 15 duas vezes leva a 50.",
+   "C": "Para dar 55, o mínimo seria 45, valor que nenhuma sequência produz.",
+   "D": "O maior valor é 100 (10 → 25 → 50 → 100) e o menor é 50 (10 → 20 → 35 → 50). A diferença é R$ 50,00.",
+   "E": "Para dar 60, o mínimo seria 40, mas em 3 dias Joana nunca termina com menos de 50."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-4": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Em 12 min (0,2 h), a temperatura seria 20 + 140·2^(–0,6), cerca de 112 °C, ainda acima de 90 °C.",
+   "B": "Em 18 min (0,3 h), seria 20 + 140·2^(–0,9), cerca de 95 °C.",
+   "C": "Em 10 min (1/6 h), seria 20 + 140·2^(–0,5), cerca de 119 °C.",
+   "D": "Em 15 min (0,25 h), seria 20 + 140·2^(–0,75), cerca de 103 °C.",
+   "E": "90 = 20 + 140·2^(–3t) leva a 2^(–3t) = 1/2. Então 3t = 1 e t = 1/3 de hora, isto é, 20 minutos."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-5": {
+  "resposta": "A",
+  "motivos": {
+   "A": "De cada 100 investidos, 60 estão em A e 40 em B. Duplicando A, ficam 120 em A e 160 no total. 120/160 = 75%.",
+   "B": "Para 70%, com 40 em B, A teria de valer cerca de 93, e não 120.",
+   "C": "Para 80%, A teria de valer 160, mais do que o dobro de 60.",
+   "D": "81% exigiria cerca de 170 em A, bem acima dos 120 que resultam da duplicação.",
+   "E": "Para 90%, A teria de valer 360, seis vezes o valor inicial."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-6": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com 42 na quarta, as caixas teriam 28, 30, 34 e 42, somando 134.",
+   "B": "Com 36 na quarta, seriam 22, 24, 28 e 36, somando 110.",
+   "C": "Com x na primeira, as caixas têm x, x + 2, x + 6 e x + 14. A soma 4x + 22 = 118 dá x = 24, e a quarta caixa tem 38 cartas.",
+   "D": "Com 40 na quarta, seriam 26, 28, 32 e 40, somando 126.",
+   "E": "Com 34 na quarta, seriam 20, 22, 26 e 34, somando 102."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-7": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Um erro de 5% exigiria multiplicar por cerca de 0,528, e não por 0,5.",
+   "B": "A razão entre a fórmula aproximada e a correta é (1/2)/(5/9) = 9/10. O valor aproximado é sempre 90% do correto, então o erro é de 10%.",
+   "C": "7% não corresponde à razão 9/10, que é a mesma para qualquer temperatura.",
+   "D": "13% superestima o erro: a fórmula aproximada conserva 90% do valor correto.",
+   "E": "9% não é o erro: a razão exata é 0,9, o que deixa uma diferença de 10%."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-8": {
+  "resposta": "E",
+  "motivos": {
+   "A": "100 cartões deixariam 20 combinações sem aposta, e o prêmio não estaria garantido.",
+   "B": "160 passa do necessário: só existem 120 combinações diferentes.",
+   "C": "320 também passa do total de combinações possíveis.",
+   "D": "240 é o dobro das combinações; bastam 120.",
+   "E": "A ordem não importa. O número de escolhas de 3 entre 10 é C(10, 3) = (10·9·8)/(3·2·1) = 120, e a garantia exige um cartão para cada uma."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-9": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com soma 3, b seria –6. De f(1) = 0 viria c = 4 e f(3) = 18 – 18 + 4 = 4, e não 1.",
+   "B": "Com soma 4, b seria –8 e c, 6. Então f(3) = 18 – 24 + 6 = 0, e não 1.",
+   "C": "Com soma 11/4, b seria –11/2 e c, 7/2. Então f(3) = 18 – 16,5 + 3,5 = 5, e não 1.",
+   "D": "f(x) = 2x² + bx + c. Como 4 é raiz de f(x – 3) = 0, f(1) = 0, e 2 + b + c = 0. Como f(3) = 1, 18 + 3b + c = 1. Subtraindo, 16 + 2b = 1 e b = –15/2. A soma das raízes é –b/2 = 15/4.",
+   "E": "Com soma 3/4, b seria –3/2 e c, –1/2. Então f(3) = 18 – 4,5 – 0,5 = 13, e não 1."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-10": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com 5 vértices de grau 3, haveria 15/2 arestas, número que não é inteiro.",
+   "B": "Com 8 vértices, haveria 12 arestas e, por Euler, 6 faces, como no cubo.",
+   "C": "Com 7 vértices, haveria 21/2 arestas, o que é impossível.",
+   "D": "Cada aresta liga 2 vértices, então 2A = 3V. Em V – A + F = 2, com F = 5: V – 3V/2 = –3, e V = 6. É o caso do prisma triangular.",
+   "E": "Com 9 vértices, haveria 27/2 arestas, o que também é impossível."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-11": {
+  "resposta": "E",
+  "motivos": {
+   "A": "10% é o aumento do diâmetro. O volume do cilindro depende do quadrado dele.",
+   "B": "15% não vem de nenhuma conta com os dados: o fator de aumento da base é 1,1².",
+   "C": "18% fica abaixo do aumento real da área, que é multiplicada por 1,21.",
+   "D": "11% desconsidera que a área da base cresce com o quadrado do diâmetro.",
+   "E": "Com a mesma altura, o volume é proporcional ao quadrado do diâmetro. 1,1² = 1,21, ou seja, aumento de 21%."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-12": {
+  "resposta": "C",
+  "motivos": {
+   "A": "São 24 pares brancos e só 9 de cano longo. Os brancos de cano curto são no mínimo 15 (24 – 9), e podem chegar a 24.",
+   "B": "Só existem 9 pares de cano longo, então os azuis de cano longo são no máximo 9.",
+   "C": "São 12 pares azuis e 9 de cano longo. Mesmo que todos os de cano longo sejam azuis, sobram 12 – 9 = 3 azuis de cano curto.",
+   "D": "Os 9 de cano longo podem ser todos azuis, e aí nenhum branco seria de cano longo.",
+   "E": "Só há 12 pares azuis, então os azuis de cano curto são no máximo 12."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-13": {
+  "resposta": "B",
+  "motivos": {
+   "A": "20% corresponderia a 4 números, mas só 3 cumprem as duas condições.",
+   "B": "Os números ímpares com resto 2 na divisão por 3 deixam resto 5 na divisão por 6: 5, 11 e 17. A probabilidade é 3/20 = 15%.",
+   "C": "10% corresponderia a 2 números. São três: 5, 11 e 17.",
+   "D": "12% não é possível: com 20 números, cada um vale 5%.",
+   "E": "18% também não é múltiplo de 5%, o valor de cada número do conjunto."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-14": {
+  "resposta": "C",
+  "motivos": {
+   "A": "10 conta uma sequência a mais. Das 15 ordens de 4 subidas e 2 descidas, 6 não são possíveis.",
+   "B": "12 só elimina 3 das ordens que exigiriam descer abaixo do chão, mas são 6.",
+   "C": "Para sair do chão e terminar no 2º degrau em 6 saltos, são 4 subidas e 2 descidas: C(6, 2) = 15 ordens. Cinco começam com descida e uma começa com subida, descida, descida. Todas passariam abaixo do chão. Restam 15 – 6 = 9.",
+   "D": "15 conta todas as ordens de 4 subidas e 2 descidas, inclusive as que fariam o sapo descer abaixo do chão.",
+   "E": "16 é mais do que todas as ordens possíveis, que são 15."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-15": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Se a diferença fosse 6, as abscissas seriam 11 e 5, com produto 55, e não 16.",
+   "B": "Sejam a e b as abscissas. O ponto médio dá a + b = 16 e log₂a + log₂b = 4, então ab = 16. (a – b)² = 16² – 4·16 = 192, e a diferença é √192 = 8√3.",
+   "C": "Com diferença 4√5, o produto seria (256 – 80)/4 = 44, e não 16.",
+   "D": "Com diferença 8, as abscissas seriam 12 e 4, com produto 48.",
+   "E": "Com diferença 10√2, o produto seria (256 – 200)/4 = 14, e não 16."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-16": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Não há repetição desnecessária de ideias nem sequência de consoantes repetidas que sustente o humor.",
+   "B": "Há sentido figurado, mas não eufemismo: a segunda fala não suaviza nada, ela piora a situação.",
+   "C": "O texto não fala da própria linguagem, e a graça não vem de um exagero.",
+   "D": "Não há personificação, porque quem fala é um homem, e não um objeto ou animal com traços humanos.",
+   "E": "O cartum cita a frase de Heráclito, identificada no rodapé (intertextualidade), e a refaz com humor, trocando o rio pela lama (paródia)."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-17": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Falta a III: em \"em tese menor\", \"menor\" pode parecer qualificar \"tese\". Com a vírgula (\"em tese, menor\"), a ambiguidade some.",
+   "B": "A II é falsa: \"onda\" não é expressão partitiva como \"a maioria de\", e o verbo concorda com o núcleo singular, \"uma onda\". A III é correta, mas a I e a IV também são.",
+   "C": "Inclui a II, que a norma-padrão não abona: o núcleo do sujeito é \"onda\", no singular.",
+   "D": "A I é correta, mas a II não é: o plural \"podem\" não concorda com o núcleo \"onda\".",
+   "E": "I: o texto diz que o que é falso não pode ser notícia, mas repete \"notícias falsas\". III: falta a vírgula depois de \"tese\". IV: o que é inefetivo não tem efeito e o que é tímido tem pouco, por isso \"ou\" seria mais adequado. A II é falsa, pois o verbo concorda com \"onda\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-18": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Proselitismo\" é o esforço para converter ou atrair adeptos, o contrário de contestação.",
+   "B": "\"Reverberar\" pode ter a ver com luz, mas aqui são erros que se propagam nas redes. E proselitismo não é o mesmo que fanatismo.",
+   "C": "Os erros ecoam, repercutem nas redes, e os parlamentares usam os boatos para doutrinar, isto é, conquistar adeptos para suas ideias.",
+   "D": "\"Disfarça-se\" contraria o texto, que fala de erros que se espalham.",
+   "E": "\"Discriminação\" não tem relação com proselitismo, que é a busca de adeptos."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-19": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A frase não apresenta a causa da oração anterior, e sim uma condição contrária aos fatos.",
+   "B": "O trecho equivale a \"se não fosse inútil imaginar...\". A conjunção condicional \"se\" foi omitida, e o verbo no subjuntivo mantém essa ideia.",
+   "C": "Não há finalidade: não se poderia inserir \"para que\" antes de \"não fosse\".",
+   "D": "\"Quando não fosse inútil\" mudaria o sentido: não se indica o tempo da ação.",
+   "E": "Não há comparação entre dois termos no trecho."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-20": {
+  "resposta": "D",
+  "motivos": {
+   "A": "As palavras formadas são substantivos, mas a base é verbal: gerenciar e desvirtuar.",
+   "B": "\"Gerenciamento\" e \"desvirtuamento\" não são adjetivos: nomeiam ações.",
+   "C": "Advérbios desse tipo terminam em \"-mente\", e não em \"-mento\".",
+   "D": "\"-mento\" junta-se aos verbos \"gerenciar\" e \"desvirtuar\" e forma substantivos que indicam ação: o ato de gerenciar e o de desvirtuar.",
+   "E": "O sufixo não forma adjetivos nem indica agente. O agente seria \"gerenciador\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-21": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Não há trabalho em cena: o narrador está sozinho e nu no quarto da pensão.",
+   "B": "O texto não trata de higiene. A toalha enxuga a mão depois do ato aludido.",
+   "C": "A \"dura disciplina\" da mão é metáfora, e não treino esportivo.",
+   "D": "A nudez, a mão \"dinâmica e em dura disciplina\", a \"rosa branca do desespero\" colhida na palma e o \"sexo roxo e obscuro\" aludem à masturbação.",
+   "E": "\"Doce embriaguez\" é figurado: nenhuma droga ou bebida aparece no trecho."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-22": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Nada indica a presença de um só dos pais. O texto fala da \"família inteira\".",
+   "B": "O texto não menciona a forma jurídica da união dos pais.",
+   "C": "Há afeto, mas a família pesa e exige a volta, com \"força poderosa\", e não se define só por laços livres.",
+   "D": "O irmão vem buscá-lo em nome de toda a família, e não de um grupo formado só por irmãos.",
+   "E": "\"O peso dos braços encharcados da família inteira\" e \"a força poderosa da família desabando sobre mim\" mostram um grupo que se quer inteiro e manda buscar quem saiu."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-23": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O quarto é \"inviolável\" e \"catedral\", os objetos são \"consagrados\" pelo espaço, e a volta do filho lembra a parábola do filho pródigo. Esse tom sagrado atravessa o romance.",
+   "B": "Não há zombaria: o tom é grave, tenso e lírico.",
+   "C": "O trecho trata de corpo, quarto e família, sem referência a poder público ou ideologia.",
+   "D": "Não há discussão sobre a condição da mulher no trecho.",
+   "E": "Nada no trecho trata de raça."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-24": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O sujeito \"nossas memórias\" vira agente da passiva, e \"os olhos\" vira sujeito. \"Nos\" tem valor possessivo: \"nossos olhos foram assaltados por nossas memórias\".",
+   "B": "Os papéis foram trocados: agora os olhos assaltam. Além disso, a frase continua na voz ativa.",
+   "C": "Aqui as memórias sofrem a ação, mas no original são elas que assaltam.",
+   "D": "Além de trocar quem age e quem sofre a ação, muda o tempo do verbo para o presente.",
+   "E": "\"Em atropelo\" indica o modo da ação e não pode virar sujeito. A frase também continua ativa."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-25": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A ordem é, em geral, direta: \"minha mão... percorria\", \"minha cabeça rolava\".",
+   "B": "As orações se sucedem ligadas por vírgula, ponto e vírgula e \"e\", num fluxo contínuo que reproduz a confusão e a embriaguez do narrador.",
+   "C": "As orações têm sujeitos claros: \"minha mão\", \"meus olhos\", \"ele\", \"eu\".",
+   "D": "Há subordinadas, mas a construção que domina é o encadeamento de orações coordenadas.",
+   "E": "O texto é cheio de verbos: \"percorria\", \"rolava\", \"deitei\", \"apanhei\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-26": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O clérigo e o meirinho representam a ordem, mas vivem também do lado da desordem: amores, feitiçaria e escândalo. Essa oscilação, apontada por Antonio Candido em \"Dialética da malandragem\", alcança outras personagens.",
+   "B": "O próprio Vidigal não é um modelo de rigidez: no romance, também cede a favores e interesses.",
+   "C": "O mestre de cerimônias não representa os imigrantes, e a oscilação moral atinge personagens de várias origens.",
+   "D": "A ação é urbana e trata de gente livre e pobre do Rio, sem ligação com casas-grandes.",
+   "E": "O Espiritismo só surgiu em meados do século XIX, e a história se passa no tempo de D. João VI."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-27": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Iracema\" tem narração lírica, sem a conversa irônica e constante com o leitor.",
+   "B": "\"O cortiço\", naturalista, tem narrador que observa de fora e não dialoga com o leitor.",
+   "C": "Brás Cubas provoca o leitor o tempo todo, critica sua pressa e até o culpa pelos defeitos do livro. É o uso mais crítico do recurso.",
+   "D": "\"Os sertões\" é ensaio e relato da guerra de Canudos, sem o jogo com o leitor como marca.",
+   "E": "\"Inocência\" é romance regionalista de narração mais tradicional, sem provocação ao leitor."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-28": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A sova é citada como algo que faltou à vingança, e não como a prática que move as relações.",
+   "B": "Leonardo comemora que \"sua vingança\" quase foi completa, porque o rival passou pelo mesmo que ele. As desforras movem boa parte das relações no romance.",
+   "C": "As \"graves meditações\" são citadas com ironia e não são hábito das personagens.",
+   "D": "O abolicionismo não aparece no trecho nem move o romance.",
+   "E": "O sacerdote que mantinha uma amante mostra o contrário da ortodoxia."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-29": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A presença rara do indígena não afasta a obra do Romantismo: há vários romances românticos urbanos sem ele.",
+   "B": "A linguagem é coloquial e próxima da fala popular, e não erudita.",
+   "C": "O livro é malicioso, mas não descreve atos sexuais em detalhe.",
+   "D": "Leonardo e o mestre de cerimônias disputam a cigana por desejo e vaidade, com cálculo e vingança. O amor aparece sem a idealização romântica.",
+   "E": "O livro é rico em costumes, festas e tipos do Rio, ou seja, em cor local e pitoresco."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-30": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Lhe\" refere-se a Leonardo, uma pessoa: as esperanças dele renasceram.",
+   "B": "\"Lhe\" retoma o mestre de cerimônias, e não uma oração.",
+   "C": "Em \"assim o fez\", \"o\" retoma a oração \"abandonar a cigana\": fez isso.",
+   "D": "\"Nos\" faz parte do verbo pronominal \"apressar-se\" e não substitui uma oração.",
+   "E": "\"O\" retoma o mestre de cerimônias, que foi exposto na casa da guarda."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto não diz o que comem as aves que caçam os lagartos.",
+   "B": "O texto mostra lagartos que se adaptam e se defendem melhor, e não uma espécie perto da extinção.",
+   "C": "As formigas avançam devagar (\"slowly moving northward\") e só agora são uma nova ameaça. No começo, portanto, a maior parte dos lagartos, espalhada por vários estados, não foi muito afetada.",
+   "D": "As aves ainda são citadas como os principais predadores (\"their primary predators\").",
+   "E": "O texto não fala de redução do território dos lagartos."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-32": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto não diz que as formigas deixam de soltar veneno ao serem comidas.",
+   "B": "O texto não afirma que as formigas são atraídas por florestas secas de pinheiros.",
+   "C": "Tylan afirma que os membros dos lagartos ficaram mais longos para correr mais rápido, uma mudança anatômica.",
+   "D": "Ficar imóvel ajuda contra as aves e não funciona contra as formigas, mas o texto não diz que isso as atrai.",
+   "E": "O texto não fala de sequela permanente. Comer formigas até torna os lagartos mais resistentes."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-33": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Sacudir o corpo e fugir é uma das novas defesas diante das formigas, exemplo de resposta a uma mudança rápida do ambiente.",
+   "B": "O texto diz que uma pessoa atacada faria o mesmo (\"much as a human would\").",
+   "C": "Os movimentos servem para se livrar das formigas e fugir, e não para matá-las.",
+   "D": "O texto não menciona aviso a outros lagartos.",
+   "E": "Os lagartos fazem isso antes de fugir (\"before fleeing\"), e não quando estão morrendo."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-34": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto só diz que as formigas avançam para o norte, sem discutir se é possível detê-las.",
+   "B": "O texto apresenta resultados claros: \"very clear differences in immune profiles\".",
+   "C": "Há diferenças entre populações, mas o texto não fala em duas espécies.",
+   "D": "Os lagartos são uma fonte de alimento das formigas, e não a principal.",
+   "E": "Onde há formigas, os lagartos vivem menos, mas comê-las estimula seu sistema imune e os deixa mais resistentes às picadas."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-35": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto chama a vitória de choque, mas não a compara com toda a história política argentina.",
+   "B": "Milei venceu com 56% dos votos, mas o texto atribui isso à crise e ao apoio da direita, não à admiração geral.",
+   "C": "O texto não diz o que os eleitores sabem ou pensam sobre os cães.",
+   "D": "Abolir o Banco Central é uma proposta citada. O texto não avalia se Milei terá poder para isso.",
+   "E": "Quem achava que Milei poderia vencer era considerado \"delusional\", ou seja, fora da realidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-36": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto não compara assessores. Os \"conselhos\" dos cães de Milei são citados como excentricidade.",
+   "B": "O texto aponta inflação e pobreza, e não falta de previsibilidade de um governo Massa.",
+   "C": "O texto não fala de corrupção.",
+   "D": "Enquanto Massa era ministro da Economia, 57% dos menores de 16 anos estavam abaixo da linha de pobreza, contra 40% da população.",
+   "E": "O texto dá inflação de 143%, mas não diz que foi a pior da história."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-37": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O ditado fala de duas saídas igualmente ruins. Para Macri, uma delas (pular do carro) dava uma chance.",
+   "B": "Com a imagem do carro, Macri diz que é mais sensato arriscar uma saída incerta do que bater no muro e morrer.",
+   "C": "A expressão indica que o menos importante comanda o mais importante, o que não tem relação com a comparação.",
+   "D": "O texto não acusa Macri de manipular eleitores nem os chama de crédulos.",
+   "E": "Há dramaticidade, mas a fala é um argumento a favor de votar em Milei, e não só desabafo."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-38": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A pobreza não foi escolha dele, mas ele decidiu roubar as frutas e, no confronto, puxou a faca.",
+   "B": "O texto não fala de decisões da juventude que o tivessem levado à pobreza.",
+   "C": "O texto não diz que foi a primeira vez que ele roubou para comer.",
+   "D": "O texto não informa a idade nem a força de Willis, que apenas o confrontou.",
+   "E": "É a história de um homem só, sem base para afirmar que a velhice sempre trazia pobreza aos trabalhadores."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-39": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Tem apoio: ele foi o homem mais velho executado por enforcamento no Reino Unido.",
+   "B": "É a que não tem apoio: o texto diz que a filha testemunhou contra o pai, mas não que foi obrigada.",
+   "C": "Tem apoio: durante a luta, ele esfaqueou Willis, que morreu.",
+   "D": "Tem apoio: \"he worked until he couldn't anymore\", ou seja, só parou quando não conseguia mais.",
+   "E": "Tem apoio: ele tinha 71 anos, passava fome e, mesmo assim, foi condenado à forca."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-40": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O último parágrafo trata da pobreza, e não da pena de morte em geral.",
+   "B": "O texto não discute o que aconteceria se Crowther fosse rico.",
+   "C": "Ele se diz alérgico à ideia de que as pessoas escolhem ser pobres: \"almost no one does\".",
+   "D": "A ideia rejeitada é a de que a pobreza é uma escolha. Preguiça e imoralidade não são citadas.",
+   "E": "A frase tem um alvo específico, a tese da pobreza como escolha, e não toda explicação superficial."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-41": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O elogio ao livro está no parágrafo 1. A frase responde à pergunta \"qual imperador?\".",
+   "B": "O texto diz que ela examina o papel do imperador, e não a vida de vários deles.",
+   "C": "Não há biografia de um imperador desconhecido, e a frase não é irônica.",
+   "D": "A pergunta era \"sobre qual imperador?\". A resposta é que o livro não trata de uma pessoa, mas da função em si.",
+   "E": "O texto não afirma que o papel mudava sempre conforme as circunstâncias."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-42": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Beard estuda a função de imperador, o que se esperava dela e como julgá-la, e não a vida de um único homem.",
+   "B": "O texto cita os conhecimentos de toda uma carreira, mas não diz que ela quis fazer deste livro o ponto alto dela.",
+   "C": "O texto não menciona a teoria do \"grande homem\" nem economia política.",
+   "D": "O texto pergunta que julgamentos podemos fazer hoje, sem alertar contra conceitos modernos.",
+   "E": "O autor diz que o livro \"poderia ser\" um manifesto para a disciplina, e não que fixou o único método prático."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-43": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Tem apoio: há anos esses países censuram a internet, e isso pode ficar bem mais difícil.",
+   "B": "Tem apoio: o acesso por satélite direto no celular dispensa antena e escapa do bloqueio local.",
+   "C": "Tem apoio: Musk tem negócios na China, o que dificultaria ligar o serviço lá.",
+   "D": "Tem apoio: o serviço ainda não foi lançado, e não se sabe se Musk o liberaria nesses países.",
+   "E": "Não tem apoio: o texto diz que ditadores podem ficar nervosos, mas não que os governos deixariam de funcionar."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto não trata do efeito do serviço sobre as democracias.",
+   "B": "O texto não diz que as ditaduras seriam obrigadas a aumentar a violência.",
+   "C": "Governos que censuram a internet para afastar informação sem controle teriam interesse em esconder que há um acesso livre disponível.",
+   "D": "O serviço dispensa a antena no celular, mas o texto não diz que as antenas perderão todo o valor.",
+   "E": "O texto não fala de notícias falsas, e o acesso à internet aberta não acabaria com elas."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-45": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A comparação com a bala mostra a velocidade dos satélites, sem dizer que é impossível atingi-los.",
+   "B": "O texto fala de força geopolítica, mas é incerto se Musk ligaria o serviço no Irã e na Coreia do Norte.",
+   "C": "O texto informa que os satélites estão em órbita baixa, e não que só funcionariam assim.",
+   "D": "O sinal chegaria direto aos celulares comuns, e a decisão de ligar o acesso seria de Musk, e não dos governos.",
+   "E": "O texto diz que a Starlink está anos à frente da concorrência, sem indicar pressão para evoluir mais."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-46": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A I está certa, mas a III também: a reforma da governança global foi uma das prioridades do Brasil no G20.",
+   "B": "A II é falsa: a matriz energética brasileira tem baixo uso de carbono em comparação com a das maiores economias.",
+   "C": "I: o Brasil propôs a Aliança Global contra a Fome e a Pobreza. III: defendeu a reforma da ONU, da OMC e dos bancos multilaterais. A II erra ao dizer que a matriz brasileira usa muito carbono.",
+   "D": "A II é falsa, e a I, correta, ficou de fora.",
+   "E": "A II impede esta resposta: a matriz brasileira se destaca pelas fontes renováveis."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-47": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A ByteDance é uma empresa privada. Não se tratava de desestatizá-la, e sim de desligar o TikTok da matriz.",
+   "B": "O projeto uniu disputa tecnológica com a China, alegação de segurança nacional e debate sobre liberdade de expressão, em ano de eleição presidencial.",
+   "C": "A saúde dos adolescentes é debatida, mas o projeto visava ao controle chinês do aplicativo. Meta e Snap são americanas.",
+   "D": "Soft power é influência por atração cultural, e não controle de tecnologia ou acesso a dados de inteligência.",
+   "E": "O projeto exigia a venda do TikTok, e não a proibição do algoritmo das redes em geral."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-48": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Isso descreve câmbio fixo. No flutuante, o valor varia com a oferta e a procura.",
+   "B": "Valor fixo em relação a uma moeda-lastro é câmbio fixo, e não flutuante.",
+   "C": "A oferta e a procura de moeda estrangeira são justamente o que faz a taxa variar.",
+   "D": "Quando o real se desvaloriza, os produtos brasileiros ficam mais baratos lá fora e os importados, mais caros aqui. Quando se valoriza, ocorre o contrário.",
+   "E": "O Banco Central pode intervir, mas não define a taxa. O instrumento usado para conter a economia e os preços é a taxa de juros, a Selic."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-49": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O cristianismo não recuou: vários povos germânicos se converteram, e a Igreja ganhou força.",
+   "B": "As instituições romanas não sumiram por completo: o texto diz que as classes governantes ainda eram, em sua maioria, romanas.",
+   "C": "Jogos violentos, como os combates de gladiadores, já existiam em Roma.",
+   "D": "A cultura grega ganhou espaço no Oriente, e não no Ocidente.",
+   "E": "A provincialização do Ocidente, com elites romanas em transformação ao lado dos reinos germânicos, formou a base da síntese romano-germânica do início da Idade Média."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-50": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Para Smith, a riqueza das nações vem do trabalho e de sua produtividade, ampliada pela divisão do trabalho, e não do acúmulo de metais.",
+   "B": "Dar esse papel central à agricultura é ideia dos fisiocratas, e não de Smith.",
+   "C": "Acumular metais preciosos é o princípio do mercantilismo, que Smith criticou.",
+   "D": "Buscar balança comercial favorável é prática mercantilista.",
+   "E": "Smith defendia menos controle do governo sobre a economia, e não trabalho submetido a ele."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-51": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O movimento foi sobretudo de membros da elite de Minas, e não uma revolução popular, e a data oficial é anterior ao Estado Novo.",
+   "B": "Depois da Independência, o Império não celebrou o movimento, que era contra a Coroa portuguesa e com ideias republicanas.",
+   "C": "A conjuração foi denunciada em março de 1789, antes da Revolução Francesa. A inspiração veio da independência dos Estados Unidos.",
+   "D": "O movimento ficou limitado a Minas. A República, em busca de heróis, tornou o 21 de abril feriado já em 1890 e fez de Tiradentes um símbolo nacional.",
+   "E": "A comemoração oficial começou no início da República, e não em 1930."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-52": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Os malês eram africanos muçulmanos. Eles lideraram o levante, usavam amuletos com textos do Corão e escolheram uma data do mês do Ramadã.",
+   "B": "O levante foi feito por africanos, sem apoio de intelectuais brancos.",
+   "C": "Libertos também participaram em bom número, ao lado dos escravizados.",
+   "D": "Não houve proposta de negociação: a revolta foi reprimida em poucas horas.",
+   "E": "O levante ficou em Salvador, embora tenha espalhado medo em outras províncias."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-53": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Anarcossindicalismo rejeita o Estado, e o salazarismo era autoritário e controlava os sindicatos.",
+   "B": "O Estado Novo português foi nacionalista, autoritário e corporativista, com censura e polícia política, e manteve a propriedade privada e o capitalismo.",
+   "C": "O regime era anticomunista e não adotou economia planificada.",
+   "D": "As liberdades individuais eram reprimidas por censura e polícia política.",
+   "E": "A monarquia não foi restaurada: Portugal continuou uma república, e o regime não era parlamentar."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-54": {
+  "resposta": "C",
+  "motivos": {
+   "A": "No Chile, no Uruguai e na Argentina os parlamentos foram fechados. No Brasil, o Congresso funcionou sob controle e foi fechado em alguns períodos.",
+   "B": "Houve tortura, mortes e desaparecimentos, em violação das convenções internacionais.",
+   "C": "Na Guerra Fria, os Estados Unidos apoiaram esses golpes ou regimes em nome do combate ao comunismo.",
+   "D": "Esses regimes não formaram um bloco econômico importante. O Mercosul só surgiu em 1991, já na democracia.",
+   "E": "Os regimes não tiveram a inclusão social e a distribuição de renda como marca. No Brasil, a desigualdade aumentou."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-55": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A III é falsa: o que entrou em crise foi um modelo com salários altos, e não com queda no preço da força de trabalho. A I, correta, ficou de fora.",
+   "B": "I: a flexibilização ajusta o trabalho à demanda e dá alguma autonomia ao trabalhador. II: descreve bem o taylorismo-fordismo. A III erra ao falar em queda do preço da força de trabalho: o que pressionava os lucros era o aumento desse custo.",
+   "C": "A I é correta, mas a II também: tarefas divididas, tempos controlados e linha de montagem definem o taylorismo-fordismo.",
+   "D": "A III é falsa: o pleno emprego e o Estado de bem-estar encareceram a força de trabalho, em vez de baratear.",
+   "E": "A III impede esta resposta, porque inverte a causa da crise: o custo do trabalho subiu, não caiu."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-56": {
+  "resposta": "A",
+  "motivos": {
+   "A": "As três são verdadeiras: transporte mais barato aumenta a competitividade, informação e transporte juntos permitem a logística just-in-time, e o avanço técnico dos modais amplia a fluidez potencial.",
+   "B": "A terceira afirmação também é verdadeira. Melhorias em rodovias, ferrovias, aeroportos e navegação aumentam a possibilidade de circular pelo território.",
+   "C": "A primeira não é falsa. O custo de transporte entra no preço final, então modais mais baratos tornam a produção mais competitiva.",
+   "D": "Além de negar a primeira, esta opção nega a terceira. As duas descrevem efeitos reais da modernização dos transportes.",
+   "E": "A segunda é verdadeira. O just-in-time depende de informação em tempo real ligada a uma rede de transporte confiável."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-57": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A Índia tem peso regional, mas não se destaca na solução dos conflitos étnicos do Oriente Médio.",
+   "B": "O texto trata de quem passou a financiar o desenvolvimento. A cooperação brasileira se destaca mais pela transferência de técnica do que por doações ligadas à área agrícola.",
+   "C": "A África do Sul não atua de forma consistente em conflitos religiosos africanos por causa de sua política étnica.",
+   "D": "Com a nova rota da seda, a China financia portos, ferrovias e outras obras na África e amplia sua influência política. É o melhor exemplo de novo provedor.",
+   "E": "A política externa russa não é liberalizante nem pressiona pela democratização de outros países."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-58": {
+  "resposta": "C",
+  "motivos": {
+   "A": "É característica da IC: ela vende modelos de comportamento que as pessoas passam a imitar.",
+   "B": "É característica da IC: os astros parecem próximos e, ao mesmo tempo, míticos, e viram modelos.",
+   "C": "É a exceção: para Adorno e Horkheimer, a Indústria Cultural padroniza, estimula o conformismo e enfraquece o espírito crítico.",
+   "D": "É característica da IC: a produção em série e a propaganda tornam os gostos iguais.",
+   "E": "É característica da IC: a publicidade sustenta o sistema e cria um mundo de fantasia em torno do consumo."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-59": {
+  "resposta": "E",
+  "motivos": {
+   "A": "É correta: a rede urbana se reorganizou, com cidades de tamanhos variados mais ligadas entre si.",
+   "B": "É correta: a fronteira agropecuária e extrativa levou à urbanização do Centro-Oeste e do Norte.",
+   "C": "É correta: comunicação e transporte melhores permitiram o surgimento de novos centros fora do eixo tradicional.",
+   "D": "É correta: as cidades médias passaram a liderar novas regiões dinâmicas.",
+   "E": "É a incorreta: a rede urbana se interiorizou e não ficou presa ao litoral e à herança primário-exportadora."
+  },
+  "em": "2026-12-28"
+ },
+ "v135-60": {
+  "resposta": "E",
+  "motivos": {
+   "A": "É correta: cortes, casas e ruas mudam o caminho da água, que desce concentrada e com força nas chuvas.",
+   "B": "É correta: sem vegetação, a encosta fica exposta à chuva e ao intemperismo, e o risco de deslizamento cresce.",
+   "C": "É correta: o lixo entope canais e assoreia rios, reduzindo sua vazão.",
+   "D": "É correta: cortes e aterros deixam trechos mais íngremes, e a água escoa mais rápido.",
+   "E": "É a incorreta: impermeabilizar reduz a infiltração, em vez de facilitar. A água escoa pela superfície, e é isso que agrava as cheias."
+  },
+  "em": "2026-12-28"
+ }
+}

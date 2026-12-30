@@ -1,0 +1,497 @@
+{
+ "v114-136": {
+  "resposta": "B",
+  "motivos": {
+   "A": "350 ÷ 29 ≈ 12,07 mm por dia.",
+   "B": "382 ÷ 30 ≈ 12,73 mm por dia, a maior razão.",
+   "C": "390 ÷ 31 ≈ 12,58 mm por dia. Tem o maior volume, mas em mais dias.",
+   "D": "389 ÷ 33 ≈ 11,79 mm por dia.",
+   "E": "338 ÷ 29 ≈ 11,66 mm por dia."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-137": {
+  "resposta": "A",
+  "motivos": {
+   "A": "As diferenças são 57, 83, 95, 120, 158, 175 e 164. A soma é 852, e 852 ÷ 7 ≈ 121,7.",
+   "B": "120,0 é a diferença de 2009, valor central da lista. A pergunta pede a média das sete diferenças, não a mediana.",
+   "C": "110,5 é a média entre a primeira diferença (57) e a última (164). Ela ignora os cinco anos intermediários.",
+   "D": "82,0 está perto da diferença de 2005 apenas. A partir de 2007 todas as diferenças são maiores que isso.",
+   "E": "65,5 se aproxima só da diferença do início do período. As diferenças crescem e chegam a passar de 150."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-138": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A melhor média de X é (27 + 20)/2 = 23,5 °C.",
+   "B": "A melhor média de Y é 23 °C, em abril e maio ou em junho e julho.",
+   "C": "Z tem o mês mais quente (28 °C), mas a melhor média de dois meses seguidos é 24 °C.",
+   "D": "A melhor média de W é (23 + 24)/2 = 23,5 °C.",
+   "E": "Em maio e junho, K tem (25 + 26)/2 = 25,5 °C, a maior média de dois meses seguidos."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-139": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O I tem 240 m por R$ 4,90, cerca de R$ 0,0204 por metro.",
+   "B": "O II tem 240 m por R$ 4,50, cerca de R$ 0,0188 por metro. É o pacote mais barato, mas não o metro.",
+   "C": "O III tem 480 m por R$ 8,60, cerca de R$ 0,0179 por metro, o menor preço.",
+   "D": "O IV tem 600 m por R$ 11,00, cerca de R$ 0,0183 por metro.",
+   "E": "O V tem 480 m por R$ 8,70, um pouco mais que o III para a mesma metragem."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-140": {
+  "resposta": "D",
+  "motivos": {
+   "A": "I custa 500 + 0,40 · 12.000 = R$ 5.300.",
+   "B": "II custa 800 + 0,50 · 12.000 = R$ 6.800.",
+   "C": "III custa 2.000 + 0,20 · 12.000 = R$ 4.400. Tem a menor taxa por cópia, mas o maior valor fixo.",
+   "D": "IV custa 1.100 + 0,25 · 12.000 = R$ 4.100, o menor valor.",
+   "E": "V custa 600 + 0,30 · 12.000 = R$ 4.200."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-141": {
+  "resposta": "C",
+  "motivos": {
+   "A": "49 reduz o consumo em 2%. Com excesso de carga ele aumenta.",
+   "B": "50 é o consumo em 75 km com 10.000 kg. Faltam os 2% a mais.",
+   "C": "Com 10.000 kg, 75 km gastam 60 · 75/90 = 50 L. Com 2% a mais, 50 · 1,02 = 51 L.",
+   "D": "58,8 é 60 menos 2%. A distância agora é 75 km, e o consumo aumenta.",
+   "E": "61,2 é 60 mais 2%, o consumo em 90 km. São 75 km."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-142": {
+  "resposta": "C",
+  "motivos": {
+   "A": "100 é o número de tijolos que equivale à menor janela.",
+   "B": "100 e 2.400 são a janela mínima e a parede inteira, sem a janela.",
+   "C": "A parede tem 24 m², e cada face, 0,01 m²: seriam 2.400 tijolos. A janela ocupa mais que 100 e menos que 400 (1/6 da parede). Sobram entre 2.000 e 2.300.",
+   "D": "733 é menos que um terço da parede. A janela não chega a 1/6 dela.",
+   "E": "2.500 já passa dos 2.400 da parede sem janela."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-143": {
+  "resposta": "B",
+  "motivos": {
+   "A": "12 kJ é a energia mecânica total. A potencial só chegaria a isso se a cinética fosse zero.",
+   "B": "A soma é sempre 12 kJ. A potencial é máxima quando a cinética é mínima, 3 kJ em t = 2 h: 12 − 3 = 9 kJ.",
+   "C": "5 kJ é a energia potencial no início e no fim, quando a cinética vale 7.",
+   "D": "3 kJ é a energia cinética mínima.",
+   "E": "1 kJ é a energia potencial mínima, quando a cinética vale 11."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-144": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O fator 0,5 faria a área cair pela metade a cada ano.",
+   "B": "Aumentar 50% é multiplicar por 1,5. Começando com 500 no primeiro ano, no ano n houve n − 1 aumentos: 500 · 1,5ⁿ⁻¹.",
+   "C": "Somar 250 por ano só vale do primeiro para o segundo. Depois, os 50% incidem sobre uma área maior.",
+   "D": "Com n = 1 essa expressão dá 1.000, e não 500.",
+   "E": "O aumento não é fixo em 250. Os 50% incidem sempre sobre a área do ano anterior."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-145": {
+  "resposta": "D",
+  "motivos": {
+   "A": "13,7 é menos que o valor obtido com o fator 0,9 por seis anos.",
+   "B": "14,3 é próximo do valor de sete anos.",
+   "C": "14,6 não corresponde a 30 · 0,9⁶.",
+   "D": "27 ÷ 30 = 0,9. Em seis anos, 30 · 0,9⁶ = 21,87 · 0,729 ≈ 15,9 mil reais.",
+   "E": "17,7 é o valor ao final de cinco anos."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-146": {
+  "resposta": "B",
+  "motivos": {
+   "A": "5,00 é só o custo dos 625 g de W, que fornecem metade da vitamina X.",
+   "B": "A vitamina Y só vem de W: 100 ÷ 16 = 6,25 porções de 100 g, por R$ 5,00. Elas dão 50% de X. O resto vem de 200 g de Z, por R$ 0,60. Total: R$ 5,60.",
+   "C": "6,10 passa do mínimo. Bastam 625 g de W e 200 g de Z.",
+   "D": "6,20 é o gasto sem descontar a vitamina X que vem de W (5,00 + 1,20).",
+   "E": "10,00 é o gasto usando só W: 1.250 g para completar a vitamina X. Z a fornece por menos."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-147": {
+  "resposta": "A",
+  "motivos": {
+   "A": "y₁ sobe 40 °C em 20 s, ou 2 °C por segundo. Um aumento de 20 °C leva 10 s. y₂ sobe 20 °C em 40 s, ou 0,5 °C por segundo: em 10 s, 5 °C.",
+   "B": "10 é o número de segundos do intervalo.",
+   "C": "15 °C é a temperatura a que y₂ chega, e não o aumento.",
+   "D": "20 °C é o aumento de y₁. O outro objeto esquenta mais devagar.",
+   "E": "50 °C é a temperatura de y₁ no ponto B."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-148": {
+  "resposta": "C",
+  "motivos": {
+   "A": "11 cm dariam 2.816 cm³, menos que a embalagem atual.",
+   "B": "15 cm é a altura que mantém o volume atual. Faltam os 400 mL.",
+   "C": "A atual tem 3 · 8² · 20 = 3.840 cm³. A nova precisa de 4.240 cm³. 4.240 ÷ 256 ≈ 16,6, ou cerca de 17 cm.",
+   "D": "62 cm vem de usar o diâmetro no lugar do raio e esquecer os 400 mL.",
+   "E": "66 usa o diâmetro no lugar do raio."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-149": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O raio multiplicado por 6 faz o volume crescer 36 vezes.",
+   "B": "Triplicar a base e a altura faz o volume crescer 9 vezes.",
+   "C": "Triplicar o raio faz a área da base, e o volume, crescer 9 vezes.",
+   "D": "O volume é área da base vezes altura. Triplicando só a altura, ele triplica exatamente, e o custo é o menor.",
+   "E": "Triplicar o raio e a altura faz o volume crescer 27 vezes."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-150": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com 5 L a mais chegaria ao destino com 10 L.",
+   "B": "Com 10 L a mais chegaria ao destino com 15 L.",
+   "C": "Com 15 L a mais chegaria ao destino com 20 L.",
+   "D": "Até o posto são 480 km, que gastam 40 L: restam 10. O trecho final gasta 80 ÷ 16 = 5 L, e devem sobrar 25: são precisos 30. Faltam 20 L.",
+   "E": "Com 55 L a mais chegaria com 60 L, muito acima do pedido."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-151": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Treinar na própria confecção custa 9.000 − 1.500 = 7.500 por pessoa: 336 funcionários. Na empresa são 2.520.000 ÷ 4.000 = 630. A diferença é 294.",
+   "B": "336 é o número treinado pela própria confecção.",
+   "C": "390 vem de somar os 1.500 ao custo: 10.500, ou 240 pessoas. O valor deve ser abatido.",
+   "D": "504 vem de dividir por 5.000. Nenhuma das opções tem esse custo.",
+   "E": "630 é o total treinado pela empresa. A pergunta é quantos a mais."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-152": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A quantidade de pixels é dividida pela área, e não multiplicada.",
+   "B": "A quantidade de pixels é dividida, e a medida é a área do quadradinho, em cm².",
+   "C": "A razão está invertida, e o quadrado deve estar no centímetro.",
+   "D": "O quadradinho é uma área. A unidade é cm², e não cm.",
+   "E": "É a quantidade de pixels em cada quadrado de 1 cm de lado, ou seja, pixels por cm²."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-153": {
+  "resposta": "B",
+  "motivos": {
+   "A": "No Distrito Federal, 3,18 ÷ 2,28 ≈ 1,39.",
+   "B": "Em Goiás, 2,93 ÷ 1,95 ≈ 1,50, a maior razão.",
+   "C": "Em Mato Grosso, 3,17 ÷ 2,17 ≈ 1,46.",
+   "D": "No Rio de Janeiro, 3,14 ÷ 2,35 ≈ 1,34.",
+   "E": "Em São Paulo, 2,70 ÷ 1,90 ≈ 1,42."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-154": {
+  "resposta": "B",
+  "motivos": {
+   "A": "19,25 vem de tirar 10% de 82,50. A taxa foi calculada sobre o valor sem ela.",
+   "B": "82,50 ÷ 1,1 = R$ 75,00 sem a taxa. Tirando os sucos, 75 − 16,50 = 58,50. Cada prato custa 58,50 ÷ 3 = R$ 19,50.",
+   "C": "19,80 não fecha a conta: daria R$ 83,49 com a taxa.",
+   "D": "20,00 não fecha a conta: daria R$ 84,15 com a taxa.",
+   "E": "24,20 cobra a taxa outra vez e não divide direito: a conta passaria de R$ 97."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-155": {
+  "resposta": "C",
+  "motivos": {
+   "A": "144 não corresponde à diferença 240 − 36.",
+   "B": "180 não corresponde à diferença 240 − 36.",
+   "C": "A equipe I fez 36 m² em 3 · 2 · 6 = 36 horas de trabalho: 1 m² por hora. A II trabalhou 5 · 8 · 6 = 240 horas: 240 m². A diferença é 204.",
+   "D": "240 é o total da equipe II. Falta tirar os 36 da I.",
+   "E": "276 é a soma das duas equipes."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-156": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com o dobro do tempo e os mesmos estandes, são precisos menos voluntários, e não mais.",
+   "B": "Com o dobro do tempo, o mesmo grupo monta mais estandes (10). E para os mesmos 5 estandes bastam menos voluntários (5).",
+   "C": "O tempo dobrou, e as duas quantidades mudam.",
+   "D": "O mesmo grupo, com mais tempo, monta mais estandes.",
+   "E": "O mesmo grupo, com mais tempo, monta mais estandes, e não menos."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-157": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A reta I troca os eixos: ela passa por −10 °C e 0 °X.",
+   "B": "0 °C corresponde a −10 °X, e 100 °C, a 140 °X. A reta passa por (0; −10) e (100; 140).",
+   "C": "A reta III é decrescente. As duas escalas sobem juntas.",
+   "D": "A reta IV é decrescente e troca a fusão pela ebulição.",
+   "E": "A reta V iguala as duas escalas. Elas têm valores diferentes na fusão."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-158": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O primeiro cilindro é mais estreito que o segundo, e o nível cai mais depressa nele. Na zona esférica, que se estreita, a queda acelera. No gargalo ela é a mais rápida.",
+   "B": "Na zona esférica o garrafão se estreita, e o nível cai cada vez mais depressa, e não mais devagar.",
+   "C": "O primeiro cilindro é mais estreito que o segundo. O nível cai mais depressa nele, e não mais devagar.",
+   "D": "O nível cai mais depressa no primeiro cilindro, e acelera na zona esférica. O gráfico mostra o contrário.",
+   "E": "O garrafão tem quatro partes. Os dois primeiros cilindros têm larguras diferentes e pedem retas diferentes."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-159": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O ângulo em P é reto, porque PQ é perpendicular a MN.",
+   "B": "O triângulo tem mesmo dois lados iguais, mas o ângulo em P é reto.",
+   "C": "O ângulo em N é 45°, e não 60°.",
+   "D": "Os lados NP e PQ são iguais: o triângulo não é escaleno.",
+   "E": "A dobra leva CN sobre MN e divide ao meio o ângulo reto em N: 45°. O canto C, de 90°, vai para P. O outro ângulo também é 45°, e os lados NP e PQ são iguais."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-160": {
+  "resposta": "C",
+  "motivos": {
+   "A": "8 · 10⁻⁵ multiplica P₀ por 4. O expoente é da base 10.",
+   "B": "5 · 10⁻² não corresponde a 10⁴ · 2 · 10⁻⁵.",
+   "C": "80 = 20 log(P/P₀), então log(P/P₀) = 4 e P = 10⁴ · 2 · 10⁻⁵ = 2 · 10⁻¹ N/m².",
+   "D": "10³ daria um nível de cerca de 154 dB.",
+   "E": "2 · 10⁹ daria um nível de 280 dB."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-161": {
+  "resposta": "E",
+  "motivos": {
+   "A": "58 é pequeno demais: só o triângulo BCE tem 240 cm².",
+   "B": "96 é só a área do triângulo ABE.",
+   "C": "108 é pequeno demais: só o triângulo BCE tem 240 cm².",
+   "D": "184 é pequeno demais: só o triângulo BCE tem 240 cm².",
+   "E": "No triângulo BCE, BE = √(34² − 30²) = 16. No ABE, AE = √(20² − 16²) = 12. AC = 42 e BD = 32. A área é 42 · 32/2 = 672 cm²."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-162": {
+  "resposta": "E",
+  "motivos": {
+   "A": "24 · 10⁵ multiplica 8 por 300.000 sem passar os minutos para segundos.",
+   "B": "144 · 10⁵ é dez vezes menor que o certo.",
+   "C": "18 · 10⁶ é a distância de um só minuto-luz.",
+   "D": "24 · 10⁶ não usa os 60 segundos de cada minuto.",
+   "E": "8 minutos são 480 segundos. 480 · 300.000 = 144.000.000 = 144 · 10⁶ km."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-163": {
+  "resposta": "D",
+  "motivos": {
+   "A": "357/425 é a chance de alguém da empresa ter filhos.",
+   "B": "238 é o número de funcionários que têm filhos, menos os que têm dois.",
+   "C": "425 inclui os 68 sem filhos, que não participam do sorteio.",
+   "D": "Participam 425 − 68 = 357 funcionários. Destes, 119 têm dois filhos: 119/357.",
+   "E": "1/119 é a chance de um funcionário entre os que têm dois filhos, se só eles participassem."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-164": {
+  "resposta": "D",
+  "motivos": {
+   "A": "6 é o número de vértices do octaedro antes dos cortes.",
+   "B": "8 é o número de faces do octaedro.",
+   "C": "14 é o número de faces do octaedro truncado: 8 + 6.",
+   "D": "O octaedro tem 6 vértices, e em cada um chegam 4 arestas. Cada corte troca o vértice por um quadrado com 4 vértices: 6 · 4 = 24.",
+   "E": "30 soma os 6 vértices originais aos 24 novos. Os originais foram retirados."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-165": {
+  "resposta": "D",
+  "motivos": {
+   "A": "25 é o raio. O cilindro ocupa um diâmetro inteiro.",
+   "B": "35 é menor que o diâmetro. O cilindro não entraria.",
+   "C": "39 é menor que o diâmetro. O cilindro não entraria.",
+   "D": "O círculo de raio 25 cm precisa caber no quadrado da base. O menor lado é o diâmetro, 50 cm.",
+   "E": "157 é o comprimento da circunferência da base."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-166": {
+  "resposta": "B",
+  "motivos": {
+   "A": "30 kWh ainda deixariam sobra. A conta seria de R$ 214.",
+   "B": "Com 200 kWh a conta é 90 + 100 + 10 = R$ 200. Acima disso, 190 + 12 + 1,20x ≤ 220 dá x ≤ 15. O consumo máximo é 215 kWh, ou 35 a mais que os 180.",
+   "C": "Com 40 kWh a mais, a conta seria 190 + 24 + 12 = R$ 226.",
+   "D": "Com 42 kWh a mais, a conta passaria de R$ 228.",
+   "E": "Com 50 kWh a mais, a conta seria de R$ 238."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-167": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Na opção 1 o desconto é 1/9, cerca de 11,11%, menor que o da opção 2.",
+   "B": "11,11% é o desconto da opção 1, menor que os 12,5% da opção 2.",
+   "C": "12,5% é 1 dividido por 8, os pagos. O desconto é sobre as 9 unidades levadas.",
+   "D": "Na opção 2 paga-se por 7 de 8 unidades: o desconto é 1/8 = 12,5%. Na opção 1 é 1/9 ≈ 11,11%.",
+   "E": "14,28% é 1 dividido por 7, os pagos. O desconto é sobre as 8 unidades levadas."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-168": {
+  "resposta": "E",
+  "motivos": {
+   "A": "1,50 é o que a pessoa paga por lata. Não haveria lucro.",
+   "B": "2,40 daria um lucro de R$ 216.",
+   "C": "3,00 daria um lucro de R$ 360, só o aumento pedido.",
+   "D": "4,00 é o preço do primeiro mês.",
+   "E": "São 240 latas, que custam R$ 360. O novo lucro é 600 + 360 = 960. A venda deve somar 1.320: 1.320 ÷ 240 = R$ 5,50."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-169": {
+  "resposta": "E",
+  "motivos": {
+   "A": "De lado, o ponto M descreve um arco, e não uma reta.",
+   "B": "M fica sempre à mesma distância da haste. A curva é um arco de circunferência, e não uma parábola.",
+   "C": "As posições estão trocadas, e a curva não é uma parábola.",
+   "D": "As posições estão trocadas. Quem vê o arco é a estudante II.",
+   "E": "De frente, o vai e vem não aparece: M só sobe e desce, num segmento vertical. De lado, M se move a uma distância fixa da haste, num arco de circunferência."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-170": {
+  "resposta": "C",
+  "motivos": {
+   "A": "51 estaria a quatro passos de 139. O lote Costa está a dois.",
+   "B": "73 estaria a três passos de 139. O lote Costa está a dois.",
+   "C": "De 139 a 183 são dois passos: 44 ÷ 2 = 22. O lote Pereira é 139 − 22 = 117, e o Costa, 117 − 22 = 95.",
+   "D": "117 é o número do lote Pereira.",
+   "E": "161 é o número do lote Dias."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-171": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A média de I é 1.260 ÷ 3 = 420 Hz, a maior.",
+   "B": "A média de II é 1.170 ÷ 3 = 390 Hz. Teve a maior frequência em um teste, mas não na média.",
+   "C": "A média de III é 1.230 ÷ 3 = 410 Hz.",
+   "D": "A média de IV é 1.221 ÷ 3 = 407 Hz.",
+   "E": "A média de V é 1.170 ÷ 3 = 390 Hz."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-172": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com 3 ainda sobrariam 1.200 BTUh, o bastante para mais um.",
+   "B": "A sala exige 24 · 600 = 14.400, mais 4 · 600 das outras pessoas e 5 · 600 dos computadores: 19.800. Sobram 4.800. Cada novo funcionário, com computador, exige 1.200: são 4.",
+   "C": "6 exigiriam 7.200 BTUh. Sobram 4.800.",
+   "D": "7 exigiriam 8.400 BTUh. Sobram 4.800.",
+   "E": "8 conta só a pessoa, sem o computador dela."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-173": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Um milhão, cento e setenta e seis: não há \"mil\" depois de cento e setenta e seis. O número é 1 000 176.",
+   "B": "1 176 000 se lê um milhão, cento e setenta e seis mil.",
+   "C": "100 000 176 se lê cem milhões, cento e setenta e seis.",
+   "D": "176 000 000 se lê cento e setenta e seis milhões.",
+   "E": "1 000 000 176 se lê um bilhão, cento e setenta e seis."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-174": {
+  "resposta": "B",
+  "motivos": {
+   "A": "24 é a área do quarto em m², e não a escala.",
+   "B": "Na planta a área é 0,10 · 0,15 = 0,015 m². A razão das áreas é 24 ÷ 0,015 = 1.600. A dos comprimentos é a raiz: 40.",
+   "C": "Na escala 1 : 60 o quarto teria 6 m por 9 m, ou 54 m².",
+   "D": "1.600 é a razão entre as áreas. A escala compara comprimentos.",
+   "E": "16.000 deixaria o quarto com mais de 1 km de lado."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-175": {
+  "resposta": "C",
+  "motivos": {
+   "A": "No I o total é 29 + 15 = R$ 44,00.",
+   "B": "No II o total é 23 + 18 = R$ 41,00.",
+   "C": "No III o total é 25 + 20 − 5 = R$ 40,00, o menor.",
+   "D": "No IV o total é 50 com 10% de desconto: R$ 45,00.",
+   "E": "No V o total é 24 + 24 = R$ 48,00."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-176": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O líquido forma uma pirâmide semelhante ao tanque: (h/2)³ = 0,015t/0,24 = t/16. Então h³ = 8t/16 = t/2, e h = ∛(t/2).",
+   "B": "O tanque enche em 16 s, quando h deve ser 2 m. Essa expressão daria cerca de 1,26 m.",
+   "C": "Em 16 s essa expressão daria 0,2 m, e o tanque já está cheio, com 2 m.",
+   "D": "Em 16 s essa expressão daria cerca de 0,13 m, e o tanque já está cheio, com 2 m.",
+   "E": "Em 16 s essa expressão daria 0,6 m, e o tanque já está cheio, com 2 m."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-177": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Na escala 1 : 12 a reprodução teria 65 cm de comprimento.",
+   "B": "1 : 18 serve para a altura (360 ÷ 20), mas o comprimento ficaria com cerca de 43 cm.",
+   "C": "Na escala 1 : 21 o comprimento ficaria com cerca de 37 cm. A tela tem 30.",
+   "D": "Na escala 1 : 23 o comprimento ficaria com cerca de 34 cm. A tela tem 30.",
+   "E": "O comprimento pede 780 ÷ 30 = 26, e a altura, 360 ÷ 20 = 18. Para caber nas duas, vale a maior redução: 1 : 26."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-178": {
+  "resposta": "B",
+  "motivos": {
+   "A": "China e Índia têm algumas das maiores distâncias, e não as menores.",
+   "B": "Com estranhos a menor é a da Argentina (cerca de 85 cm), com conhecidos também (cerca de 60 cm), e com amigos, a da Noruega (cerca de 30 cm).",
+   "C": "A ordem está invertida. A Noruega tem a menor distância só com amigos.",
+   "D": "Nigéria e México têm distâncias altas nos três casos.",
+   "E": "China, Índia e Nigéria estão entre as maiores distâncias."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-179": {
+  "resposta": "D",
+  "motivos": {
+   "A": "4 de 2 quartos custam 880 mil e rendem 5%: 44 mil.",
+   "B": "3 de 3 quartos sem varanda custam 900 mil e rendem 4%: 36 mil.",
+   "C": "Com varanda cada um custa 345 mil. Três somam 1,035 milhão, acima do que há para investir.",
+   "D": "Custam 660 + 300 = 960 mil. O lucro é 33 + 12 = 45 mil, o maior possível entre as opções.",
+   "E": "Custam 865 mil e rendem 11 + 12 + 13,8 = 36,8 mil."
+  },
+  "em": "2026-12-28"
+ },
+ "v114-180": {
+  "resposta": "D",
+  "motivos": {
+   "A": "129 não corresponde a 4 anos humanos por ano de gato.",
+   "B": "133 não corresponde a 4 anos humanos por ano de gato.",
+   "C": "158 não corresponde a 4 anos humanos por ano de gato.",
+   "D": "A partir dos 15 anos (76 humanos), cada ano do gato soma 4. Aos 38 passaram-se 23 anos: 76 + 23 · 4 = 168.",
+   "E": "176 corresponderia a um gato de 40 anos."
+  },
+  "em": "2026-12-28"
+ }
+}

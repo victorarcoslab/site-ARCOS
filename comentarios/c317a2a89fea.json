@@ -1,0 +1,266 @@
+{
+ "c317a2a89fea-43": {
+  "resposta": "E",
+  "motivos": {
+   "A": "4.000 W seria aplicar os 200 V inteiros no resistor de 10 Ω.",
+   "B": "1.000 W não resulta do circuito equivalente dado.",
+   "C": "800 W é a potência total entregue: 200 V × 4 A. Falta separar a parte do resistor.",
+   "D": "640 W é o que se perde na resistência de 40 Ω, não na de 10 Ω.",
+   "E": "Certa. O circuito equivale a 200 V em série com 40 Ω. A corrente é 200 ÷ (40 + 10) = 4 A. No resistor: 10 × 4² = 160 W."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A I está errada: com carga desequilibrada, cada fase tem potência diferente.",
+   "B": "A II está errada: com o fio neutro, cada fase da carga recebe a tensão da fonte, de mesmo módulo.",
+   "C": "Certa. Sem o neutro, a corrente não tem por onde voltar além das próprias fases. A soma das três é zero.",
+   "D": "As duas ignoram o efeito do desequilíbrio e do neutro.",
+   "E": "A I continua errada, porque a carga não é equilibrada."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-45": {
+  "resposta": "D",
+  "motivos": {
+   "A": "5 kVAr corrige só um quarto da potência reativa.",
+   "B": "10 kVAr corrige metade.",
+   "C": "15 kVAr ainda deixa 5 kVAr sem compensar.",
+   "D": "Certa. Com fator de potência 0,866, o ângulo é 30°. A parte reativa é 40 × sen 30° = 20 kVAr, que o banco deve compensar.",
+   "E": "40 kVAr é a potência aparente total, não a reativa."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-46": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O valor está certo, mas no paquímetro o último algarismo é lido na marca do nônio que coincide. Não é estimado a olho.",
+   "B": "3,72 cm pediria que a marca 2 do nônio coincidisse com a escala. Quem coincide é a 1.",
+   "C": "Certa. O zero do nônio passou de 3,7 cm e a marca 1 coincide com um traço da escala. A medida é 3,71 cm, com o último algarismo determinado pelo nônio.",
+   "D": "A marca que coincide é a 1, então o último algarismo é 1, não 2.",
+   "E": "O zero do nônio não está exatamente sobre 3,7. Ele já passou um pouco."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-47": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A ponte trifásica com seis diodos gera 6 pulsos na saída em cada ciclo da tensão de fase.",
+   "B": "Com 6 pulsos em 2π, cada um ocupa π/3, e a unidade é radiano, não segundo.",
+   "C": "As correntes de fase se repetem a cada 2π, como as tensões.",
+   "D": "A II erra o período da tensão na carga.",
+   "E": "A III erra o período das correntes."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-48": {
+  "resposta": "D",
+  "motivos": {
+   "A": "0,002 corresponderia a 1.497 rpm.",
+   "B": "0,004 corresponderia a 1.494 rpm.",
+   "C": "0,006 corresponderia a 1.491 rpm.",
+   "D": "Certa. A velocidade síncrona é 120 × 50 ÷ 4 = 1.500 rpm. O escorregamento é (1.500 - 1.488) ÷ 1.500 = 0,008.",
+   "E": "0,010 corresponderia a 1.485 rpm."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-49": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A II também está certa: duração e frequência são os indicadores de continuidade.",
+   "B": "A I também está certa: há um indicador próprio para a interrupção em dia crítico, o DICRI.",
+   "C": "A III está errada: a apuração é mensal, e não a cada seis meses.",
+   "D": "Certa. O indicador de dia crítico faz parte da análise, e a continuidade é medida por duração e frequência.",
+   "E": "A III erra a periodicidade."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-50": {
+  "resposta": "B",
+  "motivos": {
+   "A": "No TN-C, neutro e proteção usam o mesmo fio, o que não serve para os circuitos terminais de uma casa.",
+   "B": "Certa. No TN-S, neutro e proteção são fios separados, como se usa nas tomadas de três pinos.",
+   "C": "O TN-C-S descreve a instalação toda, com parte unida e parte separada. Nos circuitos terminais já é TN-S.",
+   "D": "No TT, o aterramento da casa é independente do aterramento da fonte.",
+   "E": "O IT isola a fonte da terra e é usado em casos especiais, como centro cirúrgico."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-51": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A I está errada: um desenho em 3D sem informações ainda não é modelagem BIM.",
+   "B": "A II está certa, mas a III também está.",
+   "C": "A III está certa, mas falta a II.",
+   "D": "A I não é verdadeira. O BIM precisa de informação, não só de volume.",
+   "E": "Certa. O Revit é uma plataforma BIM, e os objetos paramétricos carregam dados técnicos, quantidades e fases."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-52": {
+  "resposta": "C",
+  "motivos": {
+   "A": "MEP reúne mecânica, elétrica e hidráulica. Arquitetura não faz parte.",
+   "B": "Ela informa sobre as instalações, não sobre a edificação completa.",
+   "C": "Certa. O modelo mostra antes da obra onde uma instalação bate em outra ou na estrutura.",
+   "D": "MEP é a parte de instalações dentro do BIM, não o próprio BIM.",
+   "E": "O modelo também serve à execução e à manutenção."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-53": {
+  "resposta": "E",
+  "motivos": {
+   "A": "9,72% exigiria 98 leituras fora da faixa.",
+   "B": "8,69% não resulta de 30 leituras em 1.008.",
+   "C": "5,34% corresponderia a cerca de 54 leituras.",
+   "D": "3,21% corresponderia a cerca de 32 leituras.",
+   "E": "Certa. São 1.008 leituras no período de medição. DRP = 30 ÷ 1.008 × 100 ≈ 2,97%."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-54": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Cada um tem 250.000 ÷ 20.000 = 12,5 A no primário e 250.000 ÷ 50 = 5.000 A no secundário. Em série a corrente é a mesma, 12,5 A. Em paralelo as correntes se somam: 10 kA.",
+   "B": "25 A seria somar os primários, mas eles estão em série.",
+   "C": "37,5 A não ocorre em primários ligados em série.",
+   "D": "50 A é quatro vezes a corrente nominal do primário.",
+   "E": "Os dois valores passam do nominal dos transformadores."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-55": {
+  "resposta": "C",
+  "motivos": {
+   "A": "298,75 V daria queda de só 1,25 V na armadura.",
+   "B": "295,50 V daria corrente de armadura de 90 A.",
+   "C": "Certa. O campo consome 300 ÷ 60 = 5 A. A armadura recebe 140 - 5 = 135 A. EA = 300 - 0,05 × 135 = 293,25 V.",
+   "D": "292,05 V não resulta da corrente de 135 A.",
+   "E": "290,55 V corresponderia a 189 A na armadura."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-56": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Abaixo da velocidade nominal, muda-se a tensão da armadura e mantém-se o campo.",
+   "B": "A II está errada: o torque depende do fluxo e da corrente, não segue a tensão na mesma proporção.",
+   "C": "A II invalida a combinação.",
+   "D": "A III está errada: mais corrente de campo aumenta o fluxo e o acoplamento, não diminui.",
+   "E": "As duas têm erro, no torque e no efeito do campo."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-57": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O resistor de 4R está ligado direto na fonte, em paralelo. A tensão nos seus terminais é U. Com a fonte em curto, a resistência vista é zero.",
+   "B": "O resistor R fica em curto quando a fonte é anulada, então a resistência não é R.",
+   "C": "R/4 não aparece: o curto da fonte zera a resistência.",
+   "D": "U/5 seria um divisor de tensão, que só existe em série.",
+   "E": "A resistência está certa, mas a tensão é U, porque a ligação é em paralelo."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-58": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Três retornos em I não bastam. O interruptor intermediário recebe dois fios e devolve dois.",
+   "B": "Certa. I vai ao interruptor intermediário: 4 retornos. II leva 3 retornos e mais fase, neutro e terra da tomada. III leva a fase e 2 retornos. IV leva fase, neutro e terra à tomada.",
+   "C": "Falta o terra em IV, necessário para a tomada.",
+   "D": "Em II falta a fase e o terra que seguem para a tomada.",
+   "E": "Em IV falta o neutro da tomada, e I precisa de 4 retornos."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-59": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A lei pede documentos por escrito, com data, local e assinatura. \"Escrito ou digital\" não é o que ela diz.",
+   "B": "Certa. A regra é a moeda nacional, mas a lei abre exceção para licitações internacionais, em que pode haver moeda estrangeira.",
+   "C": "Falha formal que não atrapalha a avaliação da proposta não leva à sua exclusão.",
+   "D": "A autenticidade pode ser provada diante de agente da Administração ou por declaração de advogado.",
+   "E": "O reconhecimento de firma só é exigido quando há dúvida sobre a autenticidade ou por imposição legal."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-60": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A II também está certa: a regra é pedir os documentos só do vencedor.",
+   "B": "A I também está certa: são as quatro áreas da habilitação.",
+   "C": "Certa. I e II seguem os artigos 62 e 63 da Lei 14.133. A III erra, porque a regularidade fiscal é pedida só do mais bem classificado.",
+   "D": "A III diz \"de todos os licitantes\", o que a lei não exige.",
+   "E": "A III está errada, e a I ficou de fora."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-61": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A recusa não obriga a cancelar tudo. Os demais podem ser chamados.",
+   "B": "Convocar os outros é possível, mas o valor não é limitado dessa forma simples.",
+   "C": "Contratar outro licitante é uma faculdade e segue a ordem de classificação.",
+   "D": "Certa. A recusa sem justificativa é descumprimento da obrigação, e a lei manda aplicar as penalidades.",
+   "E": "Não é preciso fazer nova licitação: há classificados a convocar."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-62": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A classe III serve, mas a IV permite ângulo ainda maior a 15 m.",
+   "B": "A 15 m, as curvas I e II ficam abaixo de 50°.",
+   "C": "A classe II fica abaixo de 50° nessa altura.",
+   "D": "Certa. A 15 m, só as curvas III e IV ficam acima de 50°. Nelas o ângulo adotado é permitido.",
+   "E": "A II precisa sair, porque sua curva em 15 m está abaixo de 50°."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-65": {
+  "resposta": "B",
+  "motivos": {
+   "A": "As curvas se encontram na parte de corrente alta, então a coordenação não é perfeita.",
+   "B": "Certa. A está mais perto da carga e deve abrir antes: Curva I. No curto-circuito as duas curvas se juntam, e os dois podem abrir ao mesmo tempo.",
+   "C": "O A deve ser o mais rápido, e a Curva II é a mais lenta.",
+   "D": "As curvas estão trocadas. O problema no curto existe, mas A é a Curva I.",
+   "E": "As curvas estão trocadas, e na sobrecarga elas ficam bem separadas."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-66": {
+  "resposta": "C",
+  "motivos": {
+   "A": "115 luminárias dariam mais de 750 lux.",
+   "B": "90 luminárias dariam 600 lux.",
+   "C": "Certa. Fluxo necessário: 500 × 150 m² ÷ (0,5 × 0,8) = 187.500 lúmens. Dividido por 2.500, são 75 luminárias.",
+   "D": "60 luminárias dariam 400 lux.",
+   "E": "45 luminárias dariam 300 lux."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-68": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A I está errada: o banco na entrada alivia só a rede antes dele. Nos equipamentos a corrente não muda.",
+   "B": "A II está certa, mas a III também está.",
+   "C": "A III está certa, mas falta a II.",
+   "D": "A I invalida a combinação.",
+   "E": "Certa. Com fator de potência 1, corrente e tensão ficam em fase. O excesso de capacitores pode elevar a tensão."
+  },
+  "em": "2026-12-28"
+ },
+ "c317a2a89fea-70": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O calor muda a capacidade do fio, então o cálculo não é o mesmo.",
+   "B": "É o contrário: no calor o fio conduz menos corrente com segurança.",
+   "C": "Certa. A 50 °C o cabo dissipa menos calor e aguenta menos corrente. A seção escolhida para 20 °C pode ficar pequena.",
+   "D": "Aumentar o disjuntor deixaria o cabo sem proteção.",
+   "E": "A classe do disjuntor depende do tipo de carga, não da temperatura do ambiente."
+  },
+  "em": "2026-12-28"
+ }
+}

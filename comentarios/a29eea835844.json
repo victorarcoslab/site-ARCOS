@@ -1,0 +1,508 @@
+{
+ "a29eea835844-3": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A ação do mercado sobre o bem-estar não é responsabilidade do Estado nem define accountability.",
+   "B": "Deliberar sobre políticas é participação social, uma ideia próxima, mas diferente.",
+   "C": "Governança entre níveis da federação é coordenação entre governos, não prestação de contas.",
+   "D": "Certa. Accountability é prestar contas e responder pelo que foi feito, inclusive pelo dinheiro público gasto.",
+   "E": "Reduz a ideia ao Legislativo e às contas federais. Ela vale para todo o Estado."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-4": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A burocracia estatal é formada por servidores. Não é um meio de o cidadão decidir.",
+   "B": "Essa coordenação ocorre dentro do governo, sem a população.",
+   "C": "A parceria público-privada é um contrato com empresas para obras ou serviços.",
+   "D": "Certa. No orçamento participativo, os moradores discutem e escolhem obras e serviços que a prefeitura vai pagar.",
+   "E": "Transparência é mostrar as informações. Aqui o cidadão vai além e decide."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-5": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Participar é uma forma de o cidadão lutar por direitos, e isso pesa mais para quem costuma ficar de fora das decisões.",
+   "B": "O texto fala da gestão pública, não de baratear serviços privados.",
+   "C": "Não se trata de práticas religiosas, e a participação tem apoio na Constituição.",
+   "D": "Participar não falseia nem anula órgãos reguladores. Ajuda a fiscalizar.",
+   "E": "Participar amplia a diversidade de vozes, não a reduz."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-6": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O líder autocrático impõe a sua decisão e não se adapta às diferenças.",
+   "B": "O transacional se baseia em troca de recompensa por resultado, sem foco no contexto.",
+   "C": "Certa. O líder situacional muda o estilo conforme o contexto e as pessoas. É o que o enunciado pede ao falar das singularidades das circunstâncias.",
+   "D": "O democrático ouve o grupo, mas é um estilo só, e não um ajuste a cada situação.",
+   "E": "O transformacional inspira mudanças. O enunciado, porém, destaca a adaptação às circunstâncias."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-7": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Quase ninguém entende, discute ou financia as estratégias. Falta um planejamento que junte metas, políticas e ações em um todo coerente.",
+   "B": "O problema não é falta de dinheiro: o orçamento existe, mas não está alinhado às estratégias.",
+   "C": "Nenhum dado do cenário trata de decisões concentradas em poucas pessoas.",
+   "D": "O cenário não menciona excesso de regras ou de papéis.",
+   "E": "Alinhamento seria uma qualidade. O que o cenário mostra é a falta dele."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-8": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Reduzir a competitividade local contraria o objetivo de relançar a economia da cidade. Agilidade na compra também não é o que define a compra sustentável.",
+   "B": "Comprar importados leva a demanda para fora e não fortalece a produção local, que é o objetivo declarado pelo prefeito.",
+   "C": "Critérios sustentáveis criam demanda por produtos e processos novos, e o poder de compra da prefeitura ajuda fornecedores da região a crescer. Isso liga a medida ao objetivo de relançar a economia local.",
+   "D": "A diversificação da economia pode até surgir como efeito indireto, mas a alternativa não a relaciona a fornecedores locais nem à sustentabilidade. A banca preferiu o efeito direto, de inovação e desenvolvimento local.",
+   "E": "Concentrar as compras em poucos fornecedores reduz a concorrência e a participação das empresas locais, o contrário do que se pretende."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-9": {
+  "resposta": "B",
+  "motivos": {
+   "A": "As audiências públicas do orçamento já são exigidas pela Lei de Responsabilidade Fiscal.",
+   "B": "Certa. As normas pedem estrutura, endereços e telefones, mas não mapas. Oferecer mapas vai além da obrigação.",
+   "C": "A Lei de Responsabilidade Fiscal já manda divulgar os pareceres prévios das contas.",
+   "D": "Repasses e transferências são itens obrigatórios da Lei de Acesso à Informação.",
+   "E": "As respostas às perguntas mais frequentes também estão na Lei de Acesso à Informação, art. 8º."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-10": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Autonomia é a liberdade para decidir como fazer o trabalho.",
+   "B": "Variabilidade é o número de habilidades diferentes que a tarefa exige.",
+   "C": "Certa. Identidade da tarefa é fazer um trabalho inteiro, do começo ao fim, e reconhecer o resultado.",
+   "D": "Significado é o efeito da tarefa na vida das outras pessoas.",
+   "E": "Feedback é a informação que a pessoa recebe sobre o próprio desempenho."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-11": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Interação entre organismo e meio lembra a visão biológica de Piaget. O jogo trata de saberes de vida e cultura.",
+   "B": "Assimilação e acomodação também são termos de Piaget, que não explicam o empate.",
+   "C": "Certa. Cada lado sabe o que sua história e seu trabalho ensinaram. O empate de dez a dez mostra que os saberes são diferentes, não maiores ou menores.",
+   "D": "Controlar comportamentos é ideia behaviorista, longe do diálogo de Paulo Freire.",
+   "E": "Reforço e punição também são do behaviorismo. O jogo buscou reflexão, não prêmio."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-13": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O Pisa avalia estudantes de 15 anos em matemática, leitura e ciências, idade perto do fim da escolaridade obrigatória em muitos países.",
+   "B": "O Pisa não dá acesso à universidade. Isso é papel do Enem no Brasil.",
+   "C": "Quem avalia o 4º e o 8º anos em matemática e ciências é o Timss.",
+   "D": "O Pisa não é voltado a jovens fora da idade escolar, como o Encceja.",
+   "E": "A leitura no 4º ano é avaliada pelo Pirls."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-14": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O benefício é pago de preferência à mulher, o que aumenta a sua autonomia.",
+   "B": "Certa. O programa exige frequência escolar, vacinação e acompanhamento de saúde. Por isso aproxima assistência social, saúde e educação.",
+   "C": "Há controle: as famílias estão no Cadastro Único e os dados são cruzados.",
+   "D": "O benefício segue critérios de renda definidos em lei, não troca por voto.",
+   "E": "Com renda, a família passa a consumir mais, não menos."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-15": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O STJ não exige que o carro fique parado na oficina para haver direito à devolução.",
+   "B": "Ficar com o carro nesse tempo não tira do consumidor o direito aos juros.",
+   "C": "O mesmo defeito que volta é o mesmo vício. O prazo não recomeça a cada conserto.",
+   "D": "Usar o carro entre os consertos não apaga a falha do fornecedor.",
+   "E": "Certa. Os 30 dias correm sem parar desde a primeira vez que o defeito apareceu até o conserto definitivo."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-16": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Instrumento de fomento é o meio de apoio, como bolsa ou financiamento, não a estrutura que acolhe a empresa.",
+   "B": "Gestão de projetos é um conjunto de técnicas, não uma organização de apoio a novos negócios.",
+   "C": "Certa. A incubadora dá apoio logístico, gerencial e tecnológico para criar e desenvolver empresas inovadoras.",
+   "D": "Política de inovação é o conjunto de diretrizes, não a estrutura que oferece o apoio.",
+   "E": "O núcleo de inovação cuida da política de inovação da instituição de pesquisa, como patentes."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-17": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Monitorar não é regular contas. É acompanhar a execução da política.",
+   "B": "A avaliação trata da política pública, e não de recursos privados.",
+   "C": "Certa. Avaliar mede o resultado alcançado. Monitorar acompanha, o tempo todo, se o combinado está sendo cumprido.",
+   "D": "Avaliar não é qualificar agentes, e o monitoramento não é só dos bancos.",
+   "E": "A satisfação é apenas um dos pontos da avaliação, e a sociedade também pode monitorar."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-18": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A teoria não trata de forças de coerção internacionais.",
+   "B": "Certa. Nas coalizões de defesa, atores com crenças parecidas se unem, de modo formal ou informal, para influenciar uma política.",
+   "C": "Grupos paramilitares não fazem parte da teoria. As coalizões agem no debate político.",
+   "D": "As coalizões reúnem gente de dentro e de fora do governo e não são \"antiburocracias\".",
+   "E": "A teoria vale para qualquer tema, não só para o setor militar."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-19": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A política regulatória cria regras de conduta. O programa paga um incentivo.",
+   "B": "\"Compensatória\" não aparece na tipologia clássica, que fala em distributiva, redistributiva, regulatória e constitutiva.",
+   "C": "\"Emancipatória\" também não é um tipo dessa classificação.",
+   "D": "Na redistributiva, o custo recai sobre um grupo definido, que perde para outro ganhar. Aqui não há um grupo que perde de forma direta. Como o foco é a baixa renda, há quem defenda esta opção, mas a banca não a aceitou.",
+   "E": "Certa. O benefício vai para um grupo determinado de estudantes e o custo se espalha por toda a sociedade. É a definição de política distributiva."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-20": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O Estado Novo foi uma ditadura. Não promovia a democracia.",
+   "B": "Certa. O governo Vargas dirigia a economia e a industrialização, e usou o ensino para formar a mão de obra de que precisava.",
+   "C": "Não houve privatizações: o Estado criou empresas, como a Companhia Siderúrgica Nacional.",
+   "D": "A lei fala dos interesses da Nação e das empresas. Atrair multinacionais não era a marca desse período.",
+   "E": "Cooperativas não aparecem no texto, que trata de trabalhadores, empresas e Nação."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-22": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A pressão da indústria pode levar a comprar o que não é melhor nem seguro.",
+   "B": "As ações na Justiça forçam a compra caso a caso, sem avaliar o conjunto.",
+   "C": "A preferência de quem prescreve não substitui a prova de que funciona.",
+   "D": "Certa. Pesquisa ética e revisões da literatura mostram benefícios, riscos e custos. É a base para decidir bem o que entra no SUS.",
+   "E": "A preocupação com gastos tende a frear a entrada de tecnologias, não a facilitar."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-23": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A natalidade não está estável. Ela vem caindo.",
+   "B": "A mudança no perfil das doenças é grande, com avanço das doenças crônicas.",
+   "C": "Certa. A população envelhece depressa nas duas faixas, mas em ritmos diferentes: Sul e Sudeste estão mais envelhecidos que o Norte.",
+   "D": "A população ainda cresce em número, só que mais devagar.",
+   "E": "O aumento da parcela de idosos vem também da queda dos nascimentos, e não só de políticas para eles."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-24": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Atuar de forma complementar nos serviços é papel dos estados, em apoio aos municípios.",
+   "B": "Certa. Ao Ministério da Saúde cabe planejar, criar normas, avaliar e controlar o sistema em todo o país.",
+   "C": "Prestar os serviços no próprio território é tarefa dos municípios.",
+   "D": "Promover a descentralização para os municípios é competência da direção estadual, segundo a Lei 8.080, art. 17.",
+   "E": "Organizar a rede regional cabe aos estados, junto com os municípios da região."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-25": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A vigilância acompanha três pontos: os fatores de risco, como fumo e sedentarismo, os casos e mortes, e a resposta dos serviços de saúde.",
+   "B": "Investimento público não é um dos três componentes. Falta a resposta dos sistemas de saúde.",
+   "C": "Só a morbimortalidade está certa. Faltam os fatores de risco e a resposta dos sistemas.",
+   "D": "A qualificação dos profissionais entrou no lugar da morbimortalidade, que é essencial.",
+   "E": "Só a resposta dos sistemas está certa. Sem fatores de risco e sem casos e mortes não há vigilância."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-26": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O avaliador pode ser interno, externo ou os dois. Não há regra única.",
+   "B": "Certa. A avaliação em saúde aceita números e relatos, e tanto experimentos quanto estudos da situação real.",
+   "C": "Na avaliação para a gestão, trabalha-se com o serviço funcionando de verdade, no contexto natural, e não controlado.",
+   "D": "A gestão também precisa olhar estrutura, processo e resultados, não só impactos.",
+   "E": "Para a gestão, o objetivo principal é ajudar a decidir. Gerar conhecimento é o alvo da pesquisa."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-27": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Fordismo é um modo de produção em massa, não um sistema de proteção social.",
+   "B": "Taylorismo é a divisão e o controle do trabalho na fábrica.",
+   "C": "Keynesianismo é teoria econômica que defende a ação do Estado contra as crises.",
+   "D": "Certa. O modelo criado na Alemanha de Bismarck é um seguro: só recebe quem contribuiu, e o valor depende da contribuição.",
+   "E": "No modelo de Beveridge, a proteção é para todos e vem dos impostos, sem exigir contribuição anterior."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-28": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Ética e moral podem estar no debate, mas a oposição do texto é entre privado e público, individual e coletivo.",
+   "B": "Certa. O que era visto como privado e individual passa a ser tratado como questão coletiva e pública.",
+   "C": "Clientelismo é troca de favores, o contrário de transformar interesses em direitos.",
+   "D": "Sindicato e corporação lembram os movimentos antigos, ligados ao trabalho.",
+   "E": "Esses movimentos ampliam a democracia ao criar direitos. Não são antidemocráticos."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-29": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O Suas não parte da pessoa isolada, e sim do lugar e dos vínculos dela.",
+   "B": "O governo é quem oferece as ações, não a base de organização delas.",
+   "C": "Certa. A proximidade do cidadão e a presença de riscos variam em cada lugar. Por isso as ações se organizam pelo território.",
+   "D": "A família é o centro do atendimento, mas a organização dos serviços segue o território.",
+   "E": "A comunidade faz parte do território. O termo usado pela política é \"base no território\"."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-30": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Educação não faz parte da seguridade social, e falta a previdência.",
+   "B": "Falta a assistência social, e a educação está fora desse conjunto.",
+   "C": "Certa. O art. 194 da Constituição define a seguridade como saúde, previdência e assistência social.",
+   "D": "Educação e habitação são direitos sociais, mas não compõem a seguridade.",
+   "E": "Só a previdência faz parte. Faltam saúde e assistência social."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-31": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O Decreto 6.044/2007 prevê, na atenção ao defensor em risco, assistência social, médica, psicológica e material.",
+   "B": "A política busca manter a pessoa atuando com segurança. Não prevê saída definitiva com asilo.",
+   "C": "O sigilo previsto é o dos dados do próprio defensor e do atendimento. A forma escrita aqui não é a diretriz.",
+   "D": "A suspensão das atividades, quando ocorre, é temporária, nunca permanente.",
+   "E": "O apoio vale para obrigações que exijam comparecimento pessoal, porque é aí que há risco."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-32": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Ofender o corpo ou a saúde é violência física. Calúnia, difamação e injúria são violência moral, segundo o art. 7º da Lei Maria da Penha.",
+   "B": "A violência psicológica causa dano emocional e controle. Calúnia e injúria têm nome próprio: moral.",
+   "C": "A violência sexual envolve ato sexual sem consentimento. O texto fala de integridade corporal.",
+   "D": "Erra nas duas: a primeira conduta é física e a segunda é moral.",
+   "E": "A patrimonial atinge bens e documentos, o que não aparece no enunciado."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-33": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A comunicação entre pessoas, ou consigo mesmo, não trata do encontro entre culturas e sistemas de justiça.",
+   "B": "Capacidade processual é poder entrar na Justiça. Os povos indígenas já têm isso, e o problema é a compreensão.",
+   "C": "Conciliar e homologar são formas de encerrar um processo, não de entender outra cultura.",
+   "D": "Estudos etnográficos podem ajudar, mas descrevem um povo. Não são a aproximação entre os dois lados.",
+   "E": "Certa. Aproximar a Justiça das culturas indígenas e adaptar rotinas é o diálogo entre etnias e culturas."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-34": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A lei não exige árvore genealógica das famílias.",
+   "B": "A identidade é do grupo, não de biografias individuais.",
+   "C": "Certa. O Decreto 4.887/2003 diz que a condição de quilombola é atestada pela autodefinição da própria comunidade.",
+   "D": "Prosopografia é o estudo de biografias coletivas, e a norma não a exige.",
+   "E": "O estudo antropológico pode apoiar o processo da terra, mas não é ele que atesta a identidade."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-35": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. As normas da educação indígena, como os arts. 78 e 79 da LDB, falam em ensino bilíngue e intercultural, com currículos e materiais próprios.",
+   "B": "Tratar povos indígenas como atrasados a serem \"evoluídos\" é a visão de tutela que a Constituição de 1988 deixou.",
+   "C": "Práticas etnocêntricas impõem uma cultura sobre a outra, o contrário do direito às diferenças.",
+   "D": "A assimilação queria dissolver a cultura indígena na nacional. Foi isso que mudou em 1988.",
+   "E": "Parece certa, mas só reconhece uma autonomia \"relativa\" e de modo genérico. A legislação foi concreta: escolas específicas, bilíngues, com currículo e material próprios."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-36": {
+  "resposta": "E",
+  "motivos": {
+   "A": "As terras indígenas não podem ser vendidas nem negociadas, e os direitos não se perdem com o tempo.",
+   "B": "Acerta em \"indisponíveis\", mas elas também são inalienáveis e os direitos não prescrevem.",
+   "C": "Os direitos são imprescritíveis, porém as terras não são alienáveis nem disponíveis.",
+   "D": "Falta a indisponibilidade: ninguém pode abrir mão dessas terras.",
+   "E": "Certa. É o texto do art. 231, § 4º, da Constituição: terras inalienáveis e indisponíveis, e direitos imprescritíveis."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-37": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A família nuclear é a de pais e filhos, justamente o que o enunciado exclui.",
+   "B": "A família acolhedora recebe a criança por um tempo, por meio de um programa, sem precisar de parentesco.",
+   "C": "A substituta é formada por guarda, tutela ou adoção. A avó é parente próxima e já tem vínculo.",
+   "D": "Certa. O art. 25 do ECA chama de extensa ou ampliada a família com parentes próximos que convivem e têm afeto com a criança.",
+   "E": "Monoparental é a família com só um dos pais e seus filhos."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-38": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A regra é ter a mesma proteção dos outros trabalhadores, e não uma proteção diferente.",
+   "B": "A proteção vale também para os sazonais e eventuais. Não há essa exceção.",
+   "C": "A convenção quer acesso igual ao emprego, inclusive ao qualificado.",
+   "D": "A servidão por dívida está incluída na proibição, não excluída.",
+   "E": "Certa. O art. 20 da Convenção 169 garante igualdade de oportunidade e de tratamento para homens e mulheres e proteção contra o assédio sexual."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-39": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Responder a consultas dos Estados por meio da Secretaria-Geral e estimular a consciência dos direitos é função da Comissão Interamericana.",
+   "B": "Fazer recomendações aos governos também é da Comissão (art. 41).",
+   "C": "Certa. O art. 63 da Convenção dá à Corte o poder de mandar garantir o direito violado, reparar as consequências e pagar indenização.",
+   "D": "Promover os direitos e pedir informações aos governos são tarefas da Comissão.",
+   "E": "Adotar providências para os direitos sociais é dever dos Estados (art. 26)."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-40": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Exílio é ser obrigado a viver fora do país.",
+   "B": "Certa. Causar sofrimento físico ou mental para obter informação, castigar ou intimidar é a definição de tortura.",
+   "C": "Detenção ilegal é prender sem base na lei, mesmo sem agressão.",
+   "D": "Execução sumária é matar sem processo nem julgamento.",
+   "E": "No desaparecimento forçado, a pessoa é levada e o Estado nega saber onde ela está."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Comparar custos e benefícios é outra análise. Além disso, aqui o projeto ainda não começou.",
+   "B": "Certa. Avaliar impacto é prever as consequências de algo proposto, antes que aconteça. É o que as três perguntas fazem.",
+   "C": "O projeto ainda não foi executado, e as perguntas não tratam da gestão.",
+   "D": "Checar metas atingidas é avaliação de resultado, feita depois.",
+   "E": "Variáveis que influenciaram decisões não são o foco. As perguntas olham os efeitos futuros."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-42": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Definir problema, teoria e projeto é a fase exploratória. Entrevistar e levantar documentos é o trabalho de campo.",
+   "B": "A primeira fase está certa, mas a segunda ainda coleta dados. A análise vem depois.",
+   "C": "Não há experimento, com controle de variáveis. A primeira fase é de preparação.",
+   "D": "Erra nas duas: não houve experimento, e a segunda fase é de coleta.",
+   "E": "O campo só começa no segundo momento, e a análise do material ainda não foi feita."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-43": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Na primeira técnica o pesquisador viveu o cotidiano delas, e não colheu um depoimento. Também não houve grupo focal.",
+   "B": "A segunda está certa, mas a primeira foi participar e observar.",
+   "C": "A ordem não bate: a observação participante veio primeiro.",
+   "D": "A segunda técnica foi individual, com a narrativa de cada uma, e não uma conversa em grupo.",
+   "E": "Certa. Presenciar e participar do dia a dia é observação participante. Ouvir como cada uma conta e interpreta o que viveu é história de vida."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-44": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"Intersticial\" se refere ao que está nos espaços entre as partes. Não descreve discriminações somadas.",
+   "B": "Intersetorial é a ação conjunta de áreas do governo, como saúde e educação.",
+   "C": "Intersubjetivo é o que ocorre na relação entre pessoas.",
+   "D": "Certa. A perspectiva interseccional mostra que raça, gênero, classe e outras marcas se cruzam e criam formas próprias de discriminação e privilégio.",
+   "E": "Interdiscursivo é o diálogo entre discursos, tema da linguagem."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-45": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O ciclo começou com uma pergunta, não com a coleta, e não parou na análise.",
+   "B": "Certa. A primeira pesquisa partiu de uma pergunta, e a resposta gerou nova pergunta. Por isso é uma espiral.",
+   "C": "Os achados não foram conclusivos: abriram outra investigação.",
+   "D": "O início foi uma dúvida, e não uma solução prática para testar.",
+   "E": "O final não é uma certeza. Cada resposta traz novas questões."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-46": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A participação não tira o rigor, e um dos seus ganhos é justamente a aprendizagem social.",
+   "B": "Ouvir os usuários é parte central, então a resposta às demandas é examinada.",
+   "C": "A avaliação participativa também exige preparo técnico, além de mediar o debate.",
+   "D": "Ela pode usar indicadores, questionários e entrevistas junto com o debate.",
+   "E": "Certa. O julgamento deixa de ser só do avaliador. Formuladores, gestores e usuários constroem juntos o valor dado ao programa."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-47": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O primeiro estudo quer conhecer o tema, não descrever. O segundo não busca causas.",
+   "B": "O primeiro pode ser chamado de formulador, mas o segundo não é exploratório: descreve com exatidão.",
+   "C": "O segundo estudo não explica causas. Apresenta características e frequência.",
+   "D": "O primeiro está certo, mas o segundo é descritivo, pois não investiga o porquê.",
+   "E": "Certa. Familiarizar-se com o tema e formular melhor o problema é estudo exploratório. Mostrar características e frequência é estudo descritivo."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-48": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A proteção de dados é um cuidado da pesquisa, mas não é o nome do documento de concordância.",
+   "B": "O sigilo é compromisso do pesquisador, não a autorização do participante.",
+   "C": "Os riscos são informados dentro do termo, mas esse não é o nome dele.",
+   "D": "Certa. O termo de consentimento livre e esclarecido traz as informações em linguagem simples e registra que a pessoa aceita participar.",
+   "E": "O assentimento é usado com crianças, adolescentes ou pessoas sem plena capacidade legal, e não é condicionado."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-49": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Validade é medir de fato o conceito que se quer, como o peso e a altura para a fome. Confiabilidade é ter coleta padronizada e bem-feita.",
+   "B": "Factibilidade é poder obter o dado a um custo razoável. Temporalidade trata do tempo e da atualização.",
+   "C": "Sensibilidade é reagir às mudanças. Inteligibilidade é ser fácil de entender.",
+   "D": "Transparência é mostrar como o indicador foi feito. Comunicabilidade é ser entendido pelo público.",
+   "E": "Especificidade é captar só as mudanças ligadas ao programa. Razoabilidade não descreve a qualidade da coleta."
+  },
+  "em": "2026-12-28"
+ },
+ "a29eea835844-50": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Os dois tipos de dado podem andar juntos, como o próprio estudo fez.",
+   "B": "Certa. São diferentes, mas se completam. Juntos ampliam a informação e tornam a interpretação mais confiável.",
+   "C": "A visão crítico-dialética não põe os números acima dos sentidos, nem o contrário.",
+   "D": "Há diferença, mas não uma oposição radical, já que o pesquisador usou os dois.",
+   "E": "Eles não se equivalem, e essa perspectiva não aceita uma linguagem neutra."
+  },
+  "em": "2026-12-28"
+ }
+}
