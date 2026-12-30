@@ -18,7 +18,7 @@ const PROVAS={
  unicamp:{nome:'Unicamp',banca:/^Unicamp/,n:30,ritmo:[300,72],materias:MATERIAS},
  enem:{nome:'ENEM',banca:/^ENEM/,n:40,ritmo:[630,180],enem:true,pesos:Object.fromEntries(ENEM.map(g=>[g,1]))},
  fgv:{nome:'FGV São Paulo',banca:/^FGV.*Paulo/,n:30,ritmo:[210,60],materias:FGV,pesos:{'Matemática':1,'Português':1,'Inglês':1,'Ciências Humanas':1}},
- insper:{nome:'Insper',banca:/^Insper/,n:30,minutos:105,materias:MATERIAS},
+ insper:{nome:'Insper',banca:/^Insper/,n:30,minutos:105,materias:MATERIAS,pesos:{'Matemática':1,'Linguagens':1}}, // 25 e 25 no caderno; do banco, três provas só têm a parte de matemática
  einstein:{nome:'Einstein',banca:/^Einstein/,n:30,minutos:105,materias:MATERIAS},
  'puc-campinas':{nome:'PUC-Campinas',banca:/^PUC-Campinas/,n:20,minutos:70,materias:MATERIAS},
  'concurso-0':{nome:'Câmara de SP · Arquitetura',trilha:0,n:30,ritmo:[300,100],pesos:{'Português':30,'Raciocínio lógico e matemático':20,'Conhecimentos específicos':50}},
