@@ -3,7 +3,7 @@
    Respostas em profileStore, chave arcosSimulado. O ranking não faz parte do site: ver ranking/LEIAME.md. */
 const smChave='arcosSimulado',smDia=86400000
 /* Provas com simulado. A FAU-USP e a SP Obras não têm prova objetiva. */
-const smProvas=['fuvest','unicamp','enem','fgv','insper','puc-campinas','concurso-0','concurso-2','concurso-3','concurso-4']
+const smProvas=['fuvest','unicamp','enem','fgv','insper','einstein','puc-campinas','concurso-0','concurso-2','concurso-3','concurso-4']
 let smDados=null,smCortes=null,smRelogio=0,smPos=0,smVez=0,smTela=''
 
 const smHoje=(t=Date.now())=>Math.floor((t-10800000)/smDia)

@@ -135,7 +135,8 @@ function inicio(){
  const v=provaGuardada()
  // Leva para a conta a prova que a pessoa escolheu como visitante.
  if(v&&account&&profileStore.getItem(provaChave)==null)provaDefinir(v.id,v)
- if(v)minhaProva();else escolherProva()
+ // Sem prova escolhida, a página inicial mantém o próprio título, que é o que o Google mostra.
+ if(v)minhaProva();else{escolherProva();document.title=TITULO}
 }
 function provaAbrir(escolhendo,titulo){
  for(const d of document.querySelectorAll('dialog[open]'))d.close()

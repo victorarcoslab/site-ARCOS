@@ -1,35 +1,35 @@
 # Cobertura das questões em texto
 
-Gerado por `node ferramentas/cobertura.cjs`. Pronta significa enunciado, alternativas e recursos conferidos com o original, exibidos sem PDF. O total conta registros do catálogo. Entre as prontas há 11.532 questões diferentes; as demais se repetem em outro caderno.
+Gerado por `node ferramentas/cobertura.cjs`. Pronta significa enunciado, alternativas e recursos conferidos com o original, exibidos sem PDF. O total conta registros do catálogo. Entre as prontas há 13.243 questões diferentes; as demais se repetem em outro caderno.
 
 | Modalidade | Cadernos | Questões | Prontas | Pendentes |
 |---|---:|---:|---:|---:|
-| Concursos | 188 | 8.440 | 7.632 | 808 |
-| Vestibulares | 72 | 4.430 | 3.929 | 501 |
-| **Total** | 260 | 12.870 | 11.561 | 1.309 |
+| Concursos | 196 | 8.839 | 8.100 | 739 |
+| Vestibulares | 92 | 5.523 | 5.193 | 330 |
+| **Total** | 288 | 14.362 | 13.293 | 1.069 |
 
 As áreas de vestibular compartilham cadernos. Não some as linhas abaixo.
 
 | Área | Cadernos | Questões | Prontas | Pendentes |
 |---|---:|---:|---:|---:|
-| Medicina | 34 | 2.305 | 1.804 | 501 |
-| Administração | 43 | 2.570 | 2.425 | 145 |
+| Medicina | 51 | 3.313 | 2.986 | 327 |
+| Administração | 46 | 2.655 | 2.586 | 69 |
 
 ## Concursos por fonte do caderno
 
 | Fonte | Cadernos | Questões | Prontas | Pendentes |
 |---|---:|---:|---:|---:|
-| conhecimento.fgv.br | 46 | 2.003 | 1.943 | 60 |
-| arquivos.qconcursos.com | 40 | 1.986 | 1.762 | 224 |
-| cdn.cebraspe.org.br | 26 | 1.663 | 1.501 | 162 |
-| sistemas.institutoverbena.ufg.br | 46 | 1.362 | 1.318 | 44 |
+| arquivos.qconcursos.com | 48 | 2.385 | 2.181 | 204 |
+| conhecimento.fgv.br | 46 | 2.003 | 1.954 | 49 |
+| cdn.cebraspe.org.br | 26 | 1.663 | 1.527 | 136 |
+| sistemas.institutoverbena.ufg.br | 46 | 1.362 | 1.319 | 43 |
 | www.gov.br | 8 | 387 | 356 | 31 |
 | copeve.ufal.br | 6 | 236 | 231 | 5 |
 | ibade.org.br | 5 | 196 | 188 | 8 |
 | quadrix.org.br | 2 | 178 | 0 | 178 |
 | selecon.org.br | 2 | 107 | 97 | 10 |
 | www.ufsm.br | 2 | 100 | 42 | 58 |
-| concurso.fundacaocefetminas.org.br | 2 | 73 | 56 | 17 |
+| concurso.fundacaocefetminas.org.br | 2 | 73 | 67 | 6 |
 | anexos.cdn.selecao.net.br | 1 | 50 | 46 | 4 |
 | fs.ibfc.org.br | 1 | 50 | 50 | 0 |
 | php.coperve.ufsc.br | 1 | 49 | 42 | 7 |
@@ -40,7 +40,7 @@ As versões em inglês e espanhol contam separadamente.
 
 | Caderno | Questões | Prontas | Pendentes | Anuladas | Sem página |
 |---|---:|---:|---:|---|---:|
-| FUVEST · USP 2027 · 1ª fase · V1 | 79 | 0 | 79 | 23 | 79 |
+| FUVEST · USP 2027 · 1ª fase · V1 | 79 | 79 | 0 | 23 | 79 |
 | UniCesumar 2027 · 1º semestre · Prova A | 50 | 43 | 7 | — | 0 |
 | UniCesumar 2026 · 2º semestre · Prova A | 50 | 42 | 8 | — | 0 |
 | UniCesumar 2026 · 1º semestre · Prova A | 50 | 47 | 3 | — | 0 |
@@ -59,12 +59,12 @@ As versões em inglês e espanhol contam separadamente.
 | ENEM 2022 · Reaplicação e PPL · 2º dia · Caderno 5 · Natureza | 45 | 36 | 9 | — | 0 |
 | ENEM 2020 · Reaplicação e PPL · 2º dia · Caderno 5 · Natureza | 44 | 38 | 6 | 135 | 0 |
 | ENEM 2020 · Digital · 2º dia · Caderno 5 · Natureza | 45 | 40 | 5 | — | 0 |
-| FUVEST · USP 2025 · 1ª fase · V1 | 90 | 81 | 9 | — | 0 |
-| FUVEST · USP 2024 · 1ª fase · V | 90 | 73 | 17 | — | 0 |
-| FUVEST · USP 2023 · 1ª fase · V | 90 | 75 | 15 | — | 0 |
-| FUVEST · USP 2020 · 1ª fase · V | 90 | 72 | 18 | — | 0 |
-| FUVEST · USP 2019 · 1ª fase · V | 90 | 59 | 31 | — | 0 |
-| FUVEST · USP 2018 · 1ª fase · V | 90 | 75 | 15 | — | 0 |
+| FUVEST · USP 2025 · 1ª fase · V1 | 90 | 90 | 0 | — | 0 |
+| FUVEST · USP 2024 · 1ª fase · V | 90 | 90 | 0 | — | 0 |
+| FUVEST · USP 2023 · 1ª fase · V | 90 | 90 | 0 | — | 0 |
+| FUVEST · USP 2020 · 1ª fase · V | 90 | 90 | 0 | — | 0 |
+| FUVEST · USP 2019 · 1ª fase · V | 90 | 90 | 0 | — | 0 |
+| FUVEST · USP 2018 · 1ª fase · V | 90 | 90 | 0 | — | 0 |
 | Unicamp 2027 · 1ª fase · Q e Y | 72 | 55 | 17 | — | 0 |
 | Unicamp 2026 · 1ª fase · Q e X | 72 | 62 | 10 | — | 0 |
 | Unicamp 2025 · 1ª fase · Q e Z | 71 | 54 | 17 | 53 | 0 |
@@ -74,6 +74,23 @@ As versões em inglês e espanhol contam separadamente.
 | Unicamp 2021 · 1ª fase · Exatas e Humanas · E e G | 72 | 56 | 16 | — | 0 |
 | PUC-Campinas 2027 · Medicina · Prova Geral | 50 | 43 | 7 | — | 0 |
 | PUC-Campinas 2027 · Medicina · Prova Específica | 20 | 13 | 7 | — | 0 |
+| Einstein 2017 · 1º semestre · 1ª fase | 50 | 50 | 0 | — | 0 |
+| Einstein 2019 · 1ª fase | 50 | 50 | 0 | — | 0 |
+| Einstein 2021 · 1ª fase | 50 | 49 | 1 | — | 0 |
+| FUVEST 2026 · 1ª fase · Prova V1 | 89 | 89 | 0 | 3 | 0 |
+| FUVEST 2021 · 1ª fase · Prova V | 90 | 90 | 0 | — | 0 |
+| FUVEST 2017 · 1ª fase · Prova V | 90 | 90 | 0 | — | 0 |
+| Einstein 2026 · 1ª fase | 50 | 50 | 0 | — | 50 |
+| Einstein 2025 · 1ª fase | 50 | 48 | 2 | — | 50 |
+| Einstein 2023 · 1º semestre · 1ª fase | 50 | 49 | 1 | — | 50 |
+| Einstein 2027 · 1ª fase | 50 | 49 | 1 | — | 50 |
+| Einstein 2024 · 1ª fase | 50 | 50 | 0 | — | 50 |
+| Einstein 2023 · 2º semestre · 1ª fase | 49 | 49 | 0 | 46 | 49 |
+| Einstein 2022 · 1ª fase | 50 | 50 | 0 | — | 50 |
+| Einstein 2020 · 1ª fase | 50 | 47 | 3 | — | 50 |
+| Einstein 2018 · 1ª fase | 50 | 50 | 0 | — | 50 |
+| Einstein 2017 · 2º semestre | 50 | 49 | 1 | — | 50 |
+| FUVEST 2022 · 1ª fase | 90 | 89 | 1 | — | 90 |
 | FGV · São Paulo 2027 · Unificado 2027.1 · 18/10/2026 · Tipo 1 | 59 | 59 | 0 | 10 | 0 |
 | FGV · São Paulo 2026 · 2026.2 · Prova 1 | 58 | 58 | 0 | 19, 53 | 0 |
 | FGV · São Paulo 2025 · EAESP 2025.2 · Tipo 1 | 60 | 60 | 0 | — | 0 |
@@ -112,19 +129,22 @@ As versões em inglês e espanhol contam separadamente.
 | ENEM 2021 · Reaplicação e PPL · 2º dia · Caderno 5 · Matemática | 45 | 45 | 0 | — | 0 |
 | ENEM 2020 · Reaplicação e PPL · 1º dia · Caderno 1 · Linguagens e Humanas | 95 | 95 | 0 | — | 0 |
 | ENEM 2020 · Reaplicação e PPL · 2º dia · Caderno 5 · Matemática | 45 | 45 | 0 | — | 0 |
+| Insper 2016 · 2º semestre · Análise Quantitativa e Lógica | 35 | 35 | 0 | — | 35 |
+| Insper 2017 · 2º semestre · Matemática | 25 | 24 | 1 | — | 25 |
+| Insper 2018 · 2º semestre · Matemática | 25 | 23 | 2 | — | 25 |
 
 ## Por que falta
 
 | Motivo | Questões |
 |---|---:|
-| Dúvida sobre qual texto de apoio pertence à questão, ou texto de apoio com trecho incerto | 391 |
-| Fórmula, símbolo ou linha que não saiu fiel ao original | 311 |
-| Caderno sem acesso automático (FUVEST, dois da Quadrix) | 257 |
-| Alternativas não identificadas, em geral porque as letras são imagens | 160 |
-| Figura cortada, ilegível ou misturada às alternativas | 128 |
+| Dúvida sobre qual texto de apoio pertence à questão, ou texto de apoio com trecho incerto | 338 |
+| Fórmula, símbolo ou linha que não saiu fiel ao original | 244 |
+| Caderno sem acesso automático (FUVEST, dois da Quadrix) | 178 |
+| Alternativas não identificadas, em geral porque as letras são imagens | 142 |
+| Figura cortada, ilegível ou misturada às alternativas | 106 |
 | Versão em espanhol do vestibular | 30 |
-| Questão não localizada no caderno | 25 |
-| Sem motivo registrado | 7 |
+| Questão não localizada no caderno | 19 |
+| Sem motivo registrado | 12 |
 
 ## Outras pendências
 
