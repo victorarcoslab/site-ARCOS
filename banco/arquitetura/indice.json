@@ -8,7 +8,8 @@
     "000006.json",
     "000007.json",
     "000008.json",
-    "000009.json"
+    "000009.json",
+    "000010.json"
   ],
   "ids": [
     "fgv-cmsp-2024-arquitetura-t1-56",
@@ -80,7 +81,16 @@
     "cebraspe-cau-mg-2025-078-002-01-78",
     "cebraspe-cau-mg-2025-078-002-01-79",
     "cebraspe-cau-mg-2025-078-002-01-80",
-    "cebraspe-cau-mg-2025-078-002-01-81"
+    "cebraspe-cau-mg-2025-078-002-01-81",
+    "cebraspe-cau-mg-2025-078-002-01-82",
+    "cebraspe-cau-mg-2025-078-002-01-83",
+    "cebraspe-cau-mg-2025-078-002-01-84",
+    "cebraspe-cau-mg-2025-078-002-01-85",
+    "cebraspe-cau-mg-2025-078-002-01-86",
+    "cebraspe-cau-mg-2025-078-002-01-87",
+    "cebraspe-cau-mg-2025-078-002-01-89",
+    "cebraspe-cau-mg-2025-078-002-01-90",
+    "cebraspe-cau-mg-2025-078-002-01-91"
   ],
   "pendencias": [
     {
@@ -775,6 +785,73 @@
       ],
       "treino": false,
       "motivo": "O definitivo marca E. A expressão “primordialmente” admite leitura não exaustiva. A lei não hierarquiza os componentes e todos os citados constam do § 5º. Manter fora do treino até esclarecer o alcance da enumeração."
+    },
+    {
+      "banca": "Cebraspe",
+      "instituicao": "Conselho de Arquitetura e Urbanismo do Estado de Minas Gerais",
+      "ano": 2025,
+      "edital": "Edital nº 1 – CAU/MG, de 07/03/2025",
+      "cargo": "Cargo 2 · Arquiteto e Urbanista",
+      "dataAplicacao": "2025-07-13",
+      "caderno": "078_CAU_MG_002_01",
+      "prova": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/078_CAU_MG_002_01.pdf",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Gab_Definitivo_078_CAU_MG_002_01.pdf",
+      "edicao": "2025",
+      "etapa": "Objetiva · P2 · 13/07/2025",
+      "turno": "manhã",
+      "idioma": "pt-BR",
+      "bloco": "Conhecimentos específicos",
+      "orgao": "Conselho de Arquitetura e Urbanismo do Estado de Minas Gerais",
+      "municipio": "Belo Horizonte, Ipatinga, Juiz de Fora, Montes Claros, Poços de Caldas, Uberlândia",
+      "municipiosAplicacao": [
+        "Belo Horizonte",
+        "Ipatinga",
+        "Juiz de Fora",
+        "Montes Claros",
+        "Poços de Caldas",
+        "Uberlândia"
+      ],
+      "uf": "MG",
+      "urlEdital": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Ed_1_CAU_MG_25_Abertura_atualizado_ret_5.pdf",
+      "urlConcurso": "https://www.cebraspe.org.br/concursos/cau_mg_25",
+      "urlHorarios": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Ed_3_CAU_MG_25_Locais_Horarios.pdf",
+      "paginaGabarito": 1,
+      "tipoGabarito": "definitivo",
+      "procedencia": "Cebraspe · CAU/MG · cargo 2 · prova específica 078_CAU_MG_002_01 e gabarito definitivo com o mesmo código. Municípios do item 1.3 do edital. Horário do edital nº 3. O caderno é identificado por código, sem indicação de cor.",
+      "id": "cebraspe-cau-mg-2025-078-002-01-88",
+      "idCanonico": "cebraspe-cau-mg-2025-arquitetura-reforco-parafusado-ductilidade-vigas-aco",
+      "area": "arquitetura",
+      "areasCompativeis": [
+        "arquitetura"
+      ],
+      "compartilhada": false,
+      "equivalencias": [],
+      "numero": 88,
+      "pagina": 2,
+      "referenciaOriginal": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/078_CAU_MG_002_01.pdf#page=2",
+      "disciplina": "Sistemas estruturais",
+      "assunto": "Estruturas de aço",
+      "subassunto": "Ductilidade do aço e escolha da ligação de reforço",
+      "formato": "certo/errado",
+      "correta": "C",
+      "status": "pendente",
+      "origemComentarios": "Arcos Lab · comentário editorial",
+      "conferidoEm": "2026-12-30",
+      "comentarios": {
+        "C": "Uma interpretação compatível com o gabarito é a fixação de uma chapa de reforço por parafusos. A ligação pode transferir esforços à chapa sem aquecimento local por soldagem, desde que o conjunto seja dimensionado para essa transferência.",
+        "E": "A reserva técnica é que ductilidade descreve a capacidade de deformação plástica antes da ruptura. Ela não define sozinha o reforço. A furação reduz a seção líquida e a escolha exige verificar a viga, a chapa e os modos de falha da ligação. Essa leitura explica a dúvida, embora a banca tenha aceitado C."
+      },
+      "norma": "ABNT NBR 8800, projeto de estruturas de aço e mistas de edifícios. Referência para verificação das ligações.",
+      "edicaoNorma": "ABNT NBR 8800:2024, versão corrigida de 2025 disponível na data da prova.",
+      "mudancasPosteriores": "Não foi identificada mudança posterior que altere o fundamento deste julgamento.",
+      "fontesTecnicas": [
+        "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Ed_1_CAU_MG_25_Abertura_atualizado_ret_5.pdf#page=40",
+        "https://repositorio.utfpr.edu.br/jspui/bitstream/1/8000/1/CT_COECI_2019_1_02.pdf#page=20",
+        "https://www.abntcatalogo.com.br/",
+        "https://site.abece.com.br/nbr-8800-tem-versao-corrigida-publicada/"
+      ],
+      "treino": false,
+      "motivo": "O definitivo indica C. O item não delimita a deficiência da viga nem o detalhe da ligação. Não foi confirmada recomendação geral de reforço parafusado baseada somente na ductilidade. A interpretação condicional não basta para liberar o item."
     }
   ],
   "retomada": {
@@ -810,11 +887,11 @@
     "tipoGabarito": "definitivo",
     "procedencia": "Cebraspe · CAU/MG · cargo 2 · prova específica 078_CAU_MG_002_01 e gabarito definitivo com o mesmo código. Municípios do item 1.3 do edital. Horário do edital nº 3. O caderno é identificado por código, sem indicação de cor.",
     "inicioBloco": 51,
-    "ultimaQuestao": 81,
-    "proximaQuestao": 82,
+    "ultimaQuestao": 91,
+    "proximaQuestao": 92,
     "proximaPagina": 2,
     "fimBloco": 120,
-    "observacao": "Retomar na questão 82, projeto bioclimático. Definitivos da FGV/CMSP (p. 3, tipo 1) e do CAU/MG (p. 1, cargo 2) reconferidos em 29/12/2026, sem mudança nas respostas de 51 a 100 e 51 a 81, respectivamente. Mantidas nove pendências da CMSP e duas do CAU/MG (52 e 67). O item 93 do CAU/MG consta anulado. Verificar novamente ao alcançá-lo.",
+    "observacao": "Continuar na questão 92 (coberturas). A 93 consta anulada por imprecisão no comunicado da banca. Registrar em pendências ao alcançá-la. Definitivos da CMSP 51–100 e do CAU/MG 51–91 conferidos em 30/12/2026, sem divergências nos registros anteriores. Pendências da CMSP mantidas e itens 52, 67 e 88 do CAU/MG fora do treino.",
     "cadernosAnteriores": [
       {
         "ano": 2024,
@@ -934,6 +1011,17 @@
         "prova": "https://cdn.cebraspe.org.br/concursos/PREF_MARINGA_22_NS/arquivos/743_PREF_DE_MARINGA_003_01.PDF",
         "gabarito": "https://cdn.cebraspe.org.br/concursos/PREF_MARINGA_22_NS/arquivos/GAB_DEFINITIVO_743_PREF_DE_MARINGA_003_01.PDF",
         "observacao": "Prova e definitivo localizados. Antes de incluir, conferir retificações, versão, páginas e início do bloco específico. Sem itens importados."
+      },
+      {
+        "banca": "FGV",
+        "instituicao": "Empresa Brasileira de Serviços Hospitalares",
+        "cargo": "Arquiteto",
+        "edital": "Edital nº 04 – EBSERH/Nacional – Área Administrativa",
+        "urlConcurso": "https://conhecimento.fgv.br/concursos/ebserh24/4",
+        "prova": "https://conhecimento.fgv.br/sites/default/files/concursos/grupo-5-arquitetoe4cnsgp05-tipo-1.pdf",
+        "caderno": "Tipo 1 · branca · manhã · código de controle 32",
+        "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserhadministrativo2024_gabarito_definitivo_v2_0.pdf",
+        "observacao": "Capa conferida. O definitivo retificado em 09/05/2025 consta na página da FGV, mas o arquivo retificado não abriu. Confirmar data de aplicação, páginas, equivalências com tipo 2 e retificações antes de incluir. Sem itens importados."
       }
     ]
   },
@@ -1018,7 +1106,16 @@
     "cebraspe-cau-mg-2025-078-002-01-78": "cebraspe-cau-mg-2025-arquitetura-projeto-integracao-experiencia-uso-tecnica",
     "cebraspe-cau-mg-2025-078-002-01-79": "cebraspe-cau-mg-2025-arquitetura-movimento-moderno-arte-funcao-tecnica-serie",
     "cebraspe-cau-mg-2025-078-002-01-80": "cebraspe-cau-mg-2025-arquitetura-vento-urbano-adensamento-efeitos-aerodinamicos",
-    "cebraspe-cau-mg-2025-078-002-01-81": "cebraspe-cau-mg-2025-arquitetura-ventilacao-natural-pressao-geometria-entrada"
+    "cebraspe-cau-mg-2025-078-002-01-81": "cebraspe-cau-mg-2025-arquitetura-ventilacao-natural-pressao-geometria-entrada",
+    "cebraspe-cau-mg-2025-078-002-01-82": "cebraspe-cau-mg-2025-arquitetura-projeto-bioclimatico-escalas-urbanas",
+    "cebraspe-cau-mg-2025-078-002-01-83": "cebraspe-cau-mg-2025-arquitetura-brises-fachadas-altura-solar",
+    "cebraspe-cau-mg-2025-078-002-01-84": "cebraspe-cau-mg-2025-arquitetura-conforto-urbano-alternativas-topografia",
+    "cebraspe-cau-mg-2025-078-002-01-85": "cebraspe-cau-mg-2025-arquitetura-carta-bioclimatica-orientacao-sombra-ar",
+    "cebraspe-cau-mg-2025-078-002-01-86": "cebraspe-cau-mg-2025-arquitetura-ar-condicionado-convencao-fachada",
+    "cebraspe-cau-mg-2025-078-002-01-87": "cebraspe-cau-mg-2025-arquitetura-peso-proprio-telhas-metalicas",
+    "cebraspe-cau-mg-2025-078-002-01-89": "cebraspe-cau-mg-2025-arquitetura-caminho-cargas-vigas-pilares",
+    "cebraspe-cau-mg-2025-078-002-01-90": "cebraspe-cau-mg-2025-arquitetura-elevadores-sobrecarga-bloqueio-partida",
+    "cebraspe-cau-mg-2025-078-002-01-91": "cebraspe-cau-mg-2025-arquitetura-incendio-exaustao-vertical-horizontal"
   },
   "equivalencias": {
     "fgv-cmsp-2024-cns205-t1-91": "fgv-cmsp-2024-arquitetura-t1-91",
@@ -1578,6 +1675,20 @@
       "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Gab_Definitivo_078_CAU_MG_002_01.pdf",
       "correta": "C",
       "observacao": "Item 71 reconferido na página 1 do definitivo do cargo 2, código 078_CAU_MG_002_01."
+    },
+    "cebraspe-cau-mg-2025-078-002-01-81": {
+      "conferidoEm": "2026-12-30",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Gab_Definitivo_078_CAU_MG_002_01.pdf",
+      "correta": "C",
+      "fonteAlteracao": "https://cdn.cebraspe.org.br/concursos/CAU_MG_25/arquivos/B2BBCA980F0DD58B9DA2E58C54258D5A6F2CC990523B7284E7A0516B753795E2.pdf#page=1",
+      "observacao": "Item 81 do cargo 2 alterado de E para C após recurso. Definitivo conferido na página 1."
+    },
+    "cebraspe-cau-mg-2025-078-002-01-82": {
+      "conferidoEm": "2026-12-30",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Gab_Definitivo_078_CAU_MG_002_01.pdf",
+      "correta": "C",
+      "fonteAlteracao": "https://cdn.cebraspe.org.br/concursos/CAU_MG_25/arquivos/B2BBCA980F0DD58B9DA2E58C54258D5A6F2CC990523B7284E7A0516B753795E2.pdf#page=1",
+      "observacao": "Item 82 do cargo 2 alterado de E para C após recurso. Definitivo conferido na página 1."
     }
   }
 }
