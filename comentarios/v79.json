@@ -1,0 +1,502 @@
+{
+"v79-1": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Homologia é a semelhança herdada de um ancestral comum. Aqui as famílias são diferentes e o aspecto surgiu em cada uma por conta própria.",
+"B": "Camuflagem é confundir-se com o ambiente. O texto fala de duas plantas parecidas entre si.",
+"C": "É a ideia de Lamarck, que a ciência não aceita: o que o indivíduo adquire em vida não passa aos filhos.",
+"D": "Certa. Plantas de famílias distintas ficaram parecidas porque viveram sob a mesma pressão, a falta de água. Isso é convergência, e as estruturas são análogas."
+}
+},
+"v79-2": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Com H presente, o primeiro genótipo dá sangue AB e o segundo dá sangue A.",
+"B": "Certa. Hhii não tem alelo A nem B. Os outros dois são hh: sem antígeno H, não há o que converter em A ou B. Todos aparecem como tipo O.",
+"C": "Só hhii é tipo O. O segundo é tipo A e o terceiro é tipo AB, pois os dois têm H.",
+"D": "Os dois primeiros são tipo O, mas o último tem H e o alelo B: é sangue tipo B."
+}
+},
+"v79-3": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Sem o predador, o mexilhão toma conta da rocha. Por isso o número de espécies na Área 1 despenca.",
+"B": "A influência é enorme: bastou retirar a estrela-do-mar para a Área 1 perder quase todas as espécies.",
+"C": "A Área 1 perdeu a maior parte das espécies. Quem se manteve estável e diversa foi a Área 2.",
+"D": "Na Área 2 as estrelas-do-mar continuam comendo o molusco, que não cresce sem controle. O crescimento explosivo foi na Área 1."
+}
+},
+"v79-4": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "A malária é transmitida por outro mosquito, o do gênero Anopheles.",
+"B": "Certa. Nas cidades, o Aedes aegypti também transmite a febre amarela, além de dengue, zika e chikungunya.",
+"C": "A escarlatina é causada por bactéria e passa de pessoa a pessoa, pela saliva.",
+"D": "A tuberculose é causada por bactéria e passa pelo ar, sem mosquito."
+}
+},
+"v79-5": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "A proteína A não se copia sozinha. Os novos vírus fazem a proteína que o RNA manda, e o RNA é da linhagem B.",
+"B": "Não há RNA da linhagem A na planta. Só o RNA B entrou e só ele é copiado.",
+"C": "Certa. O RNA é o material genético. O RNA B se copia e comanda a produção de proteína B, e os novos vírus são inteiramente B.",
+"D": "Da linhagem A só veio a capa de proteína, que não traz informação genética."
+}
+},
+"v79-6": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "A II está certa, mas a I não: o oxigênio do anel está entre dois carbonos, sem C=O. É éter, e não éster.",
+"B": "A II está certa, mas a III não: só o anel que tem o OH é aromático.",
+"C": "Certa. Há três CH₃ ligados aos anéis e uma cadeia de cinco carbonos (pentil). Há ligações duplas e ramificações, logo a cadeia é insaturada e ramificada.",
+"D": "A IV está certa, mas a I troca éter por éster."
+}
+},
+"v79-7": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O metano tem 16 g/mol, menos que o ar (28,96), e por isso flutua. O hidrogênio está certo.",
+"B": "Está trocado: o hélio (4 g/mol) flutua, e o gás carbônico, o mais pesado, é o que escapa mais devagar.",
+"C": "O metano flutua, e o hélio escapa mais devagar que o hidrogênio (4 contra 2 g/mol).",
+"D": "Certa. O CO₂ tem 44 g/mol, mais que o ar, e não flutua. O H₂, com 2 g/mol, é o que atravessa a borracha mais depressa."
+}
+},
+"v79-8": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Dobra-se a I, triplica-se a II e inverte-se a III: 2 × (–394) + 3 × (–286) + 1368 = –788 – 858 + 1368 = –278 kJ/mol.",
+"B": "Somar –394, –286 e –1368 dá –2048. Faltou multiplicar as duas primeiras e inverter a terceira.",
+"C": "Não sai das equações: com a I dobrada, a II triplicada e a III invertida, a soma é –278.",
+"D": "O sinal positivo diria que a formação absorve calor. A soma dá negativo: ela libera 278 kJ/mol."
+}
+},
+"v79-9": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "A I está certa, mas a II e a III também estão.",
+"B": "Faltou a III: é preciso ter pelo menos a energia de ativação, e o calor aumenta o número de moléculas que a alcançam.",
+"C": "Certa. Mais calor significa mais choques e mais moléculas além da energia mínima, como mostra a curva de alta temperatura.",
+"D": "A IV está errada: toda reação passa pelo complexo ativado, seja endotérmica ou exotérmica."
+}
+},
+"v79-10": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "É perto do que se acha quando se esquece a pureza: 200 g puros dariam uns 213 g de SO₂.",
+"B": "Certa. Pirita pura: 0,92 × 200 = 184 g. Cada 120 g de FeS₂ dão 2 mols de SO₂, ou 128 g. Então 184 × 128 ÷ 120 ≈ 196 g.",
+"C": "É massa demais: 184 g de pirita têm cerca de 98 g de enxofre, que formam no máximo uns 196 g de SO₂.",
+"D": "É pouco demais: 1,5 mol de pirita gera cerca de 3 mols de SO₂, e cada mol tem 64 g."
+}
+},
+"v79-11": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Com 10 em comum, Norte ou Sul somariam 89 + 78 – 10 = 157, e só há 147 turistas fora os 33.",
+"B": "Com 13 em comum, a união daria 154, mais que os 147 possíveis.",
+"C": "Com 17 em comum, a união daria 150, ainda acima de 147.",
+"D": "Certa. Fora os 33, sobram 180 – 33 = 147 que foram ao Norte ou ao Sul. Como 89 + 78 = 167, os 20 a mais foram contados duas vezes."
+}
+},
+"v79-12": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Com p = 51/101 do preço, o saldo seria 50/101. Com 6% de juros vira 53/101, diferente da primeira parcela.",
+"B": "Certa. Preço 1 e parcela p: o saldo 1 – p cresce 6% em 3 meses. De 1,06(1 – p) = p sai p = 1,06 ÷ 2,06 = 53/103.",
+"C": "Essa fração serviria para juros de 10% no período: 1,10 ÷ 2,10 = 55/105. Aqui são 6%.",
+"D": "Serviria para juros de 14% no período. Três meses a 2%, em juros simples, dão 6%."
+}
+},
+"v79-13": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O maior número possível é 70, e 70 ÷ 12 não é exato.",
+"B": "O maior número possível é 70, e 70 ÷ 13 não é exato.",
+"C": "Certa. De 5n(n + 3) < 26270 vem n(n + 3) < 5254. Com 71 dá exatamente 5254, que não serve; com 70 dá 5110. E 70 = 14 × 5.",
+"D": "O maior número possível é 70, e 70 ÷ 15 não é exato."
+}
+},
+"v79-14": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "É 26/54, que junta as duas turmas em uma só. O sorteio é primeiro da turma, e as turmas têm tamanhos diferentes.",
+"B": "Vale 0,469. A conta certa dá 0,475.",
+"C": "Certa. Cada turma tem chance 1/2: 1/2 × 10/24 + 1/2 × 16/30 = 5/24 + 8/30 = 19/40.",
+"D": "Vale cerca de 0,396, menor que a chance na turma A (10/24 ≈ 0,417) e na B (0,533). A média das duas não pode ficar abaixo de ambas."
+}
+},
+"v79-15": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O sistema dá X = 820, Y = 1610 e Z = 1950. A diferença é 1950 – 820 = 1130 metros.",
+"B": "Com X = 820, a maior pista teria 2170 metros, mas Z mede 1950.",
+"C": "Exigiria uma pista de 2390 metros. Nenhuma passa de 1950.",
+"D": "Exigiria uma pista de 2610 metros. Nenhuma passa de 1950."
+}
+},
+"v79-16": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "As duas maiores raízes são 3/2 e 4/3, e a diferença é 1/6.",
+"B": "Certa. O produto –4 mostra que 1 também é raiz. Dividindo por (x + 4)(x – 1) sobra 6x² – 17x + 12, com raízes 3/2 e 4/3. A diferença é 1/6.",
+"C": "Daria 1/4 com 3/2 e 5/4, mas 5/4 não zera 6x² – 17x + 12.",
+"D": "É a diferença entre 3/2 e 1, a maior e a menor das raízes positivas. Entre elas ainda há 4/3."
+}
+},
+"v79-17": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Se saísse o 4, a soma seria 30 – 4 + 1 = 27, com média 5,4.",
+"B": "Se saísse o 5, a soma seria 26, com média 5,2.",
+"C": "Se saísse o 6, a soma seria 25, com média 5.",
+"D": "Certa. A soma de Pedro era 5 × 6 = 30 e passou a 5 × 4,8 = 24. Então 30 – x + 1 = 24, e x = 7."
+}
+},
+"v79-18": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. BF² = BE·BA dá BA = 16, e CF² = CD·CA dá CA = 9. Com BC = 14, cos A = 141/288. No triângulo ADE, com AE = 12 e AD = 5, DE² = 169 – 58,75 = 110,25. Logo DE = 10,5.",
+"B": "O quadrado seria 118,81, e a lei dos cossenos dá 110,25.",
+"C": "O quadrado seria 127,69, e a lei dos cossenos dá 110,25.",
+"D": "O quadrado seria 136,89, e a lei dos cossenos dá 110,25."
+}
+},
+"v79-19": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. A pirâmide tem 12² × 15 ÷ 3 = 720 cm³. A seção de lado 4 fica a 5 cm do topo, e o furo tem 10 cm de fundura: 4² × 10 = 160. Sobram 560 cm³.",
+"B": "Seria um furo de 130 cm³, com 8,125 cm de fundura. Ele pode chegar a 10 cm.",
+"C": "Seria um furo de 100 cm³, com 6,25 cm de fundura. Ele pode chegar a 10 cm.",
+"D": "Seria um furo de 80 cm³, com só 5 cm de fundura. Esses 5 cm são o que sobra acima do furo."
+}
+},
+"v79-20": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O centro está 4 unidades à direita de A. O raio não pode ser menor que 4.",
+"B": "Vale cerca de 2,2, menor que os 4 de distância horizontal entre A e o centro.",
+"C": "Vale cerca de 2,8, menor que os 4 de distância horizontal entre A e o centro.",
+"D": "Certa. A reta é 4x – 3y = 0. De |28 – 3k| ÷ 5 = 2 sai k = 6, a única ordenada inteira. O raio é a distância de (7, 6) a (3, 4): √(16 + 4) = 2√5."
+}
+},
+"v79-21": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. As forças são par de ação e reação, com o mesmo módulo: a razão é 1. Correntes de sentidos opostos se repelem.",
+"B": "3 é a razão entre as correntes. As forças são iguais, e a atração só ocorre com correntes no mesmo sentido.",
+"C": "12 é o produto das correntes, que entra no valor da força, e não na razão. E correntes opostas se repelem.",
+"D": "As duas forças são iguais e opostas, mas agem em fios diferentes. Por isso não se anulam."
+}
+},
+"v79-22": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "A 20 cm o objeto fica no centro de curvatura, e a imagem tem o mesmo tamanho dele, 10 cm.",
+"B": "A 25 cm o aumento é 10 ÷ (10 – 25) = –2/3, e a imagem teria 6,7 cm.",
+"C": "Certa. A imagem é real, invertida e 4 vezes menor: aumento –1/4. O espelho côncavo tem foco 10 cm: 10 ÷ (10 – p) = –1/4 dá p = 50 cm.",
+"D": "A 75 cm o aumento é 10 ÷ (10 – 75) ≈ –0,15, e a imagem teria só 1,5 cm."
+}
+},
+"v79-23": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Com temperatura constante, p × L não muda: 1,0 × 45 = 1,2 × L, e L = 37,5 cm. O pistão andou 45 – 37,5 = 7,5 cm.",
+"B": "Reduzir 20% do comprimento (9 cm) deixaria 36 cm e pressão de 1,25 atm, mais que o necessário.",
+"C": "Andando 15 cm, sobrariam 30 cm e a pressão seria 1,5 atm.",
+"D": "37,5 cm é o comprimento que sobra para o ar, e não o quanto o pistão andou."
+}
+},
+"v79-24": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "O g está multiplicando na distância. Gravidade maior faz o bloco parar antes, então g fica no denominador, junto com o 2.",
+"B": "Certa. A freada é a = g(sen θ + μ cos θ). De v₀² = 2ad sai d = v₀² ÷ [2g(sen θ + μ cos θ)], e t = v₀ ÷ a. No tempo impresso faltam os parênteses depois do g, mas é a única opção com a distância certa.",
+"C": "O μ só multiplica o cosseno, pois vem do atrito μN. E mais atrito não pode aumentar a distância.",
+"D": "O μ não pode multiplicar o seno, que vem do peso. Sem atrito, essa fórmula daria distância infinita."
+}
+},
+"v79-25": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "É pouco: só levar a água de 20 a 100 ºC já usa 13% da energia, e vaporizar 750 g usa mais 64%.",
+"B": "25% é a fração de água que restou, e não o rendimento.",
+"C": "A soma do aquecimento (13%) com a vaporização de 750 g (64%) passa de 71%: dá cerca de 77%.",
+"D": "Certa. Energia elétrica: 110 × 10 × 2400 s = 2,64 MJ. Calor usado: 1000 × 80 + 750 × 540 = 485000 cal ≈ 2,04 MJ. O rendimento é cerca de 77%."
+}
+},
+"v79-26": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O mapa é o dos “quatro Brasis”, de Milton Santos e Maria Laura Silveira, que usa a presença de técnica, ciência, informação e finanças para dividir o país.",
+"B": "A Região Concentrada reúne justamente o comando econômico e financeiro, com São Paulo no centro.",
+"C": "O agronegócio do Centro-Oeste é muito mecanizado e voltado à exportação, e emprega pouca gente.",
+"D": "Na divisão dos autores, a Amazônia é a região com menor densidade técnica. E o relevo plano e a agricultura comercial não resumem a região."
+}
+},
+"v79-27": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "É objetivo do acordo: os países se comprometeram a reduzir as emissões de gases de efeito estufa.",
+"B": "É objetivo do acordo: manter o aquecimento bem abaixo de 2 ºC em relação ao período pré-industrial.",
+"C": "É objetivo do acordo: aumentar a adaptação às mudanças do clima sem ameaçar a produção de alimentos.",
+"D": "Certa. O acordo pede que o pico das emissões seja atingido o mais cedo possível, e não o mais lentamente possível."
+}
+},
+"v79-28": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Eles não foram aceitos: o governo de maioria budista lhes nega até a cidadania. E a presença muçulmana na região é bem anterior ao século XX.",
+"B": "Certa. O governo os trata como imigrantes ilegais trazidos pelos britânicos, mas historiadores apontam muçulmanos em Rakhine há séculos.",
+"C": "Eles vivem em Rakhine há muitas gerações, e não há vinte anos. E não foram para impor sua religião.",
+"D": "O exército é mesmo acusado de limpeza étnica. O erro está no fim: a fuga vem da perseguição, e não de uma exigência de autonomia feita por todo o grupo."
+}
+},
+"v79-29": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O socorro aos bancos foi resposta à crise, e não a causa.",
+"B": "A crise nasceu no crédito imobiliário privado, e não em gastos sociais do governo.",
+"C": "Certa. Com juros baixos desde o começo dos anos 2000, o crédito para comprar casa se espalhou até quem não podia pagar. Quando os calotes vieram, a bolha estourou.",
+"D": "Não houve alta de impostos que explicasse a crise. No período, os Estados Unidos até reduziram tributos."
+}
+},
+"v79-30": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Na cidade ainda falta esgoto para cerca de um quarto dos domicílios, e no campo os três serviços alcançam pouca gente: 34,5%, 9,9% e 35,3%.",
+"B": "No campo, só 34,5% dos domicílios têm água por rede geral. Isso é um terço, e não a maioria.",
+"C": "Não vale para o país como um todo: nas cidades, água (93,9%) e lixo (98,9%) chegam a quase todos.",
+"D": "Nas cidades, a coleta de lixo já alcança 98,9% dos domicílios. O que mais falta ali é a rede de esgoto."
+}
+},
+"v79-31": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "A carta não fala de ideias indígenas, e sim de liberdade e união da América. Em 1815, Bolívar estava exilado na Jamaica.",
+"B": "Ideias socialistas não moveram esse movimento, e em 1815 José Bonaparte já não governava a Espanha.",
+"C": "Certa. Fernando VII voltou ao trono em 1814 e mandou tropas retomar as colônias: são os “inimigos” que querem “novamente nos escravizar”. A luz e a grande nação mostram o iluminismo e a ideia de união.",
+"D": "A Bolívia só ficou independente em 1825. Em 1815 não havia o que reafirmar ali."
+}
+},
+"v79-32": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Lutero defendia o sacerdócio de todos os fiéis, negava que o papa fosse infalível e dizia que só a fé salva.",
+"B": "Ele manteve o batismo e a eucaristia. Casamento e extrema-unção deixaram de ser sacramentos.",
+"C": "Lutero rejeitou o culto aos santos e à Virgem, em vez de reafirmá-lo.",
+"D": "Inquisição e Índice foram armas da Igreja Católica contra os reformadores."
+}
+},
+"v79-33": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O próprio texto diz que os dois atuaram “de formas diferentes”. Malcolm X não buscava aliança com congressistas brancos.",
+"B": "King não atuava para acalmar os seguidores de Malcolm X. Os dois tinham caminhos próprios, sem essa divisão de tarefas.",
+"C": "Certa. King defendia a resistência pacífica e a convivência, com base cristã. Malcolm X, muçulmano, pregava a autodefesa e o enfrentamento.",
+"D": "A não violência era princípio de King, e não de Malcolm X."
+}
+},
+"v79-34": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "A peste bubônica atingiu o Rio no começo do século e vem da pulga do rato. A epidemia mundial de 1918 foi outra.",
+"B": "O sarampo não causou essa epidemia, nem foi erradicado da cidade naquela época.",
+"C": "A tuberculose era uma doença constante e lenta, sem o surto mundial de 1918 a 1920.",
+"D": "Certa. A gripe espanhola se espalhou no fim da Primeira Guerra, matou milhões no mundo e vitimou Rodrigues Alves antes da posse."
+}
+},
+"v79-35": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "A Farroupilha foi no Rio Grande do Sul, comandada por estancieiros.",
+"B": "A Cabanagem foi no Grão-Pará, com indígenas, negros e mestiços pobres.",
+"C": "A Sabinada foi na Bahia, com gente das camadas médias de Salvador.",
+"D": "Certa. A Balaiada, de 1838 a 1841, foi no Maranhão e contou com os escravos fugidos liderados pelo Negro Cosme."
+}
+},
+"v79-36": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Os exemplos aparecem para explicar o que é cyberbullying. O chamado final é para agir, e não é dirigido só aos pais.",
+"B": "O texto não fala com a vítima. Convida quem lê a defender os alunos agredidos.",
+"C": "Os números mostram a gravidade, mas a mensagem vai além: pede um compromisso de cada um.",
+"D": "Certa. O lema é “It Starts With Me” (começa comigo), e o texto convida a assumir o compromisso de defender os colegas agredidos."
+}
+},
+"v79-37": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "É a maior: mais da metade não conta aos pais. A menor é a de mais de 25%.",
+"B": "Os que sofrem agressões repetidas são mais de 25%, e não 50%.",
+"C": "Certa. Mais da metade dos jovens (“more than 1/2”) não conta aos pais quando isso acontece.",
+"D": "O infográfico fala em mais de um em cada três jovens que já sofreram ameaças. Isso está longe de 100%."
+}
+},
+"v79-38": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "A letra não promete carinho como prêmio por vencer obstáculos.",
+"B": "Certa. Já há montanhas e rios de sobra, ou seja, dificuldades. O que falta é amor, “the only thing that there’s just too little of”.",
+"C": "Montanhas e rios são dificuldades da vida, e não penitência para merecer amor.",
+"D": "A letra fala de amor, e não de uma busca da felicidade ao fim do caminho."
+}
+},
+"v79-39": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "“Belt” é o nome dos corredores terrestres até a Europa. Não tem a ver com cinturões de produção de seda.",
+"B": "O projeto liga a China a países do mundo todo, e não fica dentro do território dela.",
+"C": "As rotas não separam a seda dos outros bens. “Silk Road” é uma referência histórica.",
+"D": "Certa. O texto fala em campanha “immensely ambitious” de infraestrutura para estimular o comércio e o crescimento “across Asia and beyond”."
+}
+},
+"v79-40": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. “Things aren’t random” quer dizer que as coisas não são ao acaso.",
+"B": "É o contrário: a frase nega que o acaso comande a vida.",
+"C": "A frase não diz para que a vida existe. Diz que ela tem lógica.",
+"D": "“Intelligent” descreve a vida, e a frase não fala em aceitar o destino."
+}
+},
+"v79-41": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Está correta. O tom é sombrio: tarde, sino rouco, aves pretas, escuridão e um ser desenganado.",
+"B": "Está correta. É um poema filosófico, em que a máquina se abre para um viajante sem ilusões.",
+"C": "Certa. É a afirmação falsa: no fim do poema, o caminhante baixa os olhos, recusa a oferta da máquina e segue o caminho, sem decifrar nada.",
+"D": "Está correta. A máquina do mundo aparece em Os Lusíadas, e a caminhada em tercetos lembra a Divina Comédia."
+}
+},
+"v79-42": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Pode-se afirmar: “seu coração ressonava”, e a caça e as carícias já não o emocionavam como antes.",
+"B": "Pode-se afirmar: as espigas que amarelecem e a “lua das flores” marcam o tempo.",
+"C": "Pode-se afirmar: “a saudade da pátria apertou-lhe no seio” muda o humor do guerreiro.",
+"D": "Certa. É o que não se pode afirmar: a função emotiva é a do “eu” que fala de si. Aqui um narrador em terceira pessoa conta o que o personagem sente."
+}
+},
+"v79-43": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Virgília foi amante de Brás Cubas, mas casou-se com Lobo Neves. E não era coxa.",
+"B": "Marcela foi o amor da juventude, interessada nas joias que ganhava. A moça coxa é outra.",
+"C": "Eulália quase se casou com ele e morreu de febre amarela. Também não era coxa.",
+"D": "Certa. Eugênia, a “flor da moita”, é a moça bonita e coxa que Brás Cubas abandona."
+}
+},
+"v79-44": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "A volta de D. Sebastião aparece só na fala de um velho profeta da aldeia, e não com o nevoeiro nem como a crença de todos.",
+"B": "Certa. Ao ver a miséria dos rendeiros, Jacinto manda reformar as casas e cuida de todos. O povo passa a chamá-lo de “pai dos pobres”.",
+"C": "Ele não era miguelista nem escondia D. Miguel. Isso é boato que a vizinhança fidalga inventa.",
+"D": "Jacinto era homem da cidade e só aprende a gostar do campo em Tormes. Ele não vai para lá por amar a natureza."
+}
+},
+"v79-45": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Turíbio Todo quer matar Cassiano, amante de sua mulher, mas mata o irmão dele por engano. Cassiano passa então a caçar Turíbio.",
+"B": "Dona Silivana, a dos olhos de cabra tonta, não mata ninguém e não é a protagonista. O conto segue os dois homens.",
+"C": "O capiau Vinte-e-Um mata Turíbio Todo, e não Cassiano, que era seu benfeitor. E age por gratidão.",
+"D": "Turíbio Todo é o marido traído. O amante é Cassiano Gomes."
+}
+},
+"v79-46": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "As aspas não trazem críticas. A primeira abre a fala do desembargador e a segunda, um título.",
+"B": "Certa. As primeiras aspas reproduzem a fala dele. As outras destacam o nome da mesa-redonda, “Panorama atual das mídias sociais...”.",
+"C": "Esses são os assuntos citados. As aspas marcam a fala inteira e o título, e não os temas.",
+"D": "A ordem está trocada, e a segunda parte entre aspas é o título do evento."
+}
+},
+"v79-47": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Quem é do Tribunal é Diaulas Ribeiro. Galvão é médico legista e professor da UnB.",
+"B": "Ele não recorre a crenças gerais. Cita normas da profissão.",
+"C": "As perguntas em série são da fala de Diaulas Ribeiro.",
+"D": "Certa. Galvão se apoia no Código de Ética Médica, em resoluções do CFM e na Lei do Ato Médico."
+}
+},
+"v79-48": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O texto diz que esse paciente “passou a conhecer mais sobre as doenças e, por isso, exige um novo relacionamento com seu médico”.",
+"B": "O texto não o chama de intransigente. Diz só que a relação mudou.",
+"C": "O texto fala em conhecer mais, e não em interferir no tratamento.",
+"D": "O “dr. Google” é o apelido da busca na internet, e a pergunta é sobre o paciente."
+}
+},
+"v79-49": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Nenhum dos dois defende divulgar imagens “para o bem” do paciente.",
+"B": "Os dois pensam do mesmo jeito: expor o paciente é grave e errado.",
+"C": "Certa. Aranha chama a quebra de sigilo de “infração ética muito importante”, e o cirurgião diz que divulgar imagens é “ilegal e antiética”.",
+"D": "O cirurgião diz que é antiético mesmo com autorização, salvo para fim acadêmico ou assistencial."
+}
+},
+"v79-50": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O texto diz que nenhum registro foi cassado. E “as primeiras” são as confidenciais, citadas antes das públicas.",
+"B": "“Desses, 39 foram inocentados” não pode retomar os culpados. E censura é exemplo de pena, e não o termo omitido.",
+"C": "Certa. “Desses” retoma os processos éticos já julgados, e “As primeiras” retoma as penas confidenciais, citadas antes das públicas.",
+"D": "“Advertências” e “censuras” são os exemplos de pena confidencial, e não o termo que ficou de fora."
+}
+}
+}

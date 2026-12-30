@@ -1,0 +1,247 @@
+{
+"v76-1": {
+"tema": "ling",
+"assunto": "Ambiguidade e sonoridade",
+"dificuldade": "Fácil"
+},
+"v76-2": {
+"tema": "lit",
+"assunto": "Interpretação de canção",
+"dificuldade": "Fácil"
+},
+"v76-3": {
+"tema": "ling",
+"assunto": "Figuras de linguagem: paronomásia",
+"dificuldade": "Média"
+},
+"v76-4": {
+"tema": "ling",
+"assunto": "Interpretação de tirinha",
+"dificuldade": "Fácil"
+},
+"v76-5": {
+"tema": "ling",
+"assunto": "Conectivos de conclusão",
+"dificuldade": "Fácil"
+},
+"v76-6": {
+"tema": "lit",
+"assunto": "Barroco",
+"dificuldade": "Fácil"
+},
+"v76-7": {
+"tema": "lit",
+"assunto": "Interpretação de poema",
+"dificuldade": "Fácil"
+},
+"v76-8": {
+"tema": "ling",
+"assunto": "Valor semântico de orações",
+"dificuldade": "Média"
+},
+"v76-9": {
+"tema": "ling",
+"assunto": "Formação de palavras: neologismo",
+"dificuldade": "Média"
+},
+"v76-10": {
+"tema": "ling",
+"assunto": "Discurso indireto",
+"dificuldade": "Fácil"
+},
+"v76-11": {
+"tema": "ing",
+"assunto": "Main idea",
+"dificuldade": "Fácil"
+},
+"v76-12": {
+"tema": "ing",
+"assunto": "Reading comprehension",
+"dificuldade": "Média"
+},
+"v76-13": {
+"tema": "ing",
+"assunto": "Linking words",
+"dificuldade": "Fácil"
+},
+"v76-14": {
+"tema": "ing",
+"assunto": "Pronoun reference",
+"dificuldade": "Média"
+},
+"v76-15": {
+"tema": "ing",
+"assunto": "Reading comprehension",
+"dificuldade": "Média"
+},
+"v76-16": {
+"tema": "his",
+"assunto": "Roma Antiga: Guerras Púnicas",
+"dificuldade": "Média"
+},
+"v76-17": {
+"tema": "his",
+"assunto": "América espanhola: trabalho indígena",
+"dificuldade": "Fácil"
+},
+"v76-18": {
+"tema": "his",
+"assunto": "Conjuração Mineira",
+"dificuldade": "Média"
+},
+"v76-19": {
+"tema": "his",
+"assunto": "Guerra do Contestado",
+"dificuldade": "Média"
+},
+"v76-20": {
+"tema": "his",
+"assunto": "Constituição de 1988",
+"dificuldade": "Fácil"
+},
+"v76-21": {
+"tema": "geo",
+"assunto": "Envelhecimento da população",
+"dificuldade": "Fácil"
+},
+"v76-22": {
+"tema": "dados",
+"assunto": "Leitura de gráfico",
+"dificuldade": "Fácil"
+},
+"v76-23": {
+"tema": "geo",
+"assunto": "Vegetação: restinga",
+"dificuldade": "Fácil"
+},
+"v76-24": {
+"tema": "geo",
+"assunto": "Energia eólica",
+"dificuldade": "Fácil"
+},
+"v76-25": {
+"tema": "geo",
+"assunto": "Sistema de posicionamento global",
+"dificuldade": "Média"
+},
+"v76-26": {
+"tema": "bio",
+"assunto": "Relações ecológicas",
+"dificuldade": "Fácil"
+},
+"v76-27": {
+"tema": "bio",
+"assunto": "Fotossíntese",
+"dificuldade": "Média"
+},
+"v76-28": {
+"tema": "bio",
+"assunto": "Células-tronco",
+"dificuldade": "Média"
+},
+"v76-29": {
+"tema": "bio",
+"assunto": "Trocas gasosas",
+"dificuldade": "Fácil"
+},
+"v76-30": {
+"tema": "gen",
+"assunto": "Herança quantitativa",
+"dificuldade": "Média"
+},
+"v76-31": {
+"tema": "qui",
+"assunto": "Classificação dos óxidos",
+"dificuldade": "Fácil"
+},
+"v76-32": {
+"tema": "qui",
+"assunto": "Concentração em mol/L",
+"dificuldade": "Fácil"
+},
+"v76-33": {
+"tema": "qui",
+"assunto": "Gases ideais",
+"dificuldade": "Média"
+},
+"v76-34": {
+"tema": "qui",
+"assunto": "Esterificação e fórmula molecular",
+"dificuldade": "Média"
+},
+"v76-35": {
+"tema": "qui",
+"assunto": "Forças intermoleculares e carboidratos",
+"dificuldade": "Média"
+},
+"v76-36": {
+"tema": "mat",
+"assunto": "Regra de três",
+"dificuldade": "Fácil"
+},
+"v76-37": {
+"tema": "fis",
+"assunto": "Resistência do ar e velocidade limite",
+"dificuldade": "Fácil"
+},
+"v76-38": {
+"tema": "fis",
+"assunto": "Calor latente",
+"dificuldade": "Fácil"
+},
+"v76-39": {
+"tema": "fis",
+"assunto": "Eclipse lunar",
+"dificuldade": "Fácil"
+},
+"v76-40": {
+"tema": "ele",
+"assunto": "Lei de Ohm",
+"dificuldade": "Fácil"
+},
+"v76-41": {
+"tema": "mat",
+"assunto": "Sistema binário",
+"dificuldade": "Média"
+},
+"v76-42": {
+"tema": "mat",
+"assunto": "Restos e múltiplos",
+"dificuldade": "Média"
+},
+"v76-43": {
+"tema": "prob",
+"assunto": "Combinações",
+"dificuldade": "Média"
+},
+"v76-44": {
+"tema": "mat",
+"assunto": "Função cosseno e período",
+"dificuldade": "Média"
+},
+"v76-45": {
+"tema": "mat",
+"assunto": "Função quadrática: vértice",
+"dificuldade": "Fácil"
+},
+"v76-47": {
+"tema": "geom",
+"assunto": "Geometria analítica: equação da reta",
+"dificuldade": "Média"
+},
+"v76-48": {
+"tema": "prob",
+"assunto": "Probabilidade",
+"dificuldade": "Fácil"
+},
+"v76-49": {
+"tema": "geom",
+"assunto": "Perímetro e área do retângulo",
+"dificuldade": "Média"
+},
+"v76-50": {
+"tema": "geom",
+"assunto": "Volume de prisma e cilindro",
+"dificuldade": "Média"
+}
+}
