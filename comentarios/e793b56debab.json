@@ -1,0 +1,794 @@
+{
+"e793b56debab-2": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "A vírgula separa o adjunto de tempo no começo da frase. Tirá-la não muda o sentido.",
+"B": "\"Principalmente depois da pandemia\" dá uma circunstância. Sem a vírgula, a ideia é a mesma.",
+"C": "A vírgula separa a ressalva introduzida por \"embora\". O sentido não depende dela.",
+"D": "\"Depois disso\" é adjunto de tempo curto, e a vírgula é opcional.",
+"E": "Certa. Com a vírgula, todos os especialistas cuidam de certos órgãos. Sem ela, a frase falaria só dos especialistas que fazem isso."
+}
+},
+"e793b56debab-3": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. \"Conquanto\" tem o valor de \"embora\": vivemos mais, mas isso não garante viver bem.",
+"B": "\"Outrossim\" quer dizer \"também\". A frase perderia a oposição.",
+"C": "Inverte as ideias: o texto diz que vivemos mais, e não que vivemos bem.",
+"D": "\"Contanto que\" indica condição, e não oposição.",
+"E": "\"À medida que\" indica proporção, o que não combina com a ideia."
+}
+},
+"e793b56debab-4": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "\"Que antes morriam\" ficou longe de quem morria e no plural, sem concordar com \"população\".",
+"B": "\"A população... morriam\" tem erro de concordância, e não há crase em \"a práticas\", no plural sem artigo.",
+"C": "\"Da qual antes morria\" não tem ligação correta com o resto.",
+"D": "Certa. A frase está clara: os maus hábitos e a longevidade mudaram o perfil de saúde das pessoas, antes afetadas por doenças infecciosas.",
+"E": "Chama sedentarismo e má alimentação de doenças infectocontagiosas. E \"acometiam\" não pede preposição, então a crase está errada."
+}
+},
+"e793b56debab-6": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "\"Deverá haver\" pede \"tenha aumentado\", e não \"tivesse aumentado\".",
+"B": "Certa. \"Afirmou\" está no passado, e \"declarara\" indica um fato ainda anterior, de 2013.",
+"C": "\"Analisavam-se\" e \"foram ouvidas\" misturam ação em andamento com ação concluída.",
+"D": "\"Para que se puder\" está errado: o certo é \"para que se possa\".",
+"E": "\"Acometerão\" pede \"caso não haja\", e não \"houvesse\"."
+}
+},
+"e793b56debab-7": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "A I está certa, mas a III também.",
+"B": "A II é falsa: no fim da frase, a oração de finalidade fica na ordem comum, e a vírgula deixa de ser obrigatória.",
+"C": "Certa. \"Para evitar\" indica finalidade, com o verbo no infinitivo. E \"o mundo todo\" pede \"terá\", no singular.",
+"D": "Inclui a II, que é falsa, e deixa a I de fora.",
+"E": "A III está certa, mas falta a I."
+}
+},
+"e793b56debab-8": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "Condição seria indicada por \"se\" ou \"desde que\".",
+"B": "Consequência seria indicada por \"de modo que\".",
+"C": "Causa seria indicada por \"porque\".",
+"D": "Proporção seria indicada por \"à medida que\".",
+"E": "Certa. \"Embora\" traz uma ideia contrária que não impede a principal: a velhice começa aos 60, mesmo que a idade não seja um marco preciso."
+}
+},
+"e793b56debab-9": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O certo é \"dos quais 14,7%\", porque se fala de uma parte dos idosos.",
+"B": "\"Período\" é singular: \"no qual\".",
+"C": "Depois de \"cujo\" ou \"cuja\" não se usa artigo: \"cuja vitalidade\".",
+"D": "Certa. Quem alude, alude a algo. A preposição se une ao artigo de \"a qual\" e forma \"à qual\".",
+"E": "Quem confia, confia em alguém: \"em quem não confie\"."
+}
+},
+"e793b56debab-10": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "\"Viver\" não tem complemento na frase. \"Mais\" é advérbio.",
+"B": "\"É\" é verbo de ligação, seguido de uma característica do sujeito.",
+"C": "\"Alertam para\" pede complemento com preposição.",
+"D": "\"Responde às demandas\" também pede complemento com preposição.",
+"E": "Certa. \"Mudou o perfil\" e \"enfrenta uma epidemia\" têm complemento direto, sem preposição."
+}
+},
+"e793b56debab-11": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Todo conjunto tem ao menos um subconjunto: o vazio.",
+"B": "Um só subconjunto teria o conjunto vazio, mas C tem um elemento.",
+"C": "Certa. Os primos menores que 25 e os múltiplos de 5 só têm em comum o 5. O conjunto {5} tem 2 subconjuntos: o vazio e ele mesmo.",
+"D": "O número de subconjuntos é sempre potência de 2, e 3 não é.",
+"E": "Seriam 4 se C tivesse dois elementos."
+}
+},
+"e793b56debab-12": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "0010011 vale 16 + 2 + 1 = 19.",
+"B": "1101000 vale 64 + 32 + 8 = 104.",
+"C": "1110001 vale 64 + 32 + 16 + 1 = 113.",
+"D": "Certa. 1100100 vale 64 + 32 + 4 = 100.",
+"E": "0001011 vale 8 + 2 + 1 = 11."
+}
+},
+"e793b56debab-13": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "0,2% disso daria 386 milhões, e não 887 milhões.",
+"B": "0,2% disso daria 416 milhões.",
+"C": "0,2% disso daria 707 milhões.",
+"D": "0,2% disso daria cerca de 770 milhões.",
+"E": "Certa. 887 milhões ÷ 0,002 = 443.500 milhões, ou 443,5 bilhões. O valor de 386 bilhões do enunciado não corresponde a essa conta."
+}
+},
+"e793b56debab-14": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. A soma é 39, e a média é 39 ÷ 6 = 6,5. A mediana é (6 + 7) ÷ 2 = 6,5. A diferença é 0.",
+"B": "Apareceria se a mediana fosse tomada como 6 ou 7, sem fazer a média dos dois valores centrais.",
+"C": "Média e mediana são iguais, porque as notas são espaçadas por igual.",
+"D": "Não há diferença: os dois valores são 6,5.",
+"E": "Nenhuma nota chega perto disso. A escala vai só até 10."
+}
+},
+"e793b56debab-15": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. 9(x – 18)² = 144, então (x – 18)² = 16 e x – 18 = 4. Logo, x = 22 cm.",
+"B": "14 é a outra raiz da equação, mas a base teria lado negativo: 14 – 18.",
+"C": "Com 12 cm de lado, não dá para tirar dois quadrados de 9 cm.",
+"D": "O lado precisa ser maior do que 18 cm.",
+"E": "É menor até do que um dos quadrados retirados."
+}
+},
+"e793b56debab-16": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "60 é a metade do total: seria o caso se rodar para um lado ou para o outro desse no mesmo.",
+"B": "Certa. Na roda, só importa quem está ao lado de quem. São (6 – 1)! = 5! = 120 modos.",
+"C": "É o dobro do valor correto.",
+"D": "Não corresponde a nenhuma contagem da roda.",
+"E": "É 6!, o número de modos em fila, e não em roda."
+}
+},
+"e793b56debab-17": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "Seria o caso com 4 cartas, ou dois pares.",
+"B": "Conta os quatro tipos de carta, e não as cartas que sobram.",
+"C": "Seria o caso com 6 cartas, ou três pares.",
+"D": "Depois da primeira, sobram 7 cartas, e não 6.",
+"E": "Certa. Tirada uma carta, sobram 7, e só uma delas forma par. A chance é 1/7."
+}
+},
+"e793b56debab-18": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O resultado não tem parte imaginária.",
+"B": "Para aparecer –i, um dos expoentes teria de deixar resto 3 na divisão por 4.",
+"C": "É só o valor de i¹².",
+"D": "Certa. 12 ÷ 4 tem resto 0, então i¹² = 1. 26 ÷ 4 tem resto 2, então i²⁶ = –1. A soma é 0.",
+"E": "É só o valor de i²⁶."
+}
+},
+"e793b56debab-19": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. A razão é 24 ÷ 30 = 0,8. A soma é 30 ÷ (1 – 0,8) = 150.",
+"B": "Exigiria razão 0,85.",
+"C": "É dez vezes maior: erro de casa decimal na divisão por 0,2.",
+"D": "Exigiria uma razão muito mais próxima de 1.",
+"E": "É cem vezes maior do que a soma correta."
+}
+},
+"e793b56debab-20": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "O mecânico é Caldo, porque não é eletricista nem químico.",
+"B": "Certa. Caldo é o mecânico. Aldo não é eletricista, então é o químico. Sobra eletricista para Baldo.",
+"C": "O mecânico é Caldo, pela informação III.",
+"D": "Baldo é o eletricista: a única opção que sobra.",
+"E": "É falso: Aldo é justamente o químico."
+}
+},
+"e793b56debab-21": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Pedir a senha não é normal, mesmo que Carla a saiba.",
+"B": "O código de segurança é pedido nas compras. Ele confirma que a pessoa tem o cartão.",
+"C": "Certa. A senha só é usada na maquininha ou no caixa. Site que a pede provavelmente é golpe.",
+"D": "Número e código são pedidos juntos em toda compra com cartão.",
+"E": "\"http\" não garante segurança. O endereço seguro começa com \"https\", e nem isso justifica dar a senha."
+}
+},
+"e793b56debab-22": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Duas saídas de vídeo não têm relação com iniciar o sistema.",
+"B": "Dois núcleos formam um processador \"dual core\".",
+"C": "Certa. \"Boot\" é a inicialização. No multibooting, escolhe-se ao ligar qual sistema será usado.",
+"D": "Erro ao iniciar é falha, e não multibooting.",
+"E": "Formatar várias vezes apaga o disco e não cria a escolha de sistemas."
+}
+},
+"e793b56debab-23": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. As duas primeiras estão certas. A terceira erra a sigla: o formato é HTML, e não \"HTMJ\".",
+"B": "A segunda é certa: URL é o endereço do site. E a terceira é errada.",
+"C": "A segunda também é certa.",
+"D": "A primeira é certa, e a terceira, errada.",
+"E": "A terceira traz a sigla trocada."
+}
+},
+"e793b56debab-24": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "A I está certa, mas a II também.",
+"B": "A II está certa, mas a I também.",
+"C": "Certa. De A a Z é ordem crescente, e a classificação personalizada aceita vários níveis, cada um com o seu critério.",
+"D": "A III é falsa: filtro e classificação podem ser usados juntos.",
+"E": "A III impede: o próprio menu do filtro traz as opções de classificar."
+}
+},
+"e793b56debab-26": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Esse formato separa os milhares e mostra o zero.",
+"B": "Mostra o número com duas casas e os negativos em vermelho. O zero aparece como 0,00.",
+"C": "Mostra porcentagem, e o zero vira 0%.",
+"D": "Certa. O formato tem quatro partes: positivo, negativo, zero e texto. A do zero está vazia, então nada aparece.",
+"E": "Não esconde o zero: só acrescentaria cifrões."
+}
+},
+"e793b56debab-27": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O SMTP é o protocolo de envio de e-mails, inclusive entre servidores.",
+"B": "O TCP cuida do transporte de dados em geral, e não do e-mail em si.",
+"C": "O HTTP serve para páginas da web.",
+"D": "O HTTPS é a versão segura do HTTP.",
+"E": "O FTP serve para transferir arquivos."
+}
+},
+"e793b56debab-28": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O documento é salvo no OneDrive, e outras pessoas podem editá-lo ao mesmo tempo.",
+"B": "A II é falsa: dá para escolher com quem compartilhar.",
+"C": "A III é falsa: o dono define quem acessa e se pode editar.",
+"D": "A II impede: o autor escolhe quem recebe o acesso.",
+"E": "Só a I está certa."
+}
+},
+"e793b56debab-29": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O itálico é o botão com a letra I inclinada.",
+"B": "O tachado é o botão com letras riscadas por uma linha.",
+"C": "Certa. O botão x₂ é o subscrito: escreve pequeno e abaixo da linha, como em H₂O.",
+"D": "O sobrescrito é o botão x², com o 2 em cima.",
+"E": "Quem troca maiúsculas e minúsculas é o botão \"Aa\"."
+}
+},
+"e793b56debab-30": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "A Página Inicial tem bordas de parágrafo, e não da página.",
+"B": "Certa. \"Bordas de Página\" fica na guia Design, no grupo Plano de Fundo da Página.",
+"C": "O Layout tem margens, orientação e colunas.",
+"D": "A guia Exibir muda o modo de ver o documento.",
+"E": "A guia Referências cuida de sumário, notas e citações."
+}
+},
+"e793b56debab-31": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "A II está certa, mas a I também.",
+"B": "Certa. O município administra os próprios bens e concede os serviços locais.",
+"C": "A III é falsa: um ente não pode cobrar imposto sobre patrimônio, renda ou serviços de outro. É a imunidade recíproca da Constituição.",
+"D": "Inclui a III e deixa a I de fora.",
+"E": "A III contraria a Constituição."
+}
+},
+"e793b56debab-32": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O Plenário é o órgão máximo da Câmara, decide por maioria simples com a maioria presente, e o vereador com interesse no assunto não vota.",
+"B": "A 3ª parte também está correta: o impedimento vale para o vereador e seus parentes.",
+"C": "A 2ª parte está correta: é a regra geral de votação, igual à da Constituição.",
+"D": "A 1ª parte está correta: o Plenário pode rever atos que passem dos limites.",
+"E": "As três partes seguem a Lei Orgânica."
+}
+},
+"e793b56debab-33": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "Nenhum dos três está certo.",
+"B": "A I é dever, e não direito. A II troca a declaração de família pela de imposto de renda.",
+"C": "Além do erro da I, a III descreve uma proibição.",
+"D": "A II e a III estão erradas.",
+"E": "Certa. Cumprir ordens é dever. O que se mantém atualizado é a declaração de família. E usar material público em tarefa particular é proibido."
+}
+},
+"e793b56debab-35": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "A I e a II estão erradas.",
+"B": "A I troca os nomes: perigo de vida é periculosidade. Insalubridade é o contato com agentes que fazem mal à saúde.",
+"C": "A II é falsa: o salário-família é para o sustento dos dependentes e não diminui por falta ou punição.",
+"D": "Certa. Os adicionais acompanham o vencimento básico e se incorporam a ele, segundo o regime do município.",
+"E": "A III está certa."
+}
+},
+"e793b56debab-36": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "As três partes contrariam a lei.",
+"B": "A regra é o contrário: só se pode ter mais de uma aposentadoria quando os cargos são acumuláveis. E o prazo de prescrição é de 5 anos.",
+"C": "A pensão alimentícia decidida pelo juiz pode, sim, ser descontada.",
+"D": "Nem o prazo de 3 anos nem a proibição do desconto estão certos.",
+"E": "Certa. A 1ª inverte a regra da acumulação, a 2ª troca 5 por 3 anos, e a 3ª proíbe um desconto que é permitido."
+}
+},
+"e793b56debab-37": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "A 2ª parte está errada, então a sentença não está toda certa.",
+"B": "A 2ª parte descreve a responsabilidade civil, que trata do prejuízo, e não a administrativa.",
+"C": "Certa. O servidor responde nas três esferas, e uma não exclui a outra. O prejuízo à Fazenda ou a terceiros gera responsabilidade civil.",
+"D": "A 1ª parte está certa, e a 2ª, errada.",
+"E": "A 1ª e a 3ª partes estão corretas."
+}
+},
+"e793b56debab-38": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "A terceira é errada: a revisão é anual, e não semestral.",
+"B": "Certa. Não se cria benefício sem fonte de custeio nem se devolve contribuição, salvo paga por engano. O plano é revisto a cada ano.",
+"C": "A primeira e a segunda estão certas, e a terceira, errada.",
+"D": "A primeira está certa: é regra da Constituição.",
+"E": "A segunda está certa: só se devolve o que foi pago por engano."
+}
+},
+"e793b56debab-41": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "A Constituição pede lei federal, sem exigir que seja complementar.",
+"B": "O Distrito Federal não legisla sobre energia nuclear.",
+"C": "O município não tem essa competência.",
+"D": "O estado também não: atividades nucleares são da União.",
+"E": "Certa. O artigo 225, parágrafo 6º, diz que a localização das usinas nucleares deve ser definida em lei federal, sem o que não podem ser instaladas."
+}
+},
+"e793b56debab-42": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "O CAD é desenho digital comum, sem informações da obra ligadas ao modelo.",
+"B": "Certa. O artigo 19, parágrafo 3º, dá preferência ao BIM, um modelo digital com dados de materiais, custos e etapas.",
+"C": "O CGI produz imagens, para cinema ou apresentação.",
+"D": "É técnica de vídeo, sem uso no gerenciamento de obras.",
+"E": "Efeito visual é recurso de cinema."
+}
+},
+"e793b56debab-43": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "O artigo 1.300 proíbe despejar água diretamente. A alternativa acrescentou \"ou indiretamente\".",
+"B": "Certa. O artigo 1.301 proíbe janela, terraço ou varanda a menos de 1,5 m do vizinho. \"Defeso\" quer dizer proibido.",
+"C": "O limite nesse caso é de 75 centímetros.",
+"D": "Na zona rural, a distância mínima é de 3 metros.",
+"E": "O artigo 1.308 permite as chaminés ordinárias e os fogões de cozinha."
+}
+},
+"e793b56debab-44": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Tombamento não é instrumento de planejamento, e zoneamento ambiental não é instituto jurídico.",
+"B": "Tombamento não é tributo.",
+"C": "Troca as três colunas.",
+"D": "Certa. Tombamento é instituto jurídico (3), contribuição de melhoria é tributária (2), e zoneamento ambiental é instrumento de planejamento (1).",
+"E": "Inverte as duas últimas: contribuição de melhoria é tributo."
+}
+},
+"e793b56debab-46": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Está correta: é a definição de auto de infração.",
+"B": "Está correta: o auto precisa dizer quem lavrou e descrever o fato.",
+"C": "Certa. É a incorreta: quem designa os fiscais é o Prefeito, chefe do Executivo, e não a Câmara.",
+"D": "Está correta para a banca: o julgamento cabe ao diretor da área.",
+"E": "Está correta: a recusa é anotada no auto, com duas testemunhas."
+}
+},
+"e793b56debab-47": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "As três trazem trocas de palavras que mudam o sentido.",
+"B": "A primeira erra ao falar em tração animal: o foco são os veículos motorizados.",
+"C": "A segunda erra com \"exclusivamente\": há também poluição do ar e outros impactos.",
+"D": "A primeira também está errada.",
+"E": "Certa. Tração animal, \"exclusivamente\" e \"imobilidade ambientalmente inadequada\" são trocas que contrariam a política de mobilidade."
+}
+},
+"e793b56debab-48": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "A I é falsa: o arquiteto deve considerar o impacto social do seu trabalho.",
+"B": "Também inclui a I, e deixa de fora a II.",
+"C": "Certa. Respeitar a herança natural e cultural e o patrimônio histórico são deveres com o interesse público.",
+"D": "A II e a III estão corretas.",
+"E": "A I contraria o Código."
+}
+},
+"e793b56debab-49": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O módulo de referência é de 0,80 m por 1,20 m.",
+"B": "A largura está certa, mas o comprimento é 1,20 m.",
+"C": "O comprimento está certo, mas a largura é 0,80 m.",
+"D": "As duas medidas estão erradas.",
+"E": "O comprimento passa 10 cm do valor da norma."
+}
+},
+"e793b56debab-50": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "É a largura mínima geral, para duas filas de pessoas.",
+"B": "Não permite virar uma maca com segurança.",
+"C": "Fica abaixo do exigido para hospitais.",
+"D": "Certa. Nos hospitais (H-3), a norma pede 2,20 m, para passar macas e camas.",
+"E": "É mais do que o mínimo da norma."
+}
+},
+"e793b56debab-51": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. É a afirmação em desacordo: o procedimento atual simula o ano inteiro. Os dias típicos eram do método antigo.",
+"B": "Está de acordo: entram as cargas de pessoas, luzes e equipamentos.",
+"C": "Está de acordo: a edificação é avaliada com e sem ventilação natural.",
+"D": "Está de acordo: a abertura das janelas é modelada com o vento do arquivo climático.",
+"E": "Está de acordo: o projeto é comparado com um modelo de referência."
+}
+},
+"e793b56debab-52": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "A lei fixa 1 ano para informação urbanística, certidões e estudos.",
+"B": "A aprovação do projeto também vale por 1 ano.",
+"C": "Certa. É a incorreta: a banca aponta erro no prazo \"semestralmente\". Taxas costumam ser fixadas uma vez por ano, porque seguem o orçamento anual.",
+"D": "Está correta: vencida a licença, é preciso pedir outra.",
+"E": "Está correta: sem o início da obra em 1 ano, o alvará perde o valor."
+}
+},
+"e793b56debab-53": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "A vermelha e branca é usada onde não há luz natural, com parte fotoluminescente.",
+"B": "Certa. Com luz natural, o contraste da faixa amarela e preta basta para avisar do obstáculo.",
+"C": "Preta e vermelha dão pouco contraste, e a combinação não está na norma.",
+"D": "O material fotoluminescente faz falta onde a luz pode acabar, e não na luz natural.",
+"E": "A combinação com fotoluminescente é para ambientes sem luz natural."
+}
+},
+"e793b56debab-54": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "O item I está certo, mas os outros dois também.",
+"B": "O item II está certo, mas não é o único.",
+"C": "O item III está certo: Paxton projetou o Palácio de Cristal. Faltam os outros.",
+"D": "Falta o item II, sobre as estufas inglesas.",
+"E": "Certa. O ferro começou em galpões e estufas, como a de Kew Gardens. Em 1851, o Palácio de Cristal, de Paxton, mostrou seu potencial na arquitetura."
+}
+},
+"e793b56debab-56": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "O III também está certo: a radiação é absorvida, refletida ou transmitida.",
+"B": "O II está certo: o vidro comum deixa passar muito calor por condução.",
+"C": "O I está certo: o vidro é escolhido pela luz, pelo calor e pela vista.",
+"D": "Todos os três estão corretos.",
+"E": "Certa. Os três itens descrevem como o vidro lida com luz e calor."
+}
+},
+"e793b56debab-57": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Endógeno e exógeno são termos de origem, usados em patologia de edifícios.",
+"B": "É uma divisão genérica, que não é a da autora.",
+"C": "Certa. Os biofísicos vêm das trocas de calor do corpo, os fisiológicos, das reações do organismo, e os subjetivos, da sensação das pessoas.",
+"D": "São áreas de estudo, e não tipos de índice.",
+"E": "São propriedades de materiais, e não de conforto."
+}
+},
+"e793b56debab-58": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "A primeira é certa: luminância é o brilho visto, em candela por metro quadrado.",
+"B": "Certa. As três estão corretas: luminância em cd/m², iluminância em lux e fluxo luminoso em lúmen.",
+"C": "A segunda é certa: 1 lux é 1 lúmen por metro quadrado.",
+"D": "A segunda e a terceira também são certas.",
+"E": "Nenhuma das três está errada."
+}
+},
+"e793b56debab-59": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O coeficiente de luz diurna é a parte da luz de fora que chega ao interior. Depende das janelas, do entorno, do vidro e das cores internas.",
+"B": "A luz externa depende do clima e da latitude. A longitude não interfere.",
+"C": "No verão, com o sol alto, é o plano horizontal que recebe mais luz.",
+"D": "Troca os céus: no encoberto a orientação pouco importa. No claro, a luz muda com o sol.",
+"E": "É o contrário: leste e oeste variam muito com a hora."
+}
+},
+"e793b56debab-60": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. A lei define o passeio para a circulação de pedestres e, quando possível, para mobiliário urbano e vegetação.",
+"B": "A lei não proíbe mobiliário e vegetação: permite quando houver espaço.",
+"C": "Não se trata de evitar, e sim de instalar quando possível.",
+"D": "O passeio não é para bicicletas nem para outros meios de transporte.",
+"E": "Erra ao incluir transportes e ao proibir mobiliário."
+}
+},
+"e793b56debab-61": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Causas diversas são a menor parte dos casos.",
+"B": "A execução pesa bastante, mas vem depois do projeto.",
+"C": "Os materiais respondem por uma parte menor.",
+"D": "Certa. No estudo citado, a maior parte das falhas nasce no projeto, antes mesmo da obra.",
+"E": "O mau uso e a falta de manutenção aparecem depois das causas de projeto e de execução."
+}
+},
+"e793b56debab-62": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Os quatro pontos são os cantos de um quadrado de lado 1. A área é 1 × 1 = 1.",
+"B": "Os pontos não estão alinhados. Quatro é o perímetro.",
+"C": "O perímetro é 4, e não 1.",
+"D": "A área é 1. O valor 4 é o do perímetro.",
+"E": "Uma reta teria só dois pontos extremos, e aqui há quatro cantos."
+}
+},
+"e793b56debab-63": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Para Lynch, a imagem tem identidade (o que distingue o objeto), estrutura (a relação com o resto) e significado (o valor para quem vê).",
+"B": "Imaginabilidade e legibilidade são qualidades da cidade, e não os três componentes.",
+"C": "Acessibilidade e design urbano não fazem parte dessa divisão.",
+"D": "Pontos marcantes são um dos cinco elementos da cidade.",
+"E": "O traçado urbano não é componente da imagem. Falta a identidade."
+}
+},
+"e793b56debab-64": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O ferro fundido resiste bem à compressão, mas menos à tração. É o material 2.",
+"B": "O concreto quase não resiste à tração. É o material 3.",
+"C": "Certa. O aço resiste igual à tração e à compressão, com os maiores valores da tabela.",
+"D": "A madeira tem valores próximos nas duas, mas baixos. É o material 4.",
+"E": "O granito resiste à compressão, e pouco à tração. É o material 5."
+}
+},
+"e793b56debab-65": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. As três concordam com o autor: largura, altura e comprimento formam a rua, medidas pequenas mudam o trânsito, e a estrutura da cidade se lê em várias escalas.",
+"B": "A terceira também está certa: há medidas em cidades planejadas e não planejadas.",
+"C": "A segunda está certa: estreitar a rua reduz a velocidade.",
+"D": "A primeira está certa: o fechamento da rua define o caráter do lugar.",
+"E": "Nenhuma das três está errada."
+}
+},
+"e793b56debab-66": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "O I está certo, mas os outros também.",
+"B": "O II está certo, mas não é o único.",
+"C": "O III está certo, mas faltam o I e o II.",
+"D": "Falta o III: a perspectiva e a cultura mudam a percepção das medidas.",
+"E": "Certa. Os três seguem o livro: as teorias buscam ordem, proporção é igualdade de razões, e a percepção das medidas é imprecisa."
+}
+},
+"e793b56debab-67": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "O II e o IV também estão certos.",
+"B": "Faltam o II e o III.",
+"C": "Faltam o I e o III.",
+"D": "Falta o IV, que é a própria definição de perda de carga.",
+"E": "Certa. O atrito, as conexões e a turbulência tiram energia da água. Sempre há perda, mas dá para reduzi-la com tubos maiores e trajetos curtos."
+}
+},
+"e793b56debab-68": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Na figura A, o som volta para a frente, o que causa eco. E a C não cria eco: manda o som para a plateia.",
+"B": "Na figura B, o som não vai para o fim da plateia, e a C não é ofensiva.",
+"C": "A figura A é a que produz eco nas primeiras filas.",
+"D": "Certa. A parede vertical devolve o som à frente e cria eco. Com pouca inclinação, a reflexão deixa de incomodar. Com mais inclinação, ela reforça o som na plateia.",
+"E": "Troca os efeitos: quem dirige o som para a plateia é a C, e não a A."
+}
+},
+"e793b56debab-69": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O Fill só liga ou desliga a exibição dos preenchimentos.",
+"B": "O Array faz cópias em fileiras ou em círculo.",
+"C": "O Scale muda o tamanho dos objetos.",
+"D": "Certa. O Hatch preenche áreas fechadas com padrões e cores.",
+"E": "O Mirror cria uma cópia espelhada."
+}
+},
+"e793b56debab-70": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. As três concordam com o autor: as medidas da rua, das quadras e das normas ajudam a formar o projeto.",
+"B": "A segunda e a terceira também estão certas.",
+"C": "A primeira está certa: largura, altura e comprimento marcam a experiência da rua.",
+"D": "A primeira e a terceira estão certas.",
+"E": "Nenhuma está errada."
+}
+},
+"e793b56debab-71": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Nas pontas de uma viga apoiada, o momento é zero.",
+"B": "A carga é simétrica, então cada pilar recebe a metade.",
+"C": "Certa. Com carga distribuída por igual, o momento é máximo no meio do vão, com valor qL²/8.",
+"D": "No meio, a força cortante é zero.",
+"E": "Nas pontas, a cortante é máxima: qL/2."
+}
+},
+"e793b56debab-72": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "A primeira é errada, e a terceira, certa.",
+"B": "A primeira é errada: o parque único custa menos, mas fica longe de boa parte dos moradores.",
+"C": "A terceira é certa: a solução mista une custo menor e uso próximo.",
+"D": "Certa. O parque central é barato, mas aumenta as distâncias, então não é o mais recomendado. As dez praças são boas e caras. A solução mista equilibra as duas coisas.",
+"E": "A segunda e a terceira são certas."
+}
+},
+"e793b56debab-73": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Há três grupos de escadas, e o lance deve ter pelo menos três degraus, com aviso visual e de textura no começo e no fim.",
+"B": "O II é falso: mudança de nível inesperada no caminho principal causa acidentes.",
+"C": "Também inclui o II, que é perigoso.",
+"D": "O II e o IV são falsos.",
+"E": "O II e o IV impedem: o patamar longo não segue múltiplos de 1,00 m, e sim o ritmo do passo."
+}
+},
+"e793b56debab-74": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "A focalização destaca um ponto, como uma torre no fim da rua.",
+"B": "Certa. O entrelaçamento usa uma trama, como os arcos de ferro da foto, para juntar o que está perto e o que está longe na mesma cena.",
+"C": "A truncagem mostra só parte de um edifício distante por trás de um primeiro plano, e acentua a separação.",
+"D": "A divisão de espaços separa ambientes, em vez de ligar.",
+"E": "A deflexão é o desvio da vista por um edifício fora do eixo da rua."
+}
+},
+"e793b56debab-75": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Inverte as duas primeiras: a figura 1 mostra a chegada ao edifício, e a 2, a passagem para dentro.",
+"B": "Certa. A sequência é: aproximar-se do edifício, entrar, o desenho do percurso, a relação do percurso com os espaços e a forma do espaço de circulação.",
+"C": "Troca acesso com entrada e muda a ordem das outras.",
+"D": "Começa bem, mas a figura 3 mostra o desenho do percurso, e a 4, a relação com os espaços.",
+"E": "Inverte o começo e também troca as figuras 4 e 5."
+}
+},
+"e793b56debab-76": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Poço de luz ilumina pelas laterais do vão, com janelas voltadas para ele.",
+"B": "Balcão é uma sacada, e não uma abertura no teto.",
+"C": "Também inclui o balcão.",
+"D": "Certa. Mansarda, domo, claraboia e shed trazem a luz por aberturas na cobertura.",
+"E": "Inclui o poço de luz e o balcão, que não são zenitais nessa classificação."
+}
+},
+"e793b56debab-77": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O Snap prende o cursor a uma grade de pontos, e não aos objetos.",
+"B": "O Grid mostra a grade na tela.",
+"C": "Certa. O Osnap, ou \"object snap\", encontra pontos dos objetos, como fim, centro e tangente.",
+"D": "O Pan desloca a vista do desenho.",
+"E": "O Ortho limita o traço à horizontal e à vertical."
+}
+},
+"e793b56debab-78": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "O símbolo do ângulo é \"<\", e não uma segunda arroba.",
+"B": "Certa. A arroba indica distância a partir do último ponto, 35 é a distância, e \"<45\" é o ângulo.",
+"C": "Sem a arroba, o AutoCAD pode medir a partir da origem do desenho, e não da estação.",
+"D": "Não se começa com \"<\": a distância vem antes do ângulo.",
+"E": "Com vírgula, são coordenadas x = 35 e y = 45."
+}
+},
+"e793b56debab-79": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "O .RTE é o modelo (template) usado para começar projetos.",
+"B": "O .BAK é cópia de segurança do AutoCAD.",
+"C": "O .DWG é o arquivo de desenho do AutoCAD.",
+"D": "O .PDF serve para apresentar ou imprimir, e não para editar o projeto.",
+"E": "Certa. O arquivo de projeto do Revit tem a extensão .RVT."
+}
+},
+"e793b56debab-80": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "O Stretch estica parte de um objeto.",
+"B": "O Align alinha um objeto com outro.",
+"C": "O Scale muda o tamanho.",
+"D": "O Hatch preenche uma área, sem criar o contorno como objeto separado.",
+"E": "Certa. O Boundary cria uma polilinha fechada a partir das linhas que cercam um ponto escolhido."
+}
+}
+}

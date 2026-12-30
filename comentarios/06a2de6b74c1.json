@@ -1,0 +1,541 @@
+{
+"06a2de6b74c1-1": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O texto diz isso: o adesivo foi desenvolvido no MIT e testado em voluntários.",
+"B": "O texto diz que o dispositivo funciona com a aderência na pele.",
+"C": "Os testes mostraram imagens em alta resolução de vasos e órgãos profundos.",
+"D": "Certa. É a afirmação errada: o texto fala de uma tecnologia nova, mas em nenhum momento diz que ela substituiu os métodos convencionais.",
+"E": "O texto cita as duas camadas de elastômero e a faixa de hidrogel."
+}
+},
+"06a2de6b74c1-2": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "O texto diz que já \"podem ser aplicados\", e não que já são usados amplamente.",
+"B": "O texto não chama os métodos atuais de infalíveis. A notícia mostra justamente uma novidade.",
+"C": "As ondas sonoras geram imagens. Não se fala em profissional de áudio ou música.",
+"D": "O técnico citado é o do exame, e não um técnico de áudio.",
+"E": "Certa. O texto afirma que as ondas só passam bem quando o hidrogel está altamente hidratado."
+}
+},
+"06a2de6b74c1-3": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. \"Enquanto\" mostra ações ao mesmo tempo, como \"à medida que\" no trecho.",
+"B": "A forma \"enquanto em que\" não existe na língua padrão.",
+"C": "A expressão não existe. \"Na medida em que\" existe, mas indica causa.",
+"D": "É uma mistura de \"à medida que\" com \"na medida em que\".",
+"E": "Também não é locução reconhecida, e o sentido se perde."
+}
+},
+"06a2de6b74c1-4": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Artigo acompanha substantivo, como \"os\" em \"os dispositivos\".",
+"B": "Certa. \"Já\" indica tempo e modifica \"podem ser aplicados\".",
+"C": "Pronome substitui ou acompanha nome, o que \"já\" não faz.",
+"D": "Substantivo dá nome a seres e coisas.",
+"E": "Aqui \"já\" não liga orações. Só acrescenta ideia de tempo ao verbo."
+}
+},
+"06a2de6b74c1-5": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Há erro de concordância em \"necessário a presença\".",
+"B": "A forma fica invariável só quando o sujeito não tem artigo, como em \"é necessário paciência\".",
+"C": "Certa. Com o artigo em \"a presença\", o adjetivo varia: \"não é necessária a presença de um técnico\".",
+"D": "Explicar o motivo é questão de conteúdo, e não de gramática.",
+"E": "Trocar as palavras não é preciso, e \"exigido\" teria o mesmo problema de concordância."
+}
+},
+"06a2de6b74c1-6": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "O artigo definiria o substantivo, como \"a\" em \"a resolução\".",
+"B": "O advérbio não varia em gênero. Aqui \"alta\" concorda com \"resolução\".",
+"C": "A palavra não substitui nem indica um nome.",
+"D": "O substantivo do trecho é \"resolução\".",
+"E": "Certa. \"Alta\" dá uma qualidade à \"resolução\" e concorda com ela no feminino."
+}
+},
+"06a2de6b74c1-7": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "\"Buscou\" é verbo no passado, com o sujeito \"ele\".",
+"B": "Certa. Em \"o seu cantar\", o artigo e o possessivo transformam o verbo em substantivo, com o sentido de \"canto\".",
+"C": "\"Dizer\" é verbo e tem complemento: \"a verdade\".",
+"D": "\"Resolver\" é o verbo principal da locução \"podemos resolver\".",
+"E": "\"Considero\" é verbo conjugado na primeira pessoa."
+}
+},
+"06a2de6b74c1-8": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. \"Longe\" indica lugar e modifica \"mora\".",
+"B": "\"Solução\" vem com artigo e é substantivo.",
+"C": "\"Eles\" é pronome pessoal.",
+"D": "\"Cem\" indica quantidade e é numeral.",
+"E": "\"Ideia\" é substantivo, acompanhado de \"uma\"."
+}
+},
+"06a2de6b74c1-9": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "\"Eu\" é pronome pessoal.",
+"B": "\"Sou\" é verbo de ligação.",
+"C": "\"Um\" é artigo indefinido.",
+"D": "\"Homem\" é substantivo.",
+"E": "Certa. \"Rico\" dá uma característica a \"homem\", então é adjetivo."
+}
+},
+"06a2de6b74c1-10": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "\"A gente\" pede verbo no singular: \"a gente é\".",
+"B": "Certa. O verbo inicia a frase, e o pronome vem depois dele: \"Preocupo-me\".",
+"C": "\"Nós\" pede \"fomos\", no plural.",
+"D": "\"Haver\" com sentido de existir não vai para o plural: \"houve muitos problemas\".",
+"E": "O adjetivo deve concordar: \"duas amigas incomuns\"."
+}
+},
+"06a2de6b74c1-11": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "O valor daria juros de R$ 730.000,00, muito acima dos 45% do período.",
+"B": "Certa. São 30 meses × 1,5% = 45%. Os juros são R$ 252.000,00, e o montante é 560.000 + 252.000.",
+"C": "É menor do que o capital aplicado, o que não acontece com juros positivos.",
+"D": "É menor do que o capital, então não pode ser o montante.",
+"E": "São só os juros. Falta somar o capital."
+}
+},
+"06a2de6b74c1-12": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "É a idade de um dos netos, e não a média.",
+"B": "Para dar 11, a soma teria de ser 55.",
+"C": "Para dar 10, a soma teria de ser 50.",
+"D": "Certa. 8 + 4 + 12 + 7 + 14 = 45, e 45 ÷ 5 = 9.",
+"E": "O 8 é a mediana: fica no meio quando as idades são postas em ordem."
+}
+},
+"06a2de6b74c1-14": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "São 48 peças ao todo, e as blusas são menos do que o total. A razão não pode passar de 1.",
+"B": "Seria 1 se todas as peças fossem blusas.",
+"C": "0,05 corresponderia a 2,4 blusas em 48 peças.",
+"D": "Certa. O total é 20 + 12 + 9 + 7 = 48, e 12 ÷ 48 = 0,25.",
+"E": "1,25 é maior do que o inteiro, o que é impossível nesse caso."
+}
+},
+"06a2de6b74c1-15": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "840 é o mínimo múltiplo comum dos três números.",
+"B": "Um divisor não pode ser maior do que os números.",
+"C": "68 também é maior do que todos eles.",
+"D": "O 8 divide 56 e 24, mas não divide 10.",
+"E": "Certa. 56, 24 e 10 são pares, e o único divisor comum maior do que 1 é o 2."
+}
+},
+"06a2de6b74c1-16": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Em dezembro de 2021, um ataque hacker tirou do ar o ConecteSUS e outros sistemas do Ministério da Saúde.",
+"B": "A invasão da Ucrânia só começou em 24 de fevereiro de 2022.",
+"C": "As eleições brasileiras foram em outubro de 2022, e não têm ligação com a falha.",
+"D": "O preço do petróleo não derruba sistemas de internet.",
+"E": "Falta de insumos afeta remédios, e não bancos de dados."
+}
+},
+"06a2de6b74c1-17": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Um ataque a sistemas não provoca chuva.",
+"B": "Terremotos não causam chuvas fortes.",
+"C": "Certa. O La Niña e a Zona de Convergência do Atlântico Sul, faixa de nuvens que traz umidade da Amazônia, aumentaram a chuva na região.",
+"D": "Exercícios militares não mudam o regime de chuvas de dois estados.",
+"E": "Não houve essa paralisação geral, e ela não explicaria a chuva."
+}
+},
+"06a2de6b74c1-18": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "O Sudão não tem fronteira com nenhum desses países, que ficam na Ásia.",
+"B": "Erra o continente e também o IDH.",
+"C": "Acerta o IDH baixo, mas o país não fica na Ásia.",
+"D": "Acerta o continente, mas o IDH do Sudão está entre os mais baixos.",
+"E": "Certa. O Sudão fica no nordeste da África e tem um dos menores IDHs do mundo."
+}
+},
+"06a2de6b74c1-19": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "A participação é voluntária.",
+"B": "Certa. A nota do Enem é usada no Sisu, no Prouni e em processos próprios de muitas universidades.",
+"C": "As questões são sigilosas até o dia da prova.",
+"D": "O exame não tem relação com o serviço militar.",
+"E": "A prova é nacional, feita pelo Inep a partir de um banco de questões, e não por partes de cada estado."
+}
+},
+"06a2de6b74c1-20": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "A disputa é sobre soberania, um tema grave, e não simbólico.",
+"B": "Certa. Pequim trata a ilha como parte do seu território e não descarta usar a força para tomar o controle.",
+"C": "O centro da crítica é a própria ilha: a China viu a visita como apoio à independência dela. Fez até exercícios militares ao redor.",
+"D": "Não se trata só de comércio, e o risco militar existe.",
+"E": "Os semicondutores têm importância estratégica, mas a crítica vem da questão da soberania."
+}
+},
+"06a2de6b74c1-21": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "O país aparece no final do endereço: \".uk\".",
+"B": "O domínio da Ucrânia é \".ua\", e \".gov\" não é de empresa.",
+"C": "É de governo, mas \".uk\" não é da Ucrânia.",
+"D": "O país está certo, mas \".gov\" indica governo, e não empresa.",
+"E": "Certa. \".gov\" é de governo, e \".uk\" é do Reino Unido."
+}
+},
+"06a2de6b74c1-22": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Existem outros, como Bing, Yahoo e DuckDuckGo.",
+"B": "Certa. O Google lidera com folga, mas concorrentes como o Bing têm muitos usuários.",
+"C": "A internet tem bilhões de páginas, impossíveis de decorar.",
+"D": "Os buscadores também acham imagens, vídeos, mapas e notícias.",
+"E": "Eles são muito usados também nos celulares."
+}
+},
+"06a2de6b74c1-23": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. No Windows Explorer, Alt+P ou o botão liga o painel de visualização, que mostra o conteúdo do arquivo selecionado.",
+"B": "Ctrl+Alt+Del abre opções de segurança e o Gerenciador de Tarefas.",
+"C": "Ctrl+P é o atalho de imprimir.",
+"D": "O painel funciona sem abrir os programas antes.",
+"E": "É possível, e o painel de visualização existe para isso."
+}
+},
+"06a2de6b74c1-24": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "PROCV procura um valor em uma tabela. Não testa condição.",
+"B": "A função SE precisa do teste e dos dois resultados, separados por ponto e vírgula.",
+"C": "Certa. O teste é A2>B2. Se for verdadeiro, aparece \"LUCRO\". Se for falso, \"PREJUÍZO\".",
+"D": "Inverte os resultados: vendas maiores que compras dariam prejuízo.",
+"E": "Não há teste válido, e a escrita gera erro."
+}
+},
+"06a2de6b74c1-25": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O botão não apaga texto.",
+"B": "A página continua com o mesmo conteúdo.",
+"C": "O texto do documento não é apagado, só perde a formatação se estiver selecionado.",
+"D": "Certa. A letra A com a borracha é \"Limpar toda a formatação\": tira negrito, cor e tamanho da seleção.",
+"E": "Quem muda maiúsculas e minúsculas é o botão \"Aa\", ao lado."
+}
+},
+"06a2de6b74c1-26": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "São termos de profundidade, sem relação com prazo.",
+"B": "O PERT não classifica por nível.",
+"C": "O método não mede complexidade.",
+"D": "Certa. O PERT usa três estimativas de duração: otimista, mais provável e pessimista. Com elas calcula o tempo esperado.",
+"E": "O prazo curto, médio ou longo é outro tipo de classificação."
+}
+},
+"06a2de6b74c1-27": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "A técnica ajuda a evitar atrasos, e não auxilia os atrasos.",
+"B": "A frase diz que auxilia os problemas, o que não faz sentido. O foco é apontar o que é crítico.",
+"C": "Distribuir pessoal é outra função da gestão.",
+"D": "Certa. O caminho crítico reúne as etapas sem folga: se uma atrasa, a obra toda atrasa.",
+"E": "Concretagem é serviço de execução, sem relação com esse método."
+}
+},
+"06a2de6b74c1-28": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O contato K1 fica em paralelo com o botão S1. Quando o contator liga, K1 fecha e mantém o circuito ligado depois que se solta o botão. É o selo.",
+"B": "No intertravamento, um contato fechado de um contator impede o outro de ligar. Não há isso na figura.",
+"C": "Existe um trecho em paralelo, mas o que dá nome ao diagrama é a função dele: manter o contator ligado.",
+"D": "Faltaria um contato de outro contator em série, como condição para ligar.",
+"E": "A proteção seria feita por fusível ou relé, que não aparecem."
+}
+},
+"06a2de6b74c1-29": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O selo existe na figura, com K1 em paralelo com S1, mas o destaque é o contato K2 em série.",
+"B": "No intertravamento, o contato em série seria fechado, para impedir a ligação simultânea. Aqui K2 é aberto.",
+"C": "O trecho em paralelo é só o selo, e não o que define o diagrama.",
+"D": "Certa. O contato aberto K2 está em série com a bobina K1. K1 só liga se K2 já estiver ligado: é uma ligação condicionada.",
+"E": "Não aparecem fusível nem relé de proteção."
+}
+},
+"06a2de6b74c1-30": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "A primeira é falsa. O texto é a definição de \"acessível\", e não de \"adaptável\".",
+"B": "A primeira é falsa, e a segunda é verdadeira.",
+"C": "Certa. O primeiro texto define \"acessível\". Adaptável é o que pode ser alterado para se tornar acessível. As outras duas definições estão certas.",
+"D": "A segunda é verdadeira: é a definição de acessibilidade da norma.",
+"E": "A terceira é verdadeira: adaptado é o que foi alterado depois para ficar acessível."
+}
+},
+"06a2de6b74c1-31": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "A área de circulação serve à passagem, e não à aproximação de um móvel.",
+"B": "Certa. O espaço para manobrar, deslocar-se e chegar perto de um mobiliário ou elemento é a área de aproximação.",
+"C": "A área de descanso serve para paradas ao longo do trajeto.",
+"D": "Área de refúgio protege pessoas em uma emergência.",
+"E": "A área de resgate é onde a pessoa espera socorro."
+}
+},
+"06a2de6b74c1-32": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Espaço livre de obstáculos destinado ao uso de todas as pessoas é a área de circulação.",
+"B": "A de aproximação está ligada ao uso de um móvel ou elemento.",
+"C": "A de descanso é ao lado da circulação, para paradas.",
+"D": "O refúgio só é usado em emergência.",
+"E": "A área de resgate também é para emergência."
+}
+},
+"06a2de6b74c1-33": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Refúgio é um lugar protegido em caso de emergência.",
+"B": "Contraste é a diferença entre cores ou luminosidades.",
+"C": "Certa. A norma chama de elemento qualquer dispositivo de comando, acionamento, comutação ou comunicação.",
+"D": "Equipamento urbano é o bem que presta serviço à cidade, como uma escola ou um posto.",
+"E": "Foco é termo de iluminação ou de sinal de trânsito."
+}
+},
+"06a2de6b74c1-34": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "É a definição de equipamento urbano.",
+"B": "É a definição de faixa de travessia de pedestres.",
+"C": "É a definição de fatores de impedância.",
+"D": "Certa. A guia de balizamento marca as bordas do piso, como em uma rampa. Ajuda quem usa bengala e evita que a roda da cadeira saia.",
+"E": "É a definição de foco de pedestres."
+}
+},
+"06a2de6b74c1-35": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Essa definição é de equipamento urbano.",
+"B": "Essa é a faixa de travessia.",
+"C": "Certa. Fatores de impedância são o que atrapalha ou retarda o fluxo de pedestres. Entram no cálculo da largura da faixa livre.",
+"D": "Essa é a guia de balizamento.",
+"E": "Esse é o foco de pedestres, o semáforo para quem anda a pé."
+}
+},
+"06a2de6b74c1-36": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Com 3%, a superfície ainda é tratada como piso inclinado comum.",
+"B": "Certa. A partir de 5% de declividade, a superfície já é rampa e precisa de corrimão e patamares.",
+"C": "Esse valor não é o que define rampa.",
+"D": "A partir de 10%, a inclinação já passa do limite usual de rampa nova, de 8,33%.",
+"E": "Está muito acima do ponto em que a superfície já é chamada de rampa."
+}
+},
+"06a2de6b74c1-37": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "É mais do que a norma mostra para o andador com rodas em vista frontal.",
+"B": "É menos do que a largura do corpo com o andador.",
+"C": "Também é estreito demais: não cabe a pessoa com o andador.",
+"D": "É a medida da pessoa com uma bengala.",
+"E": "Certa. A figura da norma indica 0,90 m de largura para quem usa andador com rodas."
+}
+},
+"06a2de6b74c1-38": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Em vista lateral, a figura da norma mostra 1,20 m para quem usa muletas, por causa do avanço delas à frente.",
+"B": "O valor é maior do que o da figura da norma.",
+"C": "Essa medida é usada, por exemplo, na largura para duas cadeiras de rodas e no giro de 360°.",
+"D": "É menos do que o passo com muletas exige.",
+"E": "É medida de vista frontal, usada por exemplo para o andador."
+}
+},
+"06a2de6b74c1-39": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Nesse espaço não cabe uma cadeira de rodas.",
+"B": "É estreito e curto para a cadeira com a pessoa sentada.",
+"C": "Certa. O módulo de referência é de 0,80 m por 1,20 m.",
+"D": "O valor é maior do que o do módulo de referência.",
+"E": "Também não é o da norma, que é bem menor."
+}
+},
+"06a2de6b74c1-40": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. A formação do arquiteto inclui topografia, fotointerpretação e sensoriamento remoto, como base para os projetos.",
+"B": "O III também faz parte: as informações topográficas orientam o projeto.",
+"C": "O I é o uso mais direto da topografia na profissão.",
+"D": "Deixa de fora o II e o III, que também são válidos.",
+"E": "Deixa de fora o I e o II."
+}
+},
+"06a2de6b74c1-41": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. A banca aponta erro aqui. A explicação que vem depois do \"ou seja\", de etapas que não são autônomas e formam um todo, descreve um processo indivisível, e não \"complexo\". A leitura do erro é nossa, porque a banca não o detalhou.",
+"B": "Está correta: o projeto tem autoria, de uma pessoa ou de uma equipe.",
+"C": "Está correta: o projeto é a atividade central do arquiteto.",
+"D": "Está correta: é a definição da norma de elaboração de projetos de edificações.",
+"E": "Está correta: o projeto é criação intelectual registrada para permitir a construção."
+}
+},
+"06a2de6b74c1-42": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Simultâneo é o que ocorre ao mesmo tempo, e as etapas vêm em sequência.",
+"B": "A sequência existe, mas não é o que a frase quer preservar ao falar do \"projeto como um todo\".",
+"C": "Certa. As etapas só organizam o trabalho e o pagamento. O projeto continua sendo um só, indivisível.",
+"D": "É o contrário: as etapas não são autônomas.",
+"E": "Comunicação não tem relação com divisão em etapas."
+}
+},
+"06a2de6b74c1-43": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O estudo preliminar já traz a primeira proposta de solução.",
+"B": "O anteprojeto define a solução adotada.",
+"C": "O projeto para execução traz os detalhes da obra.",
+"D": "Certa. O programa de necessidades lista o que os usuários precisam e esperam do edifício.",
+"E": "O estudo de viabilidade compara alternativas e recomenda a melhor."
+}
+},
+"06a2de6b74c1-44": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O bloco é fundação rasa, ou o coroamento de estacas.",
+"B": "Os arrimos aparecem na lista da norma junto com as fundações, porque seguram o terreno.",
+"C": "Certa. O pilar é da estrutura, acima da fundação, para onde leva a carga.",
+"D": "A sapata é fundação rasa.",
+"E": "O baldrame é a viga que liga as fundações, no nível do solo."
+}
+},
+"06a2de6b74c1-45": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "As canaletas levam a água da chuva da cobertura.",
+"B": "As calhas recolhem a água do telhado.",
+"C": "Os rufos protegem o encontro do telhado com a parede.",
+"D": "O terraço é um tipo de cobertura plana.",
+"E": "Certa. Trepadeiras são plantas, assunto do paisagismo. O termo não é de cobertura."
+}
+},
+"06a2de6b74c1-46": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Acabamento é a camada final de uma superfície, como pintura e revestimento.",
+"B": "Mobiliário incorporado é armário ou bancada fixa.",
+"C": "Terreno descoberto é área externa.",
+"D": "Certa. Placas, painéis, grelhas e seus suportes formam os forros.",
+"E": "Esses itens não seguram a edificação."
+}
+},
+"06a2de6b74c1-47": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "O III contraria a norma, então os três não podem estar certos.",
+"B": "Certa. Saídas suficientes e sinalizadas são exigências da NR-23. O III está errado: nenhuma saída de emergência pode ficar trancada durante o trabalho.",
+"C": "O III está errado: a porta trancada impediria a fuga.",
+"D": "O II também é exigência da norma.",
+"E": "É justamente o item errado."
+}
+},
+"06a2de6b74c1-48": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "Umidade da chuva está entre as vestimentas de proteção do tronco.",
+"B": "Riscos radioativos também estão na lista.",
+"C": "Riscos mecânicos estão na lista.",
+"D": "Riscos térmicos são o primeiro item da lista.",
+"E": "Certa. Proteção contra agentes abrasivos e escoriantes aparece na NR-6 para mãos, braços, pernas e pés, e não para o tronco."
+}
+},
+"06a2de6b74c1-49": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Para o crânio, a norma indica capacete e capuz.",
+"B": "Para o tronco, são as vestimentas e o colete.",
+"C": "Certa. O creme protetor está no grupo de proteção dos membros superiores e protege mãos e braços de agentes químicos.",
+"D": "Para os membros inferiores, são calçados, meias e perneiras.",
+"E": "Para o rosto, há protetor facial e máscara de solda."
+}
+},
+"06a2de6b74c1-50": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "Está incompleta: a norma cita também os abrasivos.",
+"B": "Contra calor, o equipamento é a luva ou a manga.",
+"C": "Contra produtos químicos, usam-se luvas ou creme protetor.",
+"D": "Contra choque, usam-se luvas isolantes.",
+"E": "Certa. A NR-6 indica a dedeira para proteger os dedos contra agentes abrasivos e escoriantes."
+}
+}
+}
