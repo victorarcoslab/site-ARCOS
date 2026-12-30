@@ -21,6 +21,17 @@
   },
   "em": "2026-12-28"
  },
+ "v55-3": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "É cerca de oito vezes mais do que a conta dá. Com 1,5 cm de chuva, a massa por dia é 2 × 10¹³ kg.",
+   "B": "Certa. Volume de chuva: 3 · (6,6 × 10⁵)² · 0,015 ≈ 2 × 10¹⁰ m³, ou 2 × 10¹³ kg. Energia: 2 × 10¹³ · 2 × 10⁶ ≈ 4 × 10¹⁹ J. Dividindo por 8,6 × 10⁴ s: 4,6 × 10¹⁴ W.",
+   "C": "O número lembra a massa de água por dia, 2 × 10¹³ kg. Falta multiplicar pelo calor latente e dividir pelo tempo.",
+   "D": "É centenas de vezes menor que o certo. Cuidado ao passar 660 km e 1,5 cm para metros.",
+   "E": "É milhares de vezes menor que o certo. O raio entra ao quadrado, então errar sua unidade muda muito o resultado."
+  }
+ },
  "v55-4": {
   "resposta": "A",
   "motivos": {
@@ -131,6 +142,17 @@
   },
   "em": "2026-12-28"
  },
+ "v55-14": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "A etapa 3 está certa. Mas, se o HCN fosse um precipitado, ficaria na massa. O gráfico mostra que mais da metade sai com o líquido.",
+   "B": "Se é insolúvel, não forma uma única fase com a água. E na torração o teor cai de 68 para 5 mg/kg.",
+   "C": "A etapa 2 está certa, mas o HCN não permanece na massa torrada: quase todo ele some na etapa 3.",
+   "D": "Certa. Na prensagem, o HCN dissolvido na água sai com a manipueira, e o teor cai de 150 para 68. Na torração a 160 °C, o que restou evapora, e sobram cerca de 5 mg/kg.",
+   "E": "O HCN é solúvel em água. E a ligação tripla C≡N é muito forte: 160 °C fazem o composto evaporar, não se romper."
+  }
+ },
  "v55-15": {
   "resposta": "B",
   "motivos": {
@@ -175,6 +197,17 @@
   },
   "em": "2026-12-28"
  },
+ "v55-19": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Não tem anel benzênico, e o produto final, benzoato de etila, tem.",
+   "B": "Certa. O álcool benzílico é neutro em água. Oxidado, o CH₂OH vira COOH e forma o ácido benzoico, sólido branco de pH ácido. Com etanol, o ácido benzoico dá benzoato de etila.",
+   "C": "É um aldeído de cadeia aberta. Oxidado, daria um ácido sem anel, e não o ácido benzoico.",
+   "D": "É um fenol, levemente ácido, e a solução era neutra. Além disso, o OH continuaria no anel, e o benzoato de etila não tem esse grupo.",
+   "E": "É um éter, sem um grupo CH₂OH que se oxide a ácido benzoico."
+  }
+ },
  "v55-20": {
   "resposta": "C",
   "motivos": {
@@ -185,6 +218,17 @@
    "E": "O 1 tem moléculas com dois elementos, logo é composta. O 5 é mistura."
   },
   "em": "2026-12-28"
+ },
+ "v55-21": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "O dia está certo, mas na segunda noite o pH deveria cair, porque só a respiração continua e o CO₂ aumenta.",
+   "B": "Durante o dia, com luz, o pH não deveria voltar a cair. E na segunda noite ele cai, não sobe.",
+   "C": "Certa. À noite só há respiração: o CO₂ se dissolve, forma ácido carbônico e o pH cai. De dia, a fotossíntese gasta mais CO₂ do que a respiração solta, e o pH sobe.",
+   "D": "É o contrário: mostra o pH subindo à noite, quando o CO₂ se acumula na água.",
+   "E": "De dia o pH deveria subir, já que a fotossíntese retira CO₂ da água."
+  }
  },
  "v55-22": {
   "resposta": "A",
@@ -219,6 +263,17 @@
   },
   "em": "2026-12-28"
  },
+ "v55-25": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. g(f(x)) = log(5ˣ/2) = x · log 5 − log 2. É uma reta que sobe (log 5 ≈ 0,7) e corta o eixo y em −0,3, abaixo da origem.",
+   "B": "O corte no eixo y está certo, mas a reta desce. O coeficiente de x é log 5, positivo.",
+   "C": "A reta desce e corta o eixo y acima da origem. Os dois sinais estão trocados.",
+   "D": "A subida está certa, mas em x = 0 o valor é log(1/2), que é negativo.",
+   "E": "Seria constante, mas o valor depende de x: a cada unidade, sobe cerca de 0,7."
+  }
+ },
  "v55-26": {
   "resposta": "D",
   "motivos": {
@@ -241,6 +296,17 @@
   },
   "em": "2026-12-28"
  },
+ "v55-28": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "As fórmulas se parecem, mas em x = 0, por exemplo, f vale √4 = 2 e g não existe, pois √(−2) não é real.",
+   "B": "Os domínios diferem em todos os números menores que 2, e não em um ponto só.",
+   "C": "As imagens de fato diferem em muitos pontos, mas os domínios também.",
+   "D": "Os domínios diferem em muitos pontos, mas as imagens também: f assume todos os valores de 0 a 4, e g nenhum deles.",
+   "E": "Certa. O numerador é (x + 2)²(x − 2). Em f, a fração vira (x + 2)², então f existe para todo x ≠ 2 e sua imagem é [0, ∞). Em g, a raiz de baixo exige x > 2, e a imagem é (4, ∞)."
+  }
+ },
  "v55-29": {
   "resposta": "B",
   "motivos": {
@@ -252,6 +318,17 @@
   },
   "em": "2026-12-28"
  },
+ "v55-30": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. A onda contínua é mais baixa que a do seno, então α está entre 0 e 1. E é mais larga, com cerca do dobro do período, então β também está entre 0 e 1.",
+   "B": "β está certo, mas α maior que 1 daria uma onda mais alta que a pontilhada.",
+   "C": "α = 1 daria a mesma altura, e β > 1 daria uma onda mais apertada. A contínua é mais baixa e mais larga.",
+   "D": "α está certo, mas β > 1 encurtaria o período. A onda contínua demora mais para se repetir.",
+   "E": "α está certo, mas β = 1 daria o mesmo período da pontilhada."
+  }
+ },
  "v55-31": {
   "resposta": "C",
   "motivos": {
@@ -262,6 +339,28 @@
    "E": "Com 1.490,20, sobrariam cerca de 5 reais após a última parcela."
   },
   "em": "2026-12-28"
+ },
+ "v55-32": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "−1 é o valor de a₀. O produto das raízes também depende do grau: para x − 1 (n = 1), o produto é 1.",
+   "B": "Os coeficientes são reais, então o produto das raízes é real. iⁿ pode dar i.",
+   "C": "Para n = 2 daria −i, que não é real.",
+   "D": "Esquece que a₀ é negativo. Para x − 1, a raiz é 1, mas a fórmula daria −1.",
+   "E": "Certa. O produto das raízes é (−1)ⁿ · a₀. Como todas têm módulo 1, o módulo de a₀ é 1. Sendo negativo, a₀ = −1. O produto é (−1)ⁿ · (−1) = (−1)ⁿ⁺¹."
+  }
+ },
+ "v55-33": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Soma os triângulos ao círculo. A região cinza é o círculo menos os triângulos, e tem de ser menor que π.",
+   "B": "Certa. Como a diagonal é diâmetro, os dois triângulos são retângulos, com hipotenusa 2. O de cima tem catetos 2 sen x e 2 cos x e área 2 sen x cos x = sen(2x). O de baixo tem área sen(2y). O círculo tem área π.",
+   "C": "Teste com x e y quase zero: os triângulos somem, e a área cinza deve ser π. Com cosseno, daria π − 2.",
+   "D": "Mesmo problema do cosseno: com x e y quase zero, daria π − 1, e não π.",
+   "E": "Divide por 2 uma vez a mais. O 1/2 da área do triângulo já se cancelou com os catetos de medida 2 sen x e 2 cos x."
+  }
  },
  "v55-34": {
   "resposta": "D",
@@ -317,6 +416,17 @@
    "E": "Certa. Nervos comandam os músculos, o CO₂ ajusta o ritmo pelo bulbo, e podemos prender a respiração por um tempo."
   },
   "em": "2026-12-28"
+ },
+ "v55-39": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "O pai surdo com filhos ouvintes combina com a herança mitocondrial, porque o pai não passa suas mitocôndrias aos filhos.",
+   "B": "A 3 está certa, mas na 2 a mãe surda tem todos os filhos surdos. É o padrão esperado da herança mitocondrial.",
+   "C": "Certa. As mitocôndrias vêm da mãe. Na família 3, a mãe é ouvinte e os dois filhos são surdos como o pai, então a causa não pode ser mitocondrial.",
+   "D": "Na 4 a mãe também é surda e pode ter passado a mutação aos filhos. Não dá para afastar essa herança.",
+   "E": "A mãe da família 4 é surda, o que é compatível com a herança mitocondrial."
+  }
  },
  "v55-40": {
   "resposta": "A",
@@ -383,6 +493,17 @@
    "E": "Metade dos filhos é ee e não deposita pigmento. Portanto há dourados."
   },
   "em": "2026-12-28"
+ },
+ "v55-46": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. O carbono vai de +4 no CO₂ a 0 na glicose e a −4 no metano: redução em I e II, feitas por autótrofos. Na respiração, volta de 0 a +4: oxidação, que ocorre em heterótrofos e também em autótrofos, como as plantas.",
+   "B": "Em I e II o carbono do CO₂ ganha elétrons: é redução. E a quimiossíntese é própria de autótrofos.",
+   "C": "Na respiração o carbono vai de 0 a +4, o que é oxidação. E a quimiossíntese não é feita por heterótrofos.",
+   "D": "Na fotossíntese o carbono se reduz, e só autótrofos a realizam. A respiração também ocorre nos heterótrofos.",
+   "E": "Inverte as três mudanças do carbono. E a fotossíntese é feita por autótrofos."
+  }
  },
  "v55-47": {
   "resposta": "A",
@@ -493,6 +614,17 @@
    "E": "Na região, o avanço se deve à pecuária e à soja, e não à cana e à laranja."
   },
   "em": "2026-12-28"
+ },
+ "v55-57": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Troca os extremos: o gráfico I tem a maior diferença entre superfície e fundo, então não pode ser o bem misturado.",
+   "B": "A cunha salina tem grande diferença entre as camadas, e o gráfico III é igual em toda a profundidade.",
+   "C": "A cunha salina está certa, mas o bem misturado não pode mostrar diferença entre superfície e fundo, como no II.",
+   "D": "O bem misturado está certo, mas a maior separação entre as camadas está no I, e não no II.",
+   "E": "Certa. No bem misturado, a salinidade é a mesma em toda a profundidade (III). No parcialmente misturado, muda pouco (II). Na cunha salina, a água doce fica por cima e a salgada embaixo, com mudança brusca (I)."
+  }
  },
  "v55-58": {
   "resposta": "D",
@@ -735,6 +867,39 @@
    "E": "“Desejamos” é vontade e “dormiam” é um fato. Nenhum indica possibilidade."
   },
   "em": "2026-12-28"
+ },
+ "v55-80": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Em <i>Duelo</i>, o caso de Cassiano com Silivana, mulher de Turíbio Todo, faz parte da história principal. É ele que provoca a perseguição.",
+   "B": "Em <i>Minha gente</i>, Ramiro e a filha de Emílio, Maria Irma, são personagens da própria história principal.",
+   "C": "Em <i>A volta do marido pródigo</i>, Maria Rita é a mulher de Lalino, dentro da história principal.",
+   "D": "Certa. Em <i>O burrinho pedrês</i>, os vaqueiros contam casos durante a viagem com a boiada. A fala de Raymundão abre uma história dentro da história, e nela entra a namorada de Silvino.",
+   "E": "Em <i>A hora e vez de Augusto Matraga</i>, Dionóra deixa o marido e vai viver com Ovídio. Isso é parte da história principal."
+  }
+ },
+ "v55-81": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Fala de pessoas: ninguém anda no rio. O que chama atenção é a dupla negação da fala popular, não uma personificação.",
+   "B": "Certa. A maleita é uma doença, mas aparece agindo como gente: sobe, desce, olha seus mosquitinhos e os abençoa.",
+   "C": "“O senhor” é o Primo Ribeiro, uma pessoa. “De cabeça” é só uma expressão para “de memória”.",
+   "D": "A viola recebe os enfeites, mas não age como gente.",
+   "E": "Quem ajunta as roupas é a moça, uma pessoa. O diminutivo “roupinhas” mostra afeto, não personificação."
+  }
+ },
+ "v55-82": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "O mosquito não causa a malária. Quem causa é um protozoário, o plasmódio.",
+   "B": "A febre amarela é causada por um vírus. E “maleita” é o nome popular da malária.",
+   "C": "A doença de Chagas é transmitida pelo barbeiro, que não é mosquito.",
+   "D": "Certa. “Maleita” é a malária, transmitida pela picada do mosquito anófeles. A ironia está em a doença abençoar justamente os mosquitos que a espalham.",
+   "E": "A febre amarela também é transmitida por mosquitos, mas o trecho fala da maleita, que é a malária."
+  }
  },
  "v55-83": {
   "resposta": "E",

@@ -143,6 +143,38 @@
   },
   "em": "2026-12-28"
  },
+ "34037961aa25-69": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "C": "Certa. Quanto mais alta a caixa, maior a pressão no reservatório: cada metro de altura soma 1 metro de coluna d'água. Os modelos de baixa pressão costumam aguentar até 5 metros.",
+   "E": "Errada. É mesmo a altura da caixa que define a pressão, e o limite de 5 metros é o usual dos fabricantes para baixa pressão."
+  }
+ },
+ "34037961aa25-70": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "C": "Certa. A placa escura absorve a radiação do Sol e aquece a água que passa pelos tubos dentro dela.",
+   "E": "Errada. Não se trata de painel fotovoltaico, que gera eletricidade: as placas estão ligadas por tubos de água ao reservatório."
+  }
+ },
+ "34037961aa25-71": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "C": "Errada. A água de fato circula sozinha entre as placas e o reservatório, mas o item inverte as densidades.",
+   "E": "Certa. O item é falso. A água quente é menos densa, e por isso sobe para o reservatório, empurrada pela fria, que é mais densa. O nome do processo é termossifão, não termofissão."
+  }
+ },
+ "34037961aa25-72": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "C": "Certa. O cilindro é o boiler. Ele tem isolamento térmico para guardar a água quente até a hora do uso e fica ligado à caixa d'água, que mantém o sistema cheio e com pressão.",
+   "E": "Errada. O elemento 2 não é a caixa d'água fria, que aparece mais acima. É o reservatório isolado que recebe a água das placas."
+  }
+ },
  "34037961aa25-73": {
   "resposta": "C",
   "motivos": {

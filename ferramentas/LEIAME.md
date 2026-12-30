@@ -72,6 +72,10 @@ O arquivo do lote é `questoes/v<lote>.json`. O número do lote nunca muda, porq
 
 Lotes de Medicina já incluídos: ENEM, só Natureza (v14 a v20, v22 e v48), FUVEST 2018 a 2020 e 2023 a 2025 (v49 a v51, v53 a v55), Unicamp 2021, 2022 e 2024 a 2027 (v56 a v62) e PUC-Campinas 2027 (v64 e v65). Os números v21, v23 a v47, v52 e v63 estão reservados a provas montadas que ficaram fora do site. O tema só lista questões conferidas; as pendentes contam no gabarito da prova, mas não entram no treino.
 
+## Prova nova de concurso
+
+Cadernos que não estão no acervo original entram em `provas-concursos.js`, um por linha, com número, gabarito, página e matéria de cada questão. O arquivo é carregado logo depois do acervo e só acrescenta cadernos a `ArcosData`. O id do lote são os 12 primeiros caracteres do sha256 do endereço da prova. Cada caderno também precisa de uma linha em `_redirects`: `/cadernos/<id>.pdf    <endereço>    200`. Questão anulada fica fora. Depois, rode `node ferramentas/enderecos.cjs`.
+
 ## Teste
 
 `node publicar.cjs && PDFJS=/caminho/pdfjs-dist node testes/leitor.cjs capturas`. As amostras do teste não são questões de prova e não vão para `public/`.
@@ -110,3 +114,9 @@ O que a revisão decidiu fica em `transcrever/dados/`:
 `simulado/cortes.json` guarda as notas de corte oficiais, com órgão, ano e endereço da fonte. As do Sisu vêm da planilha "Inscrições e notas de corte", listada em `sisu.mec.gov.br/static/pdf/json_arquivos.json`. As da CDHU e do IFSP são só o mínimo do edital: trocar quando sair o resultado das provas de 2027. Atualize a cada edição, só com o documento da banca. Sem corte publicado, a tela diz isso em vez de estimar. A tabela do Enem foi calculada com os microdados de 2024 do Inep: nota mediana e faixa de 80% dos participantes para cada proporção de acertos, por área.
 
 `node publicar.cjs && node testes/simulado.cjs [pasta]` testa em quatro larguras. O ranking semanal está em `ranking/`, bloqueado e fora do site.
+
+## Assunto e dificuldade
+
+`classificacao/<lote>.json` guarda, por questão, `tema`, `assunto` e `dificuldade` (`Fácil`, `Média` ou `Difícil`). A página da questão mostra os dois últimos, e `validar.cjs` recusa classificação de questão que não existe.
+
+A dificuldade é uma estimativa editorial, feita na leitura da questão. Não vem da banca nem do acerto dos alunos: sempre que aparecer na tela, dizer que é estimada.

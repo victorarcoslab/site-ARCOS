@@ -1,4 +1,59 @@
 {
+ "1285f2431b55-1": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. Pressuposto é uma ideia marcada por uma palavra da própria frase, como \"parou de\" ou \"ainda\". Aqui é preciso conhecer outra obra.",
+   "B": "Errada. O leitor também deduz algo, mas o que sustenta a leitura é a ligação com <i>Star Wars</i>.",
+   "C": "Errada. Situacionalidade é a ligação do texto com o momento e o lugar em que circula, e não com outra obra.",
+   "D": "Certa. \"Futuro próximo\" e \"passado não tão distante\" brincam com a abertura de <i>Star Wars</i>: \"Há muito tempo, em uma galáxia muito, muito distante\". Um texto conversa com outro.",
+   "E": "Errada. Polissemia é uma palavra com vários sentidos. A graça aqui vem da referência ao filme."
+  }
+ },
+ "1285f2431b55-2": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. \"Funai\" se lê como palavra e tem mais de três letras, então só a primeira é maiúscula.",
+   "B": "Certa. BNDES se lê letra por letra. Nesse caso, todas ficam em maiúsculas.",
+   "C": "Errada. Siglas de até três letras vão em maiúsculas, mesmo quando se leem como palavra.",
+   "D": "Errada. \"Cofins\" se lê como palavra e tem mais de três letras: só a inicial é maiúscula.",
+   "E": "Errada. \"ISS\" tem três letras, então fica toda em maiúsculas."
+  }
+ },
+ "1285f2431b55-3": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. A adjetiva se refere a um termo anterior, como em \"a pessoa que se embrenha\". Aqui não há esse termo.",
+   "B": "Errada. A predicativa vem depois de verbo de ligação, como em \"o certo é que...\". Aqui a oração é o sujeito.",
+   "C": "Certa. Quem se sente como no espaço? \"Quem se embrenha mato adentro\". A oração é o sujeito de \"sente-se\" e começa sem conjunção, por \"quem\": é justaposta.",
+   "D": "Errada. A explicativa viria entre vírgulas, comentando um termo que já apareceu.",
+   "E": "Errada. A principal é a do verbo \"sente-se\". O trecho sublinhado depende dela."
+  }
+ },
+ "1285f2431b55-4": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. As três palavras são do campo espacial e aparecem somadas, o que combina com o texto.",
+   "B": "Errada. As setas opostas mostram o contraste do texto: os ancestrais não vieram de foguete, mas em navios negreiros.",
+   "C": "Errada. Os círculos se cruzam porque vaga-lumes e estrelas têm algo em comum: juntos, dão a sensação de estar no espaço.",
+   "D": "Errada. Richard Branson está na parte comum porque é dono da Virgin Orbit e é um dos ricaços.",
+   "E": "Certa. As faixas lado a lado indicam ideias que se somam. Mas, no texto, ser tratado como ET é ser estranho no próprio lar: as ideias se opõem."
+  }
+ },
+ "1285f2431b55-5": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. O trecho diz por que eles se sentem tratados como ETs: ninguém os avisou, e souberam pelos jornais. Caberia um \"pois\".",
+   "B": "Errada. Não há uma lista de itens, mas um único fato.",
+   "C": "Errada. O texto não traz o fato como um exemplo entre outros, mas como o motivo da afirmação.",
+   "D": "Errada. Especificar seria detalhar um termo anterior, como em \"três coisas: a, b e c\".",
+   "E": "Errada. Explicitar seria dizer a mesma ideia com mais clareza. O trecho traz um fato novo, que justifica o anterior."
+  }
+ },
  "1285f2431b55-6": {
   "resposta": "B",
   "motivos": {
@@ -131,6 +186,39 @@
   },
   "em": "2026-12-29"
  },
+ "1285f2431b55-19": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. \"Já que\" é conjunção causal. A pesca ser o principal sustento é o que fez o impacto ser enorme.",
+   "B": "Errada. Finalidade pediria \"para que\" ou \"a fim de que\".",
+   "C": "Errada. A explicativa costuma justificar uma ordem ou uma suposição, com \"pois\" ou \"porque\". Aqui há um fato que causa outro.",
+   "D": "Errada. Conclusão pediria \"portanto\" ou \"logo\".",
+   "E": "Errada. A consequência é o impacto enorme, que está na outra oração. O trecho com \"já que\" traz a causa."
+  }
+ },
+ "1285f2431b55-20": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. Com \"cerca de\", o verbo concorda com o número: \"cerca de 30 famílias estão ameaçadas\".",
+   "B": "Errada. O plural só começa no 2. Com 1,9%, o certo é \"está ameaçado\".",
+   "C": "Errada. \"Famílias\" é feminino: seria \"estão ameaçadas\".",
+   "D": "Certa. O verbo pode concordar com o número da fração. \"Um terço\" é singular e masculino: \"está ameaçado\".",
+   "E": "Errada. O plural é possível, mas teria de concordar com \"famílias\": \"estão ameaçadas\". No singular, \"está ameaçada\"."
+  }
+ },
+ "1285f2431b55-21": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. \"Que\" só vale como preposição em casos como \"tenho que sair\", no lugar de \"de\".",
+   "B": "Errada. O relativo retoma um termo anterior e pode virar \"o qual\". Aqui não há termo a retomar.",
+   "C": "Errada. A integrante só completa a oração anterior, como em \"sei que ele vem\". Para a banca, aqui o \"que\" introduz o motivo da desconfiança.",
+   "D": "Certa. \"É que\" equivale a \"é porque\": o rapaz diz o motivo de estar desconfiado. O \"que\" liga essa oração a uma principal que ficou subentendida.",
+   "E": "Errada. A coordenativa une orações independentes. Esta depende da ideia anterior: \"estou desconfiado porque...\"."
+  }
+ },
  "1285f2431b55-22": {
   "resposta": "C",
   "motivos": {
@@ -141,6 +229,28 @@
    "E": "Errada. O texto traz a fala, mas não explica por que ela é engraçada; essa parte vem do conhecimento do leitor."
   },
   "em": "2026-12-29"
+ },
+ "1285f2431b55-24": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. A III exagera: \"desconfiado\" pode se referir a muitas coisas, como dinheiro ou mentiras.",
+   "B": "Errada. A I e a II se confirmam nas falas dos dois quadrinhos.",
+   "C": "Certa. O mestre supõe que a mulher estaria fazendo algo escondido (I). A fala sobre só um dos gêmeos ser parecido revela a suspeita de traição (II). Já \"desconfiado\", sozinho, não obriga a pensar em sexo (III é falsa).",
+   "D": "Errada. A II está certa, e a III não: a palavra \"desconfiado\" tem sentido amplo.",
+   "E": "Errada. A I está certa: o mestre responde que ela está ocupada e \"não fez e nem vai fazer nada errado\"."
+  }
+ },
+ "1285f2431b55-25": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. A II não foi aceita: \"parecer\" é, em regra, verbo de ligação. Na tirinha, o verbo é outro, o pronominal \"parecer-se\". E a III está certa.",
+   "B": "Certa. \"Nem\" já significa \"e não\", então o \"e\" é dispensável (I). \"Mas\" mostra que o mestre discorda da desconfiança do rapaz (III). A II falha ao classificar \"parecer\", sem o pronome \"se\".",
+   "C": "Errada. A I está certa: \"não fez nem vai fazer nada errado\" mantém o sentido.",
+   "D": "Errada. A II não foi aceita, porque o verbo da tirinha é \"parecer-se\", com pronome, e não \"parecer\".",
+   "E": "Errada. Duas se sustentam: a troca de \"e nem\" por \"nem\" e a oposição marcada por \"mas\"."
+  }
  },
  "1285f2431b55-26": {
   "resposta": "D",

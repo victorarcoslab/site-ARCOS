@@ -54,6 +54,17 @@
   },
   "em": "2026-12-28"
  },
+ "91ef6cf5b7fa-7": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. O trecho não cita médico, estudo ou instituição.",
+   "B": "Errada. Ninguém fala a partir de sua prática no trabalho.",
+   "C": "Certa. O \"por isso\" liga a causa, fumar na gravidez, à consequência, a criança fraca e de baixo peso.",
+   "D": "Errada. A frase não apela para o que \"todo mundo sabe\". Ela mostra um fato e seu efeito.",
+   "E": "Errada. Generalizar seria passar de um caso para todos. O texto fala só de Pedrinho."
+  }
+ },
  "91ef6cf5b7fa-8": {
   "resposta": "A",
   "motivos": {
@@ -307,6 +318,28 @@
   },
   "em": "2026-12-28"
  },
+ "91ef6cf5b7fa-34": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. Já são comuns 3 e 8. Faltam dois: x tem de ser 2 ou 7, e y tem de ser 1 ou 5. Assim, a união é sempre {1, 2, 3, 5, 7, 8}, com soma 26.",
+   "B": "Errada. Não há como: x e y repetem números que já aparecem, e a soma dos seis elementos é fixa.",
+   "C": "Errada. É o que daria incluir mais um 2. Em conjunto, elemento repetido conta uma vez só.",
+   "D": "Errada. Seria preciso contar o 3 duas vezes, mas ele é o mesmo elemento nos dois conjuntos.",
+   "E": "Errada. Para somar 30, haveria um elemento a mais, e a interseção não teria 4 elementos."
+  }
+ },
+ "91ef6cf5b7fa-35": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. O sinal está trocado. O y passa de 0 para −1 e só fica mais negativo.",
+   "B": "Errada. No 10º ponto, x vale 8 e y vale −32. A soma não é positiva.",
+   "C": "Errada. Zero é a soma do 9º ponto, (16, −16). Falta mais um passo.",
+   "D": "Errada. Nenhum ponto perto do 10º tem essa soma: o 9º dá 0 e o 10º dá −24.",
+   "E": "Certa. Os pontos são (2024, 0), (1012, 0), (506, 0), (253, 0), (256, −1), (128, −2), (64, −4), (32, −8), (16, −16) e (8, −32). A soma do 10º é 8 − 32 = −24."
+  }
+ },
  "91ef6cf5b7fa-36": {
   "resposta": "B",
   "motivos": {
@@ -417,6 +450,17 @@
   },
   "em": "2026-12-28"
  },
+ "91ef6cf5b7fa-46": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. 42° é a metade de 84°, o ângulo do topo do triângulo isósceles, e não o ângulo da base.",
+   "B": "Errada. Só seria 45° se o ângulo entre os dois pentágonos fosse reto. Ele mede 84°.",
+   "C": "Certa. No vértice do triângulo juntam-se 60° e dois ângulos de 108° dos pentágonos: 276°. Sobram 84°. O triângulo de cima tem dois lados iguais, então α = (180° − 84°)/2 = 48°.",
+   "D": "Errada. Exigiria um ângulo de 76° entre os pentágonos. A conta dá 360° − 276° = 84°.",
+   "E": "Errada. Exigiria um ângulo de 68° no topo. O ângulo interno do pentágono regular é 108°."
+  }
+ },
  "91ef6cf5b7fa-47": {
   "resposta": "D",
   "motivos": {
@@ -438,6 +482,17 @@
    "E": "Seriam 18 jovens com as duas peças, mais do que os 14 encontrados."
   },
   "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-49": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. Se a primeira fosse a verdadeira, a terceira também seria. Se fosse só a terceira, a farinha estaria em B e a segunda também seria verdadeira. Resta a segunda: C tem farinha, B não tem feijão e fica com arroz, e A tem feijão.",
+   "B": "Errada. Com farinha em B, a segunda e a terceira seriam verdadeiras ao mesmo tempo.",
+   "C": "Errada. A terceira afirmativa é falsa, então C contém farinha.",
+   "D": "Errada. O arroz está em B, porque B não tem feijão e a farinha está em C.",
+   "E": "Errada. B contém arroz, sim. É o que sobra para ele."
+  }
  },
  "91ef6cf5b7fa-50": {
   "resposta": "B",

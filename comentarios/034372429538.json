@@ -230,6 +230,39 @@
   },
   "em": "2026-12-28"
  },
+ "034372429538-43": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. A norma trata da execução de edificações, e não da compra de equipamentos.",
+   "B": "Errada. Quem define as condições é o contratante, antes da contratação. As especiais fazem parte do próprio caderno.",
+   "C": "Errada. O caderno é responsabilidade do contratante, que é quem estabelece as regras da obra.",
+   "D": "Errada. A comissão é escolhida pelo contratante. Ela recebe a obra, não a entrega.",
+   "E": "Certa. As condições gerais valem para as obras em geral e resumem direitos e deveres dos dois lados. O que é próprio de uma obra fica nas condições especiais."
+  }
+ },
+ "034372429538-44": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. A estimativa parte do CUB, o custo unitário básico, e vai para o registro de imóveis junto com os documentos da incorporação.",
+   "B": "Errada. O CUB é calculado todo mês, e por quem o divulga: os sindicatos estaduais da indústria da construção.",
+   "C": "Errada. As remunerações do construtor e do incorporador entram no custo global.",
+   "D": "Errada. A Lei 4.591/1964, no art. 54, manda divulgar o CUB até o dia 5 de cada mês, e não até o décimo dia útil do mês seguinte.",
+   "E": "Errada. Pela Lei 4.591/1964, art. 60, na construção por administração a revisão da estimativa é feita pelo menos a cada seis meses."
+  }
+ },
+ "034372429538-45": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. Não vale para qualquer obra. As rodoviárias, por exemplo, usam o SICRO, do DNIT.",
+   "B": "Errada. As definições estão certas, mas os dois custos não precisam ser iguais.",
+   "C": "Certa. É a definição do Decreto 7.983/2013: o preço global detalhado em serviços, com descrição, quantidade, custo unitário e composições.",
+   "D": "Errada. Antes da pesquisa de mercado, podem ser usadas outras tabelas de referência formalmente aprovadas e publicações técnicas especializadas.",
+   "E": "Errada. É o contrário: orçamento sem previsão de quantidades é proibido, como regra."
+  }
+ },
  "034372429538-46": {
   "resposta": "A",
   "motivos": {

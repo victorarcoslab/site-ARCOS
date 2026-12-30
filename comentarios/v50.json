@@ -131,6 +131,17 @@
   },
   "em": "2026-12-28"
  },
+ "v50-13": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "São 4 os zeros de M² fora da diagonal: de P₁ para P₂, de P₁ para P₄, de P₂ para P₃ e de P₄ para P₃.",
+   "B": "Certa. As linhas de M² são (1, 0, 2, 0), (1, 1, 0, 1), (1, 1, 2, 1) e (1, 2, 0, 2). Fora da diagonal há seis valores 1: de P₂ para P₁ e P₄; de P₃ para P₁, P₂ e P₄; e de P₄ para P₁.",
+   "C": "São só 2 os valores 2 fora da diagonal: de P₁ para P₃ e de P₄ para P₂. Os outros dois estão na diagonal, que liga a pessoa a ela mesma.",
+   "D": "Só P₃ tem conexão de grau 2 com todos os outros. As linhas de P₁, P₂ e P₄ têm zero fora da diagonal.",
+   "E": "São duas pessoas: P₂ e P₃ seguem uma à outra, e P₄ e P₃ também."
+  }
+ },
  "v50-14": {
   "resposta": "E",
   "motivos": {
@@ -153,6 +164,17 @@
   },
   "em": "2026-12-28"
  },
+ "v50-16": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. A mãe de Nael, Domingas, teve ligação com os dois gêmeos, e o romance deixa a dúvida em aberto. Nem Yaqub nem Omar assume o filho, e Nael termina o livro distante dos dois.",
+   "B": "Rochiram é o negociante indiano que fica com a casa da família. O quarto dos fundos resta a Nael como parte dele na partilha, e não como herança de pai.",
+   "C": "Nael chega a admirar Yaqub, mas se afasta dele e recusa o projeto de vida que ele representa.",
+   "D": "No último encontro, debaixo de chuva, Omar olha para Nael e vai embora sem dizer nada. Nada é confirmado.",
+   "E": "Halim é pai dos gêmeos. Em relação a Nael, a dúvida é entre Yaqub e Omar, o que faz de Halim o avô."
+  }
+ },
  "v50-17": {
   "resposta": "A",
   "motivos": {
@@ -174,6 +196,17 @@
    "E": "Não há células nem tecidos de elefante. Dele se usou apenas um trecho da sequência do gene."
   },
   "em": "2026-12-28"
+ },
+ "v50-19": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "É a vitamina A. A cadeia longa de carbonos tem um só OH, então a molécula é pouco polar, dissolve em gordura e sai com a olestra.",
+   "B": "Certa. É a vitamina B₂. Os quatro grupos OH, os nitrogênios e os C=O fazem ligações de hidrogênio com a água. Ela é hidrossolúvel e quase não interage com a olestra.",
+   "C": "É a vitamina K, com cadeia longa de carbonos e sem nenhum OH. É lipossolúvel, e a olestra a carrega.",
+   "D": "É a vitamina D, quase toda formada por carbono e hidrogênio, com um único OH. É lipossolúvel.",
+   "E": "É a vitamina E. O OH do anel não compensa a cadeia longa e apolar, então ela também se dissolve em gordura."
+  }
  },
  "v50-20": {
   "resposta": "C",
@@ -241,6 +274,28 @@
   },
   "em": "2026-12-28"
  },
+ "v50-26": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "O máximo está em 200 nm, que é ultravioleta. A frequência seria 1,5 × 10¹⁵ Hz.",
+   "B": "O máximo está em 400 nm. A frequência é 7,5 × 10¹⁴ Hz, a do violeta.",
+   "C": "Certa. Para o amarelo, λ = c/f = 3 × 10⁸ / 5 × 10¹⁴ = 6 × 10⁻⁷ m = 600 nm, onde está o máximo desta curva.",
+   "D": "O máximo está em 1.000 nm, já no infravermelho: 3 × 10¹⁴ Hz, menos que o vermelho.",
+   "E": "O máximo está em 1.200 nm, também infravermelho, com frequência de 2,5 × 10¹⁴ Hz."
+  }
+ },
+ "v50-27": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "A 0 °C a densidade do óleo é 1,00 g/cm³, maior que a do objeto. O empuxo vence o peso e o fio fica esticado.",
+   "B": "A 75 °C o óleo tem 0,95 g/cm³, ainda mais denso que o objeto. O fio continua puxando para baixo.",
+   "C": "A 100 °C o óleo tem cerca de 0,935 g/cm³, acima de 0,90. Ainda há tensão no fio.",
+   "D": "Certa. A tensão se anula quando o empuxo iguala o peso, ou seja, quando o óleo tem a densidade do objeto: 18/20 = 0,90 g/cm³. No gráfico, isso ocorre a 150 °C.",
+   "E": "A 275 °C o óleo tem cerca de 0,825 g/cm³, menos que o objeto. O objeto já teria afundado e o fio estaria frouxo."
+  }
+ },
  "v50-28": {
   "resposta": "A",
   "motivos": {
@@ -273,6 +328,39 @@
    "E": "0,48 g seriam cerca de 0,0073 mol de Zn, o que daria mais de 180 mL de gás."
   },
   "em": "2026-12-28"
+ },
+ "v50-31": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "O 2π está certo, mas o triângulo também precisa ser multiplicado pelos 6 m de comprimento: 6 · √3/4 = 3√3/2.",
+   "B": "Certa. O raio é 1 m, e a parte vazia tem 0,5 m de altura. Ela é um setor de 120° menos um triângulo: π/3 − √3/4. Vezes o comprimento de 6 m, dá 2π − 3√3/2, cerca de 3,7 m³.",
+   "C": "Soma a área do triângulo em vez de tirar. A parte vazia é o setor menos o triângulo.",
+   "D": "Dá cerca de 13 m³. Parte do setor de 240°, que é o da água que ficou no tanque, e não o da que saiu.",
+   "E": "É o volume que ainda ficou no tanque: 6π − (2π − 3√3/2) = 4π + 3√3/2, cerca de 15,2 m³."
+  }
+ },
+ "v50-32": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Leptospirose e amebíase estão ligadas à falta de saneamento, e as cidades I e III têm água e esgoto tratados.",
+   "B": "Erra na cidade IV. A tuberculose tem vacina (BCG), e ali 90% da população está imunizada. O problema da cidade é o esgoto.",
+   "C": "Erra na cidade III. A cólera se transmite por água contaminada, e 98% das casas têm saneamento.",
+   "D": "Erra na cidade IV. A COVID se previne com vacina, e a cobertura ali é de 90%.",
+   "E": "Certa. I e III têm saneamento, mas pouca vacina: risco de tuberculose e hepatite B, que têm vacina. II não tem nem um nem outro: poliomielite, que passa por água contaminada e tem vacina. IV tem vacina, mas não esgoto: amebíase."
+  }
+ },
+ "v50-33": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. A: 0,2 g · 700 = 140, e 7% disso são 9,80. B: 0,07 · 500 = 35, e −5% são −1,75. D: 0,1 · 120 = 12, e 10% são 1,20. Total: 9,80 − 1,75 + 1,20 = 9,25.",
+   "B": "12 é a soma das porcentagens (7 − 5 + 10). Cada uma incide sobre um valor diferente, então não podem ser somadas.",
+   "C": "Soma o componente B como se tivesse encarecido: 9,80 + 1,75 + 1,20 = 12,75. O custo dele caiu.",
+   "D": "É mais de três vezes o maior aumento possível: juntos, A e D sobem só R$ 11,00.",
+   "E": "O medicamento inteiro custava R$ 226,00. Um aumento de R$ 86,00 seria de 38%, e nenhum componente subiu mais de 10%."
+  }
  },
  "v50-34": {
   "resposta": "A",
@@ -439,6 +527,39 @@
   },
   "em": "2026-12-28"
  },
+ "v50-49": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Para restar 0,75 m, a distância até a parede teria de ser 1,75 m, mas ela é 4,5 · cos 60° = 2,25 m.",
+   "B": "Não sai das medidas dadas: 2,25 − 1,00 = 1,25 m, e não 1,15 m.",
+   "C": "Certa. O lado inclinado da vaga mede 4,5 m. Sua projeção na linha da frente é 4,5 · cos 60° = 2,25 m. Tirando 1,00 m da largura da moto, sobram 1,25 m.",
+   "D": "2,20 m é a largura da vaga de automóvel, não o espaço que sobra.",
+   "E": "2,25 m é a distância inteira do fim da vaga até a parede. Falta descontar 1,00 m da moto."
+  }
+ },
+ "v50-50": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. O carro vai para a direita, então a posição aumenta. Como os pingos ficam cada vez mais próximos, ele anda menos a cada intervalo: a curva sobe cada vez menos.",
+   "B": "Uma reta que sobe é velocidade constante. Os pingos teriam de estar igualmente espaçados.",
+   "C": "Posição constante quer dizer carro parado, e todos os pingos cairiam no mesmo lugar.",
+   "D": "A reta desce: o carro iria para a esquerda, com velocidade constante. As duas coisas estão erradas.",
+   "E": "Mostra um carro que freia, mas indo para a esquerda, porque a posição diminui."
+  }
+ },
+ "v50-51": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Com 3 m/s, a altura de partida seria v²/2g = 0,45 m, bem menos que 2,45 m.",
+   "B": "5 m/s é aproximadamente √(10 · 2,45). Falta o fator 2 da fórmula v² = 2gh.",
+   "C": "Certa. Sem perdas, a energia da altura vira movimento: mgh = mv²/2. Assim v = √(2 · 10 · 2,45) = √49 = 7 m/s.",
+   "D": "Para chegar a 9 m/s, a bacia teria de ter 4,05 m de profundidade.",
+   "E": "Para 11 m/s, seriam precisos 6,05 m de profundidade."
+  }
+ },
  "v50-52": {
   "resposta": "C",
   "motivos": {
@@ -505,6 +626,17 @@
   },
   "em": "2026-12-28"
  },
+ "v50-58": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "O magnésio tem E° de −2,37 V, abaixo do H⁺. O ácido o oxida e a raspa se dissolve.",
+   "B": "O alumínio tem E° de −1,66 V. O H⁺ também o oxida, e a raspa some.",
+   "C": "O ferro tem E° de −0,44 V, ainda abaixo de zero, então o ácido o dissolve.",
+   "D": "Certa. A platina tem E° de +1,20 V, acima do H⁺ (0,00 V). O ácido não a oxida, a raspa continua visível e o objeto passaria por ouro.",
+   "E": "O flúor não é um metal, e sim um gás muito oxidante. Não existe objeto de F₂ do qual tirar raspas."
+  }
+ },
  "v50-59": {
   "resposta": "D",
   "motivos": {
@@ -515,6 +647,17 @@
    "E": "18/5 seria 3/5 + 3. Mas 3 é o expoente do outro ponto, e k vale 2."
   },
   "em": "2026-12-28"
+ },
+ "v50-60": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "As retas se cruzam em (1, 2), com as coordenadas trocadas. A solução é x = 2 e y = 1.",
+   "B": "A reta x + 2y = 4 está certa, mas a outra passa por (5, 0). Em 3x − y = 5, com x = 5, y vale 10.",
+   "C": "Nenhuma das duas serve. A que desce passa por (2, 0), e em x + 2y = 4 isso daria 2, não 4.",
+   "D": "O cruzamento em (2, 1) está certo, mas a reta que desce passa por (0, 4). Em x + 2y = 4, com x = 0, y vale 2.",
+   "E": "Certa. x + 2y = 4 passa por (0, 2) e (4, 0), e 3x − y = 5 passa por (0, −5). As duas se encontram na solução do sistema: x = 2 e y = 1."
+  }
  },
  "v50-61": {
   "resposta": "A",
@@ -537,6 +680,17 @@
    "E": "As araucárias estão na imagem (3), e não na (2). E a (1) é da Caatinga."
   },
   "em": "2026-12-28"
+ },
+ "v50-63": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Na etapa 26, o expoente é 25 e 25 · 0,15 = 3,75. O lado ainda é maior que 10⁻⁴.",
+   "B": "27 é o valor de n − 1, não o de n. Na etapa 27, o lado é 10 elevado a −3,9, ainda maior que 10⁻⁴.",
+   "C": "Certa. A cada etapa o lado é dividido por √2: na etapa n, ele vale 1/(√2)ⁿ⁻¹. Para ser menor que 10⁻⁴, (n − 1) · 0,15 > 4, então n − 1 > 26,7. O primeiro inteiro é 27, e n = 28.",
+   "D": "Na etapa 29 o lado já é menor que 10⁻⁴, mas isso aconteceu antes, na 28.",
+   "E": "Também cumpre a condição, porém não é a primeira etapa em que isso ocorre."
+  }
  },
  "v50-64": {
   "resposta": "A",
@@ -614,6 +768,39 @@
    "E": "Correntes frias favorecem a pesca. O mapa mostra valores altos perto da Noruega e do norte do Pacífico."
   },
   "em": "2026-12-28"
+ },
+ "v50-71": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "É impossível: a água do copo não pode ficar mais fria que a água da vasilha, que começa a 25 °C.",
+   "B": "Certa. Primeiro equilíbrio: (0,25 · 100 + 1 · 25)/1,25 = 40 °C. Com a água trocada: (0,25 · 40 + 1 · 25)/1,25 = 28 °C.",
+   "C": "40 °C é a temperatura depois do passo 2. Falta o segundo banho.",
+   "D": "Fica acima até do primeiro equilíbrio, que é de 40 °C.",
+   "E": "Quase não haveria esfriamento, mas a água da vasilha tem quatro vezes a massa da água do copo."
+  }
+ },
+ "v50-72": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. As duas adiabáticas são curvas em que a pressão cai quando o volume cresce, e as duas etapas de volume constante são verticais. O sentido horário é o de uma máquina térmica, que produz trabalho.",
+   "B": "Os lados horizontais indicam pressão constante. Na compressão e na expansão adiabáticas, a pressão muda.",
+   "C": "Falta o lado vertical em V1, que é o aquecimento a volume constante. E, do outro lado, o volume muda.",
+   "D": "A forma está certa, mas o sentido é anti-horário, que é o de um refrigerador: consumiria trabalho.",
+   "E": "Erra nas duas coisas: usa pressão constante no lugar das adiabáticas e percorre o ciclo ao contrário."
+  }
+ },
+ "v50-73": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "É mais ou menos a posição do primeiro monte de areia na régua, não uma distância entre nós.",
+   "B": "Corresponde a uma vez e meia a distância entre dois montes. O comprimento de onda é o dobro dela.",
+   "C": "Certa. A areia se junta nos nós. Do primeiro ao sexto monte são cerca de 17 cm e cinco intervalos: 3,4 cm entre nós vizinhos. Como essa distância é meia onda, λ = 6,8 cm.",
+   "D": "É a posição do quarto monte na régua, medida desde o zero.",
+   "E": "É a posição do último monte na régua, e não o comprimento de onda."
+  }
  },
  "v50-74": {
   "resposta": "B",

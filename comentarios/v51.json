@@ -109,6 +109,17 @@
   },
   "em": "2026-12-28"
  },
+ "v51-11": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. Ácido carboxílico mais álcool forma éster e água. O ácido benzoico dá a parte benzoato e o metanol dá a metila: benzoato de metila.",
+   "B": "O ácido está certo, mas CH₂Cl₂ não é um álcool e não dá a metila do éster.",
+   "C": "O dimetilbenzeno não tem o grupo COOH, então não forma éster com o álcool. E o álcool é o etanol, que daria etila.",
+   "D": "O metanol serve, mas o ácido tem cadeia aberta. O éster formado não teria o anel benzênico.",
+   "E": "Não há ácido carboxílico nem álcool. Sem eles não se forma o grupo éster."
+  }
+ },
  "v51-12": {
   "resposta": "B",
   "motivos": {
@@ -130,6 +141,17 @@
    "E": "4T é a temperatura inicial do lado mais quente. Ele perde energia para o gás frio e esfria."
   },
   "em": "2026-12-28"
+ },
+ "v51-14": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Tem carga positiva, mas o nitrogênio continua com dois H e o par livre. É a metilamina de antes, só com a carga trocada.",
+   "B": "É a própria metilamina, a base que causa o cheiro. Ela é reagente, não produto.",
+   "C": "Certa. O ácido do limão doa um H⁺, que se liga ao par de elétrons livre do nitrogênio. Forma-se CH₃–NH₃⁺, um íon que não evapora, e o cheiro diminui.",
+   "D": "O nitrogênio com quatro ligações precisa ter carga positiva. A estrutura aparece sem a carga.",
+   "E": "É a metilamina sem o par de elétrons livre. O nitrogênio não ganhou o H⁺, então não houve reação."
+  }
  },
  "v51-15": {
   "resposta": "E",
@@ -197,6 +219,17 @@
   },
   "em": "2026-12-28"
  },
+ "v51-21": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "O preço por quilo seria 5x²/x = 5x, que aumenta com a quantidade. É o contrário de um desconto.",
+   "B": "Certa. Para 1 kg, 5√1 = 5. O total cresce com x. E o preço por quilo é 5√x/x = 5/√x, que diminui quando x aumenta.",
+   "C": "O total diminuiria quando a pessoa compra mais: 2 kg custariam R$ 2,50.",
+   "D": "O preço por quilo é sempre R$ 5,00. Não há desconto.",
+   "E": "Para 1 kg daria 5 − 1 = R$ 4,00, e não R$ 5,00. E, acima de 2,5 kg, o total começa a cair."
+  }
+ },
  "v51-22": {
   "resposta": "D",
   "motivos": {
@@ -262,6 +295,17 @@
    "E": "A falta de vegetação existe em boa parte do estado, mas as geadas se concentram nas áreas altas."
   },
   "em": "2026-12-28"
+ },
+ "v51-28": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Temperatura mínima perto de 1 °C não é de clima tropical. E nos meses frios chove pouco, não muito.",
+   "B": "O clima está certo, mas os meses quentes (junho a agosto) são justamente os de mais chuva.",
+   "C": "Erra o clima e a chuva: o gráfico mostra inverno perto de 1 °C e verão chuvoso.",
+   "D": "Certa. A árvore perde todas as folhas de dezembro a março, quando a temperatura mínima fica perto de 1 °C e chove menos. Perder as folhas no inverno frio e seco é típico do clima temperado.",
+   "E": "No clima equatorial faz calor e chove o ano todo, e a árvore não ficaria sem folhas por meses."
+  }
  },
  "v51-29": {
   "resposta": "C",
@@ -339,6 +383,17 @@
    "E": "Não há erro de concordância: \"English is\" e \"It can be\" estão corretos."
   },
   "em": "2026-12-28"
+ },
+ "v51-36": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Com 13, faltariam intervalos: 990/220 = 4,5, que são duas oitavas (14 intervalos no teclado) e mais um tom.",
+   "B": "14 intervalos dão exatamente duas oitavas: 220 Hz iria até 880 Hz. Falta um tom até 990 Hz.",
+   "C": "Certa. 990/220 = 9/2. Então (9/8)ⁿ · (256/243)ᵐ = 9/2. Igualando os expoentes de 3 e de 2: 2n − 5m = 2 e 8m − 3n = −1. Isso dá n = 11 e m = 4, e a soma é 15.",
+   "D": "Com 16, a nota passaria de 990 Hz, pois duas oitavas e um tom somam 15 intervalos.",
+   "E": "Também passa: seriam dois intervalos além dos 15 que levam de 220 Hz a 990 Hz."
+  }
  },
  "v51-37": {
   "resposta": "C",
@@ -626,6 +681,17 @@
   },
   "em": "2026-12-28"
  },
+ "v51-63": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "A mitocôndria faz respiração celular, não digestão. E a leishmaniose também ocorre em cidades.",
+   "B": "Além de a organela estar errada, antibiótico age contra bactérias, e a leishmania é um protozoário.",
+   "C": "O núcleo guarda o DNA e não digere o que a célula engoliu. Sacrificar cães não impede a picada do mosquito.",
+   "D": "O lisossomo está certo, mas a doença passa pela picada do mosquito, e não pelo esgoto.",
+   "E": "Certa. O lisossomo tem as enzimas que digerem o que o macrófago engloba. Como o parasita chega pela picada do mosquito, o repelente ajuda a prevenir."
+  }
+ },
  "v51-64": {
   "resposta": "A",
   "motivos": {
@@ -658,6 +724,17 @@
    "E": "3 MW é dez mil vezes menos que o correto. A conta é 10⁶ V × 30 C ÷ 10⁻³ s."
   },
   "em": "2026-12-28"
+ },
+ "v51-67": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. A corrente não pode passar de 10 mA, então R tem de ser pelo menos 5 V/0,010 A = 500 Ω, ou 0,5 kΩ. No gráfico, R fica acima disso até pouco menos de 40 °C, e toda esta faixa cumpre a condição.",
+   "B": "Até uns 38 °C funciona, mas perto de 45 °C a resistência já é menor que 0,5 kΩ e a corrente passa de 10 mA.",
+   "C": "Só o começo da faixa serve. De 40 °C a 55 °C a resistência fica abaixo de 0,5 kΩ.",
+   "D": "Em toda a faixa a resistência é menor que 0,5 kΩ, e o termistor se romperia.",
+   "E": "É a faixa de menor resistência, em torno de 0,3 kΩ. A corrente seria de cerca de 15 mA."
+  }
  },
  "v51-68": {
   "resposta": "D",
@@ -692,6 +769,17 @@
   },
   "em": "2026-12-28"
  },
+ "v51-71": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "A energia está certa, mas o próton tem carga 1. Os dois prótons iniciais já estão no hélio, então não sobra carga.",
+   "B": "Erra nos dois pontos: o que sobra não tem carga, e liberar energia significa ΔH negativo.",
+   "C": "Certa. Massa: 2 + 3 = 4 + 1. Carga: 1 + 1 = 2 + 0. Sobra uma partícula de massa 1 e carga 0, o nêutron. Como o processo libera energia, ΔH < 0.",
+   "D": "O nêutron está certo, mas ΔH > 0 indicaria absorção de energia, e o texto diz que ela é liberada.",
+   "E": "O elétron tem massa quase nula e carga −1. A soma das massas daria 4, e não 5."
+  }
+ },
  "v51-72": {
   "resposta": "A",
   "motivos": {
@@ -713,6 +801,17 @@
    "E": "A ordem está certa, mas os índices do vidro são maiores que o do ar, que vale 1."
   },
   "em": "2026-12-28"
+ },
+ "v51-74": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Açúcar e sal de cozinha não mudam o pH da água. As duas tintas ficariam roxas, a cor do pH 7.",
+   "B": "O bicarbonato serve para o azul, mas o sal de cozinha é neutro e não deixa o extrato rosa.",
+   "C": "Está trocado: o bicarbonato é básico e dá azul, e o vinagre é ácido e dá rosa.",
+   "D": "O açúcar não acidifica o extrato. E a soda cáustica é uma base tão forte que tende a levar ao amarelo.",
+   "E": "Certa. O suco de limão é ácido, com pH perto de 2, e dá rosa ou vermelho. O bicarbonato é uma base fraca, com pH perto de 8, e dá azul."
+  }
  },
  "v51-75": {
   "resposta": "B",
@@ -736,6 +835,39 @@
   },
   "em": "2026-12-28"
  },
+ "v51-77": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Divide por 2 uma vez a mais. A velocidade cai à metade, e a altura, que depende do quadrado dela, cai para um quarto.",
+   "B": "Certa. Na batida, a quantidade de movimento se conserva: mv = 2m · v', então v' = v/2. A altura depende do quadrado da velocidade: h' = v'²/2g = h/4.",
+   "C": "Não há fator 3 na conta: a massa dobra e a velocidade cai à metade.",
+   "D": "Seria o resultado se a energia se conservasse com o dobro da massa. Na batida em que os corpos ficam unidos, metade da energia se perde.",
+   "E": "Vale só para a colisão elástica, em que a bolinha 2 recebe toda a energia sozinha."
+  }
+ },
+ "v51-78": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Os raios estão invertidos. Com a mesma velocidade angular, a força cresce com o raio.",
+   "B": "Usa a soma das massas da Terra e do Sol no lugar da massa do telescópio. Na fórmula entra a massa de quem está em órbita.",
+   "C": "Certa. O período é o mesmo, então ω é igual para os dois. F_W/F_T = (m_W ω² R_W)/(m_T ω² R_T), e ω² se cancela.",
+   "D": "Usa a distância do telescópio à Terra. Ele gira em torno do Sol, e o raio é R_W.",
+   "E": "Troca as massas de lugar e ainda usa a distância até a Terra em vez do raio da órbita."
+  }
+ },
+ "v51-79": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Conta só o trabalho do arremesso. Falta a energia que a bola tinha por estar no alto.",
+   "B": "Tira o trabalho da pessoa (30 − 10) em vez de somar. O arremesso acrescenta energia à bola.",
+   "C": "Conta só a energia da altura: 6 · 10 · 2,1 = 126 J = 30 cal. Faltam as 10 cal do arremesso.",
+   "D": "Certa. A bola está a 1,70 + 0,40 = 2,10 m. Energia da altura: 6 · 10 · 2,10 = 126 J = 30 cal. Mais 10 cal do arremesso, 40 cal. Como ela não quica, tudo se dissipa.",
+   "E": "Passa do total disponível, que é 30 cal da altura mais 10 cal do arremesso."
+  }
+ },
  "v51-80": {
   "resposta": "D",
   "motivos": {
@@ -758,6 +890,17 @@
   },
   "em": "2026-12-28"
  },
+ "v51-82": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Base larga e poucos idosos indicam muitos nascimentos e população jovem. Em 2050, o gráfico mostra mais mortes que nascimentos.",
+   "B": "Certa. Em 2050 nascem cerca de 13 milhões por ano, ou 65 milhões em cinco anos: é o que mostra a base, com cerca de 35 milhões de cada sexo. A base mais estreita que o meio e o topo largo explicam por que morre mais gente do que nasce.",
+   "C": "A base passa de 500 milhões de crianças de até 5 anos, o que exigiria mais de 100 milhões de nascimentos por ano.",
+   "D": "A base, com cerca de 270 milhões, exigiria mais de 50 milhões de nascimentos por ano. O gráfico projeta 13 milhões.",
+   "E": "As faixas mudam de tamanho de repente, com mais de 200 milhões entre 10 e 15 anos. Isso exigiria nascimentos muito acima dos 13 a 14 milhões por ano mostrados no gráfico, que cai aos poucos."
+  }
+ },
  "v51-83": {
   "resposta": "D",
   "motivos": {
@@ -779,6 +922,17 @@
    "E": "Certa. Matemática: C(3, 2) = 3. Física: C(8, 6) = 28. Multiplicando, 3 × 28 = 84 provas."
   },
   "em": "2026-12-28"
+ },
+ "v51-85": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Para dar 6, E_A teria de ser 0,9. Mas 10⁰·⁶ é 4, e 4/5 = 0,8.",
+   "B": "Para dar 10, E_A teria de ser 5/6. Isso aconteceria se 10⁰·⁶ fosse 5, e ele é 4.",
+   "C": "Certa. 360/600 = 0,6, e 10⁰·⁶ = (10⁰·³)² = 2² = 4. Então E_A = 4/(1 + 4) = 0,8. Com a vitória, o ganho é 60 · (1 − 0,8) = 12 pontos.",
+   "D": "Resulta de usar 1/4 no lugar de 1/5, esquecendo o 1 do denominador: 60/4 = 15.",
+   "E": "Para dar 20, E_A teria de ser 2/3, o que pediria 10⁰·⁶ = 2. Só que 2 é 10⁰·³."
+  }
  },
  "v51-86": {
   "resposta": "B",
@@ -812,6 +966,17 @@
    "E": "Certa. Dando a volta em um vértice, há triângulo (3), quadrado (4), hexágono (6) e quadrado (4). Os ângulos somam 60 + 90 + 120 + 90 = 360 graus."
   },
   "em": "2026-12-28"
+ },
+ "v51-89": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. A é um quadrado de lado √2 e área 2. B é o lado de fora do círculo de centro (−1, 0) e raio 1. O centro está num vértice do quadrado, onde o ângulo é de 90°, então o círculo tira do quadrado um quarto da sua área: π/4.",
+   "B": "Tira meio círculo. No vértice do quadrado o ângulo é de 90°, que corresponde a um quarto do círculo.",
+   "C": "A interseção não pode ser maior que A, que tem área 2.",
+   "D": "O π/4 está certo, mas a área do quadrado é 2, e não 4. As diagonais medem 2, e a área é 2 · 2/2.",
+   "E": "Soma em vez de tirar, e a área passaria da do próprio quadrado A."
+  }
  },
  "v51-90": {
   "resposta": "A",

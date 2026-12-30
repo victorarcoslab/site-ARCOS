@@ -1,0 +1,437 @@
+{
+"84cd04d89c4c-1": {
+"tema": "Conhecimentos gerais",
+"assunto": "Ações afirmativas",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-2": {
+"tema": "Conhecimentos gerais",
+"assunto": "Justiça de transição",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-3": {
+"tema": "Conhecimentos gerais",
+"assunto": "Democracia dos antigos e dos modernos",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-4": {
+"tema": "Conhecimentos gerais",
+"assunto": "Relação entre os Poderes",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-5": {
+"tema": "Conhecimentos gerais",
+"assunto": "Estado Democrático de Direito",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-6": {
+"tema": "Conhecimentos gerais",
+"assunto": "Políticas públicas: dados e governança",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-7": {
+"tema": "Conhecimentos gerais",
+"assunto": "Monitoramento e avaliação de políticas públicas",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-8": {
+"tema": "Conhecimentos gerais",
+"assunto": "Transversalidade nas políticas públicas",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-9": {
+"tema": "Conhecimentos gerais",
+"assunto": "Governo digital",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-10": {
+"tema": "Conhecimentos gerais",
+"assunto": "Comitês intersetoriais",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-11": {
+"tema": "Conhecimentos gerais",
+"assunto": "Lei de Acesso à Informação",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-12": {
+"tema": "Conhecimentos gerais",
+"assunto": "Lei 8.112/1990: recursos",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-13": {
+"tema": "Conhecimentos gerais",
+"assunto": "Transparência e dados pessoais",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-14": {
+"tema": "Conhecimentos gerais",
+"assunto": "Conflito de interesses",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-15": {
+"tema": "Conhecimentos gerais",
+"assunto": "Governança pública",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-16": {
+"tema": "Conhecimentos gerais",
+"assunto": "Direitos das pessoas com deficiência",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-17": {
+"tema": "Conhecimentos gerais",
+"assunto": "Direitos das pessoas trans",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-18": {
+"tema": "Conhecimentos gerais",
+"assunto": "Comunidades quilombolas",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-19": {
+"tema": "Conhecimentos gerais",
+"assunto": "Interseccionalidade",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-20": {
+"tema": "Conhecimentos gerais",
+"assunto": "Violência contra a mulher",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-21": {
+"tema": "Conhecimentos gerais",
+"assunto": "Sistemas estruturadores do governo federal",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-22": {
+"tema": "Conhecimentos gerais",
+"assunto": "Orçamento público",
+"dificuldade": "Difícil"
+},
+"84cd04d89c4c-23": {
+"tema": "Conhecimentos gerais",
+"assunto": "Publicidade institucional",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-24": {
+"tema": "Conhecimentos gerais",
+"assunto": "Cargos em comissão e funções de confiança",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-25": {
+"tema": "Conhecimentos gerais",
+"assunto": "Sustentabilidade da dívida pública",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-26": {
+"tema": "Conhecimentos gerais",
+"assunto": "Teletrabalho",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-27": {
+"tema": "Conhecimentos gerais",
+"assunto": "Trabalho híbrido",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-28": {
+"tema": "Conhecimentos gerais",
+"assunto": "Inteligência artificial: prompt",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-29": {
+"tema": "Conhecimentos gerais",
+"assunto": "Automação de processos",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-30": {
+"tema": "Conhecimentos gerais",
+"assunto": "Uso responsável de inteligência artificial",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-31": {
+"tema": "Gestão de Obras e Serviços de Engenharia",
+"assunto": "Manutenção preditiva",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-32": {
+"tema": "Gestão de Obras e Serviços de Engenharia",
+"assunto": "Controle de qualidade do concreto",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-33": {
+"tema": "Gestão de Obras e Serviços de Engenharia",
+"assunto": "Gestão de riscos: bow tie",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-34": {
+"tema": "Gestão de Obras e Serviços de Engenharia",
+"assunto": "Circuitos de corrente alternada",
+"dificuldade": "Difícil"
+},
+"84cd04d89c4c-35": {
+"tema": "Gestão de Obras e Serviços de Engenharia",
+"assunto": "Dimensionamento de condutores",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-37": {
+"tema": "Gestão de Obras e Serviços de Engenharia",
+"assunto": "Estudos de viabilidade de rodovias",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-38": {
+"tema": "Arquitetura e urbanismo",
+"assunto": "Valor presente líquido",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-39": {
+"tema": "Gestão de Obras e Serviços de Engenharia",
+"assunto": "Reajuste de contratos",
+"dificuldade": "Difícil"
+},
+"84cd04d89c4c-40": {
+"tema": "Gestão de Obras e Serviços de Engenharia",
+"assunto": "Composição de custos",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-41": {
+"tema": "Gestão de Obras e Serviços de Engenharia",
+"assunto": "Curva ABC",
+"dificuldade": "Difícil"
+},
+"84cd04d89c4c-42": {
+"tema": "Gestão de Obras e Serviços de Engenharia",
+"assunto": "Lei 14.133/2021: inexequibilidade",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-43": {
+"tema": "Planejamento Territorial",
+"assunto": "Gerenciamento costeiro",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-44": {
+"tema": "Planejamento Territorial",
+"assunto": "Política Nacional de Mobilidade Urbana",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-45": {
+"tema": "Planejamento Territorial",
+"assunto": "Terras quilombolas",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-46": {
+"tema": "Planejamento Territorial",
+"assunto": "Lei 6.766/1979",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-47": {
+"tema": "Planejamento Territorial",
+"assunto": "Regiões metropolitanas",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-48": {
+"tema": "Planejamento Territorial",
+"assunto": "Topografia: taqueometria",
+"dificuldade": "Difícil"
+},
+"84cd04d89c4c-49": {
+"tema": "Planejamento Territorial",
+"assunto": "Escala cartográfica",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-51": {
+"tema": "Planejamento Territorial",
+"assunto": "Estatuto da Cidade: plano diretor",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-52": {
+"tema": "Planejamento Territorial",
+"assunto": "Regularização fundiária",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-53": {
+"tema": "Planejamento Territorial",
+"assunto": "Saneamento básico",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-54": {
+"tema": "Planejamento Territorial",
+"assunto": "Política Nacional de Mobilidade Urbana",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-55": {
+"tema": "Planejamento e Projetos de Obras",
+"assunto": "Projeto de estabelecimentos de saúde",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-56": {
+"tema": "Planejamento e Projetos de Obras",
+"assunto": "Projeto executivo",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-57": {
+"tema": "Planejamento e Projetos de Obras",
+"assunto": "Acessibilidade em bens tombados",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-58": {
+"tema": "Planejamento e Projetos de Obras",
+"assunto": "Coordenação modular",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-59": {
+"tema": "Planejamento e Projetos de Obras",
+"assunto": "ART",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-60": {
+"tema": "Planejamento e Projetos de Obras",
+"assunto": "Iphan: avaliação de impacto arqueológico",
+"dificuldade": "Difícil"
+},
+"84cd04d89c4c-61": {
+"tema": "Planejamento e Projetos de Obras",
+"assunto": "Compatibilização de projetos",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-62": {
+"tema": "Planejamento e Projetos de Obras",
+"assunto": "Fundações: tensões no solo",
+"dificuldade": "Difícil"
+},
+"84cd04d89c4c-63": {
+"tema": "Planejamento e Projetos de Obras",
+"assunto": "Resistência dos materiais: viga",
+"dificuldade": "Difícil"
+},
+"84cd04d89c4c-64": {
+"tema": "Planejamento e Projetos de Obras",
+"assunto": "Resistência dos materiais: flexo-compressão",
+"dificuldade": "Difícil"
+},
+"84cd04d89c4c-65": {
+"tema": "Planejamento e Projetos de Obras",
+"assunto": "Resistência dos materiais: pilar misto",
+"dificuldade": "Difícil"
+},
+"84cd04d89c4c-66": {
+"tema": "Planejamento e Projetos de Obras",
+"assunto": "BIM",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-67": {
+"tema": "Agrário e Pesqueiro",
+"assunto": "Nutrição de plantas",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-68": {
+"tema": "Agrário e Pesqueiro",
+"assunto": "Textura do solo",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-69": {
+"tema": "Agrário e Pesqueiro",
+"assunto": "Doenças de plantas",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-70": {
+"tema": "Agrário e Pesqueiro",
+"assunto": "Escala e área",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-71": {
+"tema": "Agrário e Pesqueiro",
+"assunto": "Licença de aquicultura",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-72": {
+"tema": "Agrário e Pesqueiro",
+"assunto": "Agricultura familiar",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-73": {
+"tema": "Agrário e Pesqueiro",
+"assunto": "Orgânicos: infrações",
+"dificuldade": "Difícil"
+},
+"84cd04d89c4c-74": {
+"tema": "Agrário e Pesqueiro",
+"assunto": "Embarcações de pesca",
+"dificuldade": "Difícil"
+},
+"84cd04d89c4c-76": {
+"tema": "Agrário e Pesqueiro",
+"assunto": "Seleção pública e desempate",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-77": {
+"tema": "Agrário e Pesqueiro",
+"assunto": "Pesca artesanal",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-78": {
+"tema": "Agrário e Pesqueiro",
+"assunto": "Pesca amadora",
+"dificuldade": "Difícil"
+},
+"84cd04d89c4c-79": {
+"tema": "Sustentabilidade e Patrimônio Cultural",
+"assunto": "Licenciamento ambiental",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-80": {
+"tema": "Sustentabilidade e Patrimônio Cultural",
+"assunto": "Política Nacional do Meio Ambiente",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-81": {
+"tema": "Sustentabilidade e Patrimônio Cultural",
+"assunto": "Princípio do usuário-pagador",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-82": {
+"tema": "Sustentabilidade e Patrimônio Cultural",
+"assunto": "Política Nacional sobre Mudança do Clima",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-83": {
+"tema": "Sustentabilidade e Patrimônio Cultural",
+"assunto": "Tombamento: Decreto-Lei 25/1937",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-84": {
+"tema": "Sustentabilidade e Patrimônio Cultural",
+"assunto": "Patrimônio cultural e natural",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-85": {
+"tema": "Sustentabilidade e Patrimônio Cultural",
+"assunto": "Manejo de águas pluviais",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-86": {
+"tema": "Sustentabilidade e Patrimônio Cultural",
+"assunto": "Política Nacional de Resíduos Sólidos",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-87": {
+"tema": "Sustentabilidade e Patrimônio Cultural",
+"assunto": "Política energética",
+"dificuldade": "Média"
+},
+"84cd04d89c4c-88": {
+"tema": "Sustentabilidade e Patrimônio Cultural",
+"assunto": "Lei do Gás",
+"dificuldade": "Difícil"
+},
+"84cd04d89c4c-89": {
+"tema": "Sustentabilidade e Patrimônio Cultural",
+"assunto": "Selo Procel",
+"dificuldade": "Fácil"
+},
+"84cd04d89c4c-90": {
+"tema": "Sustentabilidade e Patrimônio Cultural",
+"assunto": "Piscicultura",
+"dificuldade": "Média"
+}
+}
