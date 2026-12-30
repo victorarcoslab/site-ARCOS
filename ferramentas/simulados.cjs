@@ -1,6 +1,7 @@
 /* Sorteia os simulados de sábado e grava em simulado/semanas.json.
-   Uso: node ferramentas/simulados.cjs [semanas]   (padrão: 26 sábados à frente)
+   Uso: node ferramentas/simulados.cjs [semanas] [--refazer=prova,prova]   (padrão: 26 sábados à frente)
    Sábado já gravado nunca muda: todos os alunos da mesma prova recebem as mesmas questões.
+   --refazer sorteia de novo só os sábados que ainda não chegaram, só das provas citadas: serve para corrigir erro de composição.
    Só entram questões reais com texto conferido. Questão usada só volta quando as outras do grupo já saíram. */
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),vm=require('node:vm')
 const {catalogo,raiz}=require('./catalogo.cjs')
@@ -8,7 +9,10 @@ const ARQUIVO=path.join(raiz,'simulado','semanas.json'),DIA=86400000
 const MATERIAS=[['Biologia','bio gen eco saude'],['Química','qui'],['Física','fis ele'],['Matemática','mat geom prob dados fin'],['Linguagens','ling'],['Literatura','lit'],['Língua estrangeira','ing'],['História','his'],['Geografia','geo'],['Filosofia e sociologia','soc']]
 const FGV=[['Matemática','mat geom prob dados fin'],['Português','ling lit'],['Inglês','ing'],['Ciências Humanas','his geo soc hum']]
 const ENEM=['Linguagens','Ciências Humanas','Ciências da Natureza','Matemática']
-/* minutos: ritmo da prova oficial, [minutos, questões]. grupos: [nome, peso]; sem peso, vale o tamanho do acervo. */
+/* Item 7.1 do edital: 15 de português, 10 de matemática, 5 de raciocínio lógico, 10 de administração pública e 30 específicas. */
+const CDHU=require('./cdhu.json'),PESOS_CDHU={'Português':15,'Matemática':10,'Lógica':5,'Administração pública':10,'Conhecimentos específicos':30}
+const BASE_CDHU={'Português':'Português','Matemática':'Matemática','Raciocínio lógico':'Lógica','Lógica':'Lógica'}
+/* extras: questões de outras provas, escolhidas à mão, por grupo. areas: matérias aproveitadas dos cadernos de cdhu.json, e o grupo de cada uma. minutos: ritmo da prova oficial, [minutos, questões]. grupos: [nome, peso]; sem peso, vale o tamanho do acervo. */
 const PROVAS={
  fuvest:{nome:'FUVEST (USP)',banca:/^FUVEST/,n:30,ritmo:[300,80],materias:MATERIAS},
  unicamp:{nome:'Unicamp',banca:/^Unicamp/,n:30,ritmo:[300,72],materias:MATERIAS},
@@ -18,8 +22,8 @@ const PROVAS={
  einstein:{nome:'Einstein',banca:/^Einstein/,n:30,minutos:105,materias:MATERIAS},
  'puc-campinas':{nome:'PUC-Campinas',banca:/^PUC-Campinas/,n:20,minutos:70,materias:MATERIAS},
  'concurso-0':{nome:'Câmara de SP · Arquitetura',trilha:0,n:30,ritmo:[300,100],pesos:{'Português':30,'Raciocínio lógico e matemático':20,'Conhecimentos específicos':50}},
- 'concurso-2':{nome:'CDHU · Arquiteto I',trilha:2,n:30,ritmo:[240,70],pesos:{'Português':15,'Matemática':10,'Lógica':5,'Conhecimentos específicos':40}},
- 'concurso-3':{nome:'CDHU · Analista de Planejamento',trilha:3,n:30,ritmo:[240,70],pesos:{'Português':15,'Matemática':10,'Lógica':5,'Conhecimentos específicos':40}},
+ 'concurso-2':{nome:'CDHU · Arquiteto I',trilha:2,n:30,ritmo:[240,70],pesos:PESOS_CDHU,extras:{'Administração pública':CDHU.administracao},areas:{...BASE_CDHU,'Arquitetura e urbanismo':'Conhecimentos específicos'}},
+ 'concurso-3':{nome:'CDHU · Analista de Planejamento',trilha:3,n:30,ritmo:[240,70],pesos:PESOS_CDHU,extras:{'Administração pública':CDHU.administracao,'Conhecimentos específicos':CDHU.planejamento},areas:BASE_CDHU},
  'concurso-4':{nome:'IFSP · Segurança do Trabalho',trilha:4,n:20,ritmo:[240,50]}
 }
 const plano=q=>JSON.stringify([q.enunciado,q.opcoes]).normalize('NFD').replace(/"(?:tipo|estilo|src|alt|id)":"[^"]*"/g,'').replace(/[^a-z0-9]+/gi,'').toLowerCase()
@@ -54,11 +58,19 @@ function acervo(){
    const doTema=new Map()
    for(const [tema,faixas] of Object.entries(porTema))for(const n of numeros(faixas)){if(!doTema.has(n))doTema.set(n,[]);doTema.get(n).push(tema)}
    for(const [n,ts] of [...doTema].sort((a,b)=>a[0]-b[0]))junta('v'+i,n,p.enem?ENEM[Math.floor((n-1)/45)]:p.materias.find(([,t])=>t.split(' ').some(x=>ts.includes(x)))?.[0]||'Ciências humanas')
-  }else for(const b of janela.ArcosData.books){
-   if(b.letters==='CE')continue // provas de certo ou errado têm outra chance de acerto
-   for(const [n,,,t,mascara] of b.rows)if(mascara&(1<<p.trilha)){
-    const area=janela.ArcosData.topics[t].split(' · ')[0]
-    junta(b.id,n,!p.pesos||p.pesos[area]?area:'Conhecimentos específicos')
+  }else{
+   for(const [grupo,ids] of Object.entries(p.extras||{}))for(const x of ids){
+    const [,l,n]=x.match(/^(.+)-(\d+)$/),antes=itens.length
+    junta(l,n,grupo)
+    if(itens.length===antes)throw Error(id+': '+x+' repetida ou sem texto conferido')
+   }
+   for(const b of janela.ArcosData.books){
+    if(b.letters==='CE')continue // provas de certo ou errado têm outra chance de acerto
+    for(const [n,,,t,mascara] of b.rows){
+     const area=janela.ArcosData.topics[t].split(' · ')[0]
+     if(mascara&(1<<p.trilha))junta(b.id,n,!p.pesos||p.pesos[area]?area:'Conhecimentos específicos')
+     else if(p.areas?.[area]&&CDHU.cadernos.includes(b.id))junta(b.id,n,p.areas[area])
+    }
    }
   }
   saida[id]=itens
@@ -82,8 +94,12 @@ function proximoSabado(agora=Date.now()){
  return d+(6-(d+4)%7+7)%7
 }
 const iso=d=>new Date(d*DIA).toISOString().slice(0,10)
-function gerar(quantas,antes){
- const bancos=acervo(),dados={versao:1,provas:{},semanas:{...antes?.semanas}}
+function gerar(quantas,antes,refazer=[]){
+ const bancos=acervo(),dados={versao:1,provas:{},semanas:{...antes?.semanas}},hoje=iso(Math.floor((Date.now()-10800000)/DIA))
+ for(const id of refazer){
+  if(!PROVAS[id])throw Error('Prova desconhecida: '+id)
+  for(const s in dados.semanas)if(s>hoje){const {[id]:_,...resto}=dados.semanas[s];dados.semanas[s]=resto}
+ }
  for(const [id,p] of Object.entries(PROVAS)){
   const total=bancos[id].length
   dados.provas[id]={nome:p.nome,questoes:p.n,minutos:p.minutos||Math.round(p.n*p.ritmo[0]/p.ritmo[1]/5)*5,...(p.ritmo?{oficial:p.ritmo}:{}),banco:total}
@@ -123,7 +139,7 @@ function validarSimulados(dados=JSON.parse(fs.readFileSync(ARQUIVO,'utf8'))){
 module.exports={gerar,validarSimulados,acervo}
 if(require.main===module){
  const antes=fs.existsSync(ARQUIVO)?JSON.parse(fs.readFileSync(ARQUIVO,'utf8')):null
- const dados=gerar(Number(process.argv[2])||26,antes),{erros}=validarSimulados(dados)
+ const dados=gerar(Number(process.argv.slice(2).find(x=>/^\d+$/.test(x)))||26,antes,process.argv.find(x=>x.startsWith('--refazer='))?.slice(10).split(',')),{erros}=validarSimulados(dados)
  if(erros.length)throw Error(erros.join('\n'))
  fs.mkdirSync(path.dirname(ARQUIVO),{recursive:true})
  fs.writeFileSync(ARQUIVO,'{"versao":1,\n"provas":'+JSON.stringify(dados.provas)+',\n"semanas":{\n'+Object.entries(dados.semanas).sort().map(([s,p])=>JSON.stringify(s)+':'+JSON.stringify(p)).join(',\n')+'\n}}\n')

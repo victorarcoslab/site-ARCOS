@@ -72,6 +72,10 @@ const as=(dia,hora)=>new Date(dia+'T'+hora+':00-03:00')
   ok(!await pg.evaluate(()=>/ranking/i.test(document.body.innerText)),'ranking fora do site')
   ok(!pg.erros.length,w+' sem erros: '+pg.erros);await pg.context().close()
  }
+ // CDHU, item 7.1 do edital: 15, 10, 5, 10 e 30 de 70 questões, em 30.
+ for(const [s,provas] of Object.entries(dados.semanas))for(const id of ['concurso-2','concurso-3'])
+  assert.deepEqual(Object.fromEntries(provas[id].map(([g,i])=>[g,i.length])),{'Português':7,'Matemática':4,'Lógica':2,'Administração pública':4,'Conhecimentos específicos':13},s+' '+id)
+ ok(true,'composição da CDHU')
  for(const w of [360,390,768,1366])await percurso(w)
 
  // O tempo acaba com a página fechada: entrega o que foi marcado.
