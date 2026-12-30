@@ -9,7 +9,8 @@
     "000007.json",
     "000008.json",
     "000009.json",
-    "000010.json"
+    "000010.json",
+    "000011.json"
   ],
   "ids": [
     "fgv-cmsp-2024-arquitetura-t1-56",
@@ -90,7 +91,15 @@
     "cebraspe-cau-mg-2025-078-002-01-87",
     "cebraspe-cau-mg-2025-078-002-01-89",
     "cebraspe-cau-mg-2025-078-002-01-90",
-    "cebraspe-cau-mg-2025-078-002-01-91"
+    "cebraspe-cau-mg-2025-078-002-01-91",
+    "cebraspe-cau-mg-2025-078-002-01-92",
+    "cebraspe-cau-mg-2025-078-002-01-94",
+    "cebraspe-cau-mg-2025-078-002-01-95",
+    "cebraspe-cau-mg-2025-078-002-01-96",
+    "cebraspe-cau-mg-2025-078-002-01-98",
+    "cebraspe-cau-mg-2025-078-002-01-99",
+    "cebraspe-cau-mg-2025-078-002-01-100",
+    "cebraspe-cau-mg-2025-078-002-01-101"
   ],
   "pendencias": [
     {
@@ -852,6 +861,136 @@
       ],
       "treino": false,
       "motivo": "O definitivo indica C. O item não delimita a deficiência da viga nem o detalhe da ligação. Não foi confirmada recomendação geral de reforço parafusado baseada somente na ductilidade. A interpretação condicional não basta para liberar o item."
+    },
+    {
+      "banca": "Cebraspe",
+      "instituicao": "Conselho de Arquitetura e Urbanismo do Estado de Minas Gerais",
+      "ano": 2025,
+      "edital": "Edital nº 1 – CAU/MG, de 07/03/2025",
+      "cargo": "Cargo 2 · Arquiteto e Urbanista",
+      "dataAplicacao": "2025-07-13",
+      "caderno": "078_CAU_MG_002_01",
+      "prova": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/078_CAU_MG_002_01.pdf",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Gab_Definitivo_078_CAU_MG_002_01.pdf",
+      "edicao": "2025",
+      "etapa": "Objetiva · P2 · 13/07/2025",
+      "turno": "manhã",
+      "idioma": "pt-BR",
+      "bloco": "Conhecimentos específicos",
+      "orgao": "Conselho de Arquitetura e Urbanismo do Estado de Minas Gerais",
+      "municipio": "Belo Horizonte, Ipatinga, Juiz de Fora, Montes Claros, Poços de Caldas, Uberlândia",
+      "municipiosAplicacao": [
+        "Belo Horizonte",
+        "Ipatinga",
+        "Juiz de Fora",
+        "Montes Claros",
+        "Poços de Caldas",
+        "Uberlândia"
+      ],
+      "uf": "MG",
+      "urlEdital": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Ed_1_CAU_MG_25_Abertura_atualizado_ret_5.pdf",
+      "urlConcurso": "https://www.cebraspe.org.br/concursos/cau_mg_25",
+      "urlHorarios": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Ed_3_CAU_MG_25_Locais_Horarios.pdf",
+      "paginaGabarito": 1,
+      "tipoGabarito": "definitivo",
+      "procedencia": "Cebraspe · CAU/MG · cargo 2 · prova específica 078_CAU_MG_002_01 e gabarito definitivo com o mesmo código. Municípios do item 1.3 do edital. Horário do edital nº 3. O caderno é identificado por código, sem indicação de cor.",
+      "id": "cebraspe-cau-mg-2025-078-002-01-93",
+      "idCanonico": "cebraspe-cau-mg-2025-arquitetura-escada-corrimao-referencia-altura",
+      "area": "arquitetura",
+      "areasCompativeis": [
+        "arquitetura"
+      ],
+      "compartilhada": false,
+      "equivalencias": [],
+      "numero": 93,
+      "pagina": 2,
+      "referenciaOriginal": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/078_CAU_MG_002_01.pdf#page=2",
+      "disciplina": "Acessibilidade",
+      "assunto": "Escadas",
+      "subassunto": "Alturas e referência de medição do corrimão",
+      "formato": "certo/errado",
+      "correta": null,
+      "status": "pendente",
+      "origemComentarios": "Arcos Lab · comentário editorial",
+      "conferidoEm": "2026-12-30",
+      "comentarios": {
+        "C": "A leitura favorável considera a medição vertical a partir da quina do degrau. A banca retirou o C preliminar, e esse raciocínio isolado não valida a altura proposta.",
+        "E": "Como referência de estudo, o item 6.9.3.2 da NBR 9050 indica 0,70 m e 0,92 m, da face superior do corrimão ao bocel ou à quina do degrau. Essa comparação não atribui resposta à questão anulada."
+      },
+      "norma": "ABNT NBR 9050, item 6.9.3.2, como referência de acessibilidade.",
+      "edicaoNorma": "ABNT NBR 9050:2020, versão corrigida de 2021. A questão não identifica uma norma específica.",
+      "mudancasPosteriores": "Não foi identificada mudança posterior que altere o fundamento deste julgamento.",
+      "fontesTecnicas": [
+        "https://cdn.cebraspe.org.br/concursos/CAU_MG_25/arquivos/B2BBCA980F0DD58B9DA2E58C54258D5A6F2CC990523B7284E7A0516B753795E2.pdf#page=1",
+        "https://www.macae.rj.gov.br/midia/uploads/NBR%209050_2020.pdf#page=76"
+      ],
+      "treino": false,
+      "motivo": "Anulada por imprecisão na redação. O comunicado de recursos do cargo 2 retirou o C preliminar e o definitivo registra X."
+    },
+    {
+      "banca": "Cebraspe",
+      "instituicao": "Conselho de Arquitetura e Urbanismo do Estado de Minas Gerais",
+      "ano": 2025,
+      "edital": "Edital nº 1 – CAU/MG, de 07/03/2025",
+      "cargo": "Cargo 2 · Arquiteto e Urbanista",
+      "dataAplicacao": "2025-07-13",
+      "caderno": "078_CAU_MG_002_01",
+      "prova": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/078_CAU_MG_002_01.pdf",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Gab_Definitivo_078_CAU_MG_002_01.pdf",
+      "edicao": "2025",
+      "etapa": "Objetiva · P2 · 13/07/2025",
+      "turno": "manhã",
+      "idioma": "pt-BR",
+      "bloco": "Conhecimentos específicos",
+      "orgao": "Conselho de Arquitetura e Urbanismo do Estado de Minas Gerais",
+      "municipio": "Belo Horizonte, Ipatinga, Juiz de Fora, Montes Claros, Poços de Caldas, Uberlândia",
+      "municipiosAplicacao": [
+        "Belo Horizonte",
+        "Ipatinga",
+        "Juiz de Fora",
+        "Montes Claros",
+        "Poços de Caldas",
+        "Uberlândia"
+      ],
+      "uf": "MG",
+      "urlEdital": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Ed_1_CAU_MG_25_Abertura_atualizado_ret_5.pdf",
+      "urlConcurso": "https://www.cebraspe.org.br/concursos/cau_mg_25",
+      "urlHorarios": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Ed_3_CAU_MG_25_Locais_Horarios.pdf",
+      "paginaGabarito": 1,
+      "tipoGabarito": "definitivo",
+      "procedencia": "Cebraspe · CAU/MG · cargo 2 · prova específica 078_CAU_MG_002_01 e gabarito definitivo com o mesmo código. Municípios do item 1.3 do edital. Horário do edital nº 3. O caderno é identificado por código, sem indicação de cor.",
+      "id": "cebraspe-cau-mg-2025-078-002-01-97",
+      "idCanonico": "cebraspe-cau-mg-2025-arquitetura-portas-pivos-dobradicas-laterais",
+      "area": "arquitetura",
+      "areasCompativeis": [
+        "arquitetura"
+      ],
+      "compartilhada": false,
+      "equivalencias": [],
+      "numero": 97,
+      "pagina": 2,
+      "referenciaOriginal": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/078_CAU_MG_002_01.pdf#page=2",
+      "disciplina": "Tecnologia da construção",
+      "assunto": "Esquadrias",
+      "subassunto": "Ferragens e eixo de rotação das portas",
+      "formato": "certo/errado",
+      "correta": "C",
+      "status": "pendente",
+      "origemComentarios": "Arcos Lab · comentário editorial",
+      "conferidoEm": "2026-12-30",
+      "comentarios": {
+        "C": "A leitura compatível com o C oficial restringe o termo às dobradiças convencionais fixadas na lateral da folha e no batente. A porta pivotante gira em torno de pivôs inferior e superior.",
+        "E": "Em sentido amplo, a própria ferragem que recebe o pivô pode ser denominada dobradiça pivotante, como na especificação de Cajati. Nessa acepção, o critério útil é a disposição dos apoios e do eixo de giro."
+      },
+      "norma": "Terminologia das ferragens de giro. O item não cita norma específica.",
+      "edicaoNorma": "Sem edição normativa expressa. A especificação pública é exemplo de nomenclatura, sem força de norma geral.",
+      "mudancasPosteriores": "Não foi identificada mudança posterior que altere o fundamento deste julgamento.",
+      "fontesTecnicas": [
+        "https://www.cajati.sp.gov.br/public/admin/globalarq/licitacao/arquivo/d9ee8d1a0475aa74b6be97c41187eff1.pdf#page=37",
+        "https://professor.pucgoias.edu.br/sitedocente/admin/arquivosUpload/8053/material/PROJETO%20DE%20ARQUITETURA.pdf#page=21"
+      ],
+      "treino": false,
+      "motivo": "O definitivo indica C. A distinção depende de restringir dobradiças às laterais convencionais. Há especificação pública com a expressão dobradiça pivotante, o que torna a redação ambígua."
     }
   ],
   "retomada": {
@@ -887,11 +1026,11 @@
     "tipoGabarito": "definitivo",
     "procedencia": "Cebraspe · CAU/MG · cargo 2 · prova específica 078_CAU_MG_002_01 e gabarito definitivo com o mesmo código. Municípios do item 1.3 do edital. Horário do edital nº 3. O caderno é identificado por código, sem indicação de cor.",
     "inicioBloco": 51,
-    "ultimaQuestao": 91,
-    "proximaQuestao": 92,
+    "ultimaQuestao": 101,
+    "proximaQuestao": 102,
     "proximaPagina": 2,
     "fimBloco": 120,
-    "observacao": "Continuar na questão 92 (coberturas). A 93 consta anulada por imprecisão no comunicado da banca. Registrar em pendências ao alcançá-la. Definitivos da CMSP 51–100 e do CAU/MG 51–91 conferidos em 30/12/2026, sem divergências nos registros anteriores. Pendências da CMSP mantidas e itens 52, 67 e 88 do CAU/MG fora do treino.",
+    "observacao": "Retomar no item 102, fim da página 2. O item 103 inicia a página 3. Definitivos da CMSP 51–100 e do CAU/MG 51–101 revistos em 30/12/2026. Permanecem fora do treino nove itens da CMSP e os itens 52, 67, 88, 93 e 97 do CAU/MG.",
     "cadernosAnteriores": [
       {
         "ano": 2024,
@@ -1022,6 +1161,22 @@
         "caderno": "Tipo 1 · branca · manhã · código de controle 32",
         "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/ebserhadministrativo2024_gabarito_definitivo_v2_0.pdf",
         "observacao": "Capa conferida. O definitivo retificado em 09/05/2025 consta na página da FGV, mas o arquivo retificado não abriu. Confirmar data de aplicação, páginas, equivalências com tipo 2 e retificações antes de incluir. Sem itens importados."
+      },
+      {
+        "banca": "Cebraspe",
+        "instituicao": "Prefeitura Municipal de São Cristóvão",
+        "municipio": "São Cristóvão",
+        "uf": "SE",
+        "ano": 2023,
+        "cargo": "Cargo 2 · Arquiteto Substituto",
+        "edital": "Edital nº 1 – Prefeitura de São Cristóvão/SEGOV, de 02/02/2023",
+        "urlEdital": "https://cdn.cebraspe.org.br/concursos/pref_sao_cristovao_se_23/arquivos/ED_1_PREF_SAO_CRISTOVAO_SEGOV_23_ABERTURA_CONFORME_PUBLICADO_3_2.PDF",
+        "dataAplicacao": "2023-05-07",
+        "caderno": "823_PREF_SAO_CRISTOVAO_002_01",
+        "prova": "https://cdn.cebraspe.org.br/concursos/pref_sao_cristovao_se_23/arquivos/823_PREF_SAO_CRISTOVAO_002_01.PDF",
+        "gabarito": "https://cdn.cebraspe.org.br/concursos/pref_sao_cristovao_se_23/arquivos/GAB_DEFINITIVO_823_PREF_SAO_CRISTOVAO_002_01.PDF",
+        "inicioBloco": 31,
+        "observacao": "Específicas a partir da página 1. Confirmar turno, retificações e equivalências antes de incluir. Nenhum item importado."
       }
     ]
   },
@@ -1115,7 +1270,18 @@
     "cebraspe-cau-mg-2025-078-002-01-87": "cebraspe-cau-mg-2025-arquitetura-peso-proprio-telhas-metalicas",
     "cebraspe-cau-mg-2025-078-002-01-89": "cebraspe-cau-mg-2025-arquitetura-caminho-cargas-vigas-pilares",
     "cebraspe-cau-mg-2025-078-002-01-90": "cebraspe-cau-mg-2025-arquitetura-elevadores-sobrecarga-bloqueio-partida",
-    "cebraspe-cau-mg-2025-078-002-01-91": "cebraspe-cau-mg-2025-arquitetura-incendio-exaustao-vertical-horizontal"
+    "cebraspe-cau-mg-2025-078-002-01-91": "cebraspe-cau-mg-2025-arquitetura-incendio-exaustao-vertical-horizontal",
+    "cebraspe-cau-mg-2025-078-002-01-88": "cebraspe-cau-mg-2025-arquitetura-reforco-parafusado-ductilidade-vigas-aco",
+    "cebraspe-cau-mg-2025-078-002-01-93": "cebraspe-cau-mg-2025-arquitetura-escada-corrimao-referencia-altura",
+    "cebraspe-cau-mg-2025-078-002-01-97": "cebraspe-cau-mg-2025-arquitetura-portas-pivos-dobradicas-laterais",
+    "cebraspe-cau-mg-2025-078-002-01-92": "cebraspe-cau-mg-2025-arquitetura-trama-telhado-apoio-ripas-caibros",
+    "cebraspe-cau-mg-2025-078-002-01-94": "cebraspe-cau-mg-2025-arquitetura-aluminio-acabamento-anodizacao-manutencao",
+    "cebraspe-cau-mg-2025-078-002-01-95": "cebraspe-cau-mg-2025-arquitetura-controle-municipal-legalidade-obras",
+    "cebraspe-cau-mg-2025-078-002-01-96": "cebraspe-cau-mg-2025-arquitetura-projeto-executivo-insumos-anteprojetos",
+    "cebraspe-cau-mg-2025-078-002-01-98": "cebraspe-cau-mg-2025-arquitetura-fiscalizacao-sancao-regularizacao-posterior",
+    "cebraspe-cau-mg-2025-078-002-01-99": "cebraspe-cau-mg-2025-arquitetura-etica-beneficios-fornecedores-contratante",
+    "cebraspe-cau-mg-2025-078-002-01-100": "cebraspe-cau-mg-2025-arquitetura-fiscalizacao-responsavel-tecnico-registro-pj",
+    "cebraspe-cau-mg-2025-078-002-01-101": "cebraspe-cau-mg-2025-arquitetura-direitos-autorais-repeticao-alteracao-coautoria"
   },
   "equivalencias": {
     "fgv-cmsp-2024-cns205-t1-91": "fgv-cmsp-2024-arquitetura-t1-91",
@@ -1689,6 +1855,13 @@
       "correta": "C",
       "fonteAlteracao": "https://cdn.cebraspe.org.br/concursos/CAU_MG_25/arquivos/B2BBCA980F0DD58B9DA2E58C54258D5A6F2CC990523B7284E7A0516B753795E2.pdf#page=1",
       "observacao": "Item 82 do cargo 2 alterado de E para C após recurso. Definitivo conferido na página 1."
+    },
+    "cebraspe-cau-mg-2025-078-002-01-93": {
+      "conferidoEm": "2026-12-30",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_mg_25/arquivos/Gab_Definitivo_078_CAU_MG_002_01.pdf",
+      "correta": null,
+      "fonteAlteracao": "https://cdn.cebraspe.org.br/concursos/CAU_MG_25/arquivos/B2BBCA980F0DD58B9DA2E58C54258D5A6F2CC990523B7284E7A0516B753795E2.pdf#page=1",
+      "observacao": "Anulada por imprecisão na redação. O comunicado de recursos do cargo 2 retirou o C preliminar e o definitivo registra X."
     }
   }
 }
