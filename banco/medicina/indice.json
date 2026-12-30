@@ -8,7 +8,8 @@
     "000006.json",
     "000007.json",
     "000008.json",
-    "000009.json"
+    "000009.json",
+    "000010.json"
   ],
   "ids": [
     "inep-enem-2024-regular-d2-azul7-115",
@@ -89,7 +90,17 @@
     "vunesp-unesp-2020-f1-v1-65",
     "vunesp-unesp-2020-f1-v1-66",
     "vunesp-unesp-2020-f1-v1-67",
-    "vunesp-unesp-2020-f1-v1-68"
+    "vunesp-unesp-2020-f1-v1-68",
+    "vunesp-unesp-2020-f1-v1-69",
+    "vunesp-unesp-2020-f1-v1-70",
+    "vunesp-unesp-2020-f1-v1-71",
+    "vunesp-unesp-2020-f1-v1-72",
+    "vunesp-unesp-2020-f1-v1-73",
+    "vunesp-unesp-2020-f1-v1-74",
+    "vunesp-unesp-2020-f1-v1-75",
+    "vunesp-unesp-2020-f1-v1-76",
+    "vunesp-unesp-2020-f1-v1-77",
+    "vunesp-unesp-2020-f1-v1-78"
   ],
   "pendencias": [
     {
@@ -263,12 +274,19 @@
     "prova": "https://vestibular.unesp.br/Home/2020/unesp_caderno_de_questoes_prova_de_conhecimentos_gerais_15_nov_2019__v1.pdf",
     "gabarito": "https://vestibular.unesp.br/Home/2020/gabarito_apos_recursos_vnsp1901_prova_1a_fase_15nov2019.pdf",
     "disciplina": "Química",
-    "ultimaQuestao": 68,
-    "proximaQuestao": 69,
-    "proximaPagina": 24,
+    "ultimaQuestao": 78,
+    "proximaQuestao": 79,
+    "proximaPagina": 26,
     "fimBloco": 82,
     "intervalosAnterioresSemRegistro": [],
-    "observacao": "Retomar Unesp 2020 na questão 69 da versão 1. Conferir Química e Física até 82 e revisar o recorte disciplinar de 83–90 antes de encerrar. Reservar as questões comuns fora de Natureza para Administração. UERJ 2017 percorrida até 10, com Química 06 pendente. Rever também Q03 da FUVEST 2026. Priorizar Unicamp (Ciências Biológicas e Saúde) e UERJ 2018 nos próximos cadernos específicos."
+    "observacao": "Retomar no item 79, p. 26 (combustão e fusão do gelo), seguido de Física 80–82. Até 90, revisar as interdisciplinares 84 (modelos atômicos), 85 (velocidade média) e 87 (densidade de liga metálica) pelo conteúdo exigido e cruzar com Administração. Reservar as demais questões comuns fora de Natureza para Administração. Depois priorizar cadernos específicos de Biologia e Química da UERJ 2018 e de Ciências Biológicas e Saúde da Unicamp. Consultar também a reserva de Natureza da FUVEST 2027 V1 no índice de Administração.",
+    "proximoCaderno": {
+      "instituicao": "UERJ",
+      "edicao": "2018",
+      "etapa": "Exame Discursivo",
+      "fonte": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/2018/exame_discursivo/ed_provas_e_padroes_de_respostas.php",
+      "observacao": "Conferir no edital as disciplinas de Medicina e consultar as provas e os padrões oficiais antes de incluir itens."
+    }
   },
   "idsCanonicos": {
     "inep-enem-2024-regular-d2-azul7-115": "inep-enem-2024-regular-d2-cn-ameba-citocalasina",
@@ -349,7 +367,17 @@
     "vunesp-unesp-2020-f1-v1-65": "vunesp-unesp-2020-f1-sexo-cromossomico-meiose",
     "vunesp-unesp-2020-f1-v1-66": "vunesp-unesp-2020-f1-fotoperiodo-arbustos-macapa",
     "vunesp-unesp-2020-f1-v1-67": "vunesp-unesp-2020-f1-coqueiro-caixa-agua-xilema",
-    "vunesp-unesp-2020-f1-v1-68": "vunesp-unesp-2020-f1-elitros-besouros-selecao"
+    "vunesp-unesp-2020-f1-v1-68": "vunesp-unesp-2020-f1-elitros-besouros-selecao",
+    "vunesp-unesp-2020-f1-v1-69": "vunesp-unesp-2020-f1-salinidade-aguas-mar-morto-titicaca",
+    "vunesp-unesp-2020-f1-v1-70": "vunesp-unesp-2020-f1-osorio-energia-combustao-metano",
+    "vunesp-unesp-2020-f1-v1-71": "vunesp-unesp-2020-f1-clorofilas-magnesio-formila",
+    "vunesp-unesp-2020-f1-v1-72": "vunesp-unesp-2020-f1-antocianina-flavilio-ph-cinetica",
+    "vunesp-unesp-2020-f1-v1-73": "vunesp-unesp-2020-f1-cubo-eletrolise-cobre-faraday",
+    "vunesp-unesp-2020-f1-v1-74": "vunesp-unesp-2020-f1-lampadas-mercurio-biomagnificacao",
+    "vunesp-unesp-2020-f1-v1-75": "vunesp-unesp-2020-f1-led-uvc-nitreto-aluminio-galio",
+    "vunesp-unesp-2020-f1-v1-76": "vunesp-unesp-2020-f1-natacao-peito-area-velocidade-bracada",
+    "vunesp-unesp-2020-f1-v1-77": "vunesp-unesp-2020-f1-kepler-periodo-orbital-marte",
+    "vunesp-unesp-2020-f1-v1-78": "vunesp-unesp-2020-f1-montanha-russa-cosseno-energia"
   },
   "equivalencias": {
     "inep-enem-2024-regular-d2-amarelo5-91": "inep-enem-2024-regular-d2-azul7-115",
@@ -627,6 +655,33 @@
       ],
       "paginaGabarito": 1,
       "observacao": "Aplicação de 15/11/2019, versão 1. Conferência visual das pp. 20–23 e confronto com o gabarito após recursos. Biologia em Medicina, com uso compartilhado em Administração. Outras disciplinas comuns fora de Natureza reservadas para Administração."
+    },
+    "vunesp-unesp-2020-f1-v1-69-78": {
+      "conferidoEm": "2026-12-29",
+      "prova": "https://vestibular.unesp.br/Home/2020/unesp_caderno_de_questoes_prova_de_conhecimentos_gerais_15_nov_2019__v1.pdf",
+      "gabaritos": [
+        "https://vestibular.unesp.br/Home/2020/gabarito_apos_recursos_vnsp1901_prova_1a_fase_15nov2019.pdf"
+      ],
+      "paginaGabarito": 1,
+      "observacao": "VNSP1901, 001, versão 1, 15/11/2019. Conferência visual de 69–71 na p. 24, 72–75 na p. 25 e 76–78 na p. 26. Tabela periódica na p. 32. Gabarito após recursos reconferido de 61 a 78, sem mudança nas oito anteriores. Uso compartilhado com Administração. A questão 77 trata da terceira lei de Kepler e de seu contexto histórico."
+    },
+    "fuvest-usp-2026-f2-d2-q03-revisao": {
+      "conferidoEm": "2026-12-29",
+      "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-prova.pdf",
+      "gabaritos": [
+        "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-respostas-esperadas-quimica.pdf"
+      ],
+      "paginaGabarito": 4,
+      "observacao": "Q03 segue fora do treino. A consulta textual não permitiu confirmar visualmente os desenhos das páginas 41 do caderno e 4 das respostas esperadas."
+    },
+    "uerj-ve-2017-f2-quimica-06-revisao": {
+      "conferidoEm": "2026-12-29",
+      "prova": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/provas/2017_ED_Quimica.pdf",
+      "gabaritos": [
+        "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/padrao_resposta/2017_ED_PR_Quimica.pdf"
+      ],
+      "paginaGabarito": 1,
+      "observacao": "A extração textual do padrão ainda indica BaSO₄(aq). Sem confirmação da imagem ou retificação que resolva a divergência com a precipitação de BaSO₄(s). Mantida fora do treino."
     }
   }
 }
