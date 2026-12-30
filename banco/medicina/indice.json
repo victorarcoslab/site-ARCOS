@@ -11,7 +11,8 @@
     "000009.json",
     "000010.json",
     "000011.json",
-    "000012.json"
+    "000012.json",
+    "000013.json"
   ],
   "ids": [
     "inep-enem-2024-regular-d2-azul7-115",
@@ -122,7 +123,17 @@
     "uerj-ve-2018-f2-biologia-10",
     "uerj-ve-2018-f2-quimica-01",
     "uerj-ve-2018-f2-quimica-02",
-    "uerj-ve-2018-f2-quimica-03"
+    "uerj-ve-2018-f2-quimica-03",
+    "uerj-ve-2018-f2-quimica-04",
+    "uerj-ve-2018-f2-quimica-05",
+    "uerj-ve-2018-f2-quimica-06",
+    "uerj-ve-2018-f2-quimica-07",
+    "uerj-ve-2018-f2-quimica-08",
+    "uerj-ve-2018-f2-quimica-09",
+    "uerj-ve-2018-f2-quimica-10",
+    "fuvest-usp-2027-f1-v1-28",
+    "fuvest-usp-2027-f1-v1-29",
+    "fuvest-usp-2027-f1-v1-33"
   ],
   "pendencias": [
     {
@@ -287,22 +298,21 @@
     }
   ],
   "retomada": {
-    "ano": 2017,
-    "edicao": "2018",
-    "banca": "UERJ",
-    "instituicao": "UERJ",
-    "etapa": "2ª fase · Exame Discursivo",
-    "caderno": "Química",
-    "prova": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/31.pdf",
-    "gabarito": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2018/provas_e_gabaritos/ed/padrao_resposta/2018_ED_PR_Quimica.pdf",
-    "disciplina": "Química",
-    "fonteCarreira": "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2018/ed_2018/edital/Manual_2fase_2018_Edital.pdf#page=5",
-    "ultimaQuestao": 3,
-    "proximaQuestao": 4,
-    "proximaPagina": 99,
-    "fimBloco": 10,
+    "ano": 2026,
+    "edicao": "2027",
+    "banca": "FUVEST",
+    "instituicao": "USP",
+    "etapa": "1ª fase",
+    "caderno": "V1",
+    "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+    "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf",
+    "disciplina": "Física",
+    "ultimaQuestao": 33,
+    "proximaQuestao": 35,
+    "proximaPagina": 14,
+    "fimBloco": 80,
     "intervalosAnterioresSemRegistro": [],
-    "observacao": "Retomar Química 04 no PDF 31 da Revista Eletrônica do Vestibular da UERJ, p. 99. A paginação corresponde à coletânea oficial, com a tabela periódica na p. 107. Biologia 01–10 concluída. Após Química, verificar a prova específica da Unicamp e as reservas de Natureza da FUVEST 2027 V1 no índice de Administração.",
+    "observacao": "Retomar FUVEST 2027 V1 na 35, p. 14. Seguir pelas reservas de Natureza 35–42, 45–48, 54–56, 58, 60–66, 73–75 e 77. Conferir versões na p. 2 do retificado. Demais questões comuns em Administração. UERJ 2018 Biologia e Química concluídas. Ainda sem validação do caderno específico e das respostas da Unicamp 2027.",
     "proximoCaderno": {
       "instituicao": "Unicamp",
       "banca": "Comvest",
@@ -422,7 +432,17 @@
     "uerj-ve-2018-f2-biologia-10": "uerj-ve-2018-f2-biologia-dineina-cilios-muco-flagelo-espermatozoide",
     "uerj-ve-2018-f2-quimica-01": "uerj-ve-2018-f2-quimica-octeto-neonio-sodio-fluoreto",
     "uerj-ve-2018-f2-quimica-02": "uerj-ve-2018-f2-quimica-logotipo-lantanio-calcogenios-metano",
-    "uerj-ve-2018-f2-quimica-03": "uerj-ve-2018-f2-quimica-decomposicao-carbonato-magnesio-gases"
+    "uerj-ve-2018-f2-quimica-03": "uerj-ve-2018-f2-quimica-decomposicao-carbonato-magnesio-gases",
+    "uerj-ve-2018-f2-quimica-04": "uerj-ve-2018-f2-quimica-dopamina-adrenalina-quiralidade",
+    "uerj-ve-2018-f2-quimica-05": "uerj-ve-2018-f2-quimica-aroma-chocolate-acetofenona-esterificacao",
+    "uerj-ve-2018-f2-quimica-06": "uerj-ve-2018-f2-quimica-dicromato-oxidacao-alcoois-fracao-molar",
+    "uerj-ve-2018-f2-quimica-07": "uerj-ve-2018-f2-quimica-penteno-hidrogenacao-curva-catalisador",
+    "uerj-ve-2018-f2-quimica-08": "uerj-ve-2018-f2-quimica-ozonio-hipoclorito-potencial-reducao",
+    "uerj-ve-2018-f2-quimica-09": "uerj-ve-2018-f2-quimica-amonia-ph-equilibrio-hcl",
+    "uerj-ve-2018-f2-quimica-10": "uerj-ve-2018-f2-quimica-fosfatos-sodio-pressao-osmotica",
+    "fuvest-usp-2027-f1-v1-28": "fuvest-usp-2027-f1-oceanos-calor-carbono",
+    "fuvest-usp-2027-f1-v1-29": "fuvest-usp-2027-f1-floracao-polinizadores-fenologia",
+    "fuvest-usp-2027-f1-v1-33": "fuvest-usp-2027-f1-piretroides-transflutrina-dispersao-london"
   },
   "equivalencias": {
     "inep-enem-2024-regular-d2-amarelo5-91": "inep-enem-2024-regular-d2-azul7-115",
@@ -556,7 +576,16 @@
     "inep-enem-2024-regular-d2-verde8-103": "inep-enem-2024-regular-d2-azul7-113",
     "inep-enem-2024-regular-d2-amarelo5-123": "inep-enem-2024-regular-d2-azul7-114",
     "inep-enem-2024-regular-d2-cinza6-125": "inep-enem-2024-regular-d2-azul7-114",
-    "inep-enem-2024-regular-d2-verde8-104": "inep-enem-2024-regular-d2-azul7-114"
+    "inep-enem-2024-regular-d2-verde8-104": "inep-enem-2024-regular-d2-azul7-114",
+    "fuvest-usp-2027-f1-v2-08": "fuvest-usp-2027-f1-v1-28",
+    "fuvest-usp-2027-f1-v3-71": "fuvest-usp-2027-f1-v1-28",
+    "fuvest-usp-2027-f1-v4-50": "fuvest-usp-2027-f1-v1-28",
+    "fuvest-usp-2027-f1-v2-09": "fuvest-usp-2027-f1-v1-29",
+    "fuvest-usp-2027-f1-v3-72": "fuvest-usp-2027-f1-v1-29",
+    "fuvest-usp-2027-f1-v4-51": "fuvest-usp-2027-f1-v1-29",
+    "fuvest-usp-2027-f1-v2-13": "fuvest-usp-2027-f1-v1-33",
+    "fuvest-usp-2027-f1-v3-76": "fuvest-usp-2027-f1-v1-33",
+    "fuvest-usp-2027-f1-v4-55": "fuvest-usp-2027-f1-v1-33"
   },
   "revisoes": {
     "inep-enem-2024-regular-d2-cn-115-135": {
@@ -760,7 +789,7 @@
         "https://www.fuvest.br/wp-content/uploads/fuvest2026-fase2-dia2-respostas-esperadas-quimica.pdf",
         "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2017/provas_e_gabaritos/ed/padrao_resposta/2017_ED_PR_Quimica.pdf"
       ],
-      "observacao": "Inep 2024 azul 7, 129 anulada na p. 1. FUVEST 2026 Q03 sem acesso visual aos desenhos. UERJ 2017 Química 06 ainda com divergência no estado físico do sulfato de bário na extração do padrão. Nenhuma liberada. Revisão do lote 000012 sem alteração das três pendências. O texto do padrão da UERJ 2017 ainda indica fase aquosa e os desenhos de Q03 da FUVEST 2026 não puderam ser conferidos visualmente."
+      "observacao": "Inep 2024 azul 7, 129 anulada na p. 1. FUVEST 2026 Q03 sem acesso visual aos desenhos. UERJ 2017 Química 06 ainda com divergência no estado físico do sulfato de bário na extração do padrão. Nenhuma liberada. Revisão do lote 000012 sem alteração das três pendências. O texto do padrão da UERJ 2017 ainda indica fase aquosa e os desenhos de Q03 da FUVEST 2026 não puderam ser conferidos visualmente. No lote 000013, reconfirmada a anulação da 129 no azul 7 e mantida a divergência de fase do BaSO₄ na 06 da UERJ 2017. A Q03 da FUVEST 2026 continua sem confirmação visual."
     },
     "uerj-ve-2018-f2-biologia-04-10": {
       "conferidoEm": "2026-12-30",
@@ -779,6 +808,30 @@
       ],
       "paginaGabarito": 1,
       "observacao": "Caderno de Química de 03/12/2017 na publicação oficial da UERJ, capa na p. 95 e questões 01–03 nas pp. 96–98. Conferidos quadro, logotipo, equações e dados da tabela da p. 107. Na 02, o padrão e a explicação da UERJ adotam ligação C–H polar e a resolução distingue a polaridade da molécula."
+    },
+    "uerj-ve-2018-f2-quimica-04-10": {
+      "conferidoEm": "2026-12-30",
+      "prova": "https://www.revista.vestibular.uerj.br/arquivos/pdf/questao/31.pdf",
+      "gabaritos": [
+        "https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2018/provas_e_gabaritos/ed/padrao_resposta/2018_ED_PR_Quimica.pdf"
+      ],
+      "paginasGabarito": [
+        1,
+        2
+      ],
+      "observacao": "Química 01–10 concluída. Padrão do DSEA de 03/12/2017 compatível com 01–03. Conferência de 04–10 na Revista da UERJ, pp. 99–106. Figuras confrontadas com cópias do caderno avulso e do padrão. Na 05, a cadeia lateral de A tem dois carbonos. Na 07, ΔH positivo conforme o gráfico."
+    },
+    "fuvest-usp-2027-f1-v1-28-29-33": {
+      "conferidoEm": "2026-12-30",
+      "prova": "https://www.fuvest.br/arquivos/vestibular/fuvest2027-fase1-V1.pdf",
+      "gabaritos": [
+        "https://www.fuvest.br/wp-content/uploads/fuvest2027-fase1-gabarito-retificado.pdf"
+      ],
+      "paginasGabarito": [
+        1,
+        2
+      ],
+      "observacao": "Gabarito retificado de 04/11/2026. V1 28, 29 e 33 conferidas com V2 08, 09 e 13, V3 71, 72 e 76 e V4 50, 51 e 55. Três itens compartilhados reservados a Medicina pelo índice de Administração. A anulação de V1 23 permanece registrada em Administração."
     }
   }
 }
