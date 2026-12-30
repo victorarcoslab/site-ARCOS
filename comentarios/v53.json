@@ -10,6 +10,17 @@
   },
   "em": "2026-12-28"
  },
+ "v53-2": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Está mil vezes abaixo de um valor possível. É o que acontece quando se confunde J com kJ.",
+   "B": "Os algarismos estão certos, mas falta passar de kJ para J: 1.200 kJ são 1.200.000 J.",
+   "C": "Para dar 4,6%, a vaporização teria gastado só 88 kJ, menos de 3 mols de água. Foram 30 mols.",
+   "D": "40 é a entalpia por mol, em kJ, e não a porcentagem pedida.",
+   "E": "Certa. Energia total: 1.600 W · 1.200 s = 1.920 kJ. Água: 540 g / 18 = 30 mols, que pedem 30 · 40 = 1.200 kJ. Então 1.200/1.920 = 0,625, cerca de 62%."
+  }
+ },
  "v53-3": {
   "resposta": "E",
   "motivos": {
@@ -21,6 +32,39 @@
   },
   "em": "2026-12-28"
  },
+ "v53-4": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "A betanina não é destruída: a água continua rosada. E as duas fases fervem juntas, com temperaturas parecidas.",
+   "B": "Muitas ligações duplas deixam o licopeno mais fácil de oxidar, não mais protegido. E o azeite não perdeu cor: ele nunca chegou a receber a betanina.",
+   "C": "Certa. O licopeno só tem carbono e hidrogênio, é apolar e se dissolve no azeite. A betanina tem grupos OH, COOH e cargas, é polar e fica na água.",
+   "D": "Surfactante tem uma parte polar e outra apolar. O licopeno é todo apolar, e as fases continuam separadas.",
+   "E": "As massas são quase iguais (537 e 551), o que não explica a diferença. E viscosidade alta dificulta a difusão."
+  }
+ },
+ "v53-5": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "O produto final é o p-cimeno, que chega perto de 100%. O α-terpineno termina em zero.",
+   "B": "O p-cimeno não é catalisador: começa em zero e se acumula. E o α-terpineno não é o produto final.",
+   "C": "O p-cimeno não é reagente, porque não existe no começo. E ele aumenta, em vez de ser gasto.",
+   "D": "Um catalisador estaria presente desde o início e terminaria na mesma quantidade. O α-terpineno começa em zero, forma-se e é consumido.",
+   "E": "Certa. O limoneno se gasta, o α-terpineno aparece e depois some, e o p-cimeno se acumula. Quem se forma e é consumido no caminho é um intermediário."
+  }
+ },
+ "v53-6": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. Em 100 mL a 1 mol/L há 0,1 mol, ou 6 × 10²² moléculas. Cada diluição divide por 100. Depois de 11, restam 6; depois de 12, 6 × 10²² / 10²⁴ = 0,06, menos de uma.",
+   "B": "Seria assim se cada diluição dividisse por 10. A centesimal divide por 100, então basta metade.",
+   "C": "Na 51ª já não há molécula há muito tempo. O limite foi passado na 12ª.",
+   "D": "99 é o número de partes de solvente em cada diluição, não o número de diluições.",
+   "E": "200CH é só o exemplo máximo citado no texto. A última molécula se foi bem antes."
+  }
+ },
  "v53-7": {
   "resposta": "B",
   "motivos": {
@@ -31,6 +75,17 @@
    "E": "O 206Pb é o fim da série e é estável. O He é produzido antes de chegar a ele."
   },
   "em": "2026-12-28"
+ },
+ "v53-8": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Mostra o carbono e os hidrogênios saindo como íon. Quem sai é o cloreto, e o CH₃ fica preso ao flúor.",
+   "B": "Separa o CH₃ das outras esferas. O produto neutro é CH₃F, e o íon é o Cℓ⁻ sozinho.",
+   "C": "Certa. O F⁻ entra, o CH₃F fica parado e o Cℓ⁻ sai. Pela conservação, 19 · v = 35 · v', então v' é cerca de metade de v: a seta final é mais curta.",
+   "D": "A molécula neutra aparece em movimento e o íon parado. O enunciado diz que as neutras estão paradas antes e depois.",
+   "E": "A seta do íon que sai é mais longa que a do que entra. O cloro é mais pesado que o flúor, então precisa sair mais devagar."
+  }
  },
  "v53-9": {
   "resposta": "A",
@@ -65,6 +120,17 @@
   },
   "em": "2026-12-28"
  },
+ "v53-12": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Conta só os três casos com pH abaixo de 3,3 que aparecem escritos na tabela: 3/36. É preciso completar as casas vazias.",
+   "B": "Seriam 6 casos em 36. Contando as casas vazias, são 9.",
+   "C": "Certa. O pH precisa ser menor que 3,3. Com 1 no dado vermelho, servem 2 a 6 no amarelo: 5 casos (pH de 2,1 a 2,0). Com 2 no vermelho, servem 3 a 6: 4 casos (pH de 3,1 a 3,0). São 9/36 = 1/4.",
+   "D": "Seriam 11 casos, o que incluiria algum com 1 ou 2 no vermelho e pH 7 ou mais, ou com 3 no vermelho, que dá pH a partir de 4 e cor laranja.",
+   "E": "15 em 36 são todos os casos em que o ácido vence a base. Vários deles têm pH acima de 3,3 e não ficam vermelhos."
+  }
+ },
  "v53-13": {
   "resposta": "E",
   "motivos": {
@@ -86,6 +152,28 @@
    "E": "250% daria 2 · 3,5 = 7 vezes o salário inicial, muito acima das 4 vezes."
   },
   "em": "2026-12-28"
+ },
+ "v53-15": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Usa πr em vez de 2πr e ainda mantém o raio fixo em 3 cm: 3,14 · 3 · 100 = 942 cm.",
+   "B": "O raio médio está certo, mas usa πr em vez de 2πr. Dá metade do valor.",
+   "C": "Supõe que todas as voltas têm raio de 3 cm. O rolo engrossa e termina com 4 cm.",
+   "D": "Certa. O raio vai de 3 cm a 3 + 100 · 0,01 = 4 cm, com média de 3,5 cm. Comprimento: 100 voltas · 2 · 3,14 · 3,5 ≈ 2.198 cm, ou 22 m.",
+   "E": "Supõe que todas as voltas têm raio de 4 cm, que é só o da última."
+  }
+ },
+ "v53-16": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "sen 15° é cerca de 0,26. A área seria pouco mais de um quarto de A.",
+   "B": "sen 22,5° é cerca de 0,38. A área ficaria abaixo da metade de A.",
+   "C": "Certa. Os lados não mudam, e a área é lado · lado · sen θ. Em 90° ela vale A, então nas outras posições vale A · sen θ. Para dar A/2, sen θ = 1/2 e θ = 30°.",
+   "D": "Metade do ângulo não dá metade da área. sen 45° é cerca de 0,71.",
+   "E": "Quem vale 1/2 é o cosseno de 60°. O seno é cerca de 0,87."
+  }
  },
  "v53-17": {
   "resposta": "A",
@@ -164,6 +252,17 @@
   },
   "em": "2026-12-28"
  },
+ "v53-24": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. AC é o dobro de AB, e BC = 5. Se A está entre B e C, AB + 2 · AB = 5, e AC = 10/3. Se B está entre A e C, AC = AB + 5, então AB = 5 e AC = 10.",
+   "B": "O 5 é o valor de AB no segundo caso (e a distância BC dada), não de AC.",
+   "C": "5/3 é o valor de AB no primeiro caso. A pergunta é a distância de A a C.",
+   "D": "Troca 10/3 por 5/3, que é a distância de A a B, e não a C.",
+   "E": "Falta o 10. O 5 é a distância AB no caso em que B fica no meio."
+  }
+ },
  "v53-25": {
   "resposta": "B",
   "motivos": {
@@ -240,6 +339,17 @@
    "E": "O peso que cede até lembra passividade, mas é uma só imagem, e nada no poema fala em prisão."
   },
   "em": "2026-12-28"
+ },
+ "v53-32": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "As canções do mundo “estão calados”, e o que se ouve é “silêncio que faz eco”. A música não faz ligação nenhuma.",
+   "B": "Não há claridade nem cor: o poema fala em “negrume circundante”.",
+   "C": "Nada é sólido no poema. O mundo “não tem sentido”, “é talvez” e nem isso se garante.",
+   "D": "As lembranças aparecem como algo a escolher e reverter dentro do faz de conta. A memória não corre livre.",
+   "E": "Certa. O eu convida: “Meu bem, façamos de conta”, e logo desfaz o próprio convite: “mas a conta não existe”. É um faz de conta sem propósito, num mundo sem sentido."
+  }
  },
  "v53-33": {
   "resposta": "C",
@@ -428,6 +538,28 @@
   },
   "em": "2026-12-28"
  },
+ "v53-50": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "No curto prazo a fertilidade aumenta, por causa das cinzas. E o solo sem sombra recebe mais sol, então a evaporação cresce.",
+   "B": "O calor não fertiliza o solo; quem faz isso são os minerais das cinzas. E o solo sem cobertura esquenta, não esfria.",
+   "C": "Certa. As cinzas devolvem minerais ao solo por pouco tempo. Sem a mata, animais e plantas perdem o habitat. E o solo exposto ao sol evapora mais água da chuva.",
+   "D": "Erra na causa da fertilidade, que vem das cinzas e não do calor. E a mata já estava derrubada antes do fogo, então a perda vem da remoção.",
+   "E": "Só o item III está certo. O ganho das cinzas dura pouco, porque a chuva leva os nutrientes, e tirar a mata reduz a diversidade de animais."
+  }
+ },
+ "v53-51": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Mostra crescimento constante. O inseto tem um esqueleto externo rígido, que não deixa o corpo crescer o tempo todo.",
+   "B": "Mostra crescimento contínuo e cada vez mais rápido, sem pausas entre as mudas.",
+   "C": "A curva em S é típica de animais que crescem sem parar até a fase adulta, como os mamíferos.",
+   "D": "Também é contínua, só que mais rápida no início. Faltam as paradas entre uma muda e outra.",
+   "E": "Certa. O esqueleto externo é rígido, e o inseto só aumenta de tamanho quando troca de casca, nas mudas. Entre uma muda e outra o tamanho fica parado, e o gráfico sobe em degraus até o adulto."
+  }
+ },
  "v53-52": {
   "resposta": "A",
   "motivos": {
@@ -615,6 +747,17 @@
   },
   "em": "2026-12-28"
  },
+ "v53-69": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Com 0,5 h, o módulo iria a 24.000 km/h, quatro vezes a velocidade de uma órbita circular a essa altura.",
+   "B": "Certa. O raio da órbita é 1.740 + 260 = 2.000 km. T² = 4π²r³/(GM) = 36 · 8 × 10⁹ / (7,2 × 10¹⁰) = 4, então T = 2 h.",
+   "C": "4 é o valor de T², em h². Falta tirar a raiz.",
+   "D": "É quatro vezes o valor certo. Para T = 8 h, o raio da órbita teria de ser cerca de 5.000 km.",
+   "E": "É muito mais do que o período de uma órbita tão baixa. Nesse caso o raio seria de mais de 21 mil km."
+  }
+ },
  "v53-70": {
   "resposta": "A",
   "motivos": {
@@ -625,6 +768,17 @@
    "E": "kg·m²/s³ é a unidade de potência, energia dividida por tempo. Aqui se divide pela frequência."
   },
   "em": "2026-12-28"
+ },
+ "v53-71": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. No gráfico, d = 1 m dá L = 40 dB. Então log(4π/λ) = 2, 12/λ = 100 e λ = 0,12 m. A frequência é c/λ = 3 × 10⁸/0,12 = 2,5 × 10⁹ Hz.",
+   "B": "Com 5 GHz, o comprimento de onda seria 0,06 m, e a perda a 1 m seria de 46 dB, não de 40.",
+   "C": "12 aparece na conta como 4π, e 0,12 m é o comprimento de onda. Nenhum dos dois é a frequência.",
+   "D": "40 é a perda em dB a 1 m, e não a frequência.",
+   "E": "100 é o valor de 4πd/λ para d = 1 m. Ainda falta achar λ e calcular c/λ."
+  }
  },
  "v53-72": {
   "resposta": "D",
@@ -648,6 +802,17 @@
   },
   "em": "2026-12-28"
  },
+ "v53-74": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Com 30 N/m, o elástico esticado 20 m guarda só 6.000 J. A pessoa chega com 36.000 J e bate no chão.",
+   "B": "Com 80 N/m, o elástico guarda 16.000 J em 20 m, menos da metade do necessário.",
+   "C": "Esquece o 1/2 da energia elástica: 36.000/400 = 90. Com esse valor o elástico só segura metade da energia.",
+   "D": "Chega perto, mas ainda falta: em 20 m o elástico guarda 32.000 J, menos que 36.000 J.",
+   "E": "Certa. No limite, a pessoa para a 30 m, com o elástico esticado 30 − 10 = 20 m. Toda a energia da altura vira elástica: 120 · 10 · 30 = k · 20²/2, então k = 36.000/200 = 180 N/m."
+  }
+ },
  "v53-75": {
   "resposta": "D",
   "motivos": {
@@ -669,6 +834,28 @@
    "E": "5 × 10¹³ km exigiria 10⁻⁷ rad, resolução de um telescópio bem menor que a Terra."
   },
   "em": "2026-12-28"
+ },
+ "v53-77": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. A carga é positiva, então F_E segue o campo elétrico, para a direita. Pela regra da mão direita, o campo magnético dentro do solenoide também aponta para a direita. Com v entrando no papel e B para a direita, F_B aponta para baixo.",
+   "B": "F_E está certa, mas F_B está ao contrário. Seria para cima se a carga fosse negativa ou se a corrente se invertesse.",
+   "C": "Para carga positiva, F_E tem o sentido do campo E, para a direita. E F_B não pode ficar na direção do eixo, que é a do próprio campo magnético.",
+   "D": "F_B está na direção da velocidade. A força magnética é sempre perpendicular à velocidade.",
+   "E": "Erra as duas: F_E fica contra o campo elétrico, e F_B fica na direção da velocidade."
+  }
+ },
+ "v53-78": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "O pacote não anda para trás. Ele sai com a mesma velocidade do drone, para a frente.",
+   "B": "É o que veria alguém no próprio drone. Para quem está no solo, o pacote também avança enquanto cai.",
+   "C": "Uma reta inclinada só aconteceria sem a gravidade ou com a queda em velocidade constante.",
+   "D": "Certa. Na horizontal, o pacote mantém a velocidade do drone. Na vertical, cai cada vez mais rápido. A soma dos dois movimentos é uma parábola para a frente.",
+   "E": "A gravidade age desde o primeiro instante. O pacote não segue reto para depois cair, nem perde de repente a velocidade horizontal."
+  }
  },
  "v53-79": {
   "resposta": "C",
@@ -768,6 +955,17 @@
    "E": "A gentrificação está certa, mas não há união de cidades vizinhas no texto."
   },
   "em": "2026-12-28"
+ },
+ "v53-88": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. Os EUA já tinham levado sua embaixada para Jerusalém, em 2018, e apoiavam Israel sobre Golã. O Brasil seguiu essa linha, enquanto a maioria do Conselho de Segurança defende a desocupação e não reconhece Jerusalém como capital só de Israel.",
+   "B": "Os países árabes também se opõem à mudança da embaixada e à ocupação de Golã. O Brasil se afastou deles.",
+   "C": "É o inverso: os dois gestos favoreceram Israel e desagradaram aos palestinos.",
+   "D": "Troca os dois lados. O Brasil se aproximou dos EUA e se afastou da maioria do Conselho.",
+   "E": "O voto foi contra a devolução de Golã à Síria, ou seja, contra a posição síria."
+  }
  },
  "v53-89": {
   "resposta": "C",

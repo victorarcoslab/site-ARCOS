@@ -1,0 +1,397 @@
+{
+"v0-1": {
+"tema": "ling",
+"assunto": "Imperativo e norma-padrão",
+"dificuldade": "Média"
+},
+"v0-2": {
+"tema": "ling",
+"assunto": "Variação linguística",
+"dificuldade": "Média"
+},
+"v0-3": {
+"tema": "lit",
+"assunto": "Intertextualidade: Drummond e Agostinho",
+"dificuldade": "Média"
+},
+"v0-4": {
+"tema": "hum",
+"assunto": "Fotografia, vestígio e simulação",
+"dificuldade": "Média"
+},
+"v0-5": {
+"tema": "lit",
+"assunto": "Interpretação de poema",
+"dificuldade": "Fácil"
+},
+"v0-6": {
+"tema": "lit",
+"assunto": "Sentido e posição do adjetivo",
+"dificuldade": "Média"
+},
+"v0-7": {
+"tema": "his",
+"assunto": "Modernismo e identidade nacional",
+"dificuldade": "Média"
+},
+"v0-8": {
+"tema": "lit",
+"assunto": "Opúsculo Humanitário e educação",
+"dificuldade": "Difícil"
+},
+"v0-9": {
+"tema": "his",
+"assunto": "Abolicionismo",
+"dificuldade": "Fácil"
+},
+"v0-10": {
+"tema": "lit",
+"assunto": "Opúsculo Humanitário e escravidão",
+"dificuldade": "Média"
+},
+"v0-11": {
+"tema": "soc",
+"assunto": "Mais-valor absoluto e relativo",
+"dificuldade": "Média"
+},
+"v0-12": {
+"tema": "geo",
+"assunto": "Trabalho análogo à escravidão",
+"dificuldade": "Média"
+},
+"v0-13": {
+"tema": "dados",
+"assunto": "Leitura de tabela",
+"dificuldade": "Média"
+},
+"v0-14": {
+"tema": "lit",
+"assunto": "O Cortiço e Memórias de Martha",
+"dificuldade": "Média"
+},
+"v0-15": {
+"tema": "his",
+"assunto": "Transferência da Corte em 1808",
+"dificuldade": "Média"
+},
+"v0-16": {
+"tema": "lit",
+"assunto": "A paixão segundo G.H.",
+"dificuldade": "Difícil"
+},
+"v0-17": {
+"tema": "his",
+"assunto": "Sociedade de corte e Antigo Regime",
+"dificuldade": "Fácil"
+},
+"v0-18": {
+"tema": "ling",
+"assunto": "Mudança de sentido das palavras",
+"dificuldade": "Média"
+},
+"v0-19": {
+"tema": "ling",
+"assunto": "Metonímia",
+"dificuldade": "Média"
+},
+"v0-20": {
+"tema": "geo",
+"assunto": "Porto Rico e Estados Unidos",
+"dificuldade": "Média"
+},
+"v0-21": {
+"tema": "his",
+"assunto": "Mineração na América espanhola",
+"dificuldade": "Média"
+},
+"v0-22": {
+"tema": "ling",
+"assunto": "Linguagem figurada",
+"dificuldade": "Fácil"
+},
+"v0-24": {
+"tema": "his",
+"assunto": "Reino do Mali",
+"dificuldade": "Fácil"
+},
+"v0-25": {
+"tema": "his",
+"assunto": "Helenização do Egito",
+"dificuldade": "Média"
+},
+"v0-26": {
+"tema": "geo",
+"assunto": "Cartografia e memória cultural",
+"dificuldade": "Média"
+},
+"v0-27": {
+"tema": "lit",
+"assunto": "Geografia, de Sophia de Mello Breyner",
+"dificuldade": "Média"
+},
+"v0-28": {
+"tema": "geo",
+"assunto": "Oceanos e clima",
+"dificuldade": "Fácil"
+},
+"v0-29": {
+"tema": "eco",
+"assunto": "Mudanças climáticas e polinização",
+"dificuldade": "Fácil"
+},
+"v0-30": {
+"tema": "geo",
+"assunto": "Chuvas orográficas",
+"dificuldade": "Média"
+},
+"v0-31": {
+"tema": "geom",
+"assunto": "Tangente e inclinação",
+"dificuldade": "Média"
+},
+"v0-32": {
+"tema": "mat",
+"assunto": "Progressão geométrica",
+"dificuldade": "Média"
+},
+"v0-33": {
+"tema": "qui",
+"assunto": "Forças intermoleculares",
+"dificuldade": "Média"
+},
+"v0-34": {
+"tema": "mat",
+"assunto": "Função exponencial e paridade",
+"dificuldade": "Difícil"
+},
+"v0-35": {
+"tema": "ele",
+"assunto": "Circuitos e linearidade",
+"dificuldade": "Difícil"
+},
+"v0-36": {
+"tema": "fis",
+"assunto": "Energia e impacto ambiental",
+"dificuldade": "Fácil"
+},
+"v0-37": {
+"tema": "ele",
+"assunto": "Potência elétrica e custo",
+"dificuldade": "Média"
+},
+"v0-38": {
+"tema": "qui",
+"assunto": "Forças intermoleculares e volatilidade",
+"dificuldade": "Média"
+},
+"v0-39": {
+"tema": "qui",
+"assunto": "Estequiometria e densidade",
+"dificuldade": "Média"
+},
+"v0-40": {
+"tema": "qui",
+"assunto": "Combustão e oxidação",
+"dificuldade": "Fácil"
+},
+"v0-41": {
+"tema": "qui",
+"assunto": "Calor e combustão",
+"dificuldade": "Fácil"
+},
+"v0-42": {
+"tema": "fis",
+"assunto": "Energia nuclear e proporção",
+"dificuldade": "Difícil"
+},
+"v0-43": {
+"tema": "his",
+"assunto": "Fim do nazismo",
+"dificuldade": "Média"
+},
+"v0-44": {
+"tema": "geo",
+"assunto": "Insegurança alimentar",
+"dificuldade": "Difícil"
+},
+"v0-45": {
+"tema": "eco",
+"assunto": "Eutrofização",
+"dificuldade": "Fácil"
+},
+"v0-46": {
+"tema": "qui",
+"assunto": "Tensão superficial e surfactantes",
+"dificuldade": "Média"
+},
+"v0-47": {
+"tema": "bio",
+"assunto": "Respiração e fotossíntese",
+"dificuldade": "Fácil"
+},
+"v0-48": {
+"tema": "eco",
+"assunto": "Desmatamento e malária",
+"dificuldade": "Média"
+},
+"v0-49": {
+"tema": "geo",
+"assunto": "Soluções baseadas na natureza",
+"dificuldade": "Fácil"
+},
+"v0-50": {
+"tema": "geo",
+"assunto": "Intemperismo físico",
+"dificuldade": "Fácil"
+},
+"v0-51": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
+"dificuldade": "Média"
+},
+"v0-52": {
+"tema": "ing",
+"assunto": "Metáfora",
+"dificuldade": "Fácil"
+},
+"v0-53": {
+"tema": "ing",
+"assunto": "Vocabulário em contexto",
+"dificuldade": "Fácil"
+},
+"v0-54": {
+"tema": "fis",
+"assunto": "Método científico",
+"dificuldade": "Média"
+},
+"v0-55": {
+"tema": "qui",
+"assunto": "Tabela periódica",
+"dificuldade": "Média"
+},
+"v0-56": {
+"tema": "fis",
+"assunto": "Nebulosas e luz",
+"dificuldade": "Fácil"
+},
+"v0-57": {
+"tema": "hum",
+"assunto": "Literatura e pintura",
+"dificuldade": "Difícil"
+},
+"v0-58": {
+"tema": "bio",
+"assunto": "Citoesqueleto e camuflagem",
+"dificuldade": "Difícil"
+},
+"v0-59": {
+"tema": "prob",
+"assunto": "Combinatória",
+"dificuldade": "Difícil"
+},
+"v0-60": {
+"tema": "gen",
+"assunto": "Clonagem",
+"dificuldade": "Média"
+},
+"v0-61": {
+"tema": "gen",
+"assunto": "Herança autossômica dominante",
+"dificuldade": "Média"
+},
+"v0-62": {
+"tema": "dados",
+"assunto": "Leitura de gráfico: espirometria",
+"dificuldade": "Média"
+},
+"v0-63": {
+"tema": "bio",
+"assunto": "Resistência bacteriana e seleção natural",
+"dificuldade": "Média"
+},
+"v0-64": {
+"tema": "gen",
+"assunto": "Ciclo celular e câncer",
+"dificuldade": "Média"
+},
+"v0-65": {
+"tema": "qui",
+"assunto": "Ligações e interações químicas",
+"dificuldade": "Fácil"
+},
+"v0-66": {
+"tema": "qui",
+"assunto": "Equilíbrio químico",
+"dificuldade": "Média"
+},
+"v0-67": {
+"tema": "prob",
+"assunto": "Combinatória e simetria",
+"dificuldade": "Difícil"
+},
+"v0-68": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
+"dificuldade": "Média"
+},
+"v0-69": {
+"tema": "ing",
+"assunto": "Método de pesquisa",
+"dificuldade": "Média"
+},
+"v0-70": {
+"tema": "ing",
+"assunto": "Ideia central",
+"dificuldade": "Fácil"
+},
+"v0-71": {
+"tema": "hum",
+"assunto": "Arte: Antiguidade e Renascimento",
+"dificuldade": "Difícil"
+},
+"v0-72": {
+"tema": "soc",
+"assunto": "Mídia e padrões corporais",
+"dificuldade": "Fácil"
+},
+"v0-73": {
+"tema": "fis",
+"assunto": "Energia mecânica e atrito",
+"dificuldade": "Média"
+},
+"v0-74": {
+"tema": "fis",
+"assunto": "Força centrípeta",
+"dificuldade": "Média"
+},
+"v0-75": {
+"tema": "fis",
+"assunto": "Calorimetria e mudança de estado",
+"dificuldade": "Média"
+},
+"v0-76": {
+"tema": "lit",
+"assunto": "Festas e cultura popular",
+"dificuldade": "Média"
+},
+"v0-77": {
+"tema": "bio",
+"assunto": "Sistema nervoso autônomo",
+"dificuldade": "Média"
+},
+"v0-78": {
+"tema": "lit",
+"assunto": "Gênero e violência em Balada de amor ao vento",
+"dificuldade": "Fácil"
+},
+"v0-79": {
+"tema": "lit",
+"assunto": "Dupla consciência e masculinidade",
+"dificuldade": "Difícil"
+},
+"v0-80": {
+"tema": "lit",
+"assunto": "Enumeração e efeito de sentido",
+"dificuldade": "Média"
+}
+}

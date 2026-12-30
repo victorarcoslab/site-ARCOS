@@ -15,6 +15,7 @@ const PROVAS={
  enem:{nome:'ENEM',banca:/^ENEM/,n:40,ritmo:[630,180],enem:true,pesos:Object.fromEntries(ENEM.map(g=>[g,1]))},
  fgv:{nome:'FGV São Paulo',banca:/^FGV.*Paulo/,n:30,ritmo:[210,60],materias:FGV,pesos:{'Matemática':1,'Português':1,'Inglês':1,'Ciências Humanas':1}},
  insper:{nome:'Insper',banca:/^Insper/,n:30,minutos:105,materias:MATERIAS},
+ einstein:{nome:'Einstein',banca:/^Einstein/,n:30,minutos:105,materias:MATERIAS},
  'puc-campinas':{nome:'PUC-Campinas',banca:/^PUC-Campinas/,n:20,minutos:70,materias:MATERIAS},
  'concurso-0':{nome:'Câmara de SP · Arquitetura',trilha:0,n:30,ritmo:[300,100],pesos:{'Português':30,'Raciocínio lógico e matemático':20,'Conhecimentos específicos':50}},
  'concurso-2':{nome:'CDHU · Arquiteto I',trilha:2,n:30,ritmo:[240,70],pesos:{'Português':15,'Matemática':10,'Lógica':5,'Conhecimentos específicos':40}},
@@ -90,9 +91,9 @@ function gerar(quantas,antes){
  const inicio=proximoSabado()
  for(let s=0;s<quantas;s++){
   const semana=iso(inicio+7*s)
-  if(dados.semanas[semana])continue
-  const nova={}
+  const nova=dados.semanas[semana]||{}
   for(const [id,p] of Object.entries(PROVAS)){
+   if(nova[id])continue // prova nova entra nos sábados que faltam, sem mexer nas outras
    const usos=new Map()
    for(const x of Object.values(dados.semanas))for(const [,ids] of x[id]||[])for(const i of ids)usos.set(i,(usos.get(i)||0)+1)
    const grupos={}

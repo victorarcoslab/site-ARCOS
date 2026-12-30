@@ -1,0 +1,871 @@
+{
+"v0-1": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "“Volta” e “vem” são formas de “tu”. Com “você”, a norma pede “volte” e “venha”.",
+"B": "“Lembra” e “olha” são formas de “tu”. Com “você”, seriam “lembre” e “olhe”.",
+"C": "“Olha”, “dá” e “vem” são formas de “tu”. Com “você”, seriam “olhe”, “dê” e “venha”.",
+"D": "“Vai” é forma de “tu”. Com “você”, a norma pede “vá, se você precisa ir”.",
+"E": "Certa. “Não vá” é o imperativo negativo de “você”, tirado do presente do subjuntivo, como manda a norma-padrão."
+}
+},
+"v0-2": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Misturar “tu” e “você” é resultado da variação natural da língua, que muda conforme a região, o grupo social e a situação.",
+"B": "O “tu” não é formal no Brasil: ele aparece em conversas do dia a dia em muitas regiões, muitas vezes com verbo na terceira pessoa.",
+"C": "A norma-padrão pede uniformidade de tratamento. Ela não aprova a mistura só por o texto ser artístico.",
+"D": "O fenômeno é de pronomes e concordância, ou seja, gramatical, e não de som.",
+"E": "Algumas formas se simplificaram, mas os verbos continuam a variar: “eu canto”, “nós cantamos”."
+}
+},
+"v0-3": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "É coerente: para Agostinho, o passado existe no presente como memória, sem a coisa em si.",
+"B": "É coerente: a memória é “o presente do passado”, e o eu lírico diz que nunca esquecerá.",
+"C": "É coerente: “nunca me esquecerei” projeta a pedra para o futuro, e a memória a mantém presente.",
+"D": "Certa. É a que não combina: para Agostinho, o passado não perdura como fato. O que fica é a memória, não a pedra sem mudanças.",
+"E": "É coerente: ele lembra uma pedra que já não está diante dos olhos."
+}
+},
+"v0-4": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "A segunda imagem não é registro do real, porque o encontro nunca aconteceu.",
+"B": "É a presença diante da câmera que dá à foto o caráter de vestígio. E uma imagem gerada por IA não prova nada.",
+"C": "Certa. Na foto antiga, a pose foi montada, mas os corpos estavam ali. Na imagem de IA, o encontro foi fabricado sem ter ocorrido.",
+"D": "O modo de produção muda tudo: uma registra algo que existiu e a outra simula.",
+"E": "Mesmo posada, a foto mantém o vínculo com a cena. E ser gerada por algoritmo não a torna objetiva."
+}
+},
+"v0-5": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "O poema não descreve o lugar do exílio nem o compara com o Rio.",
+"B": "Os cheiros são “conhecidos”, lembrados com afeto. Não há queixa.",
+"C": "Certa. O título é “Exílio”, e o verso “eles vivem minha vida” mostra que outros vivem, na casa dele, a vida que ele perdeu.",
+"D": "Ele lembra muito bem os cheiros, os móveis e as árvores.",
+"E": "As pessoas continuam em Ipanema. Só ele está longe."
+}
+},
+"v0-6": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "O deslocamento cria diferença entre o que foi e o que é, não semelhança.",
+"B": "O calor não é tratado como incômodo: ele faz parte da lembrança boa da casa.",
+"C": "A “tarde quente” também pertence à cena da casa, e a realidade lembrada é conhecida, não desconhecida.",
+"D": "O poema não opõe vida e morte, e sim a casa e o exílio.",
+"E": "Certa. Na “sombra quente”, o calor é do aconchego da casa. Na “sombra da tarde quente”, depois de “eles vivem minha vida”, a sombra perde o calor e marca a dor de estar longe."
+}
+},
+"v0-7": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto diz que os modernistas seguiam “na órbita” dos partidos oligárquicos até 1930.",
+"B": "Quem “foi ao povo” foram os intelectuais, e não os políticos oligárquicos.",
+"C": "O texto não atribui à renovação cultural uma revolução na sociedade.",
+"D": "O projeto nacional estava no centro: os modernistas queriam “construir a Cultura Nacional”.",
+"E": "Certa. Eles buscavam nas manifestações populares a matéria-prima para “construir a Cultura Nacional”."
+}
+},
+"v0-8": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "A obra de Nísia Floresta não narra a luta de escravizados nem propõe a educação como insurgência.",
+"B": "A autora argumenta, não narra a vida de personagens. E não coloca as mulheres negras escravizadas no centro do direito à educação.",
+"C": "Ela critica o atraso da educação herdada de Portugal, que não era seu modelo.",
+"D": "Certa. O excerto trata de escravizados que usavam a leitura para lutar pela liberdade. Já o Opúsculo defende a educação de mulheres brancas e indígenas, sem ligar isso à abolição.",
+"E": "A obra não apoia o letramento informal dos escravizados nem é um manifesto abolicionista."
+}
+},
+"v0-9": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "Nabuco combate a escravidão e não propõe ampliá-la.",
+"B": "Ele diz que o país seria o último do mundo “se não tivesse” esse partido. Logo, o partido existia.",
+"C": "Para ele, prestígio e dinheiro não decidem a questão nem justificam a escravidão.",
+"D": "Ele afirma que a luta “há de prolongar-se muito”.",
+"E": "Certa. A luta será longa, mas “o desenlace não é duvidoso”: a escravidão vai acabar."
+}
+},
+"v0-10": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "O trecho fala do convívio em casa com a escravidão, não de ensino formal nem de abrir escolas.",
+"B": "A Igreja não é citada, e a autora lamenta os castigos físicos.",
+"C": "Ela critica os maus exemplos trazidos pela escravidão, mas não atribui ao Império a formação das crianças.",
+"D": "O tráfico não aparece no trecho, e a autora ainda chama os escravizados de “infeliz raça, desmoralizada pelo cativeiro”.",
+"E": "Certa. A menina se acostuma ao “espetáculo afligidor” e chega a maltratar a ama. A autora mostra como a escravidão deforma quem cresce perto dela."
+}
+},
+"v0-11": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Prolongar o tempo de trabalho gera mais-valor absoluto. O relativo vem do aumento de produtividade.",
+"B": "Certa. Para Marx, estender a jornada além do tempo necessário para pagar o salário gera mais-valor absoluto. É o que a jornada 6x1 preserva.",
+"C": "A escala 6x1 não muda a técnica de produção. Ela só mantém mais dias de trabalho.",
+"D": "A descrição é a do mais-valor absoluto, mas o nome dado é o do relativo.",
+"E": "A folga não elimina a exploração: o trabalhador segue produzindo mais do que recebe."
+}
+},
+"v0-12": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "A lei brasileira pune o empregador: é crime previsto no artigo 149 do Código Penal.",
+"B": "O cultivo de café é atividade rural, e a questão trata do meio urbano.",
+"C": "Certa. As obras lideram os resgates. Com desemprego e informalidade, trabalhadores aceitam condições degradantes nas cidades.",
+"D": "Concentração de terras e isolamento explicam casos no campo, não nas cidades.",
+"E": "É a desigualdade que empurra as pessoas para esse trabalho, e não sua redução."
+}
+},
+"v0-13": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "No Nordeste, as mulheres ganham 2.081, e os homens pretos ou pardos, 2.044. No Sudeste e no Sul também não se confirma.",
+"B": "2.790 ÷ 3.529 é cerca de 79%, não 90%.",
+"C": "São três regiões acima de 2.790: Sudeste, Sul e Centro-Oeste.",
+"D": "Certa. Entre brancos, a diferença é 4.644 – 3.529 = 1.115. Entre pretos ou pardos, é 2.680 – 2.146 = 534.",
+"E": "2.262 ÷ 5.109 é cerca de 44%, menos que a metade."
+}
+},
+"v0-14": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Pombinha é vista de fora, querida e integrada ao cortiço. Martha narra em primeira pessoa o que sente e estranha aquele lugar, do qual quer sair.",
+"B": "Em Martha, a fragilidade vem ligada ao sofrimento vivido e contado por ela, não a um destino biológico.",
+"C": "A autora mostra a pobreza e a sujeira do cortiço. Há, sim, preocupação social.",
+"D": "O trecho não nega reflexão a Pombinha, e Martha ainda está presa ao meio em que vive.",
+"E": "As duas são meninas frágeis em um cortiço, o que torna a comparação bem visível."
+}
+},
+"v0-15": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto fala em “internalização do capital nativo”, isto é, capital que ficou no país.",
+"B": "1808 marcou a quebra do “exclusivo colonial”, o monopólio português.",
+"C": "Certa. O Rio virou “o mais importante entreposto comercial” do Centro-Sul, e a presença de diplomatas e comerciantes trouxe “novos padrões” de consumo.",
+"D": "O texto fala em ponto de atração da população e em deslocamento de pessoas o ano todo.",
+"E": "As delegações diplomáticas aparecem como novos consumidores. Não há medidas de proteção contra elas."
+}
+},
+"v0-16": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "O romance é introspectivo, mas trata também da relação entre patroa e empregada. A bandeira reforça essa leitura.",
+"B": "Certa. A porta do quarto da empregada leva G.H. a encarar o que ela não via em sua própria casa. A bandeira liga essa descoberta às relações de privilégio e servilismo do país.",
+"C": "A cena mostra só G.H. diante da porta. Ela não evidencia uma relação violenta com a ex-empregada.",
+"D": "O livro expõe a distância entre as duas, não a atenua. O diretor também não a suaviza.",
+"E": "A alternativa repete o preconceito contra o quarto. E, no livro, o “império” não é apresentado como sendo o Brasil."
+}
+},
+"v0-17": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto fala da corte, e não de templos. O protestantismo, aliás, evitava muitos ornamentos.",
+"B": "Certa. “O ócio, um serviço, e o trabalho honesto, a mais mesquinha forma de degradação”: não trabalhar era sinal de nobreza.",
+"C": "O trabalho honesto era visto como degradação, o contrário do que diz a alternativa.",
+"D": "A vida na corte tinha regras rígidas. O prazer era “um dever”.",
+"E": "A corte valorizava a frivolidade e a “exótica inutilidade”, não o despojamento."
+}
+},
+"v0-18": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "A forma vem do latim, mas o sentido atual veio de um fato histórico, não de mudanças na forma da palavra.",
+"B": "Certa. Os soldados que voltaram de Canudos se instalaram no Morro da Providência, rebatizado Morro da Favela. Daí a palavra passou a nomear esse tipo de lugar.",
+"C": "O pouco valor da semente explica a expressão “às favas”, não o sentido de favela.",
+"D": "O que deu nome ao morro foi a árvore em si, e não o seu nome científico em latim.",
+"E": "A palavra já existia como nome da árvore, bem antes de designar moradias."
+}
+},
+"v0-19": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O nome da árvore passou para o morro em que ela estava, por proximidade, o que é metonímia. Depois se estendeu a todos os lugares parecidos.",
+"B": "Não houve redução, e a passagem não se deu por semelhança, como na metáfora.",
+"C": "Eufemismo suaviza algo desagradável, e não foi isso que ocorreu.",
+"D": "Hipérbole é exagero, sem relação com esse processo.",
+"E": "Antítese opõe ideias contrárias, o que não aparece aqui."
+}
+},
+"v0-20": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Porto Rico não ficou independente: passou da Espanha para os Estados Unidos em 1898.",
+"B": "O maior grupo de origem latino-americana nos Estados Unidos é o mexicano.",
+"C": "Certa. A ilha pertence aos Estados Unidos, e quem nasce lá é cidadão americano, mas os moradores não votam para presidente.",
+"D": "Porto Rico não é um Estado soberano e não é membro da CELAC.",
+"E": "Porto Rico é território dos próprios Estados Unidos. A relação é de subordinação política, não a de um país dependente que recebe uma base."
+}
+},
+"v0-21": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O quadro mostra que o México combinou técnica, trabalho misto, capital privado e redes de comércio, enquanto Potosí tinha custos altos e veios esgotados.",
+"B": "O trabalho compulsório continuou nos Andes: o quadro cita a mita e a “persistência da coerção laboral”.",
+"C": "A técnica da amálgama foi mantida em Potosí. A queda veio do mercúrio caro e do esgotamento dos veios.",
+"D": "O México cresceu no mesmo período, então o sistema colonial não entrou em colapso.",
+"E": "O quadro mostra o contrário: a organização do trabalho e do capital fez diferença."
+}
+},
+"v0-22": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "O minério não se funde. A água entre os grãos só reduz o atrito.",
+"B": "Não há mudança de estado físico. Os grãos continuam sólidos.",
+"C": "O minério não se dissolve na água, e “transforma em líquido” não é um termo técnico exato.",
+"D": "Nada evapora nem condensa no fenômeno descrito.",
+"E": "Certa. O minério continua sólido e só se move como se fosse líquido. O título usa uma imagem, e não o sentido exato."
+}
+},
+"v0-24": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Havia agricultura, pastoreio, pesca e comércio de ouro. O mansa controlava as minas e as redes de comércio.",
+"B": "O texto mostra riqueza circulando por rotas longas, até a Europa e o Oriente Médio.",
+"C": "O poder era do mansa, e o comércio atravessava o Saara.",
+"D": "A riqueza era concentrada: só os mais ricos compravam os produtos das caravanas.",
+"E": "O domínio era extenso e centralizado no mansa, e a maior riqueza vinha do ouro."
+}
+},
+"v0-25": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Os deuses egípcios não foram trocados: foram associados aos gregos, como Ísis e Hórus.",
+"B": "A mistura servia também à dinastia ptolomaica, que precisava ser aceita por gregos e egípcios.",
+"C": "Certa. Serápis lembrava Osíris para os egípcios e Zeus para os gregos. Um mesmo culto aproximava os dois povos.",
+"D": "Houve mudança: surgiram novas formas de representar e de cultuar os deuses.",
+"E": "Ísis ganhou túnica grega, mas continuou sendo a deusa-mãe. Seus atributos não se perderam."
+}
+},
+"v0-26": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "A lukasa é do povo Luba, da África Central, sem ligação com a cartografia clássica.",
+"B": "Ela não usa escala nem projeção. A leitura depende de quem conta a história.",
+"C": "O texto fala de lagos, árvores e caminhos por terra, não de rotas marítimas ou ilhas.",
+"D": "Não há relação com a cartografia grega.",
+"E": "Certa. A tábua guarda lugares, caminhos e histórias do reino e serve para ensinar os iniciados: é mapa e memória ao mesmo tempo."
+}
+},
+"v0-27": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O poema opõe a “sordidez do mundo” à “limpidez da terra”. A clareza da natureza serve de medida para denunciar a escuridão do regime.",
+"B": "A paisagem não é um delírio isolado: ela responde à “sordidez do mundo”.",
+"C": "A autora foi crítica da ditadura e não celebra a expansão portuguesa.",
+"D": "A natureza não é fuga da história. É dela que vem a crítica.",
+"E": "Os poemas não descrevem tradições rurais nem saudade do campo."
+}
+},
+"v0-28": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "A água tem calor específico maior que o dos continentes e, por isso, absorve muito calor.",
+"B": "Corais e algas sofrem com as ondas de calor. Não conseguem neutralizá-las.",
+"C": "Certa. Os oceanos absorvem grande parte do calor e do CO₂ em excesso. Sem eles, o planeta já estaria mais quente.",
+"D": "A capacidade é grande, mas tem limite. A água já aquece e fica mais ácida.",
+"E": "As cidades costeiras seguem ameaçadas pela elevação do mar, mesmo com obras."
+}
+},
+"v0-29": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "Não há seleção artificial. A floração se adianta por causa da temperatura, e o CO₂ não inibe a fotossíntese.",
+"B": "Esses lugares já têm espécies nativas, então há competição, e a adaptação não é imediata.",
+"C": "Plantas de clima temperado são muito sensíveis ao aquecimento, como diz o próprio texto.",
+"D": "Em altitudes maiores, a pressão e a quantidade de oxigênio são menores.",
+"E": "Certa. Se a flor abre antes de o polinizador chegar, há menos polinização e, com isso, menos sementes e frutos."
+}
+},
+"v0-30": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "O litoral norte tem a Serra do Mar junto ao mar e planícies estreitas. O valor de 1.758 mm está no lado protegido do vento.",
+"B": "Está invertido: barlavento, o lado que recebe o vento, é o mais úmido.",
+"C": "Na figura, os ventos predominantes vêm de sudeste (SE), não de oeste.",
+"D": "Os totais vão de 1.758 a 4.371,7 mm por ano, valores altos, sem sinal de seca intensa.",
+"E": "Certa. O ar úmido do mar sobe a encosta, esfria e chove. Por isso os maiores volumes estão no topo e no lado de barlavento."
+}
+},
+"v0-31": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "0,44 m é bem menos que a diferença entre 2,82 m e 1,06 m.",
+"B": "1,06 m é a altura que o telhado já tinha.",
+"C": "Certa. A cumeeira fica no meio, a 6 m da parede. Antes: 0,176 × 6 = 1,056 m. Depois: 0,47 × 6 = 2,82 m. A diferença é de cerca de 1,76 m.",
+"D": "2,82 m é a nova altura total. Falta descontar a altura anterior.",
+"E": "2,94 m passa até da altura total do novo telhado."
+}
+},
+"v0-32": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Com duas vitórias, a maior soma perto disso é 729 + 243 = 972, e nenhuma dupla dá 820.",
+"B": "729 + 81 + 9 = 819. Ainda falta 1 ponto.",
+"C": "Certa. As rodadas valem 1, 3, 9, 27, 81, 243, 729… e 820 = 729 + 81 + 9 + 1. São quatro vitórias.",
+"D": "A soma de potências de 3 diferentes é única: 820 usa quatro delas, não cinco.",
+"E": "Seis vitórias exigiriam outra combinação, e não há outra que dê 820."
+}
+},
+"v0-33": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. A transflutrina tem só um anel aromático e é mais compacta. Com menos área de contato, as forças de London são mais fracas, e ela evapora mais fácil.",
+"B": "O enunciado diz que as duas são piretroides, da mesma família.",
+"C": "Se as interações entre as moléculas fossem mais fortes, ela seria menos volátil.",
+"D": "A molécula é pouco polar e quase não interage com a água. A volatilidade não vem do vapor do ar.",
+"E": "O texto não fala em dose menor. Ele trata da volatilidade."
+}
+},
+"v0-34": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Com C = 1, f(0) = 1, mas f nunca vale zero: numerador e denominador são sempre positivos.",
+"B": "Certa. f(0) = (2 + C)/(3C), que vale 1 quando C = 1. E x só aparece ao quadrado, então f(x) = f(−x) para todo x.",
+"C": "Como x aparece ao quadrado, f(x) e f(−x) são sempre iguais. Nunca f(x) < f(−x).",
+"D": "f(1) é positivo, porque exponenciais e C são positivos.",
+"E": "f(1) não pode ser zero, e f(x) = f(−x) para todo x."
+}
+},
+"v0-35": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Em um circuito de resistores, as tensões são lineares: x = –c₁/3 + 2c₂/3 e y = 11c₁/15 – c₂/15. Com (2, 1), x = 0 e y = 1,4. Então 5(x + y) = 7.",
+"B": "10 exigiria x + y = 2, e a soma dá 1,4.",
+"C": "1 exigiria x + y = 0,2, valor que não segue das duas medidas.",
+"D": "5 exigiria x + y = 1, menos que o 1,4 obtido.",
+"E": "2 exigiria x + y = 0,4, também diferente de 1,4."
+}
+},
+"v0-36": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "O carro troca energia com o ambiente, e fabricar e carregar a bateria também gera emissões.",
+"B": "Certa. Se a eletricidade vem do carvão, a poluição só sai da cidade e vai para a usina. O ganho depende da fonte de energia.",
+"C": "O aquecimento global vem sobretudo dos gases de efeito estufa, não do calor dos motores.",
+"D": "A bateria tem metais e compostos tóxicos, que não viram energia mecânica. Ela precisa de descarte próprio.",
+"E": "Com tensão maior, a corrente é menor para a mesma potência, e as perdas por calor caem."
+}
+},
+"v0-37": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O elétrico usa 32 kW por 20 h ao mês: 640 kWh, ou R$ 512. A gasolina custa R$ 1.000. Em 60 meses, a economia é de R$ 29.280. Faltam R$ 10.720 para cobrir os R$ 40.000 a mais, e R$ 11.000 bastam.",
+"B": "Com R$ 8.000 de bônus, o elétrico ainda sairia R$ 2.720 mais caro.",
+"C": "Com R$ 5.000 de bônus, o elétrico ainda sairia R$ 5.720 mais caro.",
+"D": "Sem bônus, a economia de R$ 29.280 não cobre os R$ 40.000 de diferença no preço.",
+"E": "Com um bônus acima de R$ 10.720, o elétrico passa a valer a pena."
+}
+},
+"v0-38": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Menos carbonos costuma significar maior volatilidade. Isso não explica a dificuldade de evaporar.",
+"B": "Certa. O grupo OH do etanol forma ligações de hidrogênio, que prendem as moléculas. No frio, pouco etanol vira vapor.",
+"C": "O etanol não sofre redução no motor. Ele é oxidado na combustão.",
+"D": "O poder calorífico mede a energia liberada na queima, não a facilidade de evaporar.",
+"E": "A densidade não determina a pressão de vapor. Quem a determina são as forças entre as moléculas."
+}
+},
+"v0-39": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Em 1,3 h, o motor gastaria só cerca de 308 mol dos 790 mol do tanque.",
+"B": "Certa. 46 L × 0,79 = 36,34 kg, ou 790 mol. O motor gasta 1,25 × 10⁻³ × 3.160 = 3,95 mol por minuto. São 200 min, cerca de 3,3 h.",
+"C": "Em 4,4 h, seriam necessários cerca de 1.043 mol, mais do que cabe no tanque.",
+"D": "Em 5,4 h, seriam necessários cerca de 1.280 mol.",
+"E": "6,6 h é o dobro do tempo correto."
+}
+},
+"v0-40": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "A combustão libera calor, é exotérmica, e não é uma decomposição.",
+"B": "Na combustão, o combustível é oxidado, não reduzido. Quem se reduz é o oxigênio.",
+"C": "Certa. O combustível reage com o oxigênio e forma outras substâncias, como CO₂ e água. A massa “some” porque os produtos são gases.",
+"D": "A combustão de um combustível orgânico não é um equilíbrio que vai e volta.",
+"E": "A massa total se conserva, como mostrou Lavoisier. A energia liberada não vem de perda de massa."
+}
+},
+"v0-41": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "A queima do álcool libera calor, ou seja, é exotérmica.",
+"B": "A combustão produz a chama. Ela não a consome.",
+"C": "Certa. A água do papel absorve o calor para esquentar e evaporar. Assim, o papel não chega à temperatura em que pega fogo.",
+"D": "A água não reage com a celulose do papel nessas condições.",
+"E": "A velocidade depende da reação. O álcool queima rápido, tanto que se vê a chama."
+}
+},
+"v0-42": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "A bola de fogo chega a 1 km, e esse ponto está a 11 km. Ele fica na zona de danos leves.",
+"B": "2 km é o raio da energia de referência. Com 8 vezes mais energia, a destruição total vai a 4 km.",
+"C": "Certa. E = 0,08 kg × 9 × 10¹⁶ = 7,2 × 10¹⁵ J, 8 vezes a referência. Os raios dobram, porque ∛8 = 2. A bola de fogo vai a 1 km, e o Dubai Mall está a 0,4 km.",
+"D": "Os danos por calor vão a 10 km, e Port Rashid está a 8,2 km. Haveria queimaduras.",
+"E": "Os danos leves vão de 10 a 20 km, e o Jumeirah Burj Al Arab, a 11 km, está nessa faixa."
+}
+},
+"v0-43": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto não fala de falta de interesse pelos rumos do país, e sim do sumiço do nazismo.",
+"B": "O texto cita “cumplicidade generalizada nos crimes do regime”, e não ampla oposição.",
+"C": "É o contrário: houve controle, doutrinação e cumplicidade durante doze anos.",
+"D": "O nazismo sumiu quando as tropas chegaram. Não se fala em campanhas de convencimento.",
+"E": "Certa. “O nazismo sumiu quando as forças aliadas ocuparam as cidades”: a população deixou de se ligar ao regime assim que ele caiu."
+}
+},
+"v0-44": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. No gráfico, a agricultura do Irã ganha peso no PIB desde cerca de 2010, e o país importa só 36,6% dos cereais. É a única que combina com os dados.",
+"B": "A participação da agricultura no PIB do Egito caiu, e a subnutrição está perto de 5%, não de 7%.",
+"C": "Só a Líbia passa de 90%. A Argélia importa 73,8%, e a Tunísia, 65,4%.",
+"D": "Só o Iraque importa 50%. O Iêmen importa 92,8%, e a Jordânia, 100%.",
+"E": "O Iêmen tem cerca de 40% da população subnutrida, a maior taxa do gráfico, e seu setor agrícola encolheu."
+}
+},
+"v0-45": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O excesso de nitrogênio alimenta algas. Quando elas morrem, bactérias as decompõem e gastam o oxigênio da água, o que cria as zonas mortas.",
+"B": "O escoamento leva os poluentes para rios e mares. Ele aumenta o impacto.",
+"C": "Espalhar por drones não retira o excesso de nitrogênio do ambiente.",
+"D": "O aumento da produção não é o dano aos biomas que o enunciado pede.",
+"E": "O nitrogênio chega, sim, ao solo e à água, por lixiviação e escoamento. É assim que as algas aumentam."
+}
+},
+"v0-46": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "O surfactante não destrói a cera. Ele atua por atração entre moléculas, sem reação química.",
+"B": "Ele reduz a tensão superficial, e não cria ligações covalentes com a folha.",
+"C": "Certa. Uma parte da molécula se liga à água e a outra, à cera. Isso baixa a tensão superficial, e a gota se espalha, como na figura 1.",
+"D": "Uma folha ainda mais hidrofóbica repeliria mais a gota.",
+"E": "O efeito vem das interações na superfície, não de uma mudança na densidade."
+}
+},
+"v0-47": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Plantas também respiram. Não é preciso supor contaminação para explicar o CO₂.",
+"B": "Certa. No escuro não há fotossíntese para consumir CO₂, mas a respiração continua. O gás se acumula, acidifica a água e o indicador fica amarelo.",
+"C": "A água tem oxigênio dissolvido, e a planta aquática respira normalmente com ele.",
+"D": "O ciclo de Calvin não funciona ao contrário para degradar glicose.",
+"E": "Todas as células vivas respiram, inclusive as das folhas."
+}
+},
+"v0-48": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "O Plasmodium não vive no solo. O mosquito o recebe ao picar uma pessoa infectada.",
+"B": "A floresta densa é mais fresca e úmida. As bordas desmatadas é que são mais quentes.",
+"C": "Muitas doenças passam por vetores, como a malária, sem contato direto com o animal.",
+"D": "Certa. Com a mata íntegra, há menos poças quentes para o mosquito e menos contato entre pessoas, vetores e animais silvestres.",
+"E": "O que se desenvolve na água é a larva do mosquito. O Plasmodium se desenvolve no mosquito e na pessoa."
+}
+},
+"v0-49": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Tampar canais e impermeabilizar é infraestrutura cinza e aumenta o escoamento.",
+"B": "Certa. Áreas verdes ao longo dos rios absorvem água e ligam habitats: usam a própria natureza para resolver problemas da cidade.",
+"C": "Piscinões e desassoreamento são obras tradicionais de engenharia.",
+"D": "Telhados de zinco e amianto não são sistemas naturais e jogam mais água nas ruas.",
+"E": "Espécies exóticas e concreto prejudicam o ecossistema local."
+}
+},
+"v0-50": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. No intemperismo físico, a rocha se quebra por variação de temperatura, gelo ou pressão, sem mudar sua composição.",
+"B": "Essa é a definição de intemperismo químico, que forma novos minerais.",
+"C": "Descreve a hidrólise, uma reação química.",
+"D": "Descreve a calcificação, acúmulo de sais no solo de clima seco.",
+"E": "Descreve o intemperismo biológico, causado por seres vivos."
+}
+},
+"v0-51": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O objeto junta um buraco negro e uma nuvem de gás que “shines like the outer layer of a star”.",
+"B": "O texto propõe uma ideia nova, que desafia os modelos já aceitos.",
+"C": "O texto diz o contrário: não são estrelas “powered by nuclear fusion”.",
+"D": "Não há equivalência entre galáxias e gravidade no texto.",
+"E": "O texto não diz que é um estágio inicial de estrelas comuns. É “a new class of cosmic object”."
+}
+},
+"v0-52": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "O telescópio só fornece as imagens. A metáfora fala do que se vê nelas.",
+"B": "A imagem mostra algo fora do lugar, e não uma evolução em etapas.",
+"C": "Certa. Achar “portraits of a teenager” entre fotos de bebê mostra objetos maduros demais para um universo tão jovem.",
+"D": "A metáfora não indica erro de classificação, e sim surpresa.",
+"E": "Ela destaca uma quebra na sequência esperada, não a continuidade."
+}
+},
+"v0-53": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "“Puzzlingly” indica dúvida, e não conclusão definitiva.",
+"B": "O texto não fala em falha do telescópio.",
+"C": "Se fossem rotineiros, não causariam espanto.",
+"D": "O advérbio mostra uma reação de quem observa, e não uma descrição técnica.",
+"E": "Certa. A palavra quer dizer “de modo intrigante”: os objetos parecem maduros em um universo “too young to host them”."
+}
+},
+"v0-54": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "As margens de erro (67,4 ± 0,5 e 73,0 ± 1,7) não se sobrepõem. Tirar a média não resolve a diferença.",
+"B": "Cálculos dependem do modelo adotado. E a observação é parte essencial da ciência.",
+"C": "Certa. Dois métodos confiáveis discordam. Isso indica que o modelo pode estar incompleto e aponta onde a ciência pode avançar.",
+"D": "Propor uma nova física é legítimo quando os dados não cabem no modelo atual.",
+"E": "A expansão é medida, por exemplo, pelo afastamento de supernovas e cefeidas."
+}
+},
+"v0-55": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Lantanídeos e actinídeos têm propriedades periódicas regulares, como os demais.",
+"B": "Certa. Eles ficam no rodapé só para a tabela não ficar larga demais. Pelo número atômico, vêm logo após o bário e o rádio, como na torre.",
+"C": "Eles são metais de transição interna, com elétrons no subnível f.",
+"D": "A regra de preenchimento é a mesma para todos os elementos.",
+"E": "O modelo segue a ordem dos números atômicos e dos subníveis, base da tabela tradicional."
+}
+},
+"v0-56": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "A fusão nuclear ocorre nas estrelas, não na nuvem de gás.",
+"B": "Certa. O gás e a poeira espalham a luz das estrelas vizinhas, e parte dela chega até nós.",
+"C": "O atrito entre grãos de poeira não produz a luz que vemos.",
+"D": "Nebulosas também são vistas na luz visível, e não só no infravermelho.",
+"E": "Se absorvesse toda a luz, ela seria uma mancha escura. Isso não vale para as nebulosas em geral."
+}
+},
+"v0-57": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Van Gogh queria captar “a vida interior das coisas”. A paisagem não some atrás do eu.",
+"B": "Nenhum dos dois é documental: as cores do quadro e a emoção do poema não buscam cópia fiel.",
+"C": "Certa. No poema, o pôr do sol acompanha a dor do eu lírico. No quadro, o interesse é a própria paisagem, com cores e pinceladas originais.",
+"D": "O poema fala em vida que “expira”, e não em certeza de pôr ordem no mundo.",
+"E": "O quadro não mostra ruptura com o mundo. E o eu do poema sofre, não domina a realidade."
+}
+},
+"v0-58": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Não é mimetismo, que é imitar outra espécie. E a pele não ficaria clara com o fármaco.",
+"B": "O efeito escuro está certo, mas a estratégia é camuflagem e o efeito não depende da luz.",
+"C": "Erra a estratégia e o efeito do fármaco.",
+"D": "A estratégia está certa, mas sem microtúbulos os pigmentos não ficam juntos no centro.",
+"E": "Certa. A perereca copia a cor do fundo: camuflagem. O fármaco quebra os microtúbulos, trilhos que levam os pigmentos ao centro. Eles se dispersam, e a pele escurece em qualquer caixa."
+}
+},
+"v0-59": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Com duas bolinhas: 28 pares menos 4 opostos, 24. Com quatro: 70 grupos menos 6 formados por dois pares opostos, 64. Total: 88.",
+"B": "85 é menos que a soma correta de 24 com 64.",
+"C": "82 vem de descontar 6 combinações a mais do total correto, que é 88.",
+"D": "58 seria pouco até para o caso de quatro bolinhas, que sozinho dá 64.",
+"E": "63 também é menor que as 64 combinações do caso de quatro bolinhas."
+}
+},
+"v0-60": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O núcleo de uma célula do corpo do doador vai para um óvulo sem núcleo. O embrião tem o mesmo DNA nuclear do doador.",
+"B": "Isso é reprodução sexuada, que mistura genes de dois indivíduos. A clonagem não usa fertilização.",
+"C": "Os genes foram editados em laboratório. Cruzamento não cria genes humanos no porco.",
+"D": "A edição é feita no porco, e não no paciente.",
+"E": "Só algumas proteínas mudam. O órgão continua a ser de porco, e o risco de rejeição diminui, mas não some."
+}
+},
+"v0-61": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "A herança é autossômica: o gene não está no cromossomo X.",
+"B": "O gene também não está no Y. Filhos e filhas têm a mesma chance.",
+"C": "Certa. A mutação é dominante e fica fora dos cromossomos sexuais. Se o outro genitor não a tiver, a chance é de 50% para filhos e filhas. Se tiver, é maior.",
+"D": "Sendo dominante, um pai heterozigótico teria a síndrome. Como ele é o único caso, a mutação deve ser nova.",
+"E": "O filho de um heterozigótico recebe a mutação em 50% dos casos, seja qual for o sexo."
+}
+},
+"v0-62": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "As duas curvas terminam em 6,5 L, então a CVF é igual.",
+"B": "Em 1 s, A expirou 5 L, e B, 4 L.",
+"C": "Certa. Para B, VEF1/CVF = 4 ÷ 6,5 ≈ 62%, abaixo de 70%. Isso indica obstrução.",
+"D": "No primeiro segundo, A expira 5 L, e B, 4 L. O fluxo de A é maior.",
+"E": "O gráfico permite calcular a razão: 77% para A e 62% para B."
+}
+},
+"v0-63": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. As mutações surgem ao acaso. O antibiótico mata as sensíveis, e as que já eram resistentes sobrevivem e se multiplicam.",
+"B": "O antibiótico seleciona, não cria a mutação de que a bactéria precisa.",
+"C": "Isso é a ideia de Lamarck. O que a bactéria enfrenta em vida não muda seus genes de propósito.",
+"D": "Bactérias não têm sistema imunológico com anticorpos.",
+"E": "Não é preciso que espécies diferentes tenham a mesma mutação ao mesmo tempo."
+}
+},
+"v0-64": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "O proto-oncogene leva ao câncer quando a mutação o deixa ativo demais, e não quando o desliga.",
+"B": "Certa. O gene supressor é o freio. Se a mutação o inativa, a célula com DNA danificado continua a se dividir.",
+"C": "Mutações também surgem por erros na cópia do DNA, sem agente externo.",
+"D": "Mutações em células do corpo não passam aos filhos. Só passam as das células reprodutivas.",
+"E": "No gene supressor, o problema é a perda da função, e não seu aumento."
+}
+},
+"v0-65": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O texto diz que os cátions compensam a carga da rede e se prendem “por interações eletrostáticas”, a atração entre cargas opostas.",
+"B": "Não há ligação covalente: os cátions são “fracamente ligados” e podem ser trocados.",
+"C": "As forças de Van der Waals existem, mas o que segura íons é a atração entre cargas.",
+"D": "Ligação de hidrogênio exige H ligado a F, O ou N, e o césio não tem isso.",
+"E": "O texto afirma que há interação eletrostática com a rede, não só aprisionamento."
+}
+},
+"v0-66": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. No intestino há menos H⁺. Pelo princípio de Le Chatelier, o equilíbrio vai para a direita, e mais césio é capturado.",
+"B": "A competição depende da carga e do tamanho do íon, não de ser radioativo.",
+"C": "Mg²⁺ e Ca²⁺ são alcalinoterrosos, com carga 2+. Os alcalinos têm carga 1+, como Na⁺ e K⁺.",
+"D": "O ácido aumenta o H⁺, que é produto da troca. O equilíbrio volta para a esquerda, e menos césio é absorvido.",
+"E": "O K⁺ é menor que o Cs⁺ e também pode ser trocado, como mostra o segundo equilíbrio."
+}
+},
+"v0-67": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Há C(36, 2) = 630 pares de casas. Cada pintura e suas duas rotações contam como uma só, e nenhuma volta a si mesma com 120°. Então 630 ÷ 3 = 210.",
+"B": "315 divide por 2, mas cada grupo tem três pinturas equivalentes.",
+"C": "420 é dois terços de 630. O certo é um terço.",
+"D": "630 é o total sem juntar as pinturas equivalentes.",
+"E": "1260 conta cada par de casas duas vezes, como se a ordem importasse."
+}
+},
+"v0-68": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto fala em um nível “earlier and simpler” de pensamento matemático, não em cálculo formal.",
+"B": "Certa. A sequência 4, 8, 16, 32, 64 “implies a form of mathematical reasoning rooted in symmetry and repetition”.",
+"C": "O texto liga os desenhos aos números. Não os trata só como enfeite.",
+"D": "A cerâmica não era escrita numérica. O texto diz que a matemática veio “long before writing”.",
+"E": "O texto usa a divisão do círculo como sinal de raciocínio, e não como moda artística."
+}
+},
+"v0-69": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Os pesquisadores analisaram 375 fragmentos de 29 sítios. Há base empírica.",
+"B": "Os padrões indicam raciocínio, mas não são uma notação matemática completa.",
+"C": "O foco do estudo é o número de pétalas, não o valor estético.",
+"D": "Certa. Eles partem de objetos concretos, os fragmentos, para concluir como aquele povo pensava.",
+"E": "A simetria indica pensamento matemático, não um sistema de escrita."
+}
+},
+"v0-70": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O texto conclui que “mathematical thinking began long before writing”: raciocinar veio antes de escrever.",
+"B": "O texto não diz que a escrita nasceu da decoração.",
+"C": "Não havia notação numérica na época. Ela veio depois.",
+"D": "O uso ligado à vida diária das aldeias, como dividir colheitas, não era de um Estado.",
+"E": "A tradição oral não é tema do texto."
+}
+},
+"v0-71": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. A dançarina antiga e a figura renascentista têm o mesmo corpo torcido, o tecido em movimento e a mesma emoção no gesto.",
+"B": "As duas figuras estão imóveis e serenas, sem torção nem tecido em movimento.",
+"C": "A estela traz um texto de leis com uma cena rígida. Não há gesto em comum com a pintura.",
+"D": "O imperador posa parado, e o casal está em cena tranquila. Falta a mesma fórmula de movimento.",
+"E": "Uma mostra uma vitória militar, e a outra, uma refeição. Não há o mesmo gesto nem o drapeado agitado."
+}
+},
+"v0-72": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "As publicações focam o resultado no corpo, como “barriga retinha”, e não outros benefícios.",
+"B": "Elas mostram o resultado, sem planejamento nem avaliação.",
+"C": "Não há alerta sobre riscos nem discussão sobre estética.",
+"D": "Certa. O corpo mostrado aparece como prova do treino ou do produto. O público passa a ligar o método àquele padrão de corpo.",
+"E": "As imagens repetem um padrão único, sem mostrar diversidade."
+}
+},
+"v0-73": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "10 km/h são menos de 3 m/s, muito pouco para uma queda de 60 m.",
+"B": "30 é a velocidade em m/s. Falta converter para km/h.",
+"C": "47 km/h são 13 m/s, e a energia que sobra dá 30 m/s.",
+"D": "Certa. O desnível é 60,3 m: 70 × 10 × 60,3 = 42.210 J. Sem os 10.710 J perdidos, sobram 31.500 J. De mv²/2 sai v = 30 m/s, ou 108 km/h.",
+"E": "126 km/h são 35 m/s, mais ou menos o valor sem atrito."
+}
+},
+"v0-74": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "A normal zero só ocorreria em queda livre. Na curva, a rampa empurra o skatista.",
+"B": "Certa. Para fazer a curva, precisa haver uma resultante para o centro. A normal tem de superar a parte do peso nessa direção, e o corpo sente essa carga extra.",
+"C": "Há contato com a rampa, então a normal também atua.",
+"D": "Em curva há aceleração centrípeta, então não há equilíbrio.",
+"E": "A trajetória é curva, não reta, e a aceleração muda ao longo dela."
+}
+},
+"v0-75": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "O gelo derrete: a água tem calor suficiente para isso.",
+"B": "O calor cedido basta para derreter todo o gelo, sem sobra.",
+"C": "Certa. A água (5.250 g) cede 5.250 × 25 = 131.250 cal até 0 °C. O gelo (1.500 g) precisa de 11.250 cal para chegar a 0 °C e de 120.000 para derreter: também 131.250. Tudo vira água a 0 °C.",
+"D": "Não sobra calor para passar de 0 °C, porque os dois valores são iguais.",
+"E": "Para ficar acima de 10 °C, seria preciso bem menos gelo."
+}
+},
+"v0-76": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "Danças em roda e a malhação do Judas existem em vários lugares. O Judas, por exemplo, também é tradição em Portugal.",
+"B": "A dança reúne a comunidade, e a brincadeira envolve um grupo de meninos. Nada é neutralizado.",
+"C": "O “sempre” está errado: no primeiro trecho, algumas dançarinas se “anestesiavam” e se ausentavam “da vida e do mundo”.",
+"D": "As duas têm contexto claro: um casamento e a véspera de Páscoa.",
+"E": "Certa. É o clima de festa e brincadeira que faz as pessoas dançarem e os meninos malharem o Judas."
+}
+},
+"v0-77": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Fuga, pavor e tremores são respostas involuntárias ao medo e ao estresse, disparadas pelo sistema nervoso autônomo.",
+"B": "O coração acelera como consequência. Quem comanda é o sistema nervoso.",
+"C": "Os músculos executam os movimentos, mas a resposta é desencadeada pelo sistema nervoso.",
+"D": "Os sentidos captam o perigo, mas não disparam a reação do corpo.",
+"E": "A dificuldade de respirar e de gritar é um efeito, não a origem da resposta."
+}
+},
+"v0-78": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "O romance mostra desigualdades sociais que se repetem, não casos de desvio individual.",
+"B": "A violência também vem de costumes locais. O colonialismo não explica tudo.",
+"C": "Certa. O domínio dos homens sobre as mulheres aparece em Moçambique e no Brasil. É uma estrutura que passa por épocas e lugares.",
+"D": "O fenômeno é antigo e não se limita às cidades da América Latina.",
+"E": "Não é inevitável: depende de fatores históricos e sociais, que podem mudar."
+}
+},
+"v0-79": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Fio Jasmim responde ao que esperam de um homem negro. Ele não ignora o olhar social.",
+"B": "O “véu” influencia, mas não determina tudo nem impede mudanças.",
+"C": "A dupla consciência é um conflito interno. Ela não elimina a insegurança.",
+"D": "Certa. Ele aprende a representar a virilidade que os outros esperam de um homem negro. Vê a si mesmo pelo olhar da sociedade, como descreve Du Bois.",
+"E": "A masculinidade dele não se separa da questão racial, que é o centro da ideia de Du Bois."
+}
+},
+"v0-80": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. A longa lista acumula peças feitas à mão. Ao queimá-las, o personagem apaga também “a história dos lavores”, o trabalho das mulheres.",
+"B": "A lista aumenta o impacto da cena, em vez de diluí-lo.",
+"C": "Os objetos aparecem lado a lado, sem hierarquia entre eles.",
+"D": "O “adeus para sempre” não deixa espaço para recompor o que foi destruído.",
+"E": "O personagem é “obstinado” e age sem hesitar."
+}
+}
+}

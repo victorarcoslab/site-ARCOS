@@ -219,6 +219,17 @@
   },
   "em": "2026-12-28"
  },
+ "ab0d7b03a487-21": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. Passa de 1/2. A área de um retângulo é no máximo d²/2, quando ele é um quadrado.",
+   "B": "Errada. O 81 é (4 + 5)², mas a diagonal vem de 4² + 5² = 41.",
+   "C": "Errada. Também passa de 1/2, o maior valor possível para k.",
+   "D": "Errada. O denominador deve ser 16 + 25 = 41, e o numerador, 4 · 5 = 20.",
+   "E": "Certa. Com lados 4x e 5x, a área é 20x² e a diagonal ao quadrado é 16x² + 25x² = 41x². Então k = 20/41."
+  }
+ },
  "ab0d7b03a487-22": {
   "resposta": "C",
   "motivos": {
@@ -240,6 +251,28 @@
    "E": "135 passa muito de 105 + 10."
   },
   "em": "2026-12-28"
+ },
+ "ab0d7b03a487-24": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. O ponto (2√2, 0) fica dentro da circunferência, e não sobre ela.",
+   "B": "Errada. Está perto de 5,7, mas a conta exata dá 6.",
+   "C": "Certa. O centro é (3, 4), o ponto médio do diâmetro. Os dois pontos no eixo X ficam à mesma distância dele: se um é 0, o outro é 3 + 3 = 6.",
+   "D": "Errada. 8 é onde ela corta o eixo Y: o outro ponto lá é (0, 8).",
+   "E": "Errada. 10 é a medida do diâmetro, não a posição no eixo."
+  }
+ },
+ "ab0d7b03a487-25": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. Equivale a 44/64. Os dois casos somam só 28/64.",
+   "B": "Errada. É a chance do contrário: de os três resultados não serem todos iguais.",
+   "C": "Certa. Três caras: (1/4)³ = 1/64. Três coroas: (3/4)³ = 27/64. A soma é 28/64 = 7/16.",
+   "D": "Errada. Equivale a 20/64, menos do que a chance de sair só coroa, 27/64.",
+   "E": "Errada. Equivale a 32/64. A conta dá um pouco menos: 28/64."
+  }
  },
  "ab0d7b03a487-26": {
   "resposta": "E",
@@ -284,6 +317,17 @@
    "E": "O Google Analytics mede acessos de sites, não cria gráficos a partir da planilha."
   },
   "em": "2026-12-28"
+ },
+ "ab0d7b03a487-30": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. No Google Docs esse atalho não centraliza. No navegador, costuma recarregar a página.",
+   "B": "Errada. No navegador, abre uma nova guia. Em programas em português, costuma selecionar tudo.",
+   "C": "Errada. É o atalho para centralizar no Microsoft Word em português. No Google Docs falta o Shift.",
+   "D": "Certa. No Google Docs, Ctrl + Shift + E centraliza o parágrafo. Com L ele alinha à esquerda, com R à direita e com J justifica.",
+   "E": "Errada. Não é o atalho de alinhamento. Os alinhamentos do Google Docs usam Ctrl + Shift e uma letra."
+  }
  },
  "ab0d7b03a487-31": {
   "resposta": "A",

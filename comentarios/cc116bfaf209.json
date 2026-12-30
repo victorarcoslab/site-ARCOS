@@ -1,0 +1,409 @@
+{
+"cc116bfaf209-1": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O texto liga o trabalho remoto às lojas fechadas e aos escritórios vazios da rua 57, antes uma das áreas mais caras.",
+"B": "Giovanna realizou o sonho fora da cidade, mas o texto trata as mudanças em Nova York como problema.",
+"C": "Detroit é citada como risco a evitar. Nova York ainda não chegou a essa situação.",
+"D": "O professor diz que a cidade não pode viver só desses profissionais; não diz que só eles restaram.",
+"E": "A arrecadação corre risco, mas não há notícia de melhora dos serviços para atrair moradores; a proposta é converter prédios."
+}
+},
+"cc116bfaf209-2": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "\"Montar\" um escritório é uso corrente e literal de instalar.",
+"B": "\"Isolar-se\" em casa foi isolamento de fato, na pandemia.",
+"C": "\"Gastar\" uma hora é uso comum para o tempo consumido no trajeto.",
+"D": "A caminhada é literal: andar pela rua.",
+"E": "Certa. Cidade não vibra. \"Vibrante\" quer dizer, por comparação, cheia de vida e movimento."
+}
+},
+"cc116bfaf209-3": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "\"Em que\" retoma \"época\". A preposição marca tempo e, por isso, \"que\" sozinho não é a troca indicada.",
+"B": "\"Onde\" retoma Nova Jersey, onde eles moram, e não Nova York.",
+"C": "\"Cuja\" indica posse e não substitui \"que\" em \"casa que eles compraram\".",
+"D": "Certa. \"Que\" retoma \"tendência\" e é o sujeito de \"transformou\"; \"a qual\" cabe no lugar.",
+"E": "\"Que\" é sujeito de \"tinha\"; \"na qual\" daria ideia de lugar e deixaria o verbo sem sujeito."
+}
+},
+"cc116bfaf209-4": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "A oração adverbial longa antes da principal pede vírgula.",
+"B": "O aposto \"estado vizinho a Nova York\" precisa vir entre vírgulas.",
+"C": "O nome do professor, como aposto explicativo, vinha isolado por vírgulas no original e perde essa marca.",
+"D": "Certa. O adjunto \"com anúncios de 'aluga-se'\" está no fim da oração, na ordem direta, e dispensa vírgula.",
+"E": "Itens de uma enumeração, como \"artistas\" e \"funcionários de hotéis\", precisam ser separados."
+}
+},
+"cc116bfaf209-5": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "A oração com \"que\" caracteriza a tendência.",
+"B": "A oração entre vírgulas só explica como era a área.",
+"C": "\"E\" soma duas ações.",
+"D": "\"Para\" indica finalidade.",
+"E": "Certa. \"Quanto mais... mais\" mostra que uma coisa cresce na medida da outra."
+}
+},
+"cc116bfaf209-6": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "110º corresponderia a pouco mais de 18 pessoas em 60; o setor tem 20.",
+"B": "Certa. O grupo tem 60 pessoas, e 9 + 11 = 20 têm 22 ou 23 anos. Um terço de 360º é 120º.",
+"C": "135º corresponderia a 22,5 pessoas.",
+"D": "148º não corresponde a nenhum número inteiro de pessoas nesse grupo.",
+"E": "152º também não corresponde; cada pessoa vale 6º."
+}
+},
+"cc116bfaf209-7": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "Diferença de 12 daria 14 e 26 pessoas, com total de R$ 94.800,00.",
+"B": "Com 40 pessoas, a diferença entre os grupos tem de ser par.",
+"C": "Diferença de 14 daria 13 e 27 pessoas, com total de R$ 94.600,00.",
+"D": "A diferença é sempre par, porque a soma é 40.",
+"E": "Certa. Se todos recebessem R$ 2.300,00, seriam R$ 92.000,00. Os R$ 2.400,00 a mais correspondem a 12 pessoas com R$ 2.500,00. Restam 28, e 28 − 12 = 16."
+}
+},
+"cc116bfaf209-8": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "425 supõe redução próxima de 10% na área, mas as duas medidas diminuíram.",
+"B": "420 também considera quase só uma redução de 10%.",
+"C": "400 corresponde a cerca de 15% de redução.",
+"D": "Certa. A área fica multiplicada por 0,9 × 0,9 = 0,81: 470 × 0,81 = 380,7 cm².",
+"E": "375 cm² corresponde a tirar 20% e um pouco mais; a redução certa é de 19%."
+}
+},
+"cc116bfaf209-9": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Se a razão é 8/9 e a diferença é R$ 1.200,00, os extremos são R$ 9.600,00 e R$ 10.800,00. A soma dos três é R$ 30.300,00, e sobra R$ 9.900,00.",
+"B": "R$ 10.100,00 é a média, não o orçamento do meio.",
+"C": "R$ 10.200,00 é a média entre o maior e o menor, sem considerar o terceiro.",
+"D": "Com R$ 10.300,00 a soma daria R$ 30.700,00.",
+"E": "Com R$ 10.400,00 a média subiria para mais de R$ 10.260,00."
+}
+},
+"cc116bfaf209-10": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Comprimento mais largura é 62 e a diferença é 34: 48 cm e 14 cm. A hipotenusa é √(48² + 14²) = √2 500 = 50 cm.",
+"B": "52² = 2 704, diferente de 48² + 14² = 2 500.",
+"C": "55² = 3 025, maior que a soma dos quadrados dos catetos.",
+"D": "58² = 3 364, maior que 2 500.",
+"E": "60 cm é quase a soma dos catetos, 62; a hipotenusa é bem menor."
+}
+},
+"cc116bfaf209-11": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Copiar e colar deixa o original na pasta de origem.",
+"B": "Certa. Recortar marca o arquivo, e colar o leva para a nova pasta, tirando-o da antiga.",
+"C": "Colar vem depois de recortar ou copiar, e apagar elimina o arquivo.",
+"D": "Abrir não faz parte da operação, e falta colar.",
+"E": "Renomear só muda o nome."
+}
+},
+"cc116bfaf209-12": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Sublinhado e sobrescrito tinham sido escolhidos no ponto de inserção antigo e se perderam ao apagar.",
+"B": "O sublinhado não chegou a ser aplicado a texto nenhum.",
+"C": "Certa. Ao apagar, o ponto de inserção volta a seguir a formatação do texto anterior, \"Prefeitura de\", que está em negrito e itálico.",
+"D": "Seriam necessários textos com os quatro formatos; o que restou só tem dois.",
+"E": "O sublinhado também se perde quando se apaga o texto antes de digitar."
+}
+},
+"cc116bfaf209-13": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. ARRED com zero casas dá 4 para 3,75 e 1 para 1,2. O produto é 4.",
+"B": "3 seria o resultado se 3,75 fosse truncado, e não arredondado.",
+"C": "8 seria o resultado se 1,2 fosse arredondado para 2.",
+"D": "4,44 não resulta de produto de inteiros.",
+"E": "4,50 é o produto dos valores originais, 3,75 × 1,2, sem arredondar."
+}
+},
+"cc116bfaf209-14": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Transições não aparecem nessa lista.",
+"B": "Certa. O número entre parênteses, (4), indica que o slide está oculto.",
+"C": "Notas não são sinalizadas nessa janela.",
+"D": "A lista não informa se o slide segue o mestre.",
+"E": "Comentários não aparecem nessa janela."
+}
+},
+"cc116bfaf209-15": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Se estivesse em Para, o nome de Maria apareceria ao lado do de Ricardo.",
+"B": "Se estivesse em Cc, apareceria com o de Joana.",
+"C": "Os dois campos são visíveis, e Maria não aparece em nenhum.",
+"D": "Certa. Quem está em cópia oculta recebe a mensagem sem que o nome apareça no cabeçalho.",
+"E": "Só Cco explica o nome não aparecer."
+}
+},
+"cc116bfaf209-16": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "O modelo digital não nasceu direto do croqui; houve maquetes no meio.",
+"B": "A forma não veio de cortes planos empilhados.",
+"C": "O escritório usou programa vindo da indústria aeronáutica, o CATIA, e não modelagem direta no SketchUp.",
+"D": "O ponto de partida não foi um modelo BIM.",
+"E": "Certa. Gehry parte de croquis e maquetes físicas. As maquetes são digitalizadas em três dimensões e viram o modelo usado para detalhar e construir."
+}
+},
+"cc116bfaf209-17": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "O mínimo para estrutura é 50 anos, e 5 anos é pouco para cobertura e fachada.",
+"B": "A estrutura pede 50 anos, e a vedação externa não pode ter só 5.",
+"C": "Troca os valores: 40 anos é da vedação externa, e a cobertura pede 20.",
+"D": "Certa. A NBR 15575 fixa, no mínimo, 50 anos para estrutura, 20 para cobertura e 40 para vedação vertical externa.",
+"E": "A cobertura não precisa de 50 anos, e a vedação externa precisa de 40."
+}
+},
+"cc116bfaf209-19": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O balcão aberto para o exterior leva a fumaça embora antes da escada. A norma o aceita no lugar da antecâmara com dutos ou da pressurização.",
+"B": "O balcão substitui também a antecâmara ventilada.",
+"C": "O balcão dispensa também a pressurização.",
+"D": "O nome da solução é balcão, e ela substitui as duas outras.",
+"E": "Além do nome trocado, nega que o balcão substitua a antecâmara."
+}
+},
+"cc116bfaf209-20": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Não há combinação de piso e espelho dentro dos limites com esse comprimento.",
+"B": "6,44 m é a soma de 23 pisos de 0,28 m; faltou o patamar de 1,20 m.",
+"C": "7,41 m ficaria abaixo do mínimo possível, que é 7,64 m.",
+"D": "Certa. Com espelho de 0,18 m são 25 espelhos e 24 pisos. O patamar ocupa o lugar de um piso: 23 × 0,28 + 1,20 = 7,64 m. E 0,28 + 2 × 0,18 = 0,64 m atende à relação.",
+"E": "8,20 m atende às regras, mas não é o mínimo."
+}
+},
+"cc116bfaf209-21": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "Legalidade é princípio da administração pública, não o efeito descrito no art. 182.",
+"B": "Moralidade também é princípio do art. 37.",
+"C": "O artigo não fala em metas de sustentabilidade.",
+"D": "O texto não usa essa expressão.",
+"E": "Certa. É o art. 182, § 2º: a propriedade urbana cumpre sua função social quando atende às exigências do plano diretor."
+}
+},
+"cc116bfaf209-22": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "A umidade do solo vem de fora da edificação: pertence ao requisito I, não ao II.",
+"B": "Alvenaria de embasamento protege contra a umidade do solo, e não contra a chuva.",
+"C": "Certa. Chuva e solo são fontes externas: cobertura e fachada para a chuva; embasamento e lastro para o solo. Box e instalações tratam da água usada dentro do imóvel.",
+"D": "Coloca o solo como fonte interna e a fachada na água de uso.",
+"E": "Box de banheiro não trata de chuva, e lâmina de água na fachada não trata do solo."
+}
+},
+"cc116bfaf209-24": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. É a figura do art. 1.358-A do Código Civil, incluído pela Lei 13.465/2017: lotes de propriedade exclusiva e partes comuns, sem exigir construção.",
+"B": "\"Condomínio fechado\" é nome popular; na forma antiga, dependia de edificação.",
+"C": "\"Loteamento fechado\" não tem frações comuns dos condôminos; as ruas são públicas.",
+"D": "Não é figura prevista na lei.",
+"E": "No loteamento de acesso controlado, as vias continuam públicas e não há fração ideal comum."
+}
+},
+"cc116bfaf209-26": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O art. 1º, III, chama de estudos ambientais todos esses relatórios, planos, projetos e diagnósticos.",
+"B": "Licença é o ato do órgão que autoriza, e não o trabalho de avaliação.",
+"C": "\"Levantamentos\" não é o termo usado na resolução.",
+"D": "O EIA é um tipo de estudo, para obras de significativo impacto.",
+"E": "O RIMA é o relatório que resume o EIA."
+}
+},
+"cc116bfaf209-27": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "A Casa de Cultura não é o segundo projeto conhecido; falta o conjunto habitacional.",
+"B": "Certa. Artigas é coautor do Conjunto Zezinho Magalhães Prado, o Cecap, com Fábio Penteado e Paulo Mendes da Rocha, e do Ginásio de Guarulhos, com Carlos Cascaldi.",
+"C": "O conjunto está certo, mas a outra obra é o ginásio.",
+"D": "A fábrica Duchen foi projetada por Oscar Niemeyer e Hélio Uchôa.",
+"E": "O conjunto está certo, mas a Duchen não é de Artigas."
+}
+},
+"cc116bfaf209-28": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Recriação seria reconstituir por hipótese, o que o texto exclui.",
+"B": "Além de \"recriação\" não caber, a mudança para novo uso compatível é adaptação.",
+"C": "Restauração não introduz materiais novos em volume, e a segunda ação não é recriação.",
+"D": "Certa. Na Carta de Burra, reconstrução restabelece um estado anterior conhecido com partes novas, e adaptação muda o bem para um uso compatível com impacto mínimo.",
+"E": "A primeira está certa, mas a carta chama a segunda de adaptação."
+}
+},
+"cc116bfaf209-29": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "No centro do vão a cortante é nula ou mínima.",
+"B": "Em viga reta com carga vertical, a força normal não é o esforço dominante no centro do vão, ainda que haja protensão.",
+"C": "Inverte os dois: a cortante é maior nos apoios, e o momento, no centro.",
+"D": "Certa. Com apoios que permitem giro, a viga trabalha como biapoiada: momento máximo no meio e cortante máxima junto aos apoios.",
+"E": "Apoio articulado não transmite momento, que ali é próximo de zero."
+}
+},
+"cc116bfaf209-30": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "A alvenaria estrutural costuma ser mais barata nesse porte e tem menos flexibilidade.",
+"B": "A perda de flexibilidade está certa, mas o custo é vantagem.",
+"C": "Certa. As paredes são a estrutura: quase não há fôrmas de pilares e vigas, mas elas não podem ser retiradas em reformas.",
+"D": "A vantagem de custo está certa, mas a arquitetura depende muito da posição e da forma das paredes.",
+"E": "A maior regularidade das paredes facilita os acabamentos, em vez de dificultar."
+}
+},
+"cc116bfaf209-31": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Conta de menos a espera de 7 dias ou as montagens.",
+"B": "O primeiro prazo está certo, mas a economia é de 1 dia, e não de 2.",
+"C": "Certa. Entre duas concretagens: espera de 7 dias, 3 de fôrmas e 2 de montagem da armadura, 12 dias. A produção da armadura corre junto com as fôrmas. Com fôrmas em 2 dias, 11.",
+"D": "Soma o dia do lançamento além da espera, que já conta a partir da concretagem.",
+"E": "Além do dia a mais, ignora a redução na montagem das fôrmas."
+}
+},
+"cc116bfaf209-32": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "A afirmação I é correta: menos rua, mais área para lotes e áreas públicas.",
+"B": "A afirmação I é correta, e II e V também ajudam.",
+"C": "Certa. Usar a frente da via existente, reduzir a testada dos lotes e ter lotes dos dois lados da rua fazem cada metro de via atender mais casas.",
+"D": "A via perimetral atende lotes de um lado só e aumenta o sistema viário.",
+"E": "Inclui a via perimetral, que desperdiça área, e deixa de fora a redução da testada."
+}
+},
+"cc116bfaf209-33": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Execução direta é a feita pela própria Administração.",
+"B": "O regime está certo, mas, com empresa contratada, a execução é indireta.",
+"C": "Certa. Contratar o empreendimento completo, até a entrega em condições de uso, é empreitada integral, uma forma de execução indireta.",
+"D": "O preço global define o pagamento pelo total de uma obra, sem abranger a entrega de tudo pronto para operar.",
+"E": "No preço unitário paga-se por unidade de serviço medida."
+}
+},
+"cc116bfaf209-34": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Às 8h são 410 no verão e 478 no inverno.",
+"B": "São 349 às 10h do verão, menos que os 478 das 8h do inverno.",
+"C": "Certa. A tabela dá 478 W/m² às 8h do inverno e 349 W/m² às 10h do verão. No inverno o sol fica mais baixo e bate mais de frente na fachada.",
+"D": "São 63 às 14h contra 349 às 10h: à tarde a fachada nordeste já está na sombra.",
+"E": "Às 15h do inverno são só 45, bem menos que 349."
+}
+},
+"cc116bfaf209-35": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "O palco central com plateia ao redor era novidade; não havia salas semelhantes para medir.",
+"B": "Em 1963 não havia simulação digital tridimensional disponível para isso.",
+"C": "Certa. Cremer testou a acústica em um modelo reduzido, na escala 1:9.",
+"D": "Os painéis suspensos ajudam a refletir o som, mas a sala não tem todas as superfícies móveis.",
+"E": "Dados de fabricantes não resolveriam a geometria inédita da sala."
+}
+},
+"cc116bfaf209-36": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Tálus é material solto que desceu da encosta, com baixa resistência e instável.",
+"B": "O solo superficial é mais resistente à erosão que o de alteração de rocha; retirá-lo expõe o material frágil.",
+"C": "Certa. O corte pode interceptar a água subterrânea. Drenos horizontais profundos e trincheiras a retiram e evitam a instabilidade.",
+"D": "Aterro se faz de baixo para cima, em camadas compactadas; lançar terra da crista gera massa instável.",
+"E": "É o contrário: o corte em solo natural aceita inclinação maior que a do aterro."
+}
+},
+"cc116bfaf209-37": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "10.000 é o terceiro valor; com seis dados é preciso a média dos dois centrais.",
+"B": "Certa. Em ordem, os dois valores centrais são 10.000 e 13.000. A mediana é 11.500.",
+"C": "12.000 é a média aritmética dos seis preços.",
+"D": "13.000 é só o quarto valor.",
+"E": "18.000 é a moda."
+}
+},
+"cc116bfaf209-38": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O comando matriz (array) repete blocos em três arranjos: retangular, ao longo de um caminho e polar, em volta de um centro.",
+"B": "As opções do comando são caminho e polar, e não polilinha e círculo.",
+"C": "Caminho e polar são opções do próprio comando matriz, não comandos separados.",
+"D": "Retângulo, polilinha e círculo desenham formas; não repetem blocos.",
+"E": "Também troca a repetição de blocos por comandos de desenho."
+}
+},
+"cc116bfaf209-39": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O LIDAR emite pulsos de laser e mede o retorno: é sensor ativo. As câmeras do Landsat e do CBERS captam luz refletida do sol, de forma passiva.",
+"B": "O sobrevoo com laser dá detalhe muito maior.",
+"C": "O laser gera nuvem de pontos com coordenadas, e não fotografia.",
+"D": "O produto bruto é a nuvem de pontos, da qual se podem gerar tanto modelos raster como vetores.",
+"E": "Modelar em três dimensões é justamente o ponto forte do LIDAR."
+}
+},
+"cc116bfaf209-40": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Inverte os dois pontos.",
+"B": "Certa. Os traços partem da crista, a parte alta do talude. Em A saem da borda da plataforma, que está acima do terreno: aterro. Em B saem da linha externa, com o terreno mais alto: corte.",
+"C": "Em B os traços partem do lado do terreno, sinal de corte.",
+"D": "Há talude representado nos dois pontos, então nenhum está em nível.",
+"E": "Em B também há talude, e ele é de corte."
+}
+}
+}

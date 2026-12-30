@@ -1,4 +1,24 @@
 {
+ "6e84661dc5d5-1": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. O tom é sério e usa números. Não há zombaria.",
+   "B": "Errada. Encomiar é elogiar. O texto fala em gasto \"em quase nada transparente\" e \"inoperância\".",
+   "C": "Errada. Beatificar é tratar como santo. O texto aponta erros do governo.",
+   "D": "Certa. O editorial questiona o aumento de gastos com militares e diz que não é aceitável poupar essa despesa do ajuste."
+  }
+ },
+ "6e84661dc5d5-3": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. \"No entanto\" opõe uma ideia à anterior. Tem esse valor, sim.",
+   "B": "Certa. \"No entanto\" não diz o motivo de nada. Para causa, usam-se \"porque\", \"já que\", \"pois\".",
+   "C": "Errada. Contrariedade é outro nome para a oposição que \"no entanto\" marca.",
+   "D": "Errada. Adversão é o nome gramatical dessa ideia: \"no entanto\" é conjunção adversativa, como \"mas\"."
+  }
+ },
  "6e84661dc5d5-4": {
   "resposta": "C",
   "motivos": {
@@ -19,6 +39,16 @@
   },
   "em": "2026-12-29"
  },
+ "6e84661dc5d5-6": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. Parcial é quem favorece um lado, o oposto de equânime.",
+   "B": "Errada. Subjetivo é o que depende da opinião de cada um.",
+   "C": "Errada. Moderado é sem exagero. O texto fala de como o esforço é dividido, e não de sua intensidade.",
+   "D": "Certa. Equânime é justo, igual para todos. O texto diz que o esforço do ajuste não foi dividido de modo igual."
+  }
+ },
  "6e84661dc5d5-7": {
   "resposta": "A",
   "motivos": {
@@ -28,6 +58,16 @@
    "D": "Errada. A V é falsa: a vírgula é obrigatória entre itens de uma lista."
   },
   "em": "2026-12-29"
+ },
+ "6e84661dc5d5-8": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. Haveria um objeto, como em \"vai aumentar o gasto\". Aqui a despesa é o sujeito, e nada vem depois.",
+   "B": "Certa. \"A despesa [...] vai aumentar\" já tem sentido completo, sem objeto.",
+   "C": "Errada. Verbo de ligação une o sujeito a uma característica, como \"está alta\". \"Aumentar\" indica um processo.",
+   "D": "Errada. Não há complemento com preposição ligado ao verbo."
+  }
  },
  "6e84661dc5d5-9": {
   "resposta": "B",
@@ -69,6 +109,16 @@
   },
   "em": "2026-12-29"
  },
+ "6e84661dc5d5-13": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. Adversão é oposição, como em \"mas\". No texto, \"pois\" apresenta o motivo de a despesa não tomar o lugar de outra.",
+   "B": "Errada. \"Pois\" explica a afirmação anterior. Pode ser trocado por \"porque\".",
+   "C": "Errada. O trecho depois de \"pois\" dá a razão: a despesa não se sujeita ao teto de gastos.",
+   "D": "Errada. Justificar é dar o motivo, e é isso que o conectivo faz ali."
+  }
+ },
  "6e84661dc5d5-14": {
   "resposta": "C",
   "motivos": {
@@ -109,6 +159,16 @@
   },
   "em": "2026-12-29"
  },
+ "6e84661dc5d5-18": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. Sublinhar é o botão com a letra S sublinhada, no grupo Fonte.",
+   "B": "Certa. O balde de tinta é o botão Sombreamento: pinta o fundo atrás do texto, do parágrafo ou da célula.",
+   "C": "Errada. Para copiar a formatação, usa-se o Pincel de Formatação, na Área de Transferência.",
+   "D": "Errada. Formas como o retângulo ficam na guia Inserir."
+  }
+ },
  "6e84661dc5d5-19": {
   "resposta": "A",
   "motivos": {
@@ -118,6 +178,56 @@
    "D": "Errada. Formatar só aparece com uma imagem ou forma selecionada."
   },
   "em": "2026-12-29"
+ },
+ "6e84661dc5d5-20": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. MAIOR(A1;B1) pede o 2º maior valor de uma lista que só tem um número. O resultado é erro.",
+   "B": "Errada. MAIOR(A1;A2) pede o 3º maior valor de uma única célula. Também dá erro.",
+   "C": "Certa. MÁXIMO(A1;B1) é 2. MAIOR(A1:A2;2) é o 2º maior entre 1 e 3, ou seja, 1. Tirando 1, dá 0, o valor de B2.",
+   "D": "Errada. A parte MAIOR(A1;B1) já dá erro, e a fórmula inteira também."
+  }
+ },
+ "6e84661dc5d5-22": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. O Estado não busca lucro. Eficiência é atender bem com o uso correto dos recursos.",
+   "B": "Errada. Os princípios valem juntos. A eficiência não autoriza deixar a lei ou a moralidade de lado.",
+   "C": "Errada. A qualidade e o benefício social contam tanto quanto os números.",
+   "D": "Certa. Eficiência é fazer com rapidez, qualidade e domínio técnico, sem desperdício."
+  }
+ },
+ "6e84661dc5d5-23": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. A autarquia tem personalidade jurídica, patrimônio e receita próprios, e administra a si mesma. O INSS é um exemplo.",
+   "B": "Errada. É o contrário: cada autarquia é criada por lei para um fim específico.",
+   "C": "Errada. A função que exerce não muda sua natureza. Ela continua na administração indireta.",
+   "D": "Errada. Não há hierarquia, só vinculação. O ministério controla se a autarquia cumpre sua finalidade."
+  }
+ },
+ "6e84661dc5d5-24": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. Ver o cidadão como cliente é do modelo gerencial, e carreira com hierarquia é do burocrático.",
+   "B": "Certa. Patrimonialista: descaso com o cidadão e cargo como herança. Burocrático: carreira, hierarquia e regras. Gerencial: cidadão como cliente, foco em resultados e eficiência.",
+   "C": "Errada. Cargo hereditário é a marca do patrimonialismo, e não do modelo gerencial.",
+   "D": "Errada. O descaso com o cidadão não é do modelo gerencial, que o trata como cliente."
+  }
+ },
+ "6e84661dc5d5-25": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. As duas estão certas, mas falta a II: a vertente societal vem dos movimentos sociais dos anos 1960.",
+   "B": "Errada. A III é falsa. A influência foi no sentido contrário.",
+   "C": "Errada. A II está certa, mas a III não.",
+   "D": "Certa. A gerencial aplica o gerencialismo ao Estado (I). A societal nasce dos movimentos sociais (II) e aposta em orçamento participativo e conselhos (IV). A III inverte a história: a gerencial surgiu na Inglaterra e nos EUA e influenciou a reforma brasileira dos anos 1990."
+  }
  },
  "6e84661dc5d5-26": {
   "resposta": "D",

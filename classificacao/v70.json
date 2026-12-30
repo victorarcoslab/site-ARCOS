@@ -1,0 +1,447 @@
+{
+"v70-1": {
+"tema": "ling",
+"assunto": "Paráfrase e reescrita",
+"dificuldade": "Média"
+},
+"v70-2": {
+"tema": "ling",
+"assunto": "Uso das aspas",
+"dificuldade": "Média"
+},
+"v70-4": {
+"tema": "mat",
+"assunto": "Logaritmos e somatório",
+"dificuldade": "Difícil"
+},
+"v70-5": {
+"tema": "qui",
+"assunto": "Ligações químicas",
+"dificuldade": "Fácil"
+},
+"v70-6": {
+"tema": "geom",
+"assunto": "Volume e apótema da pirâmide",
+"dificuldade": "Média"
+},
+"v70-7": {
+"tema": "mat",
+"assunto": "Equação trigonométrica",
+"dificuldade": "Média"
+},
+"v70-8": {
+"tema": "ling",
+"assunto": "Variação linguística",
+"dificuldade": "Fácil"
+},
+"v70-9": {
+"tema": "hum",
+"assunto": "Durkheim e Nísia Floresta: educação",
+"dificuldade": "Média"
+},
+"v70-10": {
+"tema": "hum",
+"assunto": "Arte popular e decolonialidade",
+"dificuldade": "Média"
+},
+"v70-11": {
+"tema": "lit",
+"assunto": "Nísia Floresta e Julia Lopes de Almeida",
+"dificuldade": "Média"
+},
+"v70-12": {
+"tema": "lit",
+"assunto": "Rachel de Queiroz e Lygia Fagundes Telles",
+"dificuldade": "Difícil"
+},
+"v70-13": {
+"tema": "dados",
+"assunto": "Leitura de gráfico de linhas",
+"dificuldade": "Fácil"
+},
+"v70-14": {
+"tema": "geo",
+"assunto": "Migração e trabalho",
+"dificuldade": "Média"
+},
+"v70-15": {
+"tema": "soc",
+"assunto": "Uberização do trabalho",
+"dificuldade": "Média"
+},
+"v70-16": {
+"tema": "soc",
+"assunto": "Trabalho por demanda",
+"dificuldade": "Fácil"
+},
+"v70-17": {
+"tema": "soc",
+"assunto": "Ocupação e renda em gráficos",
+"dificuldade": "Média"
+},
+"v70-18": {
+"tema": "mat",
+"assunto": "Função exponencial e logaritmo",
+"dificuldade": "Média"
+},
+"v70-19": {
+"tema": "hum",
+"assunto": "Arte conceitual e ditadura",
+"dificuldade": "Média"
+},
+"v70-20": {
+"tema": "his",
+"assunto": "América Latina: indígenas após a independência",
+"dificuldade": "Fácil"
+},
+"v70-21": {
+"tema": "his",
+"assunto": "Jesuítas e educação indígena",
+"dificuldade": "Fácil"
+},
+"v70-22": {
+"tema": "ling",
+"assunto": "Leitura de charge",
+"dificuldade": "Média"
+},
+"v70-23": {
+"tema": "geo",
+"assunto": "Desmatamento da Mata Atlântica",
+"dificuldade": "Fácil"
+},
+"v70-24": {
+"tema": "geo",
+"assunto": "Mudança climática na Antártida",
+"dificuldade": "Média"
+},
+"v70-25": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
+"dificuldade": "Média"
+},
+"v70-26": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
+"dificuldade": "Fácil"
+},
+"v70-27": {
+"tema": "geo",
+"assunto": "Tectônica e energia geotérmica",
+"dificuldade": "Média"
+},
+"v70-28": {
+"tema": "qui",
+"assunto": "Termoquímica e estequiometria",
+"dificuldade": "Média"
+},
+"v70-29": {
+"tema": "geo",
+"assunto": "Mercado de carbono",
+"dificuldade": "Média"
+},
+"v70-30": {
+"tema": "geom",
+"assunto": "Volume do cilindro",
+"dificuldade": "Fácil"
+},
+"v70-31": {
+"tema": "qui",
+"assunto": "Corrosão e neutralização",
+"dificuldade": "Média"
+},
+"v70-32": {
+"tema": "qui",
+"assunto": "Deslocamento de equilíbrio",
+"dificuldade": "Média"
+},
+"v70-33": {
+"tema": "geo",
+"assunto": "Consumo e indústria têxtil",
+"dificuldade": "Fácil"
+},
+"v70-34": {
+"tema": "geo",
+"assunto": "Rios da Amazônia",
+"dificuldade": "Média"
+},
+"v70-35": {
+"tema": "geo",
+"assunto": "Movimentos de massa e monitoramento",
+"dificuldade": "Média"
+},
+"v70-36": {
+"tema": "geom",
+"assunto": "Trigonometria no triângulo retângulo",
+"dificuldade": "Média"
+},
+"v70-37": {
+"tema": "geom",
+"assunto": "Equação da circunferência",
+"dificuldade": "Média"
+},
+"v70-38": {
+"tema": "geo",
+"assunto": "Urbanização brasileira",
+"dificuldade": "Fácil"
+},
+"v70-39": {
+"tema": "his",
+"assunto": "Parques infantis e São Paulo dos anos 1930",
+"dificuldade": "Média"
+},
+"v70-40": {
+"tema": "soc",
+"assunto": "Simmel e a vida na cidade grande",
+"dificuldade": "Média"
+},
+"v70-41": {
+"tema": "ling",
+"assunto": "Interpretação de texto: carnaval e política",
+"dificuldade": "Fácil"
+},
+"v70-42": {
+"tema": "hum",
+"assunto": "História do circo",
+"dificuldade": "Média"
+},
+"v70-43": {
+"tema": "hum",
+"assunto": "Exposições imersivas",
+"dificuldade": "Média"
+},
+"v70-44": {
+"tema": "hum",
+"assunto": "Estética: Merleau-Ponty e Cézanne",
+"dificuldade": "Média"
+},
+"v70-45": {
+"tema": "his",
+"assunto": "Renascimento e humanismo",
+"dificuldade": "Fácil"
+},
+"v70-46": {
+"tema": "lit",
+"assunto": "Sophia de Mello Breyner Andresen: O Cristo cigano",
+"dificuldade": "Difícil"
+},
+"v70-47": {
+"tema": "hum",
+"assunto": "Heidegger e a fuga diante da morte",
+"dificuldade": "Média"
+},
+"v70-48": {
+"tema": "lit",
+"assunto": "Paulina Chiziane: Balada de amor ao vento",
+"dificuldade": "Fácil"
+},
+"v70-49": {
+"tema": "his",
+"assunto": "Rotas da Seda",
+"dificuldade": "Média"
+},
+"v70-50": {
+"tema": "his",
+"assunto": "Islamismo na África medieval",
+"dificuldade": "Média"
+},
+"v70-51": {
+"tema": "his",
+"assunto": "Guerra ao Terror",
+"dificuldade": "Fácil"
+},
+"v70-52": {
+"tema": "geo",
+"assunto": "Conflito em Nagorno-Karabakh",
+"dificuldade": "Difícil"
+},
+"v70-53": {
+"tema": "geo",
+"assunto": "Essequibo",
+"dificuldade": "Média"
+},
+"v70-54": {
+"tema": "his",
+"assunto": "Democracia ateniense",
+"dificuldade": "Média"
+},
+"v70-55": {
+"tema": "mat",
+"assunto": "Números perfeitos e sequências",
+"dificuldade": "Média"
+},
+"v70-56": {
+"tema": "bio",
+"assunto": "Classificação filogenética",
+"dificuldade": "Fácil"
+},
+"v70-57": {
+"tema": "bio",
+"assunto": "Clonagem e edição gênica",
+"dificuldade": "Média"
+},
+"v70-58": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
+"dificuldade": "Fácil"
+},
+"v70-59": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
+"dificuldade": "Média"
+},
+"v70-60": {
+"tema": "fis",
+"assunto": "Densidade e ordem de grandeza",
+"dificuldade": "Média"
+},
+"v70-61": {
+"tema": "fis",
+"assunto": "Efeito fotoelétrico",
+"dificuldade": "Fácil"
+},
+"v70-62": {
+"tema": "qui",
+"assunto": "Termoquímica e oxirredução",
+"dificuldade": "Média"
+},
+"v70-63": {
+"tema": "qui",
+"assunto": "Estequiometria com gases",
+"dificuldade": "Média"
+},
+"v70-64": {
+"tema": "bio",
+"assunto": "Mutação viral",
+"dificuldade": "Fácil"
+},
+"v70-65": {
+"tema": "bio",
+"assunto": "Vacinação e imunidade coletiva",
+"dificuldade": "Fácil"
+},
+"v70-66": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
+"dificuldade": "Média"
+},
+"v70-67": {
+"tema": "qui",
+"assunto": "Isótopos e espectrometria de massas",
+"dificuldade": "Média"
+},
+"v70-68": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
+"dificuldade": "Média"
+},
+"v70-69": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
+"dificuldade": "Média"
+},
+"v70-70": {
+"tema": "bio",
+"assunto": "Paladar e transdução sensorial",
+"dificuldade": "Média"
+},
+"v70-71": {
+"tema": "fis",
+"assunto": "Calor sensível",
+"dificuldade": "Média"
+},
+"v70-72": {
+"tema": "fis",
+"assunto": "Queda livre e conservação da energia",
+"dificuldade": "Média"
+},
+"v70-73": {
+"tema": "fis",
+"assunto": "Equilíbrio estável",
+"dificuldade": "Média"
+},
+"v70-74": {
+"tema": "mat",
+"assunto": "Transformações de gráficos",
+"dificuldade": "Média"
+},
+"v70-75": {
+"tema": "fis",
+"assunto": "Gráfico de altura por tempo",
+"dificuldade": "Média"
+},
+"v70-76": {
+"tema": "fis",
+"assunto": "Nível de intensidade sonora",
+"dificuldade": "Média"
+},
+"v70-77": {
+"tema": "fis",
+"assunto": "Equação fundamental da onda",
+"dificuldade": "Fácil"
+},
+"v70-78": {
+"tema": "bio",
+"assunto": "Teoria endossimbiótica",
+"dificuldade": "Fácil"
+},
+"v70-79": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
+"dificuldade": "Fácil"
+},
+"v70-80": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
+"dificuldade": "Fácil"
+},
+"v70-81": {
+"tema": "qui",
+"assunto": "Polaridade e volatilidade",
+"dificuldade": "Média"
+},
+"v70-82": {
+"tema": "bio",
+"assunto": "Adubação e lixiviação",
+"dificuldade": "Fácil"
+},
+"v70-83": {
+"tema": "qui",
+"assunto": "Concentração em mol/L",
+"dificuldade": "Média"
+},
+"v70-84": {
+"tema": "bio",
+"assunto": "Estômatos",
+"dificuldade": "Média"
+},
+"v70-85": {
+"tema": "bio",
+"assunto": "Nicho ecológico e competição",
+"dificuldade": "Fácil"
+},
+"v70-86": {
+"tema": "bio",
+"assunto": "Respiração dos invertebrados",
+"dificuldade": "Média"
+},
+"v70-87": {
+"tema": "lit",
+"assunto": "Djaimilia Pereira de Almeida: A visão das plantas",
+"dificuldade": "Média"
+},
+"v70-88": {
+"tema": "his",
+"assunto": "Fim do tráfico de escravizados",
+"dificuldade": "Média"
+},
+"v70-89": {
+"tema": "lit",
+"assunto": "Conceição Evaristo: Canção para ninar menino grande",
+"dificuldade": "Média"
+},
+"v70-90": {
+"tema": "lit",
+"assunto": "Conceição Evaristo: masculinidade",
+"dificuldade": "Fácil"
+}
+}

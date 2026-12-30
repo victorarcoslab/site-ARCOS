@@ -54,7 +54,8 @@ function gerar(publico=path.join(raiz,'public')){
  for(const [lote,ref] of Object.entries(cat.lotes)){
   const arquivo=path.join(publico,'questoes',lote+'.json')
   if(!fs.existsSync(arquivo))continue
-  const dados=JSON.parse(fs.readFileSync(arquivo,'utf8')),prova=[]
+  const dados=JSON.parse(fs.readFileSync(arquivo,'utf8')),prova=[],guia=path.join(raiz,'classificacao',lote+'.json')
+  const classes=fs.existsSync(guia)?JSON.parse(fs.readFileSync(guia,'utf8')):{}
   for(const q of dados.questoes.sort((a,b)=>a.n-b.n||(a.variante||'').localeCompare(b.variante||''))){
    if(q.status!=='conferida'||q.direitos?.exibir!==true)continue
    const oficial=ref.questoes[q.n+(q.variante?'-'+q.variante:'')],apoio=(q.apoio||[]).flatMap(id=>dados.apoios[id]||[]),letras=[...ref.letras]
@@ -63,7 +64,7 @@ function gerar(publico=path.join(raiz,'public')){
    const notas=cat.notas?.[q.id],nota=ref.prova===cat.lotes.v13.prova&&editorial['13-'+q.n]
    if(!motivos&&Array.isArray(notas)&&notas.length===letras.length)lista(notas,ORIGEM_NOTAS)
    if(!motivos&&nota&&nota[0]===q.resposta)lista(nota[2],'Comentário editorial do Arcos Lab')
-   const item={q,lote,ref,apoio,motivos,origem,
+   const item={q,lote,ref,apoio,motivos,origem,classe:classes[q.id],
     assuntos:oficial.tema?[[oficial.tema,oficial.tema]]:(oficial.temas||[]).filter(t=>temas[t]).slice(0,2).map(t=>[t,temas[t]]),
     igual:[ref.letras,q.resposta,assinatura(apoio),assinatura(q.enunciado),...q.opcoes.map(o=>assinatura(o.conteudo))].join('|')}
    itens.push(item);prova.push(item)
@@ -72,9 +73,14 @@ function gerar(publico=path.join(raiz,'public')){
  }
 
  /* A mesma questão em cadernos diferentes tem uma página só. Os outros endereços levam a ela. */
- const grupos=new Map(),desvios=[]
- for(const i of itens)grupos.has(i.igual)?grupos.get(i.igual).push(i):grupos.set(i.igual,[i])
- for(const grupo of grupos.values()){
+ /* O canônico junta também as que só mudam em marca de lista, número citado no texto de apoio ou recorte da figura. */
+ const grupos=new Map(),porCanonico=new Map(),desvios=[]
+ for(const i of itens){
+  const grupo=grupos.get(i.igual)||porCanonico.get(i.q.canonico)||[]
+  if(grupo.length&&grupo[0].q.resposta!==i.q.resposta)throw Error('Repetidas com gabaritos diferentes: '+grupo[0].q.id+' e '+i.q.id)
+  grupo.push(i);grupos.set(i.igual,grupo);porCanonico.set(i.q.canonico,grupo)
+ }
+ for(const grupo of new Set(grupos.values())){
   const principal=grupo[0],comentada=grupo.find(i=>i.motivos)
   if(comentada){principal.motivos=comentada.motivos;principal.origem=comentada.origem}
   principal.repetidas=grupo.slice(1)
@@ -93,10 +99,11 @@ function gerar(publico=path.join(raiz,'public')){
   const h1='Questão '+q.n+idioma,titulo=corta(texto||h1,62)+' | '+edicao+' Q'+q.n+(q.variante?' '+q.variante:''),descricao=corta(edicao+', questão '+q.n+idioma+'. '+texto,155)
   const opcoes=q.opcoes.map(o=>`<div class="qOpcao" data-letra="${o.id}"><label><input type="radio" name="resposta" value="${o.id}">${o.conteudo?.length?`<span class="qLetra">${o.id}</span><span class="qConteudo">${blocos(o.conteudo,true)}</span>`:`<span class="qConteudo">${nome(o.id)}</span>`}</label>${i.motivos?`<p class="qMotivo"><strong>${o.id===q.resposta?'Por que está certa:':'Por que não é esta:'}</strong> ${esc(i.motivos[o.id])}</p>`:''}</div>`).join('')
   const assuntos=i.assuntos.map(([id,nome])=>{const u=enderecoAssunto?.(id);return u?`<a href="${esc(u)}">${esc(nome)}</a>`:esc(nome)}).join(' · ')
+  const c=i.classe,classe=c?`<br>${i.assuntos.some(a=>a[1].endsWith(c.assunto))?'':'Assunto: '+esc(c.assunto)+' · '}Dificuldade estimada: ${c.dificuldade.toLowerCase()}`:''
   const antes=prova[k-1],depois=prova[k+1]
   const trilha=[['Arcos Lab','/'],[ref.titulo,linkProva(i)],[h1,endereco]]
   const dados={'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:trilha.map(([name,u],j)=>({'@type':'ListItem',position:j+1,name,item:SITE+u}))}
-  const corpo=`<article class="qNativa" data-resposta="${q.resposta}"><h1>${h1}</h1><p class="origem"><a href="${esc(linkProva(i))}">${esc(ref.titulo)}</a>${assuntos?'<br>'+assuntos:''}</p>${i.apoio.length?`<section class="qApoio"><p class="qRotulo">Texto de apoio</p>${blocos(i.apoio)}</section>`:''}<div class="qEnunciado" id="enunciado">${blocos(q.enunciado)}</div><form class="qForm"><fieldset aria-describedby="enunciado"><legend>Alternativas da questão ${q.n}</legend>${opcoes}</fieldset><button class="primary qEnviar" type="submit">Responder</button><p class="falta" role="alert"></p></form><section class="qResultado" tabindex="-1" hidden><h2></h2><p>Gabarito da banca: <strong>${nome(q.resposta)}</strong>.</p><p><small>${i.motivos?esc(i.origem):'As explicações de cada alternativa desta questão ainda estão em preparação.'}</small></p></section><nav class="passos" aria-label="Outras questões da prova">${antes?`<a href="${url(antes)}">← Questão ${antes.q.n}</a>`:'<span></span>'}${depois?`<a class="botao" href="${url(depois)}">Questão ${depois.q.n} →</a>`:''}</nav>${i.repetidas.length?`<p class="origem">A mesma questão também caiu em: ${i.repetidas.map(r=>`<a href="${esc(linkProva(r))}">${esc(r.ref.titulo)}</a>, questão ${r.q.n}`).join('; ')}.</p>`:''}<p class="origem"><a href="${esc(q.revisao.fonte)}" rel="nofollow noopener">Consultar a prova original</a></p></article>`
+  const corpo=`<article class="qNativa" data-resposta="${q.resposta}"><h1>${h1}</h1><p class="origem"><a href="${esc(linkProva(i))}">${esc(ref.titulo)}</a>${assuntos?'<br>'+assuntos:''}${classe}</p>${i.apoio.length?`<section class="qApoio"><p class="qRotulo">Texto de apoio</p>${blocos(i.apoio)}</section>`:''}<div class="qEnunciado" id="enunciado">${blocos(q.enunciado)}</div><form class="qForm"><fieldset aria-describedby="enunciado"><legend>Alternativas da questão ${q.n}</legend>${opcoes}</fieldset><button class="primary qEnviar" type="submit">Responder</button><p class="falta" role="alert"></p></form><section class="qResultado" tabindex="-1" hidden><h2></h2><p>Gabarito da banca: <strong>${nome(q.resposta)}</strong>.</p><p><small>${i.motivos?esc(i.origem):'As explicações de cada alternativa desta questão ainda estão em preparação.'}</small></p></section><nav class="passos" aria-label="Outras questões da prova">${antes?`<a href="${url(antes)}">← Questão ${antes.q.n}</a>`:'<span></span>'}${depois?`<a class="botao" href="${url(depois)}">Questão ${depois.q.n} →</a>`:''}</nav>${i.repetidas.length?`<p class="origem">A mesma questão também caiu em: ${i.repetidas.map(r=>`<a href="${esc(linkProva(r))}">${esc(r.ref.titulo)}</a>, questão ${r.q.n}`).join('; ')}.</p>`:''}<p class="origem"><a href="${esc(q.revisao.fonte)}" rel="nofollow noopener">Consultar a prova original</a></p></article>`
   fs.mkdirSync(path.join(saida,q.id))
   fs.writeFileSync(path.join(saida,q.id,'index.html'),`<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(titulo)}</title><meta name="description" content="${esc(descricao)}"><link rel="canonical" href="${SITE+endereco}"><meta name="theme-color" content="#143E36"><meta property="og:type" content="website"><meta property="og:site_name" content="Arcos Lab"><meta property="og:title" content="${esc(titulo)}"><meta property="og:description" content="${esc(descricao)}"><meta property="og:url" content="${SITE+endereco}">${icone}<link rel="stylesheet" href="/questao/pagina.css"><script type="application/ld+json">${JSON.stringify(dados).replace(/</g,'\\u003c')}</script><script src="/questao/pagina.js" defer></script><noscript><style>.qNativa .qMotivo,.qResultado[hidden]{display:block!important}.qEnviar{display:none!important}</style></noscript></head><body><header><a href="/" aria-label="Arcos Lab, página inicial">${logo}</a><a class="botao" href="/">Estudar grátis</a></header><main>${corpo}</main><footer><a href="/#concursos">Concursos</a><a href="/#medicina">Medicina</a><a href="/#administracao">Administração</a></footer></body></html>`)
  })
