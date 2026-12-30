@@ -1,0 +1,255 @@
+{
+"v156-1": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Seriam 12,9% do total. A diferença é de 12%.",
+"B": "Seriam 13,3% do total. A diferença é de 12%.",
+"C": "Certa. Privados: 22 + 15 + 12 = 49%. Públicos: 21 + 16 = 37%. A diferença é 12% de 21874, cerca de 2625.",
+"D": "Seriam 13,7% do total. A diferença é de 12%.",
+"E": "Seriam 13,8% do total. A diferença é de 12%."
+}
+},
+"v156-2": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "A altura total não é 29,5 cm, e os 12% do Santander não entram na faixa BE.",
+"B": "Certa. A coluna da esquerda tem 43% da área. O Banco do Brasil, com 21%, mede 10,5 cm: a altura total é 21,5. À direita estão 57% da área, e a faixa de Caixa e Itaú tem 31%: BE = 31/57 de 21,5.",
+"C": "11 cm é a altura do Bradesco, que está em outra coluna, de largura diferente.",
+"D": "BE não se acha somando pouco à altura do Bradesco. As colunas têm larguras diferentes.",
+"E": "Os 31% de Caixa e Itaú devem ser comparados com os 57% da coluna da direita e com a altura total."
+}
+},
+"v156-3": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "1620º é de 11 lados. A área seria 33 + 19/2 – 1 = 41,5.",
+"B": "1800º é 10 × 180º. Faltou tirar 2 do número de lados.",
+"C": "1980º é de 13 lados. A área seria 44,5.",
+"D": "Certa. Com n lados, p = n + 8 e i = n + 22. A área (n + 22) + (n + 8)/2 – 1 = 40 dá n = 10. A soma é (10 – 2) × 180º = 1440º.",
+"E": "1260º é de 9 lados. A área seria 38,5."
+}
+},
+"v156-4": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "R$ 27,00 pagariam 1,08 km. O excesso é de 1,5 km.",
+"B": "R$ 38,50 não é 25 vezes 1,5. Mistura o preço com os 18,5 km.",
+"C": "R$ 35,00 pagariam 1,4 km. O excesso é de 1,5 km.",
+"D": "R$ 39,00 pagariam 1,56 km. O excesso é de 1,5 km.",
+"E": "Certa. A distância é √(12² + 16²) = 20 km. Passa de 18,5 em 1,5 km: 1,5 × 25 = R$ 37,50."
+}
+},
+"v156-5": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Para a soma dar 398, o último x teria de passar um pouco de 28. Ele é 27.",
+"B": "Para a soma dar 456, o último x teria de passar de 30. Ele é 27.",
+"C": "Certa. Os intervalos se emendam: a soma é y(27) – y(1), pois o 26º intervalo termina em x = 27. São (729 – 1)/2 = 364.",
+"D": "Para a soma dar 484, o último x teria de ser cerca de 31. Ele é 27.",
+"E": "Para a soma dar 414, o último x teria de ser quase 29. Ele é 27."
+}
+},
+"v156-6": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Os pontos são (2; 6) e (3; 8,5). A inclinação é 8,5 – 6 = 2,5, e 6 = 2,5 × 2 + 1.",
+"B": "1,5 é a subida de x = 1 a x = 2. De 2 a 3 ela é 2,5.",
+"C": "Em x = 2 dá 5,5, e a parábola passa por 6.",
+"D": "A inclinação está certa, mas em x = 2 dá 4, e não 6.",
+"E": "Em x = 2 dá 6,5, e a parábola passa por 6."
+}
+},
+"v156-7": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "O quadrado seria 6,75, e a conta 2² + 2² dá 8.",
+"B": "Certa. A volta mede 2π, e o diâmetro do cilindro é 2. O ponto mais alto (y = 1) e o mais baixo (y = –1) ficam em lados opostos: 2 na horizontal e 2 na vertical. O eixo é √(4 + 4) = 2√2.",
+"C": "2√5 é a diagonal com altura 4, a do cilindro. A elipse só varia 2 na vertical.",
+"D": "O valor, cerca de 2,1, daria uma altura de só 0,7. A senoide varia 2.",
+"E": "O quadrado seria 12, e a conta 2² + 2² dá 8."
+}
+},
+"v156-9": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "5√3 é só quanto o gancho se afasta na direção x.",
+"B": "O quadrado seria 192, e a soma 75 + 169 dá 244.",
+"C": "O quadrado seria 108, menos que os 169 que vêm só da direção y.",
+"D": "Certa. AB fica a 210º: (–5√3, –5). BC fica a 210 + 60 = 270º: (0, –8). A soma é (–5√3, –13), e z = –2 + 2 = 0. A distância é √(75 + 169) = √244 = 2√61.",
+"E": "164 é 10² + 8², como se AB e BC fossem perpendiculares. O giro entre eles é de 60º."
+}
+},
+"v156-10": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "90 é 10 × 9, que conta cada par de sementes duas vezes. É preciso dividir por 2.",
+"B": "Vale para duas sementes já escolhidas. Falta contar quais das dez não germinam.",
+"C": "10! conta todas as ordens das dez sementes. Só importa quais duas falham.",
+"D": "Certa. Há 10 × 9 ÷ 2 = 45 modos de escolher as duas que falham. Cada um tem probabilidade 0,9⁸ × 0,1².",
+"E": "Falta o fator das duas que falham, e 10! não divide essa conta."
+}
+},
+"v156-11": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "Todos os pares de termos somam –2,5, e cinco pares não dão –9.",
+"B": "O inverso não troca o sinal. Todos os termos são negativos e não se cancelam.",
+"C": "–5,5 não é múltiplo de –2,5, que é a soma de cada par de termos.",
+"D": "Todos os termos são negativos, e a soma não pode ser positiva.",
+"E": "Certa. Elevar a –1 é inverter: –2, –1/2, –2, –1/2... Em dez termos há cinco de cada: 5 × (–2,5) = –12,5."
+}
+},
+"v156-12": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. São 20 × 3 = 60 pipas, cada uma com uma folha de 15 × 15 = 225 cm². O total é 13500 cm², ou 1,35 m².",
+"B": "Fica perto da área das faces prontas, 0,055 m². O papel dobrado gasta muito mais.",
+"C": "Errou-se a passagem de unidade: 1 m² tem 10000 cm², e não 100000.",
+"D": "É dez vezes a área das faces prontas. O papel são 60 folhas de 225 cm².",
+"E": "Conta uma folha por face. Cada face leva três."
+}
+},
+"v156-13": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. A maior diagonal vai de um vértice da face até o incentro. No triângulo equilátero isso é 2/3 da altura: 2/3 de 4√3 = 8√3/3.",
+"B": "2√3 é a metade da altura. O incentro fica a 2/3 dela, a partir do vértice.",
+"C": "4 cm é a metade da aresta, que é um lado da pipa, e a diagonal é maior que ele.",
+"D": "É a distância do incentro ao lado da face, o outro terço da altura.",
+"E": "4√3 é a altura inteira da face. A pipa vai só até o incentro."
+}
+},
+"v156-14": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "A diferença entre os quadrados dos raios extremos é 144 – 4 = 140.",
+"B": "Seria preciso que os raios extremos tivessem quadrados com diferença 132. Eles são 144 e 4.",
+"C": "Certa. A primeira tem centro (6, 3) e raio 7. A segunda, centro (2, 6) e raio √(k + 40). Os centros distam 5: o segundo raio vai de 7 – 5 = 2 a 7 + 5 = 12. Então k + 40 vai de 4 a 144, e k, de –36 a 104.",
+"D": "Os extremos são k = –36 e k = 104, que distam 140.",
+"E": "Com o raio menor igual a 4 daria 144 – 16 = 128. O raio menor é 2."
+}
+},
+"v156-15": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Em x = 19 dá 1, e deveria dar 99.",
+"B": "Certa. O resto é ax + b, com valor 99 em x = 19 e 19 em x = 99. Então a = (19 – 99)/(99 – 19) = –1 e b = 99 + 19 = 118.",
+"C": "Em x = 19 dá 61, e deveria dar 99.",
+"D": "Em x = 19 dá 39. E o resto tem de diminuir quando x aumenta.",
+"E": "Em x = 19 dá 99, mas em x = 99 dá 179, e deveria dar 19."
+}
+},
+"v156-16": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Daria β = π – 8π/9 = π/9, e 4β = 4π/9, mas a soma dos ângulos da base seria 5π/9.",
+"B": "Com α = π/3, β também seria π/3. A soma da base, 2π/3, não é 4π/3.",
+"C": "Daria β = π/13, e 4β = 4π/13. A soma da base seria 7π/13.",
+"D": "Certa. A soma da base é π – α = 4β. O ângulo entre a tangente e a corda T₁T₂ é igual a α, e então β = π – 2α. Daí π – α = 4π – 8α, e α = 3π/7.",
+"E": "Daria β = π/15, e 4β = 4π/15. A soma da base seria 8π/15."
+}
+},
+"v156-17": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Amanda gastou menos tempo, mas o texto não dá a distância de cada caminho nem a duração total. Não há como garantir.",
+"B": "Certa. O caminho de Amanda cruza as curvas sempre rumo às mais altas: 900, 1200, 1500, 1800, 2100, 2400. Entre duas curvas vizinhas a altitude varia no máximo 300 m.",
+"C": "Os caminhos se cruzam no mapa, mas nada diz que os dois grupos passaram ali na mesma hora.",
+"D": "Bianca passa de 1800 m e volta a ficar abaixo dessa curva, mas não chega a 1500 m. A descida pode ter sido menor que 300 m.",
+"E": "Chegar antes não basta: o caminho de Amanda parece mais curto, e então a velocidade pode ter sido menor."
+}
+},
+"v156-18": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "Bianca (linha fina) desce de 1800 a 1200 m. No mapa, o caminho dela não volta a cruzar a curva de 1500 m.",
+"B": "Os dois grupos chegam às 12h, e deveria haver 40 minutos de diferença. A linha fina ainda desce até 1200 m.",
+"C": "Trechos na vertical significam mudar de altitude sem gastar tempo, o que é impossível.",
+"D": "As duas linhas chegam a 2400 m às 12h. Bianca deveria chegar 40 minutos depois.",
+"E": "Certa. As cores não seguem as do mapa: quem chega antes é Amanda, a linha grossa. Ela sobe sempre e chega às 12h. Bianca (linha fina) passa pela primeira elevação, de 1800 m, desce sem ir abaixo de 1500 m, sobe de novo e chega cerca de 40 minutos depois."
+}
+},
+"v156-20": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Traduz: linhas B, C e A, com as colunas na ordem E, F e D.",
+"B": "Certa. O diagrama tem cinco ligações: 1, 2, 2, 3 e 1. Esta matriz tem os números 1, 2, 1, 1, 3 e 1: são seis ligações, e só um 2.",
+"C": "Traduz: linhas A, B e C e colunas D, E e F, na ordem natural.",
+"D": "Traduz: colunas D, E e F e linhas na ordem B, A e C.",
+"E": "Traduz: colunas D, E e F e linhas na ordem B, C e A."
+}
+},
+"v156-21": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "151 + 8 = 159, que não é múltiplo de 10.",
+"B": "151 + 7 = 158, que não é múltiplo de 10. 7 é só o último dígito dado.",
+"C": "Certa. 9 + 21 + 8 + 24 + 5 + 6 + 0 + 27 + 3 + 27 + 0 + 21 = 151. O próximo múltiplo de 10 é 160, e 160 – 151 = 9.",
+"D": "151 + 6 = 157, que não é múltiplo de 10.",
+"E": "151 + 5 = 156, que não é múltiplo de 10."
+}
+},
+"v156-22": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. São 66 × 2 = 132 horas. De 2ª a 5ª fazem 3 × 8 × 4 = 96. Na 6ª restam 36, 12 para cada: das 7h às 20h, com o almoço. Cada dia de 8 horas custa 240 + 120 = R$ 360. São 12 × 360 = 4320 e, na 6ª, 3 × (360 + 4 × 80) = 2040. Total: R$ 6.360,00.",
+"B": "O custo está certo, mas às 20h30 já se teriam trabalhado 12 horas e meia. Bastam 12.",
+"C": "Às 19h30 cada um teria 11 horas e meia de trabalho, e faltaria meia hora. O custo também fica curto.",
+"D": "Falta tempo para terminar, e o custo é R$ 300,00 menor que o devido.",
+"E": "Às 21h cada um teria 13 horas de trabalho, uma a mais que o preciso, e com custo menor que o certo."
+}
+},
+"v156-23": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "1,001 e 1,0011 são taxas de 0,1% e 0,11%. Para 1% e 1,1%, os fatores são 1,01 e 1,011.",
+"B": "Os fatores estão errados, e 200000 – 80000 mistura o valor do resgate com o da aplicação.",
+"C": "120000 desconta os 80000 sem os juros. É preciso descontar o que eles renderam em dez meses.",
+"D": "O expoente do divisor teria de ser 10. E, com 20 e 8, o resultado sairia em dezenas de milhar de reais.",
+"E": "Certa. Os 80000 viram 80000 . 1,01¹⁰. O resto dos 200000 veio da outra quantia, x . 1,011¹⁰. Basta dividir esse resto por 1,011¹⁰."
+}
+},
+"v156-24": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Com b = 6, daria a = 6, e o zero da função não ficaria em –1/4.",
+"B": "Com b = 6, daria a = 7. Mas –7/4 + 6 não é 4.",
+"C": "Com b = 6, daria a = 9. Mas –9/4 + 6 não é 4.",
+"D": "Certa. Em x = 0, 2 – log₂ b = log₂ (2/3), e então 4/b = 2/3 e b = 6. Em x = –1/4 a função é zero: –a/4 + 6 = 4, e a = 8. A soma é 14.",
+"E": "Com b = 6, daria a = 5. Mas –5/4 + 6 não é 4."
+}
+},
+"v156-25": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Escolhem-se 6 dos 10 casais, em 10!/(6! 4!) modos. De cada um entra só uma das duas pessoas: 2⁶.",
+"B": "10!/4! conta a ordem dos casais, que não importa, e o fator 6! repete essa contagem.",
+"C": "2⁶ multiplica, e não divide. E 10! ordena todos os casais.",
+"D": "Falta escolher a pessoa em cada um dos seis casais, que é o fator 2⁶.",
+"E": "Falta dividir por 4!, dos casais que ficam de fora."
+}
+}
+}

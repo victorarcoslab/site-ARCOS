@@ -1,0 +1,117 @@
+{
+"v156-1": {
+"tema": "dados",
+"assunto": "Porcentagem em gráfico de áreas",
+"dificuldade": "Fácil"
+},
+"v156-2": {
+"tema": "geom",
+"assunto": "Áreas proporcionais",
+"dificuldade": "Difícil"
+},
+"v156-3": {
+"tema": "geom",
+"assunto": "Polígonos e teorema de Pick",
+"dificuldade": "Média"
+},
+"v156-4": {
+"tema": "geom",
+"assunto": "Teorema de Pitágoras",
+"dificuldade": "Fácil"
+},
+"v156-5": {
+"tema": "mat",
+"assunto": "Progressão aritmética",
+"dificuldade": "Média"
+},
+"v156-6": {
+"tema": "mat",
+"assunto": "Equação da reta",
+"dificuldade": "Fácil"
+},
+"v156-7": {
+"tema": "geom",
+"assunto": "Cilindro e função seno",
+"dificuldade": "Difícil"
+},
+"v156-9": {
+"tema": "geom",
+"assunto": "Trigonometria e distância no espaço",
+"dificuldade": "Difícil"
+},
+"v156-10": {
+"tema": "prob",
+"assunto": "Distribuição binomial",
+"dificuldade": "Média"
+},
+"v156-11": {
+"tema": "log",
+"assunto": "Algoritmo e sequência",
+"dificuldade": "Média"
+},
+"v156-12": {
+"tema": "geom",
+"assunto": "Área do quadrado e unidades",
+"dificuldade": "Fácil"
+},
+"v156-13": {
+"tema": "geom",
+"assunto": "Incentro do triângulo equilátero",
+"dificuldade": "Média"
+},
+"v156-14": {
+"tema": "geom",
+"assunto": "Posição relativa de circunferências",
+"dificuldade": "Difícil"
+},
+"v156-15": {
+"tema": "mat",
+"assunto": "Resto da divisão de polinômios",
+"dificuldade": "Média"
+},
+"v156-16": {
+"tema": "geom",
+"assunto": "Ângulos na circunferência",
+"dificuldade": "Difícil"
+},
+"v156-17": {
+"tema": "log",
+"assunto": "Leitura de curvas de nível",
+"dificuldade": "Média"
+},
+"v156-18": {
+"tema": "dados",
+"assunto": "Gráfico de altitude no tempo",
+"dificuldade": "Média"
+},
+"v156-20": {
+"tema": "mat",
+"assunto": "Matrizes",
+"dificuldade": "Média"
+},
+"v156-21": {
+"tema": "mat",
+"assunto": "Resto da divisão e dígito de controle",
+"dificuldade": "Fácil"
+},
+"v156-22": {
+"tema": "fin",
+"assunto": "Custo de mão de obra e hora extra",
+"dificuldade": "Média"
+},
+"v156-23": {
+"tema": "fin",
+"assunto": "Juros compostos",
+"dificuldade": "Fácil"
+},
+"v156-24": {
+"tema": "mat",
+"assunto": "Função logarítmica",
+"dificuldade": "Média"
+},
+"v156-25": {
+"tema": "prob",
+"assunto": "Combinação e princípio multiplicativo",
+"dificuldade": "Média"
+}
+}
