@@ -2,12 +2,12 @@
 -- No bank data is kept here: payouts happen outside the site and are only written down.
 -- Browsers have no access to these tables or functions. The assinatura Edge Function uses the secret key.
 BEGIN;
--- The percentages stay empty until they are decided, and coupons cannot be turned on without them.
+-- Percentages chosen by Victor on 2026-12-30. Coupons start turned off and cannot be turned on without both.
 CREATE TABLE public.parceiros_ajustes (
  unico boolean PRIMARY KEY DEFAULT true CHECK (unico),
  ligado boolean NOT NULL DEFAULT false,
- comissao numeric(5,2) CHECK (comissao BETWEEN 0 AND 80),
- desconto numeric(5,2) CHECK (desconto BETWEEN 0 AND 80),
+ comissao numeric(5,2) DEFAULT 30 CHECK (comissao BETWEEN 0 AND 80),
+ desconto numeric(5,2) DEFAULT 10 CHECK (desconto BETWEEN 0 AND 80),
  carencia_dias integer NOT NULL DEFAULT 30 CHECK (carencia_dias BETWEEN 7 AND 120),
  CHECK (NOT ligado OR comissao IS NOT NULL AND desconto IS NOT NULL)
 );

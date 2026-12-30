@@ -131,11 +131,11 @@ subs[low.subscription].deleted=true;await warn({subscription:{id:low.subscriptio
 for(let i=0;i<5;i++){assert.equal((await call('davi','assinar')).status,200);await call('davi','cancelar')}
 assert.equal((await call('davi','assinar')).status,409)
 
-// Partners. Only an administrator registers them, and coupons stay off until the percentages are chosen.
+// Partners. Only an administrator registers them, and coupons start off, with 30% and 10%.
 const ask=(who,acao,more)=>call(who,acao,undefined,more)
 assert.equal((await ask('influ','parceiros')).status,409)
 psql(`INSERT INTO administradores VALUES('${people.dono}')`)
-assert.equal((await ask('dono','estado')).administra,true);assert.equal((await ask('dono','parceiros')).ajustes.comissao,null)
+assert.equal((await ask('dono','estado')).administra,true);assert.deepEqual((await ask('dono','parceiros')).ajustes,{ligado:false,comissao:30,desconto:10,carencia_dias:30})
 const partner={nome:'Influ Teste',cupom:'influ10',email:'INFLU@teste.invalid',ativo:true}
 for(const acao of ['parceiros_ajustar','parceiro_salvar'])assert.equal((await ask('influ',acao,{...partner,carencia:30})).status,409)
 assert.equal((await ask('dono','parceiro_salvar',{...partner,email:'ninguem@teste.invalid'})).status,409)

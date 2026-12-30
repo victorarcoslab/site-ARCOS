@@ -34,7 +34,7 @@ Uma conta com assinatura aberta não pode ser excluída, para não deixar um car
 
 ## Parceiros, cupons e comissão
 
-A migração `20261231000100_parceiros.sql` vem depois da `20261230000100_premium.sql`. Os cupons têm um interruptor próprio, `parceiros_ajustes.ligado`, que só liga com comissão e desconto preenchidos.
+A migração `20261231000100_parceiros.sql` vem depois da `20261230000100_premium.sql`. Os cupons têm um interruptor próprio, `parceiros_ajustes.ligado`, que começa desligado. A comissão é de 30% e o desconto de 10%, e os dois podem mudar no painel.
 
 - O parceiro divulga `https://arcoslab.com/?cupom=NOME`, ou o aluno digita o cupom na tela do Premium. O navegador lembra o cupom do link por 30 dias.
 - O desconto vale enquanto a assinatura continuar. O cupom serve só para quem nunca pagou, e o parceiro não usa o próprio.
