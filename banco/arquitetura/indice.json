@@ -12,7 +12,8 @@
     "000010.json",
     "000011.json",
     "000012.json",
-    "000013.json"
+    "000013.json",
+    "000014.json"
   ],
   "ids": [
     "fgv-cmsp-2024-arquitetura-t1-56",
@@ -119,7 +120,16 @@
     "cebraspe-cau-mg-2025-078-002-01-118",
     "cebraspe-cau-mg-2025-078-002-01-119",
     "cebraspe-cau-mg-2025-078-002-01-120",
-    "cebraspe-fub-2025-088-002-01-51"
+    "cebraspe-fub-2025-088-002-01-51",
+    "cebraspe-fub-2025-088-002-01-52",
+    "cebraspe-fub-2025-088-002-01-53",
+    "cebraspe-fub-2025-088-002-01-54",
+    "cebraspe-fub-2025-088-002-01-56",
+    "cebraspe-fub-2025-088-002-01-57",
+    "cebraspe-fub-2025-088-002-01-58",
+    "cebraspe-fub-2025-088-002-01-59",
+    "cebraspe-fub-2025-088-002-01-60",
+    "cebraspe-fub-2025-088-002-01-61"
   ],
   "pendencias": [
     {
@@ -1140,6 +1150,64 @@
       ],
       "treino": false,
       "motivo": "O definitivo é C. A enumeração reproduz o alcance da redação original do § 1º, sem a inclusão do valor turístico em 1977. Revisar a leitura exemplificativa ou exaustiva antes de liberar."
+    },
+    {
+      "banca": "Cebraspe",
+      "instituicao": "Fundação Universidade de Brasília",
+      "ano": 2025,
+      "edital": "Edital nº 1 – FUB, de 03/04/2025",
+      "cargo": "Cargo 2 · Arquiteto e Urbanista",
+      "dataAplicacao": "2025-06-29",
+      "caderno": "088_FUB_002_01",
+      "prova": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_002_01.pdf",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_002_01.pdf",
+      "edicao": "2025",
+      "etapa": "Objetiva · P2 · 29/06/2025",
+      "turno": "manhã",
+      "idioma": "pt-BR",
+      "bloco": "Conhecimentos específicos",
+      "orgao": "Fundação Universidade de Brasília",
+      "municipio": null,
+      "uf": "DF",
+      "urlEdital": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Ed_1_FUB_25_abertura.pdf",
+      "urlHorarios": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Ed_2_FUB_25_locais_horarios.html",
+      "urlConcurso": "https://www.cebraspe.org.br/concursos/fub_25",
+      "paginaGabarito": 1,
+      "tipoGabarito": "definitivo",
+      "procedencia": "Cebraspe · FUB · cargo 2 · 088_FUB_002_01, sem cor indicada. Edital nº 1, itens 1.3 e 1.3.1, indica o Distrito Federal, sem município específico. Edital nº 2, nível superior, início às 8h30. No PDF do gabarito, vale o quadro identificado como definitivo, conferido com as justificativas de recursos.",
+      "urlRecursos": "https://cdn.cebraspe.org.br/concursos/fub_25/arquivos/FUB_25_Justificativas_de_altera%C3%A7%C3%B5es_de_gabarito.pdf",
+      "id": "cebraspe-fub-2025-088-002-01-55",
+      "idCanonico": "cebraspe-fub-2025-arquitetura-patrimonio-art-216-livros-registro-imaterial",
+      "area": "arquitetura",
+      "areasCompativeis": [
+        "arquitetura"
+      ],
+      "compartilhada": false,
+      "equivalencias": [],
+      "numero": 55,
+      "pagina": 1,
+      "referenciaOriginal": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_002_01.pdf#page=1",
+      "disciplina": "Patrimônio cultural",
+      "assunto": "Patrimônio imaterial",
+      "subassunto": "Alcance constitucional e livros de registro",
+      "formato": "certo/errado",
+      "correta": "E",
+      "status": "pendente",
+      "origemComentarios": "Arcos Lab · comentário editorial",
+      "conferidoEm": "2026-12-31",
+      "comentarios": {
+        "C": "A leitura por exemplos é plausível. Os incisos I e II do art. 216 abrangem expressões e modos de fazer. Uma feira também pode ser referência cultural para um grupo. Essa compatibilidade não demonstra que a classificação apresentada esteja expressa na Constituição.",
+        "E": "O julgamento oficial se explica pela fonte atribuída à lista. As quatro categorias correspondem aos livros previstos no Decreto nº 3.551/2000. O art. 216 adota um conceito mais amplo, inclui bens materiais e exige vínculo com a identidade, a ação ou a memória dos grupos sociais."
+      },
+      "norma": "Constituição Federal, art. 216, caput e incisos I a V. Decreto nº 3.551/2000, art. 1º, § 1º, I a IV.",
+      "edicaoNorma": "Textos dos dispositivos vigentes em 29/06/2025.",
+      "mudancasPosteriores": "Não foi identificada mudança posterior que altere a conclusão nos dispositivos citados.",
+      "fontesTecnicas": [
+        "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+        "https://www.planalto.gov.br/ccivil_03/decreto/d3551.htm"
+      ],
+      "treino": false,
+      "motivo": "Gabarito definitivo E. A enumeração pode ser lida como exemplos abrangidos pela Constituição ou como atribuição literal das categorias do decreto ao art. 216. A banca não explicitou essa distinção nas justificativas de alterações. Manter fora do treino."
     }
   ],
   "retomada": {
@@ -1168,11 +1236,11 @@
     "tipoGabarito": "definitivo",
     "procedencia": "Cebraspe · FUB · cargo 2 · 088_FUB_002_01, sem cor indicada. Edital nº 1, itens 1.3 e 1.3.1, indica o Distrito Federal, sem município específico. Edital nº 2, nível superior, início às 8h30. No PDF do gabarito, vale o quadro identificado como definitivo, conferido com as justificativas de recursos.",
     "urlRecursos": "https://cdn.cebraspe.org.br/concursos/fub_25/arquivos/FUB_25_Justificativas_de_altera%C3%A7%C3%B5es_de_gabarito.pdf",
-    "ultimaQuestao": 51,
-    "proximaQuestao": 52,
+    "ultimaQuestao": 61,
+    "proximaQuestao": 62,
     "proximaPagina": 1,
     "fimBloco": 120,
-    "observacao": "Retomar na FUB, item 52, página 1. No cargo 2, o item 90 consta como anulado nas justificativas. Em 30/12/2026 foram reconferidos os definitivos da CMSP 51–100 e CAU/MG 51–120. Nove pendências da CMSP e sete do CAU/MG continuam fora do treino.",
+    "observacao": "Retomar no item 62, página 1 da FUB. Item 55 em revisão por ambiguidade. Item 90 anulado no definitivo e nas justificativas do cargo 2. Em 31/12/2026 foram reconferidos os gabaritos da CMSP 51–100, CAU/MG 51–120 e FUB 51–61. Permanecem fora do treino 9 itens da CMSP, 7 do CAU/MG e 1 da FUB.",
     "cadernosAnteriores": [
       {
         "ano": 2024,
@@ -1498,7 +1566,17 @@
     "cebraspe-cau-mg-2025-078-002-01-118": "cebraspe-cau-mg-2025-arquitetura-rrt-equipe-solidariedade-mesma-atividade",
     "cebraspe-cau-mg-2025-078-002-01-119": "cebraspe-cau-mg-2025-arquitetura-rrt-social-unifamiliar-his-limite-100",
     "cebraspe-cau-mg-2025-078-002-01-120": "cebraspe-cau-mg-2025-arquitetura-placa-responsavel-tecnico-baixa-rrt",
-    "cebraspe-fub-2025-088-002-01-51": "cebraspe-fub-2025-arquitetura-vitruvio-triade-firmitas-utilitas-venustas"
+    "cebraspe-fub-2025-088-002-01-51": "cebraspe-fub-2025-arquitetura-vitruvio-triade-firmitas-utilitas-venustas",
+    "cebraspe-fub-2025-088-002-01-52": "cebraspe-fub-2025-arquitetura-mies-van-der-rohe-economia-formal",
+    "cebraspe-fub-2025-088-002-01-53": "cebraspe-fub-2025-arquitetura-lucio-costa-intencao-plastica-espaco",
+    "cebraspe-fub-2025-088-002-01-54": "cebraspe-fub-2025-arquitetura-burra-restauracao-reconstrucao-material-introduzido",
+    "cebraspe-fub-2025-088-002-01-55": "cebraspe-fub-2025-arquitetura-patrimonio-art-216-livros-registro-imaterial",
+    "cebraspe-fub-2025-088-002-01-56": "cebraspe-fub-2025-arquitetura-preempcao-expansao-urbana-lazer-areas-verdes",
+    "cebraspe-fub-2025-088-002-01-57": "cebraspe-fub-2025-arquitetura-parcelamento-interesse-especial-disciplina-estadual",
+    "cebraspe-fub-2025-088-002-01-58": "cebraspe-fub-2025-arquitetura-outorga-onerosa-coeficiente-basico-operacao-consorciada",
+    "cebraspe-fub-2025-088-002-01-59": "cebraspe-fub-2025-arquitetura-zhis-infraestrutura-minima-solucoes-domiciliares",
+    "cebraspe-fub-2025-088-002-01-60": "cebraspe-fub-2025-arquitetura-conama-237-licenca-previa-instalacao",
+    "cebraspe-fub-2025-088-002-01-61": "cebraspe-fub-2025-arquitetura-conama-237-obras-civis-diques-drenagem-retificacao"
   },
   "equivalencias": {
     "fgv-cmsp-2024-cns205-t1-91": "fgv-cmsp-2024-arquitetura-t1-91",
