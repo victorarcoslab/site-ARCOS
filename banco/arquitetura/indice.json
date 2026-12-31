@@ -13,7 +13,8 @@
     "000011.json",
     "000012.json",
     "000013.json",
-    "000014.json"
+    "000014.json",
+    "000015.json"
   ],
   "ids": [
     "fgv-cmsp-2024-arquitetura-t1-56",
@@ -129,7 +130,16 @@
     "cebraspe-fub-2025-088-002-01-58",
     "cebraspe-fub-2025-088-002-01-59",
     "cebraspe-fub-2025-088-002-01-60",
-    "cebraspe-fub-2025-088-002-01-61"
+    "cebraspe-fub-2025-088-002-01-61",
+    "cebraspe-fub-2025-088-002-01-62",
+    "cebraspe-fub-2025-088-002-01-63",
+    "cebraspe-fub-2025-088-002-01-64",
+    "cebraspe-fub-2025-088-002-01-65",
+    "cebraspe-fub-2025-088-002-01-66",
+    "cebraspe-fub-2025-088-002-01-67",
+    "cebraspe-fub-2025-088-002-01-68",
+    "cebraspe-fub-2025-088-002-01-69",
+    "cebraspe-fub-2025-088-002-01-70"
   ],
   "pendencias": [
     {
@@ -1208,6 +1218,65 @@
       ],
       "treino": false,
       "motivo": "Gabarito definitivo E. A enumeração pode ser lida como exemplos abrangidos pela Constituição ou como atribuição literal das categorias do decreto ao art. 216. A banca não explicitou essa distinção nas justificativas de alterações. Manter fora do treino."
+    },
+    {
+      "banca": "Cebraspe",
+      "instituicao": "Fundação Universidade de Brasília",
+      "ano": 2025,
+      "edital": "Edital nº 1 – FUB, de 03/04/2025",
+      "cargo": "Cargo 2 · Arquiteto e Urbanista",
+      "dataAplicacao": "2025-06-29",
+      "caderno": "088_FUB_002_01",
+      "prova": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_002_01.pdf",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_002_01.pdf",
+      "edicao": "2025",
+      "etapa": "Objetiva · P2 · 29/06/2025",
+      "turno": "manhã",
+      "idioma": "pt-BR",
+      "bloco": "Conhecimentos específicos",
+      "orgao": "Fundação Universidade de Brasília",
+      "municipio": null,
+      "uf": "DF",
+      "urlEdital": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Ed_1_FUB_25_abertura.pdf",
+      "urlHorarios": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Ed_2_FUB_25_locais_horarios.html",
+      "urlConcurso": "https://www.cebraspe.org.br/concursos/fub_25",
+      "paginaGabarito": 1,
+      "tipoGabarito": "definitivo",
+      "procedencia": "Cebraspe · FUB · cargo 2 · 088_FUB_002_01, sem cor indicada. Edital nº 1, itens 1.3 e 1.3.1, indica o Distrito Federal, sem município específico. Edital nº 2, nível superior, início às 8h30. No PDF do gabarito, vale o quadro identificado como definitivo, conferido com as justificativas de recursos.",
+      "urlRecursos": "https://cdn.cebraspe.org.br/concursos/fub_25/arquivos/FUB_25_Justificativas_de_altera%C3%A7%C3%B5es_de_gabarito.pdf",
+      "id": "cebraspe-fub-2025-088-002-01-71",
+      "idCanonico": "cebraspe-fub-2025-arquitetura-elevador-ventilacao-caixa-topo-poco",
+      "area": "arquitetura",
+      "areasCompativeis": [
+        "arquitetura"
+      ],
+      "compartilhada": false,
+      "equivalencias": [],
+      "numero": 71,
+      "pagina": 2,
+      "referenciaOriginal": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_002_01.pdf#page=2",
+      "disciplina": "Instalações prediais",
+      "assunto": "Transporte vertical",
+      "subassunto": "Ventilação e distinção entre caixa de corrida e poço",
+      "formato": "certo/errado",
+      "correta": "C",
+      "status": "pendente",
+      "origemComentarios": "Arcos Lab · comentário editorial",
+      "conferidoEm": "2026-12-31",
+      "comentarios": {
+        "C": "O definitivo aceita a afirmação. Se a expressão usada para o local da abertura designar o alto da caixa de corrida, uma abertura pode favorecer a saída natural do ar. A exaustão mecânica usa um ventilador para promover essa circulação.",
+        "E": "A leitura técnica estrita traz uma objeção. O poço é a parte inferior da caixa, abaixo da parada mais baixa. Seu limite superior não coincide com o topo da caixa. Essa diferença de posição torna discutível a descrição da ventilação natural, embora a banca tenha mantido C."
+      },
+      "norma": "ABNT NBR 16858-1, requisitos de segurança de elevadores de passageiros e de passageiros e cargas. Terminologia confrontada com o material do CBMES.",
+      "edicaoNorma": "ABNT NBR 16858-1:2021, antes da Errata 1.",
+      "mudancasPosteriores": "Errata 1 de 04/08/2025, posterior à prova. Não foi confirmado o efeito sobre o trecho em análise.",
+      "fontesTecnicas": [
+        "https://cb.es.gov.br/media/PDF%27s/CEIB/GCE/Apostila%20CFBP%20Salvamento%20Terrestre%20Atualizado%20outubro-2023.pdf?v=1700759179000#page=9",
+        "https://www.dinmedia.de/en/standard/abnt-nbr-16858-1-errata-1/395582477",
+        "https://www.youtube.com/watch?v=GgYegS81cGM"
+      ],
+      "treino": false,
+      "motivo": "Gabarito definitivo C. A expressão “topo do poço” admite uma leitura coloquial e outra técnica com posições distintas. Confirmar o enquadramento na edição vigente à época antes de liberar."
     }
   ],
   "retomada": {
@@ -1236,11 +1305,11 @@
     "tipoGabarito": "definitivo",
     "procedencia": "Cebraspe · FUB · cargo 2 · 088_FUB_002_01, sem cor indicada. Edital nº 1, itens 1.3 e 1.3.1, indica o Distrito Federal, sem município específico. Edital nº 2, nível superior, início às 8h30. No PDF do gabarito, vale o quadro identificado como definitivo, conferido com as justificativas de recursos.",
     "urlRecursos": "https://cdn.cebraspe.org.br/concursos/fub_25/arquivos/FUB_25_Justificativas_de_altera%C3%A7%C3%B5es_de_gabarito.pdf",
-    "ultimaQuestao": 61,
-    "proximaQuestao": 62,
-    "proximaPagina": 1,
+    "ultimaQuestao": 71,
+    "proximaQuestao": 72,
+    "proximaPagina": 2,
     "fimBloco": 120,
-    "observacao": "Retomar no item 62, página 1 da FUB. Item 55 em revisão por ambiguidade. Item 90 anulado no definitivo e nas justificativas do cargo 2. Em 31/12/2026 foram reconferidos os gabaritos da CMSP 51–100, CAU/MG 51–120 e FUB 51–61. Permanecem fora do treino 9 itens da CMSP, 7 do CAU/MG e 1 da FUB.",
+    "observacao": "Retomar a FUB no item 72, página 2. Em 31/12/2026, gabaritos reconferidos para CMSP 51–100, CAU/MG 51–120 e FUB 51–71. Mantidas as alterações do CAU/MG 81 e 82 e a anulação do 93. Na FUB, 55 e 71 aguardam revisão. O item 90 foi anulado no cargo 2. Pendências fora do treino por caderno: CMSP 9, CAU/MG 7 e FUB 2.",
     "cadernosAnteriores": [
       {
         "ano": 2024,
@@ -1442,6 +1511,20 @@
         "paginaGabarito": 5,
         "inicioBloco": 47,
         "observacao": "Específicas na página 10. Definitivo retificado em 05/06/2024. Conferir equivalências e eventuais revisões antes de importar. Nenhum item incluído."
+      },
+      {
+        "banca": "Cebraspe",
+        "instituicao": "Conselho de Arquitetura e Urbanismo do Brasil",
+        "ano": 2024,
+        "edital": "Edital nº 1 – CAU/BR, de 06/10/2023",
+        "cargo": "Emprego 6 · Arquiteto(a) e Urbanista",
+        "dataAplicacao": "2024-01-21",
+        "caderno": "921_CAU_BR_006_01",
+        "prova": "https://cdn.cebraspe.org.br/concursos/cau_br_23/arquivos/921_CAU_BR_006_01.PDF",
+        "gabarito": "https://cdn.cebraspe.org.br/concursos/cau_br_23/arquivos/GAB_DEFINITIVO_921_CAU_BR_006_01.PDF",
+        "paginaGabarito": 1,
+        "inicioBloco": 51,
+        "observacao": "Caderno de conhecimentos específicos e definitivo localizados. Verificar edital, turno, recursos e equivalências com os itens de parcelamento do solo já cadastrados antes de incluir. Nenhum item importado."
       }
     ]
   },
@@ -1576,7 +1659,17 @@
     "cebraspe-fub-2025-088-002-01-58": "cebraspe-fub-2025-arquitetura-outorga-onerosa-coeficiente-basico-operacao-consorciada",
     "cebraspe-fub-2025-088-002-01-59": "cebraspe-fub-2025-arquitetura-zhis-infraestrutura-minima-solucoes-domiciliares",
     "cebraspe-fub-2025-088-002-01-60": "cebraspe-fub-2025-arquitetura-conama-237-licenca-previa-instalacao",
-    "cebraspe-fub-2025-088-002-01-61": "cebraspe-fub-2025-arquitetura-conama-237-obras-civis-diques-drenagem-retificacao"
+    "cebraspe-fub-2025-088-002-01-61": "cebraspe-fub-2025-arquitetura-conama-237-obras-civis-diques-drenagem-retificacao",
+    "cebraspe-fub-2025-088-002-01-62": "cebraspe-fub-2025-arquitetura-licenciamento-procedimento-estudos-ambientais",
+    "cebraspe-fub-2025-088-002-01-63": "cebraspe-fub-2025-arquitetura-loteamento-declividade-40-vias-topografia",
+    "cebraspe-fub-2025-088-002-01-64": "cebraspe-fub-2025-arquitetura-registro-loteamento-dominio-municipal",
+    "cebraspe-fub-2025-088-002-01-65": "cebraspe-fub-2025-arquitetura-destinacao-espacos-livres-caducidade-desistencia",
+    "cebraspe-fub-2025-088-002-01-66": "cebraspe-fub-2025-arquitetura-organizacao-espacial-linear-centralizada-malha",
+    "cebraspe-fub-2025-088-002-01-67": "cebraspe-fub-2025-arquitetura-coordenacao-modular-100-mm-multimodulos",
+    "cebraspe-fub-2025-088-002-01-68": "cebraspe-fub-2025-arquitetura-acustica-raios-reflexao-absorcao-difusao",
+    "cebraspe-fub-2025-088-002-01-69": "cebraspe-fub-2025-arquitetura-acustica-eco-reverberacao-atraso",
+    "cebraspe-fub-2025-088-002-01-70": "cebraspe-fub-2025-arquitetura-industrializacao-ciclos-aberto-fechado-compatibilidade",
+    "cebraspe-fub-2025-088-002-01-71": "cebraspe-fub-2025-arquitetura-elevador-ventilacao-caixa-topo-poco"
   },
   "equivalencias": {
     "fgv-cmsp-2024-cns205-t1-91": "fgv-cmsp-2024-arquitetura-t1-91",
