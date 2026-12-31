@@ -14,7 +14,8 @@
     "000012.json",
     "000013.json",
     "000014.json",
-    "000015.json"
+    "000015.json",
+    "000016.json"
   ],
   "ids": [
     "fgv-cmsp-2024-arquitetura-t1-56",
@@ -139,7 +140,17 @@
     "cebraspe-fub-2025-088-002-01-67",
     "cebraspe-fub-2025-088-002-01-68",
     "cebraspe-fub-2025-088-002-01-69",
-    "cebraspe-fub-2025-088-002-01-70"
+    "cebraspe-fub-2025-088-002-01-70",
+    "cebraspe-fub-2025-088-002-01-72",
+    "cebraspe-fub-2025-088-002-01-73",
+    "cebraspe-fub-2025-088-002-01-74",
+    "cebraspe-fub-2025-088-002-01-75",
+    "cebraspe-fub-2025-088-002-01-76",
+    "cebraspe-fub-2025-088-002-01-77",
+    "cebraspe-fub-2025-088-002-01-78",
+    "cebraspe-fub-2025-088-002-01-79",
+    "cebraspe-fub-2025-088-002-01-80",
+    "cebraspe-fub-2025-088-002-01-81"
   ],
   "pendencias": [
     {
@@ -1305,11 +1316,11 @@
     "tipoGabarito": "definitivo",
     "procedencia": "Cebraspe · FUB · cargo 2 · 088_FUB_002_01, sem cor indicada. Edital nº 1, itens 1.3 e 1.3.1, indica o Distrito Federal, sem município específico. Edital nº 2, nível superior, início às 8h30. No PDF do gabarito, vale o quadro identificado como definitivo, conferido com as justificativas de recursos.",
     "urlRecursos": "https://cdn.cebraspe.org.br/concursos/fub_25/arquivos/FUB_25_Justificativas_de_altera%C3%A7%C3%B5es_de_gabarito.pdf",
-    "ultimaQuestao": 71,
-    "proximaQuestao": 72,
+    "ultimaQuestao": 81,
+    "proximaQuestao": 82,
     "proximaPagina": 2,
     "fimBloco": 120,
-    "observacao": "Retomar a FUB no item 72, página 2. Em 31/12/2026, gabaritos reconferidos para CMSP 51–100, CAU/MG 51–120 e FUB 51–71. Mantidas as alterações do CAU/MG 81 e 82 e a anulação do 93. Na FUB, 55 e 71 aguardam revisão. O item 90 foi anulado no cargo 2. Pendências fora do treino por caderno: CMSP 9, CAU/MG 7 e FUB 2.",
+    "observacao": "Retomar a FUB no item 82, página 2. Em 31/12/2026, conferidos os definitivos de CMSP 51–100, CAU/MG 51–120 e FUB 51–81. CAU/MG 81 e 82 alterados para C e 93 anulado. Na FUB, 55 e 71 permanecem pendentes e o 90 foi anulado após recurso no cargo 2. Pendências fora do treino por caderno: CMSP 9, CAU/MG 7 e FUB 2.",
     "cadernosAnteriores": [
       {
         "ano": 2024,
@@ -1525,6 +1536,16 @@
         "paginaGabarito": 1,
         "inicioBloco": 51,
         "observacao": "Caderno de conhecimentos específicos e definitivo localizados. Verificar edital, turno, recursos e equivalências com os itens de parcelamento do solo já cadastrados antes de incluir. Nenhum item importado."
+      },
+      {
+        "banca": "IBFC",
+        "instituicao": "Prefeitura Municipal de Fernandópolis",
+        "municipio": "Fernandópolis",
+        "uf": "SP",
+        "edital": "Edital nº 01/2015 – Geral",
+        "cargo": "Arquiteto Urbanista",
+        "urlConcurso": "https://concursos.ibfc.org.br/informacoes/261/",
+        "observacao": "O portal lista o caderno em 09/11/2015 e gabaritos após recursos de nível superior, A a E, em 30/11/2015. Datas de publicação. Localizar o PDF do caderno, confirmar dia de aplicação, versão, definitivo e retificações antes de incluir. Nenhum item importado."
       }
     ]
   },
@@ -1669,7 +1690,17 @@
     "cebraspe-fub-2025-088-002-01-68": "cebraspe-fub-2025-arquitetura-acustica-raios-reflexao-absorcao-difusao",
     "cebraspe-fub-2025-088-002-01-69": "cebraspe-fub-2025-arquitetura-acustica-eco-reverberacao-atraso",
     "cebraspe-fub-2025-088-002-01-70": "cebraspe-fub-2025-arquitetura-industrializacao-ciclos-aberto-fechado-compatibilidade",
-    "cebraspe-fub-2025-088-002-01-71": "cebraspe-fub-2025-arquitetura-elevador-ventilacao-caixa-topo-poco"
+    "cebraspe-fub-2025-088-002-01-71": "cebraspe-fub-2025-arquitetura-elevador-ventilacao-caixa-topo-poco",
+    "cebraspe-fub-2025-088-002-01-72": "cebraspe-fub-2025-arquitetura-pre-moldados-perdas-no-canteiro",
+    "cebraspe-fub-2025-088-002-01-73": "cebraspe-fub-2025-arquitetura-pontos-eletricos-atribuicao-baixa-tensao",
+    "cebraspe-fub-2025-088-002-01-74": "cebraspe-fub-2025-arquitetura-pre-moldados-casa-terrea-viabilidade",
+    "cebraspe-fub-2025-088-002-01-75": "cebraspe-fub-2025-arquitetura-quadro-distribuicao-acesso-identificacao",
+    "cebraspe-fub-2025-088-002-01-76": "cebraspe-fub-2025-arquitetura-cobertura-aguas-bissetriz-beirais",
+    "cebraspe-fub-2025-088-002-01-77": "cebraspe-fub-2025-arquitetura-projecao-ortografica-paralelismo",
+    "cebraspe-fub-2025-088-002-01-78": "cebraspe-fub-2025-arquitetura-normalizacao-abnt-competencia-cau",
+    "cebraspe-fub-2025-088-002-01-79": "cebraspe-fub-2025-arquitetura-linha-chamada-instrucao-elemento",
+    "cebraspe-fub-2025-088-002-01-80": "cebraspe-fub-2025-arquitetura-cota-horizontal-posicao-valor-numerico",
+    "cebraspe-fub-2025-088-002-01-81": "cebraspe-fub-2025-arquitetura-caderno-encargos-especificacao-cronograma"
   },
   "equivalencias": {
     "fgv-cmsp-2024-cns205-t1-91": "fgv-cmsp-2024-arquitetura-t1-91",
