@@ -15,7 +15,8 @@
     "000013.json",
     "000014.json",
     "000015.json",
-    "000016.json"
+    "000016.json",
+    "000017.json"
   ],
   "ids": [
     "fgv-cmsp-2024-arquitetura-t1-56",
@@ -150,7 +151,16 @@
     "cebraspe-fub-2025-088-002-01-78",
     "cebraspe-fub-2025-088-002-01-79",
     "cebraspe-fub-2025-088-002-01-80",
-    "cebraspe-fub-2025-088-002-01-81"
+    "cebraspe-fub-2025-088-002-01-81",
+    "cebraspe-fub-2025-088-002-01-82",
+    "cebraspe-fub-2025-088-002-01-83",
+    "cebraspe-fub-2025-088-002-01-84",
+    "cebraspe-fub-2025-088-002-01-85",
+    "cebraspe-fub-2025-088-002-01-86",
+    "cebraspe-fub-2025-088-002-01-87",
+    "cebraspe-fub-2025-088-002-01-88",
+    "cebraspe-fub-2025-088-002-01-89",
+    "cebraspe-fub-2025-088-002-01-91"
   ],
   "pendencias": [
     {
@@ -1288,6 +1298,66 @@
       ],
       "treino": false,
       "motivo": "Gabarito definitivo C. A expressão “topo do poço” admite uma leitura coloquial e outra técnica com posições distintas. Confirmar o enquadramento na edição vigente à época antes de liberar."
+    },
+    {
+      "banca": "Cebraspe",
+      "instituicao": "Fundação Universidade de Brasília",
+      "ano": 2025,
+      "edital": "Edital nº 1 – FUB, de 03/04/2025",
+      "cargo": "Cargo 2 · Arquiteto e Urbanista",
+      "dataAplicacao": "2025-06-29",
+      "caderno": "088_FUB_002_01",
+      "prova": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_002_01.pdf",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_002_01.pdf",
+      "edicao": "2025",
+      "etapa": "Objetiva · P2 · 29/06/2025",
+      "turno": "manhã",
+      "idioma": "pt-BR",
+      "bloco": "Conhecimentos específicos",
+      "orgao": "Fundação Universidade de Brasília",
+      "municipio": null,
+      "uf": "DF",
+      "urlEdital": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Ed_1_FUB_25_abertura.pdf",
+      "urlHorarios": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Ed_2_FUB_25_locais_horarios.html",
+      "urlConcurso": "https://www.cebraspe.org.br/concursos/fub_25",
+      "paginaGabarito": 1,
+      "tipoGabarito": "definitivo",
+      "procedencia": "Cebraspe · FUB · cargo 2 · 088_FUB_002_01, sem cor indicada. Edital nº 1, itens 1.3 e 1.3.1, indica o Distrito Federal, sem município específico. Edital nº 2, nível superior, início às 8h30. No PDF do gabarito, vale o quadro identificado como definitivo, conferido com as justificativas de recursos.",
+      "urlRecursos": "https://cdn.cebraspe.org.br/concursos/fub_25/arquivos/FUB_25_Justificativas_de_altera%C3%A7%C3%B5es_de_gabarito.pdf",
+      "id": "cebraspe-fub-2025-088-002-01-90",
+      "idCanonico": "cebraspe-fub-2025-arquitetura-compatibilizacao-prumadas-esquadrias-aparelhos",
+      "area": "arquitetura",
+      "areasCompativeis": [
+        "arquitetura"
+      ],
+      "compartilhada": false,
+      "equivalencias": [],
+      "numero": 90,
+      "pagina": 3,
+      "referenciaOriginal": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_002_01.pdf#page=3",
+      "disciplina": "Gestão de projetos",
+      "assunto": "Compatibilização de projetos",
+      "subassunto": "Disciplinas envolvidas em interferências físicas e funcionais",
+      "formato": "certo/errado",
+      "correta": null,
+      "status": "pendente",
+      "origemComentarios": "Arcos Lab · comentário editorial",
+      "conferidoEm": "2026-12-31",
+      "comentarios": {
+        "C": "As colisões citadas são verificações pertinentes numa revisão integrada. Uma prumada pode até exigir ajuste na estrutura, caso atravesse uma viga. Essa interferência adicional, porém, não está estabelecida nos exemplos do item.",
+        "E": "A localização dos pontos de água e esgoto depende do projeto hidrossanitário. A sobreposição de uma tubulação a uma janela também envolve instalações e arquitetura. Uma viga atravessando o vão da janela seria um exemplo direto da interface com a estrutura. A banca anulou o item."
+      },
+      "norma": "ABNT NBR 6492, documentação da arquitetura e interfaces com instalações. A decisão de anulação consta das justificativas do Cebraspe para o cargo 2.",
+      "edicaoNorma": "ABNT NBR 6492:2021, indicada no edital.",
+      "mudancasPosteriores": "O C preliminar foi anulado no julgamento de recursos. O gabarito definitivo registra X.",
+      "fontesTecnicas": [
+        "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Ed_1_FUB_25_abertura.pdf#page=44",
+        "https://arquivos.ufrrj.br/arquivos/2021103028882828758439fd707c0a63a/NBR_6492_2021.pdf#page=18",
+        "https://cdn.cebraspe.org.br/concursos/fub_25/arquivos/FUB_25_Justificativas_de_altera%C3%A7%C3%B5es_de_gabarito.pdf#page=1"
+      ],
+      "treino": false,
+      "anulada": true,
+      "motivo": "Item 90 anulado por admitir mais de uma interpretação, conforme justificativa oficial do cargo 2, p. 1. Sem resposta válida para o treino."
     }
   ],
   "retomada": {
@@ -1316,11 +1386,11 @@
     "tipoGabarito": "definitivo",
     "procedencia": "Cebraspe · FUB · cargo 2 · 088_FUB_002_01, sem cor indicada. Edital nº 1, itens 1.3 e 1.3.1, indica o Distrito Federal, sem município específico. Edital nº 2, nível superior, início às 8h30. No PDF do gabarito, vale o quadro identificado como definitivo, conferido com as justificativas de recursos.",
     "urlRecursos": "https://cdn.cebraspe.org.br/concursos/fub_25/arquivos/FUB_25_Justificativas_de_altera%C3%A7%C3%B5es_de_gabarito.pdf",
-    "ultimaQuestao": 81,
-    "proximaQuestao": 82,
-    "proximaPagina": 2,
+    "ultimaQuestao": 91,
+    "proximaQuestao": 92,
+    "proximaPagina": 3,
     "fimBloco": 120,
-    "observacao": "Retomar a FUB no item 82, página 2. Em 31/12/2026, conferidos os definitivos de CMSP 51–100, CAU/MG 51–120 e FUB 51–81. CAU/MG 81 e 82 alterados para C e 93 anulado. Na FUB, 55 e 71 permanecem pendentes e o 90 foi anulado após recurso no cargo 2. Pendências fora do treino por caderno: CMSP 9, CAU/MG 7 e FUB 2.",
+    "observacao": "Retomar a FUB no item 92, página 3. Em 31/12/2026, conferidos os definitivos de CMSP 51–100, CAU/MG 51–120 e FUB 51–91. CAU/MG 81 e 82 alterados para C e 93 anulado. Na FUB, 55 e 71 permanecem pendentes e o 90 foi anulado após recurso no cargo 2. Pendências fora do treino por caderno: CMSP 9, CAU/MG 7 e FUB 3.",
     "cadernosAnteriores": [
       {
         "ano": 2024,
@@ -1546,6 +1616,21 @@
         "cargo": "Arquiteto Urbanista",
         "urlConcurso": "https://concursos.ibfc.org.br/informacoes/261/",
         "observacao": "O portal lista o caderno em 09/11/2015 e gabaritos após recursos de nível superior, A a E, em 30/11/2015. Datas de publicação. Localizar o PDF do caderno, confirmar dia de aplicação, versão, definitivo e retificações antes de incluir. Nenhum item importado."
+      },
+      {
+        "banca": "UNIFAL-MG",
+        "instituicao": "Universidade Federal de Alfenas",
+        "ano": 2025,
+        "edital": "Edital nº 074/2025",
+        "cargo": "Arquiteto e Urbanista",
+        "dataAplicacao": "2025-09-14",
+        "turno": "manhã",
+        "urlConcurso": "https://www.unifal-mg.edu.br/dips/edital-no-074-2025/",
+        "prova": "https://www.unifal-mg.edu.br/dips/wp-content/uploads/sites/95/2025/09/CADERNO-DE-PROVA-ARQUITETO-URBANISTA_FINAL.pdf",
+        "gabarito": "https://www.unifal-mg.edu.br/dips/wp-content/uploads/sites/95/2025/10/GABARITO_ARQUITETO-1.pdf",
+        "paginaGabarito": 1,
+        "inicioBloco": 21,
+        "observacao": "Específicas na página 10. Gabarito após recursos de 09/10/2025. Conferir local, versão, retificações e equivalências antes de importar. Nenhum item incluído."
       }
     ]
   },
@@ -1700,7 +1785,17 @@
     "cebraspe-fub-2025-088-002-01-78": "cebraspe-fub-2025-arquitetura-normalizacao-abnt-competencia-cau",
     "cebraspe-fub-2025-088-002-01-79": "cebraspe-fub-2025-arquitetura-linha-chamada-instrucao-elemento",
     "cebraspe-fub-2025-088-002-01-80": "cebraspe-fub-2025-arquitetura-cota-horizontal-posicao-valor-numerico",
-    "cebraspe-fub-2025-088-002-01-81": "cebraspe-fub-2025-arquitetura-caderno-encargos-especificacao-cronograma"
+    "cebraspe-fub-2025-088-002-01-81": "cebraspe-fub-2025-arquitetura-caderno-encargos-especificacao-cronograma",
+    "cebraspe-fub-2025-088-002-01-82": "cebraspe-fub-2025-arquitetura-autocad-camadas-visibilidade",
+    "cebraspe-fub-2025-088-002-01-83": "cebraspe-fub-2025-arquitetura-materiais-interfaces-especialidades",
+    "cebraspe-fub-2025-088-002-01-84": "cebraspe-fub-2025-arquitetura-memorial-autoria-habilitacao-registro",
+    "cebraspe-fub-2025-088-002-01-85": "cebraspe-fub-2025-arquitetura-revit-modelo-tridimensional-vinculos",
+    "cebraspe-fub-2025-088-002-01-86": "cebraspe-fub-2025-arquitetura-programa-beneficios-coordenacao",
+    "cebraspe-fub-2025-088-002-01-87": "cebraspe-fub-2025-arquitetura-projeto-temporariedade-singularidade",
+    "cebraspe-fub-2025-088-002-01-88": "cebraspe-fub-2025-arquitetura-orcamento-linha-base-controle-custos",
+    "cebraspe-fub-2025-088-002-01-89": "cebraspe-fub-2025-arquitetura-escopo-produto-projeto-ciclo-vida",
+    "cebraspe-fub-2025-088-002-01-90": "cebraspe-fub-2025-arquitetura-compatibilizacao-prumadas-esquadrias-aparelhos",
+    "cebraspe-fub-2025-088-002-01-91": "cebraspe-fub-2025-arquitetura-linhas-ocultas-simetria-planos-corte"
   },
   "equivalencias": {
     "fgv-cmsp-2024-cns205-t1-91": "fgv-cmsp-2024-arquitetura-t1-91",
@@ -2281,6 +2376,13 @@
       "correta": null,
       "fonteAlteracao": "https://cdn.cebraspe.org.br/concursos/CAU_MG_25/arquivos/B2BBCA980F0DD58B9DA2E58C54258D5A6F2CC990523B7284E7A0516B753795E2.pdf#page=1",
       "observacao": "Anulada por imprecisão na redação. O comunicado de recursos do cargo 2 retirou o C preliminar e o definitivo registra X."
+    },
+    "cebraspe-fub-2025-088-002-01-90": {
+      "conferidoEm": "2026-12-31",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_002_01.pdf",
+      "correta": null,
+      "fonteAlteracao": "https://cdn.cebraspe.org.br/concursos/fub_25/arquivos/FUB_25_Justificativas_de_altera%C3%A7%C3%B5es_de_gabarito.pdf#page=1",
+      "observacao": "O C preliminar foi anulado no julgamento de recursos. O gabarito definitivo registra X."
     }
   }
 }
