@@ -46,7 +46,7 @@ for (const b of books) {
 }
 console.log(seen.size+' questões com referência de tema, página e gabarito')
 const pathUtil = require('node:path')
-const routes = ["marcenaria","cc-arq-office","dicadavizinha","naokius","paraguay-house","presidente-prudente-house","ugc","white-house-apartment","marcenaria/studio"]
+const routes = ["marcenaria","cc-arq-office","dicadavizinha","gunner-numbers-uploader","naokius","paraguay-house","presidente-prudente-house","ugc","white-house-apartment","marcenaria/studio"]
 for (const dir of routes) {
   const page = read('public/'+dir+'/index.html')
   for(const [,ref] of page.matchAll(/(?:src|href|poster)=["']([^"']+)["']/gi)){
