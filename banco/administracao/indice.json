@@ -17,7 +17,8 @@
     "000015.json",
     "000016.json",
     "000017.json",
-    "000018.json"
+    "000018.json",
+    "000019.json"
   ],
   "ids": [
     "inep-enem-2024-regular-d2-azul7-137",
@@ -188,7 +189,17 @@
     "inep-enem-2024-regular-d1-azul1-70",
     "inep-enem-2024-regular-d1-azul1-71",
     "inep-enem-2024-regular-d1-azul1-72",
-    "inep-enem-2024-regular-d1-azul1-73"
+    "inep-enem-2024-regular-d1-azul1-73",
+    "inep-enem-2024-regular-d1-azul1-74",
+    "inep-enem-2024-regular-d1-azul1-75",
+    "inep-enem-2024-regular-d1-azul1-76",
+    "inep-enem-2024-regular-d1-azul1-77",
+    "inep-enem-2024-regular-d1-azul1-78",
+    "inep-enem-2024-regular-d1-azul1-79",
+    "inep-enem-2024-regular-d1-azul1-80",
+    "inep-enem-2024-regular-d1-azul1-81",
+    "inep-enem-2024-regular-d1-azul1-82",
+    "inep-enem-2024-regular-d1-azul1-83"
   ],
   "pendencias": [
     {
@@ -631,7 +642,17 @@
     "inep-enem-2024-regular-d1-azul1-70": "inep-enem-2024-regular-d1-ch-milton-santos-objetos-tecnicos-fluxos",
     "inep-enem-2024-regular-d1-azul1-71": "inep-enem-2024-regular-d1-ch-cop26-brasil-metas-mobilizacao-empresarial",
     "inep-enem-2024-regular-d1-azul1-72": "inep-enem-2024-regular-d1-ch-deficiencia-assimetria-etica-cuidado",
-    "inep-enem-2024-regular-d1-azul1-73": "inep-enem-2024-regular-d1-ch-cordel-xilogravura-estetica-editorial"
+    "inep-enem-2024-regular-d1-azul1-73": "inep-enem-2024-regular-d1-ch-cordel-xilogravura-estetica-editorial",
+    "inep-enem-2024-regular-d1-azul1-74": "inep-enem-2024-regular-d1-ch-cirio-nazare-patrimonio-imaterial",
+    "inep-enem-2024-regular-d1-azul1-75": "inep-enem-2024-regular-d1-ch-iluminismo-saloes-cafes",
+    "inep-enem-2024-regular-d1-azul1-76": "inep-enem-2024-regular-d1-ch-rizoma-conexoes-deleuze-guattari",
+    "inep-enem-2024-regular-d1-azul1-77": "inep-enem-2024-regular-d1-ch-dip-travel-in-brazil-estereotipos",
+    "inep-enem-2024-regular-d1-azul1-78": "inep-enem-2024-regular-d1-ch-regra-ouro-imperativo-categorico",
+    "inep-enem-2024-regular-d1-azul1-79": "inep-enem-2024-regular-d1-ch-refugio-integracao-socioeconomica",
+    "inep-enem-2024-regular-d1-azul1-80": "inep-enem-2024-regular-d1-ch-telenovelas-russia-angola-recepcao",
+    "inep-enem-2024-regular-d1-azul1-81": "inep-enem-2024-regular-d1-ch-quilombos-adct-68-inclusao",
+    "inep-enem-2024-regular-d1-azul1-82": "inep-enem-2024-regular-d1-ch-russell-peru-inducao",
+    "inep-enem-2024-regular-d1-azul1-83": "inep-enem-2024-regular-d1-ch-cartografia-martinelli-poder-territorial"
   },
   "equivalencias": {
     "inep-enem-2024-regular-d2-amarelo5-164": "inep-enem-2024-regular-d2-azul7-137",
@@ -1140,7 +1161,37 @@
     "inep-enem-2024-regular-d1-verde4-61": "inep-enem-2024-regular-d1-azul1-72",
     "inep-enem-2024-regular-d1-amarelo2-80": "inep-enem-2024-regular-d1-azul1-73",
     "inep-enem-2024-regular-d1-branco3-61": "inep-enem-2024-regular-d1-azul1-73",
-    "inep-enem-2024-regular-d1-verde4-54": "inep-enem-2024-regular-d1-azul1-73"
+    "inep-enem-2024-regular-d1-verde4-54": "inep-enem-2024-regular-d1-azul1-73",
+    "inep-enem-2024-regular-d1-amarelo2-81": "inep-enem-2024-regular-d1-azul1-74",
+    "inep-enem-2024-regular-d1-branco3-62": "inep-enem-2024-regular-d1-azul1-74",
+    "inep-enem-2024-regular-d1-verde4-55": "inep-enem-2024-regular-d1-azul1-74",
+    "inep-enem-2024-regular-d1-amarelo2-82": "inep-enem-2024-regular-d1-azul1-75",
+    "inep-enem-2024-regular-d1-branco3-63": "inep-enem-2024-regular-d1-azul1-75",
+    "inep-enem-2024-regular-d1-verde4-56": "inep-enem-2024-regular-d1-azul1-75",
+    "inep-enem-2024-regular-d1-amarelo2-83": "inep-enem-2024-regular-d1-azul1-76",
+    "inep-enem-2024-regular-d1-branco3-64": "inep-enem-2024-regular-d1-azul1-76",
+    "inep-enem-2024-regular-d1-verde4-57": "inep-enem-2024-regular-d1-azul1-76",
+    "inep-enem-2024-regular-d1-amarelo2-79": "inep-enem-2024-regular-d1-azul1-77",
+    "inep-enem-2024-regular-d1-branco3-79": "inep-enem-2024-regular-d1-azul1-77",
+    "inep-enem-2024-regular-d1-verde4-78": "inep-enem-2024-regular-d1-azul1-77",
+    "inep-enem-2024-regular-d1-amarelo2-77": "inep-enem-2024-regular-d1-azul1-78",
+    "inep-enem-2024-regular-d1-branco3-78": "inep-enem-2024-regular-d1-azul1-78",
+    "inep-enem-2024-regular-d1-verde4-79": "inep-enem-2024-regular-d1-azul1-78",
+    "inep-enem-2024-regular-d1-amarelo2-78": "inep-enem-2024-regular-d1-azul1-79",
+    "inep-enem-2024-regular-d1-branco3-77": "inep-enem-2024-regular-d1-azul1-79",
+    "inep-enem-2024-regular-d1-verde4-77": "inep-enem-2024-regular-d1-azul1-79",
+    "inep-enem-2024-regular-d1-amarelo2-73": "inep-enem-2024-regular-d1-azul1-80",
+    "inep-enem-2024-regular-d1-branco3-69": "inep-enem-2024-regular-d1-azul1-80",
+    "inep-enem-2024-regular-d1-verde4-50": "inep-enem-2024-regular-d1-azul1-80",
+    "inep-enem-2024-regular-d1-amarelo2-74": "inep-enem-2024-regular-d1-azul1-81",
+    "inep-enem-2024-regular-d1-branco3-70": "inep-enem-2024-regular-d1-azul1-81",
+    "inep-enem-2024-regular-d1-verde4-51": "inep-enem-2024-regular-d1-azul1-81",
+    "inep-enem-2024-regular-d1-amarelo2-75": "inep-enem-2024-regular-d1-azul1-82",
+    "inep-enem-2024-regular-d1-branco3-71": "inep-enem-2024-regular-d1-azul1-82",
+    "inep-enem-2024-regular-d1-verde4-52": "inep-enem-2024-regular-d1-azul1-82",
+    "inep-enem-2024-regular-d1-amarelo2-76": "inep-enem-2024-regular-d1-azul1-83",
+    "inep-enem-2024-regular-d1-branco3-72": "inep-enem-2024-regular-d1-azul1-83",
+    "inep-enem-2024-regular-d1-verde4-53": "inep-enem-2024-regular-d1-azul1-83"
   },
   "retomada": {
     "ano": 2024,
@@ -1153,12 +1204,12 @@
     "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D1_CD1.pdf",
     "idioma": "pt-BR",
     "disciplina": "Ciências Humanas",
-    "ultimaQuestao": 73,
-    "proximaQuestao": 74,
-    "proximaPagina": 27,
+    "ultimaQuestao": 83,
+    "proximaQuestao": 84,
+    "proximaPagina": 30,
     "fimBloco": 90,
     "intervalosAnterioresSemRegistro": [],
-    "observacao": "Retomar no Enem 2024, aplicação regular, 1º dia, caderno 1 azul, questão 74, página 27. Linguagens concluída nos dois idiomas e no bloco comum. Ciências Humanas conferidas até a 73. Manter as quatro pendências fora do treino e reservar Ciências da Natureza para Medicina.",
+    "observacao": "Retomar na questão 84 da página 30 do caderno 1 azul do Enem 2024, aplicação regular, 1º dia. Humanas conferidas até a 83. Linguagens concluída nos dois idiomas e no bloco comum. Preservar as quatro pendências e reservar Ciências da Natureza para Medicina.",
     "proximoCaderno": {
       "instituicao": "USP",
       "banca": "FUVEST",
@@ -1192,6 +1243,15 @@
         "edicao": "2027",
         "acervoOficial": "https://www.vunesp.com.br/VNSP2514/",
         "observacao": "Em 01/01/2027, localizada a seção Provas e Gabaritos do vestibular VNSP2514. Conferir o caderno de 1ª fase e o gabarito após recursos antes da importação."
+      },
+      {
+        "instituicao": "USP",
+        "banca": "FUVEST",
+        "edicao": "2025",
+        "etapa": "1ª fase",
+        "caderno": "V1",
+        "acervoOficial": "https://www.fuvest.br/acervo-vestibular-2025/",
+        "observacao": "Acervo oficial localizado em 01/01/2027. Prova V1 publicada em 17/11/2024. Conferir caderno e gabarito vigente com eventuais retificações antes de iniciar."
       }
     ]
   },
@@ -1377,6 +1437,14 @@
       "edicao": "2024",
       "fonte": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D1_CD1.pdf",
       "resultado": "Enem 2024, Ciências Humanas, questões 64–73 do azul 1 (p. 24–27). Dez itens e 30 equivalências conferidos nos quatro cadernos regulares e respectivos gabaritos. As 159 respostas anteriores coincidem com os gabaritos do Inep e o retificado da FUVEST 2027. Continuam fora do treino as questões 143 e 169 do Enem azul 7 e 23 (anulada) e 44 da FUVEST V1."
+    },
+    {
+      "data": "2027-01-01",
+      "caderno": "1 azul",
+      "etapa": "Aplicação regular · 1º dia",
+      "edicao": "2024",
+      "fonte": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D1_CD1.pdf",
+      "resultado": "Enem 2024, Humanas, azul 1, questões 74 a 83, páginas 27 a 29. Dez itens compartilhados com Medicina e 30 equivalências conferidas nas quatro cores. As 169 respostas anteriores conferem com os gabaritos do Inep e o retificado da FUVEST 2027 de 04/11/2026. Mantidas fora do treino as questões 143 e 169 do azul 7 e 23 (anulada) e 44 da V1."
     }
   ]
 }
