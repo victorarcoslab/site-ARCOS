@@ -18,7 +18,8 @@
     "000016.json",
     "000017.json",
     "000018.json",
-    "000019.json"
+    "000019.json",
+    "000020.json"
   ],
   "ids": [
     "inep-enem-2024-regular-d2-azul7-137",
@@ -199,7 +200,17 @@
     "inep-enem-2024-regular-d1-azul1-80",
     "inep-enem-2024-regular-d1-azul1-81",
     "inep-enem-2024-regular-d1-azul1-82",
-    "inep-enem-2024-regular-d1-azul1-83"
+    "inep-enem-2024-regular-d1-azul1-83",
+    "inep-enem-2024-regular-d1-azul1-84",
+    "inep-enem-2024-regular-d1-azul1-85",
+    "inep-enem-2024-regular-d1-azul1-86",
+    "inep-enem-2024-regular-d1-azul1-87",
+    "inep-enem-2024-regular-d1-azul1-88",
+    "inep-enem-2024-regular-d1-azul1-89",
+    "inep-enem-2024-regular-d1-azul1-90",
+    "fuvest-usp-2025-f1-v1-01",
+    "fuvest-usp-2025-f1-v1-02",
+    "fuvest-usp-2025-f1-v1-03"
   ],
   "pendencias": [
     {
@@ -652,7 +663,17 @@
     "inep-enem-2024-regular-d1-azul1-80": "inep-enem-2024-regular-d1-ch-telenovelas-russia-angola-recepcao",
     "inep-enem-2024-regular-d1-azul1-81": "inep-enem-2024-regular-d1-ch-quilombos-adct-68-inclusao",
     "inep-enem-2024-regular-d1-azul1-82": "inep-enem-2024-regular-d1-ch-russell-peru-inducao",
-    "inep-enem-2024-regular-d1-azul1-83": "inep-enem-2024-regular-d1-ch-cartografia-martinelli-poder-territorial"
+    "inep-enem-2024-regular-d1-azul1-83": "inep-enem-2024-regular-d1-ch-cartografia-martinelli-poder-territorial",
+    "inep-enem-2024-regular-d1-azul1-84": "inep-enem-2024-regular-d1-ch-regatoes-amazonia-redes-fluviais",
+    "inep-enem-2024-regular-d1-azul1-85": "inep-enem-2024-regular-d1-ch-argentina-maes-praca-maio-desaparecimentos",
+    "inep-enem-2024-regular-d1-azul1-86": "inep-enem-2024-regular-d1-ch-dubai-litoral-ilhas-artificiais",
+    "inep-enem-2024-regular-d1-azul1-87": "inep-enem-2024-regular-d1-ch-ortega-gasset-democracia-soberania-popular",
+    "inep-enem-2024-regular-d1-azul1-88": "inep-enem-2024-regular-d1-ch-adaptacao-climatica-parques-urbanos",
+    "inep-enem-2024-regular-d1-azul1-89": "inep-enem-2024-regular-d1-ch-onu-conselho-seguranca-veto",
+    "inep-enem-2024-regular-d1-azul1-90": "inep-enem-2024-regular-d1-ch-castoriadis-alienacao-iniciativa-operaria",
+    "fuvest-usp-2025-f1-v1-01": "fuvest-usp-2025-f1-kopenawa-gliceria-manto-tupinamba",
+    "fuvest-usp-2025-f1-v1-02": "fuvest-usp-2025-f1-garimpo-terras-indigenas-mapbiomas-agua",
+    "fuvest-usp-2025-f1-v1-03": "fuvest-usp-2025-f1-jean-galvao-mercurio-topicalizacao"
   },
   "equivalencias": {
     "inep-enem-2024-regular-d2-amarelo5-164": "inep-enem-2024-regular-d2-azul7-137",
@@ -1191,25 +1212,55 @@
     "inep-enem-2024-regular-d1-verde4-52": "inep-enem-2024-regular-d1-azul1-82",
     "inep-enem-2024-regular-d1-amarelo2-76": "inep-enem-2024-regular-d1-azul1-83",
     "inep-enem-2024-regular-d1-branco3-72": "inep-enem-2024-regular-d1-azul1-83",
-    "inep-enem-2024-regular-d1-verde4-53": "inep-enem-2024-regular-d1-azul1-83"
+    "inep-enem-2024-regular-d1-verde4-53": "inep-enem-2024-regular-d1-azul1-83",
+    "inep-enem-2024-regular-d1-amarelo2-46": "inep-enem-2024-regular-d1-azul1-84",
+    "inep-enem-2024-regular-d1-branco3-88": "inep-enem-2024-regular-d1-azul1-84",
+    "inep-enem-2024-regular-d1-verde4-70": "inep-enem-2024-regular-d1-azul1-84",
+    "inep-enem-2024-regular-d1-amarelo2-47": "inep-enem-2024-regular-d1-azul1-85",
+    "inep-enem-2024-regular-d1-branco3-89": "inep-enem-2024-regular-d1-azul1-85",
+    "inep-enem-2024-regular-d1-verde4-71": "inep-enem-2024-regular-d1-azul1-85",
+    "inep-enem-2024-regular-d1-amarelo2-48": "inep-enem-2024-regular-d1-azul1-86",
+    "inep-enem-2024-regular-d1-branco3-90": "inep-enem-2024-regular-d1-azul1-86",
+    "inep-enem-2024-regular-d1-verde4-72": "inep-enem-2024-regular-d1-azul1-86",
+    "inep-enem-2024-regular-d1-amarelo2-69": "inep-enem-2024-regular-d1-azul1-87",
+    "inep-enem-2024-regular-d1-branco3-65": "inep-enem-2024-regular-d1-azul1-87",
+    "inep-enem-2024-regular-d1-verde4-46": "inep-enem-2024-regular-d1-azul1-87",
+    "inep-enem-2024-regular-d1-amarelo2-70": "inep-enem-2024-regular-d1-azul1-88",
+    "inep-enem-2024-regular-d1-branco3-66": "inep-enem-2024-regular-d1-azul1-88",
+    "inep-enem-2024-regular-d1-verde4-47": "inep-enem-2024-regular-d1-azul1-88",
+    "inep-enem-2024-regular-d1-amarelo2-71": "inep-enem-2024-regular-d1-azul1-89",
+    "inep-enem-2024-regular-d1-branco3-67": "inep-enem-2024-regular-d1-azul1-89",
+    "inep-enem-2024-regular-d1-verde4-48": "inep-enem-2024-regular-d1-azul1-89",
+    "inep-enem-2024-regular-d1-amarelo2-72": "inep-enem-2024-regular-d1-azul1-90",
+    "inep-enem-2024-regular-d1-branco3-68": "inep-enem-2024-regular-d1-azul1-90",
+    "inep-enem-2024-regular-d1-verde4-49": "inep-enem-2024-regular-d1-azul1-90",
+    "fuvest-usp-2025-f1-v2-82": "fuvest-usp-2025-f1-v1-01",
+    "fuvest-usp-2025-f1-v3-66": "fuvest-usp-2025-f1-v1-01",
+    "fuvest-usp-2025-f1-v4-51": "fuvest-usp-2025-f1-v1-01",
+    "fuvest-usp-2025-f1-v2-83": "fuvest-usp-2025-f1-v1-02",
+    "fuvest-usp-2025-f1-v3-67": "fuvest-usp-2025-f1-v1-02",
+    "fuvest-usp-2025-f1-v4-52": "fuvest-usp-2025-f1-v1-02",
+    "fuvest-usp-2025-f1-v2-84": "fuvest-usp-2025-f1-v1-03",
+    "fuvest-usp-2025-f1-v3-68": "fuvest-usp-2025-f1-v1-03",
+    "fuvest-usp-2025-f1-v4-53": "fuvest-usp-2025-f1-v1-03"
   },
   "retomada": {
     "ano": 2024,
-    "edicao": "2024",
-    "instituicao": "Enem",
-    "banca": "Inep",
-    "etapa": "Aplicação regular · 1º dia",
-    "caderno": "1 azul",
-    "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D1_CD1.pdf",
-    "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D1_CD1.pdf",
+    "edicao": "2025",
+    "instituicao": "USP",
+    "banca": "FUVEST",
+    "etapa": "1ª fase",
+    "caderno": "V1",
+    "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2025_primeira_fase_prova_V1.pdf",
+    "gabarito": "https://fuvest.br/fuvest2025_gabarito_primeira_fase.pdf",
+    "acervoOficial": "https://www.fuvest.br/acervo-vestibular-2025/",
     "idioma": "pt-BR",
-    "disciplina": "Ciências Humanas",
-    "ultimaQuestao": 83,
-    "proximaQuestao": 84,
-    "proximaPagina": 30,
+    "ultimaQuestao": 3,
+    "proximaQuestao": 4,
+    "proximaPagina": 3,
     "fimBloco": 90,
     "intervalosAnterioresSemRegistro": [],
-    "observacao": "Retomar na questão 84 da página 30 do caderno 1 azul do Enem 2024, aplicação regular, 1º dia. Humanas conferidas até a 83. Linguagens concluída nos dois idiomas e no bloco comum. Preservar as quatro pendências e reservar Ciências da Natureza para Medicina.",
+    "observacao": "Retomar na questão 04 da V1 da FUVEST 2025, aplicada em 17/11/2024. Consultar a correspondência na página 2 do gabarito. Reservar Ciências da Natureza para Medicina. Enem 2024 regular concluído em Linguagens e Humanas. Manter as quatro pendências fora do treino.",
     "proximoCaderno": {
       "instituicao": "USP",
       "banca": "FUVEST",
@@ -1219,7 +1270,7 @@
       "caderno": "V1",
       "prova": "https://www.fuvest.br/fuvest2026-fase1-prova-V1.pdf",
       "acervoOficial": "https://www.fuvest.br/acervo-vestibular-2026/",
-      "observacao": "Caderno V1 disponível, mas o gabarito retificado em 26/11/2025 segue sem acesso em 30/12/2026. Retomar na 01 somente após verificar o retificado. Nenhuma questão importada desta edição."
+      "observacao": "O acervo indica retificação em 26/11/2025. Em 01/01/2027 não foi possível conferir o PDF retificado. Verificar antes de importar a partir da questão 01."
     },
     "outrosCadernos": [
       {
@@ -1243,15 +1294,6 @@
         "edicao": "2027",
         "acervoOficial": "https://www.vunesp.com.br/VNSP2514/",
         "observacao": "Em 01/01/2027, localizada a seção Provas e Gabaritos do vestibular VNSP2514. Conferir o caderno de 1ª fase e o gabarito após recursos antes da importação."
-      },
-      {
-        "instituicao": "USP",
-        "banca": "FUVEST",
-        "edicao": "2025",
-        "etapa": "1ª fase",
-        "caderno": "V1",
-        "acervoOficial": "https://www.fuvest.br/acervo-vestibular-2025/",
-        "observacao": "Acervo oficial localizado em 01/01/2027. Prova V1 publicada em 17/11/2024. Conferir caderno e gabarito vigente com eventuais retificações antes de iniciar."
       }
     ]
   },
@@ -1445,6 +1487,22 @@
       "edicao": "2024",
       "fonte": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D1_CD1.pdf",
       "resultado": "Enem 2024, Humanas, azul 1, questões 74 a 83, páginas 27 a 29. Dez itens compartilhados com Medicina e 30 equivalências conferidas nas quatro cores. As 169 respostas anteriores conferem com os gabaritos do Inep e o retificado da FUVEST 2027 de 04/11/2026. Mantidas fora do treino as questões 143 e 169 do azul 7 e 23 (anulada) e 44 da V1."
+    },
+    {
+      "data": "2027-01-01",
+      "caderno": "1 azul",
+      "etapa": "Aplicação regular · 1º dia",
+      "edicao": "2024",
+      "fonte": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D1_CD1.pdf",
+      "resultado": "Humanas 84 a 90, páginas 30 e 31. Concluído o 1º dia, incluindo as duas opções de língua estrangeira. Conferidas as 21 correspondências nas demais cores. As 179 respostas anteriores coincidem com as chaves do Inep e o gabarito retificado da FUVEST 2027. Mantidas fora do treino as questões 143 e 169 do azul 7 e 23 (anulada) e 44 da V1 de 2027."
+    },
+    {
+      "data": "2027-01-01",
+      "caderno": "V1",
+      "etapa": "1ª fase",
+      "edicao": "2025",
+      "fonte": "https://fuvest.br/fuvest2025_gabarito_primeira_fase.pdf",
+      "resultado": "Questões 1 a 3, páginas 2 e 3. Conferidas as versões V2, V3 e V4 na tabela oficial de correspondência e nos cadernos. As imagens do lote foram consultadas também em reproduções externas. As respostas seguem apenas os gabaritos oficiais."
     }
   ]
 }
