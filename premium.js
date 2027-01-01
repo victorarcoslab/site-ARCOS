@@ -13,6 +13,8 @@ const current=()=>state&&student()?.id===state.id?state:null
 const api=window.arcosPremium={
  disponivel:LIGADO,
  ativo:()=>!!current()?.premium,
+ estado:()=>current(),
+ pedir:(acao,dados)=>ask(acao,dados),
  abrir(){
   if(!LIGADO)return
   build()
@@ -24,17 +26,61 @@ const api=window.arcosPremium={
 }
 if(!LIGADO)return
 
-async function ask(acao){
+async function ask(acao,dados){
  if(!window.arcosNuvem)throw Error('A assinatura não está disponível nesta versão.')
- return arcosNuvem.call('premium',{acao})
+ return arcosNuvem.call('premium',{...dados,acao})
 }
 function keep(next){
+ // An equal answer must not erase a message or a coupon being typed.
+ const same=JSON.stringify(next)===JSON.stringify(state)
  state=next
  dispatchEvent(new Event('arcospremium'))
- if(dialog?.open)draw()
+ if(dialog?.open&&!same)draw()
 }
-async function refresh(){
- try{keep(await ask('estado'))}
+// A partner link (/?cupom=NOME) is remembered for 30 days. The price always comes from the server.
+const KEY='arcosCupom'
+let coupon=null
+const sent=new URL(location.href).searchParams.get('cupom')
+if(sent!==null){
+ try{if(/^[a-z0-9]{3,20}$/i.test(sent))localStorage.setItem(KEY,JSON.stringify({cupom:sent.toUpperCase(),dia:Date.now()}))}catch{}
+ const clean=new URL(location.href)
+ clean.searchParams.delete('cupom')
+ history.replaceState(history.state,'',clean.pathname+clean.search+clean.hash)
+}
+function remembered(){
+ try{
+  const saved=JSON.parse(localStorage.getItem(KEY))
+  if(saved&&Date.now()-saved.dia<30*864e5)return saved.cupom
+  localStorage.removeItem(KEY)
+ }catch{}
+ return ''
+}
+function forget(){coupon=null;try{localStorage.removeItem(KEY)}catch{}}
+async function apply(code){
+ const id=student()?.id
+ coupon=null
+ let problem=''
+ try{const answer=await ask('cupom',{cupom:code});if(student()?.id===id)coupon={...answer,id}}
+ catch(error){problem=error.message;if(error.status===409)forget()}
+ draw()
+ note(problem)
+}
+const applied=()=>coupon&&coupon.id===student()?.id?coupon:null
+// Opening the screen while the page is still asking must not start a second round, which would undo what the student just did.
+let asking=null
+function refresh(){
+ const id=student()?.id
+ if(asking?.id!==id){
+  const round=asking={id,done:look().finally(()=>{if(asking===round)asking=null})}
+ }
+ return asking.done
+}
+async function look(){
+ try{
+  keep(await ask('estado'))
+  const s=current()
+  if(dialog?.open&&s?.cupons&&s.ligado&&!s.premium&&s.situacao==='nenhuma'&&!applied()&&remembered())await apply(remembered())
+ }
  catch(error){if(dialog?.open)note(error.message)}
 }
 function note(text){dialog.querySelector('[role=status]').textContent=text}
@@ -53,6 +99,10 @@ function build(){
 #premiumSheet ul{margin:16px 0;padding-left:20px;font-size:15px;line-height:1.6}
 #premiumSheet .dbody button{display:block;width:100%;min-height:48px;margin:10px 0 0;border-radius:12px;font-size:16px;font-weight:650;text-align:center}
 #premiumSheet .dbody .quiet{border:0;background:none;color:var(--mute);font-size:14px;font-weight:500;text-decoration:underline}
+#premiumSheet form{display:flex;gap:8px;align-items:end;margin:14px 0 0}
+#premiumSheet form label{display:block;border:0;padding:0;flex:1;font-size:14px;font-weight:600}
+#premiumSheet form input{display:block;width:100%;height:48px;margin-top:4px;padding:10px;border:1px solid #bfcfc5;border-radius:9px;font:inherit;font-size:16px;text-transform:uppercase}
+#premiumSheet .dbody form button{width:auto;margin:0;padding:0 18px}
 #premiumSheet .fine{font-size:13px;color:var(--mute)}
 #premiumSheet [role=status]{font-size:14px;color:#88560b;min-height:1.4em}`}))
  dialog=node('dialog',{id:'premiumSheet'},
@@ -71,7 +121,7 @@ function draw(){
  const pay=label=>action(label,()=>go('assinar'),'primary')
  const stop=action('Cancelar assinatura',confirmStop,'quiet')
  if(!student()){
-  parts.push(...offer(),action('Entrar ou criar conta',()=>{dialog.close();accountDialog()},'primary'))
+  parts.push(...offer(),...remembered()?[text(`Entre para usar o cupom ${remembered()}.`)]:[],action('Entrar ou criar conta',()=>{dialog.close();accountDialog()},'primary'))
  }else if(!s)parts.push(text('Verificando sua assinatura…'))
  else if(s.situacao==='ativa'){
   parts.push(node('h2',{textContent:'Sua assinatura está ativa'}),text(`${money(s.valor)} por mês${methods[s.meio]?', no '+methods[s.meio]:''}. Pago até ${day(s.ate)}.`))
@@ -82,18 +132,31 @@ function draw(){
   if(s.cobranca)parts.push(pay('Pagar '+money(s.cobranca.valor)))
   parts.push(stop)
  }else if(s.situacao==='aguardando'){
-  parts.push(node('h2',{textContent:'Falta o pagamento'}),text('O Pix e o cartão costumam ser confirmados em instantes. O boleto pode levar até 3 dias úteis.'),
+  parts.push(node('h2',{textContent:'Falta o pagamento'}),text(`${money(s.valor)} por mês${s.cupom?', com o cupom '+s.cupom:''}.`),text('O Pix e o cartão costumam ser confirmados em instantes. O boleto pode levar até 3 dias úteis.'),
    pay('Abrir a página de pagamento'),action('Escolher outra forma de pagamento',()=>go('recomecar')),action('Desistir da assinatura',()=>go('cancelar'),'quiet'))
+ }else if(s.situacao==='cortesia'){
+  parts.push(node('h2',{textContent:'Seu acesso é cortesia'}),text('Você tem o Premium de graça, como parceiro do Arcos Lab.'))
  }else{
   if(s.situacao==='cancelada')parts.push(node('h2',{textContent:'Assinatura cancelada'}),text(`Não haverá novas cobranças. Seu acesso vai até ${day(s.ate)}.`))
-  else parts.push(...offer(s.valor))
-  if(s.ligado&&!s.premium)parts.push(pay('Assinar'))
+  else parts.push(...offer(s.valor,applied()))
+  if(s.ligado&&!s.premium){
+   if(s.cupons&&s.situacao==='nenhuma')parts.push(couponBox())
+   parts.push(pay('Assinar'))
+  }
   else if(!s.ligado)parts.push(text('A assinatura ainda não está disponível.'))
  }
  body.replaceChildren(...parts)
 }
-function offer(value=39.9){
- return [node('p',{className:'price'},money(value),node('small',{textContent:' por mês'})),
+function couponBox(){
+ if(applied())return action('Tirar o cupom '+applied().cupom,()=>{forget();draw()},'quiet')
+ const input=node('input',{name:'cupom',maxLength:20,autocomplete:'off',autocapitalize:'characters',spellcheck:false})
+ const form=node('form',{},node('label',{},'Tem um cupom?',input),node('button',{textContent:'Aplicar',className:'second'}))
+ form.onsubmit=event=>{event.preventDefault();if(input.value.trim()){form.lastChild.disabled=true;note('Conferindo o cupom…');apply(input.value)}}
+ return form
+}
+function offer(value=39.9,discount){
+ return [node('p',{className:'price'},money(discount?.valor??value),node('small',{textContent:' por mês'})),
+  ...discount?[text(`Cupom ${discount.cupom} aplicado. O preço normal é ${money(discount.cheio)}, e o desconto vale enquanto a assinatura continuar.`)]:[],
   node('ul',{},...['Todas as questões, sem limite por dia','Sua aba pessoal com horas e assuntos','Simulado de sábado da sua prova'].map(t=>node('li',{textContent:t}))),
   node('p',{className:'fine',textContent:'Cartão, Pix ou boleto, na página segura do Asaas. O cartão é cobrado todo mês. No Pix e no boleto, você paga uma cobrança nova por mês. Cancele quando quiser. Nos primeiros 7 dias, você pode desistir e pedir o dinheiro de volta.'})]
 }
@@ -110,7 +173,7 @@ async function go(acao){
  note(acao==='cancelar'?'Cancelando…':'Abrindo a página de pagamento…')
  let problem=''
  try{
-  const answer=await ask(acao)
+  const answer=await ask(acao,acao==='assinar'&&applied()?{cupom:applied().cupom}:undefined)
   if(acao==='cancelar')keep(answer)
   else{
    const url=new URL(answer.url)

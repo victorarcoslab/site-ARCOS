@@ -10,11 +10,11 @@ psql(`DROP DATABASE IF EXISTS ${DB}`,'postgres');psql(`CREATE DATABASE ${DB}`,'p
 psql(`DO $$ BEGIN CREATE ROLE anon; CREATE ROLE authenticated; CREATE ROLE service_role BYPASSRLS; EXCEPTION WHEN duplicate_object THEN END $$;
 ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT ALL ON TABLES TO anon,authenticated,service_role;
 ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT ALL ON FUNCTIONS TO anon,authenticated,service_role;
-CREATE SCHEMA auth; CREATE TABLE auth.users(id uuid PRIMARY KEY)`)
-psql(readFileSync('supabase/migrations/20261230000100_premium.sql','utf8'))
+CREATE SCHEMA auth; CREATE TABLE auth.users(id uuid PRIMARY KEY,email text,email_confirmed_at timestamptz)`)
+for(const file of ['20261230000100_premium','20261231000100_parceiros'])psql(readFileSync(`supabase/migrations/${file}.sql`,'utf8'))
 
-const people={ana:'00000000-0000-4000-8000-000000000001',bia:'00000000-0000-4000-8000-000000000002',caio:'00000000-0000-4000-8000-000000000003',davi:'00000000-0000-4000-8000-000000000004'}
-for(const id of Object.values(people))psql(`INSERT INTO auth.users VALUES('${id}')`)
+const people={ana:'00000000-0000-4000-8000-000000000001',bia:'00000000-0000-4000-8000-000000000002',caio:'00000000-0000-4000-8000-000000000003',davi:'00000000-0000-4000-8000-000000000004',eva:'00000000-0000-4000-8000-000000000005',influ:'00000000-0000-4000-8000-000000000006',dono:'00000000-0000-4000-8000-000000000007',gil:'00000000-0000-4000-8000-000000000008'}
+for(const [name,id] of Object.entries(people))psql(`INSERT INTO auth.users VALUES('${id}','${name}@teste.invalid',now())`)
 const env={SUPABASE_URL:'https://banco.invalid',SUPABASE_SECRET_KEYS:'{"default":"sb_secret_teste"}',ASAAS_API_KEY:'chave-teste'}
 const hooks=[]
 
@@ -30,8 +30,8 @@ globalThis.fetch=async(url,o={})=>{
  if(url.hostname==='banco.invalid'){
   assert.equal(o.headers.apikey,'sb_secret_teste');assert.equal(o.headers.Authorization,undefined)
   const args=Object.entries(JSON.parse(o.body)).map(([k,v])=>k+'=>'+(v===null?'NULL':`'${String(v).replaceAll("'","''")}'`)).join(',')
-  try{return new Response(psql(`SET ROLE service_role; SELECT to_jsonb(public.${url.pathname.split('/').pop()}(${args}))`)||'null')}
-  catch(e){return json({code:/ainda não está|Muitas tentativas/.test(e.stderr)?'P0001':'XX000',message:e.stderr.match(/ERROR:\s+(.*)/)?.[1]},400)}
+  try{return new Response(psql(`\\set VERBOSITY verbose\nSET ROLE service_role; SELECT to_jsonb(public.${url.pathname.split('/').pop()}(${args}))`)||'null')}
+  catch(e){return json({code:e.stderr.match(/ERROR:\s+(\w+):/)?.[1],message:e.stderr.match(/ERROR:\s+\w+: (.*)/)?.[1]},400)}
  }
  assert.equal(url.origin+'/v3','https://api-sandbox.asaas.com/v3')
  assert.equal(o.headers.access_token,'chave-teste')
@@ -57,8 +57,8 @@ globalThis.fetch=async(url,o={})=>{
  }
  return json(item)
 }
-const call=async(who,acao,origin='https://arcoslab.com')=>{
- const answer=await assinatura(new Request('https://f.invalid',{method:'POST',headers:{Origin:origin,Authorization:'Bearer '+who},body:JSON.stringify({acao})}),env)
+const call=async(who,acao,origin='https://arcoslab.com',more={})=>{
+ const answer=await assinatura(new Request('https://f.invalid',{method:'POST',headers:{Origin:origin,Authorization:'Bearer '+who},body:JSON.stringify({acao,...more})}),env)
  return {status:answer.status,...await answer.json()}
 }
 const warn=async(body,token=hooks[0].authToken)=>(await webhook(new Request('https://f.invalid',{method:'POST',headers:{'asaas-access-token':token},body:JSON.stringify(body)}),env)).status
@@ -146,9 +146,64 @@ subs[low.subscription].deleted=true;await warn({subscription:{id:low.subscriptio
 for(let i=0;i<5;i++){assert.equal((await call('davi','assinar')).status,200);await call('davi','cancelar')}
 assert.equal((await call('davi','assinar')).status,409)
 
+// Partners. Only an administrator registers them, and coupons start off, with 30% and 10%.
+const ask=(who,acao,more)=>call(who,acao,undefined,more)
+assert.equal((await ask('influ','parceiros')).status,409)
+psql(`INSERT INTO administradores VALUES('${people.dono}')`)
+assert.equal((await ask('dono','estado')).administra,true);assert.deepEqual((await ask('dono','parceiros')).ajustes,{ligado:false,comissao:30,desconto:10,carencia_dias:30})
+const partner={nome:'Influ Teste',cupom:'influ10',email:'INFLU@teste.invalid',ativo:true}
+for(const acao of ['parceiros_ajustar','parceiro_salvar'])assert.equal((await ask('influ',acao,{...partner,carencia:30})).status,409)
+assert.equal((await ask('dono','parceiro_salvar',{...partner,email:'ninguem@teste.invalid'})).status,409)
+assert.equal((await ask('dono','parceiro_salvar',{...partner,cupom:'com espaço'})).status,409)
+assert.equal((await ask('dono','parceiro_salvar',{...partner,comissao:'abc'})).status,400)
+let list=await ask('dono','parceiro_salvar',partner);assert.equal(list.status,200);const influ=list.parceiros[0];assert.equal(influ.cupom,'INFLU10')
+assert.equal((await ask('dono','parceiro_salvar',{...partner,email:''})).status,409)
+assert.equal((await ask('eva','cupom',{cupom:'INFLU10'})).status,409)
+assert.equal((await ask('dono','parceiros_ajustar',{ligado:true,comissao:'',desconto:'',carencia:30})).status,409)
+assert.equal((await ask('dono','parceiros_ajustar',{ligado:true,comissao:'30',desconto:'12,5',carencia:'30'})).status,200)
+
+// The coupon lowers every monthly charge, is not for the partner or for who already paid, and survives a change of method.
+assert.equal((await ask('influ','cupom',{cupom:'INFLU10'})).status,409);assert.equal((await ask('bia','cupom',{cupom:'INFLU10'})).status,409)
+assert.equal((await ask('eva','assinar',{cupom:'NAOEXISTE'})).status,409);assert.equal(linkOf('eva'),'')
+assert.deepEqual(await ask('eva','cupom',{cupom:' influ10 '}),{status:200,cupom:'INFLU10',desconto:12.5,cheio:39.9,valor:34.91})
+await ask('eva','assinar');assert.equal((await ask('eva','assinar',{cupom:'INFLU10'})).status,409)
+assert.equal((await ask('eva','recomecar',{cupom:'INFLU10'})).status,200);assert.equal(created.at(-1).value,34.91)
+assert.equal((await ask('eva','recomecar')).status,200);assert.equal(created.at(-1).value,34.91);assert.equal((await ask('eva','estado')).cupom,'INFLU10')
+
+// Commission on each paid charge, held for 30 days, with the percentage of the day the student subscribed.
+const buy=fill(linkOf('eva'),{value:34.91});await tell(buy)
+assert.equal((await ask('influ','parceiro')).ganho,0)
+buy.status='RECEIVED';buy.clientPaymentDate=date(-40);await tell(buy);await tell(buy);assert.equal(premium('eva'),true)
+await ask('dono','parceiros_ajustar',{ligado:true,comissao:10,desconto:0,carencia:30})
+const month=fill(linkOf('eva'),{value:34.91,status:'RECEIVED',sub:buy.subscription});month.clientPaymentDate=date(0);await tell(month)
+let panel=await ask('influ','parceiro')
+assert.deepEqual([panel.assinantes,panel.ganho,panel.aguardando,panel.saldo],[1,20.94,10.47,10.47])
+assert.ok(!/eva|teste\.invalid/.test(JSON.stringify(panel)));assert.equal((await ask('eva','parceiro')).status,409)
+
+// Payout: never above the balance, and once per id.
+const pay={id:'10000000-0000-4000-8000-000000000001',parceiro:influ.id,valor:'10,47',feito_em:date(0),nota:'Pix'}
+assert.equal((await ask('influ','repasse',pay)).status,409);assert.equal((await ask('dono','repasse',{...pay,valor:10.48})).status,409)
+assert.equal((await ask('dono','repasse',{...pay,valor:-1})).status,409);assert.equal((await ask('dono','repasse',{...pay,feito_em:'x'})).status,400)
+assert.equal((await ask('dono','repasse',pay)).parceiros[0].saldo,0);assert.equal((await ask('dono','repasse',pay)).parceiros[0].recebido,10.47)
+
+// A refund after the payout becomes a negative balance. Deleting the student keeps the partner's record.
+buy.status='REFUNDED';await tell(buy);panel=await ask('influ','parceiro');assert.deepEqual([panel.ganho,panel.saldo],[10.47,-10.47])
+buy.status='RECEIVED';await tell(buy)
+await ask('eva','cancelar');panel=await ask('influ','parceiro');assert.deepEqual([panel.assinantes,panel.ganho],[0,20.94])
+psql(`DELETE FROM auth.users WHERE id='${people.eva}'`);assert.equal((await ask('influ','parceiro')).ganho,20.94)
+
+// An inactive partner gets no new students. Free access is a separate choice and ends with the partnership.
+const edit={...partner,id:influ.id}
+assert.equal((await ask('dono','parceiro_salvar',{...edit,acesso_gratis:true})).status,200)
+assert.equal(premium('influ'),true);assert.equal((await ask('influ','estado')).situacao,'cortesia')
+await ask('gil','assinar',{cupom:'INFLU10'});assert.equal((await ask('dono','parceiro_salvar',{...edit,cupom:'OUTRO'})).status,409)
+await ask('dono','parceiro_salvar',{...edit,ativo:false,acesso_gratis:true});assert.equal(premium('influ'),false)
+assert.equal((await ask('gil','recomecar')).status,409);assert.notEqual(linkOf('gil'),'')
+assert.equal((await ask('davi','cupom',{cupom:'INFLU10'})).status,409)
+
 // The browser roles reach nothing, even with the default Supabase grants.
-for(const role of ['anon','authenticated'])for(const sql of [`SELECT eh_premium('${people.bia}')`,`SELECT assinatura_estado('${people.bia}')`,'SELECT * FROM pagamentos','SELECT * FROM assinaturas','UPDATE premium_ajustes SET ligado=true'])
+for(const role of ['anon','authenticated'])for(const sql of [`SELECT eh_premium('${people.bia}')`,`SELECT assinatura_estado('${people.bia}')`,'SELECT * FROM pagamentos','SELECT * FROM assinaturas','UPDATE premium_ajustes SET ligado=true','SELECT * FROM parceiros','SELECT * FROM comissoes','INSERT INTO administradores VALUES(gen_random_uuid())',`SELECT parceiros_listar('${people.dono}')`,`SELECT parceiro_painel('${people.influ}')`,`SELECT assinatura_abrir('${people.bia}')`])
  assert.throws(()=>psql(`SET ROLE ${role}; ${sql}`),/permission denied/,role+' '+sql)
 console.error=error
 psql(`DROP DATABASE ${DB}`,'postgres')
-console.log('Assinatura Premium: pagamentos, atrasos, cancelamentos, estornos e permissões OK')
+console.log('Assinatura Premium: pagamentos, atrasos, cancelamentos, estornos, cupons, comissões e permissões OK')
