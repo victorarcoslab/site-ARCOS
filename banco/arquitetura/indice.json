@@ -16,7 +16,8 @@
     "000014.json",
     "000015.json",
     "000016.json",
-    "000017.json"
+    "000017.json",
+    "000018.json"
   ],
   "ids": [
     "fgv-cmsp-2024-arquitetura-t1-56",
@@ -160,7 +161,16 @@
     "cebraspe-fub-2025-088-002-01-87",
     "cebraspe-fub-2025-088-002-01-88",
     "cebraspe-fub-2025-088-002-01-89",
-    "cebraspe-fub-2025-088-002-01-91"
+    "cebraspe-fub-2025-088-002-01-91",
+    "cebraspe-fub-2025-088-002-01-92",
+    "cebraspe-fub-2025-088-002-01-93",
+    "cebraspe-fub-2025-088-002-01-94",
+    "cebraspe-fub-2025-088-002-01-95",
+    "cebraspe-fub-2025-088-002-01-96",
+    "cebraspe-fub-2025-088-002-01-97",
+    "cebraspe-fub-2025-088-002-01-99",
+    "cebraspe-fub-2025-088-002-01-100",
+    "cebraspe-fub-2025-088-002-01-101"
   ],
   "pendencias": [
     {
@@ -1358,6 +1368,63 @@
       "treino": false,
       "anulada": true,
       "motivo": "Item 90 anulado por admitir mais de uma interpretação, conforme justificativa oficial do cargo 2, p. 1. Sem resposta válida para o treino."
+    },
+    {
+      "banca": "Cebraspe",
+      "instituicao": "Fundação Universidade de Brasília",
+      "ano": 2025,
+      "edital": "Edital nº 1 – FUB, de 03/04/2025",
+      "cargo": "Cargo 2 · Arquiteto e Urbanista",
+      "dataAplicacao": "2025-06-29",
+      "caderno": "088_FUB_002_01",
+      "prova": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_002_01.pdf",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_002_01.pdf",
+      "edicao": "2025",
+      "etapa": "Objetiva · P2 · 29/06/2025",
+      "turno": "manhã",
+      "idioma": "pt-BR",
+      "bloco": "Conhecimentos específicos",
+      "orgao": "Fundação Universidade de Brasília",
+      "municipio": null,
+      "uf": "DF",
+      "urlEdital": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Ed_1_FUB_25_abertura.pdf",
+      "urlHorarios": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Ed_2_FUB_25_locais_horarios.html",
+      "urlConcurso": "https://www.cebraspe.org.br/concursos/fub_25",
+      "paginaGabarito": 1,
+      "tipoGabarito": "definitivo",
+      "procedencia": "Cebraspe · FUB · cargo 2 · 088_FUB_002_01, sem cor indicada. Edital nº 1, itens 1.3 e 1.3.1, indica o Distrito Federal, sem município específico. Edital nº 2, nível superior, início às 8h30. No PDF do gabarito, vale o quadro identificado como definitivo, conferido com as justificativas de recursos.",
+      "urlRecursos": "https://cdn.cebraspe.org.br/concursos/fub_25/arquivos/FUB_25_Justificativas_de_altera%C3%A7%C3%B5es_de_gabarito.pdf",
+      "id": "cebraspe-fub-2025-088-002-01-98",
+      "idCanonico": "cebraspe-fub-2025-arquitetura-etp-requisitos-parcelamento",
+      "area": "arquitetura",
+      "areasCompativeis": [
+        "arquitetura"
+      ],
+      "compartilhada": false,
+      "equivalencias": [],
+      "numero": 98,
+      "pagina": 3,
+      "referenciaOriginal": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_002_01.pdf#page=3",
+      "disciplina": "Licitações e contratos administrativos",
+      "assunto": "Estudo técnico preliminar",
+      "subassunto": "Conteúdo previsto e mínimo obrigatório",
+      "formato": "certo/errado",
+      "correta": "C",
+      "status": "pendente",
+      "origemComentarios": "Arcos Lab · comentário editorial",
+      "conferidoEm": "2027-01-01",
+      "comentarios": {
+        "C": "A banca adotou a leitura do rol do § 1º. O inciso III inclui os requisitos da contratação e o VIII exige fundamentar a escolha entre parcelar e manter o objeto reunido.",
+        "E": "Há motivo para dúvida se a frase for lida como obrigação sem exceções. O § 2º inclui o inciso VIII no mínimo obrigatório e permite omitir o III com justificativa. Essa ressalva impede tratar os dois elementos como igualmente indispensáveis."
+      },
+      "norma": "Lei nº 14.133/2021, art. 18, § 1º, III e VIII, e § 2º.",
+      "edicaoNorma": "Redação vigente em 29/06/2025 dos dispositivos indicados.",
+      "mudancasPosteriores": "Não foi identificada alteração posterior nos dispositivos citados que modifique a resposta.",
+      "fontesTecnicas": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      ],
+      "treino": false,
+      "motivo": "Definitivo C. A redação permite tanto a leitura do rol geral quanto a de conteúdo obrigatório em todos os casos. O art. 18, § 2º, admite omissão justificada dos requisitos do inciso III, mas não das justificativas do inciso VIII."
     }
   ],
   "retomada": {
@@ -1386,11 +1453,11 @@
     "tipoGabarito": "definitivo",
     "procedencia": "Cebraspe · FUB · cargo 2 · 088_FUB_002_01, sem cor indicada. Edital nº 1, itens 1.3 e 1.3.1, indica o Distrito Federal, sem município específico. Edital nº 2, nível superior, início às 8h30. No PDF do gabarito, vale o quadro identificado como definitivo, conferido com as justificativas de recursos.",
     "urlRecursos": "https://cdn.cebraspe.org.br/concursos/fub_25/arquivos/FUB_25_Justificativas_de_altera%C3%A7%C3%B5es_de_gabarito.pdf",
-    "ultimaQuestao": 91,
-    "proximaQuestao": 92,
+    "ultimaQuestao": 101,
+    "proximaQuestao": 102,
     "proximaPagina": 3,
     "fimBloco": 120,
-    "observacao": "Retomar a FUB no item 92, página 3. Em 31/12/2026, conferidos os definitivos de CMSP 51–100, CAU/MG 51–120 e FUB 51–91. CAU/MG 81 e 82 alterados para C e 93 anulado. Na FUB, 55 e 71 permanecem pendentes e o 90 foi anulado após recurso no cargo 2. Pendências fora do treino por caderno: CMSP 9, CAU/MG 7 e FUB 3.",
+    "observacao": "Retomar a FUB no item 102, página 3. Em 01/01/2027 foram comparadas as respostas dos lotes com os definitivos da CMSP 51–100, CAU/MG 51–120 e FUB 51–101. CAU/MG 81 e 82 alterados para C e 93 anulado. FUB 90 anulado e 55, 71 e 98 pendentes de revisão. Fora do treino por caderno: CMSP 9, CAU/MG 7 e FUB 4.",
     "cadernosAnteriores": [
       {
         "ano": 2024,
@@ -1631,6 +1698,20 @@
         "paginaGabarito": 1,
         "inicioBloco": 21,
         "observacao": "Específicas na página 10. Gabarito após recursos de 09/10/2025. Conferir local, versão, retificações e equivalências antes de importar. Nenhum item incluído."
+      },
+      {
+        "banca": "FGV",
+        "instituicao": "Câmara Municipal do Recife",
+        "municipio": "Recife",
+        "uf": "PE",
+        "ano": 2014,
+        "cargo": "Arquiteto",
+        "dataAplicacao": "2014-09-28",
+        "caderno": "Tipo 1 · branca",
+        "prova": "https://conhecimento.fgv.br/sites/default/files/concursos/recife_arquiteto_arqto_tipo_1.pdf",
+        "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camararecife/recife_c_gabarito_definitivo.pdf#page=7",
+        "paginaGabarito": 7,
+        "observacao": "Definitivo do tipo 1 e caderno localizados. Verificar edital, horário, retificações, início das específicas e equivalências antes de incluir. Sem itens importados."
       }
     ]
   },
@@ -1795,7 +1876,17 @@
     "cebraspe-fub-2025-088-002-01-88": "cebraspe-fub-2025-arquitetura-orcamento-linha-base-controle-custos",
     "cebraspe-fub-2025-088-002-01-89": "cebraspe-fub-2025-arquitetura-escopo-produto-projeto-ciclo-vida",
     "cebraspe-fub-2025-088-002-01-90": "cebraspe-fub-2025-arquitetura-compatibilizacao-prumadas-esquadrias-aparelhos",
-    "cebraspe-fub-2025-088-002-01-91": "cebraspe-fub-2025-arquitetura-linhas-ocultas-simetria-planos-corte"
+    "cebraspe-fub-2025-088-002-01-91": "cebraspe-fub-2025-arquitetura-linhas-ocultas-simetria-planos-corte",
+    "cebraspe-fub-2025-088-002-01-92": "cebraspe-fub-2025-arquitetura-cobertura-declividade-horizontal",
+    "cebraspe-fub-2025-088-002-01-93": "cebraspe-fub-2025-arquitetura-compatibilizacao-estudo-preliminar",
+    "cebraspe-fub-2025-088-002-01-94": "cebraspe-fub-2025-arquitetura-riscos-ameacas-controles-alternativos",
+    "cebraspe-fub-2025-088-002-01-95": "cebraspe-fub-2025-arquitetura-riscos-valor-monetario-esperado",
+    "cebraspe-fub-2025-088-002-01-96": "cebraspe-fub-2025-arquitetura-projeto-executivo-termo-referencia",
+    "cebraspe-fub-2025-088-002-01-97": "cebraspe-fub-2025-arquitetura-contratacao-direta-formalizacao-demanda",
+    "cebraspe-fub-2025-088-002-01-98": "cebraspe-fub-2025-arquitetura-etp-requisitos-parcelamento",
+    "cebraspe-fub-2025-088-002-01-99": "cebraspe-fub-2025-arquitetura-etp-anteprojeto-solidez",
+    "cebraspe-fub-2025-088-002-01-100": "cebraspe-fub-2025-arquitetura-etp-problema-solucao-viabilidade",
+    "cebraspe-fub-2025-088-002-01-101": "cebraspe-fub-2025-arquitetura-tecnica-preco-superacao-minimos"
   },
   "equivalencias": {
     "fgv-cmsp-2024-cns205-t1-91": "fgv-cmsp-2024-arquitetura-t1-91",
