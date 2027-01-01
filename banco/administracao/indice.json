@@ -19,7 +19,8 @@
     "000017.json",
     "000018.json",
     "000019.json",
-    "000020.json"
+    "000020.json",
+    "000021.json"
   ],
   "ids": [
     "inep-enem-2024-regular-d2-azul7-137",
@@ -210,7 +211,17 @@
     "inep-enem-2024-regular-d1-azul1-90",
     "fuvest-usp-2025-f1-v1-01",
     "fuvest-usp-2025-f1-v1-02",
-    "fuvest-usp-2025-f1-v1-03"
+    "fuvest-usp-2025-f1-v1-03",
+    "fuvest-usp-2025-f1-v1-04",
+    "fuvest-usp-2025-f1-v1-05",
+    "fuvest-usp-2025-f1-v1-06",
+    "fuvest-usp-2025-f1-v1-07",
+    "fuvest-usp-2025-f1-v1-08",
+    "fuvest-usp-2025-f1-v1-09",
+    "fuvest-usp-2025-f1-v1-10",
+    "fuvest-usp-2025-f1-v1-11",
+    "fuvest-usp-2025-f1-v1-12",
+    "fuvest-usp-2025-f1-v1-13"
   ],
   "pendencias": [
     {
@@ -673,7 +684,17 @@
     "inep-enem-2024-regular-d1-azul1-90": "inep-enem-2024-regular-d1-ch-castoriadis-alienacao-iniciativa-operaria",
     "fuvest-usp-2025-f1-v1-01": "fuvest-usp-2025-f1-kopenawa-gliceria-manto-tupinamba",
     "fuvest-usp-2025-f1-v1-02": "fuvest-usp-2025-f1-garimpo-terras-indigenas-mapbiomas-agua",
-    "fuvest-usp-2025-f1-v1-03": "fuvest-usp-2025-f1-jean-galvao-mercurio-topicalizacao"
+    "fuvest-usp-2025-f1-v1-03": "fuvest-usp-2025-f1-jean-galvao-mercurio-topicalizacao",
+    "fuvest-usp-2025-f1-v1-04": "fuvest-usp-2025-f1-caminhos-fronteiras-veredas-indigenas",
+    "fuvest-usp-2025-f1-v1-05": "fuvest-usp-2025-f1-dois-irmaos-nael-contraste-grafico",
+    "fuvest-usp-2025-f1-v1-06": "fuvest-usp-2025-f1-husserl-intersubjetividade-percepcao-ameaca",
+    "fuvest-usp-2025-f1-v1-07": "fuvest-usp-2025-f1-tira-segunda-opiniao-ad-baculum",
+    "fuvest-usp-2025-f1-v1-08": "fuvest-usp-2025-f1-joao-damasceno-encarnacao-iconoclasmo",
+    "fuvest-usp-2025-f1-v1-09": "fuvest-usp-2025-f1-han-midia-digital-presentificacao",
+    "fuvest-usp-2025-f1-v1-10": "fuvest-usp-2025-f1-cancelamento-valores-morais-sancao-economica",
+    "fuvest-usp-2025-f1-v1-11": "fuvest-usp-2025-f1-cancelamento-conectivos-correcao-adversativa",
+    "fuvest-usp-2025-f1-v1-12": "fuvest-usp-2025-f1-morozov-couldry-extrativismo-colonialismo-dados",
+    "fuvest-usp-2025-f1-v1-13": "fuvest-usp-2025-f1-colonizacao-americas-trabalho-indigena-compulsorio"
   },
   "equivalencias": {
     "inep-enem-2024-regular-d2-amarelo5-164": "inep-enem-2024-regular-d2-azul7-137",
@@ -1242,7 +1263,37 @@
     "fuvest-usp-2025-f1-v4-52": "fuvest-usp-2025-f1-v1-02",
     "fuvest-usp-2025-f1-v2-84": "fuvest-usp-2025-f1-v1-03",
     "fuvest-usp-2025-f1-v3-68": "fuvest-usp-2025-f1-v1-03",
-    "fuvest-usp-2025-f1-v4-53": "fuvest-usp-2025-f1-v1-03"
+    "fuvest-usp-2025-f1-v4-53": "fuvest-usp-2025-f1-v1-03",
+    "fuvest-usp-2025-f1-v2-85": "fuvest-usp-2025-f1-v1-04",
+    "fuvest-usp-2025-f1-v3-69": "fuvest-usp-2025-f1-v1-04",
+    "fuvest-usp-2025-f1-v4-54": "fuvest-usp-2025-f1-v1-04",
+    "fuvest-usp-2025-f1-v2-86": "fuvest-usp-2025-f1-v1-05",
+    "fuvest-usp-2025-f1-v3-70": "fuvest-usp-2025-f1-v1-05",
+    "fuvest-usp-2025-f1-v4-55": "fuvest-usp-2025-f1-v1-05",
+    "fuvest-usp-2025-f1-v2-87": "fuvest-usp-2025-f1-v1-06",
+    "fuvest-usp-2025-f1-v3-71": "fuvest-usp-2025-f1-v1-06",
+    "fuvest-usp-2025-f1-v4-56": "fuvest-usp-2025-f1-v1-06",
+    "fuvest-usp-2025-f1-v2-88": "fuvest-usp-2025-f1-v1-07",
+    "fuvest-usp-2025-f1-v3-72": "fuvest-usp-2025-f1-v1-07",
+    "fuvest-usp-2025-f1-v4-57": "fuvest-usp-2025-f1-v1-07",
+    "fuvest-usp-2025-f1-v2-89": "fuvest-usp-2025-f1-v1-08",
+    "fuvest-usp-2025-f1-v3-73": "fuvest-usp-2025-f1-v1-08",
+    "fuvest-usp-2025-f1-v4-58": "fuvest-usp-2025-f1-v1-08",
+    "fuvest-usp-2025-f1-v2-90": "fuvest-usp-2025-f1-v1-09",
+    "fuvest-usp-2025-f1-v3-74": "fuvest-usp-2025-f1-v1-09",
+    "fuvest-usp-2025-f1-v4-59": "fuvest-usp-2025-f1-v1-09",
+    "fuvest-usp-2025-f1-v2-01": "fuvest-usp-2025-f1-v1-10",
+    "fuvest-usp-2025-f1-v3-75": "fuvest-usp-2025-f1-v1-10",
+    "fuvest-usp-2025-f1-v4-60": "fuvest-usp-2025-f1-v1-10",
+    "fuvest-usp-2025-f1-v2-02": "fuvest-usp-2025-f1-v1-11",
+    "fuvest-usp-2025-f1-v3-76": "fuvest-usp-2025-f1-v1-11",
+    "fuvest-usp-2025-f1-v4-61": "fuvest-usp-2025-f1-v1-11",
+    "fuvest-usp-2025-f1-v2-03": "fuvest-usp-2025-f1-v1-12",
+    "fuvest-usp-2025-f1-v3-77": "fuvest-usp-2025-f1-v1-12",
+    "fuvest-usp-2025-f1-v4-62": "fuvest-usp-2025-f1-v1-12",
+    "fuvest-usp-2025-f1-v2-04": "fuvest-usp-2025-f1-v1-13",
+    "fuvest-usp-2025-f1-v3-78": "fuvest-usp-2025-f1-v1-13",
+    "fuvest-usp-2025-f1-v4-63": "fuvest-usp-2025-f1-v1-13"
   },
   "retomada": {
     "ano": 2024,
@@ -1255,12 +1306,12 @@
     "gabarito": "https://fuvest.br/fuvest2025_gabarito_primeira_fase.pdf",
     "acervoOficial": "https://www.fuvest.br/acervo-vestibular-2025/",
     "idioma": "pt-BR",
-    "ultimaQuestao": 3,
-    "proximaQuestao": 4,
-    "proximaPagina": 3,
+    "ultimaQuestao": 13,
+    "proximaQuestao": 14,
+    "proximaPagina": 7,
     "fimBloco": 90,
     "intervalosAnterioresSemRegistro": [],
-    "observacao": "Retomar na questão 04 da V1 da FUVEST 2025, aplicada em 17/11/2024. Consultar a correspondência na página 2 do gabarito. Reservar Ciências da Natureza para Medicina. Enem 2024 regular concluído em Linguagens e Humanas. Manter as quatro pendências fora do treino.",
+    "observacao": "Retomar na questão 14 da V1 da FUVEST 2025, aplicada em 17/11/2024. Usar a tabela de correspondência na página 2 do gabarito. Reservar Ciências da Natureza para Medicina. Enem 2024 regular concluído em Linguagens e Humanas. Manter as quatro pendências fora do treino.",
     "proximoCaderno": {
       "instituicao": "USP",
       "banca": "FUVEST",
@@ -1294,6 +1345,19 @@
         "edicao": "2027",
         "acervoOficial": "https://www.vunesp.com.br/VNSP2514/",
         "observacao": "Em 01/01/2027, localizada a seção Provas e Gabaritos do vestibular VNSP2514. Conferir o caderno de 1ª fase e o gabarito após recursos antes da importação."
+      },
+      {
+        "instituicao": "Unicamp",
+        "banca": "Comvest",
+        "ano": 2024,
+        "edicao": "2025",
+        "etapa": "1ª fase",
+        "caderno": "Q e Z",
+        "acervoOficial": "https://www.comvest.unicamp.br/ingresso-2025/vestibular-2025/area-doa-candidatoa/",
+        "prova": "https://www.comvest.unicamp.br/vest2025/F1/f12025Q_Z.pdf",
+        "gabarito": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/QZ_gabarito_2025_FINAL_site.pdf",
+        "paginaGabarito": 1,
+        "observacao": "Aplicação de 20/10/2024. Fontes oficiais localizadas em 01/01/2027. A Comvest anulou a questão 53 de Matemática neste modelo. Ao percorrer o caderno, identificar as equivalências em R/W, S/X e T/Y e excluir a anulada do treino em todas as versões."
       }
     ]
   },
@@ -1503,6 +1567,14 @@
       "edicao": "2025",
       "fonte": "https://fuvest.br/fuvest2025_gabarito_primeira_fase.pdf",
       "resultado": "Questões 1 a 3, páginas 2 e 3. Conferidas as versões V2, V3 e V4 na tabela oficial de correspondência e nos cadernos. As imagens do lote foram consultadas também em reproduções externas. As respostas seguem apenas os gabaritos oficiais."
+    },
+    {
+      "data": "2027-01-01",
+      "caderno": "V1",
+      "etapa": "1ª fase",
+      "edicao": "2025",
+      "fonte": "https://fuvest.br/fuvest2025_gabarito_primeira_fase.pdf",
+      "resultado": "FUVEST 2025, questões 4 a 13, páginas 3 a 7. Conferidas as quatro versões com o gabarito oficial e a tabela da página 2. Imagens e destaques verificados também na reprodução do caderno pelo Objetivo. As 189 respostas anteriores coincidem com as chaves do Inep, da FUVEST 2025 e da FUVEST 2027 retificada em 04/11/2026. Permanecem fora do treino as questões 143 e 169 do Enem 2024 azul 7 e as questões 23 (anulada) e 44 da V1 de 2027."
     }
   ]
 }
