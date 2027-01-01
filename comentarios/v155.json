@@ -1,0 +1,266 @@
+{
+"v155-1": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Cada tempo é a metade do anterior: 4, 2, 1, 1/2, 1/4, 1/8, 1/16. Dividir um termo pelo anterior dá sempre 1/2.",
+"B": "Uma PA de razão positiva cresce, e esta sequência decresce.",
+"C": "De 4 para 2 a diferença é –2, e de 2 para 1, –1. Se ela muda, não é PA.",
+"D": "A diferença –2 só vale do primeiro para o segundo termo. Depois ela muda.",
+"E": "Com razão negativa os sinais se alternariam, e todos os termos são positivos."
+}
+},
+"v155-2": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Doze colcheias são 6 semínimas, que duram 3,75 segundos.",
+"B": "8 é o número de semínimas em 5 segundos. Cada uma vale duas colcheias.",
+"C": "É a metade das semínimas. A colcheia dura menos, então cabem mais, e não menos.",
+"D": "Certa. 96 semínimas em 60 s são 8 em 5 s. A colcheia dura a metade do tempo, e cabem 16.",
+"E": "Esse é o número de semicolcheias, que duram 1/4 da semínima."
+}
+},
+"v155-3": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "Com 810 pizzas o lucro seria 810 × 1,45 = R$ 1.174,50, abaixo do atual.",
+"B": "Com 870 pizzas o lucro seria R$ 1.261,50. Ainda dá para reduzir mais.",
+"C": "Com 900 pizzas o lucro seria R$ 1.305,00. Ainda há folga para reduzir.",
+"D": "Com 780 pizzas o lucro cairia para R$ 1.131,00, abaixo do atual.",
+"E": "Certa. O lucro é de R$ 1,80 na calabresa e R$ 1,20 no frango. Na proporção 25 para 35, a média é (25 × 1,80 + 35 × 1,20) ÷ 60 = R$ 1,45. São precisas 1218 ÷ 1,45 = 840 pizzas, 16% a menos."
+}
+},
+"v155-4": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Em 12 horas a economia é de 684 W por dia, e são precisos 1000 W por dia.",
+"B": "Certa. R$ 45,00 pagam 90 kW, ou 1000 W por dia. O par antigo gasta 40 + 35 = 75 W por hora, e o novo, 18: a economia é de 57 W. Assim, 1000 ÷ 57 ≈ 17,5 horas.",
+"C": "Em 3 horas a economia é de 171 W, muito abaixo dos 1000 W por dia.",
+"D": "Em 8 horas e meia a economia é de cerca de 485 W, menos da metade do necessário.",
+"E": "Em 22 horas a economia seria de 1254 W por dia, e o gasto voltaria antes dos 90 dias."
+}
+},
+"v155-5": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "3/8 é a parte das lâmpadas de 7 W no total: 12 de 32. A pergunta compara com as de 9 W.",
+"B": "Com 7 para 5 haveria mais lâmpadas de 7 W. O sistema dá 12 delas contra 20.",
+"C": "4/5 seriam 16 contra 20: o consumo antigo daria 640 W, e não 580.",
+"D": "É a razão entre o total e as de 7 W: 32 para 12.",
+"E": "Certa. 15x + 20y = 580 e 7x + 9y = 264 dão x = 12 e y = 20. A razão é 12/20 = 3/5."
+}
+},
+"v155-6": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Cada marca vale 3,6º. Horário até o 12: 720 + 43,2 = 763,2. Anti-horário até o 8: –(360 + 14,4) = –374,4. Horário do 8 até o 5, quase uma volta: 97 × 3,6 = 349,2. A soma é 738º.",
+"B": "É o que acha quem esquece o último giro: 763,2 – 374,4 = 388,8º.",
+"C": "Só as duas voltas iniciais já somam 720º, e os dois giros seguintes quase se anulam.",
+"D": "O 12 fica 43,2º depois das duas voltas. Sem contar isso, a soma daria 694,8º.",
+"E": "Passa de 900º quem soma o giro anti-horário como positivo. Ele é negativo."
+}
+},
+"v155-7": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O 2º dígito supera o 3º em 50, e então vale pelo menos 50.",
+"B": "Com 60, o 3º seria 10, e o 1º e o 4º, 25. A soma daria 120, e não 240.",
+"C": "Certa. O mostrador tem 100 marcas, e o oposto fica a 50. Se o 3º é z, o 2º é z + 50, e o 1º e o 4º são z + 15. A soma 4z + 80 = 240 dá z = 40, e o 2º é 90.",
+"D": "O 2º é o maior dos dois opostos. 10 seria o menor do par 10 e 60.",
+"E": "Com 50, o 3º seria 0, e a soma daria só 80."
+}
+},
+"v155-8": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Com 250, os votos somariam 500 + 250 + 280 = 1030, e não 960.",
+"B": "Com 220, os votos somariam 1000. A pesquisa tem 960.",
+"C": "280 são os votos a mais de quem usa as três redes: 2 × 140.",
+"D": "Certa. São 398 + 322 + 240 = 960 votos, 460 além dos 500 jovens. Os 140 que usam as três (28%) dão 2 votos a mais cada: 280. Restam 460 – 280 = 180, um por jovem que usa duas.",
+"E": "Aí se descontou 140 uma só vez dos 460. Quem usa três redes tem 2 votos a mais."
+}
+},
+"v155-9": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "6 é quanto a altura diminui até P. A altura de P é 10 – 6 = 4.",
+"B": "P está certo, mas Q tem y = 3: a altura é 10 – 3 = 7, e não 6.",
+"C": "Certa. A 45º, a altura cai 1 para cada 1 andado em y. P tem y = 6: 10 – 6 = 4. Q tem y = 3: 10 – 3 = 7.",
+"D": "Aí a altura cairia só 2 em 6 unidades. A 45º ela cai o mesmo que se anda.",
+"E": "Q está certo, mas 6 é a queda até P, e não a altura dele."
+}
+},
+"v155-11": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Como tg = 35/d, d = 35/tg. A diferença é 35/tg 7º – 35/tg 10º, que com o mesmo denominador vira 35 . (tg 10º – tg 7º)/(tg 7º . tg 10º).",
+"B": "Com o seno se acha a hipotenusa, que é o caminho no ar. A distância d é horizontal.",
+"C": "O seno liga a altura à hipotenusa, e ainda deveria dividir 35, e não multiplicar.",
+"D": "Não é uma diferença entre duas distâncias, e mistura cosseno com tangente.",
+"E": "A distância é 35 dividido pela tangente. Aqui ela multiplica."
+}
+},
+"v155-12": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "A soma é de cerca de 324 m, abaixo de 400.",
+"B": "Certa. d₁ = 35 ÷ 0,174 ≈ 201 pés. O segundo trecho sobe 400 – 35 = 365 pés: d₂ = 365 ÷ 0,423 ≈ 863 pés. São 1064 pés × 0,3048 ≈ 324 m.",
+"C": "600 m seriam quase 2000 pés, perto do dobro dos 1064 percorridos.",
+"D": "1064 é a soma em pés. Falta passar para metros.",
+"E": "863 é a distância d₂, mas em pés. Em metros ela é de cerca de 263."
+}
+},
+"v155-13": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "A curva teria de valer 120 reais em 2001. Ela vale cerca de 156.",
+"B": "A curva teria de valer cerca de 133 reais em 2001, e vale 156.",
+"C": "A curva teria de valer 125 reais em 2001, e vale 156.",
+"D": "Certa. Em 2017, 440 = 55 . 2³, e então 32k = 3. Em 2001 passou a metade do tempo: 55 . 2¹,5} ≈ 156. A razão é 100 ÷ 156 ≈ 0,64, perto de 2/3.",
+"E": "A curva teria de valer 200 reais em 2001, e vale 156."
+}
+},
+"v155-14": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Com n = 9, a depreciação ainda é 4000 × 0,9⁸, cerca de R$ 1.720.",
+"B": "Com n = 7, a depreciação ainda é de cerca de R$ 2.130.",
+"C": "Certa. A média é 10%: D = 4000 × 0,9ⁿ⁻¹ ≤ 1000 pede 0,9ⁿ⁻¹ ≤ 1/4. Com log 0,9 = 0,94 – 1 = –0,06 e log 1/4 = –0,60, n – 1 ≥ 10 e n = 11.",
+"D": "Com os logaritmos dados, o limite já é alcançado em 11 anos.",
+"E": "É mais do que o mínimo pedido. Com os logaritmos dados, bastam 11 anos."
+}
+},
+"v155-15": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "Seria preciso uma amplitude de pelo menos 1400 mm. A do gráfico é 300.",
+"B": "Seria preciso uma amplitude acima de 430 mm, e a escala do gráfico só vai até 350.",
+"C": "Seria preciso uma amplitude de mais de 4000 mm. A do gráfico é 300.",
+"D": "Seria preciso uma amplitude abaixo de 140 mm. A do gráfico é 300.",
+"E": "Certa. A = 300: log 300 = 2,47. D = 200: log 200 = 2,30. M = 2,47 + 2,76 × 2,30 – 2,48 ≈ 6,34."
+}
+},
+"v155-16": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Ao subtrair os logaritmos, 11,8 some: log da razão = 1,5 × (9,5 – 6,6) = 1,5 × 2,9 = 4,35. A razão é 10⁴,35}.",
+"B": "Seria um expoente entre 3 e 4. Ele é 4,35.",
+"C": "2,9 é a diferença de magnitudes. Falta multiplicar por 1,5.",
+"D": "Um expoente entre 1 e 2 pediria magnitudes com diferença menor que 1,4. Ela é 2,9.",
+"E": "Dividir 9,5 por 6,6 dá 1,4, mas as energias seguem potências de 10."
+}
+},
+"v155-17": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "É a metade do tempo certo: sairiam só 28500 das 57000 gotas.",
+"B": "É o dobro do tempo certo. Esquece-se de dividir por 2 a soma das bases.",
+"C": "É o tempo com um só ponto de gotejamento. O canteiro I tem três.",
+"D": "Certa. A área é (0,80 + 1,10) × 0,60 ÷ 2 = 0,57 m², que pede 2,85 L, ou 57000 gotas. Os três pontos soltam 150 gotas por minuto: 380 minutos.",
+"E": "Em 84 minutos sairiam só 12600 gotas, e são necessárias 57000."
+}
+},
+"v155-18": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "É o triplo do necessário. 870 lembra a área, 0,87 m².",
+"B": "Com cinco pontos em 2 horas sairiam 435000 gotas, e são precisas 174000.",
+"C": "Em 2 horas, cinco pontos dariam 261000 gotas, uma vez e meia o necessário.",
+"D": "120 é o número de minutos em 2 horas, e não a vazão.",
+"E": "Certa. O lado inclinado avança 0,30 m a cada 0,60 m de altura, e a base menor é 1,30 m. A área é (1,30 + 1,60) × 0,60 ÷ 2 = 0,87 m²: 8,7 L ou 174000 gotas. Dividindo por 5 pontos e 120 minutos, 290."
+}
+},
+"v155-19": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Só a piscina 1 já pede 84 m³. O total não pode ser menor.",
+"B": "Certa. Piscina 1: 0,875 × 8² × 1,5 = 84 m³. Piscina 2: 0,875 × 2,8² × 0,8 ≈ 5,5 m³, dos quais se tiram 3/4, cerca de 4,1. O total é de cerca de 88 m³.",
+"C": "Fica abaixo dos 84 m³ da piscina 1 sozinha.",
+"D": "Falta terra: a piscina 1 sozinha tem 84 m³, e ainda há a segunda.",
+"E": "Aí se somou só 1/4 da piscina 2, cerca de 1,4 m³. A plataforma é que ocupa esse quarto."
+}
+},
+"v155-20": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "2 é o número de gramas retirado. Ele ainda se multiplica por R$ 145,00.",
+"B": "É perto do valor de um só friso, 1 grama. São dois.",
+"C": "Certa. O friso vai do raio 18 ao 17 mm: 3 × (18² – 17²) = 105 mm². Os dois juntos têm 1 mm de largura: 105 mm³, ou 0,105 cm³. São 0,105 × 19 ≈ 2 g, e 2 × 145 = R$ 290,00.",
+"D": "Compraria cerca de meio grama. O ouro retirado tem 2 gramas.",
+"E": "Compraria menos de um décimo de grama. O ouro retirado tem 2 gramas."
+}
+},
+"v155-21": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. A diferença é 4272 – 1974 = 2298, cerca de 116% do salário das mulheres. É a única área que passa de 100%.",
+"B": "A diferença é 2882, cerca de 98% do salário das mulheres. É a segunda maior.",
+"C": "A diferença é 1846, cerca de 81% do salário das mulheres.",
+"D": "A diferença é 1881, cerca de 88% do salário das mulheres.",
+"E": "Tem a maior diferença em reais, 2890, mas isso é só 62% do salário das mulheres."
+}
+},
+"v155-22": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "35 é escolher 3 posições entre as 7. Mas a última já é de um número.",
+"B": "30 conta duas vezes cada par de posições. Trocar os dois números de lugar não muda o formato.",
+"C": "12 é 4 letras × 3 números, que não conta posições.",
+"D": "Certa. A última posição é de um número. Faltam 2 números em 6 posições: 6 × 5 ÷ 2 = 15 formatos.",
+"E": "64 deixaria cada uma das 6 posições livre. É preciso ter exatamente 2 números nelas."
+}
+},
+"v155-23": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "40% é a chance com 2,5 alternativas restantes, que é a média. Mas é preciso fazer a média das chances, e ela dá 52%.",
+"B": "Certa. Restam 4, 3, 2 ou 1 alternativas, com chance 1/4 cada. A probabilidade é 1/4 × (1/4 + 1/3 + 1/2 + 1) = 25/48, cerca de 52%.",
+"C": "Sem ajuda a chance já é 25%, e três das quatro cartas a aumentam bastante.",
+"D": "Fica nessa faixa quem esquece a carta que tira 3 erradas: (1/4 + 1/3 + 1/2) ÷ 3 ≈ 36%.",
+"E": "A soma das quatro chances é 25/12. Dividida por 4, ela passa um pouco de 50%."
+}
+},
+"v155-24": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "A soma 7 é a mais provável, mas sai em só 6 dos 36 casos, 1/6.",
+"B": "A soma 8 sai em 5 casos, e a soma 4, em 3. O dobro de 3 seria 6.",
+"C": "Certa. A soma é ímpar quando um dado é par e o outro, ímpar: 18 dos 36 casos. Nos outros 18 ela é par.",
+"D": "As somas têm chances diferentes: o 2 sai em 1 caso, e o 7, em 6.",
+"E": "A simetria é em torno do 7: valem os pares com soma 14, como 6 e 8. Com soma 13, 6 e 7 já diferem."
+}
+},
+"v155-25": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "1/11, cerca de 9%, seria a chance se as onze somas fossem igualmente prováveis. Elas não são.",
+"B": "Nenhuma soma de dois dados tem chance acima de 1/6, cerca de 17%.",
+"C": "Só a soma 7 fica nessa faixa, com 6 casos em 36.",
+"D": "1/36 e 2/36 são chances das somas mais raras. A soma 9 tem quatro casos.",
+"E": "Certa. Falta uma casa para o cavalo 9. A soma 9 sai com 3 e 6, 4 e 5, 5 e 4, 6 e 3: 4/36, cerca de 11%."
+}
+}
+}

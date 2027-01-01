@@ -1,0 +1,992 @@
+{
+ "91ef6cf5b7fa-1": {
+  "resposta": "E",
+  "motivos": {
+   "A": "\"Dramalhão\" traz uma opinião nova: o filme é exagerado.",
+   "B": "\"Seu amigo\" informa a relação entre Sofia e Marcelo, que ainda não tinha sido dita.",
+   "C": "\"Cubículo\" acrescenta que a casa é pequena demais.",
+   "D": "\"Rapaz pretensioso\" traz um defeito que não estava em \"seu primo\".",
+   "E": "Certa. \"A menina\" só retoma \"a namorada\", sem trazer opinião nem dado novo."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-2": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Vai do geral ao particular: quem passa gosta do que estuda, e o irmão não passou. É uma dedução, mesmo que falha.",
+   "B": "Certa. Parte de um fato isolado, a perda no cassino, para uma conclusão geral. É indução, ainda que a conclusão não se sustente.",
+   "C": "O caso da festa é ligado a um provérbio que já existia. A frase feita não é uma regra tirada do fato.",
+   "D": "A história do ganhador é só um exemplo de que o prêmio pode acabar mal. Não há conclusão geral depois dela.",
+   "E": "Vai do geral (as obras de Machado) para o particular (Dom Casmurro). É dedução."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-3": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Está de acordo: o texto discute a felicidade e termina falando da infelicidade.",
+   "B": "Está de acordo: o autor defende um ponto de vista sobre como ser feliz.",
+   "C": "Está de acordo: não há dados nem especialistas, só as opiniões de quem escreve.",
+   "D": "Está de acordo: a frase final, aberta por \"por isso\", apresenta essa ideia como conclusão.",
+   "E": "Certa. É a que está em desacordo: os \"detalhes\" são o assunto do texto, não casos reunidos para chegar a uma regra. O texto já parte de uma afirmação geral."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-5": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Está adequada: \"essa vasta extensão azul\" é o mar, dito com outras palavras.",
+   "B": "Está adequada: \"o fascinava\", \"o acalmava\" e \"o atraía\" se referem a Antônio.",
+   "C": "Está adequada: em \"ele se sentia\", os dois pronomes apontam para Antônio.",
+   "D": "Certa. É a inadequada: \"Ela\" é feminino e retoma \"essa vasta extensão azul\", não o termo masculino \"mar\".",
+   "E": "Está adequada: \"Lá\" indica o lugar já citado, o mar."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-6": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Está correto: a narrativa histórica quer informar sobre fatos, função referencial.",
+   "B": "Está correto: há narradores que sabem tudo e outros que só sabem o que veem.",
+   "C": "Certa. É a que tem erro: contos e romances usam diálogo o tempo todo. Ele não é exclusivo do teatro.",
+   "D": "Está correto: um romance pode misturar pessoas reais e fatos inventados.",
+   "E": "Está correto: o relato apresenta os acontecimentos na ordem em que ocorreram."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-7": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. O trecho não cita médico, estudo ou instituição.",
+   "B": "Errada. Ninguém fala a partir de sua prática no trabalho.",
+   "C": "Certa. O \"por isso\" liga a causa, fumar na gravidez, à consequência, a criança fraca e de baixo peso.",
+   "D": "Errada. A frase não apela para o que \"todo mundo sabe\". Ela mostra um fato e seu efeito.",
+   "E": "Errada. Generalizar seria passar de um caso para todos. O texto fala só de Pedrinho."
+  }
+ },
+ "91ef6cf5b7fa-8": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Explica a aterrissagem, menos conhecida, pelo pouso do pássaro, que todos já viram. Isso é analogia.",
+   "B": "Aponta a semelhança entre duas formas, uma comparação simples. Não explica um processo por meio de outro.",
+   "C": "\"Em outras palavras\" anuncia uma reformulação, não uma analogia.",
+   "D": "\"Por exemplo\" mostra que o processo usado é a exemplificação.",
+   "E": "\"É a marca de\" apresenta uma definição de aerodinamismo."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-9": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Está de acordo com o texto, que quase não usa verbos ligados à imaginação.",
+   "B": "Está de acordo: palavras de sentimento são raras no trecho.",
+   "C": "Está de acordo: não aparecem \"eu\", \"ele\", \"nós\" nem outro pronome pessoal.",
+   "D": "Certa. É a que está em desacordo: ao falar em \"estado ruim da mente\", quem escreve julga e deixa a sua marca no texto.",
+   "E": "Está de acordo: as frases são claras e diretas."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-10": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Há uma sequência de ações: segurou-se à rocha e deixou a onda passar. É narração, e os outros são descrições.",
+   "B": "Descreve a caverna, com o tamanho do vão e a cúpula alta.",
+   "C": "Descreve a estátua, com a túnica e a Medusa no peito.",
+   "D": "Descreve a pessoa e a sua roupa.",
+   "E": "Descreve o computador, com teclado, letras e tela."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-12": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"Antiquíssimas\" vem do latim antiquus. Com o radical atual seria \"antiguíssimas\".",
+   "B": "Certa. \"Congeladíssimos\" é \"congelado\" mais \"-íssimo\", com o radical atual inteiro.",
+   "C": "\"Paupérrimas\" vem do latim pauper. Com o radical atual seria \"pobríssimas\".",
+   "D": "\"Magérrimo\" vem do latim macer. Com o radical atual seria \"magríssimo\".",
+   "E": "\"Aspérrimo\" segue a forma latina, com \"-érrimo\". Com o radical atual seria \"asperíssimo\"."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-13": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"Um nome para um efeito\" indica a que coisa o nome se aplica, não um objetivo.",
+   "B": "Certa. \"Razões para proteger a Terra\" mostra o objetivo: proteger.",
+   "C": "\"Para a pedra atirada\" indica o ponto de vista da pedra.",
+   "D": "\"Exercício para um gato\" indica quem recebe o benefício.",
+   "E": "\"Para o alto\" indica direção."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-15": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O mar calmo representa a vida sem problemas. É linguagem figurada.",
+   "B": "Certa. A frase usa \"malandros\" e \"bandidos\" no sentido comum das palavras.",
+   "C": "Almas que falam nas bibliotecas é imagem, não fato.",
+   "D": "Apostar corrida com as palavras é imagem para escrever rápido.",
+   "E": "O arco-íris como cor preferida é imagem de quem não toma partido."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-16": {
+  "resposta": "E",
+  "motivos": {
+   "A": "\"Um agora sem pressa\" é uma imagem poética, não o significado do termo.",
+   "B": "\"Modo de viajar\" é metáfora.",
+   "C": "\"Fluxo de caixa positivo\" é uma brincadeira com termo de finanças.",
+   "D": "\"Como uma flor\" é comparação.",
+   "E": "Certa. Diz o que a palavra significa, como no dicionário: qualidade de quem é feliz."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-17": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A definição serve para almôndega.",
+   "B": "Certa. É a que não combina: algo que intimida ou atemoriza é ameaça, não processo.",
+   "C": "A definição serve para batom.",
+   "D": "A definição serve para dieta.",
+   "E": "A definição serve para estufa."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-18": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Ginecologista atende a grávida, mas quem trata tuberculose é o pneumologista. O oncologista trata câncer.",
+   "B": "A manicure cuida da unha, enquanto o garagista só guarda o carro.",
+   "C": "Certa. Portaria é a entrada do edifício, e prólogo é a entrada do livro.",
+   "D": "Sola é a parte de baixo do pé. Na mão, a parte equivalente é a palma.",
+   "E": "O tato está na pele, mas o olfato está no nariz. A língua é do paladar."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-19": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Livro, estátua e quadro são obras. O hiperônimo serve.",
+   "B": "Os três são profissões. O hiperônimo serve.",
+   "C": "Rua, praça e avenida são logradouros. O hiperônimo serve.",
+   "D": "Os três nomes indicam conjuntos: de estudantes, de abelhas e de animais. O hiperônimo serve.",
+   "E": "Certa. É o inadequado: conto, romance e novela são gêneros literários, não estilos."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-20": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A vírgula separa o lugar da data. Ninguém é chamado na frase, então não há vocativo.",
+   "B": "\"Os pessimistas\" é o objeto antecipado e repetido em \"los\". Nenhum verbo foi omitido.",
+   "C": "Certa. \"Em toda revolução\" é adjunto adverbial e está deslocado para o começo da frase.",
+   "D": "A vírgula separa itens de uma lista, todos com a mesma função.",
+   "E": "A vírgula separa uma oração que se opõe à anterior (\"mas sim\"), não um aposto."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-21": {
+  "resposta": "E",
+  "motivos": {
+   "A": "\"Sine qua non\" quer dizer indispensável, e não sem exceção.",
+   "B": "\"Ad hoc\" quer dizer feito para aquele fim, e não inadequado.",
+   "C": "\"In partibus\" se aplica a um título apenas honorário, sem exercício de fato. Não significa em vários lugares.",
+   "D": "\"In situ\" quer dizer no próprio lugar, e não em pequenas partes.",
+   "E": "Certa. \"In totum\" quer dizer totalmente, por inteiro."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-22": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Em \"a $10\", a preposição não é pedida pelo verbo vender e tem sentido próprio: indica o preço.",
+   "B": "\"Obrigados\" exige \"a\": obrigados a conhecer.",
+   "C": "\"Aprender\" exige \"a\" antes do infinitivo: aprendeu a andar.",
+   "D": "\"Pertencer\" exige \"a\": pertence a Deus.",
+   "E": "\"Recusar-se\" exige \"a\": recusam-se a tomar parte."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-23": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O segundo \"gato\" inicia outra frase e é o sujeito dela. O \"que\" logo depois de \"raposa\" não caberia, porque retomaria a raposa.",
+   "B": "Certa. A frase fica \"para poder escapar dele\", com o pronome pessoal ele junto à preposição \"de\".",
+   "C": "Em \"um local escuro onde se escondeu\", \"onde\" é pronome relativo, não advérbio.",
+   "D": "\"Aquele\" indicaria o mais distante, o proprietário. Para o gato, citado por último, seria \"este\".",
+   "E": "O verbo \"fará\" pede a raposa como objeto direto: \"ele a fará pagar\". Não cabe \"lhe\"."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-24": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Reais e legítimos\" se opõe a \"imaginários e injustos\".",
+   "B": "A frase é uma ironia sobre o Congresso. Não há palavras de sentido contrário.",
+   "C": "Coração e cabeça são partes do corpo usadas como imagens. Não são termos de sentido contrário.",
+   "D": "\"Permissivo\" e \"ultrapassado\" são dois defeitos, não opostos.",
+   "E": "A frase confronta querer e poder, que são ideias diferentes, mas não contrárias."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-25": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"Escreve-se a história\": é sujeito da frase, sem preposição. Não há crase.",
+   "B": "\"Atravessando a janela\" tem objeto direto, sem preposição. Não há crase.",
+   "C": "\"Todos\" é masculino e não aceita artigo feminino. O certo é \"a todos\".",
+   "D": "Certa. \"Volta ao silêncio e à quietude\": a volta pede \"a\", e \"quietude\" pede o artigo \"a\".",
+   "E": "\"Alguns\" é masculino e não aceita artigo feminino. O certo é \"a alguns\"."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-27": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Risada infantil\" tem o mesmo sentido. A troca é adequada.",
+   "B": "\"Suco engarrafado\" tem o mesmo sentido. A troca é adequada.",
+   "C": "Certa. É a troca inadequada: \"computacional\" se refere à computação, não à peça que pertence ao computador.",
+   "D": "\"Solos desérticos\" tem o mesmo sentido. A troca é adequada.",
+   "E": "\"Vestes episcopais\" são as vestes do bispo. A troca é adequada."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-28": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"Homem bem-vestido\": o adjetivo está ao lado do nome e é adjunto adnominal.",
+   "B": "\"Questão vital\": também é adjunto adnominal, dentro do mesmo termo.",
+   "C": "Certa. \"É impossível ser ridículo\": vem depois do verbo de ligação \"ser\" e é predicativo.",
+   "D": "\"Príncipe encantado\": é adjunto adnominal de \"príncipe\".",
+   "E": "\"Velha raposa\": é adjunto adnominal de \"raposa\"."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-29": {
+  "resposta": "D",
+  "motivos": {
+   "A": "\"Chave\" funciona como especificação do tipo. O plural usual é \"testemunhas-chave\".",
+   "B": "\"Monstro\" indica o tamanho da fila. O plural usual é \"filas-monstro\".",
+   "C": "\"Padrão\" especifica a estrutura. O plural usual é \"estruturas-padrão\".",
+   "D": "Certa. É substantivo mais adjetivo, e os dois variam: \"funcionários-responsáveis\".",
+   "E": "\"Caixa\" limita o sentido de \"livro\". O plural usual é \"livros-caixa\"."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-30": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a que tem erro: o que fica confirmada é \"a autoria\", feminino. O certo é \"fica confirmada\".",
+   "B": "Está certa: \"admiradas\" concorda com \"as obras\".",
+   "C": "Está certa: \"assegurado\" concorda com \"esse direito\".",
+   "D": "Está certa: o sujeito é uma oração, e o particípio fica no masculino singular.",
+   "E": "Está certa: o sujeito é \"ter acesso\", uma oração, então \"permitido\" não varia."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com mais velocidade, o tempo cai. Ele não pode aumentar.",
+   "B": "Diminuir 100% seria chegar em tempo zero.",
+   "C": "Certa. Com o dobro da velocidade, o tempo cai pela metade: de 2 horas para 1 hora.",
+   "D": "Cair 25% daria 1h30, mas o dobro da velocidade leva só 1 hora.",
+   "E": "Cair 20% daria 1h36, mais do que a 1 hora necessária."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-32": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com 25% de desconto, 250 cairia para 187,50, não para 168.",
+   "B": "Com o desconto, 248 cairia para 186.",
+   "C": "Certa. Ela pagou 75% do preço: 168 ÷ 0,75 = 224.",
+   "D": "Somar 25% a 168 dá 210, mas o desconto foi calculado sobre o preço cheio.",
+   "E": "Com o desconto, 200 cairia para 150."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-33": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Para a frase ser falsa, a primeira parte precisa ser verdadeira. Então faz sol e o mar está calmo.",
+   "B": "O mar precisa estar calmo, já que a primeira parte é verdadeira.",
+   "C": "Precisa fazer sol, pelo mesmo motivo.",
+   "D": "As duas partes são falsas: não vou remar, e faz sol.",
+   "E": "Certa. Um \"se... então\" só é falso com a primeira parte verdadeira e a segunda falsa: mar calmo e não vou remar."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-34": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. Já são comuns 3 e 8. Faltam dois: x tem de ser 2 ou 7, e y tem de ser 1 ou 5. Assim, a união é sempre {1, 2, 3, 5, 7, 8}, com soma 26.",
+   "B": "Errada. Não há como: x e y repetem números que já aparecem, e a soma dos seis elementos é fixa.",
+   "C": "Errada. É o que daria incluir mais um 2. Em conjunto, elemento repetido conta uma vez só.",
+   "D": "Errada. Seria preciso contar o 3 duas vezes, mas ele é o mesmo elemento nos dois conjuntos.",
+   "E": "Errada. Para somar 30, haveria um elemento a mais, e a interseção não teria 4 elementos."
+  }
+ },
+ "91ef6cf5b7fa-35": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. O sinal está trocado. O y passa de 0 para −1 e só fica mais negativo.",
+   "B": "Errada. No 10º ponto, x vale 8 e y vale −32. A soma não é positiva.",
+   "C": "Errada. Zero é a soma do 9º ponto, (16, −16). Falta mais um passo.",
+   "D": "Errada. Nenhum ponto perto do 10º tem essa soma: o 9º dá 0 e o 10º dá −24.",
+   "E": "Certa. Os pontos são (2024, 0), (1012, 0), (506, 0), (253, 0), (256, −1), (128, −2), (64, −4), (32, −8), (16, −16) e (8, −32). A soma do 10º é 8 − 32 = −24."
+  }
+ },
+ "91ef6cf5b7fa-36": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Não dá para chegar a 11: a soma 31 + x precisa ser múltipla de 7, e o menor x possível é 4, que já leva a 12.",
+   "B": "Certa. A soma é 31 + x. Com x = 4, a média é 35 ÷ 7 = 5, a mediana é 4 e a moda é 3. Total: 12.",
+   "C": "O valor 13 não é o menor: com x = 4 a soma já dá 12.",
+   "D": "O valor 14 também passa do mínimo, que é obtido com x = 4.",
+   "E": "Com x = 11 a média sobe para 6 e a soma passa de 12. O menor valor vem de x = 4."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-37": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Se o 22 fosse o repetido 2 vezes, sobrariam 76, que não se divide por 3. Só resta o 22 repetido 3 vezes, e o outro número é 27.",
+   "B": "A soma 7 não corresponde a 27, o único valor inteiro possível.",
+   "C": "A soma 8 não corresponde a 27, já que 2 + 7 = 9.",
+   "D": "Certa. 3 × 22 = 66, sobram 54, e 54 ÷ 2 = 27. A soma dos algarismos é 2 + 7 = 9.",
+   "E": "A soma 10 exigiria outro número, como 28, mas 2 × 28 + 66 = 122."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-38": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Ana foi 6ª e Danilo 9º, então ela chegou à frente dele.",
+   "B": "Beto chegou logo depois de Carla, que foi 2ª. Ele foi 3º.",
+   "C": "Carla chegou 4 posições à frente de Ana: 6 − 4 = 2ª.",
+   "D": "Certa. Carla 2ª, Beto 3º, Elisa 5ª (3 + 2) e Danilo 9º (5 + 4).",
+   "E": "Elisa chegou 2 posições depois de Beto, que foi 3º. Ela foi 5ª."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-39": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Tirando os 13, sobram 2011 números, e cada valor aparece até 12 vezes. 2011 ÷ 12 dá 167,6, então são 168 valores. Com o primeiro, 169.",
+   "B": "Os 168 são só os outros valores. Falta contar o que aparece 13 vezes.",
+   "C": "Com 167 no total, haveria no máximo 13 + 166 × 12 = 2005 números.",
+   "D": "Com 166 no total, haveria no máximo 13 + 165 × 12 = 1993 números.",
+   "E": "Com 165 no total, haveria no máximo 13 + 164 × 12 = 1981 números."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-40": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Um quarto é a chance de cara em um só lançamento.",
+   "B": "1/256 é a chance de saírem 4 caras. Falta somar a de 3 caras.",
+   "C": "3/64 equivale a 12/256, a chance de exatamente 3 caras. Falta somar a de 4.",
+   "D": "3/256 é a chance de 3 caras em uma ordem fixa. São 4 ordens possíveis.",
+   "E": "Certa. Três caras: 4 × 3/256 = 12/256. Quatro caras: 1/256. Total: 13/256."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A soma 6 não corresponde a 142, que é o menor número possível.",
+   "B": "Certa. N + 1 é múltiplo de 13 e de 11. O menor é 143, então N = 142, e 1 + 4 + 2 = 7.",
+   "C": "A soma 8 é a de 143, mas ainda é preciso tirar 1.",
+   "D": "A soma 9 não vem de 142, cujos algarismos somam 7.",
+   "E": "A soma 10 também não vem de 142, o único menor valor possível."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-42": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com 12 pesos não se chega a 4 kg: 12 de 350 g passam disso, e trocar cada um por 200 g tira 150 g, sem nunca dar exatamente 4.000 g.",
+   "B": "Certa. Use 8 pesos de 350 g (2.800 g) e 6 de 200 g (1.200 g): 14 pesos e 4 kg exatos.",
+   "C": "Com 14 pesos já se consegue, então 16 não é o mínimo.",
+   "D": "Com 14 pesos já se consegue, então 18 não é o mínimo.",
+   "E": "São os 20 pesos de 200 g. Funciona, mas usar pesos de 350 g reduz a conta para 14."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-43": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Negar \"todo\" não é dizer \"todo não\". Basta existir um candidato que não cumpra.",
+   "B": "A parte final está certa, mas \"todo candidato\" continua generalizando.",
+   "C": "O \"ou\" precisa virar \"e\" na negação.",
+   "D": "Quem tem curso superior já cumpre a regra, então não serve para negá-la.",
+   "E": "Certa. A negação pede um candidato que não tenha nenhuma das duas coisas: nem curso, nem experiência."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-44": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Cada carro atende no máximo 3 vagas: a dele e as duas ao lado. Com 33 carros são 99, e sobra 1 vaga.",
+   "B": "Certa. Cada carro cobre 3 vagas. Para cobrir 100 são precisos 34 carros.",
+   "C": "Com 40 carros também dá certo, mas 34 já bastam.",
+   "D": "Com 49 carros também dá certo, mas não é o mínimo.",
+   "E": "Ocupar metade das vagas não é preciso. Pode haver duas vagas vazias entre dois carros."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-45": {
+  "resposta": "E",
+  "motivos": {
+   "A": "6 h 47 é a diferença na hora de Solothurn. Falta converter para a nossa.",
+   "B": "A conversão aumenta o tempo em 1/11, o que dá mais do que 6 h 56.",
+   "C": "Para dar 7 h 07, o aumento teria de ser de 20 minutos, mas ele é de 37.",
+   "D": "Para dar 7 h 16, o aumento teria de ser de 29 minutos, mas ele é de 37.",
+   "E": "Certa. São 407 minutos de lá. O dia tem 1.320 minutos lá e 1.440 aqui: 407 × 12/11 = 444 minutos, ou 7 h 24."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-46": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. 42° é a metade de 84°, o ângulo do topo do triângulo isósceles, e não o ângulo da base.",
+   "B": "Errada. Só seria 45° se o ângulo entre os dois pentágonos fosse reto. Ele mede 84°.",
+   "C": "Certa. No vértice do triângulo juntam-se 60° e dois ângulos de 108° dos pentágonos: 276°. Sobram 84°. O triângulo de cima tem dois lados iguais, então α = (180° − 84°)/2 = 48°.",
+   "D": "Errada. Exigiria um ângulo de 76° entre os pentágonos. A conta dá 360° − 276° = 84°.",
+   "E": "Errada. Exigiria um ângulo de 68° no topo. O ângulo interno do pentágono regular é 108°."
+  }
+ },
+ "91ef6cf5b7fa-47": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Seis valores são poucos: só com corridas sem o primeiro lugar já há 4 totais (3, 4, 5 e 6).",
+   "B": "Sete valores não incluem todos os casos. Faltam dois.",
+   "C": "Oito valores deixam um de fora. A lista completa tem 9.",
+   "D": "Certa. Os totais possíveis são 3, 4, 5, 6, 7, 8, 9, 10 e 12.",
+   "E": "De 3 a 12 há dez números, mas o 11 é impossível: pediria 4 + 4 + 3, e ninguém ganha 3 pontos em uma corrida."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Seriam 10 jovens com as duas peças, mas a conta dá 14.",
+   "B": "Seriam 12 jovens. Esse é o número dos que não vestem nenhuma das peças.",
+   "C": "Certa. 40 − 12 = 28 vestem alguma peça. 20 + 22 − 28 = 14 vestem as duas. 14/40 = 35%.",
+   "D": "Seriam 16 jovens com as duas peças, mais do que os 14 encontrados.",
+   "E": "Seriam 18 jovens com as duas peças, mais do que os 14 encontrados."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-49": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. Se a primeira fosse a verdadeira, a terceira também seria. Se fosse só a terceira, a farinha estaria em B e a segunda também seria verdadeira. Resta a segunda: C tem farinha, B não tem feijão e fica com arroz, e A tem feijão.",
+   "B": "Errada. Com farinha em B, a segunda e a terceira seriam verdadeiras ao mesmo tempo.",
+   "C": "Errada. A terceira afirmativa é falsa, então C contém farinha.",
+   "D": "Errada. O arroz está em B, porque B não tem feijão e a farinha está em C.",
+   "E": "Errada. B contém arroz, sim. É o que sobra para ele."
+  }
+ },
+ "91ef6cf5b7fa-50": {
+  "resposta": "B",
+  "motivos": {
+   "A": "288 seria a área de 8 quadrados de 36 cm². A figura tem 9.",
+   "B": "Certa. O contorno tem 20 lados de quadradinho: 120 ÷ 20 = 6 cm. São 9 quadrados de 36 cm²: 324 cm².",
+   "C": "342 não é múltiplo de 36, a área de cada quadrado.",
+   "D": "360 seria a área de 10 quadrados. A figura tem 9.",
+   "E": "378 também não é múltiplo de 36."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-51": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A II não reproduz a regra: o responsável pela obra assume as consequências diretas e também as indiretas.",
+   "B": "A I está certa, mas a II limita a responsabilidade às consequências diretas.",
+   "C": "Certa. A I e a III seguem o Código de Obras. A II cortou as consequências indiretas da responsabilidade pela obra.",
+   "D": "A III está certa, mas a II não, e a I também está correta.",
+   "E": "A I está certa, mas a III também: o mesmo profissional pode assumir todas essas funções."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-52": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A reforma depende de alvará.",
+   "B": "Certa. É a exceção: a adaptação à acessibilidade é atestada por Certificado de Acessibilidade, não por alvará.",
+   "C": "A demolição de bloco isolado depende de alvará.",
+   "D": "A requalificação depende de alvará.",
+   "E": "A construção nova depende de alvará."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-53": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. No Código de Obras, o auto de intimação dá 5 dias para a pessoa tomar as providências.",
+   "B": "O prazo de 7 dias não é o do auto de intimação.",
+   "C": "O prazo não é de 15 dias, nem espera a ida do dono à Subprefeitura.",
+   "D": "O prazo não é de 30 dias, nem depende do comparecimento do dono.",
+   "E": "O prazo de 10 dias é o dobro do que o Código dá."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-54": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A implantação do canteiro deve preservar a arborização. Atrapalhar o canteiro não é motivo para remover árvores.",
+   "B": "O fechamento é obrigatório, mas pode ser de alvenaria ou de tapume.",
+   "C": "Em serviço de fachada junto ao alinhamento, o tapume pode avançar sobre parte do passeio, para proteger o pedestre.",
+   "D": "Certa. Terminado o serviço de fachada, ou parada a obra por mais de 30 dias, o tapume volta para o alinhamento.",
+   "E": "O passeio não pode servir de canteiro, nem para carga e descarga de forma temporária."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-56": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A tracejada serve para o que está encoberto. A projeção do balanço usa traço e dois pontos.",
+   "B": "O contorno da parede cortada pede a linha mais grossa, não a estreita.",
+   "C": "Traço e ponto simples é linha de eixo, não de projeção de varanda.",
+   "D": "Certa. Parede cortada com linha contínua extralarga, projeção com traço e dois pontos, e eixo com traço longo e ponto.",
+   "E": "As duas últimas estão certas, mas a parede em corte precisa da linha extralarga."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-58": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A rampa de automóveis pode ser mais inclinada que a de caminhões, e aqui está o contrário.",
+   "B": "Certa. Pedestres 8,33% (II), automóveis 20% (IV), caminhões 12% (III) e piso de estacionamento 5% (I).",
+   "C": "O limite usual da rampa de pedestres é 8,33%. Os 5% ficam para o piso de estacionamento.",
+   "D": "Uma rampa de 12% passa do limite recomendado para pedestres.",
+   "E": "Caminhão com 20% é inclinação demais, e estacionamento com 8,33% também."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-59": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Espigão é a aresta inclinada entre duas águas. A cumeeira é a horizontal do topo.",
+   "B": "O telhado de duas águas tem cumeeira: é onde as duas se encontram no alto.",
+   "C": "Certa. A cumeeira é o encontro de águas que fica na horizontal, no ponto mais alto.",
+   "D": "O corpo mais estreito gera um telhado mais baixo, então sua cumeeira encontra o outro telhado abaixo da cumeeira maior.",
+   "E": "Ângulo reentrante forma o rincão, a calha por onde a água desce."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-60": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O título é dado ao homem, à mulher ou a ambos, qualquer que seja o estado civil.",
+   "B": "Quem já é dono de outro imóvel, urbano ou rural, não tem esse direito.",
+   "C": "O herdeiro que já morava no imóvel continua a posse do antecessor.",
+   "D": "O possuidor pode somar a sua posse à do antecessor, se forem contínuas.",
+   "E": "Certa. A área ou edificação pode ter até 250 m², além dos 5 anos de posse sem oposição para moradia."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-61": {
+  "resposta": "C",
+  "motivos": {
+   "A": "É objetivo do sistema: proteger famílias e indivíduos, com prioridade aos mais vulneráveis.",
+   "B": "É objetivo do sistema: levar equipamentos às áreas mais carentes.",
+   "C": "Certa. É a exceção: o Plano Diretor não dispensa o atendimento aos povos indígenas nem o deixa só para a Funai.",
+   "D": "É diretriz do sistema: facilitar a chegada aos equipamentos, também a pé e de bicicleta.",
+   "E": "É objetivo do sistema: garantir segurança alimentar."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-62": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A Carta de Veneza, de 1964, trata de conservação e restauro, mas o trecho citado é mais antigo.",
+   "B": "Certa. O trecho está na Carta de Atenas, de 1931, que pediu cuidado com a vizinhança dos monumentos.",
+   "C": "As Normas de Quito, de 1967, ligam patrimônio e turismo na América Latina.",
+   "D": "A Declaração de Amsterdã, de 1975, trata da conservação integrada das cidades europeias.",
+   "E": "A Carta de Washington, de 1987, trata da salvaguarda das cidades históricas."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-64": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A Casa de Vidro é de Lina Bo Bardi.",
+   "B": "A Casa Nadyr de Oliveira não é obra de Warchavchik. É do modernismo paulista posterior.",
+   "C": "A Casa Maria Luisa e Oscar Americano é de Oswaldo Bratke.",
+   "D": "A Casa Zalszupin foi projetada por Jorge Zalszupin.",
+   "E": "Certa. A Casa Modernista da rua Santa Cruz, na Vila Mariana, é de Warchavchik, do fim dos anos 1920."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-65": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A política de habitação deve ser integrada à de desenvolvimento urbano, não correr em paralelo.",
+   "B": "Certa. A Lei Orgânica atribui ao município gerir e captar recursos, inclusive de fontes externas, privadas ou do governo.",
+   "C": "A participação prevista é a das comunidades organizadas, por meio das entidades que as representam, não a de cada pessoa sozinha.",
+   "D": "As verbas devem ir de forma especial aos programas para a população de baixa renda, e não à habitação em geral.",
+   "E": "O controle das habitações coletivas cabe à prefeitura, não aos condomínios."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-66": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A Carta de Burra limita a reconstrução a completar o que falta em um bem desfalcado.",
+   "B": "É o contrário: a reconstrução não pode ser a maior parte da substância do bem.",
+   "C": "A adaptação é aceita quando não prejudica a significação cultural.",
+   "D": "Só vale reproduzir o que é conhecido por testemunho material ou documental. Suposição não serve.",
+   "E": "Os elementos desmontados devem ser guardados para voltar ao lugar, não substituídos para sempre."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-67": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O município também pode tombar.",
+   "B": "O bem tombado pode ser desapropriado, se houver interesse público.",
+   "C": "Certa. O dono continua dono, mas não pode destruir nem alterar o bem livremente. A restrição é parcial.",
+   "D": "As limitações do tombamento são de natureza administrativa.",
+   "E": "Qualquer pessoa pode pedir o tombamento."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-68": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A guarda de documentos públicos é providência do município.",
+   "B": "Certa. É a exceção: objetos à venda em lojas são bens privados, e a Lei Orgânica não lista a sua proteção entre essas providências.",
+   "C": "Sinalizar a vida cultural e histórica da cidade é providência do município.",
+   "D": "Preservar o imóvel junto com o conjunto ao redor é providência do município.",
+   "E": "A desapropriação é um dos meios de proteger o patrimônio."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-69": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Henrique Mindlin foi um arquiteto moderno, mas este projeto não é dele.",
+   "B": "Certa. O projeto leva a assinatura de Alfredo Mathias, segundo a memória da própria Câmara.",
+   "C": "Artacho Jurado fez prédios residenciais coloridos, como o Bretagne.",
+   "D": "Alfredo Paesani não é o autor registrado pela Câmara.",
+   "E": "Zenon Lotufo não assina este projeto."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-70": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A diretriz fala em distribuir benefícios e ônus, isto é, também os custos. \"Bônus\" repete a ideia de benefício.",
+   "B": "O artigo busca uma ocupação equilibrada e não dá prioridade ao investimento privado.",
+   "C": "O artigo fala em proteger e ampliar áreas livres e verdes, não áreas industriais.",
+   "D": "Certa. Rever e simplificar a legislação do solo e das construções, para aproximá-la da realidade urbana, está entre as diretrizes.",
+   "E": "O artigo pede distribuição planejada para evitar e corrigir distorções, e não uma distribuição \"orgânica\"."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-71": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A II e a III tiveram o texto alterado. Só a I está certa.",
+   "B": "A II está errada: a lei fala em terras adequadas e bem localizadas, não \"onde for possível\".",
+   "C": "A III está errada: os edifícios ociosos ou subutilizados do centro entram na política, não ficam de fora.",
+   "D": "Certa. Só a I repete a ação prevista: urbanizar e regularizar assentamentos precários.",
+   "E": "A II e a III contrariam a lei, que quer terra bem localizada e uso dos prédios ociosos."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-72": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Quem doa o imóvel para as finalidades da lei pode, em troca, transferir o potencial construtivo do bem doado.",
+   "B": "A conservação é obrigação do proprietário. A lei não passa essa tarefa à prefeitura.",
+   "C": "O controle cabe à secretaria de desenvolvimento urbano, não à de Cultura.",
+   "D": "Quem comprova o bom estado do imóvel é o proprietário, com o responsável técnico, e não o CONPRESP.",
+   "E": "A lei não prevê emissão imediata. É preciso cumprir as condições da doação."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-73": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A NBR 9050 divide essa faixa em duas, com limites de desnível diferentes. Para 6,5 cm vale só a mais inclinada.",
+   "B": "A exceção da norma não passa de 12,5%. Chegar a 20% seria perigoso.",
+   "C": "Essa é a faixa comum, não a exceção para reformas.",
+   "D": "Certa. Em reformas, a NBR 9050 aceita de 10% a 12,5% em um só segmento, para desnível de até 7,5 cm.",
+   "E": "Essa faixa também é de exceção, para desníveis maiores, de até 20 cm. Para 6,5 cm, a norma aceita a rampa mais inclinada, que interfere menos."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-74": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Falta a II: adaptar a cidade às mudanças do clima também é objetivo.",
+   "B": "Falta a I: reduzir a contaminação ambiental em todas as formas também é objetivo.",
+   "C": "A II está certa, mas a I e a III também estão.",
+   "D": "Falta a III: a lei prevê estímulo às construções sustentáveis.",
+   "E": "Certa. As três aparecem entre os objetivos da Política Ambiental no Plano Diretor."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-75": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Está correta: o plano começa por um diagnóstico.",
+   "B": "Está correta: há objetivos e metas de curto, médio e longo prazo.",
+   "C": "Está correta: o plano define critérios de valoração para o pagamento por serviços ambientais.",
+   "D": "Está correta: o plano prevê acompanhar e avaliar resultados.",
+   "E": "Certa. É a incorreta: a avaliação inclui também as experiências de instituições privadas."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-76": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A falta de planejamento é decisiva: o solo impermeável aumenta o acúmulo de água.",
+   "B": "Galerias grandes, canais e rios fazem parte da macrodrenagem.",
+   "C": "Certa. A vazão chega ao máximo quando toda a bacia contribui ao mesmo tempo na seção de saída.",
+   "D": "Sarjetões são calhas rasas no cruzamento das ruas. Valas escavadas são outro elemento.",
+   "E": "O rompimento de barragem é desastre tecnológico, causado por obra humana, não natural."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-77": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O tratamento de esgoto pertence ao sistema de esgotamento sanitário.",
+   "B": "Faltam os mananciais, de onde a água é retirada.",
+   "C": "Certa. O sistema reúne os mananciais e toda a infraestrutura, da captação à distribuição de água potável.",
+   "D": "Falta citar os mananciais, e o esgoto é de outro sistema.",
+   "E": "Faltam os mananciais e a adução, que leva a água até o tratamento e os reservatórios."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-78": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Avaliar as áreas sujeitas a risco (I) e fazer obras contra o risco iminente (III) seguem o plano.",
+   "B": "A II está errada: retirar famílias depende de avaliação técnica do risco.",
+   "C": "A II não pode entrar, porque ignora os critérios técnicos. E falta a I.",
+   "D": "A I está certa, mas a III também: as obras que eliminam o risco fazem parte do plano.",
+   "E": "A II impede esta opção: a remoção sem critério técnico não está prevista."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-79": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Quem fica no ponto de uso e regula a vazão é o registro de utilização (IV), não o alimentador (I).",
+   "B": "Começa pelo registro de fecho (III), que só interrompe a passagem da água na tubulação.",
+   "C": "O barrilete (II) é um conjunto de tubos, não uma peça que interrompe a água.",
+   "D": "O alimentador predial (I) é a tubulação que chega ao reservatório, não um registro.",
+   "E": "Certa. Registro de utilização (IV), registro de fecho (III), alimentador predial (I) e barrilete (II)."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-80": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O mármore também é carbonato de cálcio, mas é cristalino e compacto. Ele não se dilui com facilidade.",
+   "B": "Certa. A cal vem do aquecimento da pedra calcária, feita de carbonato de cálcio, que perde gás carbônico e vira cal viva.",
+   "C": "A cal extinta vem da reação da cal viva com água, não com oxigênio.",
+   "D": "Para virar pasta, a cal viva pede água em excesso, bem mais do que o seu próprio volume.",
+   "E": "A quantidade de água importa: em excesso, ela enfraquece a argamassa e aumenta as fissuras."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-81": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A seladora (II) prepara a madeira para o verniz. Ela não enche os buracos feitos por insetos.",
+   "B": "Certa. A massa (IV) enche os sulcos, o esmalte (I) protege dentro e fora, o stain (III) penetra e a seladora (II) prepara para o verniz.",
+   "C": "A seladora (II) não serve para tapar sulcos. Isso é papel da massa (IV).",
+   "D": "O esmalte (I) forma película por cima e não preenche buracos.",
+   "E": "O stain (III) é o que penetra fundo, e aqui ele foi trocado com o esmalte (I)."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-82": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A superfície côncava concentra o som e por isso favorece o eco, sobretudo perto do foco.",
+   "B": "Certa. Se a fonte e o ouvinte estão fora do círculo que completa a curva, a região côncava não concentra o som entre eles.",
+   "C": "O efeito na catedral vem de paredes côncavas, que conduzem o som. As convexas o espalham.",
+   "D": "É o contrário: a côncava concentra e a convexa dispersa.",
+   "E": "A convexa espalha o som, então a onda refletida é mais fraca do que a da superfície plana."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-83": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Quanto mais massa, menos a parede vibra. A alvenaria isola melhor que o gesso simples.",
+   "B": "Sons graves são os mais difíceis de barrar só com massa. O ganho é pequeno.",
+   "C": "Peças rígidas transmitem mais a vibração. Camadas flexíveis ajudam a isolar.",
+   "D": "Nos corredores, o material absorvente é útil, porque reduz as reflexões do som.",
+   "E": "Quanto mais longe uma abertura da outra, menor é a passagem de som."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-84": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O salão tem cerca de 14 m de contorno e pede 1 tomada a cada 5 m: 3. O banheiro pede 1 perto do lavatório, e a da varanda pequena pode ficar junto do acesso.",
+   "B": "Dois pontos são poucos para o salão. E na varanda a tomada pode ficar perto do acesso.",
+   "C": "Dois pontos não bastam: com cerca de 14 m de contorno, são necessários três.",
+   "D": "Faltam pontos no salão, e a tomada do banheiro deve ficar perto do lavatório.",
+   "E": "Além de faltarem pontos no salão, a do banheiro tem lugar definido e a da varanda não é obrigatória lá dentro."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-85": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A segunda é verdadeira: o método de Faraday usa uma malha de condutores que envolve o prédio.",
+   "B": "A primeira é verdadeira e a terceira é falsa. A sequência traz o contrário.",
+   "C": "A segunda é verdadeira, e a terceira é falsa: a armadura do concreto pode ser usada.",
+   "D": "A primeira é verdadeira: a norma aceita os métodos eletrogeométrico, de Franklin e de Faraday.",
+   "E": "Certa. Os três métodos são os da norma (V), Faraday usa a malha de condutores (V) e a armadura do concreto pode servir de descida (F)."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-87": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Entre as opções, é a única que não é isolante térmico. Ela serve para impermeabilizar e, escura, ainda esquenta ao sol.",
+   "B": "A argila expandida é leve e cheia de ar, por isso isola o calor.",
+   "C": "A vermiculita expandida tem ar entre as lâminas e isola bem.",
+   "D": "O poliestireno extrudado é um dos isolantes mais usados em lajes.",
+   "E": "A lã de vidro prende o ar entre as fibras e isola o calor."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-88": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As duas linhas não têm a mesma largura. Nos manuais, a branca é mais larga que a vermelha, que tem cerca de 0,10 m.",
+   "B": "A pintura das áreas de conflito é vermelha, não amarela.",
+   "C": "Certa. É a regra geral da sinalização: branco separa fluxos no mesmo sentido, e amarelo separa sentidos opostos.",
+   "D": "Não é opcional: pelo Código de Trânsito, o ciclista desmontado é igualado ao pedestre em direitos e deveres.",
+   "E": "O espaço estático é só o ocupado pela pessoa e pela bicicleta. As folgas para movimento formam o espaço dinâmico."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-89": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A permissão (II) não é a modalidade feita para a baixa renda. Essa é a locação social (IV).",
+   "B": "A primeira informação fala de baixa renda, o que aponta para a locação social (IV).",
+   "C": "A concessão (I) é por contrato e tem prazo. A de tempo indeterminado é a permissão (II).",
+   "D": "A concessão (I) é a que exige lei e contrato. A autorização (III) é a de portaria e 90 dias.",
+   "E": "Certa. Locação social (IV), permissão (II), concessão (I) e autorização (III)."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-90": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. As três seguem o artigo 207: intervalo de três meses, entidade com um ano e sede na cidade, e movimento apresentado por cidadãos eleitores.",
+   "B": "Falta a III: o movimento popular sem registro também participa, se cidadãos eleitores da cidade o apresentarem.",
+   "C": "Falta a II: a entidade precisa de um ano de existência legal e sede na cidade.",
+   "D": "A II está certa, mas a I e a III também estão.",
+   "E": "Falta a I: a mesma entidade só volta à Tribuna depois de três meses, salvo exceção do Plenário."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-91": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O imposto municipal sobre transmissão entre vivos não alcança os direitos de garantia, como a hipoteca.",
+   "B": "Certa. O IPTU, sobre a propriedade predial e territorial urbana, é do município.",
+   "C": "O imposto sobre doação é do estado.",
+   "D": "O imposto sobre propriedade rural é da União.",
+   "E": "O imposto sobre circulação de mercadorias é do estado."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-92": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O número está certo, mas a idade mínima para vereador é 18 anos.",
+   "B": "Certa. São 55 vereadores, com idade mínima de 18 anos. João, com 20, pode concorrer.",
+   "C": "A idade está certa, mas são 55 vereadores, não 50.",
+   "D": "Não são 60 vereadores, e a idade mínima não é 21 anos.",
+   "E": "Erra o número, que é 55, e a idade, que é 18."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-93": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O prefeito pode alterar o programa seguindo o Plano Diretor, com justificativa por escrito. Não precisa da concordância da Câmara.",
+   "B": "O programa é divulgado amplamente, não apenas em resumo.",
+   "C": "Os indicadores são divulgados a cada semestre, não a cada trimestre.",
+   "D": "O relatório anual deve ser divulgado ao público, e não apenas enviado à Mesa da Câmara.",
+   "E": "Certa. O prazo da Lei Orgânica é de até 90 dias após a posse, para prefeito eleito ou reeleito."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-94": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A Lei Orgânica prevê a cooperação do Estado, sem incluir a União por meio do Ministério da Educação.",
+   "B": "O recenseamento municipal é dos alunos do ensino fundamental, não do médio.",
+   "C": "Certa. A jornada cresce aos poucos até o tempo integral, que é opcional para pais e responsáveis.",
+   "D": "A carga mínima é de 4 horas diárias, não 6.",
+   "E": "A prioridade é o ensino fundamental e a educação infantil, não o ensino médio."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-95": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O aviso aos vereadores, fora da sessão, deve ser feito com pelo menos 24 horas, não 48.",
+   "B": "Na convocação extraordinária, a Câmara só decide sobre o assunto para o qual foi chamada.",
+   "C": "No recesso, quem convoca é o Prefeito ou a maioria absoluta dos vereadores, não o Presidente sozinho.",
+   "D": "Certa. A Lei Orgânica proíbe, em qualquer hipótese, pagar pelas sessões extraordinárias e solenes.",
+   "E": "Para fechar a sessão ao público são precisos dois terços dos vereadores, não três quintos."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-96": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Essa comissão cuida de trânsito, transporte e atividade econômica.",
+   "B": "Essa comissão examina se os projetos respeitam a Constituição e as leis.",
+   "C": "Certa. Plano Diretor é política urbana, tema próprio da Comissão de Política Urbana, Metropolitana e Meio Ambiente.",
+   "D": "Essa comissão trata de saúde, assistência, trabalho e direitos da mulher.",
+   "E": "Essa comissão trata da organização da administração e dos servidores."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-99": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A I está errada: o luto previsto no Regimento é o nacional, não o municipal ou estadual.",
+   "B": "A II está errada: preservar a ordem leva a suspender a sessão, não a encerrá-la.",
+   "C": "Certa. O tumulto grave está entre os motivos para encerrar a sessão antes da hora.",
+   "D": "Nenhuma das duas encerra a sessão: o luto precisa ser nacional, e a preservação da ordem só suspende.",
+   "E": "A III está certa, mas a I troca luto nacional por municipal ou estadual."
+  },
+  "em": "2026-12-28"
+ },
+ "91ef6cf5b7fa-100": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Dado o parecer da comissão, mesmo sem publicação, o recurso entra obrigatoriamente na pauta da sessão ordinária seguinte.",
+   "B": "O Presidente dá provimento ao recurso ou o envia, com sua informação, à Comissão de Constituição e Justiça. Não há ratificação do Plenário.",
+   "C": "O prazo da comissão é de 2 dias úteis e não pode ser prorrogado.",
+   "D": "O prazo para recorrer é de 2 dias úteis, não de 5.",
+   "E": "Até o Plenário decidir, prevalece a decisão do Presidente. Ela não fica suspensa."
+  },
+  "em": "2026-12-28"
+ }
+}

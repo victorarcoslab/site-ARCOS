@@ -64,6 +64,28 @@ async function remove(env: Env, path: string) {
 // Removing a subscription at Asaas also removes its unpaid charges.
 const stopCharging = (env: Env, id: string) => remove(env, '/subscriptions/' + id)
 
+async function derive(env: Env, purpose: string) {
+ const bytes = (text: string) => new TextEncoder().encode(text)
+ const key = await crypto.subtle.importKey('raw', bytes(env.ASAAS_API_KEY!), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign'])
+ return Array.from(new Uint8Array(await crypto.subtle.sign('HMAC', key, bytes(purpose))), byte => byte.toString(16).padStart(2, '0')).join('')
+}
+
+const EVENTS = ['PAYMENT_CREATED', 'PAYMENT_UPDATED', 'PAYMENT_CONFIRMED', 'PAYMENT_RECEIVED', 'PAYMENT_OVERDUE', 'PAYMENT_DELETED', 'PAYMENT_RESTORED',
+ 'PAYMENT_REFUNDED', 'PAYMENT_REFUND_IN_PROGRESS', 'PAYMENT_RECEIVED_IN_CASH_UNDONE', 'PAYMENT_CHARGEBACK_REQUESTED', 'PAYMENT_CHARGEBACK_DISPUTE',
+ 'PAYMENT_AWAITING_CHARGEBACK_REVERSAL', 'PAYMENT_DUNNING_RECEIVED', 'SUBSCRIPTION_CREATED', 'SUBSCRIPTION_UPDATED', 'SUBSCRIPTION_INACTIVATED', 'SUBSCRIPTION_DELETED']
+
+// No link is offered unless Asaas will report the payment. The notice password comes from the API key, so a new key updates the webhook.
+async function ensureWebhook(env: Env) {
+ const url = env.SUPABASE_URL + '/functions/v1/asaas-webhook'
+ const name = 'Arcos Lab ' + (await derive(env, 'nome')).slice(0, 12)
+ const ours = (await asaas(env, 'GET', '/webhooks?limit=100'))?.data?.find((hook: Data) => hook.url === url)
+ if (ours?.name === name && ours.enabled && !ours.interrupted) return
+ const settings = { name, enabled: true, interrupted: false, authToken: await derive(env, 'aviso'), sendType: 'SEQUENTIALLY', events: EVENTS }
+ const kept = ours ? await asaas(env, 'PUT', '/webhooks/' + ours.id, settings)
+  : await asaas(env, 'POST', '/webhooks', { ...settings, url, apiVersion: 3, email: (await asaas(env, 'GET', '/myAccount/commercialInfo'))?.email })
+ if (!kept?.id) throw Error('Asaas: aviso não configurado')
+}
+
 async function student(env: Env, request: Request) {
  const token = request.headers.get('Authorization')
  if (!token?.startsWith('Bearer ')) throw new Refused('Entre na sua conta para continuar.', 401)
@@ -82,6 +104,7 @@ async function subscribe(env: Env, aluno: string, origin: string, cupom: string 
  if (state.situacao === 'ativa') throw new Refused('Sua assinatura já está ativa.', 409)
  const attempt = await db(env, 'assinatura_abrir', { p_aluno: aluno, p_cupom: cupom })
  if (attempt.link) return { url: attempt.link }
+ await ensureWebhook(env)
  const link = await asaas(env, 'POST', '/paymentLinks', {
   name: 'Arcos Lab Premium', description: 'Assinatura mensal. Cancele quando quiser em Minha conta.',
   value: Number(attempt.valor), billingType: 'UNDEFINED', chargeType: 'RECURRENT', subscriptionCycle: 'MONTHLY',
@@ -188,8 +211,7 @@ async function sameToken(sent: string, expected: string) {
 
 // The notice only says what changed. The state always comes from the Asaas API, so repeated, late or forged notices do no harm.
 export async function webhook(request: Request, env: Env) {
- const expected = env.ASAAS_WEBHOOK_TOKEN || ''
- if (request.method !== 'POST' || expected.length < 32 || !await sameToken(request.headers.get('asaas-access-token') || '', expected))
+ if (request.method !== 'POST' || !env.ASAAS_API_KEY || !await sameToken(request.headers.get('asaas-access-token') || '', await derive(env, 'aviso')))
   return new Response('Recusado', { status: 401 })
  try {
   const notice = await request.json().catch(() => null)

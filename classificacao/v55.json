@@ -1,0 +1,452 @@
+{
+"v55-1": {
+"tema": "fis",
+"assunto": "Condução de calor",
+"dificuldade": "Média"
+},
+"v55-2": {
+"tema": "fis",
+"assunto": "Lentes convergentes",
+"dificuldade": "Média"
+},
+"v55-3": {
+"tema": "fis",
+"assunto": "Calor latente e potência",
+"dificuldade": "Média"
+},
+"v55-4": {
+"tema": "fis",
+"assunto": "Queda livre e som",
+"dificuldade": "Fácil"
+},
+"v55-5": {
+"tema": "fis",
+"assunto": "Equação fundamental da onda",
+"dificuldade": "Média"
+},
+"v55-6": {
+"tema": "fis",
+"assunto": "Conservação da quantidade de movimento",
+"dificuldade": "Média"
+},
+"v55-7": {
+"tema": "fis",
+"assunto": "Força centrípeta e conservação da energia",
+"dificuldade": "Difícil"
+},
+"v55-8": {
+"tema": "fis",
+"assunto": "Meia-vida radioativa",
+"dificuldade": "Fácil"
+},
+"v55-9": {
+"tema": "ele",
+"assunto": "Trabalho da força elétrica",
+"dificuldade": "Média"
+},
+"v55-10": {
+"tema": "ele",
+"assunto": "Associação de resistores e LED",
+"dificuldade": "Fácil"
+},
+"v55-11": {
+"tema": "ele",
+"assunto": "Energia elétrica e custo",
+"dificuldade": "Média"
+},
+"v55-12": {
+"tema": "qui",
+"assunto": "Equilíbrio químico e ácido acético",
+"dificuldade": "Fácil"
+},
+"v55-13": {
+"tema": "qui",
+"assunto": "Destilação fracionada",
+"dificuldade": "Média"
+},
+"v55-14": {
+"tema": "qui",
+"assunto": "Solubilidade e volatilidade",
+"dificuldade": "Fácil"
+},
+"v55-15": {
+"tema": "qui",
+"assunto": "Titulação ácido-base",
+"dificuldade": "Média"
+},
+"v55-16": {
+"tema": "qui",
+"assunto": "Propriedades do enxofre",
+"dificuldade": "Média"
+},
+"v55-17": {
+"tema": "qui",
+"assunto": "Lei de Hess",
+"dificuldade": "Média"
+},
+"v55-18": {
+"tema": "qui",
+"assunto": "Metal de sacrifício e reatividade",
+"dificuldade": "Média"
+},
+"v55-19": {
+"tema": "qui",
+"assunto": "Funções orgânicas e oxidação de álcool",
+"dificuldade": "Média"
+},
+"v55-20": {
+"tema": "qui",
+"assunto": "Substâncias e misturas",
+"dificuldade": "Fácil"
+},
+"v55-21": {
+"tema": "bio",
+"assunto": "Fotossíntese, respiração e pH",
+"dificuldade": "Média"
+},
+"v55-22": {
+"tema": "qui",
+"assunto": "Funções orgânicas e enzimas",
+"dificuldade": "Média"
+},
+"v55-23": {
+"tema": "qui",
+"assunto": "Estrutura do átomo",
+"dificuldade": "Fácil"
+},
+"v55-24": {
+"tema": "mat",
+"assunto": "Sistema de equações e probabilidade",
+"dificuldade": "Média"
+},
+"v55-25": {
+"tema": "mat",
+"assunto": "Função composta e logaritmo",
+"dificuldade": "Média"
+},
+"v55-26": {
+"tema": "prob",
+"assunto": "Combinatória e triângulos",
+"dificuldade": "Média"
+},
+"v55-27": {
+"tema": "mat",
+"assunto": "Conjuntos",
+"dificuldade": "Média"
+},
+"v55-28": {
+"tema": "mat",
+"assunto": "Domínio e imagem de funções",
+"dificuldade": "Difícil"
+},
+"v55-29": {
+"tema": "geom",
+"assunto": "Ângulos de polígono estrelado",
+"dificuldade": "Difícil"
+},
+"v55-30": {
+"tema": "mat",
+"assunto": "Gráficos da função seno",
+"dificuldade": "Fácil"
+},
+"v55-31": {
+"tema": "fin",
+"assunto": "Valor presente e parcelas",
+"dificuldade": "Difícil"
+},
+"v55-32": {
+"tema": "mat",
+"assunto": "Polinômios e relações de Girard",
+"dificuldade": "Difícil"
+},
+"v55-33": {
+"tema": "geom",
+"assunto": "Quadrilátero inscrito e áreas",
+"dificuldade": "Média"
+},
+"v55-34": {
+"tema": "mat",
+"assunto": "Movimento e encontro",
+"dificuldade": "Difícil"
+},
+"v55-35": {
+"tema": "bio",
+"assunto": "Excreção nitrogenada",
+"dificuldade": "Média"
+},
+"v55-36": {
+"tema": "bio",
+"assunto": "Sistema circulatório",
+"dificuldade": "Fácil"
+},
+"v55-37": {
+"tema": "bio",
+"assunto": "Micorrizas",
+"dificuldade": "Fácil"
+},
+"v55-38": {
+"tema": "bio",
+"assunto": "Controle da respiração",
+"dificuldade": "Média"
+},
+"v55-39": {
+"tema": "bio",
+"assunto": "Herança mitocondrial",
+"dificuldade": "Média"
+},
+"v55-40": {
+"tema": "bio",
+"assunto": "Adaptações das plantas à seca",
+"dificuldade": "Fácil"
+},
+"v55-41": {
+"tema": "bio",
+"assunto": "Mitose e cromátides",
+"dificuldade": "Média"
+},
+"v55-42": {
+"tema": "eco",
+"assunto": "Ciclos biogeoquímicos",
+"dificuldade": "Fácil"
+},
+"v55-43": {
+"tema": "saude",
+"assunto": "Botulismo e contração muscular",
+"dificuldade": "Média"
+},
+"v55-44": {
+"tema": "bio",
+"assunto": "Fermentação",
+"dificuldade": "Fácil"
+},
+"v55-45": {
+"tema": "gen",
+"assunto": "Epistasia",
+"dificuldade": "Média"
+},
+"v55-46": {
+"tema": "bio",
+"assunto": "Metabolismo e oxirredução",
+"dificuldade": "Média"
+},
+"v55-47": {
+"tema": "geo",
+"assunto": "Lixo nos oceanos",
+"dificuldade": "Fácil"
+},
+"v55-48": {
+"tema": "geo",
+"assunto": "Acordo de Paris",
+"dificuldade": "Média"
+},
+"v55-49": {
+"tema": "geo",
+"assunto": "Geopolítica do petróleo",
+"dificuldade": "Difícil"
+},
+"v55-50": {
+"tema": "geo",
+"assunto": "Circuitos curtos de alimentos",
+"dificuldade": "Fácil"
+},
+"v55-51": {
+"tema": "geo",
+"assunto": "Massas de ar",
+"dificuldade": "Média"
+},
+"v55-52": {
+"tema": "geo",
+"assunto": "Internet em números",
+"dificuldade": "Fácil"
+},
+"v55-53": {
+"tema": "geo",
+"assunto": "Cortiços e favelas",
+"dificuldade": "Média"
+},
+"v55-54": {
+"tema": "geo",
+"assunto": "Erosão",
+"dificuldade": "Média"
+},
+"v55-55": {
+"tema": "geo",
+"assunto": "Revolução verde",
+"dificuldade": "Fácil"
+},
+"v55-56": {
+"tema": "geo",
+"assunto": "Parque do Xingu e desmatamento",
+"dificuldade": "Fácil"
+},
+"v55-57": {
+"tema": "geo",
+"assunto": "Estuários e leitura de gráficos",
+"dificuldade": "Média"
+},
+"v55-58": {
+"tema": "his",
+"assunto": "Crise do Império Romano",
+"dificuldade": "Média"
+},
+"v55-59": {
+"tema": "his",
+"assunto": "Cristandade e Islã medievais",
+"dificuldade": "Média"
+},
+"v55-60": {
+"tema": "his",
+"assunto": "Conquista do Peru em pintura",
+"dificuldade": "Difícil"
+},
+"v55-61": {
+"tema": "his",
+"assunto": "Açúcar e ouro no Brasil colonial",
+"dificuldade": "Média"
+},
+"v55-62": {
+"tema": "his",
+"assunto": "Independência da América espanhola",
+"dificuldade": "Média"
+},
+"v55-63": {
+"tema": "his",
+"assunto": "Descolonização portuguesa e Revolução dos Cravos",
+"dificuldade": "Média"
+},
+"v55-64": {
+"tema": "his",
+"assunto": "Declaração Universal dos Direitos Humanos",
+"dificuldade": "Fácil"
+},
+"v55-65": {
+"tema": "his",
+"assunto": "Governo Allende no Chile",
+"dificuldade": "Fácil"
+},
+"v55-66": {
+"tema": "his",
+"assunto": "Futurismo e fascismo",
+"dificuldade": "Fácil"
+},
+"v55-67": {
+"tema": "his",
+"assunto": "Holocausto e memória",
+"dificuldade": "Média"
+},
+"v55-68": {
+"tema": "his",
+"assunto": "Iluminismo e ciência",
+"dificuldade": "Média"
+},
+"v55-69": {
+"tema": "ling",
+"assunto": "Humor em cartum",
+"dificuldade": "Fácil"
+},
+"v55-70": {
+"tema": "ling",
+"assunto": "Interpretação de texto",
+"dificuldade": "Fácil"
+},
+"v55-71": {
+"tema": "ling",
+"assunto": "Conectivos e coesão",
+"dificuldade": "Fácil"
+},
+"v55-72": {
+"tema": "lit",
+"assunto": "Narradores Brás Cubas e Helena",
+"dificuldade": "Média"
+},
+"v55-73": {
+"tema": "lit",
+"assunto": "Recursos de ênfase",
+"dificuldade": "Média"
+},
+"v55-74": {
+"tema": "lit",
+"assunto": "Helena Morley: Minha vida de menina",
+"dificuldade": "Difícil"
+},
+"v55-75": {
+"tema": "lit",
+"assunto": "Helena Morley: Minha vida de menina",
+"dificuldade": "Média"
+},
+"v55-76": {
+"tema": "lit",
+"assunto": "Naturalismo: O Cortiço",
+"dificuldade": "Fácil"
+},
+"v55-77": {
+"tema": "ling",
+"assunto": "Registro informal",
+"dificuldade": "Fácil"
+},
+"v55-78": {
+"tema": "lit",
+"assunto": "Graciliano Ramos: Vidas secas",
+"dificuldade": "Média"
+},
+"v55-79": {
+"tema": "lit",
+"assunto": "Graciliano Ramos: Vidas secas",
+"dificuldade": "Média"
+},
+"v55-80": {
+"tema": "lit",
+"assunto": "Sagarana: narrativa dentro da narrativa",
+"dificuldade": "Difícil"
+},
+"v55-81": {
+"tema": "ling",
+"assunto": "Figuras de linguagem: personificação",
+"dificuldade": "Fácil"
+},
+"v55-82": {
+"tema": "bio",
+"assunto": "Malária e seu transmissor",
+"dificuldade": "Fácil"
+},
+"v55-83": {
+"tema": "lit",
+"assunto": "Drummond: Claro enigma",
+"dificuldade": "Difícil"
+},
+"v55-84": {
+"tema": "ling",
+"assunto": "Valor da preposição para",
+"dificuldade": "Média"
+},
+"v55-85": {
+"tema": "ling",
+"assunto": "Polissemia em propaganda",
+"dificuldade": "Fácil"
+},
+"v55-86": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
+"dificuldade": "Média"
+},
+"v55-87": {
+"tema": "ing",
+"assunto": "Sentido de expressão no contexto",
+"dificuldade": "Média"
+},
+"v55-88": {
+"tema": "ing",
+"assunto": "Localização de informação",
+"dificuldade": "Fácil"
+},
+"v55-89": {
+"tema": "ing",
+"assunto": "Localização de informação",
+"dificuldade": "Fácil"
+},
+"v55-90": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
+"dificuldade": "Média"
+}
+}

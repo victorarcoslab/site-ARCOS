@@ -1,0 +1,486 @@
+{
+ "v110-136": {
+  "resposta": "D",
+  "motivos": {
+   "A": "1 pacote tem 18 fatias. O casal precisa de 4 por dia, então duraria menos de 5 dias.",
+   "B": "4 pacotes têm 72 fatias, e o casal precisa de 120. O número 4 é o de fatias por dia.",
+   "C": "6 pacotes têm 108 fatias. Faltariam 12 para chegar às 120.",
+   "D": "São 2 pessoas · 30 min · 30 dias = 1.800 g de carboidrato. Cada fatia tem 15 g, então são 120 fatias. 120 ÷ 18 ≈ 6,7, e é preciso comprar 7 pacotes.",
+   "E": "8 pacotes bastam, mas não são o mínimo: 7 pacotes já têm 126 fatias."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-137": {
+  "resposta": "C",
+  "motivos": {
+   "A": "(22√3)/3 ≈ 12,7 viria de dividir 11 pelo cosseno de 30°. O cabo é a hipotenusa, e a altura é o cateto oposto a α, o que pede o seno.",
+   "B": "11√2 não corresponde a nenhuma opção: com 45° a altura é 12 m, e não 11.",
+   "C": "O cabo mede h/sen α. Na opção I, 11/0,5 = 22 m. Na II, 12/(√2/2) = 12√2 ≈ 17 m. Na III, 18/(√3/2) = 12√3 ≈ 20,8 m. O menor é 12√2.",
+   "D": "12√3 ≈ 20,8 m é a medida da opção III, maior que a da opção II.",
+   "E": "22 m é a medida da opção I, a maior das três."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-138": {
+  "resposta": "E",
+  "motivos": {
+   "A": "1 : 5 diria que 1 cm na tela vale 5 cm reais. Falta converter 5 km em centímetros.",
+   "B": "11 não é a medida da altitude. A escala compara 1 cm da tela com 5 km reais.",
+   "C": "55 não relaciona a altura na tela com a altura real. São 1 cm e 5 km.",
+   "D": "1 : 5.000 converteria 5 km em metros. A escala pede a mesma unidade dos dois lados, e 5 km são 500.000 cm.",
+   "E": "A altitude máxima ocupa 1 quadradinho, ou 1 cm. Ela vale 5 km = 500.000 cm. A escala é 1 : 500.000."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-139": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Segunda: 248 + 382 + 984 = 1.614 cal, menos que quarta.",
+   "B": "Terça: 124 + 764 + 178 + 492 = 1.558 cal, menos que quarta.",
+   "C": "Quarta: 1,5 · 764 + 1 · 356 + 0,5 · 492 = 1.146 + 356 + 246 = 1.748 cal, o maior gasto da semana.",
+   "D": "Quinta: 2 · 764 = 1.528 cal, o menor gasto da semana.",
+   "E": "Sexta: 382 + 1.230 = 1.612 cal, menos que quarta."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-140": {
+  "resposta": "A",
+  "motivos": {
+   "A": "São 5 folhas por aluno: 1.150 · 5 = 5.750 folhas, ou 58 embalagens. O preço é 58 · 4 = R$ 232. O desconto precisa ser de 12 em 232, cerca de 5,2%.",
+   "B": "Um desconto acima de 8% passaria do necessário: 5,2% de R$ 232 já leva a R$ 220.",
+   "C": "12 é o valor do desconto em reais, e não a porcentagem.",
+   "D": "Perto de 20% só faria sentido se o preço fosse cerca de R$ 275. Ele é R$ 232.",
+   "E": "Com 4% de desconto, a compra ainda custaria cerca de R$ 222,70, acima dos R$ 220."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-141": {
+  "resposta": "C",
+  "motivos": {
+   "A": "741 vem de multiplicar por 260 e dividir por 365. O ano Tzolkim é menor, então o número de anos deve aumentar.",
+   "B": "1.040 é o número de anos Haab (20 · 52), ainda sem conversão.",
+   "C": "São 20 · 52 = 1.040 anos Haab. Em dias, 1.040 · 365 = 379.600. Dividindo por 260, dá 1.460 anos Tzolkim.",
+   "D": "2.100 anos Tzolkim seriam 546.000 dias, bem mais que os 379.600 do período.",
+   "E": "5.200 é 20 · 260. Mistura o número de ciclos com os dias do ano Tzolkim."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-142": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com ângulo agudo, o quadrado do lado oposto é menor que a soma dos quadrados dos outros dois. A pizza do professor seria menor que a soma.",
+   "B": "Com ângulo reto vale o teorema de Pitágoras, e as áreas seriam iguais.",
+   "C": "Com ângulo obtuso, o lado oposto a α é maior que a hipotenusa do caso reto. O quadrado dele, e portanto a área da pizza, passa da soma das outras duas.",
+   "D": "Com 180° os diâmetros ficariam em linha reta e não formariam um triângulo.",
+   "E": "Um ângulo interno de triângulo não passa de 180°."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-143": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Essa unidade é o inverso da correta. O consumo em mL/min fica no numerador.",
+   "B": "EC é a razão entre o consumo, em mL/min, e a massa, em kg. A unidade é (mL/min) ÷ kg = mL/(min · kg).",
+   "C": "O consumo é em mL por minuto. O minuto divide, e não multiplica.",
+   "D": "A massa divide o consumo, e não multiplica. O mL deveria estar no numerador.",
+   "E": "A massa entra dividindo. Aqui ela multiplica."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-144": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Em junho o produto II ainda vende 150, contra 100 do produto I.",
+   "B": "Em julho são 110 contra 130. O produto I ainda não passou.",
+   "C": "Em agosto o produto I passa, com 120 contra 110. A produção do II para no mês seguinte.",
+   "D": "O I sobe 10 por mês e o II cai 20. Em julho são 110 e 130, e em agosto, 120 e 110. O I supera em agosto, e o II para em setembro.",
+   "E": "Outubro seria dois meses depois da ultrapassagem, que foi em agosto."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-145": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A mediana é 4, e a média é cerca de 4,16. Não são iguais, e a moda é a menor das três.",
+   "B": "A moda é 3 e a mediana é 4. Não são iguais.",
+   "C": "A moda, 3, é a menor das três medidas, e não a maior.",
+   "D": "A média, 4,16, é maior que a mediana, 4. A ordem das duas está trocada.",
+   "E": "A moda é 3 (55 motoristas). A mediana é 4, pois a 80ª e a 81ª posições estão nesse valor. A média é 665 ÷ 160 ≈ 4,16. Então moda < mediana < média."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-146": {
+  "resposta": "C",
+  "motivos": {
+   "A": "0,3 é quanto o nível sobe por hora, em metro. Falta multiplicar pela área da base, 3 m².",
+   "B": "0,5 é a altura inicial da água, e não a vazão.",
+   "C": "O nível subiu 3,2 − 0,5 = 2,7 m em 9 horas, ou 0,3 m por hora. Com base de 3 m², a vazão é 0,3 · 3 = 0,9 m³/h.",
+   "D": "1,8 é o dobro do valor certo. O nível sobe 0,3 m por hora, e não 0,6.",
+   "E": "2,7 é a subida total do nível, em metros, e não a vazão por hora."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-147": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Q2 está numa circunferência menor que a de Q1. O ângulo que vê o segmento AB dali é diferente.",
+   "B": "Q3 está na mesma circunferência de Q1, que passa por A e B. Ângulos inscritos que enxergam o mesmo arco AB são iguais.",
+   "C": "Q4 está em outra circunferência, menor. O ângulo não é igual a α.",
+   "D": "Q5 está em uma circunferência maior. O ângulo não é igual a α.",
+   "E": "Q6 está em uma circunferência maior. O ângulo não é igual a α."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-148": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A soma 7 não é possível: com vértices 1, 3 e 5, a soma de cada lado é 10.",
+   "B": "A soma 9 ocorre com vértices 1, 2 e 3, que têm razão 1, e não 2.",
+   "C": "7 e 9 não vêm de vértices em progressão de razão 2.",
+   "D": "9 e 12 vêm dos vértices 1, 2, 3 e 4, 5, 6, de razão 1.",
+   "E": "Os vértices podem ser 1, 3, 5 ou 2, 4, 6. Somando os três lados, os vértices contam duas vezes: (21 + 9)/3 = 10 e (21 + 12)/3 = 11."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-149": {
+  "resposta": "E",
+  "motivos": {
+   "A": "1/2 seriam 400 dos 800 cartões. Os do terceiro ano são 300.",
+   "B": "1/3 seria a chance se cada ano tivesse o mesmo número de cartões.",
+   "C": "1/8 seriam 100 cartões em 800. Cada um dos 100 estudantes tem 3 cartões.",
+   "D": "2/9 é a fração de estudantes do terceiro ano (100 em 450), sem contar que cada um tem 3 cartões.",
+   "E": "Há 200 · 1 + 150 · 2 + 100 · 3 = 800 cartões. Os do terceiro ano são 300, e 300/800 = 3/8."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-150": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Restam 3 · 5² · 1,5 = 112,5 m³ = 112.500 litros. Em 10 dias para 75 pessoas, são 150 litros por dia para cada uma. A economia é 200 − 150 = 50 litros.",
+   "B": "Economizar 60 litros é mais que o mínimo. Com 50 a água já dura os 10 dias.",
+   "C": "Economizar 80 litros é mais que o mínimo. A água permite gastar 150 por dia.",
+   "D": "Economizar 140 litros deixaria o gasto em 60, bem abaixo dos 150 possíveis.",
+   "E": "150 é quanto cada um pode gastar por dia, e não quanto deve economizar."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-151": {
+  "resposta": "B",
+  "motivos": {
+   "A": "10 salas atendem 100 crianças. É preciso reduzir a lista em 110.",
+   "B": "A lista deste ano tem 440 nomes (400 mais 10%). Reduzir 25% é tirar 110 nomes, o que pede 110 ÷ 10 = 11 salas.",
+   "C": "13 salas atendem 130 crianças, mais que as 110 necessárias.",
+   "D": "30 salas atendem 300 crianças. Só é preciso atender 110 a mais.",
+   "E": "33 salas atendem os 330 nomes que ficarão na lista. A pergunta é sobre os 110 que devem sair."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-152": {
+  "resposta": "E",
+  "motivos": {
+   "A": "59 é menor que o sétimo número, 70. A sequência é crescente.",
+   "B": "83 daria um aumento de 13 sobre o sétimo, 70. O aumento é 22.",
+   "C": "86 daria um aumento de 16 sobre o sétimo, 70. O aumento é 22.",
+   "D": "89 daria um aumento de 19, que é o aumento do sexto para o sétimo.",
+   "E": "As diferenças são 4, 7, 10, 13, 16 e crescem 3 a cada passo. O sétimo é 51 + 19 = 70, e o oitavo, 70 + 22 = 92."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-153": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A altura numa volta com velocidade constante varia como um cosseno: a curva começa no máximo e é suave no topo e na base.",
+   "B": "Segmentos de reta indicariam altura mudando sempre no mesmo ritmo. Perto do topo e da base ela muda mais devagar.",
+   "C": "A cadeira não fica parada no topo nem na base. A altura muda o tempo todo.",
+   "D": "O mínimo em bico indicaria uma mudança brusca de sentido na base. O movimento é suave ali.",
+   "E": "O máximo em bico indicaria uma mudança brusca de sentido no topo. O movimento é suave ali."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-154": {
+  "resposta": "B",
+  "motivos": {
+   "A": "10% seria um só estudante. Dois atendem às condições: o de 65 kg e o de 68 kg.",
+   "B": "Dois dos dez pontos têm menos de 80 kg e mais de 1,65 m: 65 kg com 1,68 m e 68 kg com 1,70 m. São 20%.",
+   "C": "30% contaria também quem tem exatamente 1,65 m. É preciso estar acima da média.",
+   "D": "50% é a parte com massa abaixo de 80 kg, sem olhar a altura.",
+   "E": "70% não corresponde a nenhuma das condições. Só dois dos dez pontos atendem às duas."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-155": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com 1 ajudante são 300 kg e R$ 1.500 de receita. O lucro é 1.440 − 900 − 250 = R$ 290.",
+   "B": "Com 2 ajudantes a receita é R$ 2.000. O lucro é 1.920 − 900 − 500 = R$ 520.",
+   "C": "Com 3 ajudantes a receita é R$ 2.500. O lucro é 2.400 − 900 − 750 = R$ 750, ainda abaixo de 800.",
+   "D": "Com 4 ajudantes são 600 kg e R$ 3.000. Tirando 4%, sobram 2.880. O lucro é 2.880 − 900 − 1.000 = R$ 980, acima de 800.",
+   "E": "Com 5 ajudantes a meta também é batida, mas 4 já bastam."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-156": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Em 2 dias a população nem multiplicou por 10 ainda.",
+   "B": "4 é o número de vezes que a população precisa ser multiplicada por 10, e não o de dias.",
+   "C": "Em 6 dias há 100 · 10² = 10.000 larvas, longe de 1.000.000.",
+   "D": "5 litros servem para 5 · 200.000 = 1.000.000 de larvas. De 100 a 1.000.000 são quatro multiplicações por 10, cada uma em 3 dias: 12 dias.",
+   "E": "Em 18 dias há 100 · 10⁶ = 100 milhões de larvas, bem mais que 1 milhão."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-157": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Tipo I: 68 · 67 · 66 · 65 = 19.545.240 senhas. Tipo II: 52 · 51 · 50 · 10 · 6 = 7.956.000. Tipo III: 52 · 51 · 10 · 9 · 6 · 5 = 7.160.400. Mais senhas possíveis dão menor chance de acerto, então p₁ < p₂ < p₃.",
+   "B": "O tipo é o I, mas o motivo está errado: menos caracteres, em geral, diminuem o número de senhas. Aqui ele é maior porque qualquer caractere pode ocupar cada posição.",
+   "C": "O tipo II tem 7.956.000 senhas, menos que as 19.545.240 do tipo I.",
+   "D": "O tipo III tem o menor número de senhas, e por isso a maior chance de ser descoberto.",
+   "E": "Ter mais caracteres não basta. As posições fixas reduzem as escolhas do tipo III."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-158": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Para o 50, sai 0 nas unidades (1/10) e depois só valem as dezenas 1 a 5, pois 00 não existe: 1/10 · 1/5 = 1/50. Para o 02, sai 2 (1/10) e valem as dezenas 0 a 5: 1/10 · 1/6 = 1/60.",
+   "B": "Com unidade 2 há seis dezenas possíveis (02, 12, 22, 32, 42 e 52). A segunda probabilidade é 1/60, e não 1/50.",
+   "C": "1/10 é só a chance de sair o algarismo 2. Ainda é preciso sortear a dezena 0.",
+   "D": "O sorteio é feito por algarismos, e não entre os 55 números de uma vez. As chances não são todas 1/55.",
+   "E": "1/100 valeria se a segunda urna tivesse sempre 10 bolas. Ela só tem as que formam números de 01 a 55."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-159": {
+  "resposta": "D",
+  "motivos": {
+   "A": "1/9 não é potência de 2/3. Aos 6 m a fração é (2/3)⁶.",
+   "B": "16/27 mistura potências: 16 é 2⁴ e 27 é 3³. Além disso, é maior que os 8/27 da profundidade de 3 m.",
+   "C": "32/243 é (2/3)⁵, a intensidade a 5 m.",
+   "D": "A cada metro a intensidade é multiplicada por 2/3. Aos 6 m ela é (2/3)⁶ · L₀ = 64/729 · L₀.",
+   "E": "128/2187 é (2/3)⁷, a intensidade a 7 m."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-160": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Para ser ótimo, o menor valor teria de ser ao menos 24 mil reais. O mínimo da função é 5 mil.",
+   "B": "A faixa de 20 a 24 mil não contém o mínimo. No dia 20 a arrecadação é de apenas 5 mil.",
+   "C": "Entre 10 e 20 mil ainda está acima do mínimo. Seria preciso calcular V no vértice, que dá 5.",
+   "D": "O mínimo ocorre no vértice: x = 10 ÷ (2 × 1/4) = 20, um dia válido. V(20) = 100 − 200 + 105 = 5, que está entre 4 e 10.",
+   "E": "Péssimo exige valor abaixo de 4 mil. O menor valor, 5 mil, fica pouco acima desse limite."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-161": {
+  "resposta": "A",
+  "motivos": {
+   "A": "90% de q é 0,9 · q. O texto diz que a concentração corresponde a 90% da quantidade ingerida.",
+   "B": "0,1q seria 10% da quantidade, isto é, o que falta para q.",
+   "C": "Isso subtrai 10% de q do número 1, e não de q. A concentração é proporcional a q.",
+   "D": "Com essa fórmula, quanto mais álcool ingerido, menor a concentração.",
+   "E": "Tirar 10 unidades de q não é o mesmo que tirar 10%."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-162": {
+  "resposta": "B",
+  "motivos": {
+   "A": "3 deixa de fora um dos quatro instantes: 9 h, 12 h, 13 h e 14 h.",
+   "B": "A vale mais que B às 9 h (3 e 0,5), 12 h (5,5 e 3), 13 h (6 e 1,5) e 14 h (3,5 e 2). São 4 instantes.",
+   "C": "6 inclui 10 h e 11 h, quando os valores são iguais.",
+   "D": "7 contaria também instantes em que B vale igual ou mais.",
+   "E": "9 é o total de instantes. Às 15 h, 16 h e 17 h, B vale mais que A."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-163": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A medida I vale até 48 dB. A máquina faz 49 dB.",
+   "B": "N = 10 · log(I/I₀) = 10 · log(8 · 10⁴) = 10 · (3 · 0,3 + 4) = 49 dB. Fica entre 48 e 55, e a medida é a II.",
+   "C": "A medida III começa em 55 dB. A máquina faz 49.",
+   "D": "A medida IV começa em 80 dB. A máquina faz 49.",
+   "E": "A medida V vale acima de 115 dB. A máquina faz 49."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-164": {
+  "resposta": "B",
+  "motivos": {
+   "A": "1.198,8 g correspondem a 1.998 cm³. O volume da escultura é 2.160 cm³.",
+   "B": "O cone tem 2.916 cm³. O cone retirado, de raio 3 e altura 12, tem 108. O cilindro, de raio 3 e altura 24, tem 648. Sobram 2.916 − 108 − 648 = 2.160 cm³, e 2.160 · 0,6 = 1.296 g.",
+   "C": "1.360,8 g são 2.268 cm³. É o que sobra sem descontar os 108 cm³ do cone menor.",
+   "D": "4.665,6 g não cabem no cone inteiro, que tem 2.916 · 0,6 ≈ 1.750 g.",
+   "E": "4.860 g não cabem no cone inteiro, que tem cerca de 1.750 g."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-165": {
+  "resposta": "C",
+  "motivos": {
+   "A": "2.000 é o salário só da Produção.",
+   "B": "2.500 ficaria perto do salário da Produção e dá pouco peso aos 25 da Administração.",
+   "C": "(75 · 2.000 + 25 · 7.000)/100 = (150.000 + 175.000)/100 = 3.250.",
+   "D": "4.500 é a média simples de 2.000 e 7.000, sem contar que há mais gente na Produção.",
+   "E": "9.000 é a soma dos dois salários."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-166": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com 20 brancas a mais, a urna teria 36 bolinhas, e a chance de preta seria 4/36, maior que 5%.",
+   "B": "Com 60 a mais, a urna teria 76, e a chance seria 4/76 ≈ 5,3%. Ainda passa de 5%.",
+   "C": "A chance na urna B precisa ser no máximo 5%, pois 20% de 5% é 1%. Com 4 pretas, a urna precisa ter 80 bolinhas. Hoje tem 16 (4 é 25%). Faltam 64.",
+   "D": "Com 68 a mais, a condição vale, mas 64 já bastam.",
+   "E": "80 é o total que a urna deve ter, e não o que se acrescenta."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-167": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O volume acumulado não pode voltar a zero na pausa: a água que saiu continua contada.",
+   "B": "A água sai por 3 s, e o volume sobe em linha reta. Por 5 s nada sai, e ele fica constante. Depois sobe de novo, no mesmo ritmo, até 11 s.",
+   "C": "Esse gráfico mostra a vazão, e não o volume acumulado.",
+   "D": "Uma reta única de 0 a 11 s indicaria água saindo o tempo todo, sem pausa.",
+   "E": "O volume acumulado não zera na pausa nem recomeça do zero aos 8 s."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-168": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O 3 é \"okosa urapum\", e não \"okosa\" com vários \"urapum\". O 5 usa dois \"okosa\".",
+   "B": "O 5 está certo, mas quatro \"okosa\" e um \"urapum\" valem 9, e não 7.",
+   "C": "\"Urapum\" vale 1 e \"okosa\" vale 2, com os \"okosa\" primeiro. 5 = 2 + 2 + 1, e 7 = 2 + 2 + 2 + 1.",
+   "D": "2 + 1 + 1 daria 4, e não 5. O padrão usa o máximo de \"okosa\".",
+   "E": "O 5 está certo, mas quatro \"okosa\" valem 8, e não 7."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-169": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Outubro e novembro: (250 + 150)/2 = 200 mm.",
+   "B": "Novembro e dezembro: (150 + 200)/2 = 175 mm.",
+   "C": "Dezembro e janeiro: (200 + 450)/2 = 325 mm, a maior média entre meses seguidos.",
+   "D": "Janeiro e fevereiro: (450 + 100)/2 = 275 mm. O mês mais chuvoso é janeiro, mas fevereiro é seco.",
+   "E": "Fevereiro e março: (100 + 200)/2 = 150 mm."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-170": {
+  "resposta": "D",
+  "motivos": {
+   "A": "6,7% é 20% dividido por 3, o que ignora que a dívida vai diminuindo.",
+   "B": "10% é 20% dividido por 2 meses, o que supõe que a dívida toda fica até o fim.",
+   "C": "20% é o aumento total no preço, e não a taxa mensal.",
+   "D": "As parcelas são de R$ 600. A primeira é paga na hora, e sobra uma dívida de R$ 900. Com u = 1 + i, 900 = 600/u + 600/u², ou 3u² − 2u − 2 = 0. Então u = (2 + 5,29)/6 ≈ 1,215, e a taxa é 21,5%.",
+   "E": "Com 23,3%, as duas parcelas valeriam hoje cerca de R$ 881, menos que os R$ 900 devidos."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-171": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Falta a taxa de bombeamento de R$ 500.",
+   "B": "500 é a taxa fixa, e não o preço por metro cúbico.",
+   "C": "750 soma a taxa fixa ao preço do metro cúbico, como se ela fosse cobrada em cada metro.",
+   "D": "O custo é R$ 250 por metro cúbico, ou 250x, mais a taxa fixa de R$ 500.",
+   "E": "Os papéis estão trocados: a taxa fixa é 500, e o preço por metro cúbico é 250."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-172": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Ele se afasta da base em linha reta por 10 min, fica 10 min a 3 km dela, sobre um arco com centro na base, e volta em linha reta.",
+   "B": "Num trecho reto que não passa pela base, a distância mudaria. Ela fica constante por 10 min.",
+   "C": "O gráfico termina em zero: ele volta à base. Falta também o trecho de distância constante.",
+   "D": "O gráfico termina em zero, e a trajetória termina em outro ponto. E num segmento reto a distância à base mudaria.",
+   "E": "Com 10 min de ida e 10 de volta em linha reta, os dois trechos medem 3 km e saem da base. No semicírculo eles ficariam alinhados, e o arco, de cerca de 9,4 km, não seria feito em 10 min com a mesma velocidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-173": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Caixa I: 5 · 12 = 60 minutos de espera.",
+   "B": "Caixa II: 9 · 6 = 54 minutos de espera.",
+   "C": "Caixa III: 6 · 5 = 30 minutos. O atendimento é o mais rápido, mas a fila é maior.",
+   "D": "Caixa IV: 2 · 15 = 30 minutos. A fila é a menor, mas o atendimento é lento.",
+   "E": "Caixa V: 3 · 9 = 27 minutos, a menor espera."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-174": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O cone é um sólido. A figura pintada é plana.",
+   "B": "O centro do círculo é o vértice do telhado. A parte escondida fica entre dois lados que são raios e o arco da lua: é um setor circular de 60°.",
+   "C": "O segmento circular fica entre uma corda e o arco. Aqui os limites são dois raios.",
+   "D": "Na lua, a parte escondida termina num arco, e não num lado reto.",
+   "E": "O arco é só a linha curva. A parte escondida é uma região."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-175": {
+  "resposta": "D",
+  "motivos": {
+   "A": "1.000 não vem das medidas dadas. O quadrado externo tem área 900.",
+   "B": "900 é a área do quadrado externo, com a piscina incluída.",
+   "C": "600 não desconta a piscina de forma correta: 900 − 400 = 500.",
+   "D": "A piscina tem lado 20 m. Com 5 m de cada lado, o quadrado externo tem lado 30 m e área 900 m². A calçada ocupa 900 − 400 = 500 m².",
+   "E": "400 é a área da piscina, e não a da calçada."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-176": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O gráfico fica em zero de 10 a 12 min e de 16 a 20 min. São 2 + 4 = 6 minutos sem sinal.",
+   "B": "8 passa do total. Entre 12 e 16 min há sinal, que sobe e desce.",
+   "C": "10 é o instante em que o sinal zera pela primeira vez, e não o tempo sem sinal.",
+   "D": "14 é um instante do gráfico com sinal alto, e não o tempo sem sinal.",
+   "E": "24 é perto do tempo com sinal: 30 − 6 = 24 minutos."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-178": {
+  "resposta": "E",
+  "motivos": {
+   "A": "1,20 não soma todas as partes: só pisos e espelhos já dão 1,35 m².",
+   "B": "1,35 é a área de pisos e espelhos. Faltam as duas paredes laterais.",
+   "C": "1,65 inclui só uma das paredes laterais.",
+   "D": "1,80 não corresponde à soma: 0,75 + 0,60 + 0,60 = 1,95.",
+   "E": "Pisos: 3 · 0,25 · 1 = 0,75. Espelhos: 3 · 0,20 · 1 = 0,60. Cada lateral: 0,05 · (1 + 2 + 3) = 0,30, e as duas somam 0,60. O total é 1,95 m²."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-179": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A fileira A é a primeira, perto da tela. A pessoa está na E e ainda sobe quatro.",
+   "B": "Subindo quatro fileiras a partir da E se chega à I, e não à H. E a posição 1 fica à esquerda da escada.",
+   "C": "A posição 6 está certa, mas a quarta fileira depois da E é a I.",
+   "D": "A fileira está certa, mas a posição 1 fica à esquerda, do lado oeste.",
+   "E": "Quatro fileiras acima da E está a I (F, G, H, I). À direita da escada da esquerda ficam as posições 4, 5 e 6, e a terceira é a 6."
+  },
+  "em": "2026-12-28"
+ },
+ "v110-180": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com 4,68 a cartela, o tíquete vermelho custaria R$ 0,52 e o azul R$ 1,09. Duas cartelas azuis e uma vermelha dariam R$ 24,30.",
+   "B": "Sendo v o vermelho, o azul custa 2v + 0,05. Um de cada cartela soma 2(2v + 0,05) + v = 32,40/9 = 3,60. Então 5v = 3,50 e v = 0,70. A cartela custa 9 · 0,70 = R$ 6,30.",
+   "C": "Com 9,30 a cartela vermelha, o vermelho custaria cerca de R$ 1,03 e o azul R$ 2,12. O total passaria de R$ 32,40.",
+   "D": "Com 10,50 a cartela vermelha, só as duas azuis já custariam mais de R$ 40.",
+   "E": "Com 10,65 a cartela vermelha, só as duas azuis já custariam mais de R$ 40."
+  },
+  "em": "2026-12-28"
+ }
+}

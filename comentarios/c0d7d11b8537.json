@@ -1,0 +1,292 @@
+{
+ "c0d7d11b8537-31": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O Banco Central cuida da moeda e dos bancos.",
+   "B": "Errada. A CGU faz o controle interno do Executivo federal.",
+   "C": "Errada. O TCU fiscaliza, mas não consolida as contas.",
+   "D": "Certa. A Secretaria do Tesouro Nacional junta os balanços de todos os entes."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-32": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O Código Civil aceita totais de até trinta dias.",
+   "B": "Errada. Sessenta dias passa do limite.",
+   "C": "Errada. Noventa dias também passa.",
+   "D": "Errada. O limite é bem menor que cento e vinte dias."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-33": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É o que se pagou para ter o ativo, mais os custos de transação.",
+   "B": "Errada. Receber e descontar custos é a lógica do passivo.",
+   "C": "Errada. Transação ordenada na data da mensuração é ideia de valor justo.",
+   "D": "Errada. O custo histórico é da data da compra, não da mensuração."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-35": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Esse valor ignora o prejuízo acumulado: 115.610 + 22.070.",
+   "B": "Certa. Lucro: 58.700 − 36.630 = 22.070. Então 115.610 − 8.295 + 22.070 = 129.385.",
+   "C": "Errada. É só o capital social.",
+   "D": "Errada. É o capital menos o prejuízo, sem o lucro do período."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-36": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O caixa diminuiu, então é creditado.",
+   "B": "Errada. O estoque aumentou, e deveria ser debitado.",
+   "C": "Certa. Entra mercadoria (débito), sai dinheiro e nasce uma dívida (créditos).",
+   "D": "Errada. Está invertido entre caixa e estoque."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-37": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O recebimento é a longo prazo, então fica no não circulante. E débitos e créditos não fecham.",
+   "B": "Errada. Os valores de venda e juros estão trocados.",
+   "C": "Errada. É longo prazo, e os valores estão trocados.",
+   "D": "Certa. A receita é o preço à vista, e os juros ficam a apropriar, reduzindo o ativo."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-38": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Relatório não corrige lançamento.",
+   "B": "Certa. As formas são estorno, transferência e complementação.",
+   "C": "Errada. Desativar a conta não corrige o valor.",
+   "D": "Errada. Lançar em dobro é um erro, não uma correção."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-39": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Direitos e contratos são intangíveis e sofrem amortização.",
+   "B": "Errada. Depreciação é de bens físicos, como máquinas.",
+   "C": "Errada. Exaustão é de recursos naturais, como minas.",
+   "D": "Errada. Ativação é registrar um gasto como ativo."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-40": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. É uma parcela igual, do método linear: 66.000 ÷ 5.",
+   "B": "Errada. É 7/15 do valor, conta que não corresponde a três anos.",
+   "C": "Errada. É 10/15 do valor. Faltam 2/15.",
+   "D": "Certa. Soma dos dígitos: 15. Três anos: 5 + 4 + 3 = 12. Então 66.000 × 12/15 = 52.800."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-41": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A baixa é no estoque, mas o que falta apurar na hora é o custo das mercadorias vendidas.",
+   "B": "Errada. A baixa que falta é no estoque, e não nas vendas.",
+   "C": "Errada. As vendas são registradas normalmente.",
+   "D": "Certa. No periódico, só se sabe o custo depois de contar o estoque."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-42": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Alocação livre, para qualquer finalidade, é destinação ordinária.",
+   "B": "Errada. Na vinculada, o dinheiro tem fim definido em lei.",
+   "C": "Errada. É dinheiro que entra vindo de outro órgão.",
+   "D": "Errada. É dinheiro que sai para outro órgão."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-43": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Mostra o que mudou no patrimônio no período.",
+   "B": "Errada. Mostra entradas e saídas de caixa.",
+   "C": "Certa. O superávit financeiro é o ativo financeiro menos o passivo financeiro, no balanço patrimonial.",
+   "D": "Errada. Mostra ingressos e gastos, sem esse cálculo."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-44": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A multa pode vir depois, mas não é o passo automático.",
+   "B": "Certa. Quem não presta contas no prazo sofre tomada de contas.",
+   "C": "Errada. Revogar o crédito não apura o uso do dinheiro.",
+   "D": "Errada. Liquidação é outra fase da despesa."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-45": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O ativo só sobe 950.000: 380.000 + 570.000.",
+   "B": "Errada. O passivo exigível diminui, não aumenta.",
+   "C": "Certa. O empréstimo dos sócios virou capital, e a dívida some.",
+   "D": "Errada. O ativo circulante aumenta."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-46": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Vêm de empréstimos e venda de bens, por exemplo.",
+   "B": "Errada. Não é uma categoria da receita pública.",
+   "C": "Errada. Também não é uma categoria econômica.",
+   "D": "Certa. São as receitas correntes, como impostos e taxas."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-47": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. As patrimoniais são ativo, passivo e patrimônio líquido.",
+   "B": "Errada. As de controle registram atos que podem vir a afetar o patrimônio.",
+   "C": "Certa. Receitas, despesas e custos formam o resultado.",
+   "D": "Errada. Apuração é o processo, não o grupo de contas."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-48": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Azienda é o patrimônio administrado, não um regime.",
+   "B": "Certa. Conta o que entrou e saiu do caixa, na data do pagamento.",
+   "C": "Errada. A competência olha a data do fato, não a do pagamento.",
+   "D": "Errada. Não existe esse regime."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-49": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O museu tem um uso específico do serviço público.",
+   "B": "Errada. Terra devoluta é bem dominical, sem uso definido.",
+   "C": "Errada. Parque é de uso comum do povo.",
+   "D": "Errada. Estrada também é de uso comum."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-50": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Ganho financeiro passa primeiro pelo resultado.",
+   "B": "Errada. Receita antecipada é passivo.",
+   "C": "Errada. Resultado diferido não integra o patrimônio líquido hoje.",
+   "D": "Certa. As ações em tesouraria ficam no patrimônio líquido, reduzindo o seu valor."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-51": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. 25.500 + 40.000 + 32.000 + 10.000 + 5.000 + 4.000 + 1.000 = 117.500.",
+   "B": "Errada. A soma das despesas correntes não chega a esse valor.",
+   "C": "Errada. Para chegar perto disso, seria preciso somar despesa de capital.",
+   "D": "Errada. Somar 50.000 do principal da dívida seria erro, pois é despesa de capital."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-52": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Isso é tema de uma nota específica, não a função das contas.",
+   "B": "Certa. Contas organizadas permitem analisar o resultado e as finanças.",
+   "C": "Errada. Garantias não dependem do agrupamento de contas.",
+   "D": "Errada. Partes relacionadas são outro assunto."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-53": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. É só o saldo antes do lucro do ano.",
+   "B": "Errada. Falta parte: é 1.513.000 menos os 224.000 de lucros anteriores.",
+   "C": "Certa. Lucro: 1.569.000 − 1.205.000 = 364.000. Somado a 1.149.000, dá 1.513.000.",
+   "D": "Errada. Somou também dívidas, que não são patrimônio líquido."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-54": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. É feito quando a unidade é transformada ou extinta.",
+   "B": "Errada. É feito quando muda o responsável.",
+   "C": "Errada. É feito no fim do exercício.",
+   "D": "Certa. Pode ser em qualquer época, por iniciativa do dirigente ou do fiscal."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-55": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O fiscal cobre os poderes, fundos, órgãos e entidades da União.",
+   "B": "Errada. Trata das empresas em que a União tem maioria do capital com voto.",
+   "C": "Errada. Trata de saúde, previdência e assistência.",
+   "D": "Errada. Não é um dos três orçamentos da Constituição."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-56": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O prazo da Constituição é menor que noventa dias.",
+   "B": "Certa. São sessenta dias a partir do recebimento das contas.",
+   "C": "Errada. Cinquenta dias não é o prazo previsto.",
+   "D": "Errada. São sessenta dias, contados do recebimento."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-57": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Prazo longo é marca da fundada.",
+   "B": "Errada. A banca pede o nome do tipo de dívida, e esse não corresponde.",
+   "C": "Certa. Flutuante é a de curto prazo, como restos a pagar e depósitos.",
+   "D": "Errada. A fundada depende de autorização no orçamento para pagar."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-58": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Não é só para uso interno.",
+   "B": "Errada. Custos são outro sistema.",
+   "C": "Errada. O controle ajuda, mas o ciclo citado pela norma é outro.",
+   "D": "Certa. Comparar o previsto e o realizado permite prestar contas e responder por elas."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-59": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Supõe que a empresa vai continuar funcionando.",
+   "B": "Errada. Separa o patrimônio da empresa do patrimônio dos sócios.",
+   "C": "Errada. Pede registro completo e na hora certa.",
+   "D": "Errada. Pede cautela ao estimar valores."
+  },
+  "em": "2026-12-29"
+ },
+ "c0d7d11b8537-60": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A despesa não aumenta o capital.",
+   "B": "Certa. Menos ativo ou mais passivo reduz o patrimônio líquido.",
+   "C": "Errada. A despesa não diminui custos.",
+   "D": "Errada. Ela reduz o resultado."
+  },
+  "em": "2026-12-29"
+ }
+}

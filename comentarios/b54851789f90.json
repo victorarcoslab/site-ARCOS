@@ -1,0 +1,519 @@
+{
+ "b54851789f90-1": {
+  "resposta": "E",
+  "motivos": {
+   "A": "As fisiológicas são comida, água e descanso. Os relatos destacam a estabilidade.",
+   "B": "As sociais são amizade e fazer parte de um grupo, o que ninguém citou.",
+   "C": "Autorrealização é crescer e usar o próprio potencial. Não aparece nas falas.",
+   "D": "Estima é reconhecimento e status, também ausentes.",
+   "E": "Certa. Estabilidade, salário garantido e segurança para a família são necessidades de segurança."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-2": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A confiança por conhecimento vem de prever o outro, pelo tempo de convivência. Aqui há um laço emocional.",
+   "B": "Certa. Quando há ligação emocional e um age em nome do outro sem vigilância, a confiança é por identificação.",
+   "C": "Nesse tipo, a confiança viria das regras e da estrutura, não do laço entre pessoas.",
+   "D": "A confiança por intimidação depende do medo de punição. O líder fala em lealdade.",
+   "E": "Cálculo racional é pesar ganhos e perdas. A fala é de afeto e compreensão."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-3": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Ele faz parte do grupo, mas rejeita seus valores. Esse é o grupo de negação.",
+   "B": "No de aspiração, a pessoa ainda não participa e gostaria de entrar.",
+   "C": "No de afinidade, a pessoa participa e concorda com o grupo.",
+   "D": "No de prevenção, a pessoa rejeita o grupo, mas não faz parte dele.",
+   "E": "\"Conformidade\" é seguir o grupo, o contrário do que acontece."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-4": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Combinar tarefas é juntar pequenas atividades em um trabalho maior.",
+   "B": "Certa. Mostrar como o trabalho ajudou clientes faz a pessoa ver que ele importa. Isso é a significância.",
+   "C": "Expansão vertical é dar mais autonomia e controle ao funcionário.",
+   "D": "Ninguém dividiu tarefas. O gerente contou histórias.",
+   "E": "O feedback mostra como foi o desempenho. As histórias mostram o efeito na vida de outros."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-5": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Terceirizados e fornecedores também são partes interessadas.",
+   "B": "Quem dá recursos e responde pelo sucesso é o patrocinador, só uma das partes.",
+   "C": "Muitas partes não têm relação com o dinheiro, como os vizinhos de uma obra.",
+   "D": "A influência também pode ser negativa.",
+   "E": "Certa. Parte interessada é qualquer pessoa, grupo ou organização que afeta, é afetada ou se sente afetada pelo projeto."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-6": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Passar a responsabilidade a um terceiro é transferir o risco.",
+   "B": "O protótipo reduz a chance de erro. Isso é mitigar.",
+   "C": "Pagar seguro é transferir o risco.",
+   "D": "Certa. Na aceitação ativa, não se muda o plano. Só se guarda uma reserva para o caso de o problema acontecer.",
+   "E": "Zerar a chance da ameaça é evitar o risco."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-7": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O III não vale: processo disciplinar ainda sem decisão tem acesso restrito.",
+   "B": "Os dois estão certos, mas falta o II.",
+   "C": "O III tem acesso restrito, e faltam o I e o IV.",
+   "D": "Certa. Seleção de aprovados, benefícios sociais e entrada em prédios públicos podem ser consultados, com cuidado com os dados pessoais.",
+   "E": "O III não pode ser aberto antes da decisão, e o I ficou de fora."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-8": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Na audiência pública, os moradores conhecem o projeto, opinam e debatem antes da decisão.",
+   "B": "Um conselho de parques cuida da gestão ao longo do tempo. Não é o meio para debater este projeto agora.",
+   "C": "A ouvidoria recebe queixas uma a uma, sem debate.",
+   "D": "A conferência trata do tema em geral, não de um projeto específico.",
+   "E": "O serviço de informação responde a pedidos, mas não promove discussão."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-9": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"Estrutural\" não é o termo da lei. A base do sistema é pública.",
+   "B": "Certa. O art. 199 da Constituição diz que a iniciativa privada participa do SUS de forma complementar.",
+   "C": "A Constituição não usa o termo \"especial\" para ela.",
+   "D": "\"Funcional\" também não é o termo previsto.",
+   "E": "\"Elementar\" daria a ideia de base, e a base é pública."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-10": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Na decisão, o cidadão ajudaria a escolher. Aqui ele só recebe a mensagem.",
+   "B": "Na consulta, o governo pergunta e o cidadão responde.",
+   "C": "Integração exigiria troca entre os dois lados.",
+   "D": "Certa. O governo fala e o cidadão recebe. O fluxo é de mão única, só de informação.",
+   "E": "Participação ativa pede que o cidadão atue na política, o que não ocorreu."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-11": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A proteção indireta de quem não se vacinou é a imunidade de grupo.",
+   "B": "Vacinar alguém logo após o contágio é a profilaxia pós-exposição.",
+   "C": "Dar anticorpos prontos é imunização passiva.",
+   "D": "Dar remédio a quem foi exposto é quimioprofilaxia.",
+   "E": "Certa. O bloqueio é vacinar rápido as pessoas em volta de um surto, para impedir novos casos."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-12": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Prevenir doenças é outro enfoque. A promoção olha a qualidade de vida e as condições sociais.",
+   "B": "A responsabilidade é dos três níveis de governo, não só do federal.",
+   "C": "Certa. A política pede cuidado que respeite a autonomia e a cultura das pessoas, em uma troca entre quem cuida e quem é cuidado.",
+   "D": "A gestão deve ser intersetorial, unindo saúde com outras áreas.",
+   "E": "O enfoque é participativo e horizontal, não vertical."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-13": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O acompanhamento à mulher está na lei, mas a saúde do idoso não é um subsistema dela.",
+   "B": "A saúde indígena é um subsistema, mas a do idoso não.",
+   "C": "A saúde indígena está certa, mas a atenção à criança não forma um subsistema da lei.",
+   "D": "Certa. A Lei 8.080 tem capítulos sobre atendimento e internação domiciliar, acompanhamento à mulher nos serviços e saúde indígena.",
+   "E": "O atendimento domiciliar está certo, mas a atenção à criança e ao adolescente não é subsistema da lei."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-14": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O acordo precisa ser confirmado por lei de cada ente. Com a aprovação do Legislativo, o compromisso fica mais firme.",
+   "B": "O estado não é obrigatoriamente o centro. Municípios podem se unir sozinhos.",
+   "C": "A lei não exige autorização federal para o consórcio.",
+   "D": "A lei criou contratos próprios, como o de rateio e o de programa.",
+   "E": "A lei não exige que a denúncia seja feita pelos dois lados."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-16": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Na prática essa cobrança é fraca. Além disso, prestar contas ajuda a participação.",
+   "B": "Integração alta com o Congresso seria algo bom, e não um desafio.",
+   "C": "Certa. Com conferências parecidas em pouco tempo, os resultados de uma nem são tratados e já chegam novas propostas.",
+   "D": "Boa ligação entre os níveis facilita o trabalho.",
+   "E": "Boa coordenação seria a solução. O problema é a falta dela."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-17": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A lei só reserva vagas quando há três ou mais no concurso.",
+   "B": "O edital precisa informar o número de vagas reservadas.",
+   "C": "Certa. A Lei 12.990/2014, em vigor na prova, diz que o candidato negro concorre ao mesmo tempo às vagas reservadas e às gerais, conforme a sua nota.",
+   "D": "Vaga não preenchida volta para a ampla concorrência do mesmo concurso.",
+   "E": "A cota da Lei 12.990/2014 era de 20%, não de 15%."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-18": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Instituir é criar o direito em lei.",
+   "B": "Defender é agir quando o direito foi violado.",
+   "C": "Promover é oferecer políticas e serviços que atendam ao direito.",
+   "D": "Controlar é fiscalizar o que o Estado faz.",
+   "E": "Certa. Preparar a sociedade para discutir e viver a cidadania é espalhar o conhecimento do direito: a disseminação."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-19": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com mais gente participando, surgem mais disputas políticas, não menos.",
+   "B": "Grupos que perdem poder tendem a resistir.",
+   "C": "Certa. Mais participantes e mais decisões pedem mais dados e mais divulgação. O custo da informação pode subir.",
+   "D": "Fazer cumprir as decisões fica mais complexo, e o custo tende a subir.",
+   "E": "Manter conselhos e novas estruturas também custa mais."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-20": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O enfoque clínico está ligado à assistência, ao cuidado do doente.",
+   "B": "\"Cuidado\" não é um dos enfoques. O que se liga à assistência é o clínico.",
+   "C": "O enfoque populacional está ligado à promoção da saúde.",
+   "D": "Certa. A vigilância da saúde junta três enfoques: o populacional (promoção), o de risco (proteção) e o clínico (assistência).",
+   "E": "O território é a base de atuação do modelo, não um dos três enfoques."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-21": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O escravizado era tratado como propriedade do senhor e podia ser vendido. O servo era preso à terra, mas não era propriedade.",
+   "B": "A religião não define a diferença entre os dois regimes.",
+   "C": "A produtividade variava nos dois casos.",
+   "D": "A tecnologia usada não separa servidão de escravidão.",
+   "E": "Nos dois havia exploração. Por isso ela não serve para distingui-los."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-22": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A generalização do salário é marca da indústria já formada.",
+   "B": "O texto não fala de poupança do comércio como definição da etapa.",
+   "C": "Certa. O texto descreve a mecanização que começa em um ramo e depois passa aos outros. Na pré-indústria ela já existe, mas ainda não se espalhou.",
+   "D": "Transporte a vapor não aparece como característica da etapa.",
+   "E": "O carvão é citado como exemplo de avanço ligado à tecelagem, não como comércio de commodities."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-23": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Freud diz que o Outro é modelo, objeto e auxiliador na vida de cada um. A pessoa se forma e aprende na relação com os outros.",
+   "B": "O trecho não trata de narcisismo.",
+   "C": "O texto diz que a psicologia individual é, desde o início, também social. Uma não vem antes.",
+   "D": "Para Freud, só em casos raros dá para separar o indivíduo dos outros.",
+   "E": "O trecho diz que essa oposição perde força quando é bem examinada."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-24": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto fala em 55 horas por semana. A jornada não diminuiu.",
+   "B": "O caso fala do esforço dos trabalhadores, sem tratar de máquinas e instalações.",
+   "C": "Certa. Andar 25 km por dia e embalar até 200 produtos por hora mostra trabalho físico pesado por trás da venda digital.",
+   "D": "As condições relatadas são o contrário de bem-estar.",
+   "E": "Buscar e embalar produtos não pede qualificação crescente."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-25": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Experiência internacional não é citada, e o momento é do neoliberalismo.",
+   "B": "O neokeynesianismo defende a ação do Estado, longe dessa lógica.",
+   "C": "O desenvolvimentismo se apoia no Estado, e o texto diz que a experiência acumulada perde valor.",
+   "D": "Certa. No neoliberalismo, a pessoa precisa provar o tempo todo o que sabe fazer. Valem as competências medidas, não o diploma.",
+   "E": "O texto diz que títulos escolares valem menos. A instrução universitária contraria isso."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-26": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A crítica é à ideia de que não há racismo hoje, não à bondade do colonizador.",
+   "B": "Essa ideia não aparece no trecho.",
+   "C": "O texto trata da população negra, não de um mito sobre indígenas.",
+   "D": "Certa. A frase \"aqui não tem racismo\" é o mito da democracia racial, que a autora desmente.",
+   "E": "O complexo de vira-latas é o brasileiro se achar inferior. O texto fala de racismo negado."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-27": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Dumping é vender abaixo do custo ou do preço normal para eliminar rivais.",
+   "B": "No oligopsônio há poucos compradores. Aqui há praticamente um só.",
+   "C": "Cartel é um acordo entre empresas concorrentes.",
+   "D": "Truste é a união de empresas em uma só para dominar o mercado de venda.",
+   "E": "Certa. A Petrobras compra quase todo o gás nacional e importado. Um só comprador para muitos vendedores é monopsônio."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-28": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O emprego formal e os sindicatos perderam força nesse período.",
+   "B": "Certa. As empresas passaram a produzir onde é mais barato e a terceirizar. O trabalho ficou instável e os sindicatos, mais fracos.",
+   "C": "Os salários ficaram sob pressão, e o emprego, menos estável.",
+   "D": "O Estado perdeu espaço para as grandes empresas, e a desigualdade aumentou.",
+   "E": "O desemprego cresceu, mas a proteção social foi reduzida, não ampliada."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-29": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O sistema usava trabalho simples e repetitivo, sem exigir qualificação.",
+   "B": "A produção era padronizada, com poucos modelos.",
+   "C": "Produzir conforme a demanda é do toyotismo.",
+   "D": "Certa. Ford pôs a esteira para levar o carro até o operário. A linha de montagem foi a grande novidade.",
+   "E": "Taylor e Ford separaram quem pensa de quem executa."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-30": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O autor não opõe o trabalhador da cidade ao do campo.",
+   "B": "O bem-estar social perdeu força, não ficou mais sólido.",
+   "C": "O texto fala em incerteza e \"inúteis para o mundo\", o contrário da integração.",
+   "D": "Certa. Para Castel, muitos trabalhadores vivem sem segurança e correm o risco de ficar de fora da sociedade.",
+   "E": "Emprego estável com direitos é o que existia antes dessa mudança."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-31": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Investigar causas em expostos e não expostos descreve os estudos analíticos de indivíduos.",
+   "B": "Medir exposição e doença ao mesmo tempo é o estudo transversal.",
+   "C": "Ver como a doença varia por sexo, idade e renda é o estudo descritivo.",
+   "D": "Acompanhar expostos e não expostos ao longo do tempo é o estudo de coorte.",
+   "E": "Certa. No estudo ecológico, comparam-se grupos inteiros, como cidades ou países, e não pessoas uma a uma."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-32": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O diagnóstico exige sintomas por mais de um mês. Três semanas não bastam.",
+   "B": "Certa. A pessoa evita o que lembra o trauma e passa a ter pensamentos e crenças negativas. São duas dimensões do TEPT.",
+   "C": "Reviver o trauma é sintoma, mas a vulnerabilidade não é igual para todos os grupos.",
+   "D": "Controle sobre tarefas é tema do estresse no trabalho, não sinal de TEPT.",
+   "E": "No TEPT a excitabilidade aumenta: a pessoa fica em alerta e se assusta fácil."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-33": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Falta de ventilação acumula gases, e excesso de oxigênio aumenta o risco de fogo. Os dois tornam o ar perigoso.",
+   "B": "Pouca luz é um risco do local, mas não muda o ar.",
+   "C": "Afogamento e aprisionamento são outros riscos do espaço, não da atmosfera.",
+   "D": "Faltar equipamento é falha de proteção, não condição do ar.",
+   "E": "Falta de sinalização é falha de segurança, sem relação com o ar."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-35": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Psicossocial não é uma das três áreas da ergonomia: física, cognitiva e organizacional.",
+   "B": "A organizacional cuida da estrutura, das regras e da comunicação no trabalho.",
+   "C": "\"Laborativa\" não é uma das áreas da ergonomia.",
+   "D": "A cognitiva trata dos processos mentais, como atenção, memória e decisão.",
+   "E": "Certa. A ergonomia física ajusta as exigências da tarefa à capacidade e aos limites do corpo, como postura, força e repetição."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-36": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A exposição é o contato com o agente. O movimento dentro do corpo é a toxicocinética.",
+   "B": "A toxicocinética estuda o caminho do agente: absorção, distribuição e eliminação.",
+   "C": "\"Tóxico-concentração\" não é uma das fases da intoxicação.",
+   "D": "Certa. A toxicodinâmica estuda o que o agente faz no organismo, ou seja, como ele causa o dano.",
+   "E": "A fase clínica é a dos sinais e sintomas, não a da distribuição."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-38": {
+  "resposta": "C",
+  "motivos": {
+   "A": "King trata da relação entre enfermeiro e paciente para alcançar metas.",
+   "B": "Bandura estuda a aprendizagem social e a autoeficácia. É uma base usada por outros modelos.",
+   "C": "Certa. O modelo de Pender busca mudar comportamentos para promover a saúde. Ele ajuda a entender o que leva alguém a agir com mais segurança.",
+   "D": "Green e Kreuter criaram um modelo para planejar programas de saúde.",
+   "E": "A teoria social ecológica olha os vários níveis do ambiente, e não só a mudança da pessoa."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-39": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Isso mede o conflito entre trabalho e vida pessoal, outra dimensão do estresse.",
+   "B": "Receber ajuda dos colegas mede o apoio social.",
+   "C": "Preocupar-se com expectativas diferentes mede o conflito de papéis.",
+   "D": "Certa. Ver a equipe cansada pelas exigências da empresa mostra que há trabalho demais. É sinal de sobrecarga.",
+   "E": "Não dar conta de pedidos variados dos colegas também aponta conflito de papéis, e não excesso de carga da empresa."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-40": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Assédio ligado a gênero pode ser moral. O sexual envolve conduta de natureza sexual.",
+   "B": "A comunicação é uma das principais formas de prevenir o problema.",
+   "C": "O assédio pode vir de chefe, de colega ou de subordinado.",
+   "D": "Certa. Quando os ataques viram rotina, passam a parecer normais. Assim fica mais difícil perceber e levar a sério.",
+   "E": "As relações entre as pessoas influenciam muito o modo de ver a situação."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Na suspensão, não há trabalho nem salário. Nas férias, o salário é pago.",
+   "B": "Certa. Nas férias, o empregado não trabalha, mas recebe e conta tempo de serviço. Isso é interrupção.",
+   "C": "Férias são do contrato individual, e suspensão e interrupção não ocorrem juntas.",
+   "D": "Não há alternância: o período inteiro é de interrupção.",
+   "E": "As duas situações se excluem, e o contrato é o individual."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-42": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O art. 7º, XXIX, da Constituição dá cinco anos para cobrar, até dois anos depois do fim do contrato.",
+   "B": "O prazo não é de seis anos. Só o limite de dois anos está certo.",
+   "C": "Sete anos não é o prazo da Constituição.",
+   "D": "Nove anos também não é o prazo previsto.",
+   "E": "Trabalhar dez anos não aumenta o prazo, que é de cinco."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-43": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A punição deve vir logo depois da falta. Se a empresa esperou anos, entende-se que perdoou.",
+   "B": "\"Associação\" não é requisito da justa causa.",
+   "C": "A justa causa não depende de negociação.",
+   "D": "\"Perseverança\" não é requisito previsto.",
+   "E": "\"Imprescindibilidade\" também não é o nome do requisito que falta aqui."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-44": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Trabalho avulso é outra figura, feito por meio de sindicato ou órgão gestor, como nos portos.",
+   "B": "\"Jornada coletiva\" não é um tipo de contrato da CLT.",
+   "C": "\"Específica\" não é a modalidade prevista em lei.",
+   "D": "Certa. No contrato intermitente, a pessoa trabalha em períodos alternados e recebe pelo que trabalhou.",
+   "E": "\"Participativa\" não existe como jornada na CLT."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-45": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A necessidade do empregado não é o fundamento. O motivo é a falta da empresa.",
+   "B": "A CLT não usa esse nome para o caso.",
+   "C": "\"Incompetência patronal\" não é figura da CLT.",
+   "D": "O texto não fala em calamidade.",
+   "E": "Certa. Se a empresa não cumpre o contrato, o empregado pode pedir a rescisão indireta (art. 483 da CLT) e receber como se fosse demitido sem justa causa."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-46": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Dividir as férias em períodos depende da concordância do empregado.",
+   "B": "A lei proíbe começar as férias nos dois dias antes de feriado ou folga semanal.",
+   "C": "Certa. O art. 136 da CLT diz que a época das férias é a que melhor atende aos interesses do empregador.",
+   "D": "A lei não exige comissão para marcar férias.",
+   "E": "Nas férias coletivas, a empresa só comunica o órgão do trabalho. Não faz acordo com ele."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-47": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A assistência médica e hospitalar está na lista, mas a assistência social não é citada nesse item.",
+   "B": "Certa. O art. 10, I, da Lei 7.783 traz tratamento e abastecimento de água e produção e distribuição de energia elétrica, gás e combustíveis.",
+   "C": "A lei cita transporte coletivo, de pessoas, e não de animais.",
+   "D": "A lei fala em substâncias radioativas, não em psicotrópicas.",
+   "E": "Gás e combustíveis estão na lei, mas o hidrogênio verde não."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-48": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Tubarões não são assunto da norma.",
+   "B": "Corrosão química não é o motivo dessa proteção.",
+   "C": "Maresia desgasta o navio, mas a norma protege pessoas.",
+   "D": "Pirataria é assunto de segurança pública, não da NR 29.",
+   "E": "Certa. Aberturas no convés podem fazer o trabalhador cair. Por isso devem ser protegidas."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-49": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Seis por trinta e seis não está prevista na lei.",
+   "B": "Oito por trinta e seis também não está prevista.",
+   "C": "Dez por trinta e seis não é a jornada citada.",
+   "D": "Certa. O art. 8º da Lei 14.457 cita a jornada de 12 horas de trabalho por 36 de descanso como uma das formas de flexibilizar.",
+   "E": "Quatorze horas seguidas passam do que a lei permite."
+  },
+  "em": "2026-12-28"
+ },
+ "b54851789f90-50": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A lei permite mais que 5% pela moradia.",
+   "B": "10% não é o limite legal.",
+   "C": "15% também não é o limite previsto.",
+   "D": "Certa. O art. 9º da Lei 5.889 limita a 20% do salário mínimo o desconto pela moradia.",
+   "E": "25% é o limite para a alimentação, não para a moradia."
+  },
+  "em": "2026-12-28"
+ }
+}

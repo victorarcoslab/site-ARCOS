@@ -1,0 +1,409 @@
+{
+ "dc20aadd62b6-51": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Fora o câncer de pele não melanoma, o de mama é o mais comum entre as mulheres do país, com 66,54 casos por 100 mil.",
+   "B": "A taxa está certa, mas ele ocupa o primeiro lugar, e não o segundo.",
+   "C": "A taxa está certa, mas ele não é o terceiro.",
+   "D": "A posição está certa, mas a taxa do INCA é 66,54, e não 82,54.",
+   "E": "A posição e a taxa estão erradas."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-52": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A taxa está certa, mas o câncer do colo do útero é o terceiro mais comum entre as mulheres.",
+   "B": "A taxa está certa, mas ele não é o quarto.",
+   "C": "A posição está certa, mas a taxa é 15,38, e não 25,38.",
+   "D": "A posição e a taxa estão erradas.",
+   "E": "Certa. Ele vem depois do câncer de mama e do câncer de intestino, com 15,38 casos por 100 mil mulheres."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-53": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A pomada tem pouco efeito no herpes genital. O tratamento é por via oral.",
+   "B": "A pomada não equivale ao comprimido.",
+   "C": "Certa. Nos episódios que se repetem, usa-se aciclovir 400 mg, três vezes ao dia, por 5 dias.",
+   "D": "200 mg a cada 8 horas é uma dose menor que a recomendada.",
+   "E": "O intervalo é de 8 horas. De 4 em 4 horas, a dose seria o dobro."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-54": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Os tipos 16 e 18 são os mais ligados ao câncer, e não às verrugas.",
+   "B": "Certa. Os tipos 6 e 11 causam cerca de 90% das verrugas genitais. Preservativo e vacina previnem.",
+   "C": "O 18 é de alto risco para câncer, e o HPV não se previne evitando drogas injetáveis.",
+   "D": "O 18 não é causa típica de verruga, e a transmissão é principalmente sexual.",
+   "E": "O 16 é de alto risco para câncer. O par das verrugas é 6 e 11."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-55": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O estudo urodinâmico fica para casos com dúvida, falha de tratamento ou antes de algumas cirurgias.",
+   "B": "Falta excluir infecção com exame de urina, e o estudo urodinâmico não é inicial.",
+   "C": "Ultrassom e urodinâmica não fazem parte da avaliação básica.",
+   "D": "Certa. Conversa, exame físico e exames de urina bastam para começar. É preciso descartar infecção, que também causa perda de urina.",
+   "E": "O ultrassom não é necessário na avaliação inicial de rotina."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-56": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A E. coli causa a maioria das infecções urinárias. Os outros três germes citados vêm em seguida.",
+   "B": "O S. aureus não é o principal agente, e o H. ducreyi causa cancro mole.",
+   "C": "A IV está errada por incluir o H. ducreyi, que não causa infecção urinária.",
+   "D": "A II e a IV estão erradas.",
+   "E": "A IV está errada: o H. ducreyi é agente de doença sexualmente transmissível."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-57": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Falta excluir gravidez, e o exame ginecológico não deve esperar o sangramento parar.",
+   "B": "Certa. Primeiro estabilizar, depois excluir gravidez, examinar com espéculo e toque e, só então, escolher outros exames.",
+   "C": "Falta excluir gravidez, passo obrigatório em mulher em idade fértil que sangra.",
+   "D": "Adia o exame ginecológico e pede ultrassom sem antes excluir gravidez.",
+   "E": "A histeroscopia não é exame inicial em paciente instável."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-58": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O prazo é de três meses, e não de quatro.",
+   "B": "Trata de quem nunca menstruou, ou seja, de amenorreia primária.",
+   "C": "Também descreve a amenorreia primária.",
+   "D": "Esperar seis meses atrasaria a investigação.",
+   "E": "Certa. Quem já menstruava e fica três meses, ou três ciclos, sem menstruar deve ser investigada."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-59": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A síndrome causa ciclos espaçados (oligoamenorreia), e não frequentes demais (polimenorreia).",
+   "B": "São três critérios. O hiperandrogenismo clínico e o laboratorial contam como um só.",
+   "C": "Certa. Bastam dois dos três: sinais de hormônio masculino, ciclos espaçados e ovários com 20 ou mais folículos ou volume a partir de 10 cm³.",
+   "D": "O número de folículos está errado: são 20 ou mais, e não 10.",
+   "E": "Erra duas vezes: em polimenorreia e no número de folículos."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-60": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Ela tem fogachos fortes, está há 2 anos na menopausa e não tem contraindicação. Como tem útero, precisa de estrogênio com progestagênio.",
+   "B": "A terapia não é para todas. Depende dos sintomas e dos riscos.",
+   "C": "O limite usado é 60 anos ou 10 anos de menopausa.",
+   "D": "Estrogênio sozinho aumenta o risco de câncer do endométrio em quem tem útero.",
+   "E": "O hormônio vaginal trata o ressecamento local, e não os fogachos."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-61": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A doença de Graves não é contraindicação absoluta, e o câncer do colo do útero também não.",
+   "B": "A III está errada por causa da doença de Graves.",
+   "C": "A IV está errada por incluir o câncer do colo do útero.",
+   "D": "A II está certa, mas a IV não.",
+   "E": "Certa. Cânceres de mama e de endométrio dependem de hormônio, e o fígado descompensado não consegue processá-lo bem."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-62": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Esse laudo (ASC-H) tem risco alto de esconder lesão grave. A conduta é colposcopia, sem esperar.",
+   "B": "A histeroscopia avalia o endométrio. O achado é de células escamosas do colo.",
+   "C": "Repetir a citologia vale para o laudo de menor risco (ASC-US), e não para este.",
+   "D": "Esperar 12 meses é arriscado diante da suspeita de lesão de alto grau.",
+   "E": "Retirar parte do colo sem antes fazer a colposcopia é precipitado."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-63": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Falta o exame físico geral e o LH. A glicemia não faz parte dessa lista.",
+   "B": "A histeroscopia só é feita se houver suspeita de problema dentro do útero.",
+   "C": "Certa. Avalia ovulação e reserva (hormônios), útero e ovários (ultrassom), trompas (histerossalpingografia) e o homem (espermograma).",
+   "D": "Inclui histeroscopia, que não é inicial, e deixa de fora o exame físico geral.",
+   "E": "A ressonância não é exame de início."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-64": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Os anti-inflamatórios reduzem o volume do sangramento.",
+   "B": "Os antifibrinolíticos, como o ácido tranexâmico, ajudam a manter o coágulo.",
+   "C": "O anticoncepcional afina o endométrio e reduz o fluxo.",
+   "D": "O progestágeno também afina o endométrio e reduz o fluxo.",
+   "E": "Certa. É a exceção. O clomifeno serve para induzir a ovulação, e não para conter sangramento."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-65": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Na doença inflamatória pélvica, o exame costuma mostrar dor à mobilização do colo, corrimento ou febre. Aqui está normal.",
+   "B": "Certa. Cólica que piora com o tempo e dor profunda na relação são sintomas típicos, e o exame físico pode ser normal.",
+   "C": "A clamídia no colo costuma não dar sintoma ou dar corrimento, sem cólica progressiva.",
+   "D": "Não há cirurgia ou infecção anterior que sugira aderências.",
+   "E": "A vulvodínia é dor na vulva, e não dor profunda."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-66": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A segunda é falsa: faltam também o colo e a parte superior da vagina.",
+   "B": "A primeira é verdadeira: a síndrome vem da falha dos ductos de Müller.",
+   "C": "A terceira é verdadeira: é a descrição correta do quadro.",
+   "D": "Certa. Os ductos de Müller não se formam. Faltam útero e parte da vagina, com vulva normal. A insensibilidade aos andrógenos é outra doença.",
+   "E": "A primeira é verdadeira, e a última é falsa."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-67": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Levantador do ânus e coccígeo formam o diafragma pélvico.",
+   "B": "Mistura os músculos dos dois diafragmas.",
+   "C": "Inclui ligamentos, que fazem parte da sustentação, e não do diafragma urogenital.",
+   "D": "Junta ligamentos com músculos do diafragma pélvico.",
+   "E": "Certa. O diafragma urogenital é formado pelos músculos transversos do períneo, o profundo e o superficial."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-68": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O exame está certo, mas vegetações dentro de cisto sugerem tumor, e não torção.",
+   "B": "Certa. O ultrassom é o primeiro exame. O ovário aparece aumentado, com folículos na periferia e líquido livre na pelve.",
+   "C": "A tomografia não é o exame inicial, e os achados descritos não são típicos.",
+   "D": "A ressonância não é o exame inicial, e a torção costuma ser de um lado só.",
+   "E": "A ressonância demora, e a torção é uma urgência."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-69": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Correta: nas mais jovens, a lesão se liga ao HPV, e o fumo é fator de risco.",
+   "B": "Correta: nas mais velhas, a lesão se liga ao líquen escleroso.",
+   "C": "Correta: ter muitos parceiros aumenta o contato com o HPV.",
+   "D": "Certa. É a exceção: o líquen simples crônico é uma reação ao ato de coçar e não é a lesão associada a essa via.",
+   "E": "Correta: o líquen plano, doença inflamatória crônica, também é associado a essa via."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-70": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a falta de fantasias ou de vontade, que persiste e causa sofrimento. Sem sofrimento, não é disfunção.",
+   "B": "Falta de lubrificação e de resposta do corpo é transtorno da excitação.",
+   "C": "Demora ou ausência de orgasmo é transtorno do orgasmo.",
+   "D": "Dificuldade de permitir a penetração é vaginismo.",
+   "E": "Dor na relação é dispareunia."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-71": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O prazo é de 42 dias, e não de 40.",
+   "B": "90 dias é mais do que a definição prevê.",
+   "C": "O prazo está certo, mas as causas acidentais ficam de fora.",
+   "D": "Certa. Morte na gravidez ou até 42 dias depois do seu fim, por causa ligada à gestação. Acidentes não entram.",
+   "E": "Erra o prazo e inclui as causas acidentais."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-72": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Sem o Y, formam-se ovários, e os ductos de Wolff regridem por falta de testosterona. Os sistemas genital e urinário têm a mesma origem.",
+   "B": "Troca a segunda com a terceira: os ductos de Wolff regridem.",
+   "C": "A última é verdadeira: os dois sistemas vêm do mesoderma intermediário.",
+   "D": "A segunda é verdadeira, e a terceira é falsa.",
+   "E": "A primeira é verdadeira: com dois X e sem Y, formam-se ovários."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-73": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As mamas estão apenas cheias, como é normal na amamentação. A mastite traria área vermelha e dolorida.",
+   "B": "Não há dor lombar nem queixa urinária.",
+   "C": "Certa. Febre, secreção com mau cheiro e colo aberto dias depois da cesariana indicam infecção dentro do útero.",
+   "D": "Com o parto recente, a infecção é a do endométrio no puerpério.",
+   "E": "Restos ovulares causam mais sangramento. A febre com odor ruim aponta para infecção."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-74": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O hCG muito alto causa enjoo intenso.",
+   "B": "Pressão alta antes da 20ª semana é sinal clássico da doença.",
+   "C": "O hCG alto estimula os ovários e forma esses cistos.",
+   "D": "O útero cresce mais que o esperado por causa do tecido placentário anormal.",
+   "E": "Certa. É a exceção: o hCG muito alto estimula a tireoide e pode causar hipertireoidismo, e não hipotireoidismo."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-75": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A I está errada: conização e pouco líquido não são os fatores reconhecidos. O excesso de líquido é que se associa ao descolamento.",
+   "B": "Certa. Idade, muitos partos, tabagismo, pressão alta e trombofilias aumentam o risco.",
+   "C": "A III não faz parte dos fatores clássicos.",
+   "D": "A I e a III não estão entre os fatores clássicos.",
+   "E": "A III está errada, embora a II e a IV estejam certas."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-76": {
+  "resposta": "D",
+  "motivos": {
+   "A": "As duas causam vômitos e podem ser confundidas com hiperêmese.",
+   "B": "As duas causam vômitos com dor e entram na lista.",
+   "C": "As duas podem causar náuseas e vômitos.",
+   "D": "Certa. A hepatite entra na lista, mas o hipotireoidismo não: quem se confunde com a hiperêmese é o hipertireoidismo.",
+   "E": "As duas podem causar vômitos na gestação."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-77": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O sulfato de magnésio trata e previne a convulsão. Aplica-se.",
+   "B": "Mãe e bebê precisam ser vigiados. Aplica-se.",
+   "C": "Certa. Não se aplica: ela já convulsionou, isto é, já tem eclâmpsia. Primeiro se estabiliza a mãe, e só depois se faz o parto.",
+   "D": "Avaliar o bebê faz parte da conduta. Aplica-se.",
+   "E": "Pressão de 170 por 100 é grave e precisa de remédio. Aplica-se."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-78": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A III está errada por causa do hipotireoidismo, que não é fator reconhecido.",
+   "B": "Certa. Rotura anterior, colo curto, baixa renda e fumo são fatores conhecidos.",
+   "C": "A II também está certa.",
+   "D": "A III está errada, e ficou de fora a I.",
+   "E": "A III traz o hipotireoidismo, que não é fator de risco."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-79": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O uterotônico é benéfico: reduz a hemorragia depois do parto.",
+   "B": "A expulsão é o segundo estágio.",
+   "C": "Certa. No terceiro estágio sai a placenta. Usa-se ocitocina, tração controlada do cordão e exame da placenta e do canal de parto.",
+   "D": "A primeira hora depois do parto é o quarto estágio.",
+   "E": "Lacerações pequenas que não sangram nem sempre precisam de ponto. E faltou examinar a placenta."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-80": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A IV está errada: o limite de 2 horas começa em 153 mg/dL, e não em 155.",
+   "B": "A III está errada: o jejum começa em 92, e não em 90.",
+   "C": "A III e a IV têm valores errados.",
+   "D": "Certa. Jejum de 92 a 125 mg/dL fecha o diagnóstico, seja no exame inicial, seja no teste feito depois da 24ª semana.",
+   "E": "A II está certa, mas a IV traz 155 no lugar de 153."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-81": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Trata a infecção com a nitrofurantoína a cada 6 horas e, por ser o quarto episódio, mantém dose diária até perto do fim da gestação.",
+   "B": "O ciprofloxacino é evitado na gravidez.",
+   "C": "A cefalexina trata o episódio, mas faltaria a prevenção de novos.",
+   "D": "Também trata só o episódio, sem a prevenção.",
+   "E": "O intervalo recomendado aqui é de 6 horas, e não de 12."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-82": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Correta: primeira consulta, início do terceiro trimestre e parto.",
+   "B": "Correta: o teste de hepatite C é feito na primeira consulta.",
+   "C": "Correta: a coleta é feita da 35ª à 37ª semana, quando disponível.",
+   "D": "Correta: a sífilis segue o mesmo calendário do HIV e inclui o caso de aborto.",
+   "E": "Certa. É a incorreta: o protocolo não prevê teste de HIV no início do segundo trimestre como rotina."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-83": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A apendicite não explica o sofrimento do bebê e a distensão do útero.",
+   "B": "Certa. Três cesarianas, dor, agitação, batimentos lentos do bebê e distensão da parte baixa do útero indicam rotura, iminente ou já ocorrida.",
+   "C": "A desproporção impede a descida do bebê, mas não causa sozinha esse quadro agudo.",
+   "D": "A discinesia é contração irregular, sem esses sinais de gravidade.",
+   "E": "A pancreatite dá dor na parte alta do abdome."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-84": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A II foi considerada errada por incluir a pré-eclâmpsia, que não é complicação típica do excesso de líquido.",
+   "B": "A IV foi considerada errada por incluir a corioamnionite, que é infecção.",
+   "C": "A II e a IV trazem, cada uma, um item que não é complicação típica.",
+   "D": "Certa. O útero muito cheio dificulta a respiração, rompe a bolsa, antecipa o parto e pode descolar a placenta quando esvazia de repente.",
+   "E": "A III está certa, mas a II não."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-85": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Informar as gestantes e criar grupos de apoio são dois dos dez passos.",
+   "B": "A II está errada: o bebê deve mamar sempre que quiser, sem horário fixo.",
+   "C": "A II e a III são contrárias aos dez passos.",
+   "D": "A IV está certa, mas a II impõe horário.",
+   "E": "A III está errada: não se dão bicos nem chupetas a crianças amamentadas."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-86": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Correta: o útero comprime mais a veia do lado esquerdo.",
+   "B": "Correta: a trombose nas pernas é a forma mais comum.",
+   "C": "Correta: a cesariana de urgência aumenta bastante o risco.",
+   "D": "Certa. É a incorreta: todo parto, inclusive o vaginal, eleva o risco, que é maior no puerpério.",
+   "E": "Correta: ter tido trombose antes é o fator que mais pesa."
+  },
+  "em": "2026-12-28"
+ },
+ "dc20aadd62b6-89": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Faltam as duas vigilâncias, que fazem parte do SUS.",
+   "B": "Certa. Identificar o que condiciona a saúde é objetivo do SUS, e as vigilâncias e a saúde bucal estão entre as ações previstas na Lei 8.080.",
+   "C": "Faltam a I e a IV.",
+   "D": "Falta a saúde bucal, incluída na lei em 2023.",
+   "E": "Faltam a I e a II."
+  },
+  "em": "2026-12-28"
+ }
+}

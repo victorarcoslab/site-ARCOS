@@ -1,0 +1,992 @@
+{
+"v52-1": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "O caminho a é mais longo: sobe 2 quadras e depois tem de descer essas 2 de novo.",
+"B": "Certa. Os caminhos b e c só andam para a direita e para baixo: 10 + 6 = 16 quadras cada. O caminho a sobe 2, anda 10 e desce 8: 20 quadras.",
+"C": "b não é maior que c. Os degraus somam os mesmos 10 trechos para a direita e 6 para baixo.",
+"D": "c não é igual a a. O caminho c tem 16 quadras e o a tem 20.",
+"E": "b não é igual a a. O caminho b não faz desvio e tem 16 quadras."
+}
+},
+"v52-2": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "A reta é horizontal: y fica igual o tempo todo.",
+"B": "No segundo trecho o gráfico fica horizontal, e y para de diminuir.",
+"C": "Depois do ponto mais baixo, o gráfico volta a subir.",
+"D": "No começo o gráfico sobe até um pico.",
+"E": "Certa. Os três trechos descem. A inclinação muda, mas y diminui sempre que x aumenta."
+}
+},
+"v52-3": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "O número 2 é primo e é par.",
+"B": "Os números primos são infinitos, como já provou Euclides.",
+"C": "Para n = 3, 2³ + 1 = 9, que é divisível por 3.",
+"D": "Certa. Entre 24 e 36, só 29 e 31 são primos. Os outros têm divisores, como 25 = 5 · 5 e 33 = 3 · 11.",
+"E": "143 = 11 · 13. Tem outros divisores além de 1 e dele mesmo."
+}
+},
+"v52-4": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Conta metade de cada quadrado, mas o pentágono pega só um quarto de cada um.",
+"B": "Os triângulos somam um T inteiro, e não metade: é um terço de cada um dos três.",
+"C": "Certa. Dentro de cada triângulo fica 1/3 da sua área, e dentro de cada quadrado, 1/4. Somando: 3 · T/3 + 2 · Q/4 = T + Q/2.",
+"D": "É a parte de um só triângulo e um só quadrado. São três triângulos e dois quadrados.",
+"E": "Os quadrados estão certos (Q/2), mas falta contar os três triângulos: 3 · T/3 = T."
+}
+},
+"v52-5": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Soma 6 centavos ao preço, e não 6%.",
+"B": "Dá 0,9964 · P, um pouco menos que o preço antigo. E a taxa ainda seria descontada.",
+"C": "Multiplicar por 1,6 é aumentar 60%.",
+"D": "Certa. Depois da taxa sobram 94% de V, e isso tem de ser igual a P: 0,94 · V = P, ou seja, V = P/0,94.",
+"E": "É o que sobraria se o preço não mudasse. O novo preço tem de ser maior que P."
+}
+},
+"v52-6": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Se a diferença fosse 12, seriam 31 acertos e 19 erros: 155 − 38 = 117 pontos.",
+"B": "Certa. Com a acertos e 50 − a erros: 5a − 2(50 − a) = 124, 7a = 224 e a = 32. São 32 acertos e 18 erros: 32 − 18 = 14.",
+"C": "Se a diferença fosse 16, seriam 33 acertos e 17 erros: 165 − 34 = 131 pontos.",
+"D": "18 é a quantidade de erros, e não a diferença.",
+"E": "Se a diferença fosse 20, seriam 35 acertos e 15 erros: 175 − 30 = 145 pontos."
+}
+},
+"v52-7": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "60 cubos teriam volume de 432 cm³ cada um, e a aresta não seria um número natural.",
+"B": "72 cubos teriam 360 cm³ cada um. Nenhum número natural ao cubo dá 360.",
+"C": "80 cubos teriam 324 cm³ cada um, que não é cubo de um número natural.",
+"D": "96 cubos teriam 270 cm³ cada um, que não é cubo de um número natural.",
+"E": "Certa. A maior aresta possível é o MDC de 60, 24 e 18, que é 6 cm. São 10 · 4 · 3 = 120 cubos."
+}
+},
+"v52-8": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "Seriam números entre 10¹⁰ e 10¹¹. O total de códigos passa de 10¹⁴.",
+"B": "Seriam números entre 10¹¹ e 10¹², menos do que 26¹⁰.",
+"C": "Seriam números entre 10¹² e 10¹³, também abaixo do total.",
+"D": "Vai só até 10¹⁴, e o total passa um pouco disso: cerca de 141 trilhões.",
+"E": "Certa. São 26¹⁰ códigos. log 26 = log 2 + log 13 ≈ 0,301 + 1,114 = 1,415. Então 26¹⁰ ≈ 10¹⁴,15}, entre 10¹⁴ (100 trilhões) e 10¹⁵ (1 quatrilhão)."
+}
+},
+"v52-9": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. FC = 3 + 10 = 13. A altura CD é a do triângulo equilátero de lado 6: 3√3. Então DF² = 13² + (3√3)² = 169 + 27 = 196, e DF = 14.",
+"B": "15² = 225. A soma dos quadrados dos catetos dá 196.",
+"C": "16 é a medida de AC, e não de DF.",
+"D": "17² = 289, bem mais que 196.",
+"E": "18² = 324. Seria preciso um cateto muito maior que 13 e 3√3."
+}
+},
+"v52-10": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "É o resto do círculo, abaixo da reta. A origem, por exemplo, entraria: 0 − 0 ≤ 1.",
+"B": "x² + y² ≥ 1 descreve pontos de fora do círculo. A região está dentro.",
+"C": "Certa. A reta por (−1, 0) e (0, 1) é y = x + 1. A região está dentro do círculo (x² + y² ≤ 1) e acima da reta (y − x ≥ 1).",
+"D": "A reta y + x = 1 passa por (1, 0) e (0, 1). Essa região fica no primeiro quadrante.",
+"E": "Pega pontos de fora do círculo e usa uma reta que não é a da figura."
+}
+},
+"v52-11": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Os gráficos se cruzam se x² − x + c = 0 tem solução real. O discriminante, 1 − 4c, precisa ser maior ou igual a zero: c ≤ 1/4.",
+"B": "Inverte o sinal. Para c = 1, por exemplo, x² − x + 1 = 0 não tem solução.",
+"C": "Para c entre 1/4 e 1/2 os gráficos não se tocam. Com c = 1/2, o discriminante é −1.",
+"D": "Para c = 1/2 ou mais, o discriminante é negativo, e não há interseção.",
+"E": "Inclui valores como c = 1, em que a parábola fica toda acima da reta."
+}
+},
+"v52-12": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Com 8,0 cm o quadrado ainda não encosta na hipotenusa. Cabe um maior.",
+"B": "8,5 cm é menor que o máximo, que é 420/47, perto de 8,94 cm.",
+"C": "Certa. Por semelhança, (12 − x)/x = 12/35. Daí x = 12 · 35/(12 + 35) = 420/47 ≈ 8,94 cm.",
+"D": "9,5 cm já passa do limite de 8,94 cm, e o quadrado sairia do triângulo.",
+"E": "10 cm não cabe: a essa distância do ângulo reto, a altura do triângulo é de só uns 8,6 cm."
+}
+},
+"v52-13": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Conta só um dos trechos entre o Polo e o Equador. São dois, de 10.000 km cada um.",
+"B": "São só os dois trechos dos meridianos. Falta o caminho no Equador.",
+"C": "Certa. Do Polo ao Equador é 1/4 da volta: 10.000 km. No Equador, 45° é 1/8 da volta: 5.000 km. A volta ao Polo são mais 10.000 km. Total: 25.000 km.",
+"D": "Trata o trecho do Equador como 90°, com 10.000 km. São 45°, com 5.000 km.",
+"E": "Soma demais: os três trechos têm 10.000, 5.000 e 10.000 km."
+}
+},
+"v52-14": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Mercator mantém os ângulos, o que ajudava a navegação. A distorção é da geometria, e não um truque para encurtar o caminho.",
+"B": "Certa. Não há como passar uma superfície curva para o plano sem distorcer área, forma, ângulo ou distância.",
+"C": "Nenhuma tecnologia acaba com a distorção. A de Robinson também distorce, só que de modo mais equilibrado.",
+"D": "A de Gall-Peters sempre distorceu as formas. Ela preserva as áreas. E a Oceania e a Antártica já eram conhecidas antes.",
+"E": "Que a Terra é arredondada se sabe desde a Antiguidade. A distorção vem da passagem da curva para o plano."
+}
+},
+"v52-15": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "A SUDAM é de 1966, muito depois do Império. E os projetos agropecuários derrubaram a mata.",
+"B": "A Primeira República acabou em 1930. E a área em questão é a Amazônia, não a Mata Atlântica.",
+"C": "O Estado Novo (1937 a 1945) é anterior à SUDAM e criou a CLT, em vez de eliminar direitos trabalhistas.",
+"D": "Certa. A SUDAM e o Banco da Amazônia são de 1966. Os incentivos levaram grandes empresas à região, com grilagem, desmatamento e violência contra posseiros e indígenas.",
+"E": "A Nova República começa em 1985. E não houve reforma agrária massiva nem aumento da vegetação nativa."
+}
+},
+"v52-16": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Os BRICS eram Brasil, Rússia, Índia, China e África do Sul. Nenhum está em amarelo.",
+"B": "A OCDE reúne sobretudo países ricos, como os europeus, os Estados Unidos e o Japão.",
+"C": "Vários dos países em amarelo fazem parte da OMC, como Nigéria e Arábia Saudita.",
+"D": "Certa. São os 13 membros da Organização dos Países Exportadores de Petróleo em 2020.",
+"E": "A OTAN é uma aliança militar da América do Norte e da Europa. Nenhum desses países faz parte dela."
+}
+},
+"v52-17": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Maremotos são consequência de alguns terremotos no fundo do mar, e não a causa deles.",
+"B": "Certa. A energia se acumula e é liberada nas falhas geológicas. No Brasil, longe das bordas de placas, estudar esses tremores ajuda a conhecer as falhas antigas.",
+"C": "O tremor teve origem no próprio Recôncavo, na Bahia, e não na Bacia Amazônica.",
+"D": "Magnitude 4,6 é moderada e tem alcance local. Não chegaria à Serra Gaúcha. E não há divergência de placas ali.",
+"E": "Esses terremotos ocorrem na crosta, a poucos quilômetros de profundidade. Não exploram o núcleo da Terra."
+}
+},
+"v52-18": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. A Marcha para o Oeste é a expansão do território no século XIX. A revitalização de áreas centrais é a “renovação urbana” do fim do século XX.",
+"B": "A Independência é do século XVIII. E a suburbanização é a saída para os arredores, não a renovação do centro.",
+"C": "A Festa do Chá é de 1773. E o Vale do Silício é um polo de tecnologia, não uma renovação de área urbana antiga.",
+"D": "A Guerra de Secessão é do século XIX, mas foi uma guerra civil, e não uma expansão de fronteira. O muro separa países, não renova a cidade.",
+"E": "O chamado descobrimento é dos séculos XV e XVI. O gueto mostra a degradação, e não a renovação que o texto descreve."
+}
+},
+"v52-19": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "A Revolução Industrial e a lei Bill Aberdeen (1845) pertencem à fase da cidade industrial.",
+"B": "O <i>New Deal</i> é dos anos 1930. O contexto pedido é o da urbanização quase total, mais recente.",
+"C": "Certa. A zona crítica está perto dos 100% de urbanização. É o mundo atual, com neoliberalismo, finanças globais e a crise imobiliária de 2008.",
+"D": "A Revolução Agrária e o neocolonialismo são de fases anteriores. A quebra da Bolsa é de 1929.",
+"E": "O mercantilismo e a Paz de Vestfália (1648) são da época da cidade comercial."
+}
+},
+"v52-20": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "A disputa sobre vinhos não tem relação com o Acordo de Paris, citado na resolução europeia.",
+"B": "O PRONAF apoia a agricultura familiar e não era o motivo da resistência.",
+"C": "Sistemas agroflorestais são boas práticas ambientais. Não seriam motivo de recusa.",
+"D": "A resolução citada fala do Acordo de Paris, sobre o clima. Não trata da saída do Brasil da OMC.",
+"E": "Certa. O Acordo de Paris trata do clima. O aumento do desmatamento e das queimadas no Brasil levou países europeus a resistir à ratificação."
+}
+},
+"v52-21": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Aquífero é uma formação de rocha porosa ou fraturada que guarda água e a deixa circular. O Guarani abastece cidades e estâncias termais.",
+"B": "Aquíferos são reservatórios subterrâneos, e não superficiais, e não dependem de vulcões ou terremotos.",
+"C": "A água dos aquíferos é muito usada para abastecer cidades, a agricultura e a indústria.",
+"D": "Eles se formam pela infiltração da água nas rochas, e não pelo vento de hoje. E o país tem tecnologia para perfurar os poços.",
+"E": "Muitos aquíferos ficam em profundidades que os poços alcançam, tanto que são usados."
+}
+},
+"v52-22": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "A essa altitude o ar é muito seco e a neve quase não derrete.",
+"B": "No topo do Everest a precipitação é neve, e não chuva intensa.",
+"C": "Certa. Quanto maior a altitude, menor a temperatura e mais rarefeito o ar, com menos oxigênio disponível para respirar.",
+"D": "A duração do dia depende da latitude e da época do ano, e não da altitude.",
+"E": "É o contrário: a pressão atmosférica diminui com a altitude."
+}
+},
+"v52-23": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "Os pontos quase não aparecem no Pantanal e há registros bem acima de 500 m.",
+"B": "A concentração é na Mata Atlântica, e não na Caatinga.",
+"C": "A faixa leste do país é coberta pela Mata Atlântica, e não pelo Cerrado. E ela tem muitas serras.",
+"D": "Não há pontos na Amazônia no mapa.",
+"E": "Certa. Os pontos se concentram na Mata Atlântica, com alguns no Pampa, no Cerrado e na Caatinga, inclusive em áreas altas. Esse bioma é muito ameaçado pela ocupação."
+}
+},
+"v52-24": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Galhos tortuosos são típicos do Cerrado. Na passagem para a Mata Atlântica eles diminuem.",
+"B": "Na mata fechada há menos luz direta e mais folhas largas. As duas mudanças estão invertidas.",
+"C": "Certa. O Cerrado tem árvores tortuosas. Na Mata Atlântica, úmida e sombreada, predominam folhas largas, que captam mais luz.",
+"D": "Epífitas, como bromélias e orquídeas, aumentam na Mata Atlântica. Só a segunda parte está certa.",
+"E": "A primeira parte está certa, mas adaptações ao fogo são próprias do Cerrado e diminuem."
+}
+},
+"v52-25": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O plástico PET leva centenas de anos para se decompor, como o grupo Y. Por isso o melhor é reusar e reciclar.",
+"B": "Papel se decompõe em meses ou poucos anos, então é do grupo X. E queimar gera poluição.",
+"C": "PET é do grupo Y, porque demora séculos. No aterro ele ficaria acumulado.",
+"D": "A destinação está certa, mas papel é do grupo X, de decomposição rápida.",
+"E": "Vidro demora muito mais que 100 anos, então é do grupo Y. Ele não queima e pode ser reciclado."
+}
+},
+"v52-26": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Nos primeiros anos a imigração é menor que a emigração, mas a natalidade é maior que a mortalidade na mesma medida. A população não diminui.",
+"B": "O equilíbrio vale o tempo todo, e não só nos 5 primeiros anos.",
+"C": "A mortalidade sobe, mas a imigração sobe no mesmo ritmo e compensa.",
+"D": "Certa. A soma das entradas (imigração + natalidade) vai de 300 a 500. A das saídas (emigração + mortalidade) também vai de 300 a 500. Elas são iguais em todos os momentos.",
+"E": "No início, entradas e saídas já são iguais, 300 cada uma. A população não aumenta."
+}
+},
+"v52-27": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "O gene inserido protege contra insetos. Ele não torna o milho mais nutritivo.",
+"B": "A proteína Cry não muda o tempo de maturação dos grãos.",
+"C": "O milho é polinizado pelo vento, e a proteína não ajuda nisso.",
+"D": "A modificação não reduz a necessidade de água. E, com a lagarta controlada, usa-se menos inseticida, não mais.",
+"E": "Certa. Com menos lagartas, a colheita é maior. Mas as poucas lagartas resistentes sobrevivem e se reproduzem, e a resistência pode se espalhar por seleção natural."
+}
+},
+"v52-28": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "50% valeria se III.2 fosse portadora com certeza. Ela só tem 1/2 de chance de ser.",
+"B": "Certa. Só homens são afetados, filhos de mães sem a doença: é recessiva ligada ao X. II.2 é portadora, então III.2 tem 1/2 de chance de ser também. Se for, cada menino tem 1/2 de chance: 1/2 · 1/2 = 25%.",
+"C": "Se fosse ligada ao Y, o pai do afetado também seria afetado. I.1 e II.3 não são.",
+"D": "O padrão ligado ao X explica melhor que só os homens tenham a doença. E a chance de 75% não aparece em nenhum cruzamento desse tipo.",
+"E": "Na herança autossômica recessiva, III.3 também teria de ser portador, e nada indica isso. E mulheres também seriam afetadas."
+}
+},
+"v52-29": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. As cromátides-irmãs são cópias, então levam o mesmo alelo. São dois pares de cromossomos homólogos, A e a, B e b. E o envoltório nuclear já se desfez.",
+"B": "Cromátides-irmãs têm o mesmo alelo. A e a ficam em cromossomos homólogos, não no mesmo cromossomo.",
+"C": "A e B estão em cromossomos diferentes, segundo o enunciado. Não podem ficar na mesma posição de um só cromossomo.",
+"D": "Faltam os homólogos, e as cromátides-irmãs não poderiam ter alelos diferentes. Além disso, o núcleo ainda aparece com membrana.",
+"E": "Junta genes de cromossomos diferentes num só e mostra só dois cromossomos, em vez de quatro."
+}
+},
+"v52-30": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Mais CO₂ gera mais H⁺, e a água fica menos alcalina. O H⁺ se liga ao carbonato, sobra menos CO₃²⁻ para a reação (II), e o esqueleto de CaCO₃ dos corais se forma com dificuldade.",
+"B": "O processo (I) libera H⁺, então a alcalinidade diminui.",
+"C": "O H⁺ liberado muda a alcalinidade. É por essa mudança que as conchas são afetadas.",
+"D": "Com mais H⁺ o pH diminui, em vez de aumentar. E a reação (II) é prejudicada.",
+"E": "A alcalinidade não aumenta. E a fermentação por bactérias não tem relação com as reações dadas."
+}
+},
+"v52-31": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "A planta X tem sementes, e pteridófitas não têm. E Z, com flores e frutos, não é gimnosperma.",
+"B": "Certa. X tem semente sem fruto: gimnosperma. Y não tem semente: pteridófita. Z tem flor e fruto: angiosperma.",
+"C": "X tem sementes, então não é pteridófita. E Y não tem sementes, então não é gimnosperma.",
+"D": "X não tem flores nem frutos, então não é angiosperma.",
+"E": "Y não tem flores, nem sementes, nem frutos. Não pode ser angiosperma."
+}
+},
+"v52-32": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Com aromatase alta, a testosterona vira estradiol, hormônio feminino. O resultado são fêmeas.",
+"B": "O gene é transcrito de 28 a 30 °C, justamente quando a atividade da enzima é maior.",
+"C": "Certa. Nessa faixa a aromatase está muito ativa e converte testosterona em estradiol, o que leva à formação de fêmeas.",
+"D": "A 26 °C a aromatase quase não age. Sem estradiol, nascem sobretudo machos.",
+"E": "O estradiol é o produto da enzima. O que regula a atividade dela, segundo a figura, é a temperatura."
+}
+},
+"v52-33": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "O agente e o sintoma estão certos, mas não há vacina própria contra a gonorreia.",
+"B": "O HCV é um vírus, e não uma bactéria.",
+"C": "Não existe vacina contra o HIV.",
+"D": "O <i>Treponema pallidum</i> é uma bactéria, e não um verme.",
+"E": "Certa. O HPV é um vírus, causa verrugas genitais e pode ser prevenido por vacina, oferecida pelo SUS."
+}
+},
+"v52-34": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "A peste bubônica causa inchaço dos gânglios, os bubões, e não das gengivas.",
+"B": "Certa. Gengivas inchadas que apodrecem são o sinal típico da falta de vitamina C. Os marinheiros passavam meses sem frutas nem verduras frescas.",
+"C": "A malária causa febre e calafrios em ciclos. Não ataca as gengivas.",
+"D": "A varíola causa bolhas pelo corpo e febre.",
+"E": "A leishmaniose causa feridas na pele ou ataca órgãos internos. E o poema trata da viagem de Vasco da Gama, não da Amazônia."
+}
+},
+"v52-35": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "A mineração na Austrália só cresceu no século XIX, e não por causa da prata do século XVI.",
+"B": "O Império Asteca caiu com a conquista de 1521, antes da grande exploração da prata. E as minas ficavam no interior, não no litoral.",
+"C": "A prata fortaleceu o capital mercantil. O capitalismo industrial só viria séculos depois.",
+"D": "A prata chegou ao Oriente como moeda de comércio. Os africanos escravizados foram para o Caribe por causa do açúcar.",
+"E": "Certa. A prata de Potosí e do México virou moeda e circulou da Europa à China. Nas minas, o trabalho forçado, como a mita, desorganizou as comunidades indígenas."
+}
+},
+"v52-36": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto mostra que o tratado foi ultrapassado bem antes, com a ocupação do litoral e da Amazônia.",
+"B": "O ouro também foi decisivo. O texto dá peso igual ao ouro no oeste e às drogas do sertão na Amazônia.",
+"C": "Certa. O ouro levou os portugueses ao interior, mas as fronteiras só se fecharam com acordos como o do Acre, em 1903, na época do Barão do Rio Branco.",
+"D": "A economia colonial estava ligada à Europa pelo açúcar e pelo ouro, que chegava até a Inglaterra.",
+"E": "O tratado perdeu sentido pela ocupação das terras. Portugal e Espanha não viviam da indústria nesse período."
+}
+},
+"v52-37": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "O trabalho escravizado predominou até perto da Abolição, em 1888.",
+"B": "As relações com a Europa, sobretudo com a Inglaterra, eram as mais importantes.",
+"C": "O país não tinha indústria forte e estava longe de ser uma das maiores economias do mundo.",
+"D": "Certa. O Império vivia da exportação de café e outros produtos do campo e tomava empréstimos seguidos, principalmente de bancos ingleses.",
+"E": "O tráfico cresceu na primeira metade do século e só acabou em 1850. E não houve política ampla de alfabetização."
+}
+},
+"v52-38": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "A Cabanagem foi uma revolta interna, no Grão-Pará. Não foi uma disputa de fronteira.",
+"B": "A Segunda Revolução Industrial é da segunda metade do século XIX, depois da revolta.",
+"C": "Houve o contrário: as revoltas regenciais viraram guerras longas, reprimidas com força.",
+"D": "Os jesuítas tinham sido expulsos em 1759.",
+"E": "Certa. Pobres, indígenas, negros e mestiços se rebelaram no Pará e foram massacrados. Estimam-se dezenas de milhares de mortos na formação de um Estado que os excluía."
+}
+},
+"v52-39": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Rui Barbosa chama o maxixe de “a mais baixa” das danças e o compara com Wagner. Mostra como a elite republicana tomava a Europa como modelo de cultura.",
+"B": "O discurso não elogia, e sim condena a presença da música popular no palácio.",
+"C": "O texto não fala da guerra nem de uma política cultural nacionalista.",
+"D": "O programa pôs uma música popular no palácio, mas o modernismo só ganharia força na década de 1920.",
+"E": "O texto não apresenta a música como resposta à xenofobia. Mostra o escândalo da elite com ela."
+}
+},
+"v52-40": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Quem organizava as manifestações de massa e as brigas de rua era a SA. A SS era a guarda de elite de Hitler e, depois, comandou os campos.",
+"B": "Certa. Os Camisas Negras eram a milícia fascista italiana. Atacaram sindicatos, socialistas e opositores e apoiaram a Marcha sobre Roma, em 1922.",
+"C": "A SA perdeu poder em 1934, antes da guerra e das ocupações.",
+"D": "A Falange era um grupo fascista espanhol voltado sobretudo contra a esquerda e a República, e não contra os monarquistas, seus aliados na Guerra Civil.",
+"E": "As milícias de Salazar defendiam o regime e o império português, e não o contrário."
+}
+},
+"v52-41": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "Os personagens são da mitologia greco-romana, e não da doutrina cristã.",
+"B": "A figura central é Vênus, e não Maria. E o Renascimento valoriza o ser humano, com visão antropocêntrica.",
+"C": "A cena não trata do pecado original. O tema é a mitologia clássica.",
+"D": "O contraste forte de claro e escuro ligado às tensões religiosas é do Barroco, posterior.",
+"E": "Certa. A ilusão de profundidade é uma marca da pintura do Renascimento, e a questão a aponta como a razão correta entre as cinco."
+}
+},
+"v52-42": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Mooca (13,65) e Belenzinho (13,36) têm as maiores taxas. São bairros operários, com moradias coletivas cheias e água e esgoto precários.",
+"B": "O tipo de moradia faz diferença. Santa Cecília tem mais gente que Belenzinho e uma taxa bem menor (7,59 contra 13,36).",
+"C": "O Bom Retiro tem taxa alta (10,74), área baixa e habitação coletiva. Ele confirma a relação.",
+"D": "As taxas da Sé (6,40) e da Liberdade (6,14) são parecidas. E as condições dos dois distritos não eram iguais.",
+"E": "O impacto foi desigual: a taxa da Mooca é mais que o dobro da taxa da Consolação."
+}
+},
+"v52-43": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Em Atenas, a mulher livre era educada em casa para o lar. Não frequentava as escolas de filosofia.",
+"B": "Certa. As espartanas se exercitavam, podiam herdar terras e cuidavam dos bens enquanto os homens estavam na guerra. É essa influência que Aristóteles critica.",
+"C": "O Império de Alexandre não deu cidadania política às mulheres.",
+"D": "A Eclésia, assembleia de Atenas, era só para homens cidadãos.",
+"E": "As mulheres não faziam leis nem integravam conselhos em Tebas."
+}
+},
+"v52-44": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O texto fala em mão de obra mista e mudança aos poucos. A escravidão indígena continuou forte em regiões mais pobres, como São Paulo e o Norte.",
+"B": "Os africanos também morriam cedo, por causa do trabalho nos engenhos. O texto não diz que viviam mais.",
+"C": "Os dois comércios existiram ao mesmo tempo, como mostra a mão de obra mista.",
+"D": "O texto não limita o crédito aos africanos nem atribui isso à Igreja.",
+"E": "Povos indígenas também faziam prisioneiros de guerra. E a escravização indígena aconteceu em grande escala."
+}
+},
+"v52-45": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "I é falsa: no ponto mais alto, a velocidade vertical é nula, mas a aceleração é a da gravidade. II também é falsa.",
+"B": "I é falsa, pois a gravidade continua agindo. III é falsa, porque peso e normal agem no mesmo corpo.",
+"C": "II é falsa: com velocidade constante em linha reta, a força resultante é zero. III também é falsa.",
+"D": "As três têm erro. Nenhuma respeita as Leis de Newton.",
+"E": "Certa. No alto a aceleração é g. Em movimento reto e uniforme a resultante é nula. E um par ação e reação age em corpos diferentes, o que não ocorre com peso e normal no livro."
+}
+},
+"v52-46": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Em relação a A, os torques se anulam: F · cos θ · L = P · d. Só a parte vertical de F, F cos θ, gira o palito. Logo, F = P d/(L cos θ).",
+"B": "Usa sen θ, que dá a parte horizontal de F. Ela passa pela linha do palito e não gera torque em A.",
+"C": "Esquece as distâncias L e d, que são diferentes, e põe o cosseno no lugar errado.",
+"D": "Inverte L e d e deixa cos θ multiplicando. Da equação F cos θ L = P d, L e cos θ ficam embaixo.",
+"E": "Troca o cosseno pelo seno e inverte as distâncias."
+}
+},
+"v52-47": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "Um fio de 5 cm daria período de cerca de 0,4 s. No gráfico ele é de quase 1,4 s.",
+"B": "Com 10 cm, o período seria de 0,6 s, menos da metade do que se vê.",
+"C": "Certa. Há 6 oscilações entre 21,1 s e 29,4 s, e o período é de cerca de 1,4 s. De T = 2π√(L/g), L = g T²/(4π²) = 10 · 1,96/36 ≈ 0,54 m, perto de 50 cm.",
+"D": "Com 1 m, o período seria de cerca de 1,9 s.",
+"E": "Com 1,5 m, o período seria de cerca de 2,3 s."
+}
+},
+"v52-48": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "12 painéis dão 480 kWh. Com os 1.080 kWh da usina, somam 1.560 kWh, menos que 2.000.",
+"B": "Certa. A potência é 10 · 10 · 15 = 1.500 W. Em 720 horas são 1.080 kWh. Faltam 2.000 − 1.080 = 920 kWh, e 920/40 = 23 painéis.",
+"C": "30 painéis dariam 1.200 kWh. Passa do que falta, e a questão pede o mínimo.",
+"D": "45 painéis dariam 1.800 kWh, quase o consumo todo, sem contar a usina.",
+"E": "50 painéis seriam precisos se não houvesse a usina: 2.000/40."
+}
+},
+"v52-49": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "Com massa quatro vezes menor, a tensão cai, e a frequência seria f₁/2.",
+"B": "Com metade da massa, a frequência diminuiria, em vez de dobrar.",
+"C": "Com a mesma massa, a frequência não mudaria.",
+"D": "Com o dobro da massa, a frequência só aumentaria √2 vez, cerca de 1,41.",
+"E": "Certa. No primeiro harmônico v = 2Lf, então dobrar f é dobrar v. Como v é proporcional à raiz da tensão, a tensão, e com ela a massa, tem de ficar 4 vezes maior."
+}
+},
+"v52-50": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "A afirmação I está certa: o gás perde calor nas duas etapas.",
+"B": "Certa. Em BC o volume é fixo e a pressão cai: o gás esfria e libera calor. Em CA ele é comprimido sem mudar de temperatura, e o trabalho recebido sai como calor.",
+"C": "II é falsa: em BC o volume não muda, então o trabalho é zero.",
+"D": "III é falsa: CA é isotérmica, e a temperatura não muda.",
+"E": "I está certa, mas II não, porque não há trabalho em BC."
+}
+},
+"v52-51": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Uma lente divergente que recebe raios já abertos não os deixa paralelos. Deixar paralelo é efeito de lente convergente.",
+"B": "Certa. O míope usa lente divergente. Ela abre mais os raios, como se viessem de um ponto mais próximo, e o olho consegue formar a imagem na retina.",
+"C": "Os raios convergem ao passar pela lente, como numa lente convergente. Isso piora a miopia.",
+"D": "Mostra os raios fechando dentro da lente. A lente divergente só os abre.",
+"E": "Os raios saem da lente convergindo. No míope, a imagem ficaria ainda mais longe da retina."
+}
+},
+"v52-52": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Os elétrons fogem dos balões e saem das latas 1 e 3, que ficam positivas, e não neutras.",
+"B": "As latas 1 e 3 ficam positivas, mas os elétrons que saíram delas estão na lata 2, que fica negativa.",
+"C": "Está invertido. Os elétrons vão para o meio, então a lata 2 fica negativa.",
+"D": "Certa. Os balões negativos repelem os elétrons das pontas. Eles vão para a lata do meio, a mais distante dos dois: 1 e 3 ficam positivas, e 2, negativa. A soma continua zero.",
+"E": "A carga total do conjunto é zero, mas ela se separa entre as latas, que estão em contato."
+}
+},
+"v52-53": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Há só uma chave para as duas lâmpadas. Elas acendem sempre juntas.",
+"B": "Certa. As lâmpadas estão em paralelo, cada uma com a sua chave. Cada uma acende sozinha e recebe sempre a tensão toda da bateria.",
+"C": "Tudo está em série: com uma chave aberta, nenhuma acende. E as duas dividem a tensão.",
+"D": "Quando as duas acendem, ficam em série e dividem a tensão, e o brilho muda. E a segunda não acende sozinha.",
+"E": "O fio em paralelo desvia a corrente da segunda lâmpada, que não acende."
+}
+},
+"v52-54": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Na subida, o peso é contrário ao movimento, então seu trabalho é negativo. E a força elétrica é perpendicular ao deslocamento.",
+"B": "Certa. A esfera sobe e o peso aponta para baixo: trabalho −mgh. A força elétrica é horizontal, perpendicular ao movimento vertical: trabalho zero.",
+"C": "O peso realiza trabalho, porque a altura muda. Quem não realiza é a força elétrica.",
+"D": "O primeiro valor está certo, mas a força elétrica não tem componente na direção do movimento.",
+"E": "O sinal do primeiro está trocado: mgh positivo seria na descida."
+}
+},
+"v52-55": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "É menos do que o Sol perde em um segundo, que é cerca de 4 · 10⁹ kg.",
+"B": "Falta um fator de 10 bilhões. Esse valor equivale a menos de um ano de perda.",
+"C": "Certa. E = P · t = 4 · 10²⁶ · (5 · 10⁹ · 3 · 10⁷) = 6 · 10⁴³ J. De E = mc², m = 6 · 10⁴³/(9 · 10¹⁶) ≈ 7 · 10²⁶ kg, perto de 10²⁷ kg.",
+"D": "É mais do que a massa do próprio Sol, que é cerca de 2 · 10³⁰ kg.",
+"E": "Passa até da energia em joules (10⁴³). Falta dividir por c²."
+}
+},
+"v52-56": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto não fala em comparar as idades das estrelas.",
+"B": "O texto diz que a composição afeta “what types of planets form”, mas não menciona planetas rochosos nem elementos pesados.",
+"C": "Certa. “These numbers are crucial, because they affect (...) even how readily life might arise on other worlds.”",
+"D": "O texto fala em como as estrelas vivem e morrem, e não em aglomerados estelares.",
+"E": "Nuvens de gás aparecem só como lugar onde se mede a composição, com o Sol de referência."
+}
+},
+"v52-57": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto diz que não se sabe tudo sobre o Sol, mas “yardstick” não quer dizer mistério.",
+"B": "“Yardstick” não é uma estrutura. É uma régua, uma medida para comparar.",
+"C": "A palavra não indica um processo.",
+"D": "Não se trata de sistema. O texto explica logo depois: “a reference point”.",
+"E": "Certa. “Yardstick” é a vara de medir, um padrão de comparação. Ele completa: “we use the sun as a reference point”."
+}
+},
+"v52-58": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Os astrônomos julgam as estrelas “by seeing whether their chemical compositions match the sun’s”.",
+"B": "O critério é comparar estrelas com o Sol, e não selecionar galáxias.",
+"C": "O texto não fala em radiação nem em energia gravitacional.",
+"D": "Nêutrons, densidade e opacidade não aparecem no texto.",
+"E": "O texto não trata da atmosfera dos astros."
+}
+},
+"v52-59": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto não aponta falta de conhecimento técnico. Mostra jovens à vontade na internet.",
+"B": "Certa. A fama pode acabar de repente “because the audience gets bored, the platform’s algorithms change” ou porque a moda passa.",
+"C": "O texto não fala em falta de ética entre os usuários.",
+"D": "A qualidade das imagens não é comentada.",
+"E": "O texto não cita grupos com interesses em conflito."
+}
+},
+"v52-60": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "O texto não liga a imagem dos vagalumes a brigas de família.",
+"B": "Pessoas tímidas não são citadas.",
+"C": "Certa. As luzes surgem e se apagam “in an unpredictable, capricious display”: ninguém sabe o que vai viralizar.",
+"D": "A imagem não trata do funcionamento de grupos.",
+"E": "O texto diz que a maioria das vozes não vai além de uma rede pequena. Isso não é igualdade."
+}
+},
+"v52-61": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "As pessoas citadas são os donos da fazenda onde ele trabalha, não os familiares e amigos dele.",
+"B": "Criatividade não falta: “I got a head full of ideas”. O trabalho é que não deixa espaço para ela.",
+"C": "Certa. Ele tem a cabeça cheia de ideias, mas é obrigado a esfregar o chão, multado e humilhado. Por isso repete que não vai mais trabalhar ali.",
+"D": "Não há disputa com colegas. O pagamento baixo é só um dos abusos.",
+"E": "A fazenda é o lugar da opressão. A letra não reclama da distância da cidade."
+}
+},
+"v52-62": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "O primeiro provérbio critica a pressa, não elogia a esperteza. E o terceiro fala de esperança, não de foco.",
+"B": "Certa. 1: não conte com algo antes da hora (precipitação). 2: não morda a mão que o alimenta (ingratidão). 3: toda nuvem tem um lado prateado (esperança).",
+"C": "Observação, certeza e experiência não correspondem a nenhum dos três avisos.",
+"D": "O segundo provérbio fala de quem prejudica quem o ajuda, e não de harmonia.",
+"E": "O primeiro não trata de orgulho, e o terceiro é otimista, não teimoso."
+}
+},
+"v52-63": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "Não há proporção, como em “quanto mais”, entre tropeçar e cravar a adaga.",
+"B": "A ideia de causa existe, mas a de proporção, não.",
+"C": "O tropeço é a causa. A consequência é a adaga no peito, que está na outra oração.",
+"D": "“Ao tropeçar” não é a consequência de nada no trecho.",
+"E": "Certa. Equivale a “quando tropeçou” (tempo) e a “porque tropeçou” (causa)."
+}
+},
+"v52-64": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Na primeira frase, a vírgula separa um adjunto adverbial no início, e não marca verbo oculto.",
+"B": "Em “Aos estrangeiros, ofereceram iguarias”, o verbo está lá. A vírgula só destaca um termo antecipado.",
+"C": "“Nós, algodão” também marca verbo oculto, mas a segunda vírgula separa uma oração com “mas”, e não um adjunto.",
+"D": "Certa. Nas primeiras frases a vírgula marca o verbo que falta: “E depois [veio] o silêncio”, “Para meus amigos, [quero] o melhor”. Nas segundas, isola um adjunto adverbial no fim: “para sempre”, “cautelosamente”.",
+"E": "Na primeira frase, a vírgula separa uma explicação sobre o espetáculo. Na segunda, separa a fala do verbo “afirmou”."
+}
+},
+"v52-65": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "“Imóvel” é predicativo do sujeito “o palhaço”.",
+"B": "“Robin” é objeto direto de “sequestrar”.",
+"C": "Certa. “Que” retoma “a editora DC Comics” e é o sujeito de “impôs”. Em “decidiram e desenharam seus pais”, “seus pais” é o sujeito, posposto ao verbo.",
+"D": "Em “se rebelar”, o “se” é parte do verbo pronominal.",
+"E": "“Vivo” é predicativo do sujeito em “Continua vivo”."
+}
+},
+"v52-66": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "A frase vulgar é só o ponto de partida. O narrador reflete e duvida a partir dela.",
+"B": "Ele não imita quem domina. Julião Tavares, o rico, é justamente quem ele quer afastar.",
+"C": "Não há uma lei social que explique tudo. Ele está cheio de dúvidas sobre o que é verdade.",
+"D": "O narrador está ciumento e perturbado, longe da neutralidade.",
+"E": "Certa. Luís da Silva passa de um lado a outro: Marina seria inocente, o retirante também, “quem pode lá jurar que isto é assim ou assado?”. As opiniões são viradas do avesso."
+}
+},
+"v52-67": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. “Deleitura” mistura deleite e leitura, e “namorido”, namorado e marido. Como em “dramédia” (drama e comédia), partes das palavras se fundem num sentido novo.",
+"B": "“Passatempo” é composição de duas palavras inteiras, e “microvestido” tem um prefixo.",
+"C": "“Hidrelétrica” é composta com um radical grego, e “sabiamente” é formada com o sufixo “-mente”.",
+"D": "“Arenista” tem o sufixo “-ista”, e “girassol” junta duas palavras inteiras.",
+"E": "“Planalto” junta “plano” e “alto” numa composição já comum na língua, e “multicor” tem o elemento “multi-”."
+}
+},
+"v52-68": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. Só muda a pessoa, e o tempo fica igual: sois e ides (presente) viram são e vão. Podíeis e éreis (pretérito imperfeito) viram podiam e eram.",
+"B": "“Seriam” e “iriam” são do futuro do pretérito, e os originais estão no presente.",
+"C": "“Eram” e “foram” põem no passado o que está no presente.",
+"D": "“Poderiam” é futuro do pretérito. “Podíeis” é imperfeito, e corresponde a “podiam”.",
+"E": "“Eram” não corresponde a “sois”, que é presente. E “seriam” não corresponde a “éreis”."
+}
+},
+"v52-69": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "No poema tudo “se forma e transforma”. Não há um conteúdo fixo no passado.",
+"B": "Certa. As palavras são “de vento”, sem corpo. Mas viram madeira, degraus, corda e “um homem que se enforca”: levaram Tiradentes à morte.",
+"C": "O poema não fala de documentos antigos. A força das palavras está nos fatos que elas provocam.",
+"D": "O som não é descrito como ruidoso, e o sentido não é estável: “tudo se forma e transforma”.",
+"E": "O poema não diz que a poesia é irrefletida nem que o peso dos fatos foi justo. A morte aparece como tragédia."
+}
+},
+"v52-70": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "A canção está do lado de quem luta. Não resiste às ligas engajadas.",
+"B": "O tema é a falta de liberdade, e não um debate entre historiadores.",
+"C": "Certa. A canção é de 1973, no auge da repressão. A “voz do rei” representa o poder autoritário da época, e a voz que não se sufoca é a de quem resiste.",
+"D": "As liras de Marília aparecem como referência ao tempo da Inconfidência, não como alvo.",
+"E": "Esse é o contexto original de Tiradentes. A pergunta é sobre o “novo contexto”, o de 1973."
+}
+},
+"v52-71": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "A briga é pessoal, por causa de Ondina. O tribalismo é tema do livro, mas não é o motivo dessas falas.",
+"B": "Certa. Em I, o Comissário se sente traído porque Sem Medo não o ajudou a reatar com Ondina. Em II, pede perdão ao amigo ferido de morte em combate.",
+"C": "Em I ele acusa Sem Medo, e não Ondina. E em II o pedido de perdão vem com a morte do amigo, não com o fim do ciúme.",
+"D": "A palavra “homossexual” aparece como insulto dito com raiva. Não há revelação sobre a orientação de Sem Medo.",
+"E": "Religião não é o motivo da discussão entre os dois nesse trecho."
+}
+},
+"v52-72": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Paternalismo não é incompreensão, e desentendido não é inofensivo.",
+"B": "Desentendido não quer dizer ofendido. E a insistência não é mansa: ela incomoda o narrador.",
+"C": "Paternalismo não é ignorância. E “prejudicado” não tem relação com fingir que não entende.",
+"D": "Certa. O paternalismo é a condescendência de quem se acha superior. Historinha é invenção. Fazer-se de desentendido é fazer-se de bobo. E insistência bovina é a que não muda, cega.",
+"E": "Historinha está no sentido de coisa inventada, e não de entretenimento. E desentendido não é incapaz: ele finge."
+}
+},
+"v52-73": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "O livro não parte das lendas dos Krahô. O narrador diz que é “historinha” para despistar.",
+"B": "Certa. O narrador investiga a morte do antropólogo Buell Quain e quer ouvir os Krahô. Dizer que é só ficção esconde essa busca.",
+"C": "As condições de vida dos Krahô não são o foco da pesquisa dele.",
+"D": "Ele não quer registrar a cultura do povo, e sim apurar um fato do passado.",
+"E": "Ele não está ali para contar a própria vivência na aldeia, mas para saber o que aconteceu com Quain."
+}
+},
+"v52-74": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "Ele não sabe responder à pergunta, mas não desiste da investigação.",
+"B": "Quem intimida na cena é Leusipo. O narrador tenta agradar.",
+"C": "Ele tenta convencer com explicações, e não com ousadia nem força.",
+"D": "Não há identificação. O narrador chega a pensar em qual dos dois era o idiota.",
+"E": "Certa. Todas as explicações “eram inúteis”: Leusipo continua incrédulo e repete a pergunta, e o narrador se rende."
+}
+},
+"v52-75": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "O narrador diz que ele parecia admirar a água, “mas em verdade vos digo que pensava em outra coisa”.",
+"B": "O narrador fala na primeira pessoa, mas não é personagem: conta a história de fora.",
+"C": "Rubião não avalia com sobriedade. Está deslumbrado com a “sensação de propriedade”.",
+"D": "O ditado é usado para justificar um ganho com a morte de dois. O tom é irônico, não místico.",
+"E": "Certa. A morte da irmã e do amigo virou sorte para Rubião. A mesma inversão marca o livro: a sorte dele depois vira ruína e loucura."
+}
+},
+"v52-76": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. A poesia vira “pasto dos vulgares” e “nada resta” do que se escreve, “senão contentamento de escrever”. O poeta se recolhe, no “exílio das palavras”.",
+"B": "O tom é de melancolia e resignação, e não de inconformismo.",
+"C": "O poema não acredita que a poesia mude a realidade. O que se escreve se perde.",
+"D": "É o contrário: “nada resta, mesmo, do que escreves”, e o tempo “se evapora”.",
+"E": "O poema fala da falta de consolo. Não há conforto espiritual nem fuga pela imaginação."
+}
+},
+"v52-77": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. “Tomar” é usado pelo menino no sentido de ingerir remédio. Mafalda usa outro sentido, “tomar distância”, e surpreende.",
+"B": "Antonímia é oposição de sentido, como bom e mau. Aqui é a mesma palavra com dois sentidos.",
+"C": "O som das palavras não cria o humor.",
+"D": "Não há palavra nova na tirinha.",
+"E": "A forma da palavra não é estranha. O que muda é o sentido."
+}
+},
+"v52-78": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "O poema opõe o branco do cristal e o pardo do mascavo. Não nega que sejam diferentes.",
+"B": "Não se fala em espécies de cana. A diferença vem do processamento.",
+"C": "Certa. Na usina ou no banguê, a cana nasce “em mãos de barro de gente agricultura”. O trabalhador do campo está na base das duas.",
+"D": "“Pré-infância” é do açúcar, ou seja, a cana. Não é uma denúncia de trabalho de crianças.",
+"E": "“Quer inverno ou verão” diz que isso acontece em qualquer estação, e não que ela define o tipo de açúcar."
+}
+},
+"v52-79": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "O pronome retoma algo já dito: a brancura do verso anterior.",
+"B": "O que dura pouco não é a usina, e sim a brancura do açúcar que ela faz.",
+"C": "A troca mudaria o sentido: o açúcar não some, só deixa de ser branco.",
+"D": "Certa. O poema fala de quanto dura a brancura do açúcar cristal, que é “instável”.",
+"E": "“Censura” só aparece no verso 10, depois, e fala da capacidade do cristal de esconder o mascavo."
+}
+},
+"v52-80": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "No xarope o açúcar está dissolvido. O que evapora é a água, e não o sólido, então o termo não é usado no sentido químico correto.",
+"B": "O melaço também não sublima. Ele é o líquido que sobra e sai na centrifugação.",
+"C": "Certa. Sublimar, em química, é passar direto de sólido a gás. Isso não acontece aqui: a água evapora, o açúcar cristaliza e é separado na centrífuga. O verbo tem o sentido de tornar mais puro.",
+"D": "O açúcar já existe no xarope. É separação física, e não reação química.",
+"E": "O açúcar não vira vapor no cozimento. Com calor demais ele carameliza."
+}
+},
+"v52-81": {
+"resposta": "A",
+"em": "2026-12-29",
+"motivos": {
+"A": "Certa. O hidrogênio aparece na coluna 1, mas é um ametal e compartilha elétrons. Os outros são metais alcalinos e formam ligação iônica.",
+"B": "Todos os metais alcalinos podem ser obtidos na forma metálica, e não só o sódio.",
+"C": "O raio aumenta para baixo na família. O do potássio é menor que o do rubídio e o do césio.",
+"D": "O césio é da família 1, como os outros, e forma cátion +1.",
+"E": "O frâncio tem raio grande, um dos maiores. E todos os metais alcalinos reagem com a água."
+}
+},
+"v52-82": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "Com ácido mais forte, todos foram mais corroídos. No paládio, por exemplo, a taxa passou de menos de 2 para 26.",
+"B": "Esses três já tinham as maiores taxas no ácido fraco. O esperado é que a corrosão no ácido forte seja ainda mais rápida.",
+"C": "A ordem está quase toda ao contrário. O ouro teve a maior corrosão, então protege menos.",
+"D": "Certa. Pd, Rh, Pt e Ru têm as menores taxas nas duas concentrações. Cobre (470) e ouro (1050) ficaram piores até que o titânio puro (460).",
+"E": "O titânio puro foi muito corroído, 3950 no ácido a 10%. Com paládio, a taxa caiu para 26."
+}
+},
+"v52-83": {
+"resposta": "C",
+"em": "2026-12-29",
+"motivos": {
+"A": "O número de carbonos não muda: são 6 na frutose e 6 no HMF. Não sai CH₂.",
+"B": "Perder só OH⁻ deixaria espécies com carga. As estruturas são neutras.",
+"C": "Certa. Em cada etapa sai um OH e um H, e se forma mais uma ligação dupla. A conta fecha: C₆H₁₂O₆ − 3 H₂O = C₆H₆O₃, o HMF. Uma água saiu na primeira etapa, e as outras duas são I e II.",
+"D": "Não há perda de carbono nem de carga no esquema.",
+"E": "As duas perdas são do mesmo tipo. Se uma fosse de OH⁻, sobraria carga no produto."
+}
+},
+"v52-84": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "O teor é de 50,4 mg/kg, acima do limite de 40 mg/kg para mel de mesa.",
+"B": "Certa. 0,2 mmol · 126 g/mol = 25,2 mg em 500 g, ou 50,4 mg/kg. Passa dos 40 do mel de mesa, mas fica abaixo dos 60 do uso industrial.",
+"C": "Pela norma internacional, o limite é 80 mg/kg. O mel poderia ser usado.",
+"D": "O uso industrial é permitido no Brasil até 60 mg/kg, e o mel tem 50,4.",
+"E": "50,4 mg/kg está abaixo do limite industrial brasileiro (60) e do internacional (80)."
+}
+},
+"v52-85": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "Na combustão, as moléculas se quebram e formam CO₂ e H₂O, moléculas pequenas. Não há cadeias.",
+"B": "Certa. As unidades pequenas dos dois tipos vão se ligando e formam cadeias longas e ramificadas: monômeros que viram um polímero.",
+"C": "Na fusão, a estrutura organizada se desfaz. A figura mostra o contrário, partículas soltas que se ligam.",
+"D": "Água pura tem um só tipo de molécula. A figura tem dois.",
+"E": "Anéis aromáticos são pequenos, de seis átomos. A figura mostra uma rede grande e irregular."
+}
+},
+"v52-86": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "I é falsa: a linha 2 é a respiração celular, que gasta glicose e oxigênio e produz CO₂ e ATP. A fotossíntese é o inverso.",
+"B": "Certa. Na linha 6 o ferro passa de 0 a +3 e o oxigênio, de 0 a −2: é a ferrugem. I e III são falsas.",
+"C": "I troca respiração por fotossíntese. III troca os modelos: a figura é a do elétron em torno do núcleo.",
+"D": "II está certa, mas III não. A figura mostra um núcleo com o elétron caindo em espiral, a falha do modelo de Rutherford, e não a esfera de Thomson.",
+"E": "Só II está certa. I e III têm erros."
+}
+},
+"v52-87": {
+"resposta": "D",
+"em": "2026-12-29",
+"motivos": {
+"A": "O K₂SO₄ não tem cloreto, então a cor não muda no ensaio 5. E o NaCl, que é solúvel, muda.",
+"B": "No ensaio 5 não há cloreto. O sulfato, como mostra o ensaio 3, deixa a solução vermelha.",
+"C": "O AgCl quase não se dissolve (1,9 · 10⁻⁴ g). Ele é ainda menos solúvel que o CuCl, que não mudou a cor.",
+"D": "Certa. Só o cloreto dissolvido leva o equilíbrio para o azul. O K₂SO₄ não tem cloreto, o AgCl é insolúvel, e o NaCl é bem solúvel, como o KCl.",
+"E": "Está invertido nos ensaios 6 e 7: o AgCl não libera cloreto suficiente, e o NaCl libera muito."
+}
+},
+"v52-88": {
+"resposta": "E",
+"em": "2026-12-29",
+"motivos": {
+"A": "É um aminoácido, mas a amida está ligada direto ao carbono da amina. Falta o CH₂ que aparece no Composto 2.",
+"B": "Tem uma imina e um aldeído no lugar da amina e do ácido. Não é um aminoácido e não liberaria CO₂ desse modo.",
+"C": "Não tem amina nem ácido carboxílico. Não é um aminoácido.",
+"D": "É uma diamida, sem amina livre nem ácido carboxílico para sair como CO₂.",
+"E": "Certa. Na glicina, o COOH sai como CO₂ e o NH₂ vira N=C. Fazendo o caminho inverso no Composto 2, o carbono ligado ao N tinha NH₂ e COOH: é a asparagina, H₂N–CO–CH₂–CH(NH₂)–COOH."
+}
+},
+"v52-89": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "A molécula de água é a mesma nas duas. O que muda é a quantidade de sais dissolvidos.",
+"B": "Certa. Os íons do sal prendem moléculas de água e deixam as partes apolares menos solúveis, o que as leva para as bolhas. Na água doce, com pouco sal, elas ficam mais dissolvidas e aderem menos ao ar.",
+"C": "Água doce não quer dizer água com açúcar. É água com poucos sais.",
+"D": "O aparelho separa a matéria por afinidade com as bolhas, e não por reação química. E o rendimento é maior na água salgada.",
+"E": "Partes apolares não têm afinidade com íons. E, se a interação com as bolhas fosse menor no mar, o rendimento lá seria menor."
+}
+},
+"v52-90": {
+"resposta": "B",
+"em": "2026-12-29",
+"motivos": {
+"A": "A destilação passa pelo estado de vapor. O transporte é pelo ar, e não pelas correntes marinhas.",
+"B": "Certa. É como na destilação: a substância volátil evapora onde é quente, viaja como vapor e condensa onde é frio.",
+"C": "Destilar não muda a molécula nem a torna mais resistente. A resistência já é própria desses compostos.",
+"D": "Os organoclorados são pouco polares e não têm afinidade especial com o gelo. Eles se acumulam por causa do frio.",
+"E": "Eles são hidrofóbicos, e não hidrofílicos. E condensam nas regiões frias, não nas quentes."
+}
+}
+}

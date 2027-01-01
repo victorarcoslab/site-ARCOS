@@ -1,0 +1,145 @@
+{
+ "v65-1": {
+  "resposta": "E",
+  "motivos": {
+   "A": "3 é a diferença entre os valores de pH. Cada unidade de pH vale 10 vezes.",
+   "B": "Três unidades são 10 · 10 · 10, e não 3 · 100.",
+   "C": "100 vezes corresponde a duas unidades de pH. Aqui são três.",
+   "D": "São 1000 vezes. E, quando o pH sobe, a [H⁺] diminui.",
+   "E": "Certa. Com pH 5, a [H⁺] é 10⁻⁵. Com pH 8, é 10⁻⁸. Ela diminui 1000 vezes."
+  },
+  "em": "2026-12-28"
+ },
+ "v65-2": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A rutina tem mais de três funções oxigenadas: fenol, álcool, éter e cetona.",
+   "B": "Certa. Só a II está correta. Nas unidades de açúcar há carbonos ligados a quatro grupos diferentes.",
+   "C": "A parte destacada é um anel benzênico. Nele não há isomeria cis-trans.",
+   "D": "A II está correta, mas a I não. São mais de três funções oxigenadas.",
+   "E": "A II está correta, mas a III não. O anel benzênico não tem essa isomeria."
+  },
+  "em": "2026-12-28"
+ },
+ "v65-10": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O B-13 tem 8 nêutrons e massa 13. Precisa ter massa 12.",
+   "B": "O N-12 tem massa 12, mas só 5 nêutrons. Precisa ter 7.",
+   "C": "Certa. Isóbaro do C-12: massa 12. Isótono do C-13: 7 nêutrons. São 5 prótons, que é o boro.",
+   "D": "O N-13 tem massa 13 e 6 nêutrons.",
+   "E": "O N-14 tem 7 nêutrons, mas massa 14."
+  },
+  "em": "2026-12-28"
+ },
+ "v65-11": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O estroma é o interior do cloroplasto. Ele não se fecha. Quem se fecha é o estômato.",
+   "B": "No calor seco, os estômatos se fecham, e não se abrem.",
+   "C": "O estroma não se abre. E abrir a folha aumentaria a perda de água.",
+   "D": "Certa. A planta fecha os estômatos para não perder água. Com isso entra menos CO₂, e o ciclo de Calvin diminui.",
+   "E": "A quebra da água ocorre com a luz, dentro do cloroplasto. O que falta é o CO₂."
+  },
+  "em": "2026-12-28"
+ },
+ "v65-12": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A planta de dia curto precisa de menos de 13,5 horas de luz. E a escuridão não inibe a floração.",
+   "B": "Certa. Ela floresce quando a luz dura menos de 13,5 horas. No viveiro, o escuro artificial fez isso. Em casa, o dia longo de verão a impediu.",
+   "C": "As flores já estavam abertas no viveiro. E os dias longos inibem a floração, e não a induzem.",
+   "D": "Os botões não abriram. As noites curtas inibiram a floração.",
+   "E": "As mantas diminuem a luz e forçam a floração. Não a inibem."
+  },
+  "em": "2026-12-28"
+ },
+ "v65-13": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O pigmento é das algas que vivem no coral, e não do cnidário.",
+   "B": "As algas não são parasitas. Elas vivem em mutualismo com o coral.",
+   "C": "O calor não faz as algas se multiplicarem. O coral as expulsa.",
+   "D": "Quem faz fotossíntese são as algas, e não os cnidários.",
+   "E": "Certa. Com a água quente, o coral expulsa as algas. Perde a cor e boa parte do alimento."
+  },
+  "em": "2026-12-28"
+ },
+ "v65-14": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O mecanismo age antes da fecundação. As espécies nem chegam a se cruzar.",
+   "B": "As duas vivem nos mesmos lugares e voam no mesmo período.",
+   "C": "Certa. Cada espécie tem seu sinal de luz. É uma diferença de comportamento, ou etológica.",
+   "D": "“Azigótico” não é um tipo de isolamento reprodutivo.",
+   "E": "Os habitats são similares. Não é isso que separa as espécies."
+  },
+  "em": "2026-12-28"
+ },
+ "v65-15": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A I é falsa: as células beta produzem insulina, e não glucagon. A II também é falsa.",
+   "B": "A II é falsa: os leucócitos produzem anticorpos, e não antígenos.",
+   "C": "A III está correta, mas a II não.",
+   "D": "Certa. Só a III está correta. Sem células beta, falta insulina, e a pessoa precisa recebê-la.",
+   "E": "A I e a II são falsas."
+  },
+  "em": "2026-12-28"
+ },
+ "v65-16": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto sugere que o T. rex era endotérmico. Aves e mamíferos também são.",
+   "B": "Jacarés e crocodilos dependem do calor do ambiente.",
+   "C": "Os elefantes são mamíferos. Eles usam o metabolismo para manter a temperatura.",
+   "D": "Os crocodilianos atuais não têm “sangue quente”.",
+   "E": "Certa. O crocodilo não gasta energia para se manter quente. A pessoa gasta o tempo todo."
+  },
+  "em": "2026-12-28"
+ },
+ "v65-17": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Sem o citocromo, a célula não usa o oxigênio. O efeito lembra o de um lugar com pouco oxigênio.",
+   "B": "A produção de ácido lático aumenta, porque a célula passa a fazer fermentação.",
+   "C": "O problema não é o uso de proteínas. É a parada da cadeia respiratória.",
+   "D": "Usar o glicogênio do fígado é o que ocorre no jejum. Não causa esses sintomas.",
+   "E": "Muito piruvato, por si, não descreve a falta de respiração celular."
+  },
+  "em": "2026-12-28"
+ },
+ "v65-18": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O sistema digestório da minhoca é completo, com boca e ânus.",
+   "B": "A reprodução é sexuada, com troca de espermatozoides.",
+   "C": "A minhoca respira pela pele, e não por brânquias.",
+   "D": "O sistema circulatório é fechado, e ela não tem pulmões.",
+   "E": "Certa. A minhoca respira pela pele, tem o corpo em anéis e simetria bilateral, e sua reprodução é sexuada."
+  },
+  "em": "2026-12-28"
+ },
+ "v65-19": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A clorofila absorve muito a luz azul e pouco a verde. A azul é mais eficiente.",
+   "B": "Os maiores picos do gráfico estão no violeta e no azul, e não no vermelho.",
+   "C": "Certa. Entre 500 e 600 nm a clorofila quase não absorve luz. A verde é a menos aproveitada.",
+   "D": "A temperatura não muda as cores que a clorofila absorve. Verde e amarelo continuam pouco eficientes.",
+   "E": "A 35 °C a taxa é alta, mas a planta ainda depende da luz que consegue absorver."
+  },
+  "em": "2026-12-28"
+ },
+ "v65-20": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A segunda planta, WwYy, teria fruto branco. Ela tem um alelo W.",
+   "B": "WWYy × wwYY daria só frutos brancos: todos teriam um W.",
+   "C": "A segunda planta, WwYY, teria fruto branco, e não amarelo.",
+   "D": "Certa. Wwyy é branca e wwYy é amarela. Metade dos filhos recebe W e fica branca. A outra metade tem pigmento.",
+   "E": "A segunda planta, wwyy, teria fruto verde, e não amarelo."
+  },
+  "em": "2026-12-28"
+ }
+}

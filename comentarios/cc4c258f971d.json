@@ -1,0 +1,554 @@
+{
+ "cc4c258f971d-51": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. É o que pede a Carta de Veneza: tudo o que se faz na obra deve ficar registrado em relatórios, desenhos e fotos.",
+   "E": "Errada. O registro não é um extra. Sem ele, ninguém saberia depois o que é original e o que foi refeito."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-52": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O bem tombado também precisa de segurança contra incêndio, mas nem toda escada ou rampa tem de seguir a norma nova.",
+   "E": "Certa. O item é falso ao incluir até as escadas fora da rota de fuga. Isso poderia destruir partes de valor histórico."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-53": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A Carta de Veneza manda respeitar as contribuições de todas as épocas. A unidade de estilo não é a meta.",
+   "E": "Certa. O item é falso. Igualar tudo apagaria parte da história do edifício."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-54": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. As partes novas devem combinar com o conjunto, mas precisam se distinguir das originais.",
+   "E": "Certa. O item é falso no \"não se distinga\". Parecer antigo sem ser falsifica o documento histórico."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-55": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O estudo de viabilidade do empreendimento faz parte da fase de preparação, antes de começar os projetos.",
+   "E": "Certa. O item é falso porque põe o estudo na fase errada. Primeiro se vê se vale a pena, depois se projeta."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-56": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O \"as built\" registra o que foi de fato construído e também passa pela anuência do cliente.",
+   "E": "Certa. O item é falso em \"dispensa a anuência\". O dono precisa conferir o documento que vai usar no futuro."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-57": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O memorial completa os desenhos com texto: atividades, especificações e métodos da obra.",
+   "E": "Errada. A definição segue a da NBR 16636-1, e exige profissional habilitado e acordo com o projeto."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-58": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Análise técnica e econômico-financeira é do estudo de viabilidade do empreendimento. O arquitetônico testa soluções de projeto.",
+   "E": "Certa. O item é falso porque troca os dois estudos, que têm nomes parecidos."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-59": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Na axonometria, as hachuras dos planos paralelos aos de coordenadas seguem a direção dos eixos projetados, e não a perpendicular.",
+   "E": "Certa. O item é falso na posição da hachura. A regra, de fato, não muda conforme a ferramenta usada."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-60": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Na isométrica, os três eixos usam a mesma escala. Além disso, ela é ortogonal, e não oblíqua.",
+   "E": "Certa. O item é falso. Duas escalas iguais e uma diferente são da axonometria dimétrica."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-61": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. No primeiro diedro, o objeto fica entre quem olha e o plano em que se desenha.",
+   "E": "Errada. Se o plano ficasse entre o observador e o objeto, seria o terceiro diedro."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-62": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O plano de Lucio Costa divide a cidade em setores, depois explicados pelas quatro escalas.",
+   "E": "Errada. As escalas são essas: monumental, residencial, gregária e bucólica. A autoria também está correta."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-63": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A casa que Warchavchik fez para morar, em São Paulo, no fim dos anos 1920, é tida como a primeira casa moderna do país.",
+   "E": "Errada. O começo não foi em prédio público. A sede do Ministério da Educação só veio na década seguinte."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-64": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O concurso foi vencido por Archimedes Memória. O ministro não quis o projeto e chamou Lucio Costa depois.",
+   "E": "Certa. O item é falso. Lucio Costa chefiou a equipe que fez o prédio, mas não venceu o concurso."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-65": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Na usina ocorre a geração. Depois vem a transmissão, e a distribuição começa na subestação da cidade.",
+   "E": "Certa. O item é falso porque trata como distribuição todo o caminho da energia."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-66": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O sistema capta, trata, guarda e distribui. Tudo para que a água potável chegue às pessoas.",
+   "E": "Errada. Captar e tratar são meios. O objetivo final é mesmo a entrega de água boa para beber."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-67": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Boas vias, energia, água e comunicação reduzem custos e atraem empresas.",
+   "E": "Errada. A infraestrutura pesa na decisão de investir. Cidade mal servida afasta negócios."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-68": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Depois de lançar o asfalto, ainda é preciso compactar a camada e fazer a sinalização.",
+   "E": "Certa. O item é falso em \"última etapa\". Asfalto fresco sem compactar se deforma logo."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-69": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A sinalização pode seguir padrões gerais, mas precisa considerar a cidade, sua gente e sua paisagem.",
+   "E": "Certa. O item é falso em \"dispensam aspectos locais\". Uma placa mal adaptada não informa bem."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-70": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. As metas são mundiais, mas cada lugar tem clima, recursos e cultura próprios.",
+   "E": "Certa. O item é falso em \"independentemente das diferenças regionais\". A solução precisa ser adaptada."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-71": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A Agenda Habitat vale para todos os assentamentos humanos, das vilas às metrópoles.",
+   "E": "Certa. O item é falso porque limita a agenda às cidades grandes e densas."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-72": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A Habitat II defende moradia adequada para todos, mas com parceria entre governo, comunidade e setor privado.",
+   "E": "Certa. O item é falso ao excluir o mercado. O papel do Estado ali é facilitar, e não fazer tudo sozinho."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-73": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O art. 2º, § 6º, da Lei 6.766 pede também vias de circulação e escoamento das águas pluviais.",
+   "E": "Certa. O item é falso porque reduz a três uma lista que tem mais itens."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-74": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O desmembramento aproveita as ruas que já existem. Abrir ou ampliar vias é próprio do loteamento.",
+   "E": "Certa. O item é falso, e a renda de quem vai morar ali não muda essa definição."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-75": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O estudo é exigido pelo risco de grande dano ambiental, e não pelo tamanho da cidade.",
+   "E": "Certa. O item é falso. Uma mina ou barragem em área rural também pode precisar de EIA e RIMA."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-76": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. É a definição do art. 1º da Resolução CONAMA 1/1986, com os mesmos cinco pontos.",
+   "E": "Errada. O conceito não trata só da natureza. Inclui saúde, bem-estar, economia e paisagem."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-77": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "C": "Certa. A distância horizontal é sempre positiva, então o sinal vem da diferença de nível. Positiva, o segundo ponto está mais alto e o terreno sobe. Negativa, ele desce.",
+   "E": "Errada. Não há inversão no item: subir é diferença positiva, e descer é diferença negativa."
+  }
+ },
+ "cc4c258f971d-78": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A poligonal aberta é a menos confiável, pois não volta a um ponto conhecido para conferir o erro.",
+   "E": "Certa. O item é falso. Os erros angular e linear são calculados nas poligonais fechadas e nas enquadradas."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-79": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A planimetria trata das posições no plano, e a altimetria, das alturas em relação a uma referência.",
+   "E": "Errada. As duas partes do levantamento estão bem separadas. Juntas, formam a planialtimetria."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-80": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O parque é maior que a praça e o jardim, tem função ecológica e serve ao lazer.",
+   "E": "Errada. O tamanho e os atributos naturais são justamente o que diferencia o parque de outras áreas verdes."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-81": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A praça é espaço público de convívio, mas não precisa ter árvores. Muitas praças históricas eram secas, só com piso.",
+   "E": "Certa. O item é falso em \"arborizados e tratados paisagisticamente\". Isso não faz parte da definição histórica."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-82": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A ergonomia adapta o espaço às pessoas, do início do projeto até o móvel, a cor e a luz.",
+   "E": "Errada. Ela não se limita à cadeira ou à mesa. Medidas, materiais e iluminação também afetam o conforto."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-83": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A ergonomia é um campo de estudo que adapta o trabalho às pessoas, para dar saúde, conforto e segurança.",
+   "E": "Certa. O item é falso. O bom desempenho pode vir como resultado, mas o lucro não é a definição."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-84": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A direta vai ao ponto, a indireta rebate em teto ou parede, e a difusa atravessa um material que a espalha.",
+   "E": "Errada. Os três tipos estão descritos corretamente, com exemplos que combinam."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-86": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O vidro comum deixa passar quase toda a radiação solar. O calor entra e fica preso, como em uma estufa.",
+   "E": "Certa. O item é falso. Em clima equatorial, grandes panos de vidro aumentam o gasto com ar-condicionado."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-87": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A altura solar é o ângulo entre o Sol e o horizonte. O azimute é o ângulo da projeção do Sol com o norte.",
+   "E": "Certa. O item é falso porque troca as duas definições."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-88": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. É a lei da massa: superfície mais pesada vibra menos e deixa passar menos som.",
+   "E": "Errada. O item fala \"em termos gerais\". O vidro mais grosso, de fato, costuma isolar melhor."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-89": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A madeira laminada colada é muito resistente e é usada em pilares, vigas e grandes coberturas.",
+   "E": "Certa. O item é falso. Colar camadas reduz os defeitos da madeira e permite peças grandes."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-90": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A figura III mostra cisalhamento: duas forças opostas fazem as partes deslizarem. Torção seria girar a peça.",
+   "E": "Certa. O item é falso só na figura III. Tração, compressão e flexão estão corretas."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-91": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Os dois têm aço. No protendido, os cabos são esticados e comprimem o concreto, que assim resiste melhor à tração.",
+   "E": "Errada. A protensão não troca o aço por outro material. Ela o usa de forma ativa, já tracionado."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-92": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A NBR 9077 fixa em 10% o máximo para rampas externas, ou seja, 1 m de altura a cada 10 m.",
+   "E": "Errada. O valor é o da norma, e a proporção 1:10 equivale aos 10%."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-93": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Na norma é o contrário: na classe X o fogo se propaga com facilidade, e na Z, com dificuldade.",
+   "E": "Certa. O item é falso porque troca X por Z. Só a classe Y, de resistência média, está certa."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-94": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O edifício reúne a base, a estrutura, o fechamento, a cobertura e as instalações.",
+   "E": "Errada. As instalações também são elementos do edifício. Sem elas, ele não funciona."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-95": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A treliça é rígida no seu próprio plano, mas fraca para forças de lado. Por isso, precisa de contraventamento.",
+   "E": "Certa. O item é falso. Sem travamento, a treliça pode tombar com o vento."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-96": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Na figura, a inclinação é o próprio ângulo α, calculado por arctg(2h/l). A tangente é só o meio de achá-lo.",
+   "E": "Certa. O item é falso porque confunde o ângulo com a tangente dele."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-97": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O piso elevado pode ter travessas que ligam os pedestais ou placas que se travam entre si.",
+   "E": "Errada. São os dois sistemas usuais, e a escolha depende da carga e da altura do piso."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-98": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Os nomes da figura estão trocados. As peças finas sob as telhas são ripas, elas se apoiam nos caibros, e estes, nas terças.",
+   "E": "Certa. O item é falso na identificação. As três peças citadas formam mesmo a trama do telhado."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-99": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A NBR 9050 pede afastamento mínimo de 40 mm e diâmetro entre 30 mm e 45 mm.",
+   "E": "Certa. O item é falso nas medidas. Um corrimão de 60 mm a 80 mm seria grosso demais para a mão."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-100": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. As escadas são calculadas pelo pavimento com mais pessoas, e não pelo de maior área ou menor altura.",
+   "E": "Certa. O item é falso. O que importa na fuga é quanta gente precisa passar."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-101": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A NBR 9050 pede piso de 0,28 m a 0,32 m, espelho de 0,16 m a 0,18 m e soma p + 2e de 0,63 m a 0,65 m.",
+   "E": "Certa. O item é falso nas três faixas, que são mais largas que as da norma."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-102": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Duas unidades de passagem somam 1,10 m, que é a largura mínima geral.",
+   "E": "Certa. O item é falso no número e no \"em qualquer caso\", pois a norma prevê larguras diferentes conforme o uso."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-103": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. As medidas de degraus e larguras são obrigatórias. A área de resgate não autoriza mudá-las.",
+   "E": "Certa. O item é falso. Degrau fora de medida provoca quedas, e isso piora em uma fuga."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-104": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O registro é feito no CAU do estado ou do Distrito Federal, e não no CAU/BR, conforme o art. 5º da Lei 12.378.",
+   "E": "Certa. O item é falso quanto ao órgão que registra. O diploma é requisito, mas o título depende do CAU local."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-105": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O caderno de encargos junta o que o contratante exige para contratar, executar, fiscalizar e controlar a obra.",
+   "E": "Errada. Ele não descreve só materiais. Traz também critérios, condições e procedimentos."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-106": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Fiscalizar é conferir se o contrato é cumprido: especificações, quantidades e exigências das normas.",
+   "E": "Errada. Não basta olhar o andamento da obra. Os materiais e produtos usados também precisam atender ao exigido."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-107": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Ele junta o físico, com etapas e prazos, e o financeiro, com os valores de cada etapa.",
+   "E": "Errada. Um gráfico só de prazos seria apenas o cronograma físico. Aqui os dois se sobrepõem."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-108": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O caderno de especificações diz qual material usar, onde e com que acabamento. Pode vir dentro do de encargos.",
+   "E": "Errada. Os dois cadernos não se confundem, mas um pode fazer parte do outro, como diz o item."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-109": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Reunir pessoas da mesma especialidade tende a facilitar a cooperação dentro do departamento.",
+   "E": "Certa. O item é falso. O problema desse modelo é o atrito entre departamentos diferentes, e não dentro de um."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-110": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O poder de decisão está na dimensão política. A racional é o processo de pensar antes de agir.",
+   "E": "Certa. O item é falso porque troca as dimensões do planejamento."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-111": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Herbert Simon mostrou que decidimos com pouco tempo, informação incompleta e recursos limitados.",
+   "E": "Errada. A decisão perfeita exigiria saber tudo. Na prática, escolhe-se uma solução satisfatória."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-112": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Na teoria de Vroom, contam o valor do prêmio, a crença de que se consegue e a de que o resultado traz o prêmio.",
+   "E": "Errada. Valência, expectância e instrumentalidade são exatamente os três conceitos dessa teoria."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-113": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Quem busca melhorar sempre não se conforma com o que já existe e procura fazer melhor.",
+   "E": "Errada. O inconformismo aqui é positivo. É crítica que leva ao aprimoramento, e não simples reclamação."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-114": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A ligação entre todos os líderes é o sistema de liderança. Ubiquidade é estar presente em toda parte.",
+   "E": "Certa. O item é falso porque dá à ubiquidade a definição de outro conceito."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-115": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A autogestão é saber lidar com as próprias emoções, como a raiva e a frustração.",
+   "E": "Errada. O item trata do controle de si mesmo, que é bem essa parte da inteligência emocional."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-116": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. No autoconhecimento, a pessoa fica cada vez mais consciente de si, e não inconsciente.",
+   "E": "Certa. O item é falso. O foco é a própria identidade, e não identidades coletivas."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-117": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Nesse viés, a pessoa fica com o mérito dos acertos e culpa os outros ou a sorte pelos erros.",
+   "E": "Certa. O item é falso. Assumir também as falhas é o contrário da autoconveniência."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-118": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Essas fases são da abordagem de processo. A estrutural muda condições, como regras, metas e recursos.",
+   "E": "Certa. O item é falso porque troca as abordagens de gestão de conflitos."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-119": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Etnocentrismo é julgar tudo pela própria cultura, mesmo quando o ambiente segue outra.",
+   "E": "Errada. Considerar os valores dos outros seria o oposto, o relativismo cultural."
+  },
+  "em": "2026-12-28"
+ },
+ "cc4c258f971d-120": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Na transigência, cada lado cede um pouco. Funciona quando os dois têm força e objetivos parecidos.",
+   "E": "Errada. Se um lado tivesse muito mais poder, a solução tenderia a ser outra. Aqui há equilíbrio."
+  },
+  "em": "2026-12-28"
+ }
+}

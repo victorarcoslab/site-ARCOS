@@ -1,0 +1,475 @@
+{
+ "81191aee213b-2": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A cadeia mostra processos. Ela ajuda a achar riscos, mas não depende do nível deles.",
+   "B": "Certa. A cadeia de valor mostra em um desenho os processos e como se ligam para entregar valor.",
+   "C": "O nível de tolerância é definido pela alta administração, na política de riscos.",
+   "D": "A estrutura organizacional aparece no organograma, não na cadeia de valor.",
+   "E": "Ela mostra tanto os processos finalísticos quanto os de suporte, como diz o enunciado."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-3": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O titular tem outros direitos, como acesso e correção, mas não o de exigir esse relatório.",
+   "B": "O encarregado orienta e faz a ponte com a autoridade. Quem elabora é o controlador.",
+   "C": "A lei não obriga o relatório em todo tratamento de dado sensível.",
+   "D": "O incidente gera o dever de comunicar, não o de fazer o relatório.",
+   "E": "Certa. O art. 38 da LGPD diz que a autoridade nacional poderá determinar ao controlador que elabore o relatório."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-4": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A estratégia busca integrar serviços de vários níveis e poderes.",
+   "B": "O motivo principal foi melhorar o serviço público, não só a transparência fiscal.",
+   "C": "O governo eletrônico começou em 2000, e a LAI é de 2011.",
+   "D": "Certa. A tecnologia mudou o jeito de o governo se relacionar com as pessoas e de prestar serviços.",
+   "E": "O texto fala em melhorar a qualidade do serviço, e não em cortar pessoal."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-5": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A prestação de contas é anual e mais geral. Não é o lugar próprio dessa avaliação.",
+   "B": "A auditoria interna pode ajudar, mas a tarefa é da estrutura de controle interno como um todo.",
+   "C": "Certa. O art. 74, II, da Constituição dá ao controle interno a tarefa de avaliar os resultados da gestão orçamentária quanto à eficácia e à eficiência.",
+   "D": "O julgamento das contas é do Tribunal de Contas e trata da responsabilidade do gestor.",
+   "E": "Não há regra que mande esperar dois ciclos do orçamento para avaliar."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-6": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A audiência serve para ouvir. A decisão continua com a autoridade.",
+   "B": "A audiência trata de um tema definido antes, não de assuntos soltos.",
+   "C": "Certa. Na audiência pública, os interessados expõem ideias e debatem o tema com o governo.",
+   "D": "O prazo de aviso muda conforme a norma. Não é característica geral.",
+   "E": "Ela também pode ser feita pela internet."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-7": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A perspectiva do cliente olha a satisfação de quem recebe o serviço.",
+   "B": "Certa. Motivação, satisfação e produtividade das pessoas estão na perspectiva de aprendizado e crescimento.",
+   "C": "\"Integração estratégica\" não é uma das quatro perspectivas do BSC.",
+   "D": "\"Operações\" não é o nome de uma perspectiva do BSC.",
+   "E": "Processos internos tratam da qualidade e do tempo das atividades, não das pessoas."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-8": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Redes sociais são o lugar por onde a mensagem passa, não a distorção.",
+   "B": "Sites são meios. A notícia falsa é o problema que circula neles.",
+   "C": "Canais são caminhos da mensagem.",
+   "D": "Destinatário é quem recebe a mensagem, neste caso a população.",
+   "E": "Certa. O que atrapalha ou distorce a mensagem é chamado de ruído, barreira ou obstáculo."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-10": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Os depoimentos 2 e 4 estão trocados: objetivos incertos são conflito de tarefa, e divisão do trabalho é de processo.",
+   "B": "Certa. O 1 ajuda a crescer (funcional). O 2 trata do conteúdo e dos objetivos (tarefa). O 3, da relação entre pessoas. O 4, de como dividir e fazer o trabalho (processo).",
+   "C": "Essa lista classifica por quem participa do conflito. Os depoimentos mostram o motivo.",
+   "D": "O primeiro não fala em interesses opostos, e o segundo não é um mal-entendido.",
+   "E": "O primeiro é um debate com base, não um mal-entendido."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-11": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A lei brasileira não usa a data da criação para decidir.",
+   "B": "Certa. O art. 7º da Lei 9.279 dá a patente a quem provar o depósito mais antigo, seja qual for a data da invenção.",
+   "C": "Uso prático não decide quem fica com a patente.",
+   "D": "O local da empresa não tem relação com o direito.",
+   "E": "O que conta é o depósito do pedido, não um registro posterior."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-12": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Não cabe ao STJ autorizar a abertura de empresa por servidor.",
+   "B": "A lei permite participação minoritária, não majoritária.",
+   "C": "A lei não prevê colocar servidor da ICT como sócio majoritário ou administrador.",
+   "D": "Certa. A lei permite ceder o uso de imóveis para instalar ambientes que promovam a inovação, como parques e incubadoras.",
+   "E": "A patente da instituição não pode ser passada a terceiros só pela vontade do pesquisador."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-14": {
+  "resposta": "D",
+  "motivos": {
+   "A": "99% é a chance de não errarem os três ao mesmo tempo (1 − 0,008).",
+   "B": "60% é somar 20% três vezes, o que conta casos repetidos.",
+   "C": "51% é a chance de os três irem certos: 0,8 × 0,8 × 0,8.",
+   "D": "Certa. A chance de os três irem certos é 0,8³ = 0,512. Pelo menos um errado é o resto: 1 − 0,512 = 0,488, perto de 49%.",
+   "E": "0,8% é a chance de os três irem errados: 0,2³."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-15": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Em 100 escolas, 75 foram reformadas e 10 melhoraram. Dessas 10, 9 eram reformadas. Então 9 em 75 melhoraram: 12%.",
+   "B": "15% daria mais de 11 escolas reformadas com melhora, acima das 9.",
+   "C": "18% daria 13,5 escolas, mais do que todas as que melhoraram.",
+   "D": "21% passaria de 15 escolas, e só 10 melhoraram.",
+   "E": "24% é o dobro do correto: 18 em 75."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-18": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Cada organização traz seu próprio diagnóstico. O arranjo existe para combinar essas diferenças.",
+   "B": "Os participantes são variados: governos, empresas e sociedade.",
+   "C": "Certa. Os arranjos unem atores para que a política chegue melhor e de forma mais justa às pessoas.",
+   "D": "Há disputa e negociação política em qualquer arranjo.",
+   "E": "Cada organização vê a realidade local de um jeito. Não há leitura igual."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-19": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O sinal digital usa valores separados, como 0 e 1, sem nada entre eles.",
+   "B": "Variações infinitas são próprias do sinal analógico.",
+   "C": "O analógico não se define por usar faixa menor, e ele oscila de modo contínuo.",
+   "D": "Valores discretos no tempo e na amplitude definem o sinal digital.",
+   "E": "O analógico sofre mais com ruído. Não é por armazenar dados, o que o digital faz melhor."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-20": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O consórcio pode ser contratado pelos entes consorciados com dispensa de licitação.",
+   "B": "O consórcio não pode ter fins econômicos.",
+   "C": "A lei não limita as áreas de atuação a essas quatro.",
+   "D": "Certa. O art. 8º da Lei 11.107 diz que os entes só entregam recursos ao consórcio por contrato de rateio.",
+   "E": "O consórcio precisa ter personalidade jurídica, de direito público ou privado."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-21": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Quase metade da energia do Brasil vem de fontes renováveis, como cana e água. No mundo, são cerca de 15%.",
+   "B": "É o contrário: o Brasil usa mais fontes renováveis que a média.",
+   "C": "As porcentagens são bem diferentes.",
+   "D": "Usar muitas renováveis é o que torna o Brasil diferente do mundo, não parecido.",
+   "E": "O Brasil não usa poucas renováveis. É um dos destaques nisso."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-22": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A versão neoclássica usa retornos constantes. Retornos crescentes são dos novos modelos.",
+   "B": "Nela, os produtos são iguais, sem diferença de marca.",
+   "C": "Certa. O modelo supõe concorrência perfeita, com muitas empresas e nenhuma com poder sobre o preço. No mundo real isso é raro.",
+   "D": "Inovar para se destacar é ideia dos modelos novos, fora do princípio de Ricardo.",
+   "E": "Monopólio por marca ou patente contraria a concorrência perfeita."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-23": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Salvaguarda é uma proteção temporária contra um surto de importações.",
+   "B": "Falha de mercado é uma explicação mais geral e posterior a List.",
+   "C": "A política comercial estratégica surgiu nos anos 1980, para setores com poucas empresas.",
+   "D": "Indústria senil é a que está em declínio. List fala da que está começando.",
+   "E": "Certa. Para List, a indústria de um país atrasado precisa de proteção até crescer e poder competir. É o argumento da indústria nascente."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-24": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Barreira à entrada é própria do monopólio.",
+   "B": "Certa. Se há lucro extra, novas empresas entram, a oferta aumenta e o preço cai até o lucro extra sumir.",
+   "C": "Na concorrência perfeita, os produtos são iguais.",
+   "D": "A demanda de cada empresa é infinitamente elástica, não inelástica: se subir o preço, perde todos os clientes.",
+   "E": "Demanda inclinada para baixo daria à empresa poder sobre o preço, como no monopólio."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-25": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Kaldor não parte da concorrência perfeita.",
+   "B": "Certa. Quanto mais a indústria produz, mais ela aprende e baixa o custo. Esses ganhos puxam o resto da economia.",
+   "C": "Com retornos constantes, crescer não traria ganho extra de produtividade.",
+   "D": "Bens industriais têm demanda que cresce bastante com a renda.",
+   "E": "A indústria é a grande difusora de progresso técnico."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-26": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Quem inova paga a conta, mas os rivais copiam o resultado. Sem garantia de lucro, as empresas investem menos do que seria bom para todos.",
+   "B": "O custo de copiar é baixo, perto de zero, e não infinito.",
+   "C": "Custo fixo alto existe em muitos setores e não define um bem público.",
+   "D": "A pesquisa gera efeitos positivos para a sociedade, não negativos.",
+   "E": "O motivo não é o lucro do governo, e sim a falta de interesse privado."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-28": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Propensão a consumir mais investimento formam a demanda efetiva. É ela que decide quanto as empresas produzem e empregam.",
+   "B": "O trecho não fala de impostos.",
+   "C": "Para Keynes, a produção segue a demanda, e não o contrário.",
+   "D": "O trecho diz que o emprego determina o salário real, e não o inverso.",
+   "E": "O salário nominal também não aparece como causa do emprego."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-29": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Com o preço das commodities em alta, entram muitos dólares e a moeda local fica cara. A indústria perde competitividade e encolhe.",
+   "B": "A moeda se valoriza, mas não surge um avanço dos serviços de alta tecnologia.",
+   "C": "A moeda fica cara, não barata, e a indústria perde espaço.",
+   "D": "No boom entram capitais, e a moeda se valoriza.",
+   "E": "A produtividade média tende a sofrer, porque a indústria diminui."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-30": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A expansão do café criou renda e mercado, mas a autora liga a substituição de importações à crise.",
+   "B": "Houve indústria nos anos 1920, mas o processo que ela descreve começa depois de 1929.",
+   "C": "O trabalho assalariado formou mercado, porém não foi o que deu início ao processo.",
+   "D": "Certa. A crise de 1929 derrubou o café e faltou dólar para importar. O país passou a fabricar aqui o que comprava de fora.",
+   "E": "O Acordo de Taubaté é de 1906 e servia para sustentar o preço do café."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-31": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Focar no objeto de gasto é próprio do orçamento tradicional.",
+   "B": "Certa. O orçamento-programa parte dos problemas e compara as soluções possíveis antes de decidir o gasto.",
+   "C": "A ênfase é nos programas e objetivos, não em cada setor do organograma.",
+   "D": "Ele exige objetivos e metas com números.",
+   "E": "A participação social é a marca do orçamento participativo."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-32": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A categoria econômica mostra o efeito do gasto na economia, corrente ou de capital. A ação detalha o que será feito para alcançar o objetivo do programa.",
+   "B": "O programa mostra o objetivo geral, com menos detalhe que a ação. E o efeito econômico está na categoria.",
+   "C": "A subfunção mostra a área do gasto, não o efeito econômico.",
+   "D": "A subfunção não detalha o que será feito.",
+   "E": "A modalidade mostra quem aplica o recurso, direto ou por repasse."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-33": {
+  "resposta": "E",
+  "motivos": {
+   "A": "As emendas são feitas ao projeto, antes da aprovação. Durante o ano, usam-se créditos adicionais.",
+   "B": "Essa regra é do salário mínimo, e não das despesas da LOA.",
+   "C": "O refinanciamento da dívida pode ser ajustado, conforme juros e vencimentos.",
+   "D": "Saúde e educação também recebem emendas.",
+   "E": "Certa. A LDO define a meta de resultado, e a LOA detalha as despesas primárias que serão feitas."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-34": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Essa teoria trata de alguém que age em nome de outro e pode ter interesse próprio. O foco do caso é a influência do regulado.",
+   "B": "O lobby é o meio usado. A teoria que explica o resultado é outra.",
+   "C": "Certa. A agência deveria controlar o setor, mas passou a favorecê-lo. Isso é a captura do regulador pelo regulado.",
+   "D": "A escolha pública explica decisões políticas em geral pelo interesse próprio, sem focar na agência reguladora.",
+   "E": "Os grupos de interesse aparecem no caso, mas o ponto central é a agência ceder ao setor."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-35": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O patrocinador deposita o mesmo valor que o servidor, até um limite calculado sobre o salário de participação.",
+   "B": "Na contribuição definida, o benefício depende do que foi juntado. O risco atuarial é próprio do benefício definido.",
+   "C": "A dedução de até 12% vale para o PGBL, não para o VGBL.",
+   "D": "O participante Ativo Alternativo também é servidor. O plano não é aberto a qualquer pessoa antes da posse.",
+   "E": "A entidade não tem fim lucrativo. Os rendimentos vão para as contas dos participantes."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-36": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Mudar a vida útil é mudança de estimativa contábil, não de política.",
+   "B": "Diferença entre métodos não é motivo para parar de depreciar.",
+   "C": "A manutenção não elimina a depreciação. O bem continua a se desgastar.",
+   "D": "Certa. O método deve seguir o modo como o bem é consumido. O linear mostra esse padrão, então é o correto.",
+   "E": "Vantagem em dinheiro não é critério. O que vale é o padrão de uso do bem."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-37": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Seleção adversa ocorre antes do contrato, quando uma parte esconde o que sabe.",
+   "B": "Aversão ao risco é uma preferência, não um tipo de informação desigual.",
+   "C": "A relação de agência é o vínculo entre dono e gestor, onde o problema aparece.",
+   "D": "Custo de agência é o gasto para vigiar e motivar o gestor.",
+   "E": "Certa. O dono não consegue ver o esforço do gestor depois de contratá-lo. Essa ação oculta é o risco moral."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-38": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Se o ativo só serve para um negócio, depender de outra empresa é arriscado. Por isso a especificidade pesa na decisão de fazer dentro de casa.",
+   "B": "Na incerteza, os contratos são sempre incompletos. Não há uma troca de completos por incompletos.",
+   "C": "A hierarquia aumenta o controle, não reduz.",
+   "D": "Custos de produção e de transação são coisas diferentes. A verticalização busca reduzir os de transação.",
+   "E": "Ir em direção a fornecedores e matérias-primas é integração para trás, não para frente."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-40": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Os dois sistemas podem medir de forma diferente e reconhecer ativos diferentes.",
+   "B": "A realidade econômica é a mesma. Muda a forma de mostrá-la.",
+   "C": "Os ativos regulatórios podem ser medidos, e isso é feito na contabilidade regulatória.",
+   "D": "A diferença vem de regras distintas, e não de erro na contabilidade societária.",
+   "E": "Certa. Como os critérios são outros, o lucro e o patrimônio saem com valores diferentes, e a conciliação mostra isso."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-41": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto traz as denúncias da Human Rights Watch. Não critica a organização.",
+   "B": "O texto cobra o governo e as empresas, sem pedir que os pais reduzam o tempo de internet.",
+   "C": "Não há crítica ao cuidado dos pais. O texto diz que as famílias não sabiam.",
+   "D": "O texto condena a coleta de dados, não a defende.",
+   "E": "Certa. O texto relata que sites educacionais vigiaram crianças e coletaram seus dados de forma indevida, segundo a Human Rights Watch."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-42": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Them\" retoma \"children\": os sites observavam as crianças na aula e depois as seguiam pela internet.",
+   "B": "\"Websites\" é quem segue, não quem é seguido.",
+   "C": "\"Classrooms\" é o lugar. As salas não são seguidas pela internet.",
+   "D": "\"Inside\" indica lugar e não pode ser retomado por \"them\".",
+   "E": "\"Online\" é uma característica das salas, não um substantivo no plural."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-43": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Conclusão seria marcada por \"therefore\" ou \"so\".",
+   "B": "O \"but\" sozinho indica contraste, mas aqui faz par com \"not only\".",
+   "C": "Consequência usaria \"as a result\", por exemplo.",
+   "D": "Certa. \"Not only... but\" quer dizer \"não só... mas também\". Soma uma segunda ação à primeira.",
+   "E": "Comparação usaria \"as... as\" ou \"than\"."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-44": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Acidental é sem querer, o oposto de \"willfully\".",
+   "B": "Convencional é de costume, e a palavra não fala disso.",
+   "C": "Gradual é aos poucos, ideia que não está em \"willfully\".",
+   "D": "Providencial é algo que vem em boa hora. O texto faz uma crítica.",
+   "E": "Certa. \"Willfully\" significa de propósito, ou seja, de forma intencional."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-45": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"Next\" aponta para o futuro, não para o passado.",
+   "B": "Certa. \"Likely\" é provável e \"do next\" é fazer em seguida. São as próximas ações prováveis.",
+   "C": "\"Do\" trata de ações, e não de aparência.",
+   "D": "A expressão não fala de aparência, e \"likely\" não é evidente.",
+   "E": "A frase fala do que vem depois e não julga se é impróprio."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-46": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Scrutinize\" é examinar com muita atenção.",
+   "B": "Transferir dados é outra ação, e \"roughly\" quer dizer mais ou menos.",
+   "C": "Descartar os dados impediria adivinhar as preferências.",
+   "D": "Ignorar é o contrário de examinar.",
+   "E": "Reter é guardar. A palavra fala de analisar."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-47": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"If\" significa \"se\": o risco existe caso a informação seja usada desse modo.",
+   "B": "Contraste usaria \"but\" ou \"although\".",
+   "C": "Causa usaria \"because\".",
+   "D": "Conclusão usaria \"therefore\".",
+   "E": "Comparação usaria \"than\" ou \"like\"."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-48": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Em \"including\", o \"in\" faz parte da palavra e não nega nada.",
+   "B": "Certa. O \"un\" de \"unrelated\" indica negação. Em \"invisibly\", o \"in\" também nega: de modo não visível.",
+   "C": "O \"re\" de \"restored\" dá ideia de voltar ao que era.",
+   "D": "Em \"contaminated\", o \"con\" não indica negação.",
+   "E": "Em \"unique\", o \"uni\" quer dizer um, não é o prefixo de negação \"un\"."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Ignorar opiniões não é o sentido de \"exploiting\".",
+   "B": "\"Addressing needs\" é cuidar das necessidades, algo positivo.",
+   "C": "Certa. \"Exploiting\" aqui é tirar proveito de forma injusta, neste caso dos dados das crianças.",
+   "D": "Aceitar sugestões não tem relação com a palavra.",
+   "E": "Oferecer conteúdo atualizado seria bom. A palavra traz uma crítica."
+  },
+  "em": "2026-12-28"
+ },
+ "81191aee213b-50": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Possibilidade seria expressa por \"may\" ou \"might\".",
+   "B": "Promessa usaria \"will\".",
+   "C": "Certa. \"Should\" indica o que se deve fazer. O texto cobra dos legisladores o dever de mudar a lei.",
+   "D": "A decisão ainda não foi tomada. O texto está cobrando que ela ocorra.",
+   "E": "\"Should\" não serve para dar exemplo."
+  },
+  "em": "2026-12-28"
+ }
+}

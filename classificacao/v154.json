@@ -1,0 +1,177 @@
+{
+"v154-1": {
+"tema": "geom",
+"assunto": "Áreas em mosaico",
+"dificuldade": "Difícil"
+},
+"v154-2": {
+"tema": "mat",
+"assunto": "Quadrado da soma de três termos",
+"dificuldade": "Fácil"
+},
+"v154-3": {
+"tema": "geom",
+"assunto": "Volume de prisma e semelhança",
+"dificuldade": "Média"
+},
+"v154-4": {
+"tema": "mat",
+"assunto": "Valor numérico de polinômio",
+"dificuldade": "Fácil"
+},
+"v154-5": {
+"tema": "prob",
+"assunto": "Probabilidade em permutações",
+"dificuldade": "Fácil"
+},
+"v154-6": {
+"tema": "prob",
+"assunto": "Contagem de pares ordenados",
+"dificuldade": "Fácil"
+},
+"v154-7": {
+"tema": "geom",
+"assunto": "Circunferência tangente a duas retas",
+"dificuldade": "Média"
+},
+"v154-8": {
+"tema": "prob",
+"assunto": "Contagem de trapézios em malha",
+"dificuldade": "Difícil"
+},
+"v154-9": {
+"tema": "log",
+"assunto": "Afirmações e uma falsa",
+"dificuldade": "Média"
+},
+"v154-10": {
+"tema": "geom",
+"assunto": "Círculos tangentes e triângulo equilátero",
+"dificuldade": "Média"
+},
+"v154-11": {
+"tema": "prob",
+"assunto": "Interseção mínima de conjuntos",
+"dificuldade": "Média"
+},
+"v154-12": {
+"tema": "mat",
+"assunto": "Sistema de equações",
+"dificuldade": "Fácil"
+},
+"v154-13": {
+"tema": "mat",
+"assunto": "Determinante de Vandermonde",
+"dificuldade": "Média"
+},
+"v154-14": {
+"tema": "mat",
+"assunto": "Sistema linear em forma de matriz",
+"dificuldade": "Média"
+},
+"v154-15": {
+"tema": "geom",
+"assunto": "Produto de matrizes e pontos no espaço",
+"dificuldade": "Média"
+},
+"v154-16": {
+"tema": "geom",
+"assunto": "Área de polígono em zigue-zague",
+"dificuldade": "Média"
+},
+"v154-17": {
+"tema": "log",
+"assunto": "Análise de tabela de torneio",
+"dificuldade": "Média"
+},
+"v154-18": {
+"tema": "mat",
+"assunto": "Máximo de função trigonométrica",
+"dificuldade": "Média"
+},
+"v154-19": {
+"tema": "prob",
+"assunto": "Probabilidade geométrica e trigonometria",
+"dificuldade": "Difícil"
+},
+"v154-20": {
+"tema": "mat",
+"assunto": "Média geométrica",
+"dificuldade": "Fácil"
+},
+"v154-21": {
+"tema": "mat",
+"assunto": "Média harmônica",
+"dificuldade": "Média"
+},
+"v154-22": {
+"tema": "fin",
+"assunto": "Porcentagens sucessivas e gráfico",
+"dificuldade": "Média"
+},
+"v154-23": {
+"tema": "fin",
+"assunto": "Desvalorização composta",
+"dificuldade": "Média"
+},
+"v154-24": {
+"tema": "mat",
+"assunto": "Máximo da função cosseno",
+"dificuldade": "Fácil"
+},
+"v154-25": {
+"tema": "mat",
+"assunto": "Inequação trigonométrica",
+"dificuldade": "Média"
+},
+"v154-26": {
+"tema": "log",
+"assunto": "Interpretação de regras",
+"dificuldade": "Fácil"
+},
+"v154-27": {
+"tema": "log",
+"assunto": "Interpretação de regras",
+"dificuldade": "Média"
+},
+"v154-28": {
+"tema": "log",
+"assunto": "Dedução a partir de proposições",
+"dificuldade": "Fácil"
+},
+"v154-29": {
+"tema": "geom",
+"assunto": "Seção plana de esferas empilhadas",
+"dificuldade": "Difícil"
+},
+"v154-30": {
+"tema": "geom",
+"assunto": "Razão entre volumes",
+"dificuldade": "Difícil"
+},
+"v154-31": {
+"tema": "geom",
+"assunto": "Perímetro, área e custo",
+"dificuldade": "Média"
+},
+"v154-32": {
+"tema": "geom",
+"assunto": "Regiões no plano cartesiano",
+"dificuldade": "Média"
+},
+"v154-33": {
+"tema": "mat",
+"assunto": "Transformações de gráficos",
+"dificuldade": "Média"
+},
+"v154-34": {
+"tema": "mat",
+"assunto": "Função composta com logaritmo",
+"dificuldade": "Média"
+},
+"v154-35": {
+"tema": "mat",
+"assunto": "Função logarítmica como inversa",
+"dificuldade": "Média"
+}
+}

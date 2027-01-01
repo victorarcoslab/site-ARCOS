@@ -1,0 +1,352 @@
+{
+ "166071bfaf5e-1": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A II é falsa.",
+   "B": "Errada. A III está certa, mas a II não.",
+   "C": "Certa. A I e a III repetem o texto. A II erra: um milhão teve dificuldade de concentração, e 750 mil, perda de memória ou confusão.",
+   "D": "Errada. A II trocou os números do levantamento."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-2": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A questão pede a análise incorreta. \"Esses sintomas\" troca as dificuldades citadas por outra palavra, então é substituição lexical.",
+   "B": "Certa. É a incorreta. A palavra \"sintomas\" foi repetida igual. Isso é repetição, e não paráfrase.",
+   "C": "Errada. Está correta: \"demência\" aparece de novo com a mesma forma.",
+   "D": "Errada. Está correta: o pronome \"suas\" retoma \"pessoas\". É substituição gramatical."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-3": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. \"Frequentemente\" indica quantas vezes isso ocorre.",
+   "B": "Errada. \"Especialmente\" destaca um grupo. Não mostra o grau de certeza de quem escreve.",
+   "C": "Certa. \"De fato\" mostra a posição de quem escreve: reforça que a informação é verdadeira.",
+   "D": "Errada. A expressão indica o modo de compreender, mais amplo."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-4": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Após contraírem covid-19\" tem verbo e indica tempo. É uma oração subordinada adverbial reduzida.",
+   "B": "Errada. \"No último levantamento\" não tem verbo. É só um adjunto adverbial.",
+   "C": "Errada. \"Em curto prazo\" não tem verbo, então não é oração.",
+   "D": "Errada. \"No longo prazo\" também é só uma expressão de tempo."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-5": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A questão pede a incorreta. \"Ou\" indica mesmo alternância.",
+   "B": "Certa. É a incorreta. Esse \"que\" não explica nada. É conjunção integrante e só liga a oração que serve de sujeito a \"é comum\".",
+   "C": "Errada. Está correta: o \"que\" restringe de quais pessoas se fala.",
+   "D": "Errada. Está correta: \"a fim de\" indica finalidade."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-6": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. \"Os cientistas\" ainda não tinham sido citados com esse nome. O leitor deduz pelo estudo.",
+   "B": "Certa. \"A pesquisa\" retoma \"um estudo\", dito no parágrafo anterior, com outra palavra. É reiteração.",
+   "C": "Errada. \"Os resultados\" são deduzidos da pesquisa. Não repetem algo já dito.",
+   "D": "Errada. \"Os voluntários\" acrescenta uma informação nova sobre os participantes."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-7": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. As duas palavras aparecem escritas no trecho. Nenhuma foi omitida depois.",
+   "B": "Errada. \"Pessoas\" foi omitida, mas \"efeitos\", não.",
+   "C": "Certa. \"Naquelas [pessoas] que continuaram\" e \"os [resultados] de um grupo\". As palavras ficam subentendidas.",
+   "D": "Errada. \"Resultados\" foi omitida, mas \"sequelas\", não."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-8": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O cartaz não conta experiências. Ele convida a mudar de atitude.",
+   "B": "Errada. Não há história nem fato novo.",
+   "C": "Errada. O cartaz não comenta um hábito. Ele propõe um.",
+   "D": "Certa. O cartaz mostra o que fazer: guardar o lixo até achar uma lixeira."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-9": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. É a abertura do texto. Não há o que quebrar.",
+   "B": "Errada. Nada foi dito antes. A informação é nova.",
+   "C": "Certa. \"O meu lixo?\" abre o cartaz e já indica do que ele vai falar.",
+   "D": "Errada. É o tema principal, e não um tema que nasce de outro."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-10": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Compartilhe\" está no imperativo, e \"esta ideia\" é o objeto direto, que completa o verbo.",
+   "B": "Errada. O verbo dá uma ordem ou convite, então não é indicativo. E o complemento é do verbo, e não de um nome.",
+   "C": "Errada. \"Esta ideia\" não é quem compartilha. O sujeito é \"você\", subentendido.",
+   "D": "Errada. A frase é um convite direto ao leitor. O modo é o imperativo."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-11": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O texto diz \"algumas bactérias\". Muitas ajudam o corpo.",
+   "B": "Certa. O texto diz que o uso de remédios por conta própria pode criar bactérias resistentes.",
+   "C": "Errada. O texto diz que a convivência \"não é sempre prejudicial, muito pelo contrário\".",
+   "D": "Errada. Essas medidas foram da Anvisa, para as farmácias."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-12": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A questão pede a incorreta. \"Mas\" indica mesmo contraste.",
+   "B": "Errada. Está correta: \"e\" soma duas informações.",
+   "C": "Certa. É a incorreta. \"Quanto mais... maior\" indica proporção: uma coisa cresce junto com a outra.",
+   "D": "Errada. Está correta: \"caso\" equivale a \"se\"."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-13": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Não há fala de outra pessoa.",
+   "B": "Errada. O autor não hesita. Afirma com segurança.",
+   "C": "Errada. O que vem depois não é aposto de um termo. É a explicação da ideia inteira.",
+   "D": "Certa. Depois dos dois-pontos, o texto explica por que a convivência pode ser boa."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-14": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Quem pode encontrar é \"nós\". \"Milhares de bactérias\" é objeto direto.",
+   "B": "Errada. O sujeito é \"Isso\". O termo destacado é objeto direto.",
+   "C": "Certa. \"Surgir\" não pede objeto. Quem surge são as bactérias: elas são o sujeito, depois do verbo.",
+   "D": "Errada. Quem instituiu foi a Anvisa. \"Medidas\" é objeto direto."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-15": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Sempre\" indica tempo e não varia. É advérbio.",
+   "B": "Errada. \"Já\" indica tempo. É advérbio, e não conjunção.",
+   "C": "Errada. \"Por\" liga duas palavras. É preposição.",
+   "D": "Errada. \"Para\" aqui vem antes de um nome e indica finalidade. É preposição."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-20": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. É competência do município, pelo art. 30 da Constituição.",
+   "B": "Errada. Também é competência do município, no mesmo artigo.",
+   "C": "Certa. O Estado é laico: o art. 19 da Constituição proíbe União, estados e municípios de criar cultos ou igrejas.",
+   "D": "Errada. Cuidar da sinalização das vias locais é tarefa do município."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-21": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O texto não fala de férias nem de investimento em antenas.",
+   "B": "Errada. A antena de garrafa é uma curiosidade. O texto não diz que gambiarras garantem o acesso.",
+   "C": "Errada. O texto não afirma que a técnica funcione por causa desses materiais.",
+   "D": "Certa. O texto diz que o sinal nessas regiões costuma ser ruim ou não existir."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-22": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O botão avisa a polícia, em silêncio, e informa onde o ônibus está.",
+   "B": "Errada. O aviso vai para a polícia, e não para os passageiros. Por isso é silencioso.",
+   "C": "Errada. O botão não trata do número de funcionários no ônibus.",
+   "D": "Errada. A proteção da mulher aparece só como comparação. Quem aciona é o motorista ou o cobrador."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-23": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A participação é voluntária, e não obrigatória.",
+   "B": "Certa. A Justiça Restaurativa reúne vítima e agressor. A vítima é ouvida, e o agressor assume o dano que causou.",
+   "C": "Errada. Prestar serviço à comunidade é pena alternativa, outra coisa.",
+   "D": "Errada. Ela não se limita a conflitos de gênero."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-24": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O país tinha saído do mapa da fome e voltou a ele em 2022. A piora coincide com a pandemia, que contribuiu para isso.",
+   "B": "Errada. Os dois textos tratam da mesma fome no país e podem ser comparados.",
+   "C": "Errada. O elogio da FAO vale para o período antigo. O segundo texto mostra a piora.",
+   "D": "Errada. Nenhum dos textos fala de clima ou de safra."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-25": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. No polo sul há crateras sempre na sombra, onde pode haver gelo. Água seria muito útil em missões futuras.",
+   "B": "Errada. O polo sul não é o lado oculto, e o pouso ali é mais difícil.",
+   "C": "Errada. A China já tinha pousado na Lua, como diz a própria notícia.",
+   "D": "Errada. A notícia não fala em repassar tecnologia a outros países."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-26": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. São 7 dias, com no máximo 2 pessoas de folga em cada um: 7 × 2 = 14.",
+   "B": "Errada. Com 15 funcionários, algum dia teria pelo menos 3 de folga.",
+   "C": "Errada. Com 20, a média já passa de 2 por dia.",
+   "D": "Errada. 21 seriam 3 por dia, o que a empresa queria evitar."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-27": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Allan pode ser mesmo o mais novo.",
+   "B": "Errada. Bruno pode ser mesmo o mais velho.",
+   "C": "Errada. Celso só mente se Allan falar a verdade. Não é obrigatório.",
+   "D": "Certa. Se Douglas dissesse a verdade, Allan e Celso mentiriam. Mas, se Celso mente, Allan diz a verdade. É impossível."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-28": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Com N = 22, a chance seria 2/21.",
+   "B": "Errada. Com N = 23, a chance seria 2/22, ou 1/11.",
+   "C": "Errada. Com N = 44, a chance seria 2/43.",
+   "D": "Certa. Depois do 7, servem o 6 e o 8: 2 em N − 1 bolas. De 2/(N − 1) = 1/22, sai N = 45."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-29": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O ano decide o dia e o mês: DDMM tem de ser o ano lido de trás para a frente. Cada ano dá no máximo uma data.",
+   "B": "Errada. Em um mesmo ano, não há duas datas com o mesmo número invertido, muito menos três.",
+   "C": "Errada. Dez datas teriam dez finais diferentes, e o ano só tem um final.",
+   "D": "Errada. Não há uma por mês. O mês já vem fixado pelos dois primeiros algarismos do ano."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A primeira é falsa, e a segunda é verdadeira.",
+   "B": "Errada. A terceira é verdadeira, e a quarta é falsa.",
+   "C": "Certa. 1ª (F): faltam trabalho, convivência, pesquisa e movimentos sociais. 2ª (V): são princípios do art. 3º. 3ª (V): está no art. 22. 4ª (F): informar os pais cabe à escola, e não aos docentes.",
+   "D": "Errada. A primeira é falsa, porque a lista do art. 1º é maior."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-32": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A questão pede a incorreta. Esses aspectos estão no art. 16 do ECA.",
+   "B": "Errada. Está correta: é o art. 17 do ECA.",
+   "C": "Errada. Está correta: é o art. 18 do ECA.",
+   "D": "Certa. É a incorreta. Igualdade de acesso e permanência na escola é do direito à educação, no art. 53."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-33": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A I não está completa.",
+   "B": "Certa. A II repete a definição da BNCC, e a III, a ideia de educação integral do documento.",
+   "C": "Errada. A I é falsa: a competência inclui também habilidades e atitudes, e não só conhecimentos e valores.",
+   "D": "Errada. A II está certa, mas a I não."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-34": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Esses ganhos não dependem de a escola seguir o construtivismo.",
+   "B": "Errada. Valorizar o patrimônio é tarefa constante, e não só quando há interesse ou espaço.",
+   "C": "Certa. A BNCC propõe pesquisar e conhecer várias matrizes, em especial as que formam a identidade brasileira.",
+   "D": "Errada. Os recursos tecnológicos podem ser usados mesmo sem laboratório."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-35": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A primeira e a última são falsas.",
+   "B": "Errada. A terceira é verdadeira: as teorias buscam aulas com sentido e sensibilidade.",
+   "C": "Errada. A primeira é falsa, e a segunda é verdadeira.",
+   "D": "Certa. A abordagem triangular tem três partes: falta a contextualização (F). O processo vale tanto quanto o resultado (V). As teorias ajudam a aula (V) e não são inúteis (F)."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-36": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Oficinas gratuitas ampliam o acesso. É boa estratégia.",
+   "B": "Certa. É a que não serve. Exigir teoria avançada antes de participar afasta as pessoas.",
+   "C": "Errada. Festivais valorizam a produção local. É boa estratégia.",
+   "D": "Errada. Parcerias com artistas aproximam os alunos da arte. É boa estratégia."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-37": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Fixar uma só cultura ou estilo empobrece o repertório e parte da ideia equivocada de que a diversidade confunde o estudante com deficiência.",
+   "B": "Limitar a Arte à técnica e à estética deixa de fora expressão, experiência e contexto cultural, essenciais a uma abordagem inclusiva.",
+   "C": "Padrões rígidos excluem quem se expressa de outro modo. A inclusão pede que se valorizem processos e resultados diferentes.",
+   "D": "Olhar atento e escuta apurada permitem ao professor perceber cada estudante e adaptar a proposta. É a “porosidade do educador” citada na alternativa."
+  },
+  "em": "2026-12-28"
+ },
+ "166071bfaf5e-38": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a incorreta. A arte é subjetiva e aceita muitas leituras. Os critérios claros ajudam justamente por isso.",
+   "B": "Errada. Está correta: sem formação em teatro, é mais difícil mediar.",
+   "C": "Errada. Está correta: falta de espaço e de material limita o trabalho.",
+   "D": "Errada. Está correta: timidez e preconceitos afastam os alunos."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-39": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A cultura afro-brasileira e indígena é parte obrigatória do ensino, e não um desvio.",
+   "B": "Certa. O trecho liga essas teatralidades à afirmação da identidade negra e a quem é representado. É um ato político e artístico.",
+   "C": "Errada. Esse estudo é exigido pela lei, e a contribuição dessas culturas é enorme.",
+   "D": "Errada. Chamar essa influência de limitada contraria o trecho e a história da arte no Brasil."
+  },
+  "em": "2026-12-29"
+ },
+ "166071bfaf5e-40": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a incorreta. Avaliar só por padrão de beleza ignora o que o aluno cria e aprende.",
+   "B": "Errada. Está correta: sem critérios, não dá para saber como está o ensino nem melhorá-lo.",
+   "C": "Errada. Está correta: é preciso ter critérios, mesmo longe do ideal.",
+   "D": "Errada. Está de acordo com a proposta da autora, que olha a mudança do aluno e a didática."
+  },
+  "em": "2026-12-29"
+ }
+}

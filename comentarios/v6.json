@@ -1,0 +1,904 @@
+{
+ "v6-1": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A foto da menina com a bala chocou Ames, mas o texto trata das fantasias em geral.",
+   "B": "As fantasias vendidas não são roupas tradicionais. São caricaturas comerciais.",
+   "C": "O texto critica o uso indevido das roupas indígenas em fantasias.",
+   "D": "Ames diz que tomam partes da cultura, da raça e da religião indígenas \"and use it for their advantage\". O texto critica essa apropriação.",
+   "E": "O texto expõe o problema. Não propõe ações para combatê-lo."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-2": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Ela não acusa a filosofia de ter poucos temas. Diz para que ela deve servir.",
+   "B": "Davis quer a filosofia ligada à vida, e não fechada na universidade.",
+   "C": "Ela cita Sócrates como apoio: a filosofia ensina a viver bem.",
+   "D": "Para Davis, a filosofia só merece o nome se ajudar a acabar com a miséria, a pobreza e a opressão.",
+   "E": "Ela não culpa a filosofia pela pobreza. Pede que ajude a superá-la."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-3": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O céu, a lua e o sol abrem o poema, mas são parte de uma ligação maior.",
+   "B": "Plantas e animais têm \"suas tribos\", mas o poema não explica sua origem.",
+   "C": "A terra é a pele de todos, \"whose skin you are\", e não um país de nascimento.",
+   "D": "\"We are earth\" e \"you are this universe\": o poema mostra as pessoas como parte da natureza.",
+   "E": "O poema fala de memória e de união com o mundo, e não de um tempo imaginário."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-4": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A culpa não é de obstáculos impostos. O texto fala da fragilidade dos jovens.",
+   "B": "O autor critica as mensagens que só elogiam as crianças.",
+   "C": "O texto não trata de emergências.",
+   "D": "Não se fala de brigas na universidade, e sim de ideias que incomodam.",
+   "E": "São jovens \"so delicate they can't handle controversial ideas\". O apelido \"floco de neve\" aponta quem não suporta ser contrariado."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-9": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A autora não diz que as novas tecnologias existem para facilitar a vida.",
+   "B": "Ela lembra que há gente que não sabe escrever. As tecnologias não chegam a todos.",
+   "C": "Ela escreve bilhetes e também usa teclado: \"nada dispensa nada\". No fim, troca \"do punho ao pixel\" por \"o punho e o pixel\". Uma forma não elimina a outra.",
+   "D": "Rapidez não é a conclusão do texto.",
+   "E": "As formas mudam conforme as necessidades, mas a conclusão é que as antigas e as novas convivem."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-10": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A frase abre a crônica com uma lembrança. Ainda não há conclusão.",
+   "B": "\"Na verdade\" explica a situação do banco, e não a opinião final.",
+   "C": "\"Minha letra\" descreve como a autora escreve hoje.",
+   "D": "\"Comigo mesma\" fala dos bilhetes que ela deixa para si.",
+   "E": "\"Do punho ao pixel\" indica troca. \"O punho e o pixel\" indica soma. A mudança resume a opinião de que as duas formas convivem."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-11": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O pai diz que ela foi criada \"nestes fundões\", mas lamenta isso. Não elogia a formação no campo.",
+   "B": "A filha é descrita pela beleza, e o casamento é decidido pelo pai com Manecão, homem de ação e de trabalho. Ela não tem voz.",
+   "C": "O pai valoriza o trabalho e o dinheiro de Manecão, e não a mesma origem.",
+   "D": "O pai não fala em dote.",
+   "E": "Pereira conta a idade, o jeito e a criação da filha. Não há mistério."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-12": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto trata só do programa brasileiro. Paris é citada como contexto.",
+   "B": "O programa é para pessoas com deficiência em geral, e não para atletas dos Jogos.",
+   "C": "O Maré Inclusiva é do Ministério do Esporte e busca \"promover a inclusão por meio do parasurf\". É uma política pública de esporte.",
+   "D": "O programa não é um megaevento, e o texto não mede sua eficiência.",
+   "E": "O texto mostra um investimento novo, e não a falta dele."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-13": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A lei vale para todos, e não só para especialistas.",
+   "B": "O conteúdo é relevante, mas outro texto sobre o tema poderia usar outra linguagem.",
+   "C": "A lei trata de escolas, mas o que exige a norma-padrão é ser uma lei.",
+   "D": "A importância do tema não define a linguagem usada.",
+   "E": "O texto é uma lei, com artigo e parágrafos. Esse gênero pede linguagem formal e precisa."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-14": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O cartaz é da Bienal do Livro. Pessoa serve de exemplo, e não de tema.",
+   "B": "O cartaz convida para um evento. O argumento é o que ele faz com quem lê.",
+   "C": "\"Você entra Fernando. E sai Pessoa.\" O homem aparece cheio de imagens do livro. \"Todo mundo sai melhor do que entrou\": a leitura transforma.",
+   "D": "A cidade aparece só no nome e no local do evento.",
+   "E": "O cartaz não fala de influência sobre a literatura brasileira."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-15": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Os retratos eram das elites e deixavam de fora negros e indígenas. Pintar Zeferina e João de Deus, com nome, afirma sua identidade.",
+   "B": "Os retratos estão em um museu. O texto não fala de quem os compra.",
+   "C": "Eles são pessoas com nome e história, e não símbolos do país todo.",
+   "D": "A pintura dá visibilidade, mas não muda a classe de ninguém.",
+   "E": "Os retratos tradicionais tornavam essas pessoas invisíveis."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-16": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Amor e mágoa estão no centro do poema. Não são rejeitados.",
+   "B": "O \"tu\" é que é dúbio, como o mar. O olhar do eu lírico é claro.",
+   "C": "Só o \"tu\" muda, como o mar. O \"eu\" é a rocha, imóvel.",
+   "D": "A inconsciência é atribuída ao \"tu\", o mar, e não ao eu lírico.",
+   "E": "O \"tu\" é o mar, que bate e recua. O \"eu\" é a rocha, que sofre parada. Sugerir sentimentos por símbolos é marca do Simbolismo."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-17": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Os fatos citados ocorreram em épocas diferentes, e não ao mesmo tempo.",
+   "B": "O termo separa um tempo do outro, mas não compara lembranças entre si.",
+   "C": "Cada \"antes\" mostra quem a avó foi: menina, cozinheira, contadora de histórias. Isso dá novo sentido ao presente, em que o Alzheimer apagou as lembranças.",
+   "D": "Os fatos não seguem uma ordem. São lembranças soltas.",
+   "E": "O termo marca tempo, e não o motivo das lembranças."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-18": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Marina critica a mídia que mostra só as conquistas, e tudo \"parece ser muito mais fácil\". O esforço e os limites não aparecem.",
+   "B": "O treino é duro, mas ela não diz que ele desanima.",
+   "C": "Quem ignora o trabalho dos atletas é a mídia, e não o meio esportivo.",
+   "D": "O texto não fala de ajuda financeira a jovens.",
+   "E": "A mídia mostra atletas de sucesso, e não rotula iniciantes."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-19": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Equipamentos não são citados.",
+   "B": "Elas não põem o treino físico abaixo do mental. Dizem que a mente também conta.",
+   "C": "Rebeca diz que a briga é com ela mesma, e não com as adversárias.",
+   "D": "O tema é a mente, e não a expressão do corpo.",
+   "E": "Beatriz e Rebeca falam de saúde mental, Rayssa defende a terapia, e a Seleção tem apoio psicológico."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-20": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O caráter mágico existe, mas o valor para a língua do país vem de sua origem.",
+   "B": "A língua ritual guarda palavras \"de diferentes línguas africanas que provavelmente foram faladas no Brasil escravocrata\".",
+   "C": "A forma parece portuguesa, mas o vocabulário vem de línguas africanas.",
+   "D": "Ela faz parte do ritual. Não serve para explicá-lo.",
+   "E": "Ela pertence ao culto, e não a uma nação africana de hoje."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-21": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Os medos são sobre o próprio narrador, e não sobre a família.",
+   "B": "A faculdade é só o primeiro medo. Depois vêm o desemprego e a polícia.",
+   "C": "Pobre, ele teme não ter emprego \"nem de faxineiro\" e ser olhado \"de cara feia\" pela polícia mesmo com diploma. O medo vem do lugar que ocupa na sociedade.",
+   "D": "Ele não hesita entre profissões. Teme não ter nenhuma.",
+   "E": "O governo é citado, mas o medo não é a falta de assistência."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-22": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto não fala de impacto ambiental.",
+   "B": "Onde outros veem galhos retorcidos, eles veem bailarinas e pássaros. A madeira ganha outro sentido.",
+   "C": "Os artistas seguem a forma do galho, e não modelos famosos.",
+   "D": "A dança é uma das formas esculpidas, e não a origem da originalidade.",
+   "E": "Cada peça nasce de um pedaço de madeira único. Não há produção em série."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-23": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A obra não põe uma cultura sobre a outra. Mostra o que há por trás do azulejo.",
+   "B": "A carne que sai da parede não é uma cena realista.",
+   "C": "O azulejo português se rasga e mostra carne viva. A imagem lembra a violência da colonização escondida sob a aparência bonita.",
+   "D": "A obra não trata de verbas para a arte.",
+   "E": "O corte não é falta de conservação do prédio. É carne, um símbolo da violência."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-24": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O cartaz pede apoio à causa, mas não uma arrecadação para povos originários.",
+   "B": "As crianças aparecem como médico e advogada no futuro. A imagem mostra o que elas podem ser em uma infância sem racismo.",
+   "C": "O cartaz não trata da escolha da profissão.",
+   "D": "A educação é citada, mas o tema é o racismo.",
+   "E": "O Unicef assina o cartaz, mas o foco são as crianças."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-25": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Dizer que algumas frases morrem e outras nascem vem só no fim. Não é a estratégia da crítica.",
+   "B": "O texto está em primeira pessoa, mas a crítica vem do uso irônico das expressões.",
+   "C": "\"Simples assim\" é mais um clichê usado de propósito, e não a estratégia do texto inteiro.",
+   "D": "O \"você\" também faz parte da brincadeira, mas não é o centro da crítica.",
+   "E": "O autor critica clichês usando muitos deles: \"zona de conforto\", \"lugar de fala\", \"fora da caixinha\". O exagero cria humor."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-27": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Na luta há um \"combate contra as próprias limitações, sobretudo, contra o próprio orgulho\". A briga não tem isso.",
+   "B": "A violência que desumaniza é da briga, segundo o texto.",
+   "C": "Regras, juízes e medalhas são da luta, e não da briga.",
+   "D": "Há um adversário nas duas. O que diferencia a luta é também o combate consigo mesmo.",
+   "E": "O texto fala em habilidades na luta. A briga só busca destruir."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-28": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O cemitério aparece, mas a dor cresce no apelo ao menino.",
+   "B": "Os sons tristes ajudam, mas o que intensifica o luto é o pedido repetido.",
+   "C": "\"Pequenino, acorda!\" e \"foge\": o eu lírico fala com o morto como se ele pudesse voltar. Não aceita que a morte seja definitiva.",
+   "D": "O sino toca, mas o poema não busca consolo na religião.",
+   "E": "O menino é visto como quem dorme, mas o poema não tem a estrutura de um sonho."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-29": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O trecho mostra a cana ao lado de casas-grandes e senzalas e de uma \"corte\" que não deixa escapar \"nenhum mísero grão\". Os nomes e a riqueza ficam na mesma família.",
+   "B": "O trecho fala da elite do açúcar, e não de toda a população rural.",
+   "C": "A fartura fica com poucos. Há \"escravos, muitos escravos\".",
+   "D": "O trabalho era de escravizados, e não uma atividade em comum.",
+   "E": "O que passa entre gerações são o nome e o poder, e não o trabalho."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-30": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O urucum protege, mas o texto explica a planta e seu sentido, e não um rito de cura.",
+   "B": "O verbete define o urucum pela visão dos Wajãpi: os donos das plantas, os espíritos e a proteção do corpo pintado.",
+   "C": "As palavras do título nomeiam a planta, mas o texto não compara línguas indígenas.",
+   "D": "O texto registra o saber como ele é vivido, sem atualizá-lo.",
+   "E": "O nome científico é citado, mas não há descrição científica da planta."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-32": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A ideologia do jornal é um limite citado, mas não é tecnológico.",
+   "B": "A densidade é do conto, e não da crônica.",
+   "C": "O público é uma questão social, e não tecnológica.",
+   "D": "O texto diz que a exemplaridade do conto não é moral, e isso não se refere à crônica.",
+   "E": "A página do jornal tem pouco espaço, e o autor escreve \"da maneira mais econômica possível\". O suporte limita o texto."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-34": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Informar é função referencial, e não poética.",
+   "B": "Mostrar a atitude de quem fala é função emotiva.",
+   "C": "O \"não\" entre parênteses permite ler \"você está sozinho\" e \"você não está sozinho\". As pessoas isoladas em buracos, com celulares, reforçam os dois sentidos.",
+   "D": "Falar com o leitor é função conativa.",
+   "E": "Voltar-se para a própria língua é função metalinguística."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-35": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Ela fala de si, mas só depois de citar as duas atrizes. É a consequência, e não a introdução.",
+   "B": "Os parênteses trazem comentários de humor, sem apresentar a ideia.",
+   "C": "O reality show é uma comparação para a vigilância, e não um programa citado.",
+   "D": "A frase de Naomi Wolf vem depois, para tratar da dieta.",
+   "E": "Margot Robbie e Paolla Oliveira são vistas como padrão de beleza e foram criticadas. Se nem elas escapam, nenhuma mulher escapa."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-36": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Ele não muda a fala por causa de quem escuta.",
+   "B": "\"Daí\" é usado em várias partes do país. Não mostra a origem dele.",
+   "C": "Pessoas de qualquer escolaridade usam essa repetição ao contar uma história em voz alta.",
+   "D": "\"Daí ele perguntou\", \"daí entraram\": na fala, a palavra liga os fatos e mantém o relato em andamento.",
+   "E": "A palavra aparece em quase todas as passagens. Por isso não destaca nenhuma."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-37": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O título, as muitas tarefas e a frase \"pode chamar de Hércules\" ligam João ao herói do mito.",
+   "B": "João não repete os feitos do herói. A história é outra.",
+   "C": "O vocabulário do Texto II é simples e do dia a dia.",
+   "D": "Hércules trabalha para pagar por crimes. João trabalha para viver.",
+   "E": "O Texto I usa bastante o presente: \"é\", \"são impostos\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-38": {
+  "resposta": "B",
+  "motivos": {
+   "A": "\"O que passou de raspão\" é o outro asteroide, e não o da Sibéria.",
+   "B": "\"Sua\" retoma \"qualquer detrito espacial\": a trajetória é a do detrito que se aproximasse da Terra.",
+   "C": "\"Isso\" retoma o que veio antes: o asteroide era pequeno demais.",
+   "D": "\"O que\" retoma a ideia de identificar o detrito com antecedência.",
+   "E": "O \"asteroide da Sibéria\" é o meteoro citado na primeira linha."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-39": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto fala do rádio. A televisão aparece só como comparação.",
+   "B": "O texto não diz que o podcast venceu o rádio. Diz que é uma continuação dele.",
+   "C": "O rádio resistiu à TV e chegou à internet como web rádio e podcast. \"Se reinventou com o tempo.\"",
+   "D": "O texto não diz que a TV mudou o radiojornalismo.",
+   "E": "As relações entre as pessoas não são o tema."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-40": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O narrador descreve com deboche: a \"mão repolhuda\", as \"banhas moles\", o \"tremor lúbrico\". O café de domingo é um encontro que faz todos rirem às escondidas.",
+   "B": "A pensão não é descrita como suja ou insalubre.",
+   "C": "O coronel é \"prático\" e \"não admitia bobagens\". Não há sentimentalismo.",
+   "D": "A concessão do coronel é citada, mas a cena é sobre os costumes da casa.",
+   "E": "Celina deixou a escola, mas o narrador não trata disso como desigualdade."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O tatu tem traços simplificados e desenhos geométricos. E o texto fala de respeito, e não de domínio.",
+   "B": "O povo faz os bancos no \"estilo tradicional\" recebido dos ancestrais. O tatu vira banco, um objeto sagrado ligado à criação.",
+   "C": "O tatu é fácil de reconhecer: focinho, casco e cauda.",
+   "D": "Os desenhos enfeitam o banco, mas não mostram sozinhos a relação sagrada descrita no Texto I.",
+   "E": "O tatu é um animal real, e não uma figura fantástica."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-43": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O número de famílias é um dado de apoio.",
+   "B": "A tradição foi quebrada: a sucessão era masculina.",
+   "C": "O estudo dos antropólogos é parte da história da cacique.",
+   "D": "Maria de Lourdes foi a primeira cacique mulher do Ceará e prepara duas filhas para sucedê-la. A reportagem destaca essa liderança.",
+   "E": "O reconhecimento foi uma luta de Pequena, que é o centro do texto."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-44": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O \"se\" só introduz o convite à lista de motivos.",
+   "B": "\"Parece que\" fala da concorrência com a tecnologia, e não do valor da leitura.",
+   "C": "A metáfora aparece uma vez. O que convence é a lista.",
+   "D": "O texto traz quatro razões numeradas, como o laço emocional e \"ensina sobre o mundo\". Dar motivos é a estratégia para convencer.",
+   "E": "\"Nossa função\" inclui o autor, mas não é o argumento principal."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-45": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A frase é uma definição simples, e não uma descrição técnica do desenho.",
+   "B": "\"Gufra\" tem um só sentido no desenho.",
+   "C": "O texto diz que gufra é \"a quantidade de água que pode ser segurada com as mãos\". A frase explica a palavra desenhada.",
+   "D": "A série trata de palavras sem equivalente em outras línguas.",
+   "E": "O texto facilita a compreensão. Não aponta dificuldade."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-46": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto não fala de moeda.",
+   "B": "O nome mudou por pressão da Grécia, e não para proteger a cultura.",
+   "C": "Minorias étnicas não são citadas.",
+   "D": "O território continua o mesmo.",
+   "E": "A Grécia bloqueava a entrada do vizinho na União Europeia por causa do nome. Com a mudança, o caminho para a integração se abre."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-47": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A diferença de temperatura não leva a fumaça de um continente a outro.",
+   "B": "A insolação não transporta os gases.",
+   "C": "As chuvas de relevo caem perto das serras e não explicam a faixa sobre o oceano.",
+   "D": "A imagem mostra o gás saindo da África e cruzando o Atlântico até o Brasil. Quem o leva são os ventos, as massas de ar em movimento.",
+   "E": "A falta de frentes frias não explica o transporte entre continentes."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-48": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Hume separa a eloquência do conhecimento, e Kant escreveu depois.",
+   "B": "A eloquência age sobre as emoções, e não sobre verdades absolutas.",
+   "C": "Hume diz que ela deixa \"pouco lugar à razão\".",
+   "D": "A eloquência \"subjuga o entendimento\". É o contrário do método racional.",
+   "E": "Para Hume, ela se dirige \"à imaginação e aos afetos\" e conquista os ouvintes. É persuasão, como Platão dizia dos sofistas."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A escola não aparece na pintura nem no texto.",
+   "B": "A América não é citada, e Veneza não a conquistou.",
+   "C": "A pintura mostra pessoas de roupas orientais na praça, e o texto cita a cidade como antigo centro da economia. O comércio no Mediterrâneo unia Ocidente e Oriente.",
+   "D": "As pessoas na praça não indicam a difusão do humanismo.",
+   "E": "As corporações eram de artesãos locais. Não explicam os orientais na cidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-50": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Quem desobedece a uma lei injusta age contra o direito em nome da justiça. É a diferença que Derrida aponta.",
+   "B": "A repressão do Estado usa a lei. Não vai contra ela para ser justa.",
+   "C": "Conflitos entre continentes não são exemplo de ação justa fora da lei.",
+   "D": "A atividade sindical é permitida por lei.",
+   "E": "A mobilização estudantil é, em regra, um direito garantido."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-51": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Os dois vivem com pressa, \"eu também só ando a cem\". A competição não diminuiu.",
+   "B": "A lembrança que foge é pessoal, e não de um grupo.",
+   "C": "O sinal fechado só dá alguns segundos de conversa. O tema não é o trânsito.",
+   "D": "Dois conhecidos se veem no sinal, prometem se falar e já se despedem. Os laços são rápidos e frágeis.",
+   "E": "O telefone é citado como meio de contato, e não como algo ultrapassado."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-52": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O texto não fala de medicina militar.",
+   "B": "A tríplice aliança e os desertores não são citados.",
+   "C": "Os países em guerra controlavam as notícias. Na Espanha neutra, a imprensa era livre e noticiou a doença, que ficou com o nome do país.",
+   "D": "Armas biológicas não aparecem no texto.",
+   "E": "O nome não veio de refugiados. O vírus nem surgiu na Espanha."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-53": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O Texto II mostra a dança aceita na igreja. Não há intolerância.",
+   "B": "No Texto I a dança é proibida, e não um rito.",
+   "C": "Transe e progresso intelectual não são citados.",
+   "D": "O Texto I fala de excomunhão imposta, e não de penitência da pessoa.",
+   "E": "No século IV a Igreja condenava a dança por razões de fé. Hoje a dança gospel atrai fiéis e até forma um mercado."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-54": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O texto fala de quem leva a vida urbana para o interior, e não de tradições do campo.",
+   "B": "As plantações não são o tema.",
+   "C": "O comércio não é citado.",
+   "D": "As estradas não são citadas.",
+   "E": "Só uma \"pequena fração da elite\", com renda e emprego estáveis, faz essa mudança. O deslocamento é para poucos."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-55": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O suplício era a punição antiga. A disciplina é outra forma de poder.",
+   "B": "Foucault fala de pequenos processos em várias instituições, e não de tribunais.",
+   "C": "O texto não fala de nobreza.",
+   "D": "A disciplina se espalha por colégios, hospitais e quartéis, em \"processos muitas vezes mínimos\". O controle chega a toda parte.",
+   "E": "A disciplina age no dia a dia, sem espetáculo."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-56": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A extração de minério não é citada.",
+   "B": "A pesca não é citada, e menos água não a favorece.",
+   "C": "Com o rio baixo, os barcos não passam por parte do ano. As cargas precisam de meios mais caros.",
+   "D": "O Reno serve a grandes fábricas, e não à agricultura de subsistência.",
+   "E": "As fábricas perdem o transporte barato, mas o texto não diz que ficaram velhas ou sem uso."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-57": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Virgínia lembra a feira com o pai, ligada à Paraíba, e a mãe costurando rodeada pelos filhos. As vidas se cruzam nas lembranças dos lugares.",
+   "B": "O trabalho é em casa. Direitos e fábrica não aparecem.",
+   "C": "O texto não fala de preconceito com a fala.",
+   "D": "Não há fábrica nem operários no texto.",
+   "E": "A costura é citada, mas ninguém é separado por região."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-58": {
+  "resposta": "D",
+  "motivos": {
+   "A": "As mulheres já não votavam antes. Isso não explica a queda.",
+   "B": "Os imigrantes não são citados como causa da queda.",
+   "C": "A comprovação exigida que mais cortou eleitores foi outra, a de saber ler.",
+   "D": "A Reforma de 1881, a Lei Saraiva, passou a exigir que o eleitor soubesse ler e escrever. A maioria era analfabeta, e o número de eleitores caiu quase 90%.",
+   "E": "O voto obrigatório aumentaria a participação."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-59": {
+  "resposta": "B",
+  "motivos": {
+   "A": "As pesquisas medem o clima. Não o alteram.",
+   "B": "O desmatamento muda a paisagem da Amazônia, \"um dos grandes provedores de água\". Com menos água no ar, chove menos nas hidrelétricas.",
+   "C": "O problema citado é a oferta de água, e não o consumo das indústrias.",
+   "D": "Acordos sobre o clima não são citados.",
+   "E": "O que mudou foi a floresta, e não as rochas."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-60": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto não fala em poder político.",
+   "B": "A moral vem do que se sente que se deve fazer, e não só do que se quer.",
+   "C": "Monopólio é o contrário da ideia de Smith, e não é citado.",
+   "D": "Para Smith, os comerciantes são \"moralmente motivados\" e distinguem o que querem do que devem fazer. O lucro anda junto com a ética.",
+   "E": "A motivação é a empatia e o dever, e não a fama."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-61": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Tirania e oligarquia são os desvios das formas justas.",
+   "B": "Esses termos não indicam quantos governam.",
+   "C": "Ditadura e autocracia são formas de um só, e anarquia é a falta de governo.",
+   "D": "Esses nomes indicam governo dos ricos, dos técnicos e dos demagogos, e não a divisão de Aristóteles.",
+   "E": "Governo de um é a monarquia, da minoria é a aristocracia e de todos é a democracia. São as três formas da teoria clássica."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-62": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A utopia olha para o que pode ser, e não para as lembranças.",
+   "B": "Quem percebe que o mundo não funciona bem e confia que pode mudá-lo imagina outros caminhos. A utopia mostra alternativas.",
+   "C": "A utopia critica o que existe. Não o justifica.",
+   "D": "O texto fala em rever os fundamentos, e não em mantê-los.",
+   "E": "A utopia orienta a mudança, mas não traz soluções prontas."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-63": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O poder de compra dos brasileiros não explica a exportação.",
+   "B": "O país lidera as exportações de açúcar, café, soja e carnes. Empresas investiram em máquinas, sementes e indústria no campo.",
+   "C": "A agropecuária moderna precisa de mais trabalho especializado.",
+   "D": "Real mais caro encarece os produtos lá fora e atrapalha as vendas.",
+   "E": "Cultivos de subsistência alimentam a família. Não geram exportação."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-64": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O atentado de 1954 contra Lacerda matou o major Vaz. A UDN, partido de Lacerda, atacou ainda mais o governo e pediu a renúncia de Vargas.",
+   "B": "Os sindicatos não intervieram no conflito como consequência imediata.",
+   "C": "A reação pública foi contra o governo. A comoção a favor de Vargas veio depois de sua morte.",
+   "D": "A censura não era o tema. A imprensa já atacava Vargas.",
+   "E": "A consequência imediata foi a crise contra Vargas, e não um apoio eleitoral."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-65": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A eudaimonia é a felicidade alcançada pela virtude. O texto fala do bem dos outros.",
+   "B": "O hedonismo busca o prazer próprio.",
+   "C": "Ela quer ser \"uma pessoa que luta pelo bem dos outros\" e sofre com as injustiças. Isso é altruísmo.",
+   "D": "O apelido \"protetora dos animais\" era brincadeira. Ela defendia pessoas.",
+   "E": "O pragmatismo julga pela utilidade. Ela fala de justiça e de sentimento."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-66": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A organização existe, mas o ponto do texto é a perda da crítica.",
+   "B": "Marcuse não diz que todos os valores são iguais.",
+   "C": "Segundo o texto, desobedecer parece \"socialmente inútil\".",
+   "D": "A sociedade atende às necessidades e faz a oposição parecer inútil. Sem crítica, sobra uma só dimensão. Marcuse a chamou de sociedade unidimensional.",
+   "E": "A técnica cresce, mas o texto destaca o fim do pensamento crítico."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-67": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A desapropriação muda a posse da terra. Não mantém a ordem agrária como estava.",
+   "B": "O dono perdeu a fazenda por não cumprir a função social.",
+   "C": "A decisão foi contra um grande proprietário.",
+   "D": "A fazenda foi tomada por causa do trabalho escravo e dos danos ao ambiente. A justiça age contra uma situação de exploração e revê a desigualdade no campo.",
+   "E": "Uma desapropriação não torna igual toda a distribuição de terras."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-68": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Os muitos prédios perto do mar indicam o contrário, forte procura por imóveis.",
+   "B": "O farol é antigo, mas o que domina a foto são prédios modernos.",
+   "C": "A foto mostra prédios em área valorizada à beira-mar.",
+   "D": "A foto não permite ver lojas ou comércio.",
+   "E": "Atrás do farol há muitos edifícios altos. É a verticalização da cidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-69": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A escrita não é citada como caminho para a salvação.",
+   "B": "A condição não era a missa ou outro rito. Era partir para lutar.",
+   "C": "A Igreja ofereceu a graça a quem partisse por vontade própria para lutar no Oriente. A salvação vinha dessa ação.",
+   "D": "O texto não fala da espera por um messias.",
+   "E": "O texto fala de uma decisão de cada fiel, e não de uma celebração."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-70": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Cristalizar deixaria a rocha mais firme.",
+   "B": "A água da chuva dissolve o calcário do subsolo e abre vazios. O teto cede, e surge a cratera. É intemperismo químico.",
+   "C": "Recompor a mata protege o solo.",
+   "D": "O subsolo é de calcário e argila, e não de matéria orgânica.",
+   "E": "Cobrir o solo reduz a entrada de água. O vazio vem da rocha dissolvida."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-71": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O muro é \"patrimônio cultural e histórico\" e lembra a divisão da cidade. Demolir o trecho apaga parte dessa memória.",
+   "B": "As fronteiras políticas mudaram em 1990, com a reunificação.",
+   "C": "No lugar iria um condomínio de luxo, e não um prédio neoclássico.",
+   "D": "O texto não fala de influências orientais.",
+   "E": "O trecho daria lugar a moradias, e não a uma via."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-72": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto não diz que o mundo nunca acaba.",
+   "B": "O texto fala de opostos, e não de desgaste da natureza.",
+   "C": "Heráclito é conhecido pela ideia de que tudo muda.",
+   "D": "Dia e noite, guerra e paz, unido e separado: o mundo é feito de pares de opostos.",
+   "E": "Os opostos formam uma unidade, \"de todos um\". Não é desordem."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-73": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Para os europeus, comer carne humana era \"abominável\", sinal de barbárie. Para os tupis, morrer no ritual era uma honra para o guerreiro.",
+   "B": "Os europeus viam barbárie, e não um impulso.",
+   "C": "O guerreiro se sentia honrado, e não humilhado.",
+   "D": "Para os ameríndios era um ritual com regras, e não violência.",
+   "E": "Os europeus condenavam a prática, mas não a chamavam de repressão. Para os tupis, era honra."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-74": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto não fala de partidos.",
+   "B": "Os grupos são pequenos e sem \"organização ampla\", e o preconceito racial faz rejeitar a cultura negra. São pouca união e recusa do outro.",
+   "C": "O texto fala de preconceito, e não de falta de diálogo interno.",
+   "D": "A Constituição garante a liberdade de culto. O problema é outro.",
+   "E": "O pertencimento étnico não é apontado como fraco. O peso é o preconceito."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-75": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O inseticida não reduz a quebra das camadas do solo.",
+   "B": "Os inseticidas matam também abelhas e outros insetos que polinizam as plantas.",
+   "C": "Esses produtos chegam à água do subsolo e aumentam a contaminação.",
+   "D": "O uso desses produtos aumentou a produção.",
+   "E": "O veneno não diminui a erosão."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-76": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Os direitos mudam com a história e os interesses. Não surgem sozinhos.",
+   "B": "Bobbio diz que mudam com a época. Não são de todos os tempos.",
+   "C": "Os direitos mudam com \"carecimentos\" e \"interesses\" e são declarados em cada época. São acordos da sociedade.",
+   "D": "A religião não é citada como origem.",
+   "E": "As classes no poder influem, mas os direitos vêm também das necessidades e das mudanças técnicas. Não são só imposição."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-77": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O carro elétrico parece limpo, mas depende de metais raros tirados de minas e de energia poluente. São recursos que não se renovam.",
+   "B": "Os modelos de produção não são o tema.",
+   "C": "As pessoas sujas de fuligem mostram poluição, e não trabalho qualificado.",
+   "D": "A lei da indústria não é citada.",
+   "E": "Os metais vêm de minas, e não de reciclagem."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-78": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A ideia de direitos humanos é posterior. A Roda era de caridade.",
+   "B": "A Roda cuidava da criança por caridade e buscava \"a salvação da sua alma, via batismo\". O motivo era social e religioso.",
+   "C": "A criança era deixada sem que se soubesse quem eram os pais.",
+   "D": "O texto fala de caridade, e não de ciência.",
+   "E": "A Roda não era voltada ao fim da escravidão."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-79": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Punir serve para proteger a felicidade da sociedade. O castigo é um meio, e a felicidade, o fim. É o utilitarismo de Bentham.",
+   "B": "Para Bentham, conta o resultado, e não o dever em si.",
+   "C": "O direito aqui nasce da utilidade, e não da soma de princípios.",
+   "D": "O texto não busca reconhecer uma regra. Julga o efeito do ato.",
+   "E": "Costumes não são o critério. O critério é a felicidade."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-80": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A coleta seletiva diminui o lixo e apoia a cidade sustentável.",
+   "B": "Reusar a água da chuva é prudência ecológica.",
+   "C": "Canalizar rios cobre o leito, destrói a natureza e aumenta as enchentes. Vai contra a prudência ecológica.",
+   "D": "Árvores refrescam a cidade e melhoram o ar.",
+   "E": "Ensinar a população forma a consciência que o texto pede."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-81": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O voto é igual para todos. Não é uma ação só para mulheres.",
+   "B": "A jornada menor valeria para todos os trabalhadores.",
+   "C": "Acabar com o crime de feminicídio tiraria proteção das mulheres.",
+   "D": "Reduzir a licença prejudicaria as mulheres.",
+   "E": "A Delegacia da Mulher trata de forma diferente quem sofre mais violência. É a discriminação positiva citada no texto."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-82": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Platão liga conhecimento e governo, e não a relação entre pessoas.",
+   "B": "A cidade justa é \"racionalmente dirigida\", e não por mitos.",
+   "C": "Platão criticava a retórica. Quem governa é o filósofo.",
+   "D": "As virtudes existem em Platão, mas o texto trata de quem governa.",
+   "E": "Na cidade justa governam os filósofos, para o bem comum. Quem governa por interesse próprio torna a cidade injusta. Ética e poder andam juntos."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-83": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O texto fala do projeto do império, e não de regras para os jornais.",
+   "B": "Os impressos circulavam, mas a função política citada é sustentar o novo império, e não só divulgar normas.",
+   "C": "O público era a América, e não as metrópoles da Europa.",
+   "D": "A tipografia deu \"legitimação e sustentação\" ao novo império na América, com sede no Rio. Ela ajudou a ligar as regiões, até os sertões, ao governo central.",
+   "E": "O alvo não eram as elites de Portugal."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-84": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A produção orgânica não é citada.",
+   "B": "As estradas não são citadas.",
+   "C": "Saberes nativos não aparecem no texto.",
+   "D": "A UFMG criou o modelo que prevê o fogo, com dados do Inpe. A pesquisa ajuda a proteger o Cerrado.",
+   "E": "O projeto é de instituições brasileiras."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-85": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O Texto I elogia, e o Texto II reclama. As conclusões são diferentes.",
+   "B": "Para o Texto I, o cinema é \"um encanto\". Para o Texto II, os filmes trazem \"dissabores\" aos pais. São visões opostas da mesma diversão.",
+   "C": "Os textos falam de lazer, e não de método de ensino.",
+   "D": "A religião não é citada.",
+   "E": "As opiniões são opostas, e não idênticas."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-86": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A tecnologia torna a oferta de energia mais variada, e não igual.",
+   "B": "O sistema economiza eletricidade no ar-condicionado.",
+   "C": "Climatizar com o calor do solo gasta menos eletricidade. Isso alivia as hidrelétricas, base da geração no país.",
+   "D": "O texto fala de edifícios, e não de indústrias.",
+   "E": "A energia do solo é renovável. A tecnologia usa esse tipo de recurso."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-87": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Os reis não são citados como quem contestou, e as leis não eram escritas.",
+   "B": "Sem leis escritas, os patrícios julgavam a seu favor. Os plebeus lutaram por leis escritas e por participação política, o que levou à Lei das Doze Tábuas.",
+   "C": "Os nobres eram os patrícios, que ganhavam com a situação.",
+   "D": "O conflito era por direitos, e não pela jornada de trabalho.",
+   "E": "Os estrangeiros não são citados no conflito."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-88": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As línguas são só uma parte. O texto fala de muitos saberes.",
+   "B": "O texto protege o que é dos próprios povos, e não influências de fora.",
+   "C": "Sementes, remédios, fauna, histórias, jogos e artes: a lista mostra um conjunto rico de saberes tradicionais.",
+   "D": "O texto vai muito além da sobrevivência. Inclui literatura e artes.",
+   "E": "A economia não é o tema da declaração citada."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-89": {
+  "resposta": "E",
+  "motivos": {
+   "A": "As universidades surgiram só na Idade Média, e os textos não as citam.",
+   "B": "Os textos não falam em grupos religiosos separados.",
+   "C": "Não há conflito entre povos nos textos.",
+   "D": "Os textos valorizam o saber e a habilidade, e não rituais místicos.",
+   "E": "Bezalel recebe habilidade para trabalhar ouro e madeira, e Moisés é forte pela sabedoria. O conhecimento serve ao trabalho e à sociedade."
+  },
+  "em": "2026-12-28"
+ },
+ "v6-90": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A expedição formava coleções sobre outros povos e terras. Na época, isso reforçava o prestígio das potências imperialistas.",
+   "B": "A equipe era de cientistas, e não de militares.",
+   "C": "O objetivo era coletar material, e não divertir ou ajudar.",
+   "D": "Os objetos iam para museus, e não para venda.",
+   "E": "A viagem foi de museus, sem missão religiosa."
+  },
+  "em": "2026-12-28"
+ }
+}

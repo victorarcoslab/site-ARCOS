@@ -1,0 +1,772 @@
+{
+ "v7-92": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A umidade do cativeiro pode ser igual à da natureza. O que falta é a fonte do veneno.",
+   "B": "O veneno vem das formigas e dos cupins que o sapo come. Em cativeiro a comida é outra, e ele não acumula a toxina.",
+   "C": "Não é uma adaptação. O mesmo animal voltaria a ter veneno se comesse as presas naturais.",
+   "D": "O comportamento não produz a toxina. Ela depende do que o animal come.",
+   "E": "Os genes não mudaram. Filhotes de pais venenosos também nascem sem toxina em cativeiro."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-93": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O antígeno da vacina é o próprio vírus inativado. Ele não mata outros vírus.",
+   "B": "Quem se liga ao vírus são os anticorpos, e não o antígeno.",
+   "C": "Imunoglobulinas prontas estão no soro, e não na vacina.",
+   "D": "O vírus inativado faz o corpo produzir anticorpos, que são proteínas. Eles se ligam ao vírus e o neutralizam, como na etapa 4.",
+   "E": "A pessoa ainda não tem anticorpos contra esse vírus. A vacina provoca a produção deles."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-94": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Uma espécie que domina a área reduz a variedade de nichos, e não a aumenta.",
+   "B": "O assoreamento vem da perda de vegetação e da erosão. O capim cobre o solo.",
+   "C": "As raízes do capim não impedem a entrada de água na terra. O problema citado é a competição.",
+   "D": "O capim-gordura se espalha e compete por luz, água e espaço. Com o tempo, as plantas nativas perdem lugar.",
+   "E": "O capim seco queima com facilidade e tende a aumentar as queimadas."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-95": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O Cerrado tem estação chuvosa marcada e mais oferta de alimento que um deserto.",
+   "B": "Os Pampas têm clima frio e úmido, com campos verdes.",
+   "C": "A Caatinga é semiárida, quente e com períodos longos de escassez. É o ambiente brasileiro mais parecido com o deserto do monstro de gila.",
+   "D": "A restinga fica no litoral, com umidade vinda do mar.",
+   "E": "O Pantanal alaga todos os anos e tem muita oferta de alimento."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-96": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A água dura tem muitos sais de cálcio e magnésio dissolvidos, o contrário do descrito.",
+   "B": "A água pesada tem deutério no lugar do hidrogênio comum. Não se trata da retirada de sais.",
+   "C": "Água sanitária é uma solução de hipoclorito de sódio, usada para limpeza.",
+   "D": "Na destilação a água evapora e é condensada, e os sais ficam para trás. É a água usada em laboratórios e baterias.",
+   "E": "Água oxigenada é uma solução de peróxido de hidrogênio."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-97": {
+  "resposta": "A",
+  "motivos": {
+   "A": "No escuro a pupila se abre. O flash entra por ela, chega à retina, cheia de vasos sanguíneos, e volta avermelhado.",
+   "B": "Com pouca luz a pupila se dilata, e não se retrai.",
+   "C": "A pupila retraída deixa entrar menos luz. Além disso, no escuro ela fica dilatada.",
+   "D": "A pupila não seleciona cores. E no escuro ela se dilata.",
+   "E": "A dilatação está certa, mas ela deixa entrar mais luz de todas as cores, e não menos."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-98": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O peixe de cativeiro pode ser menos tóxico, mas o texto diz que o próprio animal produz a toxina nos órgãos.",
+   "B": "O modo de pesca não retira a toxina do peixe.",
+   "C": "A toxina é termoestável. O cozimento e a fritura não a destroem.",
+   "D": "A toxina é do próprio peixe, e não de micróbios. A higiene não a elimina.",
+   "E": "A toxina fica nas gônadas e vísceras. Se esses órgãos não se romperem, ela não passa para a carne."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-99": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A lipase ácida trabalha dentro dos lisossomos, que fazem a digestão celular em meio ácido. Sem ela, os lipídios se acumulam.",
+   "B": "Os ribossomos produzem proteínas. O problema está na digestão de lipídios.",
+   "C": "As mitocôndrias produzem energia. Elas não contêm a lipase ácida.",
+   "D": "Os peroxissomos degradam ácidos graxos longos e peróxidos, em outro meio e com outras enzimas.",
+   "E": "O retículo liso produz lipídios. A falha é na degradação deles."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-100": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Na fotossíntese as árvores retiram CO₂ do ar e guardam o carbono na madeira e nas folhas.",
+   "B": "A usina eólica evita novas emissões, mas não retira o gás que já está no ar.",
+   "C": "A energia solar reduz emissões futuras. O CO₂ já lançado continua na atmosfera.",
+   "D": "Deixar os combustíveis no solo evita emissões, mas não remove o gás existente.",
+   "E": "Menos lixo significa menos emissões, e não remoção do CO₂ do ar."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-104": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O ponto 1 seria atingido por cargas positivas, desviadas no sentido do campo.",
+   "B": "O campo aponta para cima. Como o elétron é negativo, a força sobre ele é para baixo, e o feixe atinge o ponto 2.",
+   "C": "O ponto 3 está ao lado. O campo é vertical e não desvia o feixe para os lados.",
+   "D": "O ponto 4 também exigiria uma força horizontal, que não existe.",
+   "E": "O ponto 5 seria atingido se não houvesse campo na região B."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-105": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A reflexão devolve o som, mas não faz a taça vibrar até quebrar.",
+   "B": "Quando a voz tem a mesma frequência natural da taça, ela vibra cada vez mais até quebrar. É a ressonância.",
+   "C": "A velocidade do som depende do ar, e não da voz. E não há duas ondas se sobrepondo como na interferência descrita.",
+   "D": "A ressonância está certa, mas depende da frequência. O timbre só distingue vozes de mesma nota.",
+   "E": "A amplitude está ligada à intensidade, que o enunciado descarta."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-107": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A água devolvida está mais quente, mas não recebeu ácido.",
+   "B": "A água de refrigeração não passa por queima. Ela não libera gases poluentes.",
+   "C": "O combustível nuclear fica no circuito primário, separado da água de refrigeração.",
+   "D": "O circuito de refrigeração não tem contato com o reator. O problema citado é térmico.",
+   "E": "A água volta ao ambiente mais quente, e os gases se dissolvem menos em água quente. Falta oxigênio para os seres aquáticos."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-108": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Az substitui o N, e os índices vão no alto. HNO₃ vira HAzO³, e CaCl₂, CaCl².",
+   "B": "O índice 3 é do oxigênio, e não do nitrogênio. No cloreto de cálcio, o 2 é do cloro.",
+   "C": "O ácido nítrico tem um hidrogênio e três oxigênios. E falta o índice 2 do cloro.",
+   "D": "O índice 3 está no átomo errado, e K é o símbolo do potássio, e não do cálcio.",
+   "E": "HAzO² é o ácido nitroso, e KCl, o cloreto de potássio."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-109": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Na hidrólise a água quebra a molécula. Aqui não entra água.",
+   "B": "O anel com OH já existe no ácido anacárdico. Nenhum grupo fenila é acrescentado.",
+   "C": "A esterificação une um ácido e um álcool e forma água. O produto não é um éster.",
+   "D": "A hidrogenação acrescenta H₂ a ligações duplas. Não há hidrogênio entre os reagentes.",
+   "E": "O grupo COOH some da molécula e sai como CO₂: descarboxilação."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-110": {
+  "resposta": "E",
+  "motivos": {
+   "A": "2,00 mg é a massa inicial, sem nenhum decaimento.",
+   "B": "1,00 mg é o que resta depois de uma meia-vida.",
+   "C": "0,40 mg divide 2,00 por 5. A cada meia-vida a massa cai à metade.",
+   "D": "0,13 mg é o que resta depois de quatro meias-vidas.",
+   "E": "26,5 ÷ 5,3 = 5 meias-vidas. 2,00 ÷ 2⁵ = 2,00 ÷ 32 ≈ 0,06 mg."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-111": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A bioacumulação ocorre com metais e pesticidas persistentes, e não com restos orgânicos.",
+   "B": "Lançadas em rios, as sobras ricas em nitrogênio e fósforo fariam as algas crescer demais. Como adubo, esses nutrientes vão para o solo.",
+   "C": "A camada de ozônio é atacada por gases como os CFC, e não por essas sobras.",
+   "D": "A inversão térmica depende das camadas de ar da atmosfera.",
+   "E": "A chuva ácida vem dos óxidos de enxofre e de nitrogênio lançados na queima de combustíveis."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-112": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A hemofilia é hereditária e vem da falta de um fator de coagulação.",
+   "B": "O escorbuto vem da falta de vitamina C.",
+   "C": "O raquitismo vem da falta de vitamina D ou de cálcio.",
+   "D": "A vitamina A forma o pigmento da retina que permite ver com pouca luz. A falta dela causa cegueira noturna.",
+   "E": "A anemia perniciosa vem da falta de vitamina B12."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-114": {
+  "resposta": "E",
+  "motivos": {
+   "A": "2,7 kg são 100 mol de alumínio. A reação pede 10 mol de Al para 6 de Nb, e não um para um.",
+   "B": "3,0 kg é 2,7 com 10% a mais, sem usar a proporção da equação.",
+   "C": "4,1 kg é cerca de 4,5 menos 10%. O excesso deve ser somado.",
+   "D": "4,5 kg é a quantidade da reação, sem os 10% de excesso.",
+   "E": "9,3 kg de nióbio são 100 mol, que pedem 100 · 10/6 ≈ 167 mol de Al, ou 4,5 kg. Com 10% a mais, cerca de 5,0 kg."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-116": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O surfactante fica por cima, com cadeias cheias de flúor e pouco polares, que não deixam o óleo passar. A água atravessa e segue para as camadas de baixo.",
+   "B": "A camada superior de polímero tem cargas positivas, que interagem com a água. O óleo é barrado antes de chegar a ela.",
+   "C": "A sílica tem carga negativa e atrai água. Ela serve para unir as camadas de polímero.",
+   "D": "A camada inferior de polímero prende o conjunto à malha. O óleo não chega até ela.",
+   "E": "A malha de aço é só o suporte, com furos por onde passa a água."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-117": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O estradiol tem dois grupos OH, um a menos que o estriol.",
+   "B": "O estriol tem três grupos OH, mais que os outros. Eles fazem ligações de hidrogênio com a água e aumentam a solubilidade.",
+   "C": "A estrona tem um só OH e uma cetona, que apenas recebe ligações de hidrogênio.",
+   "D": "O novestrol tem dois OH e ainda um grupo C≡CH, apolar.",
+   "E": "A noretindrona tem um só OH, uma cetona e um grupo apolar C≡CH."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-118": {
+  "resposta": "B",
+  "motivos": {
+   "A": "30 ms considera só os 15 cm do feixe a 5 m/s. O corpo também precisa passar.",
+   "B": "O caso mais rápido é a corrida, a 5 m/s. Para atravessar todo o feixe, o corpo anda 15 + 20 = 35 cm: 0,35 ÷ 5 = 0,07 s = 70 ms.",
+   "C": "300 ms é próximo do tempo de quem anda devagar considerando só o feixe ou o corpo. Quem corre passaria sem ser notado.",
+   "D": "400 ms é maior que o tempo de quem corre e de quem anda rápido (175 ms). Eles não seriam detectados.",
+   "E": "700 ms é o tempo de quem sobe o muro, a 0,5 m/s. Os mais rápidos escapariam."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-119": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A água dissolve a dimetilamina, mas ela continua livre para evaporar e tóxica.",
+   "B": "A dimetilamina é uma base. O ácido acético do vinagre a transforma em um sal, que não evapora.",
+   "C": "O óleo de soja é apolar e não reage com a amina.",
+   "D": "O sal de cozinha é neutro e não reage com a dimetilamina.",
+   "E": "O bicarbonato é básico, como a amina. Ele não a neutraliza."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-120": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Imantar a panela não a aquece. O campo é variável justamente para gerar corrente.",
+   "B": "O calor não vem do deslocamento dos átomos de ferro, que ficam em suas posições.",
+   "C": "A bobina não aquece a panela por irradiação. O vidro continua quase frio.",
+   "D": "O campo que varia induz correntes elétricas no fundo da panela. Ao passar pelo metal, que tem resistência, elas o aquecem: efeito Joule.",
+   "E": "O ar entre a bobina e o vidro não leva calor à panela. O aquecimento ocorre nela."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-122": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Espécies exóticas vêm de outros lugares e não têm adaptações a esse solo extremo.",
+   "B": "Espécies migratórias passam pelo lugar. As das cangas vivem ali e têm distribuição restrita.",
+   "C": "As condições extremas e isoladas selecionam seres adaptados só àquele ambiente. Espécies restritas a uma área são endêmicas.",
+   "D": "O texto fala em elevado número de espécies, e não no domínio de algumas.",
+   "E": "Generalistas vivem em muitos ambientes. Nas cangas as espécies têm distribuição restrita."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-124": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Uma pilha de 0,16 m exerceria 1 250 × 10 × 0,16 = 2 000 Pa, apenas um quinto do limite de 10⁴ Pa.",
+   "B": "Com 0,50 m a pressão seria 6 250 Pa. A laje ainda suportaria mais, então essa não é a altura máxima.",
+   "C": "A pressão da pilha é p = d·g·h. Com p = 10⁴ Pa, h = 10 000 ÷ (1 250 × 10) = 0,80 m. A área de 50 m² não entra na conta.",
+   "D": "Com 1,60 m a pressão seria 20 000 Pa, o dobro do que a laje suporta.",
+   "E": "8,00 m resultaria em 100 000 Pa, dez vezes o limite. É o valor de quem erra uma potência de 10."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-126": {
+  "resposta": "B",
+  "motivos": {
+   "A": "0,54 é 1,23 − 0,69. Subtrair um valor negativo é somar.",
+   "B": "Ao escurecer, o O₂ é reduzido e a prata, oxidada: 1,23 − (−0,69) = +1,92 V. Ao clarear, o Ag₂S é reduzido e o alumínio, oxidado: −0,69 − (−1,68) = +0,99 V.",
+   "C": "Os potenciais não são multiplicados pelo número de elétrons.",
+   "D": "Aqui os potenciais foram multiplicados pelos coeficientes. Eles não mudam com a proporção.",
+   "E": "O clareamento ocorre sozinho, e sua diferença de potencial é positiva."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-127": {
+  "resposta": "B",
+  "motivos": {
+   "A": "2,3 g multiplica por 0,8 em vez de dividir. Com rendimento menor, é preciso mais reagente.",
+   "B": "4,00 L a 453 K são 4/(0,082 · 453) ≈ 0,108 mol de gás. Cada mol do sal dá 3 de gás: 0,036 mol. Com rendimento de 80%, 0,045 mol · 79 ≈ 3,5 g.",
+   "C": "5,9 g passa do valor certo. Cada mol de sal gera três de gás.",
+   "D": "6,8 g é perto de 0,108 · 79 · 0,8, sem dividir pelos três gases.",
+   "E": "8,9 g não divide direito o total pelos três gases produzidos."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-128": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A soma do vento foi feita com o sinal errado para Leste, e o avião precisa ir para Norte e para cima.",
+   "B": "O vento já empurra 30 km/h para Leste. O avião precisa de menos, e não de mais.",
+   "C": "A velocidade em relação ao solo é essa, mas para Leste. Falta ainda descontar o vento.",
+   "D": "Em 0,1 h o avião precisa de 200 km/h a Leste, 200 a Norte e 10 para cima. Descontando o vento: 200 − 30 = 170, 200 + 20 = 220 e 10 + 1 = 11.",
+   "E": "O vento sopra para Sul. O avião precisa compensar com 220 para Norte, e não 180."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-130": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O sensor 1 tem a reta quase horizontal. Ele é o menos sensível de todos.",
+   "B": "Os sensores 1 e 3 têm as retas menos inclinadas.",
+   "C": "O sensor 3 varia só cerca de 20 ohms em todo o intervalo.",
+   "D": "O sensor 4 varia cerca de 58 ohms, e o 5, cerca de 80.",
+   "E": "Sensibilidade é quanto a resistência muda por grau, a inclinação da reta. As maiores são a do 2 (cerca de 150 ohms) e a do 5 (cerca de 80)."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-131": {
+  "resposta": "A",
+  "motivos": {
+   "A": "A esquistossomose depende de um caramujo aquático, que hospeda o verme. O ácido teve alta eficiência contra moluscos aquáticos adultos.",
+   "B": "O Aedes aegypti transmite a febre amarela urbana, e contra ele a eficiência foi baixa.",
+   "C": "A bactéria da coqueluche não foi testada.",
+   "D": "Contra o bacilo de Koch, da tuberculose, a eficiência foi só média.",
+   "E": "A dengue é transmitida pelo Aedes aegypti, e a eficiência contra as larvas foi baixa."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-132": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A massa do carvão não explica a diferença. O que muda são os poros.",
+   "B": "A dureza não interfere na retenção de impurezas.",
+   "C": "O carvão ativado é até menos denso, por ter mais poros. Não é a densidade que retém as impurezas.",
+   "D": "Com muitos poros, o carvão ativado tem uma superfície enorme. A adsorção ocorre na superfície, e mais impurezas ficam presas.",
+   "E": "A condução de eletricidade não participa da retenção de contaminantes."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-133": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A bactéria recebeu genes novos. Ela não tem apenas os seus.",
+   "B": "A E. coli não tem ciclo circadiano próprio, como diz o texto.",
+   "C": "Só os genes do relógio foram transferidos, e não os do metabolismo da cianobactéria.",
+   "D": "A E. coli mantém os genes de seu metabolismo e recebe os do relógio circadiano da cianobactéria.",
+   "E": "A E. coli é um organismo não circadiano. Não há ciclo dela para somar."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-134": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O papo armazena alimento e não influencia o encharcamento das penas.",
+   "B": "Penas das asas em falta atrapalhariam o voo. O problema observado é a água nas penas.",
+   "C": "A glândula uropigial produz um óleo que a ave espalha nas penas e as impermeabiliza. Com menos óleo, elas encharcam e a ave afunda.",
+   "D": "A membrana entre os dedos serve para nadar, e não para manter as penas secas.",
+   "E": "Os ossos pneumáticos deixam a ave leve, mas não explicam as penas encharcadas."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-137": {
+  "resposta": "E",
+  "motivos": {
+   "A": "0,0050 L é a quantidade de S₂, que não muda.",
+   "B": "0,0100 L é o dobro de S₂. Retirar isso quase não mudaria a porcentagem.",
+   "C": "Retirando 0,5 L, S₁ ficaria em cerca de 99,947%.",
+   "D": "4,9775 não corresponde à conta. O volume final é exatamente 5 L.",
+   "E": "S₂ é 0,05% de 10 L = 0,005 L. Para ela ser 0,10%, o total deve ser 0,005 ÷ 0,001 = 5 L. Retiram-se 5 L."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-138": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com 20.100 L chegariam só 19.800. O descarte é de 300 L.",
+   "B": "20.200 usa os 200 L a mais que a distribuidora enviou, e não o que se perdeu.",
+   "C": "O descarte foi 10.200 − 9.900 = 300 L e não depende da quantidade. Para entregar 20.000 L, enviam-se 20.300.",
+   "D": "20.400 dobra o envio anterior. O descarte não dobra.",
+   "E": "20.600 dobra o descarte, que é fixo em 300 L."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-139": {
+  "resposta": "C",
+  "motivos": {
+   "A": "360 é o quarto valor em ordem. A mediana usa o quinto e o sexto.",
+   "B": "370 é a média (3.700 ÷ 10), e não a mediana.",
+   "C": "Em ordem: 320, 340, 350, 360, 380, 380, 390, 390, 390, 400. Os dois centrais são 380.",
+   "D": "390 é a moda, o valor que mais se repete.",
+   "E": "400 é o maior valor do quadro."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-140": {
+  "resposta": "A",
+  "motivos": {
+   "A": "São 3 · 170 = 510 mg de sódio no pacote, o menor total.",
+   "B": "São 4 · 501 = 2.004 mg no pacote.",
+   "C": "São 8 · 264 = 2.112 mg no pacote, o maior total.",
+   "D": "São 6 · 175 = 1.050 mg no pacote.",
+   "E": "São 5 · 166 = 830 mg. Tem o menor valor por porção, mas são cinco porções."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-141": {
+  "resposta": "D",
+  "motivos": {
+   "A": "9 não considera que faces iguais têm a mesma cor.",
+   "B": "8 conta um grupo de seis faces iguais e mais duas. Faltam agrupar as faces do outro sólido.",
+   "C": "6 é o número de faces laterais de cada sólido, que são iguais entre si.",
+   "D": "São 4 tipos: os 6 retângulos do prisma, os 6 trapézios do tronco, o hexágono maior e o hexágono menor.",
+   "E": "3 esquece que os dois hexágonos das pontas têm tamanhos diferentes."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-142": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A frequência só é constante antes de t₁ e depois de t₂. Entre eles, diminui.",
+   "B": "Se fosse diretamente proporcional ao tempo, ela aumentaria.",
+   "C": "Se fosse inversamente proporcional, ela continuaria caindo depois de t₂.",
+   "D": "Entre t₁ e t₂ a curva desce de f₁ até f₂. Depois de t₂ ela fica horizontal.",
+   "E": "A queda é uma curva, e não uma reta, e depois de t₂ não há mais queda."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-143": {
+  "resposta": "B",
+  "motivos": {
+   "A": "0,02 não corresponde a 10,00 − 9,58.",
+   "B": "10,00 − 9,58 = 0,42 segundo.",
+   "C": "0,52 erra o empréstimo na casa dos décimos.",
+   "D": "1,02 não considera que a marca é menos de um segundo abaixo de 10.",
+   "E": "1,42 esquece de descontar a unidade emprestada."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-145": {
+  "resposta": "B",
+  "motivos": {
+   "A": "30/90 não corresponde aos dados. Os homens são 40% dos que acessam redes.",
+   "B": "90% dos internautas acessam redes, e 40% destes são homens: 0,9 · 0,4 = 0,36 = 36/100.",
+   "C": "40/100 é a parte de homens só entre os que acessam redes sociais.",
+   "D": "40/90 mistura porcentagens de grupos diferentes. Os 40% são dos 90%.",
+   "E": "46/90 não corresponde ao produto 0,9 · 0,4."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-146": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com 10 m³ o carro roda 130 km. São precisos 210 por semana.",
+   "B": "Com 14 m³ o carro roda 182 km, menos que os 210 da semana.",
+   "C": "São 30 · 7 = 210 km por semana. 210 ÷ 13 ≈ 16,2 m³. O menor cilindro que serve é o de 17.",
+   "D": "21 m³ também servem, mas o preço é maior.",
+   "E": "25 m³ também servem, mas é o mais caro."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-147": {
+  "resposta": "A",
+  "motivos": {
+   "A": "S está à mesma distância de V e T, e U também. U = V + T − S, com T = (2; 4): U = (4; 8). A reta por (6; 2) e (4; 8) é y = −3x + 20.",
+   "B": "Em x = 6 essa reta dá −2, e o herói está em (6; 2).",
+   "C": "Em x = 6 essa reta dá −38, muito longe de S.",
+   "D": "Em x = 6 essa reta dá 34, e a inclinação está com o sinal trocado.",
+   "E": "Passa por S, mas sobe. A diagonal SU desce da esquerda para a direita."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-148": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A ficção tem 200 livros, mais que a demanda de 160.",
+   "B": "A biografia tem 96 livros, mais que a demanda de 80.",
+   "C": "Autoajuda tem 50 + 80 = 130 livros, e a demanda é 136. É o único gênero em que o estoque não basta.",
+   "D": "O estoque de biografia é o menor, mas cobre a demanda.",
+   "E": "O romance tem 146 livros, e a demanda é 140. O total é que importa, e não só os autores brasileiros."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-149": {
+  "resposta": "E",
+  "motivos": {
+   "A": "2 é 10% de 20. Os 10% são do total de matrículas.",
+   "B": "12 não corresponde a 10% de 400.",
+   "C": "20 é o número de matrículas em francês em 2024.",
+   "D": "22 é 20 com 10% a mais. A estimativa usa a porcentagem de 2023 sobre o total.",
+   "E": "O total de 2024 é 280 + 80 + 20 + 20 = 400. Com 10% para francês, 40 matrículas."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-150": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O I tem 9 · 100 = 900 cm. É o maior na tela, mas a escala é a menor.",
+   "B": "O II tem 5 · 300 = 1.500 cm.",
+   "C": "O III tem 5 · 600 = 3.000 cm, ou 30 m, o maior deslocamento.",
+   "D": "O IV tem 3 · 700 = 2.100 cm.",
+   "E": "O V tem 2 · 1.000 = 2.000 cm."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-151": {
+  "resposta": "B",
+  "motivos": {
+   "A": "21 vem de contar errado os vértices do meio.",
+   "B": "São 5 vértices no pentágono, 10 no anel do meio e 10 no decágono: 25. Pela conta, 5 quadrados, 25 triângulos, 1 pentágono e 1 decágono têm 110 lados, 55 arestas, e V = 55 − 32 + 2 = 25.",
+   "C": "55 é o número de arestas.",
+   "D": "80 não corresponde à relação de Euler com 32 faces e 55 arestas.",
+   "E": "110 é a soma dos lados de todas as faces. Cada aresta foi contada duas vezes."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-152": {
+  "resposta": "D",
+  "motivos": {
+   "A": "800 é menos que o aumento proporcional às horas trabalhadas.",
+   "B": "1.080 considera só o aumento das horas, de 6 para 9.",
+   "C": "1.200 considera só o aumento de funcionários, de 3 para 5.",
+   "D": "São 720 ÷ (3 · 6) = 40 tijolos por hora de cada um. Com 5 pessoas e 9 horas, 5 · 9 · 40 = 1.800.",
+   "E": "2.520 não corresponde a 45 horas de 40 tijolos."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-153": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O código começa pelo andar, 2, e não pelo funcionário.",
+   "B": "O primeiro dígito é o andar. Aqui ele começa pelo zero do setor ou do turno.",
+   "C": "O andar é o 2, e o turno da manhã, 0, vem no fim.",
+   "D": "Andar 2, setor 08, funcionário 109 e manhã 0: 2 08 109 0, ou 2081090.",
+   "E": "Aqui o setor ficou sem o zero à esquerda, e o último dígito é zero sobrando."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-154": {
+  "resposta": "D",
+  "motivos": {
+   "A": "1/2 seria a chance com só dois envelopes.",
+   "B": "1/10 não corresponde ao número de ordens, que é 4! = 24.",
+   "C": "1/16 vem de 4 · 4. Os envelopes não se repetem.",
+   "D": "Os 4 envelopes podem ser devolvidos de 4! = 24 modos. Só um deles é o certo.",
+   "E": "1/256 vem de 4⁴, que permitiria devolver o mesmo envelope a duas pessoas."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-155": {
+  "resposta": "B",
+  "motivos": {
+   "A": "720 é o dobro. Os 80 do basquete correspondem a 8 linhas da escala, 10 por linha.",
+   "B": "Basquete ocupa 1 + 3 + 4 = 8 linhas e tem 80 estudantes: 10 por linha. Futebol são 18 linhas e vôlei, 10: 180 + 100 + 80 = 360.",
+   "C": "320 supõe que o basquete seja um quarto do total. Ele é menos que isso.",
+   "D": "288 não corresponde às 36 linhas de 10 estudantes.",
+   "E": "240 supõe três modalidades com 80 estudantes cada uma."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-156": {
+  "resposta": "A",
+  "motivos": {
+   "A": "PQ e PS formam 130° e têm 4 h cada. TR é paralelo e igual a SQ: √(16 + 16 + 2 · 16 · 0,64) ≈ 7,24 h, ou 7 h 15 min. A direção de S para Q é 135.",
+   "B": "45 levaria o barco para nordeste. O destino está a sudeste de T.",
+   "C": "12 horas é mais que a soma dos dois trechos de 4 h, que daria 8.",
+   "D": "6 horas não corresponde à distância SQ, de cerca de 7,24 h.",
+   "E": "A direção 45 é nordeste, e o tempo também não corresponde à distância."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-157": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A média é 25, mas o desvio 10 permite muitas idades fora de 20 a 30.",
+   "B": "A mediana é 25, mas com desvio 9 pode haver muitas mulheres abaixo de 20 ou acima de 30.",
+   "C": "A moda 25 só diz que essa idade é a mais frequente. As outras podem ser quaisquer.",
+   "D": "Média 25 e desvio 1: as idades ficam muito perto de 25. A maioria está, com certeza, entre 20 e 30.",
+   "E": "As idades vão de 20 a 35. A maioria pode ter mais de 30."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-158": {
+  "resposta": "E",
+  "motivos": {
+   "A": "1 não basta. O trecho deve ser feito em 273 s.",
+   "B": "2 não basta: o tempo médio ficaria acima de 281 s.",
+   "C": "8 não basta: o tempo médio ficaria acima de 281 s.",
+   "D": "9 não basta: o tempo médio ficaria acima de 281 s.",
+   "E": "O total deve ser 5 · 281 = 1.405 s. Já foram 1.132: restam 273. O 4º trecho levou 288: 288 − 273 = 15 s a menos."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-160": {
+  "resposta": "A",
+  "motivos": {
+   "A": "De P, João anda para oeste até a esquina, sobe três quarteirões e vira à esquerda. O segundo quarteirão a oeste é o da casa A.",
+   "B": "De Q não há três quarteirões ao norte: ele está na primeira linha.",
+   "C": "De R não há quarteirões a oeste. Ele está na primeira coluna.",
+   "D": "De S, três quarteirões ao norte levam à primeira linha, longe da casa A.",
+   "E": "De T o caminho termina um quarteirão a leste da casa A."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-161": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com 135 toneladas recicladas o custo seria de R$ 617.500, acima da meta de 570 mil.",
+   "B": "Petróleo custa 10.000 por tonelada. O mês custou 1.100.000 + 40.000 = 1.140.000, e a meta é 570.000. Com x reciclado, 500x + 10.000(190 − x) ≤ 570.000 dá x ≥ 140.",
+   "C": "155 atende à meta, mas não é o mínimo.",
+   "D": "160 atende à meta, mas não é o mínimo. Dobrar os 80 não é preciso.",
+   "E": "175 atende à meta, mas não é o mínimo."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-162": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Isso conta só os casais. Falta escolher qual das duas pessoas ocupa cada cargo.",
+   "B": "O presidente pode ser qualquer um dos 20. O secretário, 18, sem o par do primeiro. O tesoureiro, 16.",
+   "C": "Isso permite que os dois do mesmo casal ocupem cargos.",
+   "D": "A escolha entre as duas pessoas do casal ocorre nos três cargos: seria vezes 2³, e não vezes 2.",
+   "E": "A ordem dos cargos já está contada. Multiplicar por 2 conta em dobro."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-163": {
+  "resposta": "E",
+  "motivos": {
+   "A": "1,5 divide 30 por 20 sem passar metros para centímetros.",
+   "B": "2,25 é o quadrado de 1,5. A escala compara comprimentos na mesma unidade.",
+   "C": "Na escala 1 : 10 a obra teria 2 m.",
+   "D": "Na escala 1 : 100 a obra teria 20 m.",
+   "E": "30 m são 3.000 cm. 3.000 ÷ 20 = 150: a escala é 1 : 150."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-164": {
+  "resposta": "C",
+  "motivos": {
+   "A": "\"1,59 vezes\" indica multiplicação, e não soma.",
+   "B": "A concentração maior é a do trabalho, T, e a relação é um produto.",
+   "C": "T é 1,59 vezes F: T = 1,59F, ou T/F = 1,59.",
+   "D": "Está invertido. Assim a folga teria a maior concentração.",
+   "E": "O produto das duas não é constante. O que é fixo é a razão."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-165": {
+  "resposta": "C",
+  "motivos": {
+   "A": "185,60 não soma o lucro nem todas as despesas por vaga.",
+   "B": "226,09 não corresponde a 29.424 ÷ 120.",
+   "C": "O seguro vai a 36 · 1,2 = 43,20 por veículo: R$ 5.184. Com a manutenção, 19.424, e com o lucro, 29.424. Dividindo por 120: R$ 245,20.",
+   "D": "268,93 aplica os 20% também à manutenção: (17.088 + 5.184 + 10.000) ÷ 120.",
+   "E": "285,60 não corresponde a 29.424 ÷ 120."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-166": {
+  "resposta": "D",
+  "motivos": {
+   "A": "5 taças gastariam só 1.250 mL do pote de 20 litros.",
+   "B": "8 é dez vezes menos que o certo.",
+   "C": "50 porções de 250 mL gastam 12.500 mL. Ainda sobra sorvete.",
+   "D": "20.000 cm³ são 20.000 mL. 20.000 ÷ 250 = 80 taças.",
+   "E": "800 é dez vezes mais que o certo."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-168": {
+  "resposta": "B",
+  "motivos": {
+   "A": "288 não corresponde a (27,9 − 18) · 0,3 · 100.",
+   "B": "O círculo tem 3,1 · 9 = 27,9 cm², e o quadrado, 6²/2 = 18 cm². A diferença, 9,9, vezes 0,3 cm dá 2,97 cm³. São 100 medalhas: 297 cm³.",
+   "C": "567 não corresponde à área externa ao quadrado, de 9,9 cm².",
+   "D": "990 esquece a espessura de 0,3 cm.",
+   "E": "1.134 não corresponde à área externa ao quadrado, de 9,9 cm²."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-169": {
+  "resposta": "E",
+  "motivos": {
+   "A": "2/3 é a parte dos dados que Artur tem. Os empates dão vitória a João.",
+   "B": "A chance de João é 91/216, menor que 4/9 e menor que metade.",
+   "C": "91/216 é a chance de João, e não a de Artur.",
+   "D": "O valor é a chance de João, mas a de Artur é maior.",
+   "E": "João vence com j se os dois dados de Artur forem até j: (1 + 4 + 9 + 16 + 25 + 36)/216 = 91/216. Artur vence nos outros 125/216."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-172": {
+  "resposta": "D",
+  "motivos": {
+   "A": "4 não corresponde à diferença entre R$ 45 e R$ 24.",
+   "B": "8 é o rendimento da gasolina a 60 km/h.",
+   "C": "14 vem de usar o melhor rendimento, a 100 km/h. A viagem foi a 60.",
+   "D": "A 60 km/h, o GNV rende 10 km/m³ e a gasolina, 8 km/L. Em 120 km com cada um: 12 m³ por R$ 24 e 15 L por R$ 45. A diferença é R$ 21.",
+   "E": "30 não corresponde à diferença entre 45 e 24."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-173": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A I custa 200 + 800 + 400 = R$ 1.400,00, a mais cara.",
+   "B": "R$ 280,00 soma uma só aula de cada. São 20 teóricas e 10 práticas.",
+   "C": "A II custa 600 + 500 + 200 = R$ 1.300,00, mais que a III.",
+   "D": "R$ 460,00 soma uma só aula de cada.",
+   "E": "A III custa 20 · 20 + 10 · 40 + 400 = R$ 1.200,00, o menor total."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-174": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com 10 garrafas sairiam só 4,5 L, abaixo do mínimo.",
+   "B": "A caixa enche com 2,5 · 1,5 · 2 = 7,5 L. Podem ser poupados 2,5 L: 2,5 ÷ 0,3 ≈ 8,3, ou 8 garrafas.",
+   "C": "Com 4 garrafas ainda sairiam 6,3 L. Cabem mais.",
+   "D": "Com 3 garrafas ainda sairiam 6,6 L. Cabem mais.",
+   "E": "Com 2 garrafas ainda sairiam 6,9 L. Cabem mais."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-175": {
+  "resposta": "E",
+  "motivos": {
+   "A": "4 é a variação do raio, de 12 para 16 cm.",
+   "B": "12 atende só a tortas menores. A maior tem 32 cm de diâmetro.",
+   "C": "16 é o raio da maior torta.",
+   "D": "18 esquece a folga de 1 cm de cada lado: 32 − 14.",
+   "E": "A maior torta tem 32 cm de diâmetro. Com 1 cm livre de cada lado, a caixa mede 34 cm: 34 − 14 = 20."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-177": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Projeto 1: semicírculos de raios 6 e 3: 3 · 36/2 + 3 · 9/2 = 67,5 m². Projeto 2: raio 9, 3 · 81/2 = 121,5 m². O 1 tem a menor área.",
+   "B": "121,5 m² é a área do projeto 2, mas ela é maior que a do 1.",
+   "C": "135 é a soma de dois círculos inteiros. Os túneis são semicírculos.",
+   "D": "243 é a área de um círculo inteiro de raio 9, e o projeto 2 é o maior.",
+   "E": "As larguras somadas são iguais, 18 m, mas as áreas não: elas crescem com o quadrado do raio."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-179": {
+  "resposta": "C",
+  "motivos": {
+   "A": "36 não considera todas as escolhas dos outros presentes.",
+   "B": "53 não corresponde ao produto 2 · 15 · 10.",
+   "C": "O mais velho ganha a bicicleta ou o celular (2) e mais 2 dos 6 outros (15). O mais novo escolhe 3 dos 5 restantes (10), e o do meio fica com 2. São 2 · 15 · 10 = 300.",
+   "D": "360 não corresponde ao produto 2 · 15 · 10.",
+   "E": "560 é o total sem a condição do filho mais velho: C(8,3) · C(5,3)."
+  },
+  "em": "2026-12-28"
+ },
+ "v7-180": {
+  "resposta": "C",
+  "motivos": {
+   "A": "4,5 é só o segundo tempo. Falta a prorrogação.",
+   "B": "6,0 soma 1,5 km. Em 30 minutos ele percorre 3.",
+   "C": "Em 45 min foram 4,5 km, ou 0,1 km por minuto. Em 30 min de prorrogação, mais 3 km: 7,5 km.",
+   "D": "9,0 soma mais 45 minutos. A prorrogação tem 30.",
+   "E": "12,0 conta também o primeiro tempo, em que ele não jogou."
+  },
+  "em": "2026-12-28"
+ }
+}

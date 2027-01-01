@@ -1,0 +1,277 @@
+{
+ "e3f08a111a94-41": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Todos os pontos da curva são combinações possíveis de produzir.",
+   "B": "Em pleno emprego a economia está sobre a curva, e isso é ser eficiente.",
+   "C": "Sobre a curva não dá para melhorar um lado sem piorar outro.",
+   "D": "Certa. No pleno emprego, a economia tira o máximo dos recursos escassos que tem.",
+   "E": "Só é possível aumentar um bem sem reduzir o outro quando há recursos parados."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-43": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A renda do consumidor desloca a demanda.",
+   "B": "Certa. Uma tecnologia melhor reduz o custo de produzir e aumenta a oferta.",
+   "C": "Gostos mudam a demanda.",
+   "D": "A banca trata os preços de substitutos e complementares como fator da demanda.",
+   "E": "O tamanho da população influencia o número de compradores."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "-0,2 vem de usar só o ponto inicial: -20% ÷ 100%.",
+   "B": "-0,5 não resulta da conta com as médias.",
+   "C": "Certa. Quantidade: -20 ÷ 90 = -0,222. Preço: 2 ÷ 3 = 0,667. A razão é -1/3.",
+   "D": "-1/6 é metade do resultado correto.",
+   "E": "O sinal é negativo: o preço sobe e a quantidade cai."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-45": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O outro pode ser normal, mas não é obrigatório.",
+   "B": "O outro pode ser inferior, mas também não é obrigatório.",
+   "C": "Certa. Se a renda sobe e um bem é normal, o consumo do outro pode subir ou cair. Só os dois juntos não podem ser inferiores.",
+   "D": "Os dois dividem a mesma renda, então há relação entre eles.",
+   "E": "Pode ser de luxo, mas nada obriga a isso."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-47": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O produto marginal é o ganho com uma unidade a mais do insumo, os fatores fixos não variam, e rendimento crescente é produzir mais que na proporção dos fatores.",
+   "B": "A terceira é a definição correta de rendimento crescente de escala.",
+   "C": "A segunda é verdadeira: são os fatores fixos, como o prédio no curto prazo.",
+   "D": "A primeira é verdadeira: é a definição de produto marginal.",
+   "E": "A primeira e a terceira também são verdadeiras."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-48": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Preço igual ao custo marginal é a regra da concorrência perfeita.",
+   "B": "Certa. Na parte inelástica a receita marginal é negativa. Produzir menos aumentaria o lucro, então o monopolista não fica ali.",
+   "C": "O custo marginal deve cruzar a receita marginal de baixo para cima.",
+   "D": "O monopolista decide olhando a demanda. Ele nem tem curva de oferta própria.",
+   "E": "O markup varia com a elasticidade da demanda, não é sempre constante."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-49": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A III também está certa: as agências incentivam a concorrência e coíbem abusos.",
+   "B": "A II está errada: cartel é acordo entre concorrentes, no mesmo nível. Não é união vertical.",
+   "C": "A I também está certa: baixar o preço para afastar rivais é prática anticompetitiva.",
+   "D": "Certa. I e III estão corretas. A II erra ao incluir a união vertical no cartel.",
+   "E": "A II está errada, e a I ficou de fora."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-50": {
+  "resposta": "E",
+  "motivos": {
+   "A": "As famílias oferecem os fatores e recebem salários e lucros. Está correto.",
+   "B": "O governo também compra bens das empresas. Está correto.",
+   "C": "As famílias pagam impostos e recebem transferências. Está correto.",
+   "D": "O gasto das famílias é receita das empresas. Está correto.",
+   "E": "Certa. É a exceção: no fluxo básico, quem poupa são as famílias. Empresas e governo costumam tomar esses recursos emprestados."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-53": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A terceira é falsa: se a produtividade cresce mais que o salário, o custo por unidade não sobe.",
+   "B": "Certa. Monetaristas veem excesso de demanda, e estruturalistas veem custos e a estrutura da economia. A terceira é falsa.",
+   "C": "A segunda é verdadeira: a visão da Cepal liga a inflação à industrialização e à estrutura desses países.",
+   "D": "A primeira é verdadeira, e a terceira é falsa.",
+   "E": "As duas primeiras são verdadeiras."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-54": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Pela banca, a informalidade em si não reduz o desemprego. Pode só trocar o tipo de ocupação.",
+   "B": "Mais mulheres procurando trabalho aumenta a força de trabalho e pode elevar a taxa.",
+   "C": "Mais gente oferecendo trabalho, sem novas vagas, aumenta o desemprego.",
+   "D": "Salário menor não garante, sozinho, a queda da taxa.",
+   "E": "Certa. Quem deixa de procurar emprego sai da força de trabalho. A taxa cai, mesmo sem novas vagas."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-55": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A primeira é a friccional (2), não a conjuntural.",
+   "B": "A recessão explica o conjuntural (1), que aqui está na primeira posição.",
+   "C": "Certa. O tempo de busca é friccional, a tecnologia gera o estrutural, e a recessão, o conjuntural.",
+   "D": "A segunda é estrutural (3) e a terceira é conjuntural (1). Estão trocadas.",
+   "E": "A tecnologia (3) está na segunda descrição, não na primeira."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-56": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O saldo do balanço é compensado pela variação de reservas. Está correta.",
+   "B": "Com as reservas incluídas, tudo se soma a zero. Está correta.",
+   "C": "Conta corrente reúne comércio, serviços e rendas primária e secundária. Está correta.",
+   "D": "As reservas incluem haveres, ouro, posição no FMI e direitos especiais de saque. Está correta.",
+   "E": "Certa. É a que não vale: lucros e dividendos são renda primária e ficam na conta corrente, não na conta capital."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-57": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A I está errada: vantagem comparativa é relativa, não absoluta.",
+   "B": "A I troca a ideia de Ricardo pela de Adam Smith.",
+   "C": "A I não se sustenta, porque fala em eficiência absoluta.",
+   "D": "Certa. O estruturalismo critica a inserção baseada em vantagens comparativas, e Heckscher-Olin parte da dotação de fatores.",
+   "E": "A III está certa, mas a II também está."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-58": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Fornecer bens que o mercado não oferece é função alocativa.",
+   "B": "Certa. A função distributiva melhora a repartição da renda, como nos programas contra a pobreza.",
+   "C": "Controlar a demanda é função estabilizadora.",
+   "D": "Manter o valor da moeda também é função estabilizadora.",
+   "E": "Corrigir falhas de mercado é função alocativa."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-60": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Vários orçamentos consolidados: totalidade. Todas as receitas e despesas: universalidade. Exercício definido: periodicidade. Detalhamento: especificação.",
+   "B": "Conhecer todas as receitas e despesas é universalidade (2), não periodicidade.",
+   "C": "Orçamentos autônomos consolidados é totalidade (1), não universalidade.",
+   "D": "A primeira é totalidade (1), e a do detalhamento é especificação (4).",
+   "E": "A primeira não é periodicidade, e o número 3 aparece repetido."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-61": {
+  "resposta": "D",
+  "motivos": {
+   "A": "0,9 é metade do consumo correto.",
+   "B": "1,0 é o capital por trabalhador, não o consumo.",
+   "C": "1,2 não resulta da poupança de 10% da renda.",
+   "D": "Certa. No estado estacionário, 0,1 × 2√k = 0,2k, então k = 1 e y = 2. Consome-se 90%: 1,8.",
+   "E": "2,0 é o produto. Falta tirar a poupança de 0,2."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-62": {
+  "resposta": "C",
+  "motivos": {
+   "A": "1% não vem da divisão da poupança pela relação capital-produto.",
+   "B": "4% confunde a relação 2 ÷ 0,5 com uma porcentagem.",
+   "C": "Certa. A taxa é a poupança dividida pela relação capital-produto: 0,5 ÷ 2 = 0,25, ou 25%.",
+   "D": "100% seria multiplicar 0,5 por 2.",
+   "E": "400% seria dividir 2 por 0,5, com a fração invertida."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-63": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Variância = 25 - 4² = 9. O desvio-padrão é a raiz: 3.",
+   "B": "9 é a variância. Falta tirar a raiz.",
+   "C": "√21 vem de 25 - 4, sem elevar a média ao quadrado.",
+   "D": "√29 vem de somar 25 + 4.",
+   "E": "2,5 não sai da fórmula da variância."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-64": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Somar probabilidades se relaciona à união, não à interseção.",
+   "B": "Certa. Quando os eventos são independentes, a chance de todos ocorrerem é o produto das chances.",
+   "C": "Não há motivo para subtrair a união do produto.",
+   "D": "Essa expressão mistura a fórmula da união com o produto.",
+   "E": "Zero seria o caso de eventos que não podem ocorrer juntos."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-65": {
+  "resposta": "C",
+  "motivos": {
+   "A": "0,42 não está no centro dos valores ordenados.",
+   "B": "A mediana está certa, mas 0,76 esquece o sinal negativo de junho.",
+   "C": "Certa. Em ordem: -0,08; 0,12; 0,23; 0,53; 0,61; 0,71; 0,84. O do meio é 0,53. A amplitude é 0,84 - (-0,08) = 0,92.",
+   "D": "A mediana está certa, mas a amplitude é a diferença entre o maior e o menor, não 0,485.",
+   "E": "0,57 não é a mediana, e 0,84 é só o maior valor."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-66": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O Paasche usa os pesos do período atual e equivale à média harmônica dos preços relativos.",
+   "B": "Isso é o índice de preços de Laspeyres, com pesos do período base.",
+   "C": "O custo de vida é outro conceito, ligado à despesa de uma família.",
+   "D": "Com quantidades relativas, seria índice de quantidade, não de preços.",
+   "E": "Isso é o índice de quantidade de Laspeyres."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-67": {
+  "resposta": "D",
+  "motivos": {
+   "A": "3.300 multiplica em vez de dividir pelos juros.",
+   "B": "909 é o desconto de um único período de 10%.",
+   "C": "330 é o fator 3,30 com a vírgula trocada.",
+   "D": "Certa. Valor de hoje = 1.000 ÷ 3,30 = 303.",
+   "E": "300 é um arredondamento grosseiro. A conta dá 303."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-68": {
+  "resposta": "E",
+  "motivos": {
+   "A": "500 seria o desconto de 10 meses.",
+   "B": "400 seria o desconto de 8 meses.",
+   "C": "300 seria o desconto de 6 meses.",
+   "D": "200 seria o desconto de 4 meses.",
+   "E": "Certa. 60 dias são 2 meses: 1.000 × 0,05 × 2 = 100."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-69": {
+  "resposta": "B",
+  "motivos": {
+   "A": "0,909 é o fator de valor atual, não o de recuperação do capital.",
+   "B": "Certa. Com uma só prestação, recuperar o capital exige 1,1 e acumular também dá 1,1. O fator de formação é 0,1 ÷ (1,1 - 1) = 1,0.",
+   "C": "O último está errado: com um só depósito no final, o fator de formação é 1,0.",
+   "D": "Fator 1,0 nos três seria um empréstimo sem juros.",
+   "E": "Para recuperar o capital é preciso pagar os 10%: 1,1, não 1,0."
+  },
+  "em": "2026-12-28"
+ },
+ "e3f08a111a94-70": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A TIR se compara ao custo do capital, pode ter mais de um valor quando o sinal do fluxo muda várias vezes e engana ao comparar projetos de tamanhos diferentes.",
+   "B": "A terceira é verdadeira: a TIR não mostra o tamanho do ganho.",
+   "C": "A segunda é verdadeira: cada mudança de sinal pode gerar outra raiz.",
+   "D": "A segunda e a terceira são verdadeiras.",
+   "E": "A primeira é verdadeira: aceita-se o projeto se a TIR supera o custo do capital."
+  },
+  "em": "2026-12-28"
+ }
+}

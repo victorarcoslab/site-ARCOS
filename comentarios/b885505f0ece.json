@@ -1,0 +1,277 @@
+{
+ "b885505f0ece-41": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Há excesso, porque a situação atual é pior que a de referência, tanto na consequência quanto na probabilidade.",
+   "B": "\"Pequeno\" não é o valor da tabela para consequência significativa e probabilidade possível frente a essa referência.",
+   "C": "Certa. Na Tabela 3.3 da NR-3, para poucas vítimas, o cruzamento entre significativa/possível e a referência leve/remota dá excesso moderado.",
+   "D": "Substancial apareceria, por exemplo, com probabilidade provável na consequência significativa ou com risco de morte.",
+   "E": "Extremo fica para casos de morte ou lesão severa com probabilidade alta."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-42": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Seriam 16 horas em um dia, e o limite é de 8 horas por dia.",
+   "B": "Certa. No grau de risco 3, o treinamento da CIPA tem 16 horas. Com no máximo 8 horas por dia, bastam 2 dias.",
+   "C": "Três dias também são possíveis, mas não é o menor número.",
+   "D": "Quatro dias seriam 4 horas por dia. Dá para fazer em menos tempo.",
+   "E": "Cinco dias passam muito do mínimo de 2."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-43": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A linha entre a zona de risco e a controlada fica a 0,22 m, para essa tensão.",
+   "B": "A linha entre a controlada e a livre fica a 1,22 m. O trabalhador está um pouco antes dela.",
+   "C": "Certa. Pela NR-10, para 2 kV, a zona de risco vai até 0,22 m e a controlada, até 1,22 m. 1,10 m está entre as duas.",
+   "D": "Para estar na zona de risco, ele teria de ficar a menos de 0,22 m.",
+   "E": "A zona livre só começa depois de 1,22 m."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-44": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A NR-7 não exige que seja no próprio dia do término.",
+   "B": "Certa. O exame deve ser feito em até 10 dias do término. No grau de risco 3, só é dispensado se houver exame clínico há menos de 90 dias, e o dele tem 120.",
+   "C": "14 dias não é o prazo da norma.",
+   "D": "21 dias passa do prazo de 10.",
+   "E": "30 dias também passa do limite da NR-7."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-45": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. No quadro da NR-4, empresa de grau de risco 3 com 101 a 250 empregados precisa de 1 técnico de segurança.",
+   "B": "Dois técnicos só são exigidos em faixa maior de empregados.",
+   "C": "O engenheiro ainda não é exigido com 150 empregados nesse grau de risco.",
+   "D": "Médico e engenheiro só entram com mais empregados.",
+   "E": "Essa equipe é de empresa bem maior no mesmo grau de risco."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-48": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Na NHO 09, a dose de vibração resultante de 0 a 9,1 fica na faixa aceitável. Com 4,0, basta no mínimo manter a condição existente.",
+   "B": "Medidas preventivas como mínimo valem para a faixa seguinte, acima de 9,1.",
+   "C": "Não há necessidade de ação imediata com valor tão baixo.",
+   "D": "Ação corretiva imediata é para valores acima do limite, de 21.",
+   "E": "Essa recomendação vale para a região de incerteza, perto do limite de exposição."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-49": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A clínica trata a lesão, mas não caracteriza o acidente para a Previdência.",
+   "B": "Uma clínica de medicina do trabalho também não tem essa função legal.",
+   "C": "O sindicato pode comunicar o acidente, não caracterizá-lo tecnicamente.",
+   "D": "A empresa comunica o acidente. Ela não decide o nexo.",
+   "E": "Certa. O Decreto 3.048 dá à Perícia Médica Federal a tarefa de identificar o nexo entre o trabalho e o agravo."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-50": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A comunicação no mesmo dia só é obrigatória em caso de morte.",
+   "B": "10 de junho foi sábado, e o prazo é o primeiro dia útil seguinte.",
+   "C": "Certa. O acidente foi na sexta-feira, dia 9. O primeiro dia útil seguinte é segunda-feira, 12 de junho.",
+   "D": "O prazo não vai até o fim do mês seguinte.",
+   "E": "A volta ao trabalho não conta. O prazo corre a partir do acidente."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-51": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A condição ambiente tem outro grupo de códigos na norma.",
+   "B": "O fator pessoal de insegurança usa o grupo 40.",
+   "C": "O tipo de acidente pessoal usa o grupo 20.",
+   "D": "Certa. Na NBR 14280, o código 30.00.00.000 abre o grupo do agente do acidente.",
+   "E": "A fonte da lesão usa o código 35.00.00.000."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-53": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A I está errada: lesão por brincadeira durante o trabalho também é considerada.",
+   "B": "A II está certa, mas a III também está.",
+   "C": "A III está certa, porém a II ficou de fora.",
+   "D": "A I contraria a norma, por isso a combinação cai.",
+   "E": "Certa. Contam a lesão em esporte patrocinado pelo empregador e a dorsolombar com registro claro do acidente. A brincadeira não exclui a lesão."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-54": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Luva de couro ou lona protege de atrito, não de choque.",
+   "B": "O avental de raspa é usado em solda e corte.",
+   "C": "A bota impermeável protege da água.",
+   "D": "Certa. Quem mexe com eletricidade precisa de isolamento, e a luva de borracha isola do choque.",
+   "E": "A perneira protege as pernas de batidas e cortes."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-55": {
+  "resposta": "D",
+  "motivos": {
+   "A": "0,80 m é menos do que a norma permite nessas condições.",
+   "B": "1,00 m também fica abaixo do limite.",
+   "C": "1,25 m aparece em outro item da norma e na NR-18. O texto citado no enunciado é o do limite de 1,50 m.",
+   "D": "Certa. A NBR 9061 diz que escavações de até 1,50 m podem, em geral, ter paredes verticais sem segurança especial, se o solo e a vizinhança permitirem.",
+   "E": "1,75 m só aparece para caso especial de solo coesivo, com condições extras."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-56": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A comunicação com quem está dentro é indispensável.",
+   "B": "A ventilação mecânica mantém o ar respirável.",
+   "C": "Certa. É a exceção: a lista de equipamentos da norma não traz o combate a incêndio.",
+   "D": "Monitorar a atmosfera é essencial para detectar gases e falta de oxigênio.",
+   "E": "O atendimento pré-hospitalar deve estar pronto para emergências."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-58": {
+  "resposta": "B",
+  "motivos": {
+   "A": "1,2 é baixo para o caso geral.",
+   "B": "Certa. A NBR 9061 fixa o fator de segurança mínimo de 1,5 para os casos gerais.",
+   "C": "1,8 é mais do que a norma exige como mínimo.",
+   "D": "2,0 também passa do mínimo.",
+   "E": "2,5 é bem acima do valor pedido."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-59": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Área classificada é aquela em que há, ou pode haver, atmosfera explosiva de gás. Ela exige equipamentos próprios.",
+   "B": "O risco biológico tem outras medidas e não define área classificada.",
+   "C": "O risco de choque é tratado pela NR-10.",
+   "D": "Radiação tem sinalização e controle próprios.",
+   "E": "O monóxido de carbono preocupa pela intoxicação. O termo se refere ao risco de explosão."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-60": {
+  "resposta": "E",
+  "motivos": {
+   "A": "TEPP não é a sigla do curso.",
+   "B": "TCPP também não é usada para esse treinamento.",
+   "C": "TMPP não corresponde ao nome do curso.",
+   "D": "MCPP troca letras da sigla correta.",
+   "E": "Certa. MOPP é o curso de Movimentação Operacional de Produtos Perigosos."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-61": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O azul aparece em rótulo de risco, como o de produto perigoso quando molhado.",
+   "B": "O preto é usado nos números e na borda do painel.",
+   "C": "O branco aparece em rótulos de risco, não no painel.",
+   "D": "Certa. O painel de segurança é laranja, com os números de risco e da ONU em preto.",
+   "E": "O vermelho é a cor do rótulo de inflamáveis."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-62": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A classe 2 é de gases e a 4 é de sólidos inflamáveis. Líquido inflamável é classe 3.",
+   "B": "Certa. Líquidos inflamáveis são classe 3, gases são classe 2 e radioativos são classe 7.",
+   "C": "A classe 5 é de oxidantes, e a 1, de explosivos.",
+   "D": "Os dois primeiros estão certos, mas radioativo é 7. A classe 5 é de oxidantes.",
+   "E": "A classe 4 é de sólidos inflamáveis e a 1, de explosivos."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-63": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Gás tóxico é indicado por uma caveira.",
+   "B": "Material radioativo é indicado por um trevo de três pás.",
+   "C": "Inflamável é representado só pela chama, sem o círculo.",
+   "D": "Certa. A chama sobre o círculo é o símbolo de substância oxidante, que alimenta o fogo com oxigênio.",
+   "E": "Substância infectante tem três luas crescentes sobre um círculo."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-64": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A I está errada: gestão ambiental é assunto da ISO 14001.",
+   "B": "A III está certa, mas a II também está.",
+   "C": "A I não é verdadeira, então a combinação não serve.",
+   "D": "A I fala de gestão ambiental, que não é objeto dessa norma.",
+   "E": "Certa. A OHSAS 18001 ajuda a controlar riscos de acidentes e doenças e segue o ciclo PDCA."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-65": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A auditoria verifica se o sistema segue os critérios.",
+   "B": "A ação corretiva elimina a causa de um problema que já aconteceu.",
+   "C": "\"Ação incidente\" não é um termo da norma.",
+   "D": "Certa. Se o problema ainda é só uma possibilidade, eliminar a causa é ação preventiva.",
+   "E": "A avaliação de risco mede o risco, mas não elimina a causa."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-66": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O Ministério fiscaliza as normas. Não define a política de cada empresa.",
+   "B": "Certa. A alta direção define e autoriza a política de segurança e saúde da organização.",
+   "C": "Os trabalhadores participam e são consultados, mas não autorizam a política.",
+   "D": "O sindicato representa a categoria, sem esse papel na gestão.",
+   "E": "A CIPA ajuda a prevenir acidentes, mas não aprova a política."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-67": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A lei exclui a doença degenerativa.",
+   "B": "A doença endêmica só conta se vier da exposição pelo trabalho.",
+   "C": "Pela banca, a agressão por motivo pessoal não entra. A lei fala em disputa relacionada ao trabalho.",
+   "D": "A doença própria da idade também é excluída por lei.",
+   "E": "Certa. O acidente no caminho entre a casa e o trabalho é equiparado a acidente de trabalho pela Lei 8.213."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-69": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As eventuais (1) não seguem prioridades fixas. Elas atendem emergências.",
+   "B": "A segunda definição tem prazos marcados: é a periódica (3), não a eventual.",
+   "C": "Certa. Rotina: CIPA, SESMT e manutenção, por prioridades. Periódicas: em prazos fixos. Eventuais: sem data. Regulares: por todos, o tempo todo.",
+   "D": "A primeira definição é a de rotina (2), e a segunda, a periódica (3). Aqui estão trocadas.",
+   "E": "A terceira definição está certa, mas a primeira não é a periódica, que tem prazos marcados."
+  },
+  "em": "2026-12-28"
+ },
+ "b885505f0ece-70": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Começa pelo encaminhamento, mas antes é preciso observar.",
+   "B": "O encaminhamento só vem depois de registrar o que foi visto.",
+   "C": "Certa. Primeiro se observa, depois se registra, encaminha-se a quem resolve e, por fim, acompanha-se a solução.",
+   "D": "O acompanhamento é a última etapa, não a primeira.",
+   "E": "Também começa pelo fim: não há o que acompanhar antes de observar."
+  },
+  "em": "2026-12-28"
+ }
+}

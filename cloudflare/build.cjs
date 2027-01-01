@@ -23,6 +23,7 @@ for(const [i,p] of vestPapers.entries()){
 }
 // Provas acrescentadas em provas-*.js usam o número do lote no caminho do caderno.
 const addedPapers={}
+require('node:vm').runInNewContext(read('public/'+html.match(/src="\/(acervo-[a-f0-9]+\.js)"/)[1]),{window:addedPapers})
 for(const [,src] of html.matchAll(/<script src="\/(provas-[a-z]+\.js)"/g))require('node:vm').runInNewContext(read('public/'+src),{window:addedPapers})
 for(const p of addedPapers.ArcosProvas||[]){
  const url=new URL(p.prova),path='/cadernos/vest-'+p.lote+'.pdf'
@@ -30,8 +31,8 @@ for(const p of addedPapers.ArcosProvas||[]){
  assert(url.protocol==='https:' && !url.username && !url.password && !url.port)
  if(url.pathname.toLowerCase().endsWith('.pdf'))catalog[path]=url.href
 }
-const bank = read('public/'+html.match(/src="\/(acervo-[a-f0-9]+\.js)"/)[1])
-const {books,topics} = JSON.parse(bank.slice(bank.indexOf('{'),bank.lastIndexOf('}')+1))
+// Acervo original e cadernos de provas-concursos.js.
+const {books,topics} = addedPapers.ArcosData
 for (const book of books) assert(catalog['/cadernos/'+book.id+'.pdf'], 'Caderno ausente: '+book.id)
 const seen = new Set()
 for (const b of books) {
@@ -45,7 +46,7 @@ for (const b of books) {
 }
 console.log(seen.size+' questões com referência de tema, página e gabarito')
 const pathUtil = require('node:path')
-const routes = ["marcenaria","cc-arq-office","dicadavizinha","naokius","paraguay-house","presidente-prudente-house","ugc","white-house-apartment","marcenaria/studio"]
+const routes = ["marcenaria","cc-arq-office","dicadavizinha","gunner-numbers-uploader","naokius","paraguay-house","presidente-prudente-house","ugc","white-house-apartment","marcenaria/studio"]
 for (const dir of routes) {
   const page = read('public/'+dir+'/index.html')
   for(const [,ref] of page.matchAll(/(?:src|href|poster)=["']([^"']+)["']/gi)){
@@ -55,15 +56,25 @@ for (const dir of routes) {
     assert(fs.statSync(target).isFile(), 'Recurso ausente: '+target)
   }
 }
+const paginas=require('../ferramentas/paginas-questao.cjs').gerar()
+// Questão igual em dois cadernos conta uma vez só nos totais por assunto.
+const indiceQuestoes=JSON.parse(read('public/questoes/indice.json'))
+out('questoes/indice.json',JSON.stringify({...indiceQuestoes,repetidas:[...new Set(paginas.desvios.map(l=>l.split('/')[2].trim()))]}))
+console.log(paginas.paginas+' páginas de questão, '+paginas.comentadas+' com explicação por alternativa')
+let arquivos=0
 for(const name of fs.readdirSync('public',{recursive:true})){
  assert(!/(^|[\\/])(?:\.git|\.env(?:\..*)?|node_modules)(?:[\\/]|$)|\.(?:pem|key|sql|sqlite|bak|pfx|dump)$/i.test(name),'Arquivo privado: '+name)
  const meta = fs.lstatSync(pathUtil.join('public',name))
  assert(!meta.isSymbolicLink(),'Link simbólico: '+name)
+ if(meta.isFile())arquivos++
  if(meta.isFile())assert(meta.size<=25*1024*1024,'Arquivo acima do limite do Pages: '+name)
 }
-console.log('Rotas verificadas',routes)
+// O plano gratuito do Pages aceita 20.000 arquivos por site.
+assert(arquivos<19500,'Perto do limite de arquivos do Pages: '+arquivos)
+console.log(arquivos+' arquivos. Rotas verificadas',routes)
 // www is redirected by the zone rule, before Pages.
-fs.unlinkSync('public/_redirects')
+// As rotas dos PDFs ficam no Worker. Aqui entram só os endereços de questões repetidas.
+fs.writeFileSync('public/_redirects',paginas.desvios.join('\n')+'\n')
 if(fs.existsSync('public/CNAME')) fs.unlinkSync('public/CNAME')
 out('_routes.json',JSON.stringify({version:1,include:['/cadernos/*'],exclude:[]}))
 out('_worker.js','const catalog = '+JSON.stringify(catalog)+'\n'+read('cloudflare/pdf.mjs'))
@@ -73,6 +84,10 @@ out('_headers',`/*
   Content-Security-Policy: frame-ancestors 'self'; base-uri 'self'; object-src 'none'
 /versao.json
   Cache-Control: no-store
+/leitor
+  X-Robots-Tag: noindex
+/ativar
+  X-Robots-Tag: noindex
 https://:project.pages.dev/*
   X-Robots-Tag: noindex
 https://:preview.arcoslab.pages.dev/*
@@ -92,3 +107,6 @@ const checked=Object.values(JSON.parse(read('public/questoes/indice.json')).lote
 out('versao.json',JSON.stringify({versao:rev.slice(0,12),questoes:seen.size,emTexto:checked,cadernos:books.length}))
 out('index.html',page.replace('<title>','<meta name="generator" content="Arcos Lab · Cloudflare Pages"><title>'))
 console.log(books.length+' cadernos validados')
+// Páginas de entrada, mapa do site, robots.txt e 404. Ver ferramentas/LEIAME-SEO.md.
+const entrada=require('../ferramentas/paginas.cjs').gerar({enderecoQuestao:paginas.endereco})
+console.log(entrada.paginas.length+' páginas de entrada, '+entrada.publicas.length+' no mapa do site')

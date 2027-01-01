@@ -1,0 +1,202 @@
+{
+ "6dc2614bc246-36": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O conjugado é N × B × I × L². 0,8 = 200 × 0,2 × 0,5 × L², então L² = 0,04 e L = 0,2 m.",
+   "B": "Errada. Com 30 cm, o conjugado seria 20 × 0,09 = 1,8 N·m.",
+   "C": "Errada. Com 40 cm, o conjugado seria 20 × 0,16 = 3,2 N·m.",
+   "D": "Errada. Com 50 cm, o conjugado seria 20 × 0,25 = 5 N·m."
+  },
+  "em": "2026-12-29"
+ },
+ "6dc2614bc246-38": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Com A = 0, todas as portas E dão zero, e nenhuma chave liga.",
+   "B": "Errada. Com A = 0, o motor também fica desligado.",
+   "C": "Certa. A = 1 libera as portas. C = 1 liga a chave de cima à direita, e B = 0 liga a de baixo à esquerda. A corrente vai da direita para a esquerda, como na figura.",
+   "D": "Errada. Ligaria a de cima à esquerda e a de baixo à direita. A corrente iria no sentido contrário."
+  },
+  "em": "2026-12-29"
+ },
+ "6dc2614bc246-39": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O flyback é isolado, mas vem do buck-boost: pode subir ou baixar a tensão.",
+   "B": "Certa. O forward é o abaixador (buck) com um transformador que isola.",
+   "C": "Errada. O boost eleva a tensão e não tem isolação.",
+   "D": "Errada. O buck-boost sobe ou baixa, sem isolação."
+  },
+  "em": "2026-12-29"
+ },
+ "6dc2614bc246-40": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Na FSK, os bits mudam a frequência de uma portadora analógica.",
+   "B": "Errada. Na FM, a informação também é analógica.",
+   "C": "Errada. Na PPM, a portadora é um trem de pulsos, e não uma onda analógica.",
+   "D": "Errada. A PCM transforma o sinal analógico em código digital."
+  },
+  "em": "2026-12-29"
+ },
+ "6dc2614bc246-41": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A DRAM é mais simples: um transistor e um capacitor por bit.",
+   "B": "Errada. Ela ocupa menos espaço por bit.",
+   "C": "Errada. Pelo gabarito, o consumo não é a diferença. A SRAM usa mais transistores por bit.",
+   "D": "Certa. A DRAM precisa ler e recarregar capacitores. Por isso, é mais lenta que a SRAM."
+  },
+  "em": "2026-12-29"
+ },
+ "6dc2614bc246-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 5 kHz é metade do sinal. Muita informação se perderia.",
+   "B": "Errada. Igual à do sinal ainda é pouco.",
+   "C": "Certa. O teorema pede o dobro da frequência do sinal: 2 × 10 = 20 kHz.",
+   "D": "Errada. 40 kHz funciona, mas não é a menor."
+  },
+  "em": "2026-12-29"
+ },
+ "6dc2614bc246-45": {
+  "resposta": "A",
+  "motivos": {
+   "A": "No isolante, a banda de valência está cheia e a banda proibida é larga. Os elétrons quase não alcançam a banda de condução, e por isso o material conduz muito pouco.",
+   "B": "Uma banda parcialmente preenchida deixaria estados livres para os elétrons se moverem, o que é próprio de condutor, não de isolante.",
+   "C": "Banda cheia com banda proibida grande é a descrição do isolante. Atribuí-la ao condutor inverte os conceitos.",
+   "D": "No condutor metálico há uma banda parcialmente cheia ou bandas sobrepostas, sem uma banda proibida a vencer. Banda proibida relativamente pequena é característica de semicondutor."
+  },
+  "em": "2026-12-28"
+ },
+ "6dc2614bc246-46": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Sem carga, quase nada freia o motor.",
+   "B": "Errada. Sem o campo, não há como manter a velocidade nominal.",
+   "C": "Certa. Sem campo, o fluxo quase some, e a velocidade cresce sem limite. O motor dispara.",
+   "D": "Errada. Ela não para no dobro. Continua subindo."
+  },
+  "em": "2026-12-29"
+ },
+ "6dc2614bc246-47": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. As perdas no núcleo vêm do ensaio a vazio.",
+   "B": "Errada. As perdas no cobre vêm do ensaio de curto-circuito.",
+   "C": "Errada. O rendimento compara a potência de saída com a de entrada.",
+   "D": "Certa. Regulação é a variação da tensão entre sem carga e com carga."
+  },
+  "em": "2026-12-29"
+ },
+ "6dc2614bc246-48": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A barra simples não é o arranjo pedido para 230 kV.",
+   "B": "Certa. Nas normas do ONS, o uso exclusivo em 230 kV aceita barra principal e transferência, que pode evoluir para barra dupla a quatro chaves.",
+   "C": "Errada. O anel e o disjuntor e meio são para tensões mais altas.",
+   "D": "Errada. Disjuntor e meio é o arranjo de 345 kV para cima."
+  },
+  "em": "2026-12-29"
+ },
+ "6dc2614bc246-49": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Quem protege contra surtos é o para-raios.",
+   "B": "Errada. Quem corta curto-circuito é o disjuntor.",
+   "C": "Errada. A seccionadora não deve abrir com corrente de carga.",
+   "D": "Certa. Ela separa trechos, com corte visível, para a manutenção segura."
+  },
+  "em": "2026-12-29"
+ },
+ "6dc2614bc246-50": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Isso descreve os raios, e não a falta para terra.",
+   "B": "Errada. Entre fases já há tensão na operação normal.",
+   "C": "Certa. A corrente no solo cria tensões entre as partes metálicas aterradas e o chão: são as tensões de toque.",
+   "D": "Errada. O aterramento liga partes da instalação, e não veículos."
+  },
+  "em": "2026-12-29"
+ },
+ "6dc2614bc246-51": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Transformadores usam, em geral, a proteção diferencial (87).",
+   "B": "Errada. Barramentos também usam a proteção diferencial.",
+   "C": "Errada. Na linha radial, a corrente só vem de um lado. Basta o relé comum.",
+   "D": "Certa. No anel, a falta pode ser alimentada pelos dois lados. O relé precisa saber o sentido."
+  },
+  "em": "2026-12-29"
+ },
+ "6dc2614bc246-52": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A ordem está invertida.",
+   "B": "Errada. As fontes são ideais, então suas tensões não se desequilibram.",
+   "C": "Certa. Com neutro, a sobra volta por ele como corrente de sequência zero. Sem neutro, o ponto neutro da carga sai do lugar.",
+   "D": "Errada. As correntes não se cancelam, e a fonte continua equilibrada."
+  },
+  "em": "2026-12-29"
+ },
+ "6dc2614bc246-54": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 0,004 pu daria 0,16 ohm.",
+   "B": "Certa. A base é 2.000² ÷ 100.000 = 40 ohms. 0,2 ÷ 40 = 0,005 pu.",
+   "C": "Errada. 0,4 pu daria 16 ohms. Seria a conta com a baixa tensão mal usada.",
+   "D": "Errada. 0,5 pu daria 20 ohms."
+  },
+  "em": "2026-12-29"
+ },
+ "6dc2614bc246-56": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 50 mA já pode ser perigoso para o coração.",
+   "B": "Errada. 40 mA está acima do limite da norma.",
+   "C": "Certa. A NBR 5410 fixa 30 mA para a proteção adicional das pessoas.",
+   "D": "Errada. 20 mA não é o limite da norma, embora proteja."
+  },
+  "em": "2026-12-29"
+ },
+ "6dc2614bc246-57": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A compensadora sobe a tensão em degraus.",
+   "B": "Errada. A estrela-triângulo tem só dois níveis de tensão.",
+   "C": "Errada. O inversor muda a tensão e também a frequência.",
+   "D": "Certa. O soft-starter aumenta a tensão aos poucos, na mesma frequência."
+  },
+  "em": "2026-12-29"
+ },
+ "6dc2614bc246-58": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O contato fechado de K1 está em série com K2. Com K1 ligado, ele abre e impede o reverso.",
+   "B": "Errada. Manter K1 ligado é função do contato 13-14 de K1.",
+   "C": "Errada. Manter K2 ligado é função do contato 13-14 de K2.",
+   "D": "Errada. Quem impede o acionamento direto é o contato 11-12 de K2."
+  },
+  "em": "2026-12-29"
+ },
+ "6dc2614bc246-59": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A norma não usa azul para desligado.",
+   "B": "Errada. A norma não usa azul para ligado.",
+   "C": "Certa. NR 10: Verde \"D\" para desligado e Vermelho \"L\" para ligado.",
+   "D": "Errada. As cores estão invertidas."
+  },
+  "em": "2026-12-29"
+ },
+ "6dc2614bc246-60": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O boletim registra o que foi medido, e não os critérios.",
+   "B": "Certa. O caderno de encargos traz especificações, processos e critérios de medição.",
+   "C": "Errada. A nota fiscal só cobra o que foi feito.",
+   "D": "Errada. A memória mostra as contas da medição, e não as regras."
+  },
+  "em": "2026-12-29"
+ }
+}

@@ -45,6 +45,15 @@ function validar(pasta=path.join(raiz,'questoes'),cat=catalogo()){
    prontas[id].push(chave)
   }
  }
+ /* A classificação (assunto e dificuldade estimada) só pode falar de questões que existem. */
+ const guias=path.join(raiz,'classificacao')
+ if(fs.existsSync(guias))for(const arquivo of fs.readdirSync(guias).filter(f=>f.endsWith('.json'))){
+  const id=arquivo.slice(0,-5),ids=new Set((prontas[id]||[]).map(k=>id+'-'+k))
+  for(const [q,c] of Object.entries(JSON.parse(fs.readFileSync(path.join(guias,arquivo),'utf8')))){
+   if(!ids.has(q))erros.push(q+': classificada, mas não está no banco')
+   if(!c.tema||!c.assunto?.trim()||!['Fácil','Média','Difícil'].includes(c.dificuldade))erros.push(q+': classificação incompleta')
+  }
+ }
  return {erros,prontas,cat}
 }
 module.exports={validar}

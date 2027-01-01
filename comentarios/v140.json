@@ -1,0 +1,332 @@
+{
+ "v140-1": {
+  "resposta": "C",
+  "motivos": {
+   "A": "5% corresponderiam a só 10 alunos nas duas aulas, mas são 200 − 110 − 70 = 20.",
+   "B": "7% corresponderiam a 14 alunos, e não aos 20 que fazem as duas atividades.",
+   "C": "Fazem as duas aulas 200 − 110 − 70 = 20 alunos. A probabilidade é 20/200 = 10%.",
+   "D": "15% corresponderiam a 30 alunos. Somados aos 180 que fazem só uma aula, passariam de 200.",
+   "E": "20 é o número de alunos nas duas aulas, e não a porcentagem: 20 em 200 são 10%."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-2": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Depois da doação, Mílton tem 170 + Q e Alda tem 247 − Q. De 170 + Q = 2(247 − Q) vem 3Q = 324 e Q = 108. Conferindo: 278 é o dobro de 139.",
+   "B": "247 é tudo o que Alda tem. Ela ficaria com zero.",
+   "C": "139 é o que sobra para Alda depois da doação, e não o valor doado.",
+   "D": "Com Q = 119, Mílton teria 289 e Alda 128, e 289 não é o dobro de 128.",
+   "E": "170 é o que Mílton já tinha. Com essa doação ele ficaria com 340 e Alda com 77."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-3": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com x = 6, a folha teria lado 11 e área 121 − 25 = 96 cm², e não 144.",
+   "B": "Com x = 9, a folha teria lado 14 e área 196 − 25 = 171 cm².",
+   "C": "A folha inteira tem lado x + 5, e os quatro cantos somam 4 · 2,5² = 25 cm². De (x + 5)² − 25 = 144 vem x + 5 = 13 e x = 8.",
+   "D": "Com x = 7, a folha teria lado 12 e área 144 − 25 = 119 cm². O 144 só apareceria se os cantos não fossem descontados.",
+   "E": "Com x = 5, a folha teria lado 10 e área 100 − 25 = 75 cm²."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-4": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A diferença é 130 − 80 = 50 cm, e não 25.",
+   "B": "Entre o 1º e o 25º poste há 24 intervalos de 1.248 ÷ 24 = 52 m. O pulo mede 5.200 ÷ 40 = 130 cm e o passo mede 5.200 ÷ 65 = 80 cm. A diferença é 50 cm.",
+   "C": "40 é o número de pulos entre dois postes, e não a diferença em centímetros.",
+   "D": "Com 52 m entre postes, o pulo mede 130 cm e o passo 80 cm. A diferença não chega a 55 cm.",
+   "E": "Um valor próximo de 48 aparece se a distância for dividida por 25. Entre 25 postes há 24 intervalos."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-5": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Com 40 simples, os 22 kg de queijo dariam 14/0,3 pizzas especiais, que não é número inteiro.",
+   "B": "Com 45 simples, sobrariam 22 kg de farinha para 44 especiais, que gastariam 13,2 kg de queijo. O total seria 22,2 kg, e não 22.",
+   "C": "De 0,4s + 0,5e = 40 e 0,2s + 0,3e = 22 vem s = 50 e e = 40. Conferindo o queijo: 10 + 12 = 22 kg.",
+   "D": "Com 55 simples, sobrariam 18 kg de farinha para 36 especiais. O queijo somaria 21,8 kg, e não 22.",
+   "E": "Com 60 simples, sobrariam 16 kg de farinha para 32 especiais. O queijo somaria 21,6 kg, e não 22."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-6": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Regina tem mais cartas que Mariana, que tem 11. Por isso não pode ter 10.",
+   "B": "Se Janaína tem j, então 2j + 3 = j + 7 e j = 4. Mariana tem 11. Regina tem mais que 11 e menos que 3 · 4 + 1 = 13, ou seja, 12.",
+   "C": "Regina tem menos que o triplo de Janaína mais uma, isto é, menos que 13. O 14 passa do limite.",
+   "D": "16 passa do limite de 13 dado pelo triplo de Janaína mais uma carta.",
+   "E": "18 passa do limite de 13 dado pelo triplo de Janaína mais uma carta."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-7": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Com t = 15, B teria 10.000 · 2⁵ = 320.000 usuários, e A teria cerca de 562.000.",
+   "B": "Com t = 22, B já teria passado A: os expoentes de 10 seriam 1 + 1,1 = 2,1 para A e 2,2 para B.",
+   "C": "Com t = 18, B teria 10.000 · 2⁶ = 640.000, e A teria cerca de 794.000.",
+   "D": "Com t = 16, os expoentes de 10 seriam 1,8 para A e 1,6 para B. A Rede A ainda estaria na frente.",
+   "E": "Igualando, 10 · 10^(t/20) = 2^(t/3). Com log 2 ≈ 0,3, fica 1 + t/20 = t/10, e então t = 20 meses."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-8": {
+  "resposta": "C",
+  "motivos": {
+   "A": "São 10 ordens possíveis. Com 8, faltariam casos.",
+   "B": "São 10 ordens, em número par, porque cada ordem válida tem a inversa também válida. O 9 é ímpar.",
+   "C": "Os números precisam alternar subida e descida. Começando por subida há 5 ordens: 3-7-5-9, 3-9-5-7, 5-7-3-9, 5-9-3-7 e 7-9-3-5. Começando por descida há outras 5, as inversas em valor. Total: 10.",
+   "D": "As ordens válidas vêm em pares (uma sobe, desce, sobe; a outra desce, sobe, desce). O total não pode ser 11.",
+   "E": "12 é metade das 24 ordens possíveis. Só 10 delas alternam subida e descida."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-9": {
+  "resposta": "D",
+  "motivos": {
+   "A": "18 é o valor de X quando Z = 4, pois 8 · 9 ÷ 4 = 18. A pergunta é o valor de Y.",
+   "B": "24 viria de dobrar Y, mas X passa de 8 para 18, e não para 16.",
+   "C": "48 é o produto 12 · 4, que não respeita as proporções dadas.",
+   "D": "X · Z é sempre 72, então com Z = 4 temos X = 18. Y/X é sempre 12/8 = 1,5, então Y = 1,5 · 18 = 27.",
+   "E": "16 não respeita as proporções: com X = 18, Y tem de ser 1,5 vez maior, ou seja, 27."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-10": {
+  "resposta": "A",
+  "motivos": {
+   "A": "O ponto da reta y = x mais próximo de (4, 0) é o pé da perpendicular, (2, 2). A distância até a origem é √(2² + 2²) = 2√2 m, percorrida em 2√2 s a 1 m/s.",
+   "B": "√2 s levaria o móvel só até (1, 1), que fica mais longe de P que o ponto (2, 2).",
+   "C": "Em √3 s o móvel não chegou a (2, 2), que está a 2√2 ≈ 2,83 m da origem.",
+   "D": "2√3 ≈ 3,46 s leva o móvel além de (2, 2).",
+   "E": "3√3 ≈ 5,2 s leva o móvel bem além de (2, 2)."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-11": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Se as alturas estão na razão 3, os volumes estão na razão 3³ = 27.",
+   "B": "18 não é potência da razão 3. O volume cresce com o cubo dela.",
+   "C": "9 = 3² é a razão entre as áreas, e não entre os volumes.",
+   "D": "12 não é o cubo da razão 3 entre as alturas.",
+   "E": "3 é a razão entre as alturas. No volume, as três dimensões crescem ao mesmo tempo."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-12": {
+  "resposta": "C",
+  "motivos": {
+   "A": "40% ao ano dariam 1.000 · 1,4² = 1.960 reais, menos que os 2.250 de Gabriel.",
+   "B": "45% ao ano dariam 1.000 · 1,45² = 2.102,50 reais, menos que 2.250.",
+   "C": "Gabriel ficou com 1.000 · 1,8 · 1,25 = 2.250 reais. Para Júlia, (1 + i)² = 2,25, então 1 + i = 1,5 e i = 50%.",
+   "D": "55% ao ano dariam 1.000 · 1,55² = 2.402,50 reais, mais que 2.250.",
+   "E": "52,5% é a média simples de 80% e 25%, perto deste valor. As taxas se multiplicam, e 1,52² dá cerca de 2,31, e não 2,25."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-13": {
+  "resposta": "E",
+  "motivos": {
+   "A": "240 é só um dos quatro valores de t, o do ponto oposto a 60°.",
+   "B": "280 não soma os quatro casos, que são t = 60, 240, 90 e 30.",
+   "C": "320 deixa de fora parte dos casos: a soma de 60, 240, 90 e 30 é 420.",
+   "D": "360 é a soma de 240, 90 e 30. Falta t = 60, no meio do arco menor entre A e B.",
+   "E": "Se CA = CB, C está na bissetriz: t = 60 ou t = 240. Se AB = AC, t = 70 + 20 = 90. Se BA = BC, t = 50 − 20 = 30. A soma é 60 + 240 + 90 + 30 = 420."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-14": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Em 4,2 horas a velocidade seria d/4,2, maior que a média 5d/24 = d/4,8.",
+   "B": "4,5 horas não corresponde à média das velocidades d/6 e d/4, que é d/4,8.",
+   "C": "As velocidades são d/6 e d/4. A média é (d/6 + d/4)/2 = 5d/24. O tempo é d ÷ (5d/24) = 24/5 = 4,8 horas.",
+   "D": "5,1 horas daria velocidade menor que a média das duas. Com 5d/24, o tempo é 4,8 horas.",
+   "E": "5,4 horas passa até da média dos tempos, que é 5. A média pedida é a das velocidades e dá 4,8 horas."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-15": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Com razão 1/2, a sala teria 1/4 do comprimento do apartamento, e o quarto não seria semelhante ao todo.",
+   "B": "Com razão √3/2, a altura do quarto dividida pela largura não daria √3/2. A condição exige razão ao quadrado igual a 1/2.",
+   "C": "Com razão 2/3, o quarto teria largura 5/9 e altura 1/3 do comprimento, e a razão entre elas seria 3/5.",
+   "D": "Com razão 3/7, sala e apartamento seriam semelhantes, mas os quartos não.",
+   "E": "Seja o apartamento de lados a e ra. A sala tem lados ra e r²a. Cada quarto tem largura a(1 − r²) e altura ra/2. A semelhança pede (r/2)/(1 − r²) = r, então r² = 1/2 e r = √2/2."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-16": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O integralismo era autoritário, e não democrático. Também não foi oposição desde o início: apoiou Vargas até ser posto na ilegalidade, após o golpe de 1937.",
+   "B": "O movimento de Plínio Salgado era autoritário e nacionalista, usava o lema \"Deus, Pátria e Família\" e tinha correntes antissemitas, como a de Gustavo Barroso.",
+   "C": "O símbolo integralista era a letra grega sigma, e não a suástica. A inspiração mais direta era o fascismo italiano.",
+   "D": "Os integralistas combatiam os comunistas de Prestes, inclusive em choques de rua.",
+   "E": "A Ação Integralista foi fechada em 1937, antes da guerra, e tinha simpatia pelos regimes do Eixo."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-17": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A lei não favoreceu só os opositores. Os crimes \"conexos\" foram lidos como anistia também aos agentes do regime.",
+   "B": "Ao incluir crimes políticos \"ou conexo com estes\" entre 1961 e 1979, a lei beneficiou opositores e agentes do regime e barrou a punição dos atos do período.",
+   "C": "A lei permitiu justamente o retorno dos exilados, a partir de 1979.",
+   "D": "A lei devolveu direitos políticos a quem os tinha suspensos, em vez de restringir os de todos os envolvidos.",
+   "E": "O artigo inclui militares punidos, mas não garantiu a volta de todos às fileiras com patentes e promoções. Isso ficou sujeito a restrições."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-18": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A capoeira foi criada por africanos e seus descendentes no Brasil. Não é uma combinação da cultura brasileira com a europeia.",
+   "B": "Praticada por escravizados, a capoeira unia luta, jogo e música. Na gravura de Rugendas, dois homens se enfrentam ao som do tambor. Era também forma de resistência e por isso foi reprimida.",
+   "C": "Ela tem raízes africanas, mas se formou no Brasil e não era um rito religioso.",
+   "D": "As autoridades a reprimiram. O Código Penal de 1890, já na República, a tratava como crime.",
+   "E": "Ela era praticada também por escravizados, e não só por livres e alforriados."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-19": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A escravidão só foi abolida no país em 1865, quase 90 anos depois da independência.",
+   "B": "A Declaração se apoia nos direitos naturais e no consentimento dos governados, ideias iluministas opostas ao direito divino.",
+   "C": "A Constituição criou o presidencialismo. A Câmara e o Senado existem, mas o regime não é parlamentarista.",
+   "D": "O federalismo deixou ampla autonomia aos estados, sem forte concentração no Executivo federal.",
+   "E": "Os Congressos Continentais da Filadélfia, a partir de 1774 e 1775, reuniram as colônias, e a independência foi declarada em 4 de julho de 1776."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-20": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O mercantilismo é da mesma época, mas o Barroco apela à emoção e ao contraste, e não ao racionalismo.",
+   "B": "O Barroco chegou às colônias, mas o Iluminismo é posterior e criticava valores ligados a esse estilo.",
+   "C": "O Barroco serviu à Igreja da Contrarreforma e às cortes absolutistas do Antigo Regime, com arte grandiosa e emotiva.",
+   "D": "A época foi de guerras religiosas e de sociedade de ordens, sem tolerância nem igualdade social como princípios.",
+   "E": "A referência greco-romana marca o Renascimento e o Neoclassicismo. O Barroco também não nasceu de lutas camponesas."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-21": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A afirmação é correta: a poluição e o calor urbano mudaram a garoa típica da cidade, o \"era neblina, hoje é poluição\" da canção.",
+   "B": "É a incorreta: o crescimento de São Paulo gerou um espaço segregado e desigual, com serviços concentrados em algumas áreas, e não um espaço socialmente homogêneo.",
+   "C": "A afirmação é correta: asfalto e concreto impermeabilizam o solo, retêm calor e formam ilhas de calor.",
+   "D": "A afirmação é correta: o transporte coletivo insuficiente estimulou o carro, daí a \"profusão\" e a \"confusão\" dos versos.",
+   "E": "A afirmação é correta: o crescimento rápido e mal planejado contribui para a \"água em escassez\"."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-22": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A segunda afirmação é falsa, porque a localização de uma hidrelétrica não é flexível.",
+   "B": "A primeira é verdadeira: em geral as hidrelétricas emitem menos que as termelétricas a combustível fóssil. E a segunda é falsa.",
+   "C": "São verdadeiras a primeira e a terceira. A segunda é falsa: a usina depende do relevo e da vazão do rio, o que torna a localização rígida.",
+   "D": "A segunda é falsa, e a terceira é verdadeira, pois o reservatório alaga a vegetação.",
+   "E": "A primeira é verdadeira: as emissões são, em geral, menores que as das termelétricas a combustível fóssil."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-23": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A afirmação II está certa, mas a I e a III também estão.",
+   "B": "A III também está certa: tecnologias da informação, biotecnologia e novas fontes de energia marcam o ciclo atual.",
+   "C": "A II também está certa: aço, eletricidade, química, petróleo e fordismo marcam o segundo ciclo.",
+   "D": "A I também está certa: têxteis, alto-forno, vapor e ferrovias marcam o primeiro ciclo.",
+   "E": "As três descrevem corretamente os ciclos: vapor e têxteis; aço, eletricidade, petróleo e fordismo; tecnologias da informação, biotecnologia e novas energias."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-24": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A afirmação é correta: a dinâmica econômica e tecnológica da região é mais limitada que a asiática.",
+   "B": "A afirmação é correta: pouca ciência, renda concentrada e demanda restrita dificultam a integração.",
+   "C": "A afirmação é correta: as economias se complementam pouco e os transportes entre os países são deficientes.",
+   "D": "É a incorreta: a América Latina não está toda integrada no Mercosul, que reúne só parte da América do Sul. Também não se pode atribuir a acordos bilaterais a restrição do desenvolvimento.",
+   "E": "A afirmação é correta: a industrialização com empresas estrangeiras deixou a pesquisa nas matrizes, fora da região."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-25": {
+  "resposta": "A",
+  "motivos": {
+   "A": "As três são verdadeiras: a Rússia se opunha à entrada da Ucrânia na Otan, a crise travou o gasoduto Nord Stream 2 e os laços comerciais davam a Moscou motivo para barrar a aproximação com a União Europeia.",
+   "B": "A terceira também é verdadeira: a Rússia tinha interesse econômico em manter a Ucrânia na sua órbita.",
+   "C": "A primeira é verdadeira: a possível entrada na Otan foi um dos motivos centrais de tensão.",
+   "D": "A segunda é verdadeira: a Alemanha suspendeu a certificação do Nord Stream 2, que dobraria o fluxo de gás, em fevereiro de 2022.",
+   "E": "A primeira e a segunda também são verdadeiras: Otan e gasoduto pesaram na crise."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-26": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A Turquia não era da esfera de Moscou. O mapa mostra que ela entrou ainda na Guerra Fria, e não nos anos 1990.",
+   "B": "O artigo prevê resposta coletiva, e não isolada. E já foi usado, depois dos ataques de 11 de setembro de 2001.",
+   "C": "No mapa, a expansão após a Guerra Fria chega à fronteira russa. Putin apresenta isso como ameaça à segurança e à influência do país.",
+   "D": "O artigo protege só os membros e não obriga ao uso de armas nucleares. A Ucrânia, atacada, não é membro.",
+   "E": "A ONU não respaldou essas ações. A Assembleia Geral, inclusive, rejeitou a anexação da Crimeia."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-27": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O Ibama e a Funai não foram extintos. O que houve foi enfraquecimento da fiscalização.",
+   "B": "O Fundo Amazônia financia prevenção e combate ao desmatamento, e não a exploração extensiva.",
+   "C": "O arco do desmatamento avança com a pecuária, a grilagem, a madeira e a soja, e não com o adensamento das cidades do Centro-Oeste.",
+   "D": "A queda da fiscalização e do controle abriu espaço a garimpo, extração de madeira e grilagem ilegais, como o garimpo no Rio Madeira.",
+   "E": "A imigração venezuelana se concentrou em cidades de Roraima e não explica a alta do desmatamento no bioma."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-28": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O texto não compara a Semana com vanguardas cariocas nem com outras iniciativas.",
+   "B": "Ruy Castro diz que a fama \"só se intensificou de 1972 para cá\". O cinquentenário caiu no governo militar, e a importância da Semana foi construída depois do evento.",
+   "C": "O texto não fala em incompreensão da linguagem moderna, e sim em 50 anos de silêncio sobre a Semana.",
+   "D": "O texto diz o contrário: a obra dos participantes é hoje \"copiosamente aceita\" e os livros são \"festejados\".",
+   "E": "Para o autor, os livros \"não influenciavam ninguém\" nas primeiras décadas. Ele questiona esse papel de marco imediato."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-29": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Discriminação racial é o ato de tratar alguém pior pela raça. O texto fala de algo maior, que está na base da sociedade.",
+   "B": "O texto trata da violência contra negros. Não há nada sobre supremacia negra.",
+   "C": "O texto descreve desvantagens impostas a negros e refugiados africanos, e não a brancos.",
+   "D": "O texto diz que esse racismo \"não se resume a atos isolados\" e \"faz parte da própria lógica e da base social\" da nação. É a definição de racismo estrutural.",
+   "E": "Preconceito é uma opinião ou atitude individual. O texto descarta reduzir o caso a atos isolados."
+  },
+  "em": "2026-12-28"
+ },
+ "v140-30": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A I está certa, mas a II e a III também estão.",
+   "B": "A III também está certa: a volta a um verso de 1963 traz história e memória para um contexto de intolerância política.",
+   "C": "A I também está certa: a frase fala de \"lutas e esperanças\" em momentos de escuridão, e a arte aparece como resistência.",
+   "D": "A II também está certa: transpor a frase \"dos anos 1960 para a atualidade\" liga a função da arte nas duas épocas.",
+   "E": "As três combinam com o texto: a arte como resistência, a ligação entre os anos 1960 e hoje e um projeto feito de história e memória."
+  },
+  "em": "2026-12-28"
+ }
+}

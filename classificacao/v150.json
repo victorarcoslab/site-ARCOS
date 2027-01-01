@@ -1,0 +1,177 @@
+{
+"v150-1": {
+"tema": "mat",
+"assunto": "Médias e equações",
+"dificuldade": "Média"
+},
+"v150-2": {
+"tema": "geom",
+"assunto": "Ciclo trigonométrico",
+"dificuldade": "Difícil"
+},
+"v150-3": {
+"tema": "mat",
+"assunto": "Lógica: contrapositiva",
+"dificuldade": "Média"
+},
+"v150-4": {
+"tema": "prob",
+"assunto": "Contagem de subconjuntos",
+"dificuldade": "Média"
+},
+"v150-5": {
+"tema": "mat",
+"assunto": "Matrizes",
+"dificuldade": "Média"
+},
+"v150-6": {
+"tema": "mat",
+"assunto": "Função exponencial",
+"dificuldade": "Média"
+},
+"v150-7": {
+"tema": "geom",
+"assunto": "Área de setor e hexágono",
+"dificuldade": "Média"
+},
+"v150-8": {
+"tema": "geom",
+"assunto": "Lei dos cossenos",
+"dificuldade": "Média"
+},
+"v150-9": {
+"tema": "mat",
+"assunto": "Função inversa e logaritmo",
+"dificuldade": "Difícil"
+},
+"v150-10": {
+"tema": "geom",
+"assunto": "Tangência de circunferências",
+"dificuldade": "Média"
+},
+"v150-11": {
+"tema": "geom",
+"assunto": "Pitágoras e tronco de cone",
+"dificuldade": "Média"
+},
+"v150-12": {
+"tema": "geom",
+"assunto": "Semelhança de triângulos",
+"dificuldade": "Média"
+},
+"v150-13": {
+"tema": "mat",
+"assunto": "Raízes de equação polinomial",
+"dificuldade": "Média"
+},
+"v150-14": {
+"tema": "geom",
+"assunto": "Volume do paralelepípedo",
+"dificuldade": "Média"
+},
+"v150-15": {
+"tema": "mat",
+"assunto": "Raciocínio lógico",
+"dificuldade": "Difícil"
+},
+"v150-16": {
+"tema": "mat",
+"assunto": "Sinal de polinômio",
+"dificuldade": "Média"
+},
+"v150-17": {
+"tema": "mat",
+"assunto": "Padrões numéricos",
+"dificuldade": "Difícil"
+},
+"v150-18": {
+"tema": "geom",
+"assunto": "Comprimento de semicircunferências",
+"dificuldade": "Média"
+},
+"v150-19": {
+"tema": "geom",
+"assunto": "Área em função da posição",
+"dificuldade": "Média"
+},
+"v150-20": {
+"tema": "fin",
+"assunto": "Juros compostos e comparação de compra",
+"dificuldade": "Média"
+},
+"v150-21": {
+"tema": "dados",
+"assunto": "Leitura de gráfico e função afim",
+"dificuldade": "Média"
+},
+"v150-22": {
+"tema": "prob",
+"assunto": "Fatoração e dados",
+"dificuldade": "Difícil"
+},
+"v150-23": {
+"tema": "mat",
+"assunto": "Sistemas lineares e planos",
+"dificuldade": "Média"
+},
+"v150-24": {
+"tema": "mat",
+"assunto": "Divisores e proporção",
+"dificuldade": "Média"
+},
+"v150-25": {
+"tema": "prob",
+"assunto": "Princípio da casa dos pombos",
+"dificuldade": "Difícil"
+},
+"v150-26": {
+"tema": "dados",
+"assunto": "Soma de prazos e frequência",
+"dificuldade": "Difícil"
+},
+"v150-27": {
+"tema": "fin",
+"assunto": "Porcentagem e reajuste",
+"dificuldade": "Fácil"
+},
+"v150-28": {
+"tema": "mat",
+"assunto": "Equação do primeiro grau e porcentagem",
+"dificuldade": "Média"
+},
+"v150-29": {
+"tema": "fin",
+"assunto": "Função quadrática e arrecadação",
+"dificuldade": "Média"
+},
+"v150-30": {
+"tema": "geom",
+"assunto": "Tangente e ângulos",
+"dificuldade": "Média"
+},
+"v150-31": {
+"tema": "geom",
+"assunto": "Área de triângulo",
+"dificuldade": "Fácil"
+},
+"v150-32": {
+"tema": "fin",
+"assunto": "Função quadrática e gráfico",
+"dificuldade": "Média"
+},
+"v150-33": {
+"tema": "geom",
+"assunto": "Geometria do quadrilátero",
+"dificuldade": "Difícil"
+},
+"v150-34": {
+"tema": "mat",
+"assunto": "Contagem no calendário",
+"dificuldade": "Difícil"
+},
+"v150-35": {
+"tema": "mat",
+"assunto": "Soma de progressão aritmética",
+"dificuldade": "Fácil"
+}
+}

@@ -1,0 +1,497 @@
+{
+ "72c2c85b4286-1": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O comitê de auditoria acompanha, mas quem define os limites é a própria entidade.",
+   "B": "Os riscos já foram avaliados em probabilidade e impacto. O critério é o nível do risco.",
+   "C": "Certa. A entidade define quanto risco aceita. O que passa desse limite, como R7 e R4 no quadro, precisa de tratamento.",
+   "D": "Tratar tudo igual gasta recurso à toa. R5, por exemplo, tem baixa chance e quase nenhum impacto.",
+   "E": "Tratar ou não um risco médio depende do limite definido pela entidade, e não de escolha livre."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-2": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O art. 48 da LRF aplica ao ente que não envia os dados a mesma punição do art. 51: não recebe transferências voluntárias.",
+   "B": "A lei não cita a garantia da dívida nessa punição.",
+   "C": "Limite de despesa com pessoal é punição por outro descumprimento.",
+   "D": "As transferências constitucionais são garantidas e não entram na punição.",
+   "E": "A lei também barra operações de crédito, mas a exceção é para refinanciar a dívida, e não para pagar restos a pagar."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-3": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Descreve o PES, em que quem planeja faz parte da realidade planejada.",
+   "B": "Trabalhar com apostas é próprio do PES. O PNT projeta o futuro a partir do passado.",
+   "C": "Assumir a incerteza é do PES. O PNT acredita em previsões únicas.",
+   "D": "Certa. O PNT busca leis gerais que expliquem o sistema. O PES considera que cada ator explica a situação do seu ponto de vista.",
+   "E": "Partir de problemas políticos é do PES. O PNT se organiza por setores e cálculo técnico."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-4": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Nenhum dos indicadores mede receita, custo total ou lucro.",
+   "B": "\"Impacto social\" não é uma das quatro perspectivas clássicas do BSC.",
+   "C": "Certa. Satisfação e retenção das pessoas, informação disponível e sugestões de melhoria medem a capacidade de aprender e crescer.",
+   "D": "Nenhum indicador mede a satisfação ou a fidelidade dos clientes.",
+   "E": "O item (ii) cita processos, mas mede se há informação disponível sobre eles, e não o processo em si."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-6": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É difícil medir com precisão o efeito de cada compra na natureza e na sociedade. Sem medida, fica difícil comparar.",
+   "B": "A compra sustentável busca reduzir o consumo de recursos, não aumentar.",
+   "C": "Abrir espaço para empresas locais é um ganho, não um desafio.",
+   "D": "Mais transparência também é um ganho.",
+   "E": "Incluir a sustentabilidade é a própria proposta. O difícil é medi-la."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-7": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Sem os usuários, o sistema pode não atender ao que eles precisam.",
+   "B": "Restringir os eixos não garante rapidez nem qualidade.",
+   "C": "Certa. No método ágil, entregam-se partes em ciclos curtos, com retorno dos usuários. Isso atende às exigências em menos tempo.",
+   "D": "Apressar os testes deixa passar erros.",
+   "E": "Limitar a tecnologia pode impedir a melhor solução."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-8": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Elevação seria o aumento causado pela campanha, como mais vacinação.",
+   "B": "Certa. Alcance é a parte do público que viu a campanha pelo menos uma vez, aqui 80%.",
+   "C": "First-run é a primeira exibição de um programa.",
+   "D": "Syndication é a venda de um programa para várias emissoras.",
+   "E": "O GRP junta alcance e frequência. Falta saber quantas vezes cada pessoa viu."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-9": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Onde ficam as fábricas, as equipes e os sistemas é algo da própria organização.",
+   "B": "Leis e regulamentos vêm de fora.",
+   "C": "Concorrentes e mercado são fatores externos.",
+   "D": "Câmbio, juros e inflação são da economia, fora da organização.",
+   "E": "Estudos publicados sobre o setor também são externos."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-10": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Entregar valor a outros processos é papel dos processos de suporte.",
+   "B": "Medir e controlar o negócio é papel dos processos de gerenciamento.",
+   "C": "Certa. Os processos primários tocam o cliente e formam a ideia que ele tem do produto ou serviço.",
+   "D": "Eles são de ponta a ponta, do pedido até a entrega.",
+   "E": "Eles podem atravessar vários setores e até outras organizações."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-11": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Divulgar decisões é comunicação de governo, não avaliação.",
+   "B": "Escolher os problemas prioritários é a formação da agenda.",
+   "C": "Certa. A avaliação gera dados sobre o que funciona, e isso ajuda a corrigir e melhorar a execução.",
+   "D": "A avaliação não escolhe quem define a agenda.",
+   "E": "Mobilizar as pessoas é tarefa de divulgação, feita antes ou durante a implementação."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-12": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O servidor decide quem \"merece\" atenção e tem mais poder que o cidadão, que depende do serviço. Isso torna a tarefa delicada.",
+   "B": "O atendimento muda a vida das pessoas, como na escola e no posto de saúde.",
+   "C": "Esses agentes têm bastante liberdade de decisão no dia a dia.",
+   "D": "Os serviços estão previstos no orçamento.",
+   "E": "Eles são justamente quem torna possível a prestação do serviço."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-13": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Os dados da unidade são apresentados pelo próprio órgão, e não pela secretaria.",
+   "B": "Certa. O Decreto 10.332/2020 dá à Secretaria de Governo Digital a tarefa de aprovar os planos de transformação digital dos órgãos.",
+   "C": "A frase descreve um propósito amplo, que não está entre as competências do decreto.",
+   "D": "Cada órgão executa sua estratégia. A secretaria coordena e aprova os planos.",
+   "E": "A secretaria não refaz a estrutura interna dos órgãos."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-14": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O Marco Civil defende a liberdade de expressão, não uma liberdade vigiada.",
+   "B": "A lei fala em participação, mas \"soberania participativa\" não é um princípio dela.",
+   "C": "Certa. O art. 3º, II, do Marco Civil traz a proteção da privacidade como princípio.",
+   "D": "Não há princípio de regulação por agência na lei.",
+   "E": "\"Planos coletivos\" não aparece na lei."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-15": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Compartilhar dados é tema de outra norma. A política citada tem outro nome.",
+   "B": "\"Dados Relevantes\" não é uma política federal.",
+   "C": "Não existe política com o nome \"Dados Solidários\".",
+   "D": "\"Dados Populares\" também não existe.",
+   "E": "Certa. O decreto manda observar a Política de Dados Abertos, que torna dados do governo livres para uso."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-16": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A rede é mundial. Padrões locais isolariam o país.",
+   "B": "A lei não fala em padrões tradicionais.",
+   "C": "\"Ecossociais\" não aparece na lei.",
+   "D": "Certa. O art. 3º, V, do Marco Civil fala em medidas técnicas compatíveis com os padrões internacionais e boas práticas.",
+   "E": "Os padrões técnicos não são definidos só pelo governo."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-17": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A lei fala em fortalecer as capacidades das ICTs, que fazem pesquisa e inovação.",
+   "B": "O Terceiro Setor pode participar, mas não é o citado nesse princípio.",
+   "C": "\"Economias locais de ponta\" não é termo da lei.",
+   "D": "Comunidades digitais não estão na lei de inovação.",
+   "E": "\"Parceiras populares\" também não é termo da lei."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-18": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A ajuda on-line é útil, mas a lei garante outra coisa.",
+   "B": "\"Cooperação humana\" não está nesse princípio.",
+   "C": "A lei não cita inteligência artificial nesse ponto.",
+   "D": "\"Mediação com funcionários\" não é a expressão da lei.",
+   "E": "Certa. O art. 3º, II, da Lei 14.129 prevê a plataforma única, sem prejuízo do atendimento presencial quando for indispensável."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-19": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Sanção é punição, não fala do usuário.",
+   "B": "\"Expressões\" não é o termo da lei.",
+   "C": "Adequação é ajuste do serviço, que pode vir depois.",
+   "D": "Autenticação é confirmar uma identidade ou um documento.",
+   "E": "Certa. O art. 2º, V, da Lei 13.460 chama de manifestações as reclamações, denúncias, sugestões e elogios."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-20": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O Decreto 10.332/2020 manda cada órgão criar um Comitê de Governança Digital.",
+   "B": "O decreto não prevê um conselho de fiscalização popular.",
+   "C": "Não existe essa comissão no decreto.",
+   "D": "\"Convenção regional\" não aparece na norma.",
+   "E": "\"Congregação de cidadãos\" também não aparece."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-21": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O IPv6 usa 128 bits, contra 32 do IPv4. Isso dá uma quantidade enorme de endereços.",
+   "B": "O IPv6 permite que o aparelho configure o endereço sozinho, sem ação manual.",
+   "C": "O limite de saltos só evita que o pacote circule para sempre. A pilha dupla continua útil na transição.",
+   "D": "O IPv6 não tem broadcast. Entregar ao membro mais próximo é anycast.",
+   "E": "Com tantos endereços, o NAT deixa de ser necessário."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-22": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Senha sozinha pode ser adivinhada, roubada ou vazada. É pouco para sistemas sensíveis.",
+   "B": "Certa. A biometria usa traços únicos da pessoa, difíceis de copiar ou emprestar.",
+   "C": "O cartão é prático, mas pode ser perdido ou usado por outra pessoa.",
+   "D": "O controle por função dá só o acesso que o cargo exige, não acesso total.",
+   "E": "Deixar o usuário repassar acesso enfraquece a segurança em sistemas sensíveis."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-23": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Alterar a informação é um ataque à integridade.",
+   "B": "Criptografar os dados protege a confidencialidade.",
+   "C": "Certa. Irretratabilidade, ou não repúdio, impede que o autor negue o que enviou ou assinou.",
+   "D": "Manter a informação à mão é a disponibilidade.",
+   "E": "Dois fatores reforçam a autenticação."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-24": {
+  "resposta": "E",
+  "motivos": {
+   "A": "build() não é uma unidade de execução de sistema operacional.",
+   "B": "fork() cria outro processo, com espaço de endereçamento próprio. Isso custa mais.",
+   "C": "ioctl() serve para controlar dispositivos.",
+   "D": "malloc() reserva memória para um programa.",
+   "E": "Certa. As threads dividem o mesmo espaço de memória. Por isso são rápidas de criar e se comunicam com facilidade."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-25": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Segmento é o nome usado no TCP. No UDP é datagrama.",
+   "B": "O UDP não garante entrega nem ordem.",
+   "C": "Conexão com confirmação é característica do TCP.",
+   "D": "O UDP também fica na camada de transporte, junto com o TCP.",
+   "E": "Certa. O UDP envia os dados sem criar conexão antes. É mais leve e rápido."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-26": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Stuffing é a inserção de bits para não confundir dado com marcador de início e fim.",
+   "B": "A estação primária é a que controla o enlace.",
+   "C": "Certa. A estação secundária só responde aos comandos da primária.",
+   "D": "\"Desbalanceada\" é o tipo de configuração do enlace, não a estação.",
+   "E": "Check Sequence é o campo que confere erros no quadro."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-27": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Trocar por um processo mais prioritário é o que faz o escalonamento preemptivo.",
+   "B": "Em um loop infinito, o processo ficaria com a CPU para sempre.",
+   "C": "Mudar a prioridade não tira o processo da CPU no modo não preemptivo.",
+   "D": "Fatia de tempo é própria do preemptivo, como no round-robin.",
+   "E": "Certa. No não preemptivo, o processo só deixa a CPU quando espera por algo ou quando termina."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-28": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A fragmentação externa é problema da alocação contígua. A encadeada a resolve.",
+   "B": "Os blocos ficam espalhados por projeto. O problema é o custo para chegar até eles.",
+   "C": "Os blocos podem ser acessados sem falha, só que devagar.",
+   "D": "Certa. Para chegar ao bloco 50, é preciso ler os 49 anteriores, um por um. A FAT evita isso guardando os ponteiros em uma tabela.",
+   "E": "O acesso é possível, apenas lento."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-29": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O segundo segmento também leva SYN, e o FIN serve para encerrar a conexão.",
+   "B": "Certa. O cliente manda SYN, o servidor responde SYN e ACK, e o cliente confirma com ACK.",
+   "C": "O FIN não aparece na abertura da conexão.",
+   "D": "O primeiro segmento só leva SYN: ainda não há nada para confirmar.",
+   "E": "Nem o primeiro leva ACK, nem o terceiro leva SYN e FIN."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-30": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. No COBIT 5, esse objetivo está na dimensão financeira, ao lado do alinhamento da TI com o negócio e da gestão de riscos.",
+   "B": "Na dimensão Cliente estão a entrega de serviços conforme o negócio e o uso adequado das soluções.",
+   "C": "\"Legal\" não é uma dimensão do BSC de TI.",
+   "D": "Na dimensão Interna estão agilidade, segurança e entrega de programas.",
+   "E": "Em Treinamento e Crescimento estão equipes competentes e conhecimento para inovar."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-31": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Marcar um ponto do histórico é a função da tag.",
+   "B": "Certa. O fork copia o repositório inteiro para outro lugar. Ali a equipe trabalha sem mexer no original.",
+   "C": "Enviar alterações é o push.",
+   "D": "Trazer alterações do remoto é o pull.",
+   "E": "Separar uma linha de trabalho no mesmo repositório é a branch."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-32": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Trocar chamadas por constantes muda o código e não simula as respostas da API.",
+   "B": "Com VPN, o teste ainda dependeria do serviço externo.",
+   "C": "Certa. O mock imita a API e devolve respostas combinadas. Assim a função é testada sozinha.",
+   "D": "Comentar as chamadas deixa de testar parte da função.",
+   "E": "Breakpoints servem para depurar à mão, não para isolar o teste."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-33": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Para mudar uma tabela usa-se ALTER TABLE, e para criar um campo, ADD COLUMN.",
+   "B": "INCLUDE COLUMN não existe para isso em SQL.",
+   "C": "INSERT serve para incluir linhas, não colunas.",
+   "D": "MODIFY TABLE não é o comando SQL. O correto é ALTER TABLE.",
+   "E": "Nem MODIFY TABLE nem INCLUDE COLUMN existem com essa função."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-34": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O ERP integra as rotinas da empresa. Não é feito para simular cenários.",
+   "B": "O SPT registra operações do dia a dia, como vendas.",
+   "C": "O SIG traz relatórios padronizados do que já aconteceu.",
+   "D": "O SIE mostra um resumo para a alta direção, sem foco em simulação.",
+   "E": "Certa. O sistema de apoio à decisão permite testar cenários do tipo \"e se?\" com várias variáveis."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-35": {
+  "resposta": "C",
+  "motivos": {
+   "A": "São linguagens da web, não nativas desses sistemas.",
+   "B": "São as linguagens tradicionais, que a empresa não quer usar.",
+   "C": "Certa. O Google recomenda Kotlin para Android, e a Apple criou o Swift para o iOS. São as mais novas dos dois.",
+   "D": "Python e C# não são as linguagens nativas de Android e iOS.",
+   "E": "Go e Rust também não são as indicadas por essas empresas para aplicativos."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-36": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Bancos NoSQL também usam chaves para achar os registros.",
+   "B": "A organização por colunas ajuda em análises, mas não é o que resolve campos variados.",
+   "C": "Grafos servem para relações entre pessoas ou coisas.",
+   "D": "Certa. Com esquema flexível, cada documento pode ter seus próprios campos.",
+   "E": "O modelo estrela é usado em data warehouse, não em NoSQL."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-39": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A especialização de A não pode ser total: x11 e x12 não estão nem em B nem em C.",
+   "B": "B teria de caber em D e em E, mas B tem 8 elementos e é maior que os dois.",
+   "C": "Certa. B e C estão dentro de A, dividem x8 (compartilhada) e deixam x11 e x12 de fora (parcial). D e E estão dentro de B e não têm nada em comum (exclusiva).",
+   "D": "Não pode ser total, porque x11 e x12 ficam fora de todos.",
+   "E": "Não pode ser exclusiva: x8, por exemplo, está em B, C e E."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-41": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Distância de edição compara textos.",
+   "B": "O min-max usa o menor e o maior valor. Um outlier estraga toda a escala.",
+   "C": "One-hot transforma categorias em 0 e 1. Não normaliza números.",
+   "D": "O PCA reduz o número de variáveis.",
+   "E": "Certa. O Z-score usa a média e o desvio padrão. Sofre menos com valores extremos que o min-max."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-42": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O viés entra na soma antes da função. A ReLU não o subtrai.",
+   "B": "Ela compara a entrada com zero, não com o viés.",
+   "C": "A curva logística é a função sigmoide.",
+   "D": "Transformar em um ou zero é a função degrau.",
+   "E": "Certa. A ReLU faz max(0, x): o negativo vira zero e o positivo passa igual."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-43": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O histograma divide os valores em faixas e mostra quantas pessoas há em cada uma.",
+   "B": "O mapa de calor mostra intensidade com cores, em geral de duas variáveis.",
+   "C": "O gráfico de cascata mostra ganhos e perdas que levam a um total.",
+   "D": "A dispersão mostra a relação entre duas variáveis.",
+   "E": "O boxplot mostra mediana e quartis, mas não a contagem por faixa."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-44": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A primeira parte está certa, mas pivot só gira a visão da tabela, sem filtrar.",
+   "B": "Certa. O drill down desce de Estado para Cidade. O slice escolhe só Sorriso.",
+   "C": "Pivot não desce de nível, e drill down não filtra uma cidade.",
+   "D": "O slice está certo, mas falta descer de Estado para Cidade com drill down.",
+   "E": "A ordem está trocada: slice filtra, e quem desce de nível é o drill down."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-45": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Cursaram A ou B: 450 + 300 − 200 = 550. De 600 alunos, sobram 50.",
+   "B": "100 é o número dos que cursaram só B.",
+   "C": "150 é o número dos que não cursaram A.",
+   "D": "200 é o número dos que cursaram as duas.",
+   "E": "250 é o número dos que cursaram só A."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-46": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Um só diretório no nó mestre não cria cópias. Se ele falhar, tudo se perde.",
+   "B": "Monitorar nós ajuda, mas sem cópia o dado do nó perdido some.",
+   "C": "Pares de chave e valor são do MapReduce, a parte de processamento.",
+   "D": "Certa. O HDFS divide o arquivo em blocos e guarda cópias em servidores diferentes. Se um cair, os outros têm o dado.",
+   "E": "O SSH serve para o acesso entre os nós. Não protege contra falha."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-47": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Está invertido: a situação 1 tem exemplos com resposta e a 2 não tem.",
+   "B": "Certa. Na 1, já se sabe quais declarações tinham erro (supervisionada). Na 2, não há rótulos (não supervisionada).",
+   "C": "A situação 2 não tem categorias prontas, então não é supervisionada.",
+   "D": "A situação 1 usa casos com resposta conhecida, então é supervisionada.",
+   "E": "No reforço, o sistema aprende por tentativa, com prêmio e punição. Não é o caso."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-48": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Mudar a média desloca o intervalo, mas não muda a largura.",
+   "B": "Mais desvio padrão deixa o intervalo mais largo.",
+   "C": "Reduzir a significância é aumentar a confiança. O intervalo cresce.",
+   "D": "Certa. Quem aceita menos confiança pode usar um intervalo mais estreito.",
+   "E": "Com amostra menor, há mais incerteza e o intervalo aumenta."
+  },
+  "em": "2026-12-28"
+ },
+ "72c2c85b4286-49": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Os ricos declaram menos e os pobres declaram mais. O efeito na média não é um aumento certo.",
+   "B": "Os valores se aproximam do centro, então essa distância tende a cair.",
+   "C": "Com menos valores extremos, há menos outliers.",
+   "D": "Certa. As duas pontas se aproximam do meio. Os dados ficam menos espalhados, e o desvio padrão cai.",
+   "E": "Covariância mede a relação entre duas variáveis. Aqui só há uma."
+  },
+  "em": "2026-12-28"
+ }
+}

@@ -1,0 +1,266 @@
+{
+ "013584e37ba0-71": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O fígado produz a bile, mas não é o reservatório.",
+   "B": "O pâncreas produz suco pancreático e insulina.",
+   "C": "O estômago guarda e digere o alimento.",
+   "D": "Certa. A vesícula guarda a bile e a solta quando comemos gordura.",
+   "E": "O intestino delgado recebe a bile para a digestão."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-72": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Uma ou várias exposições dentro de cerca de 24 horas caracterizam a forma aguda.",
+   "B": "36 horas passam do prazo da definição.",
+   "C": "48 horas são o dobro do prazo.",
+   "D": "72 horas já são três dias, longe da forma aguda.",
+   "E": "96 horas são quatro dias, longe da forma aguda."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-73": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Em pé, a respiração costuma melhorar.",
+   "B": "Sentado, a pessoa se alivia.",
+   "C": "Certa. Deitado, mais sangue volta ao pulmão e a falta de ar aparece. É comum na insuficiência cardíaca.",
+   "D": "Falta de ar só de um lado tem outro nome, trepopneia.",
+   "E": "Também seria trepopneia, e não ortopneia."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-74": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O prazo da lista nacional não é de 12 horas.",
+   "B": "Certa. Óbito com suspeita de Zika é de notificação imediata, em até 24 horas.",
+   "C": "48 horas passam do prazo.",
+   "D": "Sete dias é o prazo dos casos suspeitos sem gravidade.",
+   "E": "14 dias não é prazo de notificação."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-75": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A segunda é verdadeira, e a terceira é falsa.",
+   "B": "A primeira é verdadeira: frio, tremor e esmalte atrapalham a leitura.",
+   "C": "A terceira é falsa: o normal vai de cerca de 95% a 100%.",
+   "D": "A primeira é verdadeira.",
+   "E": "Certa. O sensor vai no dedo ou na orelha, e frio, tremor e esmalte atrapalham. Só a faixa de valores está errada: 92% já é baixo."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-76": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Os objetivos estão no artigo 5º. O trecho não foi posto ali.",
+   "B": "Certa. A Lei 14.679/2023 incluiu esse item entre os princípios do SUS, no artigo 7º.",
+   "C": "As atribuições estão em outra parte da lei.",
+   "D": "A lei não tem uma lista de estratégias com esse item.",
+   "E": "As competências dividem tarefas entre União, Estados e Municípios."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-77": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Uma dose só vale para outros adultos, de 30 a 59 anos.",
+   "B": "O número de doses está certo, mas o intervalo é de 30 dias.",
+   "C": "Não são três doses.",
+   "D": "São duas doses, e 20 dias é pouco.",
+   "E": "Certa. Quem trabalha na saúde toma duas doses em qualquer idade, com 30 dias entre elas."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-78": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Com 1 ano, a camada de gordura é fina. A prega evita atingir o músculo.",
+   "B": "Com 2 anos, a prega ainda é indicada.",
+   "C": "Com 4 anos, a prega ainda é indicada.",
+   "D": "Com 5 anos, a prega ainda é indicada.",
+   "E": "Certa. A partir dos 6 anos, a agulha curta aplicada reto alcança só a gordura, sem prega."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-79": {
+  "resposta": "D",
+  "motivos": {
+   "A": "2,5 mL teriam só 1.250.000 UI.",
+   "B": "4,0 mL teriam 2.000.000 UI.",
+   "C": "5,6 mL é o resultado de usar só os 8 mL do solvente, sem os 2 mL do pó.",
+   "D": "Certa. O volume final é 8 + 2 = 10 mL, com 500.000 UI por mL. Então 3.500.000 ÷ 500.000 = 7 mL.",
+   "E": "9,5 mL teriam 4.750.000 UI."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-80": {
+  "resposta": "E",
+  "motivos": {
+   "A": "15 minutos é tempo de infusão rápida.",
+   "B": "20 minutos também é infusão rápida.",
+   "C": "30 minutos é o limite da infusão rápida.",
+   "D": "45 minutos entra na infusão lenta comum.",
+   "E": "Certa. A intermitente dura mais de 60 minutos, mas não é contínua: tem começo e fim."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-81": {
+  "resposta": "B",
+  "motivos": {
+   "A": "O rodízio atua na pessoa, reduzindo o tempo de exposição.",
+   "B": "Certa. O exaustor retira o poluente no caminho entre a fonte e o trabalhador.",
+   "C": "A manutenção atua na fonte do risco.",
+   "D": "Limitar a exposição atua no trabalhador.",
+   "E": "O equipamento individual atua no trabalhador."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-82": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O vermelho é do risco químico, e o verde, do físico. Poeiras e gases são químicos. E o risco ergonômico também interessa à higiene ocupacional.",
+   "B": "A primeira é falsa: o biológico é marrom, e o químico, vermelho.",
+   "C": "A segunda é falsa: poeiras, névoas e gases são riscos químicos.",
+   "D": "Nenhuma é verdadeira.",
+   "E": "A segunda e a terceira são falsas."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-83": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A terceira também é verdadeira.",
+   "B": "A primeira é verdadeira: a NR-32 exige a CAT, com ou sem afastamento.",
+   "C": "Certa. As três estão na NR-32: CAT sempre, proteção imediata e lavatório dentro do quarto de isolamento.",
+   "D": "A primeira e a terceira também são verdadeiras.",
+   "E": "A segunda também é verdadeira."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-84": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A NR-32 dá no máximo 24 horas, para medir logo a dose recebida.",
+   "B": "36 horas passam do prazo.",
+   "C": "48 horas são o dobro do prazo.",
+   "D": "72 horas atrasariam o cuidado com o trabalhador.",
+   "E": "96 horas seriam quatro dias de espera."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-85": {
+  "resposta": "E",
+  "motivos": {
+   "A": "10 dias não exigem o exame.",
+   "B": "15 dias é o tempo de afastamento pago pela empresa.",
+   "C": "20 dias não exigem o exame.",
+   "D": "25 dias ainda ficam abaixo do prazo.",
+   "E": "Certa. A NR-7 pede o exame quando a ausência é de 30 dias ou mais."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-86": {
+  "resposta": "B",
+  "motivos": {
+   "A": "5 dias é menos do que a norma dá.",
+   "B": "Certa. A NR-7 dá até 10 dias a partir do fim do contrato.",
+   "C": "15 dias passam do prazo.",
+   "D": "20 dias são o dobro do prazo.",
+   "E": "30 dias é o número do exame de retorno, e não do demissional."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-87": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A I está errada: a composição depende do risco e do número de empregados, e pode ter só um técnico.",
+   "B": "A III também está certa.",
+   "C": "A I está errada, embora a II esteja certa.",
+   "D": "Certa. O SESMT acompanha o plano de ação do PGR e participa das ações do PCMSO.",
+   "E": "A I está errada, então não são todas."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-88": {
+  "resposta": "C",
+  "motivos": {
+   "A": "As reuniões ordinárias são mensais.",
+   "B": "As reuniões podem ser feitas a distância.",
+   "C": "Certa. A NR-5 manda fazer reunião extraordinária em acidente grave ou fatal.",
+   "D": "Perde o mandato quem falta a mais de quatro reuniões ordinárias sem justificativa.",
+   "E": "Fala só de uma parte: a norma traz uma lista maior de conteúdos mínimos."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-89": {
+  "resposta": "E",
+  "motivos": {
+   "A": "60 dias está abaixo do limite da norma.",
+   "B": "90 dias está abaixo do limite.",
+   "C": "120 dias está abaixo do limite.",
+   "D": "160 dias não é o número da norma.",
+   "E": "Certa. A NR-5 dispensa a CIPA própria quando o serviço dura até 180 dias."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-90": {
+  "resposta": "C",
+  "motivos": {
+   "A": "15 dias é menos do que a norma dá.",
+   "B": "20 dias não é o prazo da norma.",
+   "C": "Certa. No primeiro mandato, o treinamento deve ocorrer em até 30 dias depois da posse.",
+   "D": "45 dias passam do prazo.",
+   "E": "60 dias são o dobro do prazo."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-92": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A II também está certa.",
+   "B": "A I também está certa.",
+   "C": "A III está errada: além da organização do trabalho, contam as condições do ambiente, sem prioridade.",
+   "D": "Certa. A NR-9 pede que se vejam os fatores que causam a exposição e que a medição ajude a escolher a prevenção.",
+   "E": "A III traz uma prioridade que a norma não dá."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-93": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O Burnout é o esgotamento extremo ligado ao trabalho desgastante.",
+   "B": "A ansiedade pode acompanhar, mas não define a síndrome.",
+   "C": "O afastamento dos outros é consequência.",
+   "D": "Depressão é outro diagnóstico.",
+   "E": "O transtorno de adaptação é resposta a uma mudança na vida."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-94": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Não é o nome da comissão da Câmara de São Paulo.",
+   "B": "Desenvolvimento Social não faz parte do nome.",
+   "C": "Previdência não faz parte do nome.",
+   "D": "Higiene e bem-estar não fazem parte do nome.",
+   "E": "Certa. É o nome da comissão no Regimento Interno, responsável pelos temas do SUS."
+  },
+  "em": "2026-12-28"
+ },
+ "013584e37ba0-95": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A segunda e a terceira também são verdadeiras.",
+   "B": "A primeira e a segunda também são verdadeiras.",
+   "C": "Certa. As três são tarefas do Município na Lei Orgânica: divulgar riscos, prevenir o uso de drogas e proteger o doente mental.",
+   "D": "A primeira e a terceira também são verdadeiras.",
+   "E": "A segunda também é verdadeira."
+  },
+  "em": "2026-12-28"
+ }
+}

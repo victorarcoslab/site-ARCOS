@@ -1,0 +1,452 @@
+{
+ "c500eefc9ca6-2": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Só há um verbo, \"irei\". É um período simples.",
+   "B": "Errada. São ações em sequência, todas independentes. É coordenação.",
+   "C": "Certa. \"Quando a sessão terminou\" depende de \"Saiu\" e indica tempo.",
+   "D": "Errada. Só há um verbo, \"causam\"."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-4": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O eufemismo é de pensamento, mas a catacrese é figura de palavra.",
+   "B": "Errada. A antítese é de pensamento, mas a assonância é figura de som.",
+   "C": "Certa. O exagero e o dar vida a coisas são figuras de pensamento.",
+   "D": "Errada. A gradação é de pensamento, mas o pleonasmo é figura de construção."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-5": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A diferença não vem do lugar.",
+   "B": "Certa. \"Machina\", \"phonographo\" e \"falla\" são grafias de 1879. A língua mudou com o tempo.",
+   "C": "Errada. A diferença não vem de grupo social.",
+   "D": "Errada. A diferença não vem de ser formal ou informal."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-7": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Ela não está de visita: ali é o seu \"berço\".",
+   "B": "Certa. Ela recorda a infância passada em Jataí, a \"terra querida\".",
+   "C": "Errada. O lugar existe. O poema não fala em descanso.",
+   "D": "Errada. Jataí é uma cidade real de Goiás."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-8": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. \"Um livro\" é um livro qualquer. É artigo.",
+   "B": "Certa. \"Apenas um dos dez\" indica quantidade.",
+   "C": "Errada. \"Um amigo\" não conta amigos. É artigo.",
+   "D": "Errada. \"Um dia\" é um dia indefinido."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-9": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A oração não tem outra subordinada a ela.",
+   "B": "Errada. O sujeito está oculto, e a ordem não explica a próclise.",
+   "C": "Certa. \"Nunca\" é negativa e puxa o pronome para antes do verbo.",
+   "D": "Errada. O sujeito nem aparece na frase."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-10": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O adjetivo não concorda com numeral.",
+   "B": "Errada. Adjetivo concorda com nome, não com verbo.",
+   "C": "Certa. \"Escuro\" está no masculino singular, como \"chapéu\", que vem logo antes.",
+   "D": "Errada. \"Chapéu\" é substantivo comum."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-11": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Tautologia é a que dá verdadeiro em todas as linhas da tabela.",
+   "B": "Errada. Na contingência, o valor pode ser verdadeiro ou falso.",
+   "C": "Errada. A contradição é sempre falsa.",
+   "D": "Errada. Disjunção é a ligação com \"ou\"."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-12": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Com 1, o total seria 17 + 5 = 22 alunos.",
+   "B": "Errada. Com 2, o total seria 21 alunos.",
+   "C": "Errada. Com 3, o total seria 20 alunos.",
+   "D": "Certa. 19 − 5 = 14 gostam de alguma. 10 + 8 − 14 = 4."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-13": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Só daria para 20 pessoas.",
+   "B": "Errada. Só daria para 21 pessoas.",
+   "C": "Certa. 22 × 350 g = 7.700 g = 7,7 kg.",
+   "D": "Errada. Passa do necessário em 450 g."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-14": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O leite seria 165 ml, e o fermento, 10 g.",
+   "B": "Certa. É a metade de tudo: 275 g, 165 ml e 10 g.",
+   "C": "Errada. Nenhum dos três valores é a metade.",
+   "D": "Errada. A metade de 550 g é 275 g, e não 285 g."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-15": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 23% de 12.750 dá só 2.932,50.",
+   "B": "Errada. 25% de 12.750 dá só 3.187,50.",
+   "C": "Certa. Rendeu 3.825. E 3.825 ÷ 12.750 = 0,30.",
+   "D": "Errada. 38% de 12.750 dá 4.845."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-16": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O Defender cuida da proteção contra vírus.",
+   "B": "Errada. O Gerenciador mostra os programas abertos e o uso da máquina.",
+   "C": "Certa. \"Sistema e Segurança\" é uma categoria do Painel de Controle.",
+   "D": "Errada. O Explorador serve para navegar nas pastas."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-17": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Mesclar células é outro comando.",
+   "B": "Certa. A célula muda de cor ou estilo quando cumpre a regra.",
+   "C": "Errada. Filtro esconde linhas. É outro recurso.",
+   "D": "Errada. Bloquear células é proteção de planilha."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-18": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Texto puro é justamente o que ele salva.",
+   "B": "Certa. A banca aponta a falta de recursos como negrito e itálico, comuns no Word.",
+   "C": "Errada. O .txt é o formato padrão dele.",
+   "D": "Errada. Esse bloqueio por tempo não existe."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-19": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Alguns põem senha, mas essa não é a função principal.",
+   "B": "Errada. Compactar não esconde o arquivo.",
+   "C": "Errada. Dividir é um recurso extra, sem relação com instalar sistemas.",
+   "D": "Certa. O arquivo fica menor e cabe no e-mail."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-20": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O campo de pesquisa do Explorador procura arquivos nas pastas.",
+   "B": "Errada. O Defender procura ameaças, não documentos.",
+   "C": "Errada. O Gerenciador mostra processos em uso.",
+   "D": "Errada. A pesquisa do Painel acha configurações."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-21": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Desde 2021, a culpa não basta para improbidade.",
+   "B": "Certa. Revelar segredo que põe a sociedade em risco é improbidade, se houver dolo. Também fere a ética.",
+   "C": "Errada. Só culpa não configura improbidade.",
+   "D": "Errada. A conduta está no artigo 11 da lei, se for dolosa."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-22": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Ajudar terceiro a enriquecer ilicitamente está no artigo 10, de lesão ao erário.",
+   "B": "Errada. Receber vantagem para liberar verba é enriquecimento ilícito.",
+   "C": "Errada. Receber para deixar de agir também é enriquecimento ilícito.",
+   "D": "Errada. Esse descumprimento atenta contra os princípios, no artigo 11."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-23": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Inimizade notória é suspeição.",
+   "B": "Errada. Estar em processo judicial com o interessado é impedimento.",
+   "C": "Errada. A ordem está trocada.",
+   "D": "Certa. Inimizade é suspeição. Briga na Justiça com o interessado é impedimento."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-24": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Dolo e erro grosseiro são duas hipóteses diferentes. Basta uma.",
+   "B": "Errada. A complexidade é levada em conta, mas não é requisito.",
+   "C": "Errada. O valor do dano, sozinho, não define o erro grosseiro.",
+   "D": "Certa. O dano precisa ter sido causado pela conduta do agente."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-25": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Não é definição de integridade. A frase não corresponde à lei.",
+   "B": "Errada. Isso é primariedade.",
+   "C": "Certa. Íntegra é a informação que não foi alterada.",
+   "D": "Errada. Isso é autenticidade."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-26": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Cem anos é o limite para informações pessoais.",
+   "B": "Errada. Vinte e cinco anos é para a ultrassecreta.",
+   "C": "Certa. A secreta fica restrita por até 15 anos.",
+   "D": "Errada. Cinco anos é para a reservada."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-27": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É flagrante, com perseguição. Nesse caso se entra a qualquer hora.",
+   "B": "Errada. No flagrante não é preciso esperar o dia.",
+   "C": "Errada. O flagrante dispensa o consentimento.",
+   "D": "Errada. Esperar o dia e ter ordem do juiz vale quando não há flagrante."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-28": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Quem vira ministro ou chefe de missão temporária não perde o mandato.",
+   "B": "Certa. A Constituição proíbe essa função remunerada desde a posse.",
+   "C": "Errada. Falta com licença não conta.",
+   "D": "Errada. É preciso condenação definitiva."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-29": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Tipicidade é o ato seguir um modelo previsto em lei.",
+   "B": "Errada. Presunção de legitimidade é supor que o ato é legal.",
+   "C": "Errada. Competência é elemento do ato, não atributo.",
+   "D": "Certa. Imperatividade é impor o ato mesmo sem a pessoa concordar."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-30": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Em virtude de lei\", \"publicidade\" e \"celeridade\" apontam os três princípios.",
+   "B": "Errada. O inciso I fala de lei, e não de moralidade.",
+   "C": "Errada. O inciso II trata de publicidade, e não de eficiência.",
+   "D": "Errada. O primeiro é legalidade."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-31": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Eficiência é usar bem os recursos. Eficácia é atingir o resultado.",
+   "B": "Errada. São duas funções da administração, não essa comparação.",
+   "C": "Errada. Falam do propósito e do futuro da organização.",
+   "D": "Errada. São níveis de planejamento."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-32": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Organizar é distribuir recursos e tarefas.",
+   "B": "Errada. Dirigir é conduzir as pessoas.",
+   "C": "Certa. Definir objetivos e meios antes de agir é planejar.",
+   "D": "Errada. Controlar é comparar o resultado com o plano."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-33": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Pode até mostrar quem faz, mas não é o objetivo principal.",
+   "B": "Certa. O fluxograma desenha as etapas do processo.",
+   "C": "Errada. Custos não aparecem nele.",
+   "D": "Errada. Produtividade se mede com indicadores."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-34": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Um remetente pode mandar vários documentos.",
+   "B": "Errada. Muitos documentos têm o mesmo assunto.",
+   "C": "Errada. Vários chegam na mesma data.",
+   "D": "Certa. Cada documento ganha um número só seu, na ordem de entrada."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-35": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O projeto reúne atividades com objetivo definido e gera um produto.",
+   "B": "Errada. O programa é maior e reúne projetos e atividades.",
+   "C": "Errada. Ação é termo mais geral no orçamento.",
+   "D": "Errada. A atividade é contínua, sem fim marcado."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-36": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Eficiência é fazer bem com menos recursos.",
+   "B": "Certa. O ato deve buscar o fim público, e não favorecer pessoas.",
+   "C": "Errada. Legalidade é agir conforme a lei.",
+   "D": "Errada. Publicidade é divulgar os atos."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-38": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Governança é o conjunto maior, citado no próprio texto.",
+   "B": "Errada. Governo é quem dirige o Estado.",
+   "C": "Errada. Transparência é mostrar os dados. Falta a parte de responder por eles.",
+   "D": "Certa. Accountability é prestar contas e responder pelos atos."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-39": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O PPA vale quatro anos e traz diretrizes, objetivos e metas.",
+   "B": "Errada. A LDO é anual e define as prioridades do ano.",
+   "C": "Errada. A LOA prevê receitas e despesas de um ano.",
+   "D": "Errada. Também vale só um ano."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-40": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A lei não põe teto para aumento de tributos.",
+   "B": "Certa. A lei limita a despesa com pessoal e a dívida.",
+   "C": "Errada. Obras não têm um limite próprio na lei.",
+   "D": "Errada. O limite é de gasto, não de quantidade de servidores."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-41": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O diálogo é para soluções inovadoras ou complexas.",
+   "B": "Errada. A concorrência é para bens e serviços especiais e obras.",
+   "C": "Certa. Bem ou serviço comum se contrata por pregão.",
+   "D": "Errada. O concurso escolhe trabalho técnico, científico ou artístico."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-42": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Punir não é papel da auditoria.",
+   "B": "Errada. Responsabilidade civil e criminal cabe à Justiça.",
+   "C": "Errada. As metas são definidas no planejamento.",
+   "D": "Certa. A auditoria vê se a gestão segue as regras e usa bem os recursos."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-43": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A lei não chama isso de licença.",
+   "B": "Certa. O artigo 20 fala em afastamento para o curso de formação.",
+   "C": "Errada. Férias são para descanso.",
+   "D": "Errada. Cessão é ir trabalhar em outro órgão."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-44": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A regra é a publicidade, não o segredo.",
+   "B": "Certa. A informação é pública, e o sigilo é a exceção.",
+   "C": "Errada. É o contrário do que a lei diz.",
+   "D": "Errada. A lei não traz essa regra de dez anos."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-46": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A hierarquia não é o elemento que completa essa lista.",
+   "B": "Errada. Discricionariedade é margem de escolha do gestor.",
+   "C": "Errada. Celeridade e obediência não formam esse par no texto.",
+   "D": "Certa. O código fala em cuidado e tempo dedicados ao serviço público."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-47": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Inventário é contar os itens e conferir com o registro.",
+   "B": "Errada. Recebimento é conferir o que chega.",
+   "C": "Errada. Distribuição é entregar aos setores.",
+   "D": "Errada. Armazenagem é guardar."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-48": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Na intermediária, o uso já é raro.",
+   "B": "Certa. O arquivo corrente é o do dia a dia.",
+   "C": "Errada. No permanente ficam os de valor histórico.",
+   "D": "Errada. \"Final\" não é uma das três fases."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Na divisão clássica, o ofício é para fora do órgão.",
+   "B": "Errada. O relatório descreve fatos ou atividades.",
+   "C": "Certa. O memorando circula dentro do órgão. Desde 2018, o manual federal usa só o nome ofício.",
+   "D": "Errada. A circular leva a mesma mensagem a vários destinatários."
+  },
+  "em": "2026-12-29"
+ },
+ "c500eefc9ca6-50": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. São atitudes, não formas de comunicação.",
+   "B": "Errada. Também são qualidades do atendente.",
+   "C": "Errada. Língua de sinais é uma língua, e acessibilidade é outra coisa.",
+   "D": "Certa. O corpo e o rosto falam sem palavras."
+  },
+  "em": "2026-12-29"
+ }
+}

@@ -1,0 +1,981 @@
+{
+"v81-1": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Se o pai e a mãe têm a deficiência, todos os filhos a terão. Os 3% valem para a população geral.",
+"B": "8,5 milhões seriam a metade da região. Lá a prevalência é de só 1%, e o mapa não informa quantas são portadoras.",
+"C": "Certa. No Norte, 5% de 18 milhões são 900 mil. O gene fica no X: o homem tem um só X, e um alelo recessivo já basta para ter a deficiência.",
+"D": "Pais sem a deficiência só passam o alelo se a mãe for portadora, e isso não se sabe. O risco do remédio também não depende de a malária ser endêmica.",
+"E": "O homem recebe o X da mãe. É a família materna que importa."
+}
+},
+"v81-2": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O texto começa dizendo o contrário: por mais bem informado que se seja, não dá para baixar a guarda.",
+"B": "A posição política interfere em como o cérebro processa as informações. Ela não garante que a notícia seja verdadeira.",
+"C": "Certa. Não queremos ter as ideias questionadas e buscamos o que confirma nossas crenças. Por isso é difícil aceitar o que as contradiz.",
+"D": "A memória seletiva serve para confirmar o que já se pensa. Isso é o contrário de ser imparcial.",
+"E": "Os fatos que incomodam são mesmo deixados de lado, mas o texto não diz que eles servem para identificar uma cultura."
+}
+},
+"v81-3": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "Mutação em célula somática não passa para as sementes. A planta não teria mantido o efeito por 10 mil anos.",
+"B": "O RNA é produzido de novo o tempo todo e dura pouco. Uma mudança nele não duraria a vida inteira.",
+"C": "Se as células germinativas do herói tivessem mudado, os filhos poderiam herdar os poderes, e o texto diz que não herdam.",
+"D": "A tundra é um bioma de lugares muito frios. A planta cresce na África equatorial.",
+"E": "Certa. A mutação nas células que formam os gametas passa aos descendentes da planta. Isso explica por que a erva ainda tem o efeito, 10 mil anos depois."
+}
+},
+"v81-4": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "A tirinha não diz quem administra o transporte.",
+"B": "Certa. A fala brinca com a palavra “impunidade”: se milhões sofrem todo dia no transporte ruim, então há punição, sim. A viagem é o castigo.",
+"C": "É o contrário: quem parece punido é o passageiro, e não o responsável.",
+"D": "A tirinha não fala em aceitar crimes. O alvo é a qualidade do transporte.",
+"E": "É uma ideia verdadeira em geral, mas não é o que a ironia sugere."
+}
+},
+"v81-5": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Vários quadrados ficam entre 380 e 500 (nm/s)².",
+"B": "Há círculos acima de F = 0,8. Nesses dias, mais de 80% saíram, e menos de 20% ficaram em casa.",
+"C": "Os triângulos não passam de cerca de 360 (nm/s)².",
+"D": "Certa. Para um mesmo valor de F, a reta dos círculos é a que está mais à direita. É ela que tem a maior energia.",
+"E": "Na reta dos sábados, a energia de 190 corresponde a F de cerca de 0,3, ou 30%."
+}
+},
+"v81-6": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O centro aparece escuro nos mapas I e III e claro no II: onde o IDH é maior, há mais vacinados e menos mortes.",
+"B": "Os mapas não medem virulência. E a mortalidade é maior onde o IDH é menor.",
+"C": "Nenhum mapa mostra o tempo de resposta do corpo. A diferença está em quantas pessoas foram vacinadas.",
+"D": "No centro a mortalidade é menor, e nenhum mapa traz o tamanho da população.",
+"E": "Os mapas não trazem dados sobre as variantes do vírus."
+}
+},
+"v81-7": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Exportar mais aumenta a procura por terra, e muitas represas alteram os rios e alagam a vegetação.",
+"B": "Certa. Colher mais na mesma área evita abrir terra nova. A mata ciliar protege as margens, filtra a água e segura o solo.",
+"C": "Vender menos no país prejudica a população, e tirar mais água dos aquíferos põe em risco a reserva do futuro.",
+"D": "A mata ciliar ajuda, mas exportar mais aumenta a pressão por novas áreas de cultivo.",
+"E": "Cortar o comércio interno não é viável para a população, e represas em grande número afetam os rios."
+}
+},
+"v81-8": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Uma área abandonada logo no início se recupera. Ela não ficaria sem espécies novas, como no gráfico III.",
+"B": "No gráfico I a recuperação demora mais de 20 anos. Se a área fosse abandonada logo, começaria antes.",
+"C": "Certa. I só se recupera depois dos 20 anos de pasto. II se recupera desde o começo, porque foi abandonada. III segue em uso, com pasto e soja, e não se recupera.",
+"D": "O gráfico II mostra recuperação, que não acontece com a área sempre em uso.",
+"E": "O gráfico I mostra alguma recuperação no fim, e uma área que virou plantação de soja não a teria."
+}
+},
+"v81-9": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "O volume normal, 1,0, ocorre em 100% de água do mar, e não em água salobra. E na água diluída não há equilíbrio: a célula incha.",
+"B": "O volume é normal na água do mar. Um ciliado de água doce estaria em equilíbrio no outro extremo do gráfico.",
+"C": "O gráfico só vai da água do mar à água mais diluída. Ele não traz nenhum meio hiperosmótico.",
+"D": "A célula incha na água doce, que não é, portanto, o seu ambiente.",
+"E": "Certa. Ele tem volume estável na água do mar. Quando o meio fica diluído (hiposmótico), a água entra por osmose e a célula chega a mais que dobrar de volume."
+}
+},
+"v81-10": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "A linha 3 está errada: com pouco oxigênio, muitas espécies morrem, e o número delas cai.",
+"B": "Certa. O esgoto traz nitrogênio (2), que alimenta as algas (1). Com a decomposição de tanta matéria orgânica, o oxigênio cai (4).",
+"C": "As linhas 3 e 5 estão erradas: o número de espécies cai, e os decompositores aumentam.",
+"D": "A linha 5 está errada: com mais matéria orgânica, os decompositores aumentam.",
+"E": "As linhas 3 e 5 estão trocadas: caem as espécies e crescem os decompositores."
+}
+},
+"v81-11": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. No tecido muscular quase não há divisão. No tumor, a maioria das células está se dividindo. A substância para a divisão na prófase, que é o que a quimioterapia busca.",
+"B": "O osso até serviria para o tecido 1, mas parar a divisão não ajuda a fertilização in vitro.",
+"C": "Nervoso e tumoral combinam com o gráfico, mas transplante não usa o bloqueio da divisão das células.",
+"D": "O epitélio se divide bastante, e não teria 90% das células em intérfase ao lado de um osso com tanta divisão.",
+"E": "Está invertido: o tumor é que se divide muito, e o tecido nervoso quase não se divide."
+}
+},
+"v81-12": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Z é o estômato. Com luz e água ele se abre: a transpiração puxa a água da raiz e o CO₂ entra. Y é o cloroplasto, que faz a fotossíntese.",
+"B": "Fechado, o estômato não deixa o CO₂ entrar. E X é o vacúolo, que não faz fotossíntese.",
+"C": "Y é o cloroplasto, por onde não entra ar, e X, o vacúolo, não faz fotossíntese.",
+"D": "O vacúolo cheio não abre passagem para o CO₂, e Z é o estômato, a abertura.",
+"E": "Com bastante água o vacúolo fica cheio. E não é por ele que o CO₂ entra."
+}
+},
+"v81-13": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Na condição I só as mutantes X crescem. Sem transportar glicose, elas morreriam se só houvesse esse açúcar.",
+"B": "Se X ajudasse na condição III, ela predominaria. Lá as três formas continuam presentes.",
+"C": "Certa. Na condição II só sobram as mutantes Y. É o que se vê quando o meio tem um antibiótico e só elas resistem.",
+"D": "Na condição IV não sobrou nenhuma mutante. Ali as mutações foram desvantagem.",
+"E": "O esquema mostra seleção, e não a taxa de mutação. Na condição IV só se veem bactérias comuns."
+}
+},
+"v81-14": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "O modelo atômico é o feito de Thomson, e não o de Mendeleev. A radioatividade foi descoberta por Becquerel.",
+"B": "Certa. Mendeleev definiu o lugar dos elementos na tabela. O macarrão em espiral com as letras lembra a dupla hélice do DNA. O pudim de passas é o modelo atômico de Thomson.",
+"C": "Os símbolos dos elementos vêm de Berzelius, e o pudim de passas não trata de interações moleculares.",
+"D": "Nenhum dos três é lembrado pela entalpia nem pelos coloides.",
+"E": "A pilha é de Volta, e a Tabela Periódica é de Mendeleev, e não de Thomson."
+}
+},
+"v81-15": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "É o contrário: para o filósofo, são as circunstâncias que permitem ver a sociedade como racional.",
+"B": "O texto não opõe o equilíbrio à razão. Ele é a condição para ela aparecer.",
+"C": "Não é por natureza. O que conta é o equilíbrio obtido “localmente e por certo tempo”.",
+"D": "Certa. A sociedade só parece racional onde o equilíbrio vital e econômico foi alcançado, e enquanto ele dura. A razão depende de circunstâncias estáveis.",
+"E": "Inverte a ordem: o equilíbrio vem antes e permite a racionalidade."
+}
+},
+"v81-16": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "A hemoglobina entrega o O₂ nos capilares, onde o sangue passa devagar.",
+"B": "A pressão já cai nas arteríolas, pelo atrito. As válvulas existem nas veias, e servem para o sangue não voltar.",
+"C": "A queda da pressão começa antes dos capilares, nas arteríolas.",
+"D": "Certa. Nos capilares a área total é a maior de todas e a velocidade é a menor. Há mais superfície e mais tempo para trocar gases.",
+"E": "A relação inversa existe, mas vem de o mesmo fluxo de sangue passar por uma área maior, e não do batimento."
+}
+},
+"v81-17": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "“Ainda que” indica uma concessão, algo que não impede o resultado. No texto o “como” indica a causa.",
+"B": "“Para evitar que” indica finalidade, e ainda inverte a ideia: a prática já é mais importante.",
+"C": "“Quando” indica tempo, como se a prática só fosse importante no futuro.",
+"D": "“Quanto mais” indica proporção, e a frase nem se completa.",
+"E": "Certa. O “como” do texto indica a causa. Os dois-pontos mantêm a relação: a ordem deve ser revista, e em seguida vem o motivo."
+}
+},
+"v81-18": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. “Restaurativo” caracteriza o nome “treino”: é adjunto adnominal. “De seleção” faz o mesmo com o nome “atleta”.",
+"B": "“Ao esporte” completa o sentido de “amor” e é o alvo do sentimento: é complemento nominal.",
+"C": "“Radicalmente” indica o modo de incorporar: é adjunto adverbial.",
+"D": "“Pessoas” é o núcleo do sujeito, o próprio nome, e não o que o caracteriza.",
+"E": "“Bem” liga-se ao verbo “faz”, e não a um nome."
+}
+},
+"v81-19": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Quincas Borba segue uma só história, a de Rubião.",
+"B": "Campo geral acompanha uma só linha, a do menino Miguilim.",
+"C": "Angústia fica na memória de Luís da Silva, e Campo geral, na infância de Miguilim. Não há dois planos que se alternam.",
+"D": "Certa. Nove noites alterna a carta de Manoel Perna com a investigação do narrador. Terra sonâmbula alterna a viagem de Muidinga e Tuahir com os cadernos de Kindzu.",
+"E": "Nenhum dos dois alterna duas histórias de níveis diferentes: um segue Rubião, e o outro, Luís da Silva."
+}
+},
+"v81-20": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "A lembrança é cruel, sem saudade nenhuma.",
+"B": "O eu lírico não despreza o cão, a quem chama de “pobre”. O alvo da crítica são os curiosos.",
+"C": "Ele observa os passantes com atenção: nota que param, ficam calados e parecem sentir prazer.",
+"D": "Certa. Como quem olha de longe, ele registra a cena inteira: o dia, a rua, a agonia do cão e a reação de quem passa.",
+"E": "É o contrário: “nenhum, nenhum curioso” passava sem parar. O gosto de ver sofrer aparece como algo comum a todos."
+}
+},
+"v81-21": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "O texto não discute se quem castiga é justo. Fala do ponto de vista de quem segura o cabo.",
+"B": "É o contrário: apreciar o chicote depende do lado em que se está.",
+"C": "O cabo representa o poder, e não o mérito. Quem apanha é o dominado, e não o culpado.",
+"D": "O texto não diz que o fraco tem pena. Ele apenas está do lado que apanha.",
+"E": "Certa. Só gosta do chicote quem segura o cabo. O prazer depende de estar do lado de quem domina."
+}
+},
+"v81-22": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O que lhe agrada é ver Sofia sofrer por ele, e não a dedicação dela em si.",
+"B": "O texto fala em enternecimento e piedade “gostosa”, e não em desprezo.",
+"C": "Certa. Palha sente uma “piedade gostosa” e gostaria que ela tivesse outros pesadelos. É o prazer vaidoso de ser motivo do sofrimento dela.",
+"D": "O trecho não fala em traição nem em vingança. E Sofia não chega a trair o marido com Carlos Maria.",
+"E": "Não há remorso no trecho, e o romance não traz esse caso com Maria Benedita."
+}
+},
+"v81-23": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "O apelido “Boca do Inferno” vem das sátiras, em que ele fala demais. Aqui ele se cala.",
+"B": "Calar não o acalma: os combates continuam dentro do peito.",
+"C": "O silêncio é escolha do eu lírico, que disfarça a dor. O poema não trata de censura.",
+"D": "A natureza e a guerra não se opõem: tempestade, tiros e combates falam todos do mesmo tumulto.",
+"E": "Certa. Ele mostra que sofre (“peno, e calo”), mas não diz por quê: o mal é encoberto e vira um “labirinto”."
+}
+},
+"v81-24": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Ele não foi rei, mas ocupa o lugar da Coroa. A auréola e a espada ungida o tornam quase santo: o que o faz nobre é o valor do espírito.",
+"B": "A espada do Rei Artur é um símbolo. Nun’Álvares era português, e o poema não fala da sua origem.",
+"C": "Ele foi chefe militar, o Condestável, e não regente ou rei de Portugal.",
+"D": "A espada aparece como luz que mostra o caminho, e não como elogio da guerra.",
+"E": "“Consumada” quer dizer realizada. O tom é de esperança, e não de desengano."
+}
+},
+"v81-25": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "As editoras ficam mais fracas, e não estimuladas.",
+"B": "O investimento em novas obras cai: o texto diz que as editoras ficam impedidas de investir.",
+"C": "As vendas caem, e não ficam instáveis. E as publicações diminuem.",
+"D": "Certa. É a ordem do texto: o imposto encarece o livro, as vendas caem, as editoras enfraquecem e deixam de investir em novas obras.",
+"E": "As vendas não se equilibram. O texto fala em queda."
+}
+},
+"v81-26": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O primeiro “que” retoma “um efeito cascata”, que vem logo antes. É ele que acaba custando caro.",
+"B": "O segundo “que” fala de quem “não anda bem das pernas”: o mercado editorial, e não o leitor.",
+"C": "Certa. Cada “que” retoma o termo vizinho: o efeito cascata custa caro; o mercado editorial não anda bem; a crise está intensificada; a queda de vendas enfraquece as editoras.",
+"D": "Quem “está intensificada pela pandemia” é a crise, e o verbo “enfraquece”, no singular, pede “queda de vendas”.",
+"E": "O leitor não é quem anda mal das pernas, e “livros”, no plural, não combina com “enfraquece”."
+}
+},
+"v81-27": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Para Bosi, o romance de resistência mostra que a “vida como ela é” é uma rotina que aliena. Ele descobre a vida verdadeira por baixo dela.",
+"B": "A vida mesquinha só entra na obra como degradada. Ficar rente a ela seria conformismo.",
+"C": "A escrita da resistência tem tensão crítica, e não neutralidade.",
+"D": "O romance é “o oposto do discurso ideológico do homem médio”, e não o conserva.",
+"E": "A literatura, mesmo sendo ficção, “resiste à mentira” e busca a verdade. A fantasia não vence a verdade."
+}
+},
+"v81-28": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "A terceira era é só uma hipótese: “talvez venha o dia”.",
+"B": "Certa. O texto dá os exemplos: a lei, o contrato, a religião e a própria história se apoiam no escrito.",
+"C": "É o contrário: o contrato escrito é que substituiu a convenção verbal.",
+"D": "O texto não diz que se deixou de falar. Diz que o escrito tomou o lugar do oral na lei e nos contratos.",
+"E": "O texto não trata de os textos mudarem ou não."
+}
+},
+"v81-29": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "“De tal modo que” mostra um resultado, e “sobretudo” reforça, sem indicar dúvida.",
+"B": "Certa. A escrita está tão presente que, como resultado, serve de definição da civilização. “Sobretudo” quer dizer “principalmente” e destaca o que vem depois.",
+"C": "Não há um “se” na frase, e “sobretudo” não nega. A negação está em “não existe”.",
+"D": "A consequência está certa, mas quem nega é o “não”. “Sobretudo” dá destaque.",
+"E": "O destaque está certo, mas “de tal modo que” traz um resultado, e não uma condição."
+}
+},
+"v81-30": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "A troca é de 10 opções por 26, e 26 não é 1,5 vez 10.",
+"B": "Seriam 20 opções no lugar trocado. Uma letra dá 26.",
+"C": "Certa. A única diferença é que um número (10 opções) virou letra (26 opções). O resto se cancela: 26 ÷ 10 = 2,6.",
+"D": "Seria preciso um alfabeto de 28 letras. Ele tem 26.",
+"E": "Seria preciso um alfabeto de 30 letras. Ele tem 26."
+}
+},
+"v81-31": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O 9, o 6 e o 5 ficam nas posições 5, 3 e 1, ímpares, e usam a primeira linha. O 1 e o 2 ficam nas posições 4 e 2, pares, e usam a segunda.",
+"B": "O 1 dos milhares deveria ser uma barra deitada, e o 6 das centenas está no desenho das posições pares.",
+"C": "O 1 e o 2 estão em posições pares e deveriam ter barras deitadas.",
+"D": "O 9 está na posição 5, ímpar, e o desenho usado é o das pares. O 1 também está trocado.",
+"E": "O 9, o 6 e o 5 estão em posições ímpares, mas usam os símbolos das pares."
+}
+},
+"v81-32": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Seria a metade do tempo, que pede o dobro da velocidade.",
+"B": "Em 1min50s, a 1,5 vez, passariam só 2min45s de vídeo.",
+"C": "Certa. São 180 segundos a 1,5 vez a velocidade: 180 ÷ 1,5 = 120 segundos, ou 2 minutos.",
+"D": "Em 2min30s passariam 3min45s de vídeo, mais do que ele tem.",
+"E": "Em 2min50s passariam 4min15s de vídeo, mais do que ele tem."
+}
+},
+"v81-33": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "As pretas com defeito são 10 + 20 + 20 = 50, e não 55.",
+"B": "São 50 pretas e 39 vermelhas com defeito. Os dois números estão errados.",
+"C": "Certa. Pretas: 2% de 500 + 5% de 400 + 8% de 250 = 10 + 20 + 20 = 50. Vermelhas: 4 + 11 + 24 = 39. As boas são 1150 – 50 = 1100 e 720 – 39 = 681.",
+"D": "As vermelhas com defeito são 4 + 11 + 24 = 39, e não 37.",
+"E": "As vermelhas estão certas, mas as pretas com defeito são 50."
+}
+},
+"v81-34": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Seriam 20 pagantes. Antes, com 22, cada um pagaria R$ 9,09, e a diferença não é de R$ 5,00.",
+"B": "R$ 200,00 divididos por 15 não dão um número inteiro de pessoas.",
+"C": "R$ 20,00 é o valor previsto antes, com 10 pessoas.",
+"D": "Certa. Com n pessoas no início, 200/(n – 2) – 200/n = 5, que dá n(n – 2) = 80 e n = 10. Ficaram 8, e 200 ÷ 8 = R$ 25,00.",
+"E": "Seriam 5 pagantes. Antes, com 7, cada um pagaria R$ 28,57, e a diferença não é de R$ 5,00."
+}
+},
+"v81-35": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Com 15 m o custo seria de R$ 36.000,00.",
+"B": "Certa. É uma PA de primeiro termo 1000 e razão 200. O 18º metro custa 1000 + 17 × 200 = 4400, e a soma é (1000 + 4400) × 18 ÷ 2 = 48600.",
+"C": "Com 21 m o custo seria de R$ 63.000,00.",
+"D": "Com 24 m o custo seria de R$ 79.200,00.",
+"E": "Com 27 m o custo seria de R$ 97.200,00."
+}
+},
+"v81-36": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "4 faces são do tetraedro, que tem 4 vértices.",
+"B": "Com 6 faces e 9 arestas, V = 2 – 6 + 9 = 5 vértices.",
+"C": "Com 8 faces e 12 arestas, como no octaedro, são 6 vértices.",
+"D": "Com 10 faces e 15 arestas, são 7 vértices.",
+"E": "Certa. Cada face tem 3 lados, e cada aresta é de duas faces: A = 3F/2. Em F – 3F/2 + 8 = 2, F/2 = 6 e F = 12."
+}
+},
+"v81-37": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. OB = AB = 2. Pela lei dos cossenos, 4 = 4 + OA² – 4 . OA . cos θ, e cos θ = OA/4. O ângulo é máximo quando o cosseno é mínimo, com OA mínimo, 1/2: cos θ = 1/8.",
+"B": "Seria preciso OA = 1. O ponto mais próximo de O no quadrado fica a 1/2.",
+"C": "Cosseno 1/2 exigiria OA = 2, mais do que o quadrado permite.",
+"D": "Cosseno √2/2 exigiria OA de cerca de 2,8, mais do que o quadrado permite.",
+"E": "Cosseno √3/2 exigiria OA de cerca de 3,5. E √2/2 é a maior distância de O até o quadrado."
+}
+},
+"v81-38": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "Com a = –1, m vale –3. A soma não se anula.",
+"B": "–1 é só o valor de a. Falta somar m.",
+"C": "Chega a –2 quem erra o sinal do produto das raízes e usa a = 1. O produto é +2.",
+"D": "–3 é só o valor de m. Falta somar a.",
+"E": "Certa. A soma das raízes é zero: b = –2a. O produto é 2: a² . b = –2a³ = 2, e a = –1, b = 2. Então m = a² + 2ab = 1 – 4 = –3, e m + a = –4."
+}
+},
+"v81-39": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Falta um trecho de 30 m: o lado esquerdo tem 60 m, embaixo há 30 e, à direita, mais 30.",
+"B": "Certa. Os trechos retos são iguais às distâncias entre os centros: 60 + 30 + 30 + 30√2. As curvas juntas dão uma volta inteira: 2π × 10 = 20π.",
+"C": "As curvas somam uma volta, 20π, e os trechos retos são o dobro disso que aparece.",
+"D": "Os trechos retos estão certos, mas as curvas somam uma volta completa, 20π, e não 25π.",
+"E": "O trecho inclinado é a diagonal de um só quadrado, 30√2, e as curvas somam 20π."
+}
+},
+"v81-40": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O foco é maior que a ponta, e a razão não pode ser menor que 1.",
+"B": "É a razão ao contrário: a ponta dividida pelo foco.",
+"C": "1 seria com os diâmetros iguais. O foco é muito maior.",
+"D": "Certa. 1 micrômetro são 1000 nanômetros, e 1000 ÷ 10 = 100.",
+"E": "É a razão entre as áreas dos dois círculos. A pergunta é sobre os diâmetros."
+}
+},
+"v81-41": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Dobrar somaria só 0,3 ao logaritmo. Ele subiu 1.",
+"B": "Quadruplicar somaria cerca de 0,6 ao logaritmo. Ele subiu 1.",
+"C": "Multiplicar por 5 somaria cerca de 0,7 ao logaritmo. Ele subiu 1.",
+"D": "Certa. O logaritmo foi de –1,3 a –0,3 e aumentou 1. Na base 10, isso é multiplicar por 10¹ = 10.",
+"E": "Multiplicar por 100 somaria 2 ao logaritmo. Ele subiu 1."
+}
+},
+"v81-42": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "O texto cita Londres e o tamanho dos fatbergs, mas isso não é a opinião de Tim Adams.",
+"B": "Certa. Ele diz que são “a tangible symbol of the way we live now”: um símbolo concreto do nosso modo de vida, de jogar fora e esquecer.",
+"C": "“Out of sight, out of mind” quer dizer “longe dos olhos, longe da mente”. É a falta de reflexão, e não a análise racional.",
+"D": "A fala dele não trata da tecnologia usada nos esgotos.",
+"E": "Ele critica o costume de descartar tudo. Não há incentivo a mantê-lo."
+}
+},
+"v81-43": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O texto não culpa a limpeza feita pelas prefeituras.",
+"B": "O texto não fala do diâmetro nem da idade dos canos.",
+"C": "O que endurece é a gordura, e não a água.",
+"D": "Certa. “When fat sticks to the side of sewage pipes”, os lenços e outros restos também grudam, camada sobre camada.",
+"E": "Não há placas de concreto no texto, e o problema é no esgoto, e não na rede de água."
+}
+},
+"v81-44": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O texto não compara a gordura desses elementos. O que importa é que se desfazem.",
+"B": "O texto não fala da quantidade de cada um.",
+"C": "Certa. Urina, fezes, vômito e papel higiênico são matéria orgânica. O que entope é o lixo “nonbiological”, como lenços e preservativos.",
+"D": "O texto não diz que a frequência é controlada. Diz o que se pode jogar no vaso.",
+"E": "Fezes e vômito têm muitas bactérias. O texto não diz que estão livres delas."
+}
+},
+"v81-45": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "As taxas são uma queixa: elas acabam com a margem de lucro (“killing a restaurant’s margins”).",
+"B": "Os donos reclamam da falta de controle de qualidade depois que a comida sai.",
+"C": "O texto não fala em imprensa especializada.",
+"D": "É outra queixa: os cardápios e preços aparecem errados ou desatualizados.",
+"E": "Certa. O texto fala em “leveraging their marketing might to expand your businesses’ brand”: usar a força de marketing deles para ampliar a marca."
+}
+},
+"v81-46": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O texto não menciona ligações para os clientes.",
+"B": "Os erros nos aplicativos são citados como problema, mas não se diz que os donos passaram a vigiá-los.",
+"C": "Certa. Alguns restaurantes oferecem “special deals for customers that use their in-house delivery people”, vantagens para quem usa a entrega própria.",
+"D": "A concorrência entre os aplicativos existe, mas não é uma medida tomada pelos donos.",
+"E": "Os donos reclamam, mas o texto não fala em campanha contra os aplicativos."
+}
+},
+"v81-47": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "“Harming” é prejudicar. Quem sai prejudicada é a marca, e não o cliente.",
+"B": "“Deceiving” é enganar. O texto não fala em enganar clientes.",
+"C": "“Challenging” é desafiar, que não faz sentido com clientes possíveis.",
+"D": "Certa. “Missing out on” é deixar de aproveitar. Quem resiste aos aplicativos perde (“losing”) clientes possíveis.",
+"E": "“Disturbing” é incomodar. Aqui os clientes nem chegam ao restaurante."
+}
+},
+"v81-48": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "É o contrário: “nobody can make it out here alone”, ninguém consegue sozinho.",
+"B": "Não há derrota. A voz do poema chega a uma conclusão, de que precisamos uns dos outros.",
+"C": "Certa. “Lying, thinking”: ela pensou durante a noite. “I came up with one thing” apresenta a conclusão.",
+"D": "O poema não fala em amigos distantes. Diz que ninguém vive bem sozinho.",
+"E": "Não há arrependimento nem decisões passadas nos versos."
+}
+},
+"v81-49": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "Ela não reclama do lugar. Reclama de ele não olhar para ela.",
+"B": "Ela não quer um celular. Quer atenção.",
+"C": "A fala não diz que quem tem relações pessoais fica fora das redes.",
+"D": "Ninguém fez apelos a ela. É ela quem pede a atenção dele.",
+"E": "Certa. Ela propõe prender o celular na testa para fingir que ele a olha enquanto fala. É um protesto irônico: o parceiro só presta atenção no aparelho."
+}
+},
+"v81-50": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Com 5 mL a mistura ficaria a cerca de 74 °C.",
+"B": "Com 10 mL a mistura ficaria a cerca de 69 °C.",
+"C": "Certa. O café perde 15 graus e o leite ganha 60: 60 × 15 = V × 60, e V = 15 mL.",
+"D": "Com 20 mL a mistura ficaria a cerca de 61 °C.",
+"E": "Com 25 mL a mistura ficaria a cerca de 58 °C."
+}
+},
+"v81-51": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "As velocidades são iguais, mas a energia também depende da massa.",
+"B": "Certa. A energia cinética no fim é igual à potencial do começo, mgh. Com a mesma altura e o dobro da massa, a energia é o dobro.",
+"C": "Está invertido: mais massa dá mais energia, e não menos.",
+"D": "O quádruplo viria do dobro da velocidade. As duas caem com a mesma velocidade.",
+"E": "Um quarto seria com a metade da velocidade, e as duas chegam ao chão igualmente rápidas."
+}
+},
+"v81-52": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Com d = 20 cm a branca teria ido para a esquerda, para o mesmo lado da vermelha.",
+"B": "40 cm é só o que a branca anda para a direita. A vermelha andou outros 40 para a esquerda.",
+"C": "Com 60 cm a branca teria andado só 20 para a direita. O caminho dela é a 45º, e ela sobe 40.",
+"D": "Certa. Numa colisão elástica entre massas iguais, com uma parada, as duas saem a 90º uma da outra. A vermelha sai a 45º para a esquerda, e a branca, a 45º para a direita. Cada uma sobe 40 cm e anda 40 cm para o lado: d = 80 cm.",
+"E": "Com 100 cm a branca teria andado 60 para a direita, com um ângulo maior que 45º."
+}
+},
+"v81-53": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Zero é a força resultante. O motor ainda precisa equilibrar o peso.",
+"B": "É um quarto do peso. Uma polia fixa não diminui a força.",
+"C": "Metade do peso seria com uma polia móvel. A da figura é fixa.",
+"D": "Certa. Com velocidade constante a resultante é zero, e a tração é igual ao peso: 12 × 10 = 120 N. A polia fixa só muda a direção da força.",
+"E": "240 N é a força no suporte da polia, que segura os dois lados da corda."
+}
+},
+"v81-55": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "0,4 é a ddp, em volts, no trecho reto. Falta dividir pela corrente de 0,5 A.",
+"B": "Perto de 0,6 Ω é o valor com 1 A, onde a curva já deixou de ser reta.",
+"C": "Certa. O componente é ôhmico no trecho reto, junto à origem. Ali, 0,2 V com 0,25 A, ou 0,4 V com 0,5 A, dá R = 0,8 Ω.",
+"D": "Com 1,0 Ω a reta passaria por 0,5 V em 0,5 A. A curva passa abaixo disso.",
+"E": "Com 1,2 Ω a reta passaria por 0,6 V em 0,5 A, bem acima da curva."
+}
+},
+"v81-56": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O peso faz o papel de força centrípeta: mg = mv²/R. Então v = √(10 × 6400000) = √64000000 = 8000 m/s, ou 8 km/s.",
+"B": "11,2 km/s é a velocidade de escape, com que o projétil não voltaria mais.",
+"C": "80 km/s é dez vezes a velocidade de órbita. O projétil escaparia da Terra.",
+"D": "112 km/s é dez vezes a velocidade de escape.",
+"E": "O resultado é 8000 em m/s, e não em km/s."
+}
+},
+"v81-57": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Em 250 mil anos a distância seria de só 5 km.",
+"B": "Em 2,5 milhões de anos a distância seria de 50 km.",
+"C": "Em 25 milhões de anos a distância seria de 500 km.",
+"D": "Certa. 5000 km são 500 milhões de centímetros. A 2 cm por ano, são 250 milhões de anos.",
+"E": "Em 2,5 bilhões de anos a distância seria de 50 mil km, mais que a volta da Terra."
+}
+},
+"v81-58": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "O litoral brasileiro tem poucos recortes, e a forma da costa não leva o óleo por milhares de quilômetros.",
+"B": "As águas de superfície no Nordeste são quentes, e não frias.",
+"C": "A corrente das Malvinas é fria e vem do sul. Ela não chega ao Nordeste.",
+"D": "A pouca profundidade não move o petróleo. Quem o carrega são as correntes.",
+"E": "Certa. A corrente do Brasil é quente, vem da região equatorial e desce junto à costa. Por isso o óleo foi do Nordeste até o Sudeste."
+}
+},
+"v81-59": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "0,6 km seria na escala de 1 : 10.000.",
+"B": "6 km seria na escala de 1 : 100.000.",
+"C": "6,6 km não corresponde a 6 cm vezes nenhuma escala redonda. É preciso multiplicar 6 por 1.000.000.",
+"D": "Certa. Cada centímetro vale 1.000.000 cm, ou 10 km. Então 6 cm valem 60 km.",
+"E": "600 km seria na escala de 1 : 10.000.000."
+}
+},
+"v81-60": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O rio não desvia da cidade: a cidade fica dentro da curva dele. E os morros não ficaram debaixo d’água.",
+"B": "Na foto de antes o rio está aberto. Ele não foi aterrado.",
+"C": "Certa. As casas estão no fundo plano do vale, na planície de inundação. É para lá que o rio, cheio de curvas, transborda quando chove muito.",
+"D": "O rio mantém as curvas naturais. Ele não foi retificado.",
+"E": "O vale é plano, e o rio tem um só canal em curvas. Rio entrelaçado tem vários canais que se cruzam."
+}
+},
+"v81-61": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Mostra uma corredeira, e o mapa tem um lago. No alto do morro falta a edificação.",
+"B": "Certa. Vê-se tudo o que o mapa traz nessa direção: o lago, a mata ciliar, a pastagem na encosta e a casa no alto.",
+"C": "Ao fundo há uma serra alta. No mapa o terreno sobe só algumas dezenas de metros.",
+"D": "Não há água na frente, e o fundo é todo de mata. No mapa há um lago e pastagem.",
+"E": "Não há lago na frente, e a casa está ao pé do morro. No mapa ela está no alto."
+}
+},
+"v81-62": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "A maré subiu, e não baixou. E Lua Cheia dá maré de sizígia.",
+"B": "Certa. A pressão é maior do lado da Europa, e o vento sopra dali para a África: em Suez ele vem do noroeste. Na Lua Cheia ocorre a maré de sizígia, a mais alta, que passou de 1,56 a 2,08 m.",
+"C": "O vento em Suez vem do noroeste, o lado oposto. E a maré de quadratura, dos quartos da Lua, é a mais fraca.",
+"D": "A sizígia eleva a maré alta. O gráfico mostra o nível subindo.",
+"E": "As setas mostram vento, e não calmaria, e o nível do mar subiu."
+}
+},
+"v81-63": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. As plantas rebrotam depressa, e o número de espécies até subiu: de 38 para 44 gramíneas e de 68 para 74 outras ervas.",
+"B": "O objetivo no texto é conservar o Cerrado, e não preparar a terra para plantar.",
+"C": "Agricultura itinerante é derrubar, queimar e plantar por alguns anos. Aqui não há plantio.",
+"D": "O texto não fala em gado. A área é uma estação ecológica.",
+"E": "É o contrário: a flora ganhou espécies depois do fogo."
+}
+},
+"v81-64": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "A diferença total na África é de 67 minutos, menor que os 74 dos Países Árabes. E na Europa/Ásia Central é de 41, maior que nas Américas.",
+"B": "Está quase ao contrário: nas Américas a diferença é a menor de todas, 19 minutos.",
+"C": "As Américas têm a menor diferença, e não a maior.",
+"D": "Certa. Nos Países Árabes a diferença é a maior: 366 – 292 = 74 minutos, e o trabalho sem pagamento quase todo é das mulheres. Nas Américas ela é a menor: 442 – 423 = 19.",
+"E": "Na Ásia/Pacífico a diferença é de 46 minutos, mais que o dobro da das Américas."
+}
+},
+"v81-65": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "A guerra foi no fim do século XX, e o Senegal fica do outro lado da África, longe de Ruanda.",
+"B": "Ruanda foi colônia alemã e depois belga, e ficou independente em 1962.",
+"C": "O conflito foi étnico, e não religioso: os dois grupos têm a mesma língua e, em boa parte, a mesma religião.",
+"D": "Depois da independência, quem governava eram os hutus. Os tutsis é que foram perseguidos e exilados.",
+"E": "Certa. A guerra começou em 1990 e levou ao genocídio de 1994, em que extremistas hutus mataram centenas de milhares de tutsis. A tensão também atingiu o vizinho Burundi."
+}
+},
+"v81-66": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Ao sul do Saara a incidência é alta, mas o PIB per capita é dos mais baixos.",
+"B": "Na Ásia a incidência tende a ser maior nos países mais pobres, como os do sul do continente.",
+"C": "Os países platinos, como Argentina e Uruguai, estão entre os de maior PIB per capita da região, e não entre os de menor.",
+"D": "Certa. Os Estados Unidos e o Canadá têm PIB per capita alto e aparecem no tom mais claro de incidência. No Oriente Médio há países em tons mais escuros.",
+"E": "A Austrália tem PIB per capita alto e incidência das mais baixas."
+}
+},
+"v81-67": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. A fabricação se concentra na Ásia, sobretudo em Taiwan e na Coreia do Sul, com fábricas também em outros Tigres.",
+"B": "Os Estados Unidos e a Europa ainda investem muito em pesquisa e projeto. O que saiu de lá foi boa parte da fabricação.",
+"C": "A crise mostra o contrário: a cadeia depende de poucos lugares, e qualquer desequilíbrio afeta o mundo todo.",
+"D": "A China não passou por democratização, e não é do sudeste asiático.",
+"E": "A falta de chips veio do salto na procura durante a pandemia, com fábricas sem capacidade de sobra, e não de falta de matéria-prima."
+}
+},
+"v81-68": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O potássio está um período abaixo do sódio e tem uma camada a mais. Ele ocupa mais espaço no mesmo volume e deixa a estrutura comprimida, mais difícil de trincar.",
+"B": "Um íon sozinho não tem resistência a choque. O que muda é como ele ocupa a estrutura.",
+"C": "O potássio é maior que o sódio: está abaixo dele no mesmo grupo.",
+"D": "O texto diz que o vidro fica mais resistente, e a troca não o torna cristal.",
+"E": "Ser do mesmo grupo não significa ter o mesmo tamanho. O raio cresce de cima para baixo."
+}
+},
+"v81-69": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Liberaria H–COOH, o ácido fórmico, que tem um só carbono.",
+"B": "Certa. O ácido acético é CH₃–COOH. O grupo preso ao silício pelo oxigênio deve ser O–CO–CH₃: a água entra, e sai CH₃–COOH.",
+"C": "Os grupos estão ligados ao silício pelo carbono, e não pelo oxigênio. A água não os solta como ROH.",
+"D": "Liberaria CH₃–CH₂–COOH, o ácido propanoico, de três carbonos.",
+"E": "Não tem o grupo C=O junto ao oxigênio. Não sai nenhum ácido."
+}
+},
+"v81-70": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Os átomos O soltos se formam na etapa I e são gastos na II. Eles não aparecem na equação global.",
+"B": "Não está balanceada: são 8 átomos de um lado e 12 do outro.",
+"C": "É a reação III, que consome o ozônio.",
+"D": "Certa. Somando I e II, os 2 O• aparecem dos dois lados e se cancelam. Sobra O₂ + 2 O₂ → 2 O₃, ou 3 O₂ → 2 O₃.",
+"E": "Não está balanceada, e o ozônio aparece como reagente."
+}
+},
+"v81-71": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O valor sai positivo: 118 – 63 = 55, a dividir por 2.",
+"B": "55 é o total da reação para 2 mols de O₂, e com sinal positivo.",
+"C": "Certa. Na III, 21 kcal são por mol de O₂, e ela tem 3: 63 kcal. Invertendo I (+118) e III (–63) e somando, sai a II com +55 kcal. Ela gasta 2 mols de O₂: 55 ÷ 2 = 27,5.",
+"D": "Usa 21 como o valor de toda a reação III: (118 – 21) ÷ 2 = 48,5. A tabela dá o valor por mol de O₂, e são 3.",
+"E": "55 kcal são para 2 mols de O₂. Falta dividir por 2."
+}
+},
+"v81-72": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Os expoentes foram mal somados: –34 + 14 = –20, e não –50.",
+"B": "10⁻⁴⁰ J é centenas de bilhões de bilhões de vezes menor que a energia do fóton.",
+"C": "10⁻³⁰ J é dezenas de bilhões de vezes menor que a energia do fóton.",
+"D": "Certa. A energia do fóton é hf = 6,63 × 10⁻³⁴ × 10¹⁴ = 6,63 × 10⁻²⁰ J. A energia mínima pode ir até essa grandeza.",
+"E": "Um fóton dessa luz não teria energia para arrancar elétrons: faltaria um fator de mais de um bilhão."
+}
+},
+"v81-73": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O ácido graxo é produto: começa em zero e cresce. Em pH = 2 há mais H⁺, o catalisador, e a reação é mais rápida. O catalisador não muda a quantidade final.",
+"B": "O ácido graxo se forma nos dois casos. Não pode começar alto e diminuir.",
+"C": "Está trocado: o pH = 6 é quase neutro, e nele a reação é mais lenta.",
+"D": "Curvas que descem são de reagente, e o ácido graxo é produto.",
+"E": "A rapidez está certa, mas essas curvas mostram o éster sendo gasto, e não o ácido graxo."
+}
+},
+"v81-74": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O 4 está certo, mas o expoente não: –9 – (–3) = –6, e 0,4 × 10⁻⁶ = 4 × 10⁻⁷.",
+"B": "É o produto dos dois números. O Kps deve ser dividido pela concentração do cálcio.",
+"C": "Certa. Precipita quando [Ca²⁺] × [C₂O₄²⁻] passa de 2 × 10⁻⁹. Então [C₂O₄²⁻] = 2 × 10⁻⁹ ÷ 5 × 10⁻³ = 4 × 10⁻⁷ mol/L.",
+"D": "Inverte a divisão dos números: 5 ÷ 2 = 2,5. O certo é 2 ÷ 5.",
+"E": "Com 1 × 10⁻⁵ já haveria precipitado, mas não é a menor concentração."
+}
+},
+"v81-75": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Se o cano estivesse todo entupido, não haveria marcador no trecho 3, e há.",
+"B": "Certa. A água com marcador vaza pela fissura e se junta no solo, o que dá o pico. Depois sobra menos marcador no cano, e o trecho 3 tem valor menor.",
+"C": "O marcador vai dissolvido na água, no mesmo sentido dela.",
+"D": "Reações químicas não mudam o núcleo dos átomos. A radioatividade não se gasta assim.",
+"E": "No trecho 2 ela aumenta, com um pico. E 15 horas é muito tempo diante da medida."
+}
+},
+"v81-76": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "Está ao contrário: o íon com quatro OH precisa de muito hidróxido, e isso ocorre em pH alto.",
+"B": "O sólido se forma antes, com menos hidróxido. O íon com quatro OH é que aparece com excesso.",
+"C": "Em meio ácido o alumínio está como Aℓ³⁺. O sólido só aparece quando se junta hidróxido.",
+"D": "O Aℓ³⁺ predomina no meio mais ácido, e não no meio da escala.",
+"E": "Certa. Em pH baixo há Aℓ³⁺ dissolvido. Com mais hidróxido precipita Aℓ(OH)₃. Com excesso, em pH alto, forma-se Aℓ(OH)₄⁻, solúvel."
+}
+},
+"v81-77": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "0,4 é 20% de 2,0. O naftaleno não sai junto com a água da conta.",
+"B": "1,6 é 80% de 2,0. Sem a água a massa diminui, e a concentração sobe, não cai.",
+"C": "Seria o valor se não houvesse água no solo.",
+"D": "Seria com 10% de água, mais ou menos. A amostra tem 20%.",
+"E": "Certa. Em 1 kg de solo úmido há 0,8 kg de solo seco, com os mesmos 2,0 mg de naftaleno: 2,0 ÷ 0,8 = 2,5 mg/kg."
+}
+},
+"v81-78": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O sulfato não se dissolve nem no ácido: frasco 1. O carbonato reage com o HCℓ e solta CO₂: frasco 2. O nitrato se dissolve na água: frasco 3.",
+"B": "O frasco 1 não soltou gás com o ácido, e um carbonato soltaria CO₂.",
+"C": "O nitrato se dissolve na água, e o frasco 1 não se dissolveu.",
+"D": "O frasco 2 não se dissolveu na água e soltou gás com o ácido: não é nitrato.",
+"E": "Nenhum dos três combina: o frasco 1 não soltou gás, o 2 é insolúvel em água e o 3 é solúvel."
+}
+},
+"v81-79": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "O autor diz que a superioridade tecnológica não é “nem necessária nem suficiente” para explicar a fábrica.",
+"B": "Certa. O que distingue a fábrica, para ele, são os “operários sob vigilância”. Controlar o trabalho reduziu os custos, mesmo sem técnica melhor.",
+"C": "O texto fala em vigilância sobre os operários, e não em disputa por vagas.",
+"D": "As guildas são da Idade Média. A fábrica veio depois delas e as substituiu.",
+"E": "O texto não menciona bônus. A explicação é a vigilância."
+}
+},
+"v81-80": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O título, os corpos magros, a trouxa e a terra seca com ossos mostram uma família que deixa o sertão por causa da seca e da fome.",
+"B": "A SUDENE foi criada em 1959, quinze anos depois do quadro.",
+"C": "O céu é escuro e cheio de aves pretas. O clima é de morte, e não de esperança.",
+"D": "Os corpos frágeis são uma denúncia da miséria, e não um desprezo pelas pessoas.",
+"E": "Não há sinal de passagem bíblica no quadro. O tema é social."
+}
+},
+"v81-81": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O texto o mostra como um peregrino, e não como representante da Igreja.",
+"B": "Ele usava a Bíblia nos conselhos. O texto não diz que pôs os dogmas em dúvida.",
+"C": "Os interesses políticos e patrimoniais eram de quem estava contra Canudos.",
+"D": "Certa. Quem o seguia eram pequenos agricultores, ex-escravizados, caboclos e doentes, “movidos pela fé”, que encontravam em Belo Monte um lugar tranquilo para morar.",
+"E": "Os seguidores só queriam morar ali. A ideia de insurreição foi de quem olhava de fora."
+}
+},
+"v81-82": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "A colônia fornecia produtos agrícolas e minérios. A indústria só cresceu bem mais tarde.",
+"B": "O trabalho era sobretudo de pessoas escravizadas, e não assalariadas.",
+"C": "Certa. O trecho diz que o Brasil se formou para fornecer açúcar, tabaco, ouro, algodão e café “para o comércio europeu”.",
+"D": "Os produtos citados são matérias-primas e gêneros agrícolas, e não manufaturas.",
+"E": "Predominou a grande propriedade, que produzia um só gênero para exportar."
+}
+},
+"v81-83": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Foi organizada por africanos muçulmanos, escravizados e libertos, contra a escravidão e contra a religião católica que lhes era imposta.",
+"B": "A compra da alforria era possível, e muitos dos revoltosos já eram libertos.",
+"C": "A população branca não participou. A revolta foi de africanos.",
+"D": "Autonomia das províncias foi bandeira de revoltas como a Sabinada e a Farroupilha.",
+"E": "O plano foi denunciado na véspera, e a revolta teve de começar antes da hora. Foi isso que mais pesou na derrota."
+}
+},
+"v81-84": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O adversário da Liga de Delos era a Liga do Peloponeso, liderada por Esparta. Os assírios já tinham perdido seu império.",
+"B": "As cidades-estado continuaram existindo depois da guerra. O domínio imperial veio no século seguinte, com a Macedônia.",
+"C": "Certa. Atenas perdeu em 404 a.C. Os persas ajudaram Esparta e, em troca, recuperaram o domínio sobre as cidades gregas da Ásia Menor.",
+"D": "Foi o contrário: Esparta venceu a guerra e derrubou a democracia ateniense por um tempo.",
+"E": "A guerra foi entre os próprios gregos, e a hegemonia perdida foi a de Atenas, pela derrota militar."
+}
+},
+"v81-85": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Da Vinci não copiou uma obra antiga. Ele partiu do texto de Vitrúvio e fez um estudo próprio.",
+"B": "Ele aproveitou e aprofundou o estudo do corpo humano, e não o censurou.",
+"C": "Certa. O corpo cabe no círculo e no quadrado. A simetria e a proporção humanas são a medida do belo, ideia da Antiguidade que o Renascimento retomou.",
+"D": "O centro do desenho é o homem. O Renascimento é ligado ao antropocentrismo, e não ao teocentrismo.",
+"E": "O desenho junta a arte, o estudo do homem e a geometria."
+}
+},
+"v81-86": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Em crises graves nomeava-se um ditador por até seis meses, com uma tarefa definida em lei. Depois ele deixava o cargo.",
+"B": "O golpe criou o Consulado e concentrou o poder em Napoleão. O Parlamento perdeu força, e não governou.",
+"C": "O Congresso ficou fechado por alguns períodos, mas funcionou, com limites, na maior parte do regime, que teve apoio de civis.",
+"D": "Para Marx ela seria uma fase de passagem, e não permanente. E os anarquistas eram contra ela.",
+"E": "O poder ficou concentrado em Hitler e no partido. O Parlamento virou enfeite, e os poderes locais perderam a autonomia."
+}
+},
+"v81-87": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O manifesto quer cortar o “cordão umbilical” e confia na América, mas não renuncia ao que vem de fora. “Capacidade digestiva e de assimilação” lembra a antropofagia dos modernistas de São Paulo.",
+"B": "O texto pede uma “tesourada a todo cordão umbilical”, o contrário de obedecer a modelos.",
+"C": "Ele quer “acentuar e generalizar” o movimento de Ruben Darío, e não repudiá-lo.",
+"D": "O creme dental e o sabonete são imagens do que vem da Europa. O manifesto não quer mudar hábitos de consumo.",
+"E": "Uma revista de vanguarda defende a experimentação, e não o conformismo."
+}
+},
+"v81-88": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. A primeira é o Dia D, 6 de junho de 1944, na Normandia. A segunda é a tomada de Berlim pelos soviéticos, que faziam parte dos Aliados, em maio de 1945.",
+"B": "A tomada de Berlim está certa, mas o desembarque é da Segunda Guerra, já perto do fim.",
+"C": "Na primeira foto os soldados chegam à França, e não fogem dela. O Muro de Berlim é de 1961.",
+"D": "Omaha fica na Normandia, no Canal da Mancha, e a guerra tinha começado em 1939.",
+"E": "A União Soviética era um dos Aliados. Ela venceu a Alemanha."
+}
+},
+"v81-89": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "O conflito entre inimigos é o antagonismo. O agonismo é entre adversários.",
+"B": "Não há busca de consenso: ela divide a sociedade entre bons e maus.",
+"C": "É o contrário: ela trata o outro lado como ameaça, e não como adversário legítimo.",
+"D": "Transformar antagonismo em agonismo é o propósito da democracia, segundo Mouffe, e não o de Bannon.",
+"E": "Certa. Ela separa a “boa gente” dos “perigosos outros”. Quem está do outro lado vira inimigo, e isso é o antagonismo."
+}
+},
+"v81-90": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O texto diz que o cais foi “a porta de entrada do maior volume de africanos escravizados nas Américas”.",
+"B": "O Rio era uma entre muitas cidades escravistas. O texto a chama de “a mais afro-atlântica” do Brasil, e não de única.",
+"C": "O texto não fala de arqueólogos estrangeiros. Quem expôs o sítio foram o IPHAN e a Prefeitura.",
+"D": "O cais recebia africanos. O texto não trata da saída deles do Brasil.",
+"E": "É o contrário: o objetivo é que essa história “não seja esquecida”."
+}
+}
+}

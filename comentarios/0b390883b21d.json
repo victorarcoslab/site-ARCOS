@@ -1,0 +1,431 @@
+{
+"0b390883b21d-1": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O texto não conta um fato recente. Ele explica um tema, com a opinião de especialistas.",
+"B": "Há falas de especialistas, mas não há perguntas e respostas nem foco na vida de uma pessoa.",
+"C": "O editorial dá a opinião do jornal. Aqui, quem opina são os especialistas citados.",
+"D": "Certa. O texto aprofunda um tema, reúne falas de professores e cita estudos: é uma reportagem.",
+"E": "A carta aberta é assinada por um grupo e dirigida a alguém. Nada disso aparece."
+}
+},
+"0b390883b21d-2": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O texto não fala de sentimentos pelo próximo.",
+"B": "O texto não compara humanidade e tecnologia.",
+"C": "Certa. No 4º parágrafo, o professor compara a vida longe do Sol a viver em cavernas.",
+"D": "O texto não trata de valores nem de princípios.",
+"E": "O relógio biológico aparece depois, como efeito da falta de luz. A comparação com a Idade da Pedra é com as cavernas."
+}
+},
+"0b390883b21d-3": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O 7º parágrafo cita os distúrbios no sono.",
+"B": "O 7º parágrafo cita graves abalos no humor.",
+"C": "O 7º parágrafo cita a depressão.",
+"D": "Certa. É o contrário do texto: sem luz do Sol, o sistema imunológico não funciona tão bem.",
+"E": "O 11º parágrafo cita os distúrbios metabólicos."
+}
+},
+"0b390883b21d-4": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "O texto cita as células ganglionares, mas não fala de renovação delas.",
+"B": "Foi o contrário: o sono ficou desregulado.",
+"C": "As células que detectam a luz continuam nos olhos. O que faltou foi a luz.",
+"D": "O texto não cita a vitamina D.",
+"E": "Certa. As pessoas dormiam por períodos muito longos ou muito curtos e \"não conseguiam perceber a diferença\"."
+}
+},
+"0b390883b21d-5": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O 8º parágrafo diz que não é preciso que as pessoas vivam em cavernas.",
+"B": "O texto não cita exames de ressonância.",
+"C": "O texto não fala de mudanças nas moradias.",
+"D": "Certa. Segundo o 8º parágrafo, basta observar o comportamento no inverno em regiões de latitudes altas.",
+"E": "A luz artificial dá ao corpo um sinal de tempo incorreto, diz o 16º parágrafo."
+}
+},
+"0b390883b21d-6": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "A falta de sincronia é um efeito, e não quem sofre com ele.",
+"B": "As regiões de latitudes altas são o lugar onde se vê o efeito da falta de sol.",
+"C": "Os países frios têm menos luz, mas o texto não diz que eles pagam o preço.",
+"D": "Certa. O 15º parágrafo responde: \"é o nosso organismo, que recebe informações desencontradas\".",
+"E": "É uma consequência vista nas cavernas, e não quem paga o preço."
+}
+},
+"0b390883b21d-7": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. É a fala dela no 11º parágrafo: \"Ele controla o tempo de toda a nossa fisiologia e todo nosso comportamento\".",
+"B": "Essa frase é de Steve Jones e fala da luz solar, e não do relógio.",
+"C": "O relógio organiza o corpo no tempo. Não cria falta de sincronia.",
+"D": "O texto não cita o hipocampo.",
+"E": "A comparação com o maestro não aparece no texto."
+}
+},
+"0b390883b21d-8": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "O texto não fala de vitamina D.",
+"B": "Certa. O 12º parágrafo diz que o ritmo circadiano é definido pelo nascer do Sol e que a primeira luz da manhã é a mais importante.",
+"C": "O texto não traz essa ideia de se alimentar de luz.",
+"D": "O texto não fala de vírus nem de calor.",
+"E": "Aparece no 1º parágrafo, mas não explica por que a luz da manhã é importante."
+}
+},
+"0b390883b21d-9": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "\"Meio\" não indica modo nem se liga ao verbo: ele modifica \"estranhos\".",
+"B": "\"No inverno\" vem separado por vírgula só porque foi para o começo da frase. Indica tempo.",
+"C": "\"Inverno\" faz parte do próprio termo destacado, então não pode ser o seu referente.",
+"D": "O primeiro indica tempo, mas \"meio\" não indica dúvida. Quer dizer \"um pouco\".",
+"E": "Certa. \"No inverno\" diz quando nos sentimos assim, e \"meio\" diz o quanto estranhos."
+}
+},
+"0b390883b21d-10": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O \"mas\" liga duas partes da mesma frase, e não o próximo parágrafo.",
+"B": "Conclusão seria \"portanto\" ou \"logo\".",
+"C": "Certa. \"Mas\" traz oposição: as células detectam luz, porém não servem para enxergar.",
+"D": "Explicação seria \"pois\" ou \"porque\".",
+"E": "Há oposição, mas \"mas\" é conjunção coordenativa, e não subordinativa."
+}
+},
+"0b390883b21d-11": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. \"Desencontradas\" tem prefixo e sufixo: \"des-\" e \"-adas\". As outras têm só sufixo, como \"majoritariamente\".",
+"B": "\"Soneca\" vem de \"sono\" com o sufixo \"-eca\".",
+"C": "\"Ajudante\" vem de \"ajudar\" com o sufixo \"-ante\".",
+"D": "\"Abundantemente\" vem de \"abundante\" com o sufixo \"-mente\", igual ao destaque.",
+"E": "\"Saborear\" vem de \"sabor\" com o sufixo \"-ear\"."
+}
+},
+"0b390883b21d-12": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "\"Herói\" e \"papéis\" são oxítonas em ditongo aberto e têm acento. \"Alcateia\" perdeu o dela.",
+"B": "\"Troféu\" é oxítona e mantém o acento. As outras estão certas sem ele.",
+"C": "As três são paroxítonas com ditongo aberto e não têm mais acento.",
+"D": "Certa. É a opção com erro: hoje se escreve \"epopeia\", \"feiura\" e \"bocaiuva\", sem acento.",
+"E": "As três perderam o acento com o Acordo e estão escritas do jeito certo."
+}
+},
+"0b390883b21d-13": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "\"Às escondidas\" é locução adverbial feminina e tem crase.",
+"B": "Certa. É a opção com erro: não há crase antes de verbo. O certo é \"a ver navios\".",
+"C": "\"Às pressas\" também é locução adverbial feminina.",
+"D": "Quem faz alusão, faz alusão a alguém. Com nome de mulher, a crase pode ser usada.",
+"E": "\"Críticas a\" pede preposição, e antes de \"sua\" a crase é opcional."
+}
+},
+"0b390883b21d-14": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Oposição seria \"mas\". O \"e\" aqui soma.",
+"B": "O \"e\" é coordenativo: não torna uma parte dependente da outra.",
+"C": "Certa. O \"e\" soma as duas coisas que o relógio controla: a fisiologia e o comportamento.",
+"D": "Conclusão seria \"logo\" ou \"portanto\".",
+"E": "As duas partes vão na mesma direção e são da mesma fala."
+}
+},
+"0b390883b21d-15": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "\"Assistir\", no sentido de ver, pede \"a\": \"assisti ao final\".",
+"B": "\"Visar\", no sentido de ter como objetivo, pede \"a\": \"visa ao lucro\".",
+"C": "\"Aspirar\", no sentido de desejar, pede \"a\": \"aspira à luz\".",
+"D": "\"Custar\", no sentido de ser difícil, está certo: custa a alguém fazer algo.",
+"E": "Certa. É a opção incorreta: quem anseia, anseia por algo. O certo é \"por cujas alterações\"."
+}
+},
+"0b390883b21d-16": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "O A2DP transmite áudio de boa qualidade, como em fones de ouvido.",
+"B": "Certa. GOEP é a sigla em inglês do perfil genérico de troca de objetos, base da transferência de arquivos.",
+"C": "O VDP serve para transmitir vídeo.",
+"D": "O NFS é um sistema de arquivos em rede, e não um perfil Bluetooth.",
+"E": "O POP é um protocolo para receber e-mails."
+}
+},
+"0b390883b21d-17": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O Dev Drive é um volume do Windows 11 em ReFS, feito para acelerar o trabalho de quem programa.",
+"B": "O OneDrive guarda arquivos na nuvem.",
+"C": "O ScanDisk era a ferramenta antiga para procurar erros no disco.",
+"D": "O Prompt de Comando executa comandos digitados.",
+"E": "O Iniciador iSCSI liga o computador a discos que estão na rede."
+}
+},
+"0b390883b21d-18": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "O roteador liga redes diferentes e encaminha os dados.",
+"B": "O browser é o navegador, que mostra as páginas.",
+"C": "O switch liga os computadores de uma rede local.",
+"D": "O hub também só liga computadores, repassando os dados a todos.",
+"E": "Certa. O host, ou hospedeiro, guarda sites e serviços e os entrega aos usuários."
+}
+},
+"0b390883b21d-19": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Business to business é a venda de uma empresa para outra.",
+"B": "Business to employees é da empresa para os próprios funcionários.",
+"C": "Business to government é da empresa para o governo.",
+"D": "Certa. Business to consumer, ou B2C, é da empresa para o consumidor final.",
+"E": "Consumer to consumer é de pessoa para pessoa, como em sites de usados."
+}
+},
+"0b390883b21d-20": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O balão de fala com o sinal de mais é o botão Novo Comentário.",
+"B": "A bandeira marca um ponto no texto: é o botão de indicador.",
+"C": "O filme com o globo insere vídeo online.",
+"D": "A lupa com a letra i é a Pesquisa Inteligente, que busca informações sobre o termo.",
+"E": "O marcador é a cor de realce do texto."
+}
+},
+"0b390883b21d-21": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Fica abaixo do limite.",
+"B": "Certa. Guarda até 24 itens. Esse é o limite da Área de Transferência do Office. No histórico do Windows, aberto com Windows + V, são 25.",
+"C": "Passa do limite em 12 itens.",
+"D": "É o dobro do limite.",
+"E": "Passa do limite em 18 itens."
+}
+},
+"0b390883b21d-22": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "Os botões de lista ficam antes deles e têm marcadores ou números.",
+"B": "Os de alinhamento ficam na linha de baixo e não têm setas.",
+"C": "As listas com marcadores têm pontos no botão, e não setas.",
+"D": "As setas são só o desenho do botão. Nada é inserido no texto.",
+"E": "Certa. A seta para a esquerda diminui o recuo do parágrafo, e a seta para a direita aumenta."
+}
+},
+"0b390883b21d-23": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. A Internet das Coisas liga objetos com sensores, como lâmpadas e relógios, à internet.",
+"B": "Spin-off é uma empresa ou produto que nasce de outro.",
+"C": "Intranet é a rede interna de uma organização.",
+"D": "O firewall controla o que entra e sai da rede.",
+"E": "Starlink é um serviço de internet por satélite."
+}
+},
+"0b390883b21d-24": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "É só o resultado da soma: 15 + 10.",
+"B": "Não corresponde às duas partes da fórmula.",
+"C": "Certa. D2 está vazia e não conta: a média de 35 e 5 é 20. A soma de 15 e 10 é 25. Total: 45.",
+"D": "Seria o caso com média 25, o que não acontece.",
+"E": "Exigiria média 35, mas ela é 20."
+}
+},
+"0b390883b21d-25": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Desfragmentar junta os pedaços dos arquivos, sem apagar nada.",
+"B": "Particionar divide o disco em partes.",
+"C": "Certa. Formatar prepara o disco de novo e apaga o conteúdo.",
+"D": "RAID junta vários discos para ganhar segurança ou velocidade.",
+"E": "A Limpeza de Disco remove só arquivos desnecessários."
+}
+},
+"0b390883b21d-26": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Campinas cresceu a partir de um povoado do século XVIII.",
+"B": "Sorriso é bem menor e está longe de ser uma das mais populosas.",
+"C": "Santos nasceu como vila no século XVI.",
+"D": "Certa. Brasília foi planejada por Lúcio Costa, inaugurada em 1960, e hoje está entre as cidades mais populosas do país.",
+"E": "Guarujá não nasceu de um plano de cidade nova nem está entre as mais populosas."
+}
+},
+"0b390883b21d-27": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "O Trim corta partes de um objeto: é comando de edição.",
+"B": "O Offset cria cópias paralelas a partir de um objeto já desenhado.",
+"C": "O Scale muda o tamanho de um objeto pronto.",
+"D": "O Rotate gira um objeto pronto.",
+"E": "Certa. O Line desenha linhas retas, a base do desenho."
+}
+},
+"0b390883b21d-28": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O carvão vegetal vem da queima da madeira e emite poluentes. A banca não o considera alternativo.",
+"B": "O gás natural é combustível fóssil.",
+"C": "Certa. A energia eólica vem do vento, que não se esgota.",
+"D": "O carvão mineral é fóssil e um dos mais poluentes.",
+"E": "O petróleo é fóssil e não se renova."
+}
+},
+"0b390883b21d-29": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Os confrontantes são os vizinhos do terreno. Sem eles, não se confirmam os limites no documento.",
+"B": "A orientação de referência é o norte, e não o sentido leste-oeste.",
+"C": "A insolação interessa ao projeto, e não à validade do levantamento.",
+"D": "O cisalhamento do solo é assunto de sondagem e fundações.",
+"E": "O lençol freático também é visto na sondagem."
+}
+},
+"0b390883b21d-30": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "O piso tátil orienta pessoas com deficiência visual.",
+"B": "Certa. É a opção que não adapta: com 30% de inclinação, a rampa é perigosa. O limite geral da NBR 9050 é 8,33%.",
+"C": "A norma pede vão livre mínimo de 80 cm. Com 90 cm, a porta atende.",
+"D": "A plataforma de elevação vence desníveis onde não há rampa ou elevador.",
+"E": "As barras dão apoio e segurança no banheiro."
+}
+},
+"0b390883b21d-31": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "O interruptor não recebe neutro nem terra para acionar lâmpadas, e faltam os retornos.",
+"B": "Certa. A fase chega ao interruptor, o neutro vai às lâmpadas, e cada tecla precisa de um retorno. São 4 lâmpadas e 4 retornos.",
+"C": "Sem os retornos, o interruptor não liga nenhuma lâmpada.",
+"D": "A lâmpada recebe retorno e neutro, e não fase e retorno.",
+"E": "Terra e neutro não passam pelo interruptor."
+}
+},
+"0b390883b21d-33": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Só a II erra: o AutoCAD imprime em muitos tamanhos, como A1, A2 e A3. Em IV, com o desenho em metros, 1000 ÷ 100 = 10xp.",
+"B": "A III está correta: basta usar \"renomear\" na aba da prancha.",
+"C": "A IV está correta para desenho feito em metros.",
+"D": "A I está correta: o Stretch estica ou encolhe o objeto. A III também.",
+"E": "A IV está correta, e quem erra é a II."
+}
+},
+"0b390883b21d-34": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O telhado de duas águas cobre e protege da chuva. Não é decorativo.",
+"B": "O mezanino é um piso intermediário dentro de um ambiente.",
+"C": "A laje treliçada é parte da estrutura do piso ou da cobertura.",
+"D": "Certa. O pergolado tem vigas paralelas sobre colunas e costuma receber plantas.",
+"E": "O chapim é a peça que protege o topo do muro da água."
+}
+},
+"0b390883b21d-35": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "É permitida, mas não é o máximo.",
+"B": "Certa. A inclinação máxima geral é 8,33%, ou 1 para 12.",
+"C": "Passa do limite geral. A norma só admite até 12,5% em reformas, com desnível muito pequeno.",
+"D": "É mais que o dobro do limite.",
+"E": "É perigosa até para quem anda sem dificuldade."
+}
+},
+"0b390883b21d-36": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "Falta a IV, que também é correta.",
+"B": "A II é falsa: mesmo nas áreas de interesse social, a lei exige o escoamento das águas pluviais.",
+"C": "A III é falsa: em certos casos, como áreas de proteção especial, o estado também precisa anuir ou aprovar.",
+"D": "A II e a III são falsas.",
+"E": "Certa. A I é a definição de lote da lei, e a IV é uma das proibições do artigo 3º."
+}
+},
+"0b390883b21d-37": {
+"resposta": "E",
+"em": "2026-12-30",
+"motivos": {
+"A": "A I é correta: deformação grande na estrutura traz insegurança.",
+"B": "A III também é correta: reduzir impacto e cuidar dos resíduos faz parte do sistema.",
+"C": "A II e a IV são corretas: tudo que lida com água deve ser estanque, e a alvenaria estrutural acelera a obra.",
+"D": "Nem a III nem a IV têm erro.",
+"E": "Certa. As quatro descrevem o que se espera de um sistema construtivo."
+}
+},
+"0b390883b21d-38": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Fica abaixo da soma das três parcelas executadas.",
+"B": "Não corresponde aos percentuais da tabela.",
+"C": "Certa. Fundações: 200.000. Estruturas: 40% de 225.600 = 90.240. Alvenaria: 20% de 160.000 = 32.000. A soma é 322.240.",
+"D": "Passa R$ 11.040 do valor correto.",
+"E": "Passa R$ 19.940 do valor correto."
+}
+},
+"0b390883b21d-39": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "A luminotécnica mostra lâmpadas e luminárias.",
+"B": "A sanitária mostra canos de esgoto e caixas.",
+"C": "Certa. O layout mostra a posição dos móveis e dos eletrodomésticos.",
+"D": "A lógica mostra pontos de rede e telefone.",
+"E": "A hidráulica mostra os canos de água."
+}
+},
+"0b390883b21d-40": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O corte mostra o interior, como se a casa fosse fatiada.",
+"B": "A planta de situação mostra o terreno na quadra, visto de cima.",
+"C": "A locação mostra a posição da obra no terreno, também de cima.",
+"D": "Certa. O desenho mostra a casa vista de frente, por fora.",
+"E": "A planta baixa mostra os cômodos vistos de cima."
+}
+}
+}

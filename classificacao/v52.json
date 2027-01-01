@@ -1,0 +1,452 @@
+{
+"v52-1": {
+"tema": "geom",
+"assunto": "Distância em malha quadriculada",
+"dificuldade": "Fácil"
+},
+"v52-2": {
+"tema": "mat",
+"assunto": "Função decrescente",
+"dificuldade": "Fácil"
+},
+"v52-3": {
+"tema": "mat",
+"assunto": "Números primos",
+"dificuldade": "Fácil"
+},
+"v52-4": {
+"tema": "geom",
+"assunto": "Áreas e centros de polígonos",
+"dificuldade": "Média"
+},
+"v52-5": {
+"tema": "fin",
+"assunto": "Porcentagem e reajuste",
+"dificuldade": "Fácil"
+},
+"v52-6": {
+"tema": "mat",
+"assunto": "Sistema de equações",
+"dificuldade": "Fácil"
+},
+"v52-7": {
+"tema": "geom",
+"assunto": "Máximo divisor comum e volume",
+"dificuldade": "Fácil"
+},
+"v52-8": {
+"tema": "mat",
+"assunto": "Contagem e logaritmo",
+"dificuldade": "Média"
+},
+"v52-9": {
+"tema": "geom",
+"assunto": "Triângulo equilátero e Pitágoras",
+"dificuldade": "Média"
+},
+"v52-10": {
+"tema": "geom",
+"assunto": "Regiões no plano cartesiano",
+"dificuldade": "Média"
+},
+"v52-11": {
+"tema": "mat",
+"assunto": "Interseção de gráficos e discriminante",
+"dificuldade": "Média"
+},
+"v52-12": {
+"tema": "geom",
+"assunto": "Semelhança de triângulos",
+"dificuldade": "Média"
+},
+"v52-13": {
+"tema": "geom",
+"assunto": "Comprimento de arcos na esfera",
+"dificuldade": "Fácil"
+},
+"v52-14": {
+"tema": "geo",
+"assunto": "Projeções cartográficas",
+"dificuldade": "Média"
+},
+"v52-15": {
+"tema": "geo",
+"assunto": "Amazônia e ditadura militar",
+"dificuldade": "Média"
+},
+"v52-16": {
+"tema": "geo",
+"assunto": "Blocos e organizações internacionais",
+"dificuldade": "Fácil"
+},
+"v52-17": {
+"tema": "geo",
+"assunto": "Terremotos no Brasil",
+"dificuldade": "Fácil"
+},
+"v52-18": {
+"tema": "geo",
+"assunto": "Gentrificação e fronteira",
+"dificuldade": "Média"
+},
+"v52-19": {
+"tema": "geo",
+"assunto": "Urbanização e zona crítica",
+"dificuldade": "Média"
+},
+"v52-20": {
+"tema": "geo",
+"assunto": "Acordo Mercosul e União Europeia",
+"dificuldade": "Fácil"
+},
+"v52-21": {
+"tema": "geo",
+"assunto": "Aquíferos",
+"dificuldade": "Fácil"
+},
+"v52-22": {
+"tema": "geo",
+"assunto": "Altitude e clima",
+"dificuldade": "Fácil"
+},
+"v52-23": {
+"tema": "geo",
+"assunto": "Biomas e distribuição de espécie",
+"dificuldade": "Média"
+},
+"v52-24": {
+"tema": "bio",
+"assunto": "Cerrado e Mata Atlântica",
+"dificuldade": "Média"
+},
+"v52-25": {
+"tema": "bio",
+"assunto": "Resíduos sólidos e decomposição",
+"dificuldade": "Fácil"
+},
+"v52-26": {
+"tema": "bio",
+"assunto": "Dinâmica de populações",
+"dificuldade": "Média"
+},
+"v52-27": {
+"tema": "bio",
+"assunto": "Transgênicos",
+"dificuldade": "Média"
+},
+"v52-28": {
+"tema": "bio",
+"assunto": "Herança ligada ao X",
+"dificuldade": "Média"
+},
+"v52-29": {
+"tema": "bio",
+"assunto": "Mitose e alelos",
+"dificuldade": "Média"
+},
+"v52-30": {
+"tema": "qui",
+"assunto": "Acidificação dos oceanos",
+"dificuldade": "Média"
+},
+"v52-31": {
+"tema": "bio",
+"assunto": "Grupos de plantas",
+"dificuldade": "Fácil"
+},
+"v52-32": {
+"tema": "bio",
+"assunto": "Determinação do sexo por temperatura",
+"dificuldade": "Média"
+},
+"v52-33": {
+"tema": "saude",
+"assunto": "Infecções sexualmente transmissíveis",
+"dificuldade": "Média"
+},
+"v52-34": {
+"tema": "bio",
+"assunto": "Camões e o escorbuto",
+"dificuldade": "Fácil"
+},
+"v52-35": {
+"tema": "his",
+"assunto": "Prata americana",
+"dificuldade": "Média"
+},
+"v52-36": {
+"tema": "his",
+"assunto": "Formação do território brasileiro",
+"dificuldade": "Média"
+},
+"v52-37": {
+"tema": "his",
+"assunto": "Economia do Império do Brasil",
+"dificuldade": "Fácil"
+},
+"v52-38": {
+"tema": "his",
+"assunto": "Revoltas regenciais",
+"dificuldade": "Média"
+},
+"v52-39": {
+"tema": "his",
+"assunto": "Cultura e elites na Primeira República",
+"dificuldade": "Média"
+},
+"v52-40": {
+"tema": "his",
+"assunto": "Milícias fascistas",
+"dificuldade": "Média"
+},
+"v52-41": {
+"tema": "hum",
+"assunto": "Renascimento: arte e perspectiva",
+"dificuldade": "Média"
+},
+"v52-42": {
+"tema": "his",
+"assunto": "Gripe espanhola em São Paulo",
+"dificuldade": "Média"
+},
+"v52-43": {
+"tema": "his",
+"assunto": "Mulheres na Grécia Antiga",
+"dificuldade": "Média"
+},
+"v52-44": {
+"tema": "his",
+"assunto": "Escravidão indígena e africana",
+"dificuldade": "Média"
+},
+"v52-45": {
+"tema": "fis",
+"assunto": "Leis de Newton",
+"dificuldade": "Fácil"
+},
+"v52-46": {
+"tema": "fis",
+"assunto": "Equilíbrio de corpos e torque",
+"dificuldade": "Média"
+},
+"v52-47": {
+"tema": "fis",
+"assunto": "Pêndulo simples",
+"dificuldade": "Média"
+},
+"v52-48": {
+"tema": "fis",
+"assunto": "Potência hidrelétrica e consumo",
+"dificuldade": "Média"
+},
+"v52-49": {
+"tema": "fis",
+"assunto": "Ondas estacionárias em cordas",
+"dificuldade": "Média"
+},
+"v52-50": {
+"tema": "fis",
+"assunto": "Ciclo termodinâmico",
+"dificuldade": "Média"
+},
+"v52-51": {
+"tema": "fis",
+"assunto": "Miopia e lentes divergentes",
+"dificuldade": "Fácil"
+},
+"v52-52": {
+"tema": "fis",
+"assunto": "Eletrização por indução",
+"dificuldade": "Média"
+},
+"v52-53": {
+"tema": "fis",
+"assunto": "Circuitos elétricos",
+"dificuldade": "Média"
+},
+"v52-54": {
+"tema": "fis",
+"assunto": "Trabalho de forças",
+"dificuldade": "Média"
+},
+"v52-55": {
+"tema": "fis",
+"assunto": "Massa e energia",
+"dificuldade": "Média"
+},
+"v52-56": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
+"dificuldade": "Fácil"
+},
+"v52-57": {
+"tema": "ing",
+"assunto": "Vocabulário em contexto",
+"dificuldade": "Fácil"
+},
+"v52-58": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
+"dificuldade": "Fácil"
+},
+"v52-59": {
+"tema": "ing",
+"assunto": "Interpretação de texto",
+"dificuldade": "Fácil"
+},
+"v52-60": {
+"tema": "ing",
+"assunto": "Comparação e sentido",
+"dificuldade": "Fácil"
+},
+"v52-61": {
+"tema": "ing",
+"assunto": "Interpretação de letra de música",
+"dificuldade": "Média"
+},
+"v52-62": {
+"tema": "ing",
+"assunto": "Provérbios",
+"dificuldade": "Média"
+},
+"v52-63": {
+"tema": "ling",
+"assunto": "Orações reduzidas",
+"dificuldade": "Fácil"
+},
+"v52-64": {
+"tema": "ling",
+"assunto": "Uso da vírgula",
+"dificuldade": "Média"
+},
+"v52-65": {
+"tema": "ling",
+"assunto": "Função sintática do pronome relativo",
+"dificuldade": "Média"
+},
+"v52-66": {
+"tema": "lit",
+"assunto": "Graciliano Ramos: Angústia",
+"dificuldade": "Difícil"
+},
+"v52-67": {
+"tema": "ling",
+"assunto": "Formação de palavras",
+"dificuldade": "Média"
+},
+"v52-68": {
+"tema": "ling",
+"assunto": "Conjugação verbal",
+"dificuldade": "Fácil"
+},
+"v52-69": {
+"tema": "lit",
+"assunto": "Cecília Meireles: Romanceiro da Inconfidência",
+"dificuldade": "Média"
+},
+"v52-70": {
+"tema": "lit",
+"assunto": "Tiradentes na canção de 1973",
+"dificuldade": "Média"
+},
+"v52-71": {
+"tema": "lit",
+"assunto": "Pepetela: Mayombe",
+"dificuldade": "Difícil"
+},
+"v52-72": {
+"tema": "ling",
+"assunto": "Sentido das palavras no contexto",
+"dificuldade": "Média"
+},
+"v52-73": {
+"tema": "lit",
+"assunto": "Bernardo Carvalho: Nove noites",
+"dificuldade": "Média"
+},
+"v52-74": {
+"tema": "lit",
+"assunto": "Bernardo Carvalho: Nove noites",
+"dificuldade": "Média"
+},
+"v52-75": {
+"tema": "lit",
+"assunto": "Machado de Assis: Quincas Borba",
+"dificuldade": "Média"
+},
+"v52-76": {
+"tema": "lit",
+"assunto": "Drummond: Claro enigma",
+"dificuldade": "Difícil"
+},
+"v52-77": {
+"tema": "ling",
+"assunto": "Polissemia e humor",
+"dificuldade": "Fácil"
+},
+"v52-78": {
+"tema": "lit",
+"assunto": "João Cabral de Melo Neto: A educação pela pedra",
+"dificuldade": "Média"
+},
+"v52-79": {
+"tema": "ling",
+"assunto": "Referência pronominal",
+"dificuldade": "Fácil"
+},
+"v52-80": {
+"tema": "qui",
+"assunto": "Separação de misturas",
+"dificuldade": "Média"
+},
+"v52-81": {
+"tema": "qui",
+"assunto": "Tabela periódica: família 1",
+"dificuldade": "Fácil"
+},
+"v52-82": {
+"tema": "qui",
+"assunto": "Corrosão e leitura de tabela",
+"dificuldade": "Fácil"
+},
+"v52-83": {
+"tema": "qui",
+"assunto": "Desidratação de compostos orgânicos",
+"dificuldade": "Média"
+},
+"v52-84": {
+"tema": "qui",
+"assunto": "Cálculo de concentração em mg/kg",
+"dificuldade": "Média"
+},
+"v52-85": {
+"tema": "qui",
+"assunto": "Polimerização",
+"dificuldade": "Fácil"
+},
+"v52-86": {
+"tema": "qui",
+"assunto": "Química em poesia",
+"dificuldade": "Média"
+},
+"v52-87": {
+"tema": "qui",
+"assunto": "Equilíbrio químico e solubilidade",
+"dificuldade": "Difícil"
+},
+"v52-88": {
+"tema": "qui",
+"assunto": "Aminoácidos e reação de Maillard",
+"dificuldade": "Difícil"
+},
+"v52-89": {
+"tema": "qui",
+"assunto": "Polaridade e solubilidade",
+"dificuldade": "Difícil"
+},
+"v52-90": {
+"tema": "qui",
+"assunto": "Destilação global",
+"dificuldade": "Fácil"
+}
+}

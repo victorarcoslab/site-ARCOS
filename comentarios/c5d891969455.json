@@ -1,0 +1,585 @@
+{
+ "c5d891969455-31": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Avaliar mais vezes muda só o prazo. Os critérios continuam os mesmos, sem ligação com resultados.",
+   "B": "Contar atendimentos mede volume individual. Não mostra se o objetivo da agência foi alcançado.",
+   "C": "Prêmio só individual pode criar disputa e não garante alinhamento com a instituição nem desenvolvimento.",
+   "D": "Certa. Metas de equipe ligadas aos objetivos da instituição, com devolutiva, são a base da gestão por resultados.",
+   "E": "A avaliação 360 graus amplia quem avalia. Ela não muda o foco para resultados."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-32": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A análise preditiva tenta prever o que vai acontecer. Aqui se buscou a causa de algo que já acontece.",
+   "B": "A descritiva só mostra o que aconteceu, como o índice de atrasos. Aqui se foi além.",
+   "C": "A prescritiva recomenda o que fazer. O caso para na descoberta da causa.",
+   "D": "Certa. Cruzar dados para descobrir por que os atrasos ocorrem é análise diagnóstica.",
+   "E": "A exploratória procura padrões sem uma pergunta definida. Aqui a pergunta era a causa dos atrasos."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-33": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O hino não é uma regra de conduta. É uma expressão visível da cultura.",
+   "B": "Pressupostos básicos são crenças profundas, que nem se percebem. O hino pode ser ouvido por todos.",
+   "C": "Os valores aparecem na letra. Mas o hino, como música oficial, é um objeto visível da cultura.",
+   "D": "Clima é como as pessoas se sentem no trabalho. Não é uma camada do modelo de Schein.",
+   "E": "Certa. Artefatos são o que se vê e se ouve: hinos, símbolos, cerimônias e uniformes."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-34": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. São 5: trabalho prazeroso (a), desafio intelectual (e), autonomia (f), contribuição à sociedade (g) e crescimento pessoal (i).",
+   "B": "Para dar 6, seria preciso contar um fator higiênico, como o salário ou a relação com o líder.",
+   "C": "Chefia, estabilidade, horário, salário e equipamentos são fatores higiênicos. Não chegam a 7 os motivacionais.",
+   "D": "Só 5 itens falam do trabalho em si. Os outros falam do ambiente.",
+   "E": "Com 9, quase todos seriam motivacionais. Metade da lista é de fatores higiênicos."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-35": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Uma nova lei vem de fora. Pode ser oportunidade ou ameaça, mas não força.",
+   "B": "A concorrência é externa. Ela é uma ameaça, e não uma fraqueza.",
+   "C": "A equipe é interna. Se é comprometida, é uma força.",
+   "D": "A política do governo é externa. Se é favorável, é uma oportunidade.",
+   "E": "Certa. O parque tecnológico é da própria organização, e estar defasado é ruim: ponto interno e negativo."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-36": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A satisfação dos clientes mede a qualidade do serviço. Treinar quem atende ajuda a melhorá-la.",
+   "B": "Contratos e vendas medem o volume de negócios, e não a qualidade.",
+   "C": "Equipamentos em operação medem a estrutura. Não mostram a qualidade percebida.",
+   "D": "O número de clientes mede o tamanho da carteira, e não a qualidade.",
+   "E": "As reclamações até medem a qualidade. Mas uma campanha de marketing não melhora o serviço."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-37": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Repetir o erro em outros departamentos não o corrige. Cada um continuaria isolado.",
+   "B": "O objetivo não é ter mais processos. É vê-los de ponta a ponta.",
+   "C": "Falta mesmo alinhamento, mas não por causa da mineração de processos, que é só uma técnica.",
+   "D": "Otimizar depois um processo visto pela metade não resolve o problema.",
+   "E": "Certa. Os processos atravessam vários departamentos. Quem faz parte deles precisa ser envolvido."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-38": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Melhoria contínua é feita de pequenos avanços constantes, que cortam desperdícios.",
+   "B": "Mais conferências e aprovações deixam o processo lento. É o contrário de otimizar.",
+   "C": "Mais requisitos e espera por revisores criam filas e desperdício.",
+   "D": "Automação total com alto investimento é uma mudança grande, e não incremental.",
+   "E": "Melhoria radical é a reengenharia, e costuma vir de cima. Pequenas melhorias não são radicais."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-39": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A dúvida é quais pedidos “agregariam benefícios duradouros”. Isso é foco no valor.",
+   "B": "Adaptar ao contexto é ajustar o modo de gerir o projeto. Aqui a questão é escolher o que traz benefício.",
+   "C": "A questão não é a qualidade das entregas, e sim quais pedidos aceitar.",
+   "D": "Os pedidos pressionam o prazo, mas a discussão é sobre benefícios, e não sobre respostas a riscos.",
+   "E": "Há complexidade, mas o critério pedido é o benefício para o parque e a população."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-40": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Registrar as partes interessadas é só uma das áreas. O caso pede articular todas.",
+   "B": "Certa. O plano de gerenciamento reúne escopo, prazo, custo, comunicação e as outras áreas em um só documento.",
+   "C": "A WBS trata só do escopo.",
+   "D": "Negociar com fabricantes trata só das aquisições.",
+   "E": "Indicadores de qualidade tratam só de uma área."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-41": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A suavização usa só as folgas do cronograma. Não muda o prazo final nem aumenta o custo.",
+   "B": "Adiar pacotes mexe no plano e pode atrasar a obra.",
+   "C": "O nivelamento pode prorrogar o prazo. A orientação é evitar atrasos.",
+   "D": "Horas extras aumentam o custo, e o orçamento não tem folga.",
+   "E": "Sobrepor fases muda as sequências e aumenta o risco. A ordem é otimizar antes de mexer no plano."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-44": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A projeção supõe que o futuro vai repetir o passado. Foi o que a empresa fez com os 50%.",
+   "B": "Fatoração não é uma técnica de previsão de demanda.",
+   "C": "A técnica parecida é a predileção, baseada na opinião de pessoas experientes. Aqui se usou o dado do passado.",
+   "D": "A explicação liga a demanda a outras variáveis, como renda ou preço. Isso não foi feito.",
+   "E": "Equalização não é uma técnica de previsão de demanda."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-45": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O Decreto nº 9.373/2018 chama de antieconômico o bem móvel com manutenção onerosa ou uso prolongado, desgaste ou obsoletismo.",
+   "B": "Bem que perdeu suas características é irrecuperável, e não recuperável. E a regra trata de bens móveis.",
+   "C": "Ocioso é o bem em perfeitas condições que não é aproveitado. O reparo caro não combina com isso.",
+   "D": "“Protocolar” não é uma classe de bem inservível.",
+   "E": "Bem em perfeitas condições e sem uso é ocioso, e não irrecuperável. E a regra trata de bens móveis."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-47": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Para trás seria comprar ou criar um fornecedor, como uma fábrica de baterias.",
+   "B": "Certa. A fabricante avança em direção ao cliente e assume a venda. Isso é integração para frente.",
+   "C": "Peer-to-peer é uma rede entre iguais. Não descreve a abertura de lojas próprias.",
+   "D": "Esse nome não corresponde a um tipo conhecido de integração da cadeia.",
+   "E": "Integração horizontal é com empresas da mesma etapa. E não há sócio no caso."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Benchmarking é comparar-se com outras empresas. O item fala de prazo de entrega.",
+   "B": "Pré-venda e perdas na produção não são logística reversa.",
+   "C": "Certa. A logística reversa traz de volta produtos vendidos ou usados para reaproveitar, reciclar ou descartar bem.",
+   "D": "Controle de estoque das lojas é logística de ida, e não de volta.",
+   "E": "Marketing e aumento de demanda não tratam do retorno dos produtos."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-49": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A descrição é de inteligência artificial. Digital twin é uma cópia virtual de algo real.",
+   "B": "A descrição lembra a computação em nuvem. A Internet das Coisas liga objetos à rede.",
+   "C": "A descrição é da Internet das Coisas. Realidade aumentada põe imagens virtuais sobre o mundo real.",
+   "D": "Certa. O blockchain guarda registros que não podem ser alterados. Isso ajuda a rastrear produtos.",
+   "E": "A descrição é de análise de grandes dados. Outsourcing é terceirização."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-50": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Um dos princípios de Governança e Cultura é demonstrar compromisso com os valores fundamentais.",
+   "B": "A visão de portfólio dos riscos é do componente Performance.",
+   "C": "Avaliar mudanças importantes é de Análise e Revisão.",
+   "D": "Definir o apetite a risco é de Estratégia e Definição de Objetivos.",
+   "E": "Estabelecer estruturas operacionais é de Governança e Cultura."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-51": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A primeira linha é dos gestores que fazem o trabalho e cuidam dos riscos no dia a dia.",
+   "B": "Conformidade e compliance são da segunda linha. Everaldo é da auditoria interna.",
+   "C": "Apoiar e monitorar os controles é papel da segunda linha.",
+   "D": "Certa. A auditoria interna é a terceira linha. Ela avalia e aconselha com independência.",
+   "E": "A auditoria não implanta controles. Se fizesse isso, perderia a independência."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-52": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O decreto quer tecnologias novas, e não tradicionais.",
+   "B": "O governo digital quer que os sistemas conversem entre si. Não quer impedir isso.",
+   "C": "O reuso de dados é incentivado, e não evitado.",
+   "D": "O decreto quer integração entre os entes, e não sistemas independentes.",
+   "E": "Certa. Um dos objetivos é a identificação única do cidadão, ligada à Carteira de Identidade Nacional."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-53": {
+  "resposta": "E",
+  "motivos": {
+   "A": "As conferências debatem e propõem diretrizes. Não servem para ratificar decisões já tomadas.",
+   "B": "No orçamento participativo a população opina. O Legislativo continua a votar o orçamento.",
+   "C": "As audiências públicas ouvem a sociedade. Em geral, não obrigam o poder público a seguir o que foi dito.",
+   "D": "Essa descrição lembra a iniciativa popular. No plebiscito, o povo vota sobre um tema antes da decisão.",
+   "E": "Certa. Os conselhos reúnem governo e sociedade civil para acompanhar, fiscalizar e até decidir políticas."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-54": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Contrato de gestão é para organizações sociais. Não é um instrumento do MROSC.",
+   "B": "O termo de fomento existe, mas para propostas da própria OSC. E não se usa pregão, e sim chamamento.",
+   "C": "Certa. O plano é da União e há dinheiro público: termo de colaboração, com chamamento público e, para a União, 3 anos de existência.",
+   "D": "Termo de parceria é para OSCIPs, em outra lei.",
+   "E": "O acordo de cooperação é sem transferência de recursos. Aqui há transferência."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-55": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Avaliar no fim, com foco nos impactos, é avaliação ex post.",
+   "B": "Análise durante a execução é monitoramento, ou avaliação in itinere.",
+   "C": "Certa. “Ex ante” quer dizer antes. Comparam-se as opções para escolher antes de executar.",
+   "D": "Efeitos não previstos só aparecem depois que a política começa.",
+   "E": "Prestar contas após a execução é uma etapa final, e não anterior."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-56": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Controle rígido não combina com a autonomia dos entes nem com suas diferenças.",
+   "B": "A cooperação sem ligação com as diretrizes nacionais perde a coordenação.",
+   "C": "Certa. É preciso cooperar, seguir a política nacional e levar em conta o que cada governo local consegue fazer.",
+   "D": "Passar competências ao setor privado não resolve a coordenação entre governos.",
+   "E": "Manter tudo centralizado ignora as capacidades e realidades locais."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-57": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A regra não prevê todos os casos. Sem margem para julgar, o atendimento pode ser injusto.",
+   "B": "Critérios pessoais e informais ameaçam a igualdade no atendimento.",
+   "C": "Certa. O servidor segue regras, adapta ao caso concreto e presta contas do que decidiu.",
+   "D": "Supervisão com punição não ajuda a lidar com situações diferentes.",
+   "E": "Liberdade total, sem regras nem controle, abre espaço para injustiças."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-58": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A burocracia não decide sozinha. Os políticos eleitos participam da formulação.",
+   "B": "Se ela evita participar, não tem papel estratégico na formulação.",
+   "C": "Certa. Os servidores trazem dados e opções viáveis. A decisão fica mais bem informada.",
+   "D": "Só obedecer é executar, e não contribuir para formular.",
+   "E": "Quem define a solução política são os governantes. E eficiência não é o único critério."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-59": {
+  "resposta": "C",
+  "motivos": {
+   "A": "O incrementalismo não rejeita técnicas. Ele prefere mudanças pequenas.",
+   "B": "O racionalismo analisa alternativas para escolher a melhor, e não para cumprir uma política já definida.",
+   "C": "Certa. O racionalismo supõe uma decisão ideal. O incrementalismo aceita que há limites de informação, de instituições e de política.",
+   "D": "Simulação não é o que define o incrementalismo. E o racionalismo não se guia pelas circunstâncias.",
+   "E": "Está invertido. O racionalismo não se baseia na experiência pessoal, e o incrementalismo não segue regras racionais ideais."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-60": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Escolher quem tem mais chance de sucesso cria viés, e não o controla.",
+   "B": "Certa. Se os grupos são parecidos, a diferença entre eles pode ser atribuída à política.",
+   "C": "Muitos dados não bastam. Sem saber o que ocorreria sem a política, não se prova a causa.",
+   "D": "Confirmar o que se esperava não prova que a política causou o resultado.",
+   "E": "A regressão com dados agregados não garante causa nem generalização."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-61": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Avaliação de impacto mede efeitos de longo prazo. Serve para depois, e não para acompanhar a implementação.",
+   "B": "A análise jurídica não mostra se a execução está funcionando.",
+   "C": "Certa. Na implementação, acompanham-se indicadores de forma contínua para ajustar o processo.",
+   "D": "A avaliação ex ante vem antes da execução.",
+   "E": "A auditoria de resultados olha para trás, depois da execução."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-62": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Isso é da fase de formulação. A pergunta é sobre a implementação.",
+   "B": "Certa. Os arranjos dizem como os atores se relacionam, quem responde pelo quê e como se decide na execução.",
+   "C": "Critérios para avaliar os efeitos são da fase de avaliação.",
+   "D": "A definição da agenda vem antes da implementação.",
+   "E": "Metas no Plano Plurianual são de planejamento, e não de execução."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-63": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A retroalimentação permite mudar os objetivos. Não serve para mantê-los iguais.",
+   "B": "Se os resultados são ruins, ela pede ajustes, e não continuar igual.",
+   "C": "Certa. O que se aprende na execução volta para melhorar o desenho e a condução da política.",
+   "D": "Transformar o programa em lei não é retroalimentação.",
+   "E": "Ela usa a avaliação e o monitoramento. Não os substitui."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-64": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Na tipologia de Gormley, a política de audiência tem grande apelo, mas baixa complexidade.",
+   "B": "Padrões de comportamento são das políticas regulatórias. As constitutivas definem regras sobre as regras.",
+   "C": "Custos e benefícios dispersos são da política majoritária. Na empreendedora, os custos são concentrados.",
+   "D": "Certa. Na redistributiva, um grupo recebe o benefício e outro paga o custo.",
+   "E": "Na pseudopolítica há interesse, mas falta conhecimento. A descrição está invertida."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-65": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O modelo bottom-up parte de quem executa e leva em conta as incertezas.",
+   "B": "Buscar problemas para soluções prontas é da lata de lixo, e não do equilíbrio pontuado.",
+   "C": "Mudança gradual é do modelo incremental, e não da lata de lixo.",
+   "D": "Certa. No modelo de Kingdon, a política surge quando problema, solução e momento político se encontram.",
+   "E": "Um grupo dominante que controla as decisões é ideia da teoria das elites."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-68": {
+  "resposta": "D",
+  "motivos": {
+   "A": "O trecho 1 trata de meta fiscal, e não de despesas de capital. E riscos fiscais não aparecem no trecho 2.",
+   "B": "O trecho 2 fala de salário mínimo e despesas protegidas. Não fala da margem de expansão.",
+   "C": "O trecho 1 fala de déficit zero, e não de limites da dívida. E o 2 não trata de avaliação de programas.",
+   "D": "Certa. O trecho 1 traz a meta fiscal: déficit zero, com tolerância. O trecho 2 dá regras para o orçamento do ano seguinte.",
+   "E": "O trecho 2 não trata do equilíbrio entre receitas e despesas. Ele orienta o orçamento."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-69": {
+  "resposta": "B",
+  "motivos": {
+   "A": "A autonomia não muda a regra. Créditos suplementares terminam no fim do ano.",
+   "B": "Certa. Créditos especiais autorizados nos últimos quatro meses do ano podem ser reabertos no ano seguinte, com o saldo. São os itens I e VI.",
+   "C": "A regra vale só para créditos especiais e extraordinários. Os suplementares não passam para o ano seguinte.",
+   "D": "O que conta é o tipo de crédito, e não a atividade. Os itens II e III são suplementares.",
+   "E": "Créditos especiais também exigem indicar os recursos. As empresas públicas não são exceção."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-70": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Crédito especial serve para despesa sem dotação. Não serve para cobrir déficit.",
+   "B": "Certa. A seguridade social é financiada por toda a sociedade, também com recursos do orçamento fiscal.",
+   "C": "Não há regra que obrigue as estatais a cobrir esse déficit.",
+   "D": "Contingenciar benefícios até haver superávit não é o que a lei manda. Muitas dessas despesas são obrigatórias.",
+   "E": "Não há obrigação de cortar investimentos para cobrir o déficit."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-72": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A obra dura três anos. O valor não precisa vir todo no primeiro.",
+   "B": "A emenda não é operação de crédito.",
+   "C": "Os créditos adicionais não são o meio previsto para dar continuidade a essa emenda.",
+   "D": "A Constituição não manda passar a obra para recursos comuns. Manda a bancada continuar com as emendas.",
+   "E": "Certa. A Constituição (art. 166, § 20) diz que a mesma bancada deve apresentar emenda todo ano até a obra acabar."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-73": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Crédito extraordinário é para despesa imprevisível e urgente, como guerra ou calamidade. E ele não resolve a falta de empenho.",
+   "B": "Só se inscreve em restos a pagar o que foi empenhado. Aqui não houve empenho.",
+   "C": "Liquidar vem depois do empenho. Sem empenho, não se liquida.",
+   "D": "Crédito especial é para despesa sem dotação na lei orçamentária. O problema aqui é outro.",
+   "E": "Certa. O serviço foi feito sem empenho no ano certo. Ele é reconhecido e pago depois, como despesa de exercícios anteriores."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-74": {
+  "resposta": "C",
+  "motivos": {
+   "A": "A Lei nº 14.133/2021 não escolhe a modalidade pelo valor.",
+   "B": "Para bens comuns, a regra é o pregão. O concurso é para trabalho técnico, científico ou artístico.",
+   "C": "Certa. Cadeiras são bens comuns, com padrão definido no edital. Nesse caso o pregão é obrigatório.",
+   "D": "O diálogo competitivo é para soluções complexas. Cadeiras não são o caso.",
+   "E": "Não há escolha livre. Para bem comum, usa-se o pregão."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-75": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A lei já prevê esse caso como dispensa. Não é preciso provar risco irreparável.",
+   "B": "Inexigível é quando não há como competir. Aqui a lei fala em dispensa.",
+   "C": "A contratação direta é possível, mas por dispensa, e não por inexigibilidade.",
+   "D": "Certa. O art. 75 permite dispensar a licitação para contratar entidade sem fins lucrativos que implante cisternas para famílias rurais de baixa renda.",
+   "E": "A lei cita esse caso, com todas as letras, entre as hipóteses de dispensa."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-76": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A execução é importante, mas a grande novidade da lei está antes dela.",
+   "B": "A habilitação passou a vir, em regra, depois do julgamento. Ela não garante preço menor.",
+   "C": "A qualificação técnica é só uma parte da habilitação.",
+   "D": "Certa. A lei deu destaque à fase preparatória, com estudo técnico preliminar, plano anual e análise de riscos.",
+   "E": "O julgamento já era tratado nas leis anteriores. E o critério é definido no edital."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-77": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Ninguém poderia prever uma ruína desconhecida no caminho da obra.",
+   "B": "Certa. O achado é imprevisível e mudou os custos. A lei permite reequilibrar o contrato.",
+   "C": "A decisão é do próprio município, e não do Tribunal de Contas.",
+   "D": "A Câmara de Vereadores não precisa se manifestar sobre isso.",
+   "E": "O contratado assume riscos comuns do negócio, e não fatos imprevisíveis como esse."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-78": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Com mais de dois meses de atraso, o contratado pode parar. Não cabe punição.",
+   "B": "Certa. A lei permite suspender a execução quando o atraso no pagamento passa de dois meses, até a situação se regularizar.",
+   "C": "A lei dá outros direitos ao contratado. Não prevê que ele peça punição da universidade.",
+   "D": "Se a culpa é da universidade, a garantia é devolvida.",
+   "E": "O contratado tem direito à extinção, mas ela depende de acordo ou de decisão judicial ou arbitral."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-79": {
+  "resposta": "E",
+  "motivos": {
+   "A": "A lei fala em controle social, e não judicial.",
+   "B": "A lei fala em cultura de transparência, e não de diversidade.",
+   "C": "É o contrário: a publicidade é a regra, e o sigilo, a exceção.",
+   "D": "A lei manda dar acesso às informações, e não escondê-las.",
+   "E": "Certa. Usar a tecnologia da informação para divulgar é uma das diretrizes do art. 3º."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-80": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O acesso é gratuito. Só se pode cobrar o custo de reproduzir os documentos.",
+   "B": "A lei não prevê cobrança por assuntos internacionais.",
+   "C": "Informação sigilosa não é vendida. O acesso é restrito.",
+   "D": "Não existe cobrança por parecer de órgão superior.",
+   "E": "A lei não prevê taxa do INPI para o acesso à informação."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-81": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Finalidade é usar os dados só para um propósito legítimo e informado.",
+   "B": "Certa. O princípio da segurança pede medidas técnicas e administrativas para proteger os dados.",
+   "C": "Necessidade é usar só o mínimo de dados.",
+   "D": "Não discriminação é não usar os dados para fins discriminatórios.",
+   "E": "Qualidade é manter os dados exatos e atualizados."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-82": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Reservada, por 5 anos, é o grau mais baixo.",
+   "B": "Secreta é o grau do meio. O ministro pode ir além. E a “secreta” começa em 15 anos, como teto.",
+   "C": "O prazo da secreta é de até 15 anos, e não de 20.",
+   "D": "Certa. Ministros de Estado podem classificar como ultrassecreta, por até 25 anos.",
+   "E": "O grau está certo, mas o prazo máximo é de 25 anos."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-83": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A LGPD prevê tornar pública a infração, depois de apurada e confirmada.",
+   "B": "A suspensão da atividade é de até 6 meses, com uma prorrogação igual.",
+   "C": "A multa é de até 2% do faturamento, com limite de 50 milhões de reais por infração.",
+   "D": "A sanção é a advertência com prazo para corrigir. “Censura” não está na lei.",
+   "E": "A LGPD não prevê declaração de inidoneidade."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-84": {
+  "resposta": "D",
+  "motivos": {
+   "A": "A lei pede relatórios anuais, e não quinzenais.",
+   "B": "A ANPD decide em caráter terminativo, e também sobre casos omissos.",
+   "C": "A lei pede mecanismos simples, e inclusive eletrônicos.",
+   "D": "Certa. A LGPD prevê a cooperação com autoridades de proteção de dados de outros países.",
+   "E": "O controle é dos titulares sobre os próprios dados. E devem ser consideradas as particularidades das atividades."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-85": {
+  "resposta": "D",
+  "motivos": {
+   "A": "As variâncias são cerca de 0,005 e 0,0025. A diferença é maior que 0,00025.",
+   "B": "É a segunda análise que tem a menor variância.",
+   "C": "A diferença está certa, mas o sentido não. A primeira variância é maior.",
+   "D": "Certa. Na 1ª: 0,5 · 0,5/50 = 0,005. Na 2ª: 0,6² · 0,05² + 0,4² · 0,1² = 0,0025. A diferença é 0,0025, perto de 0,003.",
+   "E": "0,005 é a própria variância da 1ª análise, e não a diferença."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-86": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Com 100 casos, o erro padrão é σ/10, ou 10% do desvio.",
+   "B": "Com 200 casos, o erro é de cerca de 7% do desvio.",
+   "C": "Com 300 casos, o erro é de cerca de 5,8% do desvio.",
+   "D": "Certa. O erro padrão é σ/√n. Para ser 0,05σ, √n = 20 e n = 400.",
+   "E": "Com 500 casos o erro fica abaixo de 5%, mas não é o tamanho mínimo."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-87": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Na amostra 1, Z = 2 ÷ (20/5) = 0,5. Mas esse é o menor Z e dá a menor probabilidade.",
+   "B": "Na amostra 2, Z = 2 ÷ (20/10) = 1. A amostra 3 tem Z maior.",
+   "C": "Certa. Na amostra 3, Z = 2 ÷ (20/20) = 2. Quanto maior a amostra, maior a chance de acertar perto da média.",
+   "D": "O intervalo é fixo, mas o erro padrão muda com o tamanho da amostra.",
+   "E": "Na amostra 2, o intervalo é de 1 erro padrão. E a menor probabilidade é da amostra 1."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-89": {
+  "resposta": "E",
+  "motivos": {
+   "A": "O terceiro setor costuma conhecer bem as demandas sociais. Não é ele o obstáculo.",
+   "B": "Hoje há muitos meios de comunicação. A escassez deles não é o desafio.",
+   "C": "A responsabilidade social das empresas não é o centro da comunicação da sociedade civil.",
+   "D": "O Segundo Setor é o mercado. Ele não é responsabilidade dos governos.",
+   "E": "Certa. A grande mídia resiste à mídia comunitária, que dá voz às demandas populares."
+  },
+  "em": "2026-12-28"
+ },
+ "c5d891969455-90": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Um calendário ajuda a oferecer pautas à imprensa na hora certa. A exposição vem de graça, como notícia.",
+   "B": "Reservar dinheiro para veicular é publicidade paga. O pedido é de exposição gratuita.",
+   "C": "Dar exclusividade a um só veículo reduz a exposição.",
+   "D": "Contratar influenciadores tem custo. A exposição deve ser gratuita.",
+   "E": "A comunicação pública deve ser impessoal. Exaltar o presidente do órgão fere esse princípio."
+  },
+  "em": "2026-12-28"
+ }
+}

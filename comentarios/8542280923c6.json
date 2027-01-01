@@ -1,0 +1,202 @@
+{
+ "8542280923c6-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Com 150 ml de água, a solução ficaria mais forte.",
+   "B": "Errada. 220 ml é o volume da solução a 2%.",
+   "C": "Certa. 500 × 0,88 ÷ 2 = 220 ml de NaCl. A água é 500 − 220 = 280.",
+   "D": "Errada. 500 ml é o volume total."
+  },
+  "em": "2026-12-29"
+ },
+ "8542280923c6-32": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Daria a metade do necessário.",
+   "B": "Certa. 10 ml para 1.000 ml. Para 50 ml: 0,5 ml, ou 500 microlitros.",
+   "C": "Errada. Seria para 100 ml.",
+   "D": "Errada. Seria para 500 ml."
+  },
+  "em": "2026-12-29"
+ },
+ "8542280923c6-33": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O mesmo material evita diferença na absorção da luz, ligada ao \"a\".",
+   "B": "Errada. O \"c\" é a concentração da solução.",
+   "C": "Errada. O caminho óptico é o \"b\".",
+   "D": "Errada. O caminho óptico não define a concentração."
+  },
+  "em": "2026-12-29"
+ },
+ "8542280923c6-34": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Basófilo é ácido, não básico.",
+   "B": "Errada. O ácido se liga ao corante básico, e aqui está trocado.",
+   "C": "Errada. A parte dos corantes está certa, mas a dos tecidos não.",
+   "D": "Certa. Basófilo é ácido e pega corante básico. Acidófilo é o contrário."
+  },
+  "em": "2026-12-29"
+ },
+ "8542280923c6-35": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O óleo não sai com água. O álcool absoluto o remove.",
+   "B": "Errada. Água não dissolve óleo.",
+   "C": "Errada. O álcool 70% tem água e limpa mal o óleo.",
+   "D": "Errada. O detergente pode deixar resíduo na lente."
+  },
+  "em": "2026-12-29"
+ },
+ "8542280923c6-36": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O tempo importa: são até 72 horas.",
+   "B": "Certa. Fonte positiva e até 72 horas: a PEP é indicada.",
+   "C": "Errada. Fonte desconhecida é avaliada caso a caso, e o tempo conta.",
+   "D": "Errada. Depois de 72 horas, não é indicada."
+  },
+  "em": "2026-12-29"
+ },
+ "8542280923c6-37": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Não corresponde ao volume contado.",
+   "B": "Errada. Seria o fator se fosse contado 1 microlitro.",
+   "C": "Certa. Cada quadrante tem 0,1 microlitro. Dois têm 0,2. E 1.000 ÷ 0,2 = 5.000.",
+   "D": "Errada. Seria o fator de um só quadrante."
+  },
+  "em": "2026-12-29"
+ },
+ "8542280923c6-38": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A amostra foi concentrada.",
+   "B": "Certa. As células de 5 ml ficaram em 1 ml.",
+   "C": "Errada. O volume inicial não era 7,5 ml.",
+   "D": "Errada. Seria assim com 10 ml de urina."
+  },
+  "em": "2026-12-29"
+ },
+ "8542280923c6-39": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A área não fica no lobo parietal.",
+   "B": "Errada. O occipital cuida da visão.",
+   "C": "Errada. O temporal participa da memória.",
+   "D": "Certa. Fica no lobo frontal e cuida de produzir a fala."
+  },
+  "em": "2026-12-29"
+ },
+ "8542280923c6-40": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A mãe recebeu do pai o gene. Ela é portadora.",
+   "B": "Certa. Só meninos (1/2) que recebam o X afetado (1/2): 1/4.",
+   "C": "Errada. É a chance entre os meninos, não de qualquer filho.",
+   "D": "Errada. O filho pode receber o X normal da mãe."
+  },
+  "em": "2026-12-29"
+ },
+ "8542280923c6-41": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. São quatro desvios, quase 100%.",
+   "B": "Errada. São três desvios, cerca de 99,7%.",
+   "C": "Certa. Dois desvios: 90 − 6 = 84 e 90 + 6 = 96.",
+   "D": "Errada. É um desvio, cerca de 68%."
+  },
+  "em": "2026-12-29"
+ },
+ "8542280923c6-42": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O Lutz não usa calor.",
+   "B": "Errada. O Willis é que usa flutuação.",
+   "C": "Errada. Willis e Rugai estão trocados.",
+   "D": "Certa. Lutz deixa sedimentar, Willis faz flutuar e Rugai atrai as larvas com calor."
+  },
+  "em": "2026-12-29"
+ },
+ "8542280923c6-43": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Staphylococcus é positivo, e Streptococcus é negativo.",
+   "B": "Errada. Os dois são imóveis.",
+   "C": "Errada. Não separa os gêneros com segurança, pois alguns estreptococos toleram sal.",
+   "D": "Errada. A oxidase não é a prova usada para separar esses dois."
+  },
+  "em": "2026-12-29"
+ },
+ "8542280923c6-44": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Os treponêmicos costumam ficar positivos antes.",
+   "B": "Errada. Depois da cura, os títulos caem.",
+   "C": "Errada. O VDRL é menos específico.",
+   "D": "Certa. O título cai com o tratamento. Por isso serve para acompanhar."
+  },
+  "em": "2026-12-29"
+ },
+ "8542280923c6-45": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Cada gene está trocado de lugar.",
+   "B": "Errada. É o que se vê na célula normal, sem fusão.",
+   "C": "Certa. O gene de fusão fica no 22, o cromossomo Filadélfia. As duas cores aparecem juntas.",
+   "D": "Errada. A fusão BCR-ABL não fica no 9."
+  },
+  "em": "2026-12-29"
+ },
+ "8542280923c6-46": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O E-value depende do tamanho do banco. Banco menor, valor menor.",
+   "B": "Errada. O banco menor reduz o valor, não aumenta.",
+   "C": "Errada. A diferença é normal, sem erro no envio.",
+   "D": "Errada. A diferença já era esperada."
+  },
+  "em": "2026-12-29"
+ },
+ "8542280923c6-47": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A suspensão pode passar de um ano.",
+   "B": "Certa. A suspensão vai até três anos.",
+   "C": "Errada. Cinco anos passa do limite.",
+   "D": "Errada. Oito anos também passa."
+  },
+  "em": "2026-12-29"
+ },
+ "8542280923c6-48": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A desnaturação vem primeiro, a 95 °C.",
+   "B": "Errada. O passo mais quente não é o anelamento.",
+   "C": "Errada. O primeiro passo se chama desnaturação.",
+   "D": "Certa. A 95 °C as fitas se separam, depois os primers se ligam e a enzima copia."
+  },
+  "em": "2026-12-29"
+ },
+ "8542280923c6-49": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Os três são vírus de RNA de fita simples, com envelope.",
+   "B": "Errada. O material genético deles é RNA.",
+   "C": "Errada. Chikungunya é de outra família, a Togaviridae.",
+   "D": "Errada. São de famílias diferentes e têm envelope."
+  },
+  "em": "2026-12-29"
+ },
+ "8542280923c6-50": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. No equilíbrio, mede-se quando a reação para.",
+   "B": "Errada. No ponto final, lê-se uma vez só, no fim.",
+   "C": "Certa. Mede-se a mudança da absorbância por minuto.",
+   "D": "Errada. Não se usam anticorpos."
+  },
+  "em": "2026-12-29"
+ }
+}

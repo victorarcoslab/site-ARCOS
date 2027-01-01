@@ -1,0 +1,252 @@
+{
+"v72-1": {
+"tema": "ling",
+"assunto": "Figuras de linguagem",
+"dificuldade": "Fácil"
+},
+"v72-2": {
+"tema": "ling",
+"assunto": "Interpretação de tirinha",
+"dificuldade": "Média"
+},
+"v72-3": {
+"tema": "ling",
+"assunto": "Interpretação de texto",
+"dificuldade": "Média"
+},
+"v72-4": {
+"tema": "ling",
+"assunto": "Interpretação de texto",
+"dificuldade": "Fácil"
+},
+"v72-5": {
+"tema": "ling",
+"assunto": "Metáfora e interpretação",
+"dificuldade": "Fácil"
+},
+"v72-6": {
+"tema": "ling",
+"assunto": "Anacoluto",
+"dificuldade": "Média"
+},
+"v72-7": {
+"tema": "ling",
+"assunto": "Valor adjetivo das expressões",
+"dificuldade": "Difícil"
+},
+"v72-8": {
+"tema": "lit",
+"assunto": "Interpretação de poema",
+"dificuldade": "Média"
+},
+"v72-9": {
+"tema": "ling",
+"assunto": "Formação de palavras",
+"dificuldade": "Média"
+},
+"v72-10": {
+"tema": "lit",
+"assunto": "Movimentos literários",
+"dificuldade": "Média"
+},
+"v72-11": {
+"tema": "ing",
+"assunto": "Main idea",
+"dificuldade": "Fácil"
+},
+"v72-12": {
+"tema": "ing",
+"assunto": "Vocabulary in context",
+"dificuldade": "Fácil"
+},
+"v72-13": {
+"tema": "ing",
+"assunto": "Reference",
+"dificuldade": "Média"
+},
+"v72-14": {
+"tema": "ing",
+"assunto": "Reading comprehension",
+"dificuldade": "Média"
+},
+"v72-15": {
+"tema": "ing",
+"assunto": "Reading comprehension",
+"dificuldade": "Fácil"
+},
+"v72-16": {
+"tema": "his",
+"assunto": "Antiguidade: Cartago",
+"dificuldade": "Média"
+},
+"v72-17": {
+"tema": "his",
+"assunto": "Formação do Estado moderno",
+"dificuldade": "Fácil"
+},
+"v72-18": {
+"tema": "his",
+"assunto": "Quilombos e escravidão",
+"dificuldade": "Média"
+},
+"v72-19": {
+"tema": "geo",
+"assunto": "Êxodo rural na América Latina",
+"dificuldade": "Fácil"
+},
+"v72-20": {
+"tema": "his",
+"assunto": "Governo João Goulart",
+"dificuldade": "Média"
+},
+"v72-21": {
+"tema": "soc",
+"assunto": "Povos originários e assimilação",
+"dificuldade": "Fácil"
+},
+"v72-22": {
+"tema": "geo",
+"assunto": "Indústria e consumo",
+"dificuldade": "Fácil"
+},
+"v72-23": {
+"tema": "geo",
+"assunto": "Tectônica de placas",
+"dificuldade": "Fácil"
+},
+"v72-24": {
+"tema": "geo",
+"assunto": "Mudanças climáticas e COP",
+"dificuldade": "Média"
+},
+"v72-25": {
+"tema": "geo",
+"assunto": "Linha Internacional de Data",
+"dificuldade": "Fácil"
+},
+"v72-26": {
+"tema": "geo",
+"assunto": "Energia eólica",
+"dificuldade": "Fácil"
+},
+"v72-27": {
+"tema": "bio",
+"assunto": "Ploidia e cariótipo",
+"dificuldade": "Média"
+},
+"v72-28": {
+"tema": "bio",
+"assunto": "Ciclos de transmissão de doenças",
+"dificuldade": "Média"
+},
+"v72-29": {
+"tema": "bio",
+"assunto": "Transpiração vegetal",
+"dificuldade": "Média"
+},
+"v72-30": {
+"tema": "bio",
+"assunto": "Epistasia",
+"dificuldade": "Média"
+},
+"v72-31": {
+"tema": "qui",
+"assunto": "Mudanças de estado físico",
+"dificuldade": "Fácil"
+},
+"v72-32": {
+"tema": "qui",
+"assunto": "Termoquímica",
+"dificuldade": "Fácil"
+},
+"v72-33": {
+"tema": "qui",
+"assunto": "Concentração em mol/L",
+"dificuldade": "Média"
+},
+"v72-34": {
+"tema": "qui",
+"assunto": "Símbolos de risco",
+"dificuldade": "Fácil"
+},
+"v72-35": {
+"tema": "qui",
+"assunto": "Eletrólise",
+"dificuldade": "Média"
+},
+"v72-36": {
+"tema": "fis",
+"assunto": "Leis de Newton e cinemática",
+"dificuldade": "Média"
+},
+"v72-37": {
+"tema": "fis",
+"assunto": "Calorimetria",
+"dificuldade": "Média"
+},
+"v72-38": {
+"tema": "fis",
+"assunto": "Espelhos planos",
+"dificuldade": "Média"
+},
+"v72-39": {
+"tema": "fis",
+"assunto": "Ondas eletromagnéticas",
+"dificuldade": "Fácil"
+},
+"v72-40": {
+"tema": "ele",
+"assunto": "Circuitos com lâmpadas",
+"dificuldade": "Difícil"
+},
+"v72-41": {
+"tema": "mat",
+"assunto": "Razão e proporção",
+"dificuldade": "Fácil"
+},
+"v72-42": {
+"tema": "prob",
+"assunto": "Probabilidade condicional",
+"dificuldade": "Difícil"
+},
+"v72-43": {
+"tema": "mat",
+"assunto": "Sistemas lineares",
+"dificuldade": "Fácil"
+},
+"v72-44": {
+"tema": "geom",
+"assunto": "Geometria analítica",
+"dificuldade": "Média"
+},
+"v72-45": {
+"tema": "geom",
+"assunto": "Trigonometria em triângulos",
+"dificuldade": "Difícil"
+},
+"v72-46": {
+"tema": "dados",
+"assunto": "Média aritmética",
+"dificuldade": "Média"
+},
+"v72-47": {
+"tema": "mat",
+"assunto": "Função quadrática",
+"dificuldade": "Média"
+},
+"v72-48": {
+"tema": "mat",
+"assunto": "Progressão aritmética",
+"dificuldade": "Média"
+},
+"v72-49": {
+"tema": "mat",
+"assunto": "Algoritmos",
+"dificuldade": "Média"
+},
+"v72-50": {
+"tema": "prob",
+"assunto": "Análise combinatória",
+"dificuldade": "Difícil"
+}
+}

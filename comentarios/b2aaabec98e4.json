@@ -1,0 +1,202 @@
+{
+ "b2aaabec98e4-31": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A finura mede o tamanho dos grãos.",
+   "B": "Errada. A expansibilidade vê se o cimento incha.",
+   "C": "Certa. O 32 e o 40 são a resistência à compressão, em MPa.",
+   "D": "Errada. O tempo de pega mostra quando ele endurece."
+  },
+  "em": "2026-12-29"
+ },
+ "b2aaabec98e4-32": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. 300 − 220 = 80 mm.",
+   "B": "Errada. 220 mm é a altura que restou.",
+   "C": "Errada. 300 mm é a altura do molde.",
+   "D": "Errada. Somou as alturas, em vez de subtrair."
+  },
+  "em": "2026-12-29"
+ },
+ "b2aaabec98e4-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Calor alto seca a massa e altera o resultado.",
+   "B": "Errada. Ao ar livre não há controle de umidade.",
+   "C": "Errada. Antes de endurecer, a massa não vai para a água.",
+   "D": "Certa. Nas primeiras 24 horas, o molde fica em câmara úmida."
+  },
+  "em": "2026-12-29"
+ },
+ "b2aaabec98e4-34": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Seria assim entre cargas concentradas.",
+   "B": "Certa. É uma reta: máximo em um apoio, zero no meio e mínimo no outro.",
+   "C": "Errada. Só é nulo no meio do vão.",
+   "D": "Errada. A parábola é do momento fletor."
+  },
+  "em": "2026-12-29"
+ },
+ "b2aaabec98e4-35": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. No patamar, a barra estica quase sem aumento da tensão.",
+   "B": "Errada. O CA-50 avisa antes de romper. E a ruptura é o fim do ensaio.",
+   "C": "Errada. Isso é o limite de proporcionalidade.",
+   "D": "Errada. É o limite de resistência."
+  },
+  "em": "2026-12-29"
+ },
+ "b2aaabec98e4-36": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A cal clareia, e a cor não é o objetivo.",
+   "B": "Errada. A cal não acelera a pega.",
+   "C": "Errada. A cal tende a reduzir a resistência.",
+   "D": "Certa. A cal deixa a massa macia e segura a água."
+  },
+  "em": "2026-12-29"
+ },
+ "b2aaabec98e4-37": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Composição se vê em análise química.",
+   "B": "Errada. Dureza tem ensaio próprio.",
+   "C": "Certa. O teste mostra se a barra dobra sem trincar.",
+   "D": "Errada. Isso vem do ensaio de tração."
+  },
+  "em": "2026-12-29"
+ },
+ "b2aaabec98e4-38": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A carga na ponta dá cortante igual em toda a viga. O momento cresce até o engaste.",
+   "B": "Errada. O meio do vão não é o ponto crítico no balanço.",
+   "C": "Errada. Na ponta livre, o momento é zero.",
+   "D": "Errada. O momento é zero na ponta, não máximo."
+  },
+  "em": "2026-12-29"
+ },
+ "b2aaabec98e4-39": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A classe não vem da densidade.",
+   "B": "Errada. Também não mede durabilidade.",
+   "C": "Errada. O módulo de elasticidade é outro valor da tabela.",
+   "D": "Certa. C30 quer dizer 30 MPa de compressão paralela às fibras."
+  },
+  "em": "2026-12-29"
+ },
+ "b2aaabec98e4-40": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. EPI é de uso de cada pessoa, como o capacete.",
+   "B": "Certa. A bandeja protege todos ao mesmo tempo.",
+   "C": "Errada. É um equipamento, não um procedimento.",
+   "D": "Errada. Não tem a ver com limpeza."
+  },
+  "em": "2026-12-29"
+ },
+ "b2aaabec98e4-41": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Abaixo desse ponto, perder água muda a resistência da madeira.",
+   "B": "Errada. A madeira na água pode absorver muito mais.",
+   "C": "Errada. Não é um ponto de corte na serraria.",
+   "D": "Errada. Seca a 0% é outro estado."
+  },
+  "em": "2026-12-29"
+ },
+ "b2aaabec98e4-42": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O comum não tem essa proteção.",
+   "B": "Errada. O ARI serve para ganhar resistência cedo.",
+   "C": "Certa. A escória de alto-forno deixa o concreto mais fechado e resistente a sulfatos.",
+   "D": "Errada. O filer não dá essa resistência."
+  },
+  "em": "2026-12-29"
+ },
+ "b2aaabec98e4-43": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Escorregamento é medido pelo coeficiente de atrito.",
+   "B": "Errada. Manchas têm outra classificação.",
+   "C": "Errada. O PEI não trata de cor.",
+   "D": "Certa. O PEI diz quanto o esmalte aguenta de desgaste."
+  },
+  "em": "2026-12-29"
+ },
+ "b2aaabec98e4-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Usa só a última porcentagem acumulada.",
+   "B": "Errada. O valor não bate com a soma dos acumulados.",
+   "C": "Certa. Acumulados: 5 + 20 + 38 + 63 + 80 + 95 = 301. Dividido por 100: 3,01.",
+   "D": "Errada. Falta dividir por 100."
+  },
+  "em": "2026-12-29"
+ },
+ "b2aaabec98e4-45": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A resistência do bloco usa a área bruta.",
+   "B": "Certa. Conta-se a face inteira, com os furos.",
+   "C": "Errada. A carga não é aplicada nessa face.",
+   "D": "Errada. O capeamento só regulariza a superfície."
+  },
+  "em": "2026-12-29"
+ },
+ "b2aaabec98e4-46": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. 25 kg de água ÷ 50 kg de cimento = 0,50.",
+   "B": "Errada. Seriam 37,5 L de água.",
+   "C": "Errada. Dividiu cimento por água.",
+   "D": "Errada. É só a massa de água."
+  },
+  "em": "2026-12-29"
+ },
+ "b2aaabec98e4-47": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Grão liso e redondo desliza mais.",
+   "B": "Errada. Muito poro enfraquece o concreto.",
+   "C": "Errada. Grão achatado quebra e trava pouco.",
+   "D": "Certa. O grão cúbico e áspero trava e adere melhor."
+  },
+  "em": "2026-12-29"
+ },
+ "b2aaabec98e4-48": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O número de golpes é fixo.",
+   "B": "Errada. Não se enche tudo de uma vez.",
+   "C": "Certa. São duas camadas com 12 golpes cada.",
+   "D": "Errada. Três camadas de 25 golpes são do molde maior, de 15 × 30 cm."
+  },
+  "em": "2026-12-29"
+ },
+ "b2aaabec98e4-49": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Tem cimento demais. Fica rígida e retrai.",
+   "B": "Certa. O cimento dá resistência, e a cal ajuda no trabalho e na aderência.",
+   "C": "Errada. Sem cimento, fica fraca. E não é mista.",
+   "D": "Errada. Sem cal, não é mista e fica menos trabalhável."
+  },
+  "em": "2026-12-29"
+ },
+ "b2aaabec98e4-50": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A tensão cresce com a deformação.",
+   "B": "Certa. É a lei σ = E × ε: se uma dobra, a outra dobra.",
+   "C": "Errada. As duas ocorrem juntas.",
+   "D": "Errada. A relação é direta, não inversa."
+  },
+  "em": "2026-12-29"
+ }
+}

@@ -1,0 +1,508 @@
+{
+ "e2ab49a1fbe0-1": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Locução adverbial modifica verbo, adjetivo ou advérbio. \"De câncer\" acompanha o substantivo \"tipos\".",
+   "B": "Errada. O complemento nominal completa nomes que pedem complemento, em geral ligados a uma ação. Aqui, \"de câncer\" só especifica de que tipos se fala.",
+   "C": "Certa. \"De câncer\" é preposição mais substantivo, com papel de adjetivo: caracteriza o nome \"tipos\". É uma locução adjetiva.",
+   "D": "Errada. \"Desenvolver\" não pede objeto indireto. O termo se liga a \"tipos\", não ao verbo.",
+   "E": "Errada. O núcleo do complemento é \"tipos\". \"De câncer\" é só o termo que o acompanha."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-3": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. \"Dentro do corpo humano\" indica lugar e se liga ao verbo \"existe\". É adjunto adverbial.",
+   "B": "Certa. O \"que\" retoma \"microrganismos\", e a oração traz uma informação que delimita esse nome. É uma oração adjetiva.",
+   "C": "Errada. \"Formada por trilhões de microrganismos\" caracteriza \"comunidade\". Não completa o verbo \"existe\".",
+   "D": "Errada. O trecho fica junto do nome \"comunidade\", como uma oração adjetiva reduzida. Não é predicativo ligado por verbo.",
+   "E": "Errada. \"Existir\" não pede complemento. A oração se refere a \"microrganismos\"."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-4": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O verbo \"existir\" é intransitivo e não pede complemento.",
+   "B": "Errada. A oração é subordinada, pois depende do nome \"camada\". Não é uma informação paralela.",
+   "C": "Errada. O sujeito de \"existe\" é \"uma camada de muco\". A oração apenas a caracteriza.",
+   "D": "Errada. Não há ideia de finalidade. Para isso, o texto usaria \"para que proteja\".",
+   "E": "Certa. O \"que\" retoma \"camada\", e a oração caracteriza esse nome. É uma oração adjetiva, dentro do sujeito de \"existe\"."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-7": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. \"Interferirão\" está no futuro do presente, que indica algo que vai acontecer.",
+   "B": "Errada. \"Interferiram\" está no pretérito, com terminação \"-ram\".",
+   "C": "Errada. \"Interferissem\" está no imperfeito do subjuntivo, não no indicativo.",
+   "D": "Errada. \"Interferiam\" está no pretérito imperfeito do indicativo.",
+   "E": "Certa. O futuro do pretérito termina em \"-ria\". Na terceira pessoa do plural, fica \"interfeririam\"."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-9": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O trecho com \"entre\" faz parte do objeto direto, pois se liga ao nome \"associações\". Não há objeto indireto.",
+   "B": "Errada. \"Indicar\" não pede preposição. O \"entre\" depende de \"associações\", e não do verbo.",
+   "C": "Certa. Quem indica, indica algo. Todo o trecho \"possíveis associações entre... metabólicas\" é esse algo, sem preposição, então é objeto direto.",
+   "D": "Errada. Sem o complemento, a frase fica incompleta: os estudos indicam o quê?",
+   "E": "Errada. \"Indicar\" não é verbo de ligação. O predicado é verbal."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-10": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Falta a segunda vírgula. O termo intercalado precisa de vírgula antes e depois.",
+   "B": "Errada. Falta a primeira vírgula, e a que sobrou separa o sujeito do verbo.",
+   "C": "Errada. A segunda vírgula está depois de \"são\", no lugar errado, e separa o verbo do que o completa.",
+   "D": "Errada. Falta isolar \"entre esses aditivos\", e a vírgula depois de \"são\" está errada.",
+   "E": "Certa. No meio da frase, o termo deslocado fica entre duas vírgulas: \"Os emulsificantes, entre esses aditivos, são...\"."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-11": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A primeira é verdadeira e a segunda é falsa: a honestidade é dever, e a ética não se flexibiliza.",
+   "B": "Errada. A segunda é falsa e a terceira é verdadeira.",
+   "C": "Errada. A terceira é verdadeira: o Decreto pede cortesia, atenção e respeito ao cidadão.",
+   "D": "Errada. A primeira é verdadeira: o servidor deve ser honesto e buscar o bem comum.",
+   "E": "Certa. V, F, V. Honestidade e respeito são deveres. A conveniência da administração não autoriza abrir mão da ética."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-12": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A lei tem a publicidade como regra e o sigilo como exceção. Só se nega o acesso com base legal e motivo expresso.",
+   "B": "Errada. Classificar como sigilosa exige decisão formal e fundamentada, nas hipóteses da lei.",
+   "C": "Errada. O pedido não precisa de motivo. A lei proíbe exigir que a pessoa explique por que quer a informação.",
+   "D": "Errada. A negativa precisa ser fundamentada, e o cidadão pode recorrer.",
+   "E": "Errada. A lei alcança também autarquias, fundações, empresas públicas e sociedades de economia mista."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-13": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A LRF fixa limites para a despesa com pessoal, em relação à receita corrente líquida, e exige transparência das contas.",
+   "B": "Errada. A lei obriga a publicar relatórios periódicos, como o resumido da execução orçamentária e o de gestão fiscal.",
+   "C": "Errada. Criar despesa exige previsão no orçamento e estimativa do impacto.",
+   "D": "Errada. A lei vale para União, Estados, Distrito Federal e Municípios.",
+   "E": "Errada. A lei tem capítulo sobre transparência, controle e fiscalização."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-14": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O Estado é formado por povo, território e governo soberano. O Judiciário não resume o Governo, e a Administração não tem função política ampla.",
+   "B": "Certa. O Estado é a organização soberana, o Governo define os rumos políticos, e a Administração Pública executa o serviço no dia a dia.",
+   "C": "Errada. Estado e Governo são diferentes: o Governo passa, e o Estado permanece.",
+   "D": "Errada. O território é só um dos elementos do Estado. E fazer leis é função do Legislativo, não da Administração.",
+   "E": "Errada. O Estado é maior que a Administração. E o Governo tem função política, não operacional."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-15": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A responsabilidade não depende de reconhecer culpa antes. Bastam o dano e a ligação com a conduta do agente.",
+   "B": "Certa. É o art. 37, § 6º, da Constituição: o Estado responde sem prova de culpa e depois cobra do agente, se houve dolo ou culpa.",
+   "C": "Errada. Para cobrar do agente, o Estado precisa provar dolo ou culpa.",
+   "D": "Errada. O particular não precisa provar culpa: a responsabilidade é objetiva.",
+   "E": "Errada. É o Estado que responde perante a vítima. O servidor pode ser cobrado depois, na ação de regresso."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-16": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a incorreta. A habilitação serve para verificar se o licitante tem condições de cumprir o contrato, então ocorre antes da contratação, e não depois da execução.",
+   "B": "Errada. A questão pede a incorreta, e esta está certa: na fase preparatória se planeja a contratação e se define o objeto.",
+   "C": "Errada. Está correta: a Lei nº 14.133/2021 prevê casos de dispensa e de inexigibilidade.",
+   "D": "Errada. Está correta: a licitação segue princípios como legalidade, publicidade e transparência.",
+   "E": "Errada. Está correta: os critérios de julgamento precisam constar do edital."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-17": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. I e III estão certas, mas a II também: o agente não pode mudar a finalidade que a lei definiu.",
+   "B": "Errada. A I está certa, mas não é a única.",
+   "C": "Errada. Falta a I: a competência vem da lei e pode ser delegada ou avocada dentro dos limites legais.",
+   "D": "Certa. As três estão corretas. A competência é vinculada, a finalidade é o interesse público, e a presunção de legitimidade é relativa, pois aceita prova em contrário.",
+   "E": "Errada. Falta a III: o ato é presumido legítimo até que se prove o contrário."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-18": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Troca hierárquico e disciplinar. Distribuir atribuições é do poder hierárquico.",
+   "B": "Certa. Hierárquico (1) organiza e distribui funções. Disciplinar (2) pune infrações. Regulamentar (3) edita normas para a lei ser cumprida.",
+   "C": "Errada. Organização interna não é do poder regulamentar, e sim do hierárquico.",
+   "D": "Errada. Nenhum item está no lugar certo. A organização interna é do hierárquico.",
+   "E": "Errada. O primeiro está certo, mas aplicar sanção é do disciplinar, e editar normas é do regulamentar."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-19": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O agente público também precisa de finalidade definida para tratar dados.",
+   "B": "Errada. Estar no sistema oficial não libera o uso. O dado só pode servir ao fim para o qual foi coletado.",
+   "C": "Errada. O servidor que usa os dados de forma indevida também pode ser responsabilizado.",
+   "D": "Errada. A LGPD tem um capítulo só para o poder público.",
+   "E": "Certa. Pelo princípio da finalidade, o dado é usado para um propósito específico e informado, com base legal. Usar para outro fim é irregular."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-20": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A motivação é obrigatória. Seguir entendimento consolidado não dispensa explicar a decisão.",
+   "B": "Errada. O contraditório vale também no processo administrativo, por ordem da Constituição e da lei.",
+   "C": "Certa. O art. 2º da Lei nº 9.784/1999 lista princípios como legalidade, motivação, ampla defesa e contraditório.",
+   "D": "Errada. A participação é direito do administrado e não pode ser cortada por vontade da autoridade.",
+   "E": "Errada. O interesse público não dispensa a fundamentação."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-21": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O Órgão A segue regras e controles, como no modelo burocrático. O B foca em metas e indicadores, sem abrir mão do controle, como no gerencial. As outras três são falsas.",
+   "B": "Errada. A primeira é verdadeira: padronização e controle formal são marcas do modelo burocrático. E a última é falsa.",
+   "C": "Errada. A primeira é verdadeira. A quarta é falsa, pois o Órgão B mantém registros para auditoria.",
+   "D": "Errada. A segunda é verdadeira. A quarta erra ao dizer que o Órgão B está \"totalmente desvinculado\" das regras.",
+   "E": "Errada. A primeira é verdadeira. A terceira é falsa, porque o Órgão A não segue o modelo gerencial."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-22": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O problema está em resultados abaixo do esperado. Medir, comparar com a meta e corrigir é a função de controle.",
+   "B": "Errada. As metas já foram bem definidas, então o planejamento está feito.",
+   "C": "Errada. Direção é liderar e motivar. O enunciado pede análise de desempenho e correção.",
+   "D": "Errada. Coordenar é integrar setores. O caso trata de verificar resultados.",
+   "E": "Errada. As tarefas já foram distribuídas, então a organização está feita."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-23": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O menor preço não é o único critério. A lei busca o resultado mais vantajoso, inclusive ao longo do uso.",
+   "B": "Certa. A Lei nº 14.133/2021 manda considerar o ciclo de vida do objeto. O produto mais caro na compra pode sair mais barato no total.",
+   "C": "Errada. Critérios ambientais valem para as contratações em geral, não só com organismos internacionais.",
+   "D": "Errada. O desenvolvimento nacional sustentável é um princípio e um objetivo da licitação.",
+   "E": "Errada. Critérios ambientais justificados e iguais para todos não ferem a isonomia."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-24": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Economicidade é boa relação entre custo e benefício. A economia futura mostra que as duas ideias combinam.",
+   "B": "Errada. A Administração deve considerar também o meio ambiente, e não só o preço.",
+   "C": "Errada. O custo inicial maior pode ser justificado pelo ganho futuro.",
+   "D": "Errada. Sustentabilidade envolve os lados ambiental, social e econômico, não só cortar gastos.",
+   "E": "Certa. A gestão sustentável olha o custo de hoje e também os efeitos ambientais, sociais e a economia no longo prazo."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-25": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O bem entra no patrimônio e recebe o registro, mesmo que ainda esteja guardado. Assim, ele já fica sob controle.",
+   "B": "Errada. Definir quem vai usar o bem não é condição para incorporá-lo. O responsável é indicado na distribuição.",
+   "C": "Errada. O registro é obrigatório para o bem permanente, em uso ou não.",
+   "D": "Errada. Esperar a distribuição deixaria o bem sem controle enquanto está no depósito.",
+   "E": "Errada. O bem pertence ao órgão desde o recebimento e deve ser registrado, mesmo parado."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-26": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Plataforma única, acesso remoto, indicadores divulgados e avaliação pelos cidadãos seguem os princípios e diretrizes da Lei nº 14.129/2021.",
+   "B": "A lei prevê a plataforma única e também preserva o atendimento presencial quando necessário. Uma coisa não impede a outra.",
+   "C": "A digitalização não elimina o balcão. A lei admite o atendimento presencial, inclusive para quem não consegue usar o meio digital.",
+   "D": "A participação social no controle e na fiscalização da administração está entre os princípios e diretrizes do Governo Digital.",
+   "E": "O serviço digital não dispensa transparência. A lei inclui a transparência e o monitoramento da qualidade dos serviços entre suas diretrizes."
+  },
+  "em": "2026-12-28"
+ },
+ "e2ab49a1fbe0-27": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O problema descrito é de chefia e comunicação, não de falta de conhecimento técnico.",
+   "B": "Certa. Chefia autoritária, sem diálogo e com constrangimentos frequentes mostra falha de liderança e pode levar a assédio moral.",
+   "C": "Errada. Nada indica perfil inadequado da equipe. O enunciado aponta o comportamento da chefia.",
+   "D": "Errada. A queda de motivação está ligada justamente à liderança e à comunicação.",
+   "E": "Errada. A causa citada é a postura da chefia, que é formal. \"Exclusivamente\" também não cabe."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-28": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O próprio enunciado diz que as etapas podem se sobrepor. Não há sequência obrigatória.",
+   "B": "Errada. Formular inclui escolher os instrumentos e as estratégias, não só os objetivos.",
+   "C": "Errada. A implementação sofre influência de fatores políticos e institucionais.",
+   "D": "Certa. O que se aprende na avaliação volta para o ciclo e ajuda a refazer a política. Isso é retroalimentação.",
+   "E": "Errada. A avaliação pode ocorrer a qualquer momento e influencia as outras fases."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-29": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Os servidores já foram selecionados no concurso. Agora estão sendo treinados.",
+   "B": "Errada. Recrutar é atrair candidatos, o que já aconteceu.",
+   "C": "Certa. Treinar e acompanhar os novos servidores para que desenvolvam as competências do cargo é capacitação.",
+   "D": "Errada. O programa ensina, não mede resultados.",
+   "E": "Errada. Nada trata da saída de servidores."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-30": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Os indicadores mostram, durante a execução, se a meta está sendo atingida. A informação volta para a gestão, que decide e ajusta.",
+   "B": "Errada. Indicadores medem também qualidade, prazo e impacto, não só finanças.",
+   "C": "Errada. No caso, eles são usados ao longo de todo o ciclo, e não apenas depois do fim.",
+   "D": "Errada. Os indicadores dependem do planejamento, que define as metas a medir.",
+   "E": "Errada. Há também indicadores de qualidade, como o de satisfação do usuário."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-31": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O foco em metas, resultados e tecnologia é do modelo gerencial, e não um reforço da burocracia clássica.",
+   "B": "Errada. O planejamento foi mantido: há objetivos estratégicos com metas.",
+   "C": "Errada. O enunciado diz que a legalidade e os controles foram preservados.",
+   "D": "Certa. Tecnologia, metas e indicadores, com respeito aos controles, mostram modernização com práticas gerenciais.",
+   "E": "Errada. Os objetivos estratégicos mostram que há planejamento, e não só medição."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-32": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a incorreta. O decreto veda \"Excelentíssimo\" e adota só \"senhor\". Se um agente exigir outro tratamento com base em norma do cargo, terá de tratar o interlocutor do mesmo modo.",
+   "B": "Errada. A questão pede a incorreta. Esta está certa: o decreto proíbe negar o ato ou repreender a pessoa por erro no tratamento.",
+   "C": "Errada. Está correta: usa-se \"senhor\", \"senhora\", \"senhores\" ou \"senhoras\".",
+   "D": "Errada. Está correta: as duas expressões estão na lista de formas vedadas.",
+   "E": "Errada. A ideia está de acordo com o decreto: \"senhor\" é o tratamento usado, seja qual for o cargo ou o nível hierárquico."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-33": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O feedback também pode ser trabalhado em grupo e melhora a relação de toda a equipe.",
+   "B": "Certa. Falar com clareza, ouvir com atenção e criticar com respeito diminui mal-entendidos e ajuda a equipe a cooperar.",
+   "C": "Errada. Normas formais não bastam. O modo de se comunicar também conta no serviço público.",
+   "D": "Errada. Procedimentos ajudam, mas é preciso desenvolver habilidades de convivência.",
+   "E": "Errada. Impor hierarquia sem diálogo tende a aumentar o conflito."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-34": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O inventário compara o registro com o que existe de fato. Por isso mostra tanto bens sumidos quanto bens sem registro.",
+   "B": "Errada. Ele não é só formalidade: serve para controlar e corrigir falhas.",
+   "C": "Errada. Todo bem permanente deve ser tombado, mesmo em uso regular.",
+   "D": "Errada. Qualquer divergência precisa ser apurada, seja qual for o valor.",
+   "E": "Errada. Antes de dar baixa, é preciso apurar o que aconteceu com o bem e quem é o responsável."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-35": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O diagnóstico inicial serve de base para avaliar os resultados. As duas etapas estão ligadas.",
+   "B": "Errada. Ajustar durante a execução é normal e melhora a política.",
+   "C": "Errada. A análise dos resultados influencia muito as próximas decisões.",
+   "D": "Certa. O caso passa por diagnóstico, execução com ajustes e avaliação, uma etapa alimentando a outra.",
+   "E": "Errada. Ajustes na implementação são comuns, pois os obstáculos aparecem na prática."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-36": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O memorando era de uso interno, no mesmo órgão. Além disso, o manual atual adotou o ofício como padrão único.",
+   "B": "Errada. O e-mail pode ser usado em vários casos, mas não substitui o ofício em tudo só por identificar o remetente.",
+   "C": "Errada. Relatório descreve fatos ou atividades. Não é o meio de pedir informações a outro órgão.",
+   "D": "Certa. O ofício é a comunicação oficial entre órgãos, com forma padronizada e linguagem formal.",
+   "E": "Errada. Ata registra o que aconteceu em uma reunião."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-37": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Medir produtividade, metas e qualidade para orientar progressão e treinamento é avaliação de desempenho.",
+   "B": "Errada. O objetivo não é desligar, e sim acompanhar e melhorar.",
+   "C": "Errada. Selecionar é escolher quem entra no cargo. Aqui, os servidores já trabalham no órgão.",
+   "D": "Errada. A capacitação pode ser consequência da avaliação, mas não é o processo descrito.",
+   "E": "Errada. Não se trata de mudar servidores de setor."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-38": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Redistribuir atividades é organização, e treinar a equipe durante a execução é direção.",
+   "B": "Errada. Está invertido: orientar é direção, e verificar resultados é controle.",
+   "C": "Certa. Metas e estratégias são planejamento. Distribuir tarefas é organização. Orientar e incentivar é direção. Medir e ajustar é controle.",
+   "D": "Errada. Estabelecer metas é planejamento, e analisar resultados é controle.",
+   "E": "Errada. Está invertido: definir metas é planejamento, e analisar indicadores é controle."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-39": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Cada Poder cuida da própria documentação. O Executivo não tem exclusividade.",
+   "B": "Errada. O Legislativo e o Judiciário têm arquivos próprios e não ficam subordinados aos do Executivo.",
+   "C": "Errada. A lei não exige centralizar tudo em um só Poder. Ela prevê arquivos diferentes.",
+   "D": "Errada. O art. 17 prevê, nos Municípios, o arquivo do Poder Executivo e o do Poder Legislativo.",
+   "E": "Certa. O art. 17 da lei lista arquivos federais, estaduais, do Distrito Federal e municipais, cada um com os Poderes que lhe cabem."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-40": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. \"Vossa Senhoria\" é usado para as demais autoridades e para particulares. Para a cúpula dos Poderes, usa-se \"Vossa Excelência\".",
+   "B": "Errada. \"Vossa Excelência\" é próprio de comunicação formal com altas autoridades, não de conversa informal.",
+   "C": "Errada. A redação oficial é formal e usa os pronomes de tratamento adequados.",
+   "D": "Certa. Mesmo falando direto com a pessoa, o verbo fica na terceira pessoa: \"Vossa Excelência decidiu\", e não \"decidistes\".",
+   "E": "Errada. A concordância na terceira pessoa é obrigatória, não uma escolha."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-41": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Critérios gerenciais podem complementar os contábeis. Não há proibição.",
+   "B": "Errada. Saber se o bem é de consumo ou permanente não mostra qual item é mais importante para o serviço.",
+   "C": "Errada. O giro do item não revela, sozinho, o efeito que a falta dele causa.",
+   "D": "Certa. A curva ABC olha o valor. A criticidade olha a falta que o item faz. Juntas, evitam que falte algo barato, mas essencial.",
+   "E": "Errada. A classificação ABC pode ser combinada com outros critérios, como a criticidade."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-42": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A LOA trata de um ano: estima receitas e fixa despesas. Não define metas de longo prazo.",
+   "B": "Errada. O orçamento deve seguir o planejamento. A própria Constituição liga PPA, LDO e LOA.",
+   "C": "Errada. Está invertido: é o PPA que orienta a LOA.",
+   "D": "Errada. A LDO orienta a elaboração da LOA, mas não toma o lugar dela.",
+   "E": "Certa. O PPA vale por quatro anos e traz diretrizes, objetivos e metas que guiam a LDO e a LOA."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-43": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Definir objetivos e escolher o caminho para chegar a eles é planejar.",
+   "B": "Errada. Organizar é distribuir tarefas e recursos, depois que os objetivos já existem.",
+   "C": "Errada. Controlar é verificar resultados e corrigir desvios.",
+   "D": "Errada. Dirigir é liderar e motivar as pessoas.",
+   "E": "Errada. Coordenar é integrar as atividades, e não definir objetivos."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-44": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O registro não protege o material. No caso, ele estava registrado e se deteriorou.",
+   "B": "Errada. Repor o que estragou gera desperdício de dinheiro público.",
+   "C": "Errada. O sistema mostra quantidades, mas não impede danos por má armazenagem.",
+   "D": "Errada. O controle dos documentos e o cuidado físico precisam andar juntos.",
+   "E": "Certa. Se o material estraga ou não é encontrado, o registro correto não resolve. A gestão perde eficiência."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-45": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. I: a burocracia busca eficiência com regras e padrões. II: o modelo gerencial foca em resultados e é mais flexível.",
+   "B": "Errada. III e IV estão erradas. Os controles não somem, e a burocracia também busca eficiência.",
+   "C": "Errada. A II está certa, mas a IV não: o modelo burocrático nasceu justamente para dar eficiência.",
+   "D": "Errada. A III está errada, porque o modelo gerencial mantém controles, com mais foco nos resultados.",
+   "E": "Errada. A I está certa, mas a III e a IV são falsas."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-46": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A redação oficial é impessoal e formal, não subjetiva nem informal.",
+   "B": "Errada. Ela pede texto simples e objetivo, sem detalhe em excesso.",
+   "C": "Errada. Repetição e excesso de palavras atrapalham a compreensão.",
+   "D": "Errada. O texto oficial segue padrão e não o estilo de quem escreve.",
+   "E": "Certa. Clareza, concisão, objetividade e formalidade fazem o documento ser entendido por todos da mesma forma."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-47": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O registro feito depois não corrige a falta de autorização no orçamento.",
+   "B": "Errada. Ato interno não cria dotação. É preciso autorização em lei, como a de crédito adicional.",
+   "C": "Errada. Ter dinheiro em caixa não basta. Sem dotação, a despesa é irregular.",
+   "D": "Certa. A Constituição proíbe despesa sem crédito orçamentário. Gastar sem essa autorização fere a legalidade e prejudica o controle.",
+   "E": "Errada. Ser autorizativo quer dizer que nem tudo que foi previsto precisa ser gasto. Não libera gastar o que não foi previsto."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-48": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O decreto não exige o pronome no endereçamento. Ele o proíbe, como regra, junto com o nome.",
+   "B": "Errada. É o contrário: nome e pronome ficam de fora, salvo exceção.",
+   "C": "Errada. O uso não é livre. Só cabe nas duas hipóteses previstas.",
+   "D": "Certa. O endereçamento traz o cargo e o setor. Nome e pronome só entram se isso não bastar para identificar o destinatário ou se a carta for para um agente específico.",
+   "E": "Errada. O nome também fica de fora, como regra. E a posição na hierarquia não é motivo de exceção."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-49": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A lei pede colaboração com outros órgãos e com a sociedade, não um grupo fechado.",
+   "B": "Errada. Uma das diretrizes é promover tecnologias abertas e livres.",
+   "C": "Certa. O art. 45 da Lei nº 14.129/2021 inclui a participação social e a transparência entre as diretrizes dos laboratórios de inovação.",
+   "D": "Errada. Limitar aos servidores internos contraria a colaboração com outras entidades e com a sociedade.",
+   "E": "Errada. A lei apoia políticas públicas orientadas por dados e baseadas em evidências."
+  },
+  "em": "2026-12-29"
+ },
+ "e2ab49a1fbe0-50": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Documento sem movimentação, mas consultado com frequência, continua sendo corrente.",
+   "B": "Errada. Os de valor histórico, que devem ser preservados para sempre, são os permanentes.",
+   "C": "Certa. O art. 7º, § 2º, diz isso: quando uma instituição pública acaba, seus documentos vão para a instituição arquivística pública ou para a sucessora.",
+   "D": "Errada. Documentos de valor permanente são inalienáveis e imprescritíveis.",
+   "E": "Errada. A eliminação depende de autorização da instituição arquivística pública competente."
+  },
+  "em": "2026-12-29"
+ }
+}

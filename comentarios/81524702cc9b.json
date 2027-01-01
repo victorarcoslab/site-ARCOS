@@ -1,0 +1,387 @@
+{
+ "81524702cc9b-1": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"Há séculos\" indica tempo passado. \"Cheguem às estruturas\" junta a preposição \"a\" e o artigo \"as\". \"A sobreviverem\" não tem crase, porque vem antes de verbo.",
+   "B": "Errada. Falta a crase: \"chegar\" pede \"a\", e \"estruturas\" aceita o artigo.",
+   "C": "Errada. Tempo passado pede \"há\", do verbo haver. E não há crase antes de verbo.",
+   "D": "Errada. As três formas estão erradas.",
+   "E": "Errada. \"A séculos\" não indica tempo passado, e as outras duas também estão erradas."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-2": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A casca barra insetos e doenças e, pelas lenticelas, deixa passar os gases.",
+   "B": "Errada. A III é falsa: a cerejeira tem lenticelas bem visíveis.",
+   "C": "Errada. A I é falsa: para a fotossíntese, a folha absorve gás carbônico e libera oxigênio.",
+   "D": "Errada. A II está certa, mas a III usa a cerejeira como exemplo errado.",
+   "E": "Errada. Só a II está correta."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-11": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 6 seria somar 3 + 3, e aqui se multiplica.",
+   "B": "Certa. Maria tem 3 opções, e Leo, outras 3. São 3 × 3 = 9 combinações.",
+   "C": "Errada. A conta dá 9, e não 10.",
+   "D": "Errada. 12 seria 3 × 4, mas cada um só tem 3 opções.",
+   "E": "Errada. 27 seria com três jogadores."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-12": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Em 8 meses, o lucro seria de R$ 2.400,00.",
+   "B": "Certa. O lucro por mês é 2% de 15.000 = R$ 300,00. Então 2.700 ÷ 300 = 9 meses.",
+   "C": "Errada. Em 10 meses, o lucro seria de R$ 3.000,00.",
+   "D": "Errada. Em 11 meses, o lucro seria de R$ 3.300,00.",
+   "E": "Errada. Em 12 meses, o lucro seria de R$ 3.600,00."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-13": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 205 é só o 50º termo: 9 + 49 × 4.",
+   "B": "Errada. 576 é muito pouco para somar 50 termos que chegam a 205.",
+   "C": "Certa. O 50º termo é 205. A soma é (9 + 205) × 50 ÷ 2 = 5.350.",
+   "D": "Errada. Passa em 100 do valor correto.",
+   "E": "Errada. 10.700 é a conta sem dividir por 2."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-14": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. João ficou com camiseta e bermuda.",
+   "B": "Errada. Luís comprou sapatos e, por isso, jaqueta.",
+   "C": "Errada. João comprou bermuda, junto com a camiseta.",
+   "D": "Certa. Luís levou sapatos e jaqueta. Camiseta e bermuda vão juntas, com João. Para Marcos, restam calça e cinto.",
+   "E": "Errada. A bermuda foi com a camiseta, e Marcos já tinha a calça."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-15": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. As raízes são 1 e 3 (F). A função é x² − 4x + 3 (V). Os pontos (1, 0) e (3, 0) são raízes, e não máximos (F). O mínimo é (2, −1) (V).",
+   "B": "Errada. A terceira é falsa: a parábola abre para cima e não tem ponto de máximo.",
+   "C": "Errada. A segunda é verdadeira: a função corta o eixo y em 3 e zera em 1 e 3.",
+   "D": "Errada. A primeira é falsa, e a segunda e a quarta são verdadeiras.",
+   "E": "Errada. A primeira e a terceira são falsas, e a quarta é verdadeira."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-17": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Cobrar anuidades é um meio de se manter, e não a função principal.",
+   "B": "Certa. A lei criou os conselhos para orientar, disciplinar e fiscalizar a profissão dos técnicos.",
+   "C": "Errada. Julgar processos faz parte do trabalho, mas não é a finalidade principal.",
+   "D": "Errada. Diploma é emitido pela escola.",
+   "E": "Errada. O conselho não é advogado de empresas."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-18": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Melhorar os cursos técnicos combina com uma comissão de educação.",
+   "B": "Errada. Comparar o que se ensina com o que o técnico pode fazer é tema de educação e exercício profissional.",
+   "C": "Errada. Estimular a formação continuada é tema de educação.",
+   "D": "Errada. Indicadores educacionais também são da área dessa comissão.",
+   "E": "Certa. É a exceção. Assuntos de ética profissional cabem à comissão de ética, e não à de educação."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-19": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O pouso não foi no Atlântico.",
+   "B": "Errada. O Índico não foi o local do pouso.",
+   "C": "Errada. O Ártico, com gelo e frio, não serve para esse resgate.",
+   "D": "Certa. A Orion desceu no Pacífico, perto de San Diego, na Califórnia, em 10 de abril de 2026.",
+   "E": "Errada. A região antártica também não foi usada."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-20": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O Disque 100 recebe denúncias de violações de direitos humanos, de graça, 24 horas por dia.",
+   "B": "Errada. O 156 costuma ser o número de serviços da prefeitura.",
+   "C": "Errada. O 190 é o da Polícia Militar, para emergências.",
+   "D": "Errada. O 192 é o do Samu.",
+   "E": "Errada. O 290 não é o número desse serviço."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-21": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A I repete o art. 31 do Estatuto da Igualdade Racial.",
+   "B": "Errada. A II é falsa: essa é a definição de desigualdade racial, e não de discriminação.",
+   "C": "Errada. A III é falsa: a inclusão no mercado de trabalho é responsabilidade do poder público.",
+   "D": "Errada. As duas são falsas.",
+   "E": "Errada. Só a I está correta."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-22": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Desde 2021, a culpa não basta mais para a improbidade.",
+   "B": "Errada. Negligência é uma forma de culpa.",
+   "C": "Certa. Depois da Lei nº 14.230/2021, só há improbidade com dolo, a vontade de alcançar o resultado ilícito.",
+   "D": "Errada. Imprudência também é uma forma de culpa.",
+   "E": "Errada. O que acontece por acaso não gera punição."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-23": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A 1ª parte é falsa: a lei não exige morar junto nem casamento.",
+   "B": "Errada. A 3ª parte também está correta.",
+   "C": "Errada. A 2ª parte também está correta.",
+   "D": "Certa. A 2ª repete o art. 5º, e a 3ª, o art. 8º da lei.",
+   "E": "Errada. A 1ª parte está errada, pois a lei vale para qualquer relação íntima de afeto."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-24": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 6 deixa de fora alguma das afirmações corretas.",
+   "B": "Certa. A 1, a 2, a 3 e a 4 estão corretas: 1 + 2 + 3 + 4 = 10. A 5 é falsa: a pena é de prisão, e não de serviços à comunidade.",
+   "C": "Errada. Não é possível chegar a 12 sem somar a 5, que é falsa.",
+   "D": "Errada. 13 também exige somar a afirmação 5.",
+   "E": "Errada. 15 é a soma de todas, inclusive a falsa."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-25": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. As comissões ordinárias são consultivas, e o Plenário é deliberativo.",
+   "B": "Errada. Os grupos de trabalho são consultivos, e a Diretoria é deliberativa.",
+   "C": "Errada. Comissões e grupos de trabalho dão apoio. Não decidem.",
+   "D": "Certa. Comissões e grupos de trabalho são consultivos (2, 2). Diretoria Executiva e Plenário são deliberativos (1, 1).",
+   "E": "Errada. É o inverso do correto."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-26": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A última resposta é \"sim\": esse é o primeiro objetivo do art. 3º.",
+   "B": "Errada. Os Poderes são independentes, e não dependentes. A terceira resposta é \"não\".",
+   "C": "Errada. A segunda resposta é \"sim\", e a terceira é \"não\".",
+   "D": "Errada. A segunda e a quarta respostas são \"sim\".",
+   "E": "Certa. É um fundamento (art. 1º). Os direitos humanos prevalecem (sim). Os Poderes são independentes (não). A sociedade justa é objetivo (sim)."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-27": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Só a 2ª é falsa: a diretriz é a descentralização. A banca aceitou a 4ª, mas o texto atual fala em incapacidade para o trabalho, no lugar de doença e invalidez.",
+   "B": "Errada. A 2ª é falsa, e a 3ª é verdadeira.",
+   "C": "Errada. A 1ª é verdadeira: repete o art. 193.",
+   "D": "Errada. A 3ª é verdadeira: repete o art. 205.",
+   "E": "Errada. A 1ª é verdadeira."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-28": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A IV também está correta.",
+   "B": "Errada. A II é falsa: a participação do sindicato na negociação coletiva é obrigatória.",
+   "C": "Certa. A I e a IV repetem os incisos I e V do art. 8º.",
+   "D": "Errada. As duas são falsas.",
+   "E": "Errada. A III é falsa: o aposentado filiado pode votar e ser votado."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-29": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O cargo é só de brasileiro nato, pelo art. 12, § 3º.",
+   "B": "Errada. Também é só de brasileiro nato.",
+   "C": "Errada. É só de nato, porque está na linha de sucessão do Presidente.",
+   "D": "Errada. A carreira diplomática também é só de nato.",
+   "E": "Certa. O naturalizado pode ser Senador. Só não pode presidir o Senado."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-30": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Está correta: é o caput do art. 41.",
+   "B": "Certa. É a incorreta. O estável também pode perder o cargo por processo administrativo ou por avaliação periódica de desempenho.",
+   "C": "Errada. Está correta: é o § 4º do art. 41.",
+   "D": "Errada. Está correta: é o § 2º do art. 41.",
+   "E": "Errada. Está correta: é o § 3º do art. 41."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-31": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Criptografia embaralha os dados para protegê-los.",
+   "B": "Errada. Backup é cópia de segurança.",
+   "C": "Errada. Firewall filtra o que entra e sai da rede.",
+   "D": "Errada. Compressão diminui o tamanho dos arquivos.",
+   "E": "Certa. Phishing é o golpe que imita uma empresa para roubar senhas e dados."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-32": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Compartilhar sem conferir espalha erros.",
+   "B": "Errada. A IA pode errar com aparência de certeza.",
+   "C": "Certa. O melhor é conferir em fontes confiáveis e independentes antes de usar.",
+   "D": "Errada. Os erros não estão só nos números.",
+   "E": "Errada. A própria ferramenta pode repetir o mesmo erro."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-33": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Mudar a prioridade não fecha o programa.",
+   "B": "Certa. \"Finalizar tarefa\" encerra na hora o aplicativo escolhido.",
+   "C": "Errada. Minimizar só esconde a janela.",
+   "D": "Errada. Ordenar a lista ajuda a achar o programa, mas não o fecha.",
+   "E": "Errada. Ver o histórico só mostra informações."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-34": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Margens, orientação e tamanho do papel ficam no grupo Configurar Página, na guia Layout.",
+   "B": "Errada. A orientação da página também está nessa guia.",
+   "C": "Errada. As margens e o tamanho também estão nela.",
+   "D": "Errada. O tamanho do papel também se ajusta ali.",
+   "E": "Errada. As três afirmativas são verdadeiras."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-35": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A soma da linha 4 é 18, e não 12.",
+   "B": "Errada. A soma vezes 2 dá 36, e não 32.",
+   "C": "Errada. 30 é o resultado da linha 3.",
+   "D": "Certa. Em D4, a fórmula vira =SOMA(A4:C4)*$A$1. A1 não muda, por causa dos cifrões: (3 + 6 + 9) × 2 = 36.",
+   "E": "Errada. A fórmula copiada é válida e não dá erro."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-36": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Parede: 12 × 2,8 = 33,60. Janelas: 3,60. Portas: 3,78. Área líquida: 33,60 − 3,60 − 3,78 = 26,22 m².",
+   "B": "Errada. A soma dos vãos é 7,38 m², e aqui se descontou menos.",
+   "C": "Errada. O desconto feito foi de 5,70 m², menor que a área dos vãos.",
+   "D": "Errada. O desconto feito foi de só 3,69 m².",
+   "E": "Errada. 33,60 m² é a área total, sem descontar nada."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-38": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 3 m³ dão para meio dia.",
+   "B": "Errada. 4,5 m³ dão para 18 horas.",
+   "C": "Certa. 24 horas são um dia de consumo: 6.000 litros, ou 6 m³.",
+   "D": "Errada. 7,5 m³ passam do mínimo pedido.",
+   "E": "Errada. 9 m³ dão para um dia e meio."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-39": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. 1 cm no desenho vale 250 cm no terreno, ou seja, 2,5 m.",
+   "B": "Errada. 25 m seria na escala 1:2.500.",
+   "C": "Errada. 250 m seria na escala 1:25.000.",
+   "D": "Errada. 4 cm valem 4 × 2,5 = 10 m.",
+   "E": "Errada. São 10 m, e não 100 m."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-40": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. 103,50 m é a altura do instrumento: 102,30 + 1,20.",
+   "B": "Errada. 103,15 m é o valor com os sinais trocados: soma a vante e tira a ré.",
+   "C": "Errada. O ponto B desce 0,85 m, e não 0,55 m.",
+   "D": "Errada. O ponto B desce 0,85 m, e não 0,75 m.",
+   "E": "Certa. Cota de A mais ré menos vante: 102,30 + 1,20 − 2,05 = 101,45 m."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-41": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. São três camadas, com 25 golpes em cada.",
+   "B": "Certa. A norma do ensaio pede três camadas, 25 golpes em cada uma e haste de 16 mm.",
+   "C": "Errada. Não são quatro camadas, e a haste não é de 12 mm.",
+   "D": "Errada. O número de camadas está certo, mas os golpes e a haste, não.",
+   "E": "Errada. Os golpes e a haste estão certos, mas faltou uma camada."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-42": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. No abatimento nulo, o concreto quase não baixa.",
+   "B": "Errada. No verdadeiro, ele baixa por igual e mantém a forma.",
+   "C": "Errada. \"Plástico\" descreve o concreto mole, e não essa falha.",
+   "D": "Certa. Quando uma parte escorrega para o lado, houve cisalhamento. O ensaio deve ser refeito.",
+   "E": "Errada. No colapsado, o concreto se espalha todo."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-43": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 0,035 m³ é uma parte, e a areia tem duas.",
+   "B": "Certa. Areia: 2 × 0,035 = 0,070 m³. Brita: 3 × 0,035 = 0,105 m³.",
+   "C": "Errada. Os dois valores estão trocados.",
+   "D": "Errada. A brita tem três partes, e não quatro.",
+   "E": "Errada. A areia tem duas partes, e a brita, três. Os dois valores estão errados."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-44": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Com 6 m, a inclinação seria de cerca de 13%.",
+   "B": "Errada. Com 8 m, a inclinação seria de 10%.",
+   "C": "Certa. O comprimento é 0,80 ÷ 0,08 = 10 m.",
+   "D": "Errada. Com 12 m, a rampa seria suave, mas não é o mínimo.",
+   "E": "Errada. 16 m passam do mínimo pedido."
+  },
+  "em": "2026-12-29"
+ },
+ "81524702cc9b-45": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O alvará autoriza o começo da obra.",
+   "B": "Errada. A licença prévia é do licenciamento ambiental.",
+   "C": "Errada. A matrícula mostra quem é o dono do imóvel.",
+   "D": "Errada. A ART ou o RRT mostra quem é o responsável técnico.",
+   "E": "Certa. O habite-se atesta que a obra seguiu o projeto e pode ser ocupada."
+  },
+  "em": "2026-12-29"
+ }
+}

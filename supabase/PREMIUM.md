@@ -16,7 +16,7 @@ Uma conta com assinatura aberta não pode ser excluída, para não deixar um car
 
 ## Ligação com as contas
 
-`premium.js` usa `arcosNuvem.call('premium', { acao })`. Falta incluir em `actions`, no `nuvem.js` do login novo:
+`premium.js` usa `arcosNuvem.call('premium', { acao })`. O login novo já traz esta ação no `nuvem.js`:
 
 ```js
  async premium({acao}){
@@ -58,8 +58,8 @@ Os botões "Parceiros e cupons" e "Meus ganhos de parceiro" aparecem na janela d
 2. Testar primeiro no Sandbox do Asaas: link recorrente com os três meios, renovação, recusa do cartão, cancelamento, estorno e o retorno ao site. A documentação lista `UNDEFINED` e `RECURRENT`, mas não mostra os dois juntos.
 3. Aplicar `migrations/20261230000100_premium.sql`.
 4. Publicar as duas funções com a verificação de JWT desligada (`--no-verify-jwt`). Uma confere a sessão no próprio código e a outra confere a senha do aviso.
-5. Guardar nos segredos do Supabase, direto no painel: `ASAAS_API_KEY`, `ASAAS_WEBHOOK_TOKEN` (32 caracteres ou mais, diferente da chave) e `ASAAS_API_URL`. Sem `ASAAS_API_URL`, o código usa o Sandbox.
-6. No Asaas, criar o webhook para `https://<projeto>.supabase.co/functions/v1/asaas-webhook`, com a mesma senha, envio sequencial e os eventos de cobranças e assinaturas.
+5. Guardar nos segredos do Supabase, direto no painel: `ASAAS_API_KEY` e, só na conta definitiva, `ASAAS_API_URL` (`https://api.asaas.com/v3`). Sem `ASAAS_API_URL`, o código usa o Sandbox.
+6. O webhook não precisa ser criado à mão: a primeira assinatura o cadastra no Asaas, com senha derivada da chave. Ao trocar a chave, abrir uma assinatura de teste logo em seguida, porque só então o webhook recebe a senha nova. A chave precisa das permissões de links de pagamento, cobranças, assinaturas e webhooks, e da leitura dos dados da conta.
 7. Decidir os lembretes de vencimento de Pix e boleto. Os do Asaas custam R$ 0,99 por cobrança paga e estão desligados.
 8. Combinar por escrito com cada parceiro a comissão, a espera e o fim da parceria, e conferir com um contador os impostos do repasse. Citar na privacidade o cupom guardado no navegador e a ligação entre assinatura e parceiro.
 9. Atualizar os termos de uso, que hoje dizem que o acesso é gratuito, e a privacidade, com o Asaas.

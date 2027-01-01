@@ -1,0 +1,247 @@
+{
+"v75-1": {
+"tema": "ling",
+"assunto": "Interpretação de cartum",
+"dificuldade": "Fácil"
+},
+"v75-2": {
+"tema": "ling",
+"assunto": "Interpretação de texto",
+"dificuldade": "Fácil"
+},
+"v75-3": {
+"tema": "ling",
+"assunto": "Características da crônica",
+"dificuldade": "Média"
+},
+"v75-4": {
+"tema": "ling",
+"assunto": "Sentido figurado",
+"dificuldade": "Fácil"
+},
+"v75-5": {
+"tema": "ling",
+"assunto": "Sinônimos e conectivos",
+"dificuldade": "Fácil"
+},
+"v75-6": {
+"tema": "ling",
+"assunto": "Sentido de expressões",
+"dificuldade": "Fácil"
+},
+"v75-7": {
+"tema": "ling",
+"assunto": "Elipse",
+"dificuldade": "Média"
+},
+"v75-8": {
+"tema": "ling",
+"assunto": "Discurso direto e indireto",
+"dificuldade": "Média"
+},
+"v75-9": {
+"tema": "lit",
+"assunto": "Vanguardas europeias",
+"dificuldade": "Fácil"
+},
+"v75-10": {
+"tema": "ling",
+"assunto": "Ambiguidade",
+"dificuldade": "Fácil"
+},
+"v75-11": {
+"tema": "ing",
+"assunto": "Main idea",
+"dificuldade": "Média"
+},
+"v75-12": {
+"tema": "ing",
+"assunto": "Reading comprehension",
+"dificuldade": "Fácil"
+},
+"v75-13": {
+"tema": "ing",
+"assunto": "Reading comprehension",
+"dificuldade": "Média"
+},
+"v75-14": {
+"tema": "ing",
+"assunto": "Reading comprehension",
+"dificuldade": "Média"
+},
+"v75-16": {
+"tema": "his",
+"assunto": "África: tradição oral",
+"dificuldade": "Fácil"
+},
+"v75-17": {
+"tema": "his",
+"assunto": "Sistema colonial e mercantilismo",
+"dificuldade": "Fácil"
+},
+"v75-18": {
+"tema": "his",
+"assunto": "Revolução Industrial e tempo",
+"dificuldade": "Média"
+},
+"v75-19": {
+"tema": "his",
+"assunto": "República Velha",
+"dificuldade": "Fácil"
+},
+"v75-20": {
+"tema": "his",
+"assunto": "Tropicalismo e anos 1960",
+"dificuldade": "Média"
+},
+"v75-21": {
+"tema": "geo",
+"assunto": "Povos sem Estado",
+"dificuldade": "Fácil"
+},
+"v75-22": {
+"tema": "geo",
+"assunto": "Guerra fiscal",
+"dificuldade": "Fácil"
+},
+"v75-23": {
+"tema": "geo",
+"assunto": "Composição dos solos",
+"dificuldade": "Fácil"
+},
+"v75-24": {
+"tema": "geo",
+"assunto": "Consumo e pegada hídrica",
+"dificuldade": "Fácil"
+},
+"v75-25": {
+"tema": "geo",
+"assunto": "Coordenadas geográficas",
+"dificuldade": "Fácil"
+},
+"v75-26": {
+"tema": "bio",
+"assunto": "Imunidade",
+"dificuldade": "Fácil"
+},
+"v75-27": {
+"tema": "bio",
+"assunto": "Características das células",
+"dificuldade": "Média"
+},
+"v75-28": {
+"tema": "bio",
+"assunto": "Reprodução das angiospermas",
+"dificuldade": "Difícil"
+},
+"v75-29": {
+"tema": "bio",
+"assunto": "Teorias da evolução",
+"dificuldade": "Média"
+},
+"v75-30": {
+"tema": "bio",
+"assunto": "Meiose e partenogênese",
+"dificuldade": "Média"
+},
+"v75-31": {
+"tema": "qui",
+"assunto": "Separação de misturas",
+"dificuldade": "Fácil"
+},
+"v75-32": {
+"tema": "qui",
+"assunto": "Porcentagem em massa",
+"dificuldade": "Fácil"
+},
+"v75-33": {
+"tema": "qui",
+"assunto": "pH",
+"dificuldade": "Fácil"
+},
+"v75-34": {
+"tema": "qui",
+"assunto": "Eletrólise e lei de Faraday",
+"dificuldade": "Média"
+},
+"v75-35": {
+"tema": "qui",
+"assunto": "Desidratação de álcoois",
+"dificuldade": "Média"
+},
+"v75-36": {
+"tema": "fis",
+"assunto": "Potência e energia",
+"dificuldade": "Fácil"
+},
+"v75-37": {
+"tema": "fis",
+"assunto": "Dilatação térmica",
+"dificuldade": "Média"
+},
+"v75-38": {
+"tema": "fis",
+"assunto": "Espelhos esféricos",
+"dificuldade": "Média"
+},
+"v75-39": {
+"tema": "fis",
+"assunto": "Ondas estacionárias",
+"dificuldade": "Média"
+},
+"v75-40": {
+"tema": "ele",
+"assunto": "Curto-circuito",
+"dificuldade": "Média"
+},
+"v75-41": {
+"tema": "mat",
+"assunto": "Proporção",
+"dificuldade": "Média"
+},
+"v75-42": {
+"tema": "mat",
+"assunto": "Regra de três",
+"dificuldade": "Média"
+},
+"v75-43": {
+"tema": "geom",
+"assunto": "Lei dos senos e área do círculo",
+"dificuldade": "Média"
+},
+"v75-44": {
+"tema": "mat",
+"assunto": "Equação do 1º grau",
+"dificuldade": "Média"
+},
+"v75-45": {
+"tema": "geom",
+"assunto": "Volume de prismas",
+"dificuldade": "Média"
+},
+"v75-46": {
+"tema": "mat",
+"assunto": "Inequação quociente",
+"dificuldade": "Média"
+},
+"v75-47": {
+"tema": "prob",
+"assunto": "Probabilidade da união",
+"dificuldade": "Média"
+},
+"v75-48": {
+"tema": "mat",
+"assunto": "Logaritmos",
+"dificuldade": "Média"
+},
+"v75-49": {
+"tema": "geom",
+"assunto": "Trigonometria no triângulo retângulo",
+"dificuldade": "Média"
+},
+"v75-50": {
+"tema": "mat",
+"assunto": "Sistemas lineares e retas paralelas",
+"dificuldade": "Média"
+}
+}

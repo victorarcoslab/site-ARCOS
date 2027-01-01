@@ -1,0 +1,538 @@
+{
+ "4b623c34fdcb-51": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Desde a mudança nas regras, o acidente no caminho de casa ao trabalho não entra na conta do FAP.",
+   "E": "Errada. A empresa não controla o trânsito. Por isso esses casos foram retirados do cálculo."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-52": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O fator vai de 0,5 a 2,0. A alíquota pode cair à metade ou dobrar.",
+   "E": "Errada. Os limites e o cálculo anual são esses mesmos. Um FAP igual a 1 mantém a alíquota."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-53": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Um dos três índices recebeu o nome errado.",
+   "E": "Certa. O item é falso: o FAP usa frequência, gravidade e custo. Probabilidade não é um dos índices."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-54": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. CAT sem benefício só conta quando houve morte. É o que diz a metodologia do FAP.",
+   "E": "Errada. O pequeno acidente sem afastamento pago não pesa mais no cálculo. A exceção do óbito foi mantida."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-55": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O item deu o nome de uma doença com a definição da outra.",
+   "E": "Certa. O item é falso: a adquirida pelas condições em que o trabalho é feito é a doença do trabalho. A profissional vem do exercício próprio de certa atividade."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-56": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A Lei 8.213 não considera doença do trabalho a que não produz incapacidade laborativa.",
+   "E": "Errada. Ter relação com o serviço não basta. A lei exige que a doença incapacite."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-57": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A lei livra a empresa da multa nesse caso.",
+   "E": "Certa. O item é falso: quando é o INSS que reconhece o nexo epidemiológico, não se aplica a multa pela falta de comunicação."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-58": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Serviço feito para dar proveito à empresa conta como trabalho, mesmo fora do local e do horário.",
+   "E": "Errada. O art. 21 da Lei 8.213 inclui esse caso, com ou sem ordem direta."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-59": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A folga não afasta a proteção quando a pessoa cumpre ordem do chefe.",
+   "E": "Certa. O item é falso: Carlos executava uma ordem de seu superior. A lei equipara a acidente de trabalho o que ocorre nessa situação."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-60": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Brincadeira de colega, no local e no horário de trabalho, que cause lesão é equiparada a acidente do trabalho.",
+   "E": "Errada. Não importa que o culpado seja outro empregado. A lei cobre ato de terceiro ou companheiro de trabalho."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-61": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Os dois benefícios foram trocados.",
+   "E": "Certa. O item é falso: o auxílio-doença é para quem está temporariamente incapaz. O auxílio-acidente é indenização para quem ficou com redução da capacidade."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-62": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A causa é o trabalho e, desde a reforma de 2019, o valor é de 100% da média. Na comum, costuma ser menor.",
+   "E": "Errada. A diferença existe nos dois pontos que o item cita: a causa e o valor."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-63": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O começo da contagem está errado.",
+   "E": "Certa. O item é falso: os 12 meses de estabilidade contam do fim do auxílio-doença acidentário, não da descoberta do nexo."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-64": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Quando a morte vem do trabalho, os dependentes recebem a pensão na espécie acidentária.",
+   "E": "Errada. O direito não acaba com o trabalhador. Ele passa aos dependentes na forma de pensão."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-65": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Morte, invalidez ou rotatividade alta tiram o desconto. O fator fica em 1,0000 ou mais.",
+   "E": "Errada. Dar redução a empresa com esses casos premiaria quem não preveniu. Há exceções na norma, mas a regra é essa."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-66": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O peso do auxílio-doença está errado.",
+   "E": "Certa. O item é falso: são 0,50 para morte, 0,30 para invalidez e 0,10 tanto para auxílio-doença quanto para auxílio-acidente."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-67": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Entraram benefícios que não deveriam.",
+   "E": "Certa. O item é falso: o índice de custo considera só benefícios acidentários. Os previdenciários comuns ficam fora."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-68": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Usar o EPI é obrigação. A CLT chama a recusa injustificada de ato faltoso, e a repetição pode levar à justa causa.",
+   "E": "Errada. O empregado não pode escolher ficar sem proteção. Sem motivo justo, há punição."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-69": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Essa tarefa é de outro grupo.",
+   "E": "Certa. O item é falso: cuidar de metas, indicadores e resultados de segurança é função do SESMT. A CIPA faz um plano de trabalho de ação preventiva."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-70": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A NR-4 não reserva a chefia a quem tem curso superior.",
+   "E": "Certa. O item é falso: o SESMT pode ser coordenado por qualquer um dos profissionais que o integram."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-71": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Comparam-se a atividade principal e a preponderante, e vale o maior grau de risco.",
+   "E": "Errada. Usar o menor risco deixaria a equipe pequena demais para o perigo real."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-72": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O creme é usado aos poucos por todos. Se há bastante, identificado e com certificado, a NR-6 dispensa o registro individual.",
+   "E": "Errada. A ficha de entrega é regra para os outros EPIs. O creme protetor tem essa exceção."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-73": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Sem risco classificado no PGR, o exame clínico pode ser feito de dois em dois anos.",
+   "E": "Errada. O exame anual é para quem está exposto a risco ou tem doença crônica que o aumente."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-74": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Com menos de 90 dias, o exame recente atende até o caso mais rigoroso, dos graus de risco 3 e 4.",
+   "E": "Errada. Nos graus 1 e 2 o prazo é ainda maior, de 135 dias. Abaixo de 90 a dispensa vale para todos."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-75": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O texto define outra palavra.",
+   "E": "Certa. O item é falso: probabilidade combinada com severidade é risco. Perigo é a fonte que pode causar o dano."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-76": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O patrão ser um órgão público não muda a regra.",
+   "E": "Certa. O item é falso: as NRs valem para todo empregado regido pela CLT, inclusive na administração direta."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-78": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Um papel assinado não elimina o perigo.",
+   "E": "Certa. O item é falso: com risco grave e iminente comprovado, a empresa não pode exigir a volta antes de corrigir a situação."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-79": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Depois da medida, é preciso ver o risco que sobrou. Mudança de tecnologia ou processo também pede nova avaliação.",
+   "E": "Errada. A avaliação não é feita uma vez só. A NR-1 lista esses casos de revisão."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-80": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O grau de risco está errado.",
+   "E": "Certa. O item é falso: a dispensa do PCMSO vale para graus de risco 1 e 2, sem exposição aos agentes citados."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-81": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Os prazos de dois e três anos são de outra coisa.",
+   "E": "Certa. O item é falso: eles tratam da revisão da avaliação de riscos. O histórico do inventário deve ser guardado por pelo menos 20 anos."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-82": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O PGR não é só um guia.",
+   "E": "Certa. O item é falso: ele é obrigatório. Não ter ou não cumprir gera auto de infração e multa."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-83": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A segunda finalidade não é da NR-1.",
+   "E": "Certa. O item é falso: para caracterizar insalubridade e periculosidade valem a NR-15 e a NR-16. A própria NR-1 faz essa separação."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-85": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Quem entra na empresa precisa saber dos riscos de lá. A NR-1 manda a contratante informar.",
+   "E": "Errada. A contratada não conhece os perigos do local. Sem a informação, seus trabalhadores ficam expostos."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-86": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. As ações de vigilância estão certas, mas o começo não.",
+   "E": "Certa. O item é falso: a NR-7 proíbe dar ao PCMSO caráter de seleção de pessoal."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-87": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O médico informa e a empresa emite a CAT quando os exames mostram dano ligado ao trabalho, inclusive perda auditiva.",
+   "E": "Errada. Não é preciso esperar a pessoa ficar incapaz. A NR-7 manda comunicar já nessas alterações."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-88": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O programa não interna nem reabilita ninguém.",
+   "E": "Certa. O item é falso: internação e reabilitação profissional são de hospitais e da previdência. Além disso, vacina dá imunização ativa, não passiva."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-89": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O PCMSO procura o dano cedo, percebe exposição excessiva e mostra se a prevenção está funcionando.",
+   "E": "Errada. As três ações estão na lista de diretrizes da NR-7."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-90": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O médico não tem esse poder sobre o PGR.",
+   "E": "Certa. O item é falso: ao achar inconsistência, ele deve reavaliar os riscos junto com os responsáveis pelo PGR. Não há suspensão nem prazo de 15 dias."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-91": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O item junta duas outras técnicas.",
+   "E": "Certa. O item é falso: partir do evento-topo para trás é a árvore de falhas (FTA), e seguir para a frente é a de eventos (ETA). A FMEA examina os modos de falha de cada componente."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-92": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A descrição é de outra técnica.",
+   "E": "Certa. O item é falso: ver como cada componente falha e que efeito isso tem é FMEA. A FTA parte do evento indesejado e procura as causas."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-93": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A árvore de eventos começa em um fato inicial e segue os caminhos possíveis até os resultados.",
+   "E": "Errada. Ela é indutiva porque vai da causa para as consequências. A FTA é que faz o contrário."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-94": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Decidir entre reter ou transferir risco não é da FMEA.",
+   "E": "Certa. O item é falso: isso é gerenciamento de riscos em geral. A FMEA identifica modos de falha, efeitos e prioridades de correção."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-95": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A FMEA não usa evento-topo.",
+   "E": "Certa. O item é falso: ir para trás e para a frente a partir de um evento central é próprio da análise tipo gravata-borboleta, que junta FTA e ETA."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-96": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Agilidade e satisfação do cliente são de outro assunto.",
+   "E": "Certa. O item é falso: isso lembra a ISO 9001, de qualidade. A ISO 14001 trata de gestão ambiental."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-97": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A norma dá uma estrutura para proteger o ambiente, reagir às mudanças e equilibrar isso com a economia.",
+   "E": "Errada. Proteger a natureza não exclui as necessidades da empresa. A norma fala em equilíbrio."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-98": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O sistema de gestão ajuda a achar e diminuir os impactos dos produtos e serviços.",
+   "E": "Errada. A norma não fixa limites de poluição. Ela orienta como organizar a gestão, que é o que o item diz."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-99": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A norma não proíbe a mistura dos dois modos.",
+   "E": "Certa. O item é falso: a ISO 19011 aceita auditoria presencial, remota ou combinada. E parte da confiança, não da desconfiança."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-100": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O título já diz: diretrizes para auditoria de sistemas de gestão.",
+   "E": "Errada. Ela não serve para certificar empresas. Orienta como planejar e fazer auditorias, como diz o item."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-101": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O art. 7º, XXIII, da Constituição cita atividades penosas, insalubres ou perigosas.",
+   "E": "Errada. Falta lei que defina o valor da penosidade, mas o direito está na Constituição."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-102": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A estabilidade do cipeiro não vale contra qualquer dispensa.",
+   "E": "Certa. O item é falso: ela protege da dispensa arbitrária. Motivo econômico ou financeiro comprovado permite dispensar, sem reintegração."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-103": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O final muda o sentido da Constituição.",
+   "E": "Certa. O item é falso: o empregador paga o seguro e ainda responde por indenização quando tiver dolo ou culpa. O dolo não o livra."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-104": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. A empresa emite o formulário, com base em laudo de médico do trabalho ou engenheiro de segurança.",
+   "E": "Errada. A prova não é só a palavra do trabalhador. A Lei 8.213 pede esse documento apoiado em laudo."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-105": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Agressão no local e no horário de trabalho, feita por colega ou terceiro, é equiparada a acidente do trabalho.",
+   "E": "Errada. O fato de ser proposital não tira a proteção de quem foi agredido."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-106": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Se o risco pode ser evitado já no levantamento preliminar, ele é eliminado. O que não pode segue para a identificação completa.",
+   "E": "Errada. A NR-1 manda detalhar perigos, fontes e grupos expostos quando o risco não puder ser evitado."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-107": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A combinação citada não é a da norma.",
+   "E": "Certa. O item é falso: o nível de risco junta a severidade do possível dano com a probabilidade de ele ocorrer."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-108": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Não dá para cuidar da saúde sem olhar os riscos.",
+   "E": "Certa. O item é falso: a NR-1 manda planejar esse controle conforme a classificação dos riscos ocupacionais."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-109": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Exame complementar precisa de ligação com risco identificado. Se o inventário tem falha, o médico pede a reavaliação com os responsáveis.",
+   "E": "Errada. Pedir exame sem relação com o trabalho invade a vida da pessoa. A NR-7 limita isso."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-111": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O programa não serve para escolher quem contratar.",
+   "E": "Certa. O item é falso: a NR-7 proíbe usar o PCMSO como seleção de pessoal. É o trabalho que deve ser adaptado às pessoas."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-112": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O S-2220 informa o monitoramento da saúde e se apoia no ASO, que nasce do exame clínico.",
+   "E": "Errada. Sem ASO não há o que enviar nesse evento. Exposição a agentes vai em outro, o S-2240."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-113": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. O S-2240 não recebe risco ergonômico.",
+   "E": "Certa. O item é falso: ele informa agentes físicos, químicos e biológicos ligados à aposentadoria especial. O ergonômico fica no PGR."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-114": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. 70 dB está bem abaixo do que causa perda auditiva.",
+   "E": "Certa. O item é falso: o limite para fins previdenciários é 85 dB(A). Nesse nível o ruído não é informado como agente nocivo."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-115": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. É o texto da Lei 6.496: a ART é registrada no CREA, conforme resolução do CONFEA, e as taxas passam pelo ministro do Trabalho.",
+   "E": "Errada. O profissional ou a empresa faz a anotação, e os critérios vêm do conselho federal, como no item."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-116": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. Estrangeiros não entram na composição.",
+   "E": "Certa. O item é falso: a Lei 5.194 diz que os dezoito membros são brasileiros, diplomados e habilitados."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-117": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. São as cinco penas do art. 71 da Lei 5.194, da mais leve à mais grave.",
+   "E": "Errada. A lista está completa: advertência reservada, censura pública, multa, suspensão temporária e cancelamento."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-118": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. O art. 27 da Lei 13.303 liga a função social ao interesse coletivo ou à segurança nacional, conforme a lei que autorizou a criação.",
+   "E": "Errada. A estatal não existe só para dar lucro. Seu fim deve estar escrito na autorização legal."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-119": {
+  "resposta": "E",
+  "motivos": {
+   "C": "Errada. A proibição não é total.",
+   "E": "Certa. O item é falso: a Lei 13.303 veda a participação remunerada em mais de dois conselhos. Até dois, é permitida."
+  },
+  "em": "2026-12-29"
+ },
+ "4b623c34fdcb-120": {
+  "resposta": "C",
+  "motivos": {
+   "C": "Certa. Cada profissional que divide a responsabilidade registra a sua ART, ligada à primeira.",
+   "E": "Errada. Uma ART só não cobre a equipe inteira. O vínculo mostra que todas são do mesmo trabalho."
+  },
+  "em": "2026-12-29"
+ }
+}

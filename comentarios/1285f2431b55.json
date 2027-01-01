@@ -1,0 +1,970 @@
+{
+ "1285f2431b55-1": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. Pressuposto é uma ideia marcada por uma palavra da própria frase, como \"parou de\" ou \"ainda\". Aqui é preciso conhecer outra obra.",
+   "B": "Errada. O leitor também deduz algo, mas o que sustenta a leitura é a ligação com <i>Star Wars</i>.",
+   "C": "Errada. Situacionalidade é a ligação do texto com o momento e o lugar em que circula, e não com outra obra.",
+   "D": "Certa. \"Futuro próximo\" e \"passado não tão distante\" brincam com a abertura de <i>Star Wars</i>: \"Há muito tempo, em uma galáxia muito, muito distante\". Um texto conversa com outro.",
+   "E": "Errada. Polissemia é uma palavra com vários sentidos. A graça aqui vem da referência ao filme."
+  }
+ },
+ "1285f2431b55-2": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. \"Funai\" se lê como palavra e tem mais de três letras, então só a primeira é maiúscula.",
+   "B": "Certa. BNDES se lê letra por letra. Nesse caso, todas ficam em maiúsculas.",
+   "C": "Errada. Siglas de até três letras vão em maiúsculas, mesmo quando se leem como palavra.",
+   "D": "Errada. \"Cofins\" se lê como palavra e tem mais de três letras: só a inicial é maiúscula.",
+   "E": "Errada. \"ISS\" tem três letras, então fica toda em maiúsculas."
+  }
+ },
+ "1285f2431b55-3": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. A adjetiva se refere a um termo anterior, como em \"a pessoa que se embrenha\". Aqui não há esse termo.",
+   "B": "Errada. A predicativa vem depois de verbo de ligação, como em \"o certo é que...\". Aqui a oração é o sujeito.",
+   "C": "Certa. Quem se sente como no espaço? \"Quem se embrenha mato adentro\". A oração é o sujeito de \"sente-se\" e começa sem conjunção, por \"quem\": é justaposta.",
+   "D": "Errada. A explicativa viria entre vírgulas, comentando um termo que já apareceu.",
+   "E": "Errada. A principal é a do verbo \"sente-se\". O trecho sublinhado depende dela."
+  }
+ },
+ "1285f2431b55-4": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. As três palavras são do campo espacial e aparecem somadas, o que combina com o texto.",
+   "B": "Errada. As setas opostas mostram o contraste do texto: os ancestrais não vieram de foguete, mas em navios negreiros.",
+   "C": "Errada. Os círculos se cruzam porque vaga-lumes e estrelas têm algo em comum: juntos, dão a sensação de estar no espaço.",
+   "D": "Errada. Richard Branson está na parte comum porque é dono da Virgin Orbit e é um dos ricaços.",
+   "E": "Certa. As faixas lado a lado indicam ideias que se somam. Mas, no texto, ser tratado como ET é ser estranho no próprio lar: as ideias se opõem."
+  }
+ },
+ "1285f2431b55-5": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. O trecho diz por que eles se sentem tratados como ETs: ninguém os avisou, e souberam pelos jornais. Caberia um \"pois\".",
+   "B": "Errada. Não há uma lista de itens, mas um único fato.",
+   "C": "Errada. O texto não traz o fato como um exemplo entre outros, mas como o motivo da afirmação.",
+   "D": "Errada. Especificar seria detalhar um termo anterior, como em \"três coisas: a, b e c\".",
+   "E": "Errada. Explicitar seria dizer a mesma ideia com mais clareza. O trecho traz um fato novo, que justifica o anterior."
+  }
+ },
+ "1285f2431b55-6": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. \"Das terras\" é mesmo complemento nominal, mas \"por seus proprietários\" indica quem abandona, e o agente não é complemento nominal.",
+   "B": "Certa. As terras são abandonadas (alvo da ação: complemento nominal) e os proprietários abandonam (agente da ação: adjunto adnominal).",
+   "C": "Errada. A ordem está trocada: o alvo da ação é \"das terras\", e o agente é \"por seus proprietários\".",
+   "D": "Errada. \"Das terras\" sofre a ação de abandonar, então completa o nome e não é adjunto adnominal.",
+   "E": "Errada. Agente da passiva acompanha verbo na voz passiva; aqui o termo se liga ao substantivo \"abandono\"."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-7": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Em \"outro braço da empresa\", \"outro\" acompanha o substantivo \"braço\": tem papel adjetivo.",
+   "B": "Errada. Em \"nosso futuro\", \"nosso\" acompanha o substantivo \"futuro\": tem papel adjetivo.",
+   "C": "Errada. Em \"passado não tão distante\", \"distante\" caracteriza o substantivo \"passado\": é adjetivo.",
+   "D": "Errada. Em \"nenhum estudo\", \"nenhum\" determina o substantivo \"estudo\": tem papel adjetivo.",
+   "E": "Certa. Em \"foi definitivamente revogada\", \"revogada\" é particípio e forma a locução verbal da voz passiva: tem papel verbal."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-8": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A I exagera, pois o texto fala de impacto sobre a pesca, não que todos vão perdê-la; a II inventa que a remoção seria medida de saúde.",
+   "B": "Errada. A I vai além do texto, e a III também: o autor vê ameaça à soberania nacional com a entrega da base.",
+   "C": "Errada. O texto critica a remoção em plena pandemia, sem falar em prevenção (II), e nada garante que o projeto espacial não será afetado (III).",
+   "D": "Errada. Nenhuma das três frases tem apoio no texto, então não podem estar todas corretas.",
+   "E": "Certa. A I generaliza, a II cria um motivo de saúde que não existe e a III afirma algo que o texto não diz."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-9": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A data vem isolada entre dois travessões, e a vírgula fecha o adjunto que foi deslocado para o começo. O sentido se mantém.",
+   "B": "Errada. Abre-se com vírgula e fecha-se com travessão: os sinais que isolam o trecho não combinam.",
+   "C": "Errada. Falta vírgula depois de \"2020\", e a vírgula antes de \"de 27 comunidades\" separa sem motivo o termo do nome \"famílias\".",
+   "D": "Errada. Os travessões isolam só \"durante o pico da pandemia\"; para a banca, falta a vírgula que fecha o adjunto deslocado, como há na alternativa A.",
+   "E": "Errada. Os travessões isolam a data, mas falta a vírgula depois deles para fechar o adjunto deslocado no começo da frase."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-11": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. \"No Maranhão\" é adjunto adverbial de lugar. Os outros quatro termos são apostos.",
+   "B": "Errada. O trecho explica o que é a Virgin Orbit: é aposto, como os das alternativas C, D e E.",
+   "C": "Errada. \"Richard Branson\" dá o nome do \"bilionário inglês\": é aposto especificativo.",
+   "D": "Errada. \"A Virgin Galactic\" explica qual é o \"outro braço da empresa\": é aposto.",
+   "E": "Errada. \"Cerca de R$ 2,4 milhões\" explica o valor de US$ 450 mil: é aposto."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-12": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O aposto explica um nome e costuma vir isolado; aqui o termo é exigido pelo verbo \"fazer\".",
+   "B": "Errada. Na análise da banca, o que se transforma é a região de Alcântara; \"sua terra\" é aquilo em que ela foi transformada.",
+   "C": "Errada. O sujeito são os ancestrais, e \"sua terra\" não é uma característica deles.",
+   "D": "Certa. \"Fizeram da região sua terra\" equivale a \"transformaram a região em sua terra\": o termo dá um atributo ao complemento do verbo.",
+   "E": "Errada. O termo não indica tempo, lugar nem modo; ele atribui uma condição à região."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-13": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O autor defende um ponto de vista contra a perda das terras e o sustenta com datas, números e fatos.",
+   "B": "Errada. Há passagens que contam fatos, mas elas servem de prova para a crítica, não para contar uma história.",
+   "C": "Errada. A descrição do quilombo à noite só abre o texto; o objetivo principal é argumentar.",
+   "D": "Errada. \"Jornalístico\" diz onde o texto circula, não qual é o seu tipo.",
+   "E": "Errada. O texto expositivo apenas informa; aqui há opinião e crítica claras, como em \"O CLA é um porto pirata\"."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-14": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Para a banca, em \"se embrenha\" e \"sente-se\" o pronome faz parte do verbo pronominal; não há ação que a pessoa pratica sobre si mesma.",
+   "B": "Certa. O \"se\" de \"como se estivesse\" é conjunção; os outros dois são pronomes que fazem parte do verbo.",
+   "C": "Errada. Não há voz passiva em nenhum dos casos: \"embrenhar-se\" e \"sentir-se\" têm sujeito que pratica ou vive o fato.",
+   "D": "Errada. A II está certa, mas a banca não aceita a I, porque trata os dois pronomes como parte do verbo, e não como reflexivos.",
+   "E": "Errada. A III é falsa, já que nenhum \"se\" é apassivador, e a I também não é aceita pela banca."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-15": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. \"Astronauta\" junta dois radicais: \"astro\" e \"nauta\" (navegante). É composição.",
+   "B": "Errada. \"Espaçoporto\" junta \"espaço\" e \"porto\". É composição.",
+   "C": "Errada. \"Tecnologia\" junta os radicais gregos \"tecno\" e \"logia\". É composição.",
+   "D": "Errada. \"Norte-americanos\" junta \"norte\" e \"americanos\". É composição.",
+   "E": "Certa. \"Interamericana\" é formada com o prefixo \"inter-\" antes de \"americana\": é derivação, não composição."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-16": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Falta um som na conta: r, e, m, a, n, e, s, ẽ, t, e são dez.",
+   "B": "Certa. São 12 letras e 10 sons: \"sc\" vale um só /s/, e \"en\" vale uma só vogal nasal.",
+   "C": "Errada. Para dar 11 seria preciso contar \"sc\" como dois sons ou o \"n\" que só nasaliza a vogal.",
+   "D": "Errada. Doze é o número de letras, não de sons.",
+   "E": "Errada. Treze passa até do número de letras, que é 12."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-17": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. \"Embora\" indica concessão e mantém o contraste, sem mudança grave de sentido.",
+   "B": "Errada. \"Não obstante\" também indica concessão, com o mesmo valor de \"embora\".",
+   "C": "Certa. \"Porquanto\" significa \"porque\". A frase passa a dizer que a base funciona sem estudo por não ser possível medir o impacto, o que inverte a relação.",
+   "D": "Errada. \"Conquanto\" é sinônimo de \"embora\": mantém a concessão.",
+   "E": "Errada. \"Posto que\" tem, na norma culta, valor de \"embora\": também é concessão."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-18": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. \"Vermelho-sangue\" não varia, porque a cor termina com um substantivo. A forma está certa.",
+   "B": "Errada. Em \"verde-claros\", só o segundo adjetivo vai para o plural. A forma está certa.",
+   "C": "Errada. \"Azuis\" é o plural normal do adjetivo \"azul\".",
+   "D": "Errada. \"Laranja\" é substantivo usado como cor e não varia. A forma está certa.",
+   "E": "Certa. \"Rosa\", como nome de cor, vem de substantivo e não varia. O correto é \"foguetes rosa\"."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-19": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. \"Já que\" é conjunção causal. A pesca ser o principal sustento é o que fez o impacto ser enorme.",
+   "B": "Errada. Finalidade pediria \"para que\" ou \"a fim de que\".",
+   "C": "Errada. A explicativa costuma justificar uma ordem ou uma suposição, com \"pois\" ou \"porque\". Aqui há um fato que causa outro.",
+   "D": "Errada. Conclusão pediria \"portanto\" ou \"logo\".",
+   "E": "Errada. A consequência é o impacto enorme, que está na outra oração. O trecho com \"já que\" traz a causa."
+  }
+ },
+ "1285f2431b55-20": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. Com \"cerca de\", o verbo concorda com o número: \"cerca de 30 famílias estão ameaçadas\".",
+   "B": "Errada. O plural só começa no 2. Com 1,9%, o certo é \"está ameaçado\".",
+   "C": "Errada. \"Famílias\" é feminino: seria \"estão ameaçadas\".",
+   "D": "Certa. O verbo pode concordar com o número da fração. \"Um terço\" é singular e masculino: \"está ameaçado\".",
+   "E": "Errada. O plural é possível, mas teria de concordar com \"famílias\": \"estão ameaçadas\". No singular, \"está ameaçada\"."
+  }
+ },
+ "1285f2431b55-21": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. \"Que\" só vale como preposição em casos como \"tenho que sair\", no lugar de \"de\".",
+   "B": "Errada. O relativo retoma um termo anterior e pode virar \"o qual\". Aqui não há termo a retomar.",
+   "C": "Errada. A integrante só completa a oração anterior, como em \"sei que ele vem\". Para a banca, aqui o \"que\" introduz o motivo da desconfiança.",
+   "D": "Certa. \"É que\" equivale a \"é porque\": o rapaz diz o motivo de estar desconfiado. O \"que\" liga essa oração a uma principal que ficou subentendida.",
+   "E": "Errada. A coordenativa une orações independentes. Esta depende da ideia anterior: \"estou desconfiado porque...\"."
+  }
+ },
+ "1285f2431b55-22": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O rapaz fala a sério sobre sua desconfiança; o que se precisa saber não é uma ironia.",
+   "B": "Errada. A cena não basta: ela mostra só os dois conversando, sem explicar o problema dos gêmeos.",
+   "C": "Certa. É preciso usar o que se sabe do mundo: gêmeos costumam ter o mesmo pai. Se só um se parece com ele, surge a suspeita que faz rir.",
+   "D": "Errada. O quadrinho não cita nem depende de outro texto para ser entendido.",
+   "E": "Errada. O texto traz a fala, mas não explica por que ela é engraçada; essa parte vem do conhecimento do leitor."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-24": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. A III exagera: \"desconfiado\" pode se referir a muitas coisas, como dinheiro ou mentiras.",
+   "B": "Errada. A I e a II se confirmam nas falas dos dois quadrinhos.",
+   "C": "Certa. O mestre supõe que a mulher estaria fazendo algo escondido (I). A fala sobre só um dos gêmeos ser parecido revela a suspeita de traição (II). Já \"desconfiado\", sozinho, não obriga a pensar em sexo (III é falsa).",
+   "D": "Errada. A II está certa, e a III não: a palavra \"desconfiado\" tem sentido amplo.",
+   "E": "Errada. A I está certa: o mestre responde que ela está ocupada e \"não fez e nem vai fazer nada errado\"."
+  }
+ },
+ "1285f2431b55-25": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. A II não foi aceita: \"parecer\" é, em regra, verbo de ligação. Na tirinha, o verbo é outro, o pronominal \"parecer-se\". E a III está certa.",
+   "B": "Certa. \"Nem\" já significa \"e não\", então o \"e\" é dispensável (I). \"Mas\" mostra que o mestre discorda da desconfiança do rapaz (III). A II falha ao classificar \"parecer\", sem o pronome \"se\".",
+   "C": "Errada. A I está certa: \"não fez nem vai fazer nada errado\" mantém o sentido.",
+   "D": "Errada. A II não foi aceita, porque o verbo da tirinha é \"parecer-se\", com pronome, e não \"parecer\".",
+   "E": "Errada. Duas se sustentam: a troca de \"e nem\" por \"nem\" e a oposição marcada por \"mas\"."
+  }
+ },
+ "1285f2431b55-26": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A intertextualidade aparece na frase \"Penso, logo existo\", não nas máscaras.",
+   "B": "Errada. Informatividade é o grau de novidade do texto; as máscaras não servem para medir isso.",
+   "C": "Errada. Intencionalidade é o propósito de quem escreve; máscara e \"pandemia\" indicam o contexto.",
+   "D": "Certa. As máscaras e a palavra \"pandemia\" ligam a tirinha à situação em que ela foi feita: a pandemia de covid-19.",
+   "E": "Errada. Aceitabilidade é a disposição do leitor de receber o texto como coerente, e não um elemento desenhado na cena."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-27": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. As ovelhas da tirinha pensam e conversam; a graça está em trocar \"pensar\" por \"pastar\", não em negar o pensamento.",
+   "B": "Errada. Quem pergunta primeiro é a ovelha negra, e a branca responde; os papéis estão trocados.",
+   "C": "Errada. É a própria ovelha negra que sugere \"Penso, logo existo\".",
+   "D": "Errada. A fala mostra o que a ovelha branca pensa, sem dizer que todos devem pensar igual.",
+   "E": "Certa. Para uma ovelha, pastar é se alimentar. \"Pasto, logo existo\" reduz a existência ao necessário para sobreviver."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-28": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A I é falsa: \"você\" e \"também\" são oxítonas, e \"só\" é monossílabo tônico, que segue outra regra.",
+   "B": "Errada. A I é falsa, pois as regras de acento são diferentes, embora a III esteja certa.",
+   "C": "Certa. \"Só\" equivale a \"somente\" (advérbio). \"Numa frase\" completa o verbo \"pensa\", e \"nessa pandemia\" indica tempo.",
+   "D": "Errada. Nem todas: \"só\" não é acentuada pela regra das oxítonas.",
+   "E": "Errada. A II e a III estão corretas."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-29": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A I e a II estão corretas segundo a banca.",
+   "B": "Certa. \"Penso, logo existo?\" devolve outra pergunta em vez de responder (I); \"Não! Pasto, logo existo!\" responde e corrige (II).",
+   "C": "Errada. A III é falsa: para a banca, \"pasto\" ali só pode ser o verbo \"pastar\", sem duplo sentido.",
+   "D": "Errada. A II está certa, mas não há a ambiguidade que a III aponta.",
+   "E": "Errada. A III não se sustenta, então não são todas."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-30": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Ela pergunta se a outra também pensa assim; não diz que é o único pensamento possível.",
+   "B": "Errada. Nada na fala mostra que ela se ache errada.",
+   "C": "Errada. A pergunta é só para a outra ovelha, não uma regra para o mundo.",
+   "D": "Certa. O \"também\" revela que quem fala já pensa numa frase só e quer saber se a outra faz o mesmo.",
+   "E": "Errada. A fala não julga quem pensa diferente."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-31": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A nomeação é a forma mais comum de prover um cargo e está na lei.",
+   "B": "Certa. A transferência saiu da lista: esse item foi revogado pela Lei Complementar 84, de 2007.",
+   "C": "Errada. A promoção continua na lista de formas de provimento.",
+   "D": "Errada. A readaptação está na lista: é a mudança para um cargo compatível com uma limitação de saúde.",
+   "E": "Errada. A reversão está na lista: é a volta do aposentado à atividade."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-33": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A frase está de acordo com a regra: quem não é relator nem revisor avisa em voz alta na sessão, e isso vai para a ata.",
+   "B": "Errada. Está correto que o substituto preside o julgamento quando o Presidente é suspeito ou impedido.",
+   "C": "Errada. Está correto usar, no que couber, as regras da lei processual feitas para os juízes.",
+   "D": "Certa. É a frase incorreta: se o próprio desembargador reconhece a suspeição, não há o que julgar. O julgamento só cabe quando ela não é reconhecida.",
+   "E": "Errada. Está correto: o Presidente não pode relatar o próprio caso, e o Vice assume."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-37": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Segundo o gabarito, a I e a II estão corretas; a III cai porque a Constituição, no art. 94, pede mais de dez anos de atividade, não cinco.",
+   "B": "Errada. A III é falsa: o prazo para o quinto constitucional é de mais de dez anos.",
+   "C": "Errada. Inclui a III, que troca o tempo exigido de advogados e membros do Ministério Público.",
+   "D": "Errada. Não são todas, já que a III fala em cinco anos.",
+   "E": "Errada. A II repete a regra constitucional de acesso por antiguidade e merecimento, alternadamente, e está correta."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-38": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Na ausência do Corregedor, alguém precisa responder pelo cargo, e o Vice assume.",
+   "B": "Errada. Quem está impedido não pode atuar no caso, por isso o Vice o substitui.",
+   "C": "Errada. O Corregedor suspeito também não pode atuar, e a substituição é necessária.",
+   "D": "Certa. Representação não tira o Corregedor do cargo nem do caso, então não é hipótese de substituição.",
+   "E": "Errada. No afastamento o cargo fica sem titular em exercício, e o Vice o substitui."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-41": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a definição de Área de Proteção Ambiental no art. 15 da Lei 9.985/2000: área extensa, com ocupação humana, em que se organiza o uso.",
+   "B": "Errada. Essa é a Floresta Nacional, voltada ao uso múltiplo e sustentável da floresta.",
+   "C": "Errada. Essa é a Área de Relevante Interesse Ecológico: pequena e com pouca ou nenhuma ocupação.",
+   "D": "Errada. Essa é a Reserva Extrativista, usada por populações que vivem do extrativismo.",
+   "E": "Errada. Essa é a Reserva de Desenvolvimento Sustentável, que abriga populações tradicionais."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-42": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É o que diz o art. 4º do Código Florestal (Lei 12.651/2012): 30 metros para cursos d'água de menos de 10 metros de largura.",
+   "B": "Errada. Para rios de 10 a 50 metros de largura, a faixa é de 50 metros, não 60.",
+   "C": "Errada. A faixa de 100 metros vale para rios de 50 a 200 metros de largura, não a partir de 30.",
+   "D": "Errada. A faixa de 200 metros vale para rios de 200 a 600 metros de largura.",
+   "E": "Errada. Para rios com mais de 600 metros de largura, a faixa é de 500 metros."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-43": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A II também está certa: a Licença de Instalação autoriza a obra conforme os planos aprovados.",
+   "B": "Errada. A I também está certa: a Licença Prévia aprova o local e a viabilidade ambiental.",
+   "C": "Certa. A I e a II repetem a Resolução Conama 237/1997. A III distorce a Licença de Operação.",
+   "D": "Errada. A III é falsa: a Licença de Operação não é parcial nem temporária desse modo, e depende das licenças anteriores, não das posteriores.",
+   "E": "Errada. A II está certa, mas a III fala em \"licenças posteriores\", quando a operação vem depois da Prévia e da de Instalação."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-44": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. BR é Break, não Block (que é B), e C é Circle, não Chamfer (CHA).",
+   "B": "Errada. A é Arc; Array se chama com AR. ME é Measure, e C não é Copy (CO).",
+   "C": "Errada. BR não é Boundary (BO), e A não é Audit.",
+   "D": "Errada. Block é B, e Move é M; além disso, Break aparece ligado a C, que é Circle.",
+   "E": "Certa. BR é Break (quebrar), A é Arc (arco), ME é Measure (medir em intervalos) e C é Circle (círculo)."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-45": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Mirror espelha e Copy copia; nenhum dos dois define um arco.",
+   "B": "Errada. Start e Center fazem parte do comando, mas Cut serve para recortar.",
+   "C": "Errada. Point, Line e Erase criam ponto, criam linha e apagam.",
+   "D": "Errada. Block cria bloco, Extend estende e Fillet arredonda cantos; não é a sequência do comando de arco.",
+   "E": "Certa. Uma das opções do comando Arc é Start, Center, Angle: ponto inicial, centro e ângulo."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-46": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O levantamento de dados é informação de referência (grupo I), e não documento a apresentar.",
+   "B": "Certa. O programa de necessidades é referência, a metodologia empregada é informação a produzir, e o relatório é o documento a apresentar.",
+   "C": "Errada. Fotografias são documentos a apresentar, não informação técnica a produzir, e as características dos ambientes são de outra etapa.",
+   "D": "Errada. A sondagem do solo é levantamento feito antes, e não informação produzida no estudo de viabilidade.",
+   "E": "Errada. As soluções alternativas são produzidas no estudo, mas aparecem no lugar das referências."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-47": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. As funções e atividades de cada ambiente são o centro do programa de necessidades.",
+   "B": "Errada. Equipamentos e móveis definem o tamanho e os serviços dos ambientes, por isso entram no programa.",
+   "C": "Certa. É o item que não cabe: o levantamento topográfico e cadastral é feito antes, na etapa de levantamento de dados.",
+   "D": "Errada. As instalações especiais que cada ambiente exige fazem parte do programa.",
+   "E": "Errada. Os requisitos ambientais e níveis de desempenho também são definidos no programa."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-48": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Arestas visíveis usam linha contínua larga.",
+   "B": "Errada. Trajetórias usam linha de traço e ponto estreita.",
+   "C": "Errada. Linhas de centro usam traço e ponto, não tracejado.",
+   "D": "Errada. Eixos de simetria também usam traço e ponto.",
+   "E": "Certa. A linha tracejada mostra arestas e contornos que ficam escondidos na vista."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-49": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Falta solo para as plantas e falta impermeabilização para proteger a laje.",
+   "B": "Errada. Uma laje aberta e drenante deixaria a água passar para a estrutura.",
+   "C": "Errada. Não há solo, camada drenante nem manta impermeabilizante.",
+   "D": "Errada. Calhas e tubos levam a água embora, mas falta impermeabilizar a laje.",
+   "E": "Certa. De cima para baixo: plantas, solo, filtro que segura a terra, dreno que escoa a água, manta que protege e, por fim, a laje."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-50": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a exceção: insumos e serviços são custo direto da obra, sobre o qual o BDI é aplicado.",
+   "B": "Errada. A administração central é despesa indireta e entra no BDI.",
+   "C": "Errada. Para a banca, mobilização e desmobilização são exemplo de BDI. Vale saber que o TCU recomenda lançá-las como custo direto.",
+   "D": "Errada. Seguros e tributos são despesas indiretas do BDI.",
+   "E": "Errada. Tributos sobre o faturamento, como PIS e Cofins, entram no BDI."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-51": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O desenho lembra a arte árabe, mas isso é valor cultural, não eficiência energética.",
+   "B": "Errada. A questão pede uma solução ambiental da fachada, e não a origem dos trabalhadores.",
+   "C": "Errada. A fachada usa tecnologia moderna de metal e vidro, não técnica tradicional.",
+   "D": "Certa. Os painéis têm diafragmas, como os de uma câmera, que abrem e fecham para controlar a luz e o sol que entram.",
+   "E": "Errada. A reabilitação do entorno trata da cidade, não do revestimento da fachada."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-52": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Membranas flexíveis vibram e absorvem parte do som.",
+   "B": "Errada. A manta de poliuretano é porosa e absorve o som.",
+   "C": "Errada. A lã de vidro é fibrosa e serve para absorver.",
+   "D": "Errada. A lã de rocha também é absorvente.",
+   "E": "Certa. O vidro é liso, rígido e sem poros: devolve a maior parte do som ao ambiente."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-53": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Licenças são providências legais, não serviços executados na obra.",
+   "B": "Certa. Limpar o terreno e mover a terra são serviços feitos antes de levantar a construção.",
+   "C": "Errada. A desmobilização acontece no fim da obra.",
+   "D": "Errada. A execução da fundação já é etapa da própria construção.",
+   "E": "Errada. A instalação do canteiro é preliminar, mas o alvará é um documento, não um serviço."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-54": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A avaliação pós-ocupação só é feita depois que o prédio está em uso.",
+   "B": "Errada. O as built registra o que foi construído, ao final da obra.",
+   "C": "Certa. O memorial descreve como a obra será feita e com que materiais.",
+   "D": "Errada. Ensaios de corpos de prova são controle do concreto durante a obra.",
+   "E": "Errada. Medidas mitigadoras e compensatórias pertencem a estudos de impacto."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-55": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Marquise, beiral, vegetação e varanda fazem sombra na fachada. A edícula é uma pequena construção separada, nos fundos do lote.",
+   "B": "Errada. Inclui a edícula, que não protege a fachada, e deixa de fora a vegetação.",
+   "C": "Errada. Falta a vegetação, que também sombreia e refresca.",
+   "D": "Errada. Falta a varanda, que afasta o sol das paredes.",
+   "E": "Errada. A edícula (V) não é proteção de fachada."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-56": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Barrote é uma peça de madeira que sustenta piso ou forro.",
+   "B": "Errada. Mezanino é um piso intermediário dentro de um ambiente.",
+   "C": "Errada. Sótão é o espaço sob o telhado, sem relação obrigatória com a tubulação.",
+   "D": "Errada. Torre é uma construção alta, e não o conjunto de tubos.",
+   "E": "Certa. O barrilete reúne os tubos e registros que saem do reservatório e alimentam as colunas de água."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-57": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A tinta látex forma película e dificulta a saída da umidade da parede antiga.",
+   "B": "Certa. A pintura mineral, como a cal, é porosa: deixa a parede respirar e combina com a argamassa de cal.",
+   "C": "Errada. O esmalte sintético cria uma camada impermeável que prende a umidade e descasca.",
+   "D": "Errada. A cerâmica esmaltada fecha a parede e pode se soltar com a pressão da umidade e dos sais.",
+   "E": "Errada. O cimento é rígido e pouco permeável; não combina com a alvenaria de cal e piora o problema."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-58": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O plano de contingência é resposta ao risco já conhecido, e o orçamento não é técnica de identificação.",
+   "B": "Errada. Entrevistas são usadas, mas questionário quantitativo não está entre as técnicas clássicas.",
+   "C": "Errada. São técnicas de pesquisa social, não as apontadas pela gestão de projetos.",
+   "D": "Errada. O diagrama de causa e efeito serve, mas \"prototipagem de cenários\" não é técnica de identificação.",
+   "E": "Certa. Delphi (consulta anônima a especialistas) e brainstorming (chuva de ideias) são técnicas clássicas para levantar riscos."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-59": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O plano de gerenciamento do projeto é uma entrada para montar e conduzir a equipe.",
+   "B": "Errada. Fatores ambientais da instituição, como as pessoas disponíveis, são entrada desse processo.",
+   "C": "Errada. A designação de pessoal é uma saída: mostra quem foi alocado.",
+   "D": "Certa. É o item que não pertence ao tema: auditoria de qualidade é da gestão da qualidade, não da equipe.",
+   "E": "Errada. O calendário de recursos é uma saída: mostra quando cada pessoa está disponível."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-60": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A arquitetura paisagística está no art. 2º da lei como campo de atuação.",
+   "B": "Certa. A lei fala em \"Arquitetura de Interiores\". \"Decoração e Design\" não aparece entre os campos de atuação.",
+   "C": "Errada. A topografia está na lista de campos de atuação.",
+   "D": "Errada. O patrimônio histórico, cultural e artístico está na lista.",
+   "E": "Errada. O planejamento urbano e regional também está na lista."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-61": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Na antiga NBR 5413, tarefas com requisitos visuais normais, como escritórios, tinham 500, 750 e 1000 lux.",
+   "B": "Errada. Esses três valores não formam uma faixa da tabela da norma.",
+   "C": "Errada. A sequência não existe na tabela; 200 lux é de tarefas visuais simples ou de ambientes de passagem.",
+   "D": "Errada. Essa faixa é de locais de passagem e permanência curta.",
+   "E": "Errada. Valores baixos, de recintos não usados para trabalho contínuo."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-63": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. O pendural não descarrega peso no banzo inferior; ele trabalha puxado, e a linha fica pendurada nele.",
+   "B": "Errada. O apoio das mãos-francesas é no próprio pendural, não uma função dividida com o banzo.",
+   "C": "Errada. Curvar o banzo inferior seria um defeito; o pendural ajuda a evitar isso.",
+   "D": "Certa. A banca adota esta descrição: a peça vertical do centro recebe esforços do alto do telhado e se liga às mãos-francesas em sua base.",
+   "E": "Errada. Quem recebe o peso dos caibros e o leva às tesouras são as terças."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-64": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. 24 x 48 cm seria o dobro do valor certo; corresponde à escala 1/62,5.",
+   "B": "Certa. 15 m são 1.500 cm, e 1.500 ÷ 125 = 12 cm; 30 m são 3.000 cm, e 3.000 ÷ 125 = 24 cm.",
+   "C": "Errada. 6 x 12 cm seria o desenho na escala 1/250.",
+   "D": "Errada. A proporção se perdeu: o fundo deve medir o dobro da frente, e 48 não é o dobro de 36.",
+   "E": "Errada. 10 x 20 cm seria o desenho na escala 1/150."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-65": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A porta de abrir gira pela borda, com dobradiças no batente; aqui o eixo fica afastado dele.",
+   "B": "Errada. A basculante gira em eixo horizontal, comum em janelas.",
+   "C": "Errada. A de enrolar sobe e se recolhe em um tambor, sem arco no piso.",
+   "D": "Certa. A folha gira em um eixo vertical dentro do vão, e parte dela vai para cada lado, como mostram os dois arcos.",
+   "E": "Errada. A vai e vem gira pela borda e abre para os dois lados; o desenho mostra eixo afastado da borda."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-66": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O material padronizado trata da matéria-prima, e o espaço bem planejado trata do layout do canteiro.",
+   "B": "Errada. O almoxarifado só guarda o material; a frase fala da qualidade dele.",
+   "C": "Errada. Depósito e escritório são locais, não os dois fatores descritos.",
+   "D": "Errada. Eficiência energética não tem relação com material padronizado.",
+   "E": "Errada. Gestão de resíduos cuida das sobras, não da qualidade do que é usado."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-67": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A primeira frase cita montantes e OSB, que são do wood frame (3), não da alvenaria estrutural.",
+   "B": "Errada. O material metálico da quarta frase é que indica steel frame (5); a sequência o põe em primeiro.",
+   "C": "Certa. OSB com montantes é wood frame (3); blocos com função resistente, estrutural (2); vedação com vigas e pilares, convencional (1); metálico e seco, steel frame (5); moldes no local, parede de concreto (4).",
+   "D": "Errada. Alvenaria convencional não usa montantes nem OSB.",
+   "E": "Errada. Parede de concreto (4) é a dos moldes, que aparece na última frase."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-68": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. No mesmo dia o chapisco ainda não endureceu e pode se soltar.",
+   "B": "Errada. Um dia é pouco para o chapisco ganhar resistência.",
+   "C": "Errada. Dois dias ainda ficam abaixo do mínimo usual.",
+   "D": "Certa. A NBR 7200 indica 3 dias de idade do chapisco antes do emboço.",
+   "E": "Errada. Esperar 4 dias é possível, mas o mínimo pedido é 3."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-69": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. Varanda não é exigida, e o alojamento só é obrigatório quando há trabalhador alojado.",
+   "B": "Certa. Banheiro, vestiário e local para refeição são exigidos pela NR-18 nas áreas de vivência.",
+   "C": "Errada. Área de lazer só é exigida quando há trabalhadores alojados.",
+   "D": "Errada. Almoxarifado e depósito são áreas de apoio à produção, não de vivência.",
+   "E": "Errada. Escritório é área administrativa, e cozinha só é exigida quando se prepara comida no local."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-70": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. A I e a III repetem as condições gerais de medição. A II muda a regra, que fala em relatórios periódicos da contratada.",
+   "B": "Errada. A II não segue a regra: a medição se baseia em relatórios periódicos elaborados pela contratada.",
+   "C": "Errada. A I está certa, pois só se mede o que foi executado e aprovado, e a II não está.",
+   "D": "Errada. A III está certa, pois a medição deve seguir as planilhas do contrato, e a II não está.",
+   "E": "Errada. A I também está correta."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-71": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O custo direto da obra é a soma de todos os serviços; a frase trata de um único serviço.",
+   "B": "Certa. Insumos, coeficientes de consumo e produtividade formam a composição do custo unitário de um serviço.",
+   "C": "Errada. O BDI é a taxa de despesas indiretas e lucro, aplicada sobre o custo.",
+   "D": "Errada. O orçamento sintético lista serviços e preços, sem abrir os insumos de cada um.",
+   "E": "Errada. O cronograma mostra prazos e desembolsos."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-72": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. A TCPO é uma publicação com composições de preços, não um indicador regional de sindicato.",
+   "B": "Certa. O Custo Unitário Básico é calculado todo mês pelos Sinduscons em cada estado.",
+   "C": "Errada. O SINAPI é mantido pela Caixa e pelo IBGE e é a referência de obras públicas.",
+   "D": "Errada. A Curva ABC é um método para ordenar os itens por importância no custo.",
+   "E": "Errada. As tabelas das secretarias servem às obras públicas, não ao setor privado."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-73": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. PEI 0 é só para paredes; não aguenta pisada.",
+   "B": "Errada. PEI 2 é para pouco tráfego, como quartos e banheiros de casa.",
+   "C": "Errada. PEI 4 atende tráfego médio, como lojas pequenas e escritórios, abaixo do fluxo de um shopping.",
+   "D": "Certa. PEI 5 é a maior resistência ao desgaste, indicada para tráfego intenso de pessoas.",
+   "E": "Errada. A escala PEI vai de 0 a 5; não existe 7."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-74": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. A III também está certa: a medição deve seguir as planilhas do contrato.",
+   "B": "Errada. A II é falsa: a medição usa relatórios periódicos, não só um inicial e um final.",
+   "C": "Errada. A I também está certa: só se paga o que foi executado e aprovado.",
+   "D": "Certa. A I e a III são as regras gerais de medição; a II troca \"relatórios periódicos\" por \"inicial e final\".",
+   "E": "Errada. Inclui a II, que não corresponde à regra."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-75": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Materiais e sistemas construtivos são definidos mais adiante, nas etapas de projeto.",
+   "B": "Errada. A estimativa de custos depende de um projeto já esboçado.",
+   "C": "Certa. O programa mostra os ambientes, a relação entre eles e os fluxos, o que se faz com um organograma.",
+   "D": "Errada. O canteiro é assunto do planejamento da obra.",
+   "E": "Errada. Ambientes existentes são registrados no levantamento, antes do programa."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-76": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Com .43 m de verga, a janela teria só .47 m de altura e área menor que a exigida.",
+   "B": "Errada. Com .52 m, a janela teria .38 m de altura, insuficiente.",
+   "C": "Errada. O valor repete o da alternativa B e também deixa a janela pequena demais.",
+   "D": "Certa. Área: 2,35 × 5,15 = 12,10 m²; 1/8 dá 1,51 m². Com 2,35 m de largura, a janela precisa de 0,64 m de altura. Sobra 2,30 − 1,40 − 0,64 = 0,26 m.",
+   "E": "Errada. Com .38 m, a janela teria .52 m de altura e 1,22 m² de área, abaixo de 1,51 m²."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-77": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. O restauro busca recuperar o bem com respeito ao original, não atualizar a tecnologia.",
+   "B": "Certa. É a definição de retrofit na NBR 15575-1: atualizar o edifício com novas tecnologias e conceitos.",
+   "C": "Errada. \"Rearquitetura\" não é o termo definido nesse trecho da norma.",
+   "D": "Errada. Reabilitar é devolver condições de uso; a definição citada fala em incorporar novas tecnologias.",
+   "E": "Errada. Revitalização costuma tratar de áreas urbanas, para trazer de volta o uso e a vida."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-78": {
+  "resposta": "B",
+  "motivos": {
+   "A": "Errada. É vantagem real: as peças vêm de fábrica com medidas precisas.",
+   "B": "Certa. É a frase incorreta: o steel framing é leve, com perfis finos de aço. O baixo peso é justamente uma vantagem.",
+   "C": "Errada. É vantagem real: o aço galvanizado não é atacado por cupins e resiste ao tempo.",
+   "D": "Errada. É vantagem real: a montagem é seca e rápida.",
+   "E": "Errada. É vantagem real: o aço é reciclável e pode conter material reciclado."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-79": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Na NBR 9077, prédio de fácil propagação de fogo, com saída única e sem chuveiros automáticos, tem limite de 10 m.",
+   "B": "Errada. 20 m é o limite para esse tipo de prédio quando há mais de uma saída, ou para prédio melhor com saída única.",
+   "C": "Errada. 30 m exige prédio que dificulte a propagação do fogo ou mais saídas.",
+   "D": "Errada. 40 m é para situações bem mais seguras, com mais de uma saída ou melhor construção.",
+   "E": "Errada. 50 m não vale para estrutura combustível com uma só saída."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-80": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. É um princípio válido: a vegetação refresca e sombreia.",
+   "B": "Errada. É um princípio válido: \"construir frondoso\" é criar sombra, como uma árvore.",
+   "C": "Certa. É a exceção: em clima quente, as janelas devem ser protegidas do sol, não expostas.",
+   "D": "Errada. É um princípio válido: muros vazados deixam o vento passar.",
+   "E": "Errada. É um princípio válido: paredes recuadas ficam na sombra. Esses conselhos são do \"Roteiro para construir no Nordeste\", de Armando de Holanda."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-81": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. Na NBR 5665, os percentuais mínimos de população a transportar em 5 minutos vão até 20%, caso das escolas.",
+   "B": "Errada. 25% passa do maior valor da tabela da norma.",
+   "C": "Errada. 30% não aparece na tabela.",
+   "D": "Errada. 35% está muito acima do que a norma pede.",
+   "E": "Errada. 40% é o dobro do maior valor da tabela."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-82": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. No telhado, o condensador esquenta o forro, pesa sobre a madeira antiga e dificulta a manutenção.",
+   "B": "Errada. Em um buraco, o aparelho não troca calor direito e pode acumular água.",
+   "C": "Errada. Prender nas paredes fura o bem tombado e estraga a fachada.",
+   "D": "Certa. O sistema VRF permite linhas longas, então os condensadores ficam longe do prédio, no piso, sem tocar nem esconder a construção.",
+   "E": "Errada. Encostado na fachada, o aparelho atrapalha a vista e joga calor e umidade na parede."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-83": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O símbolo 1, todo preto e dentro da parede, é quadro parcial embutido, não geral aparente.",
+   "B": "Errada. O 1 está entre os trechos da parede (embutido), e o 2 está sobre ela (aparente).",
+   "C": "Certa. Todo preto é quadro parcial; meio preto é quadro geral. Dentro da parede é embutido; sobre a parede é aparente.",
+   "D": "Errada. O 2 e o 3 estão trocados: o 2 fica sobre a parede e o 3 fica dentro dela.",
+   "E": "Errada. O 1 é parcial, pois está todo preenchido, e o 3 é geral, pois tem só metade preenchida."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-84": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. .70 m é altura de mesa; na pia, obrigaria a pessoa a se curvar.",
+   "B": "Errada. 1.20 m é alto demais para lavar e cortar.",
+   "C": "Errada. 1.15 m se aproxima de balcão para apoiar os braços, não de bancada de trabalho.",
+   "D": "Certa. Cerca de .90 m deixa os braços dobrados em posição confortável para quem trabalha em pé.",
+   "E": "Errada. 1.25 m deixaria os ombros erguidos o tempo todo."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-85": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Refluxo é a volta da água ou do esgoto no sentido contrário.",
+   "B": "Errada. Recalque é o bombeamento da água para um ponto mais alto.",
+   "C": "Certa. No golpe de aríete, a água para de repente, como ao fechar uma válvula rápido, e a pressão sobe de uma vez.",
+   "D": "Errada. Perda de carga é a queda de pressão pelo atrito no caminho, gradual.",
+   "E": "Errada. Vasos comunicantes descrevem líquidos em repouso no mesmo nível."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-86": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. O tubulão é fundação profunda, com fuste escavado.",
+   "B": "Errada. O caixão também é fundação profunda.",
+   "C": "Certa. A sapata isolada fica perto da superfície e espalha a carga do pilar no solo.",
+   "D": "Errada. A hélice contínua é uma estaca, portanto profunda.",
+   "E": "Errada. A estaca injetada também é profunda."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-88": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. É a definição de projeto: esforço único, com escopo, prazo e custo limitados, para chegar a um objetivo.",
+   "B": "Errada. Programa é um grupo de projetos ligados entre si.",
+   "C": "Errada. Processo é um conjunto de atividades que se repete.",
+   "D": "Errada. Operação é trabalho contínuo e repetitivo, sem fim marcado.",
+   "E": "Errada. Portfólio é o conjunto de projetos e programas de uma organização."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-90": {
+  "resposta": "D",
+  "motivos": {
+   "A": "Errada. Na NBR 9077, essa condição (material incombustível) é a das escadas enclausuradas, não a das que ficam em espaço aberto.",
+   "B": "Errada. A resistência ao fogo de 2 horas nos elementos estruturais é pedida para as escadas não enclausuradas.",
+   "C": "Errada. É o contrário: os pisos não podem ser de material que espalhe a chama com facilidade.",
+   "D": "Certa. Os lados abertos da escada precisam de guardas, para ninguém cair.",
+   "E": "Errada. O corrimão é obrigatório, justamente para ajudar na saída segura."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-91": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. Planejar só durante a obra gera desperdício, e madeira deve vir de fonte certificada ou de reflorestamento.",
+   "B": "Errada. O descarte só no final não é boa prática: o resíduo deve ser separado e reaproveitado ao longo da obra.",
+   "C": "Errada. Energia não renovável vai contra a sustentabilidade.",
+   "D": "Errada. O ideal é aproveitar luz e ventilação naturais, não as artificiais.",
+   "E": "Certa. Gastar menos energia e aproveitar sol, vento e chuva são práticas sustentáveis."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-92": {
+  "resposta": "A",
+  "motivos": {
+   "A": "Certa. O art. 3º da Resolução Conama 237/1997 exige EIA/RIMA para obras com risco de degradação significativa.",
+   "B": "Errada. \"EVA\" não é o estudo que a resolução exige para esse caso.",
+   "C": "Errada. O RAS é mais simples, para empreendimentos de menor impacto.",
+   "D": "Errada. O RAP é um estudo preliminar, usado por alguns estados, e não substitui o EIA/RIMA.",
+   "E": "Errada. O EIV vem do Estatuto da Cidade e avalia efeitos na vizinhança."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-93": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. O mínimo .20 é menor do que o recomendado.",
+   "B": "Errada. A faixa começa e termina acima do recomendado para piso liso.",
+   "C": "Errada. O mínimo está certo, mas .45 passa do limite.",
+   "D": "Errada. O máximo está certo, mas .20 fica abaixo do mínimo.",
+   "E": "Certa. Com o entorno liso, a sinalização direcional deve ter entre .25 e .40 m de largura."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-94": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. 1.50 m aparece no giro de 180° e no de 360°, não no de 90°.",
+   "B": "Errada. 1.60 m é mais do que o mínimo para 90°.",
+   "C": "Certa. Para girar 90° sem deslocamento, a norma pede um espaço de 1.20 m por 1.20 m.",
+   "D": "Errada. 1.30 m não é a medida da norma.",
+   "E": "Errada. 1.10 m não basta para a cadeira girar."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-96": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A primeira hachura lembra um taco, mas linhas paralelas não representam fiação elétrica.",
+   "B": "Errada. Piso tátil e linha férrea têm desenhos próprios, diferentes desses.",
+   "C": "Errada. Via, linha de alta tensão e ferrovia são símbolos de mapa, não hachuras de material.",
+   "D": "Errada. Nenhuma das três faixas corresponde a calçada, gesso ou desnível.",
+   "E": "Certa. O trançado em diagonal é terra, as linhas horizontais são aterro e os traços curtos e longos alternados são talude em vista."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-97": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A diferença de medida pode ser vista ao comparar a planta com o imóvel.",
+   "B": "Errada. Desnível e rejunte torto são vícios aparentes, visíveis na entrega.",
+   "C": "Errada. A pintura ressecada é desgaste visível.",
+   "D": "Errada. Vidro trincado se percebe a olho nu.",
+   "E": "Certa. A infiltração pode ficar escondida e só aparecer depois. Vício redibitório é o defeito oculto que prejudica o uso ou o valor do bem."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-98": {
+  "resposta": "E",
+  "motivos": {
+   "A": "Errada. A localização das espécies é necessária, mas não basta para executar o plantio.",
+   "B": "Errada. Faltam a localização das espécies e o tratamento do solo.",
+   "C": "Errada. Falta a tabela de espécies, com nomes, quantidades e espaçamento.",
+   "D": "Errada. Falta a localização das espécies no desenho.",
+   "E": "Certa. Os quatro itens são necessários: onde plantar, o que plantar, como preparar o solo e como deve ser a muda."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-99": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. Eficiência energética não é princípio do desenho universal.",
+   "B": "Errada. \"Comunicação lógica\" não é um dos princípios da norma.",
+   "C": "Certa. Uso equiparável, uso flexível e uso simples e intuitivo são três dos sete princípios.",
+   "D": "Errada. Design paramétrico é técnica de projeto por computador, não princípio de acessibilidade.",
+   "E": "Errada. Prototipagem não faz parte dos princípios."
+  },
+  "em": "2026-12-29"
+ },
+ "1285f2431b55-100": {
+  "resposta": "C",
+  "motivos": {
+   "A": "Errada. A lei pede capacidade civil e diploma de graduação em Arquitetura e Urbanismo, sem teste de aptidão.",
+   "B": "Errada. A interrupção do registro é uma opção do profissional que não está atuando, não uma obrigação.",
+   "C": "Certa. É o que diz a lei: a carteira tem fé pública e vale como identidade civil para todos os fins legais.",
+   "D": "Errada. O registro habilita para todo o território nacional, mas não para o exterior.",
+   "E": "Errada. O acervo técnico é propriedade do profissional, não do CAU."
+  },
+  "em": "2026-12-29"
+ }
+}
