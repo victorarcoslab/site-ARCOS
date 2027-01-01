@@ -15,7 +15,8 @@ psql(readFileSync('supabase/migrations/20261230000100_premium.sql','utf8'))
 
 const people={ana:'00000000-0000-4000-8000-000000000001',bia:'00000000-0000-4000-8000-000000000002',caio:'00000000-0000-4000-8000-000000000003',davi:'00000000-0000-4000-8000-000000000004'}
 for(const id of Object.values(people))psql(`INSERT INTO auth.users VALUES('${id}')`)
-const env={SUPABASE_URL:'https://banco.invalid',SUPABASE_SECRET_KEYS:'{"default":"sb_secret_teste"}',ASAAS_API_KEY:'chave-teste',ASAAS_WEBHOOK_TOKEN:'t'.repeat(40)}
+const env={SUPABASE_URL:'https://banco.invalid',SUPABASE_SECRET_KEYS:'{"default":"sb_secret_teste"}',ASAAS_API_KEY:'chave-teste'}
+const hooks=[]
 
 const links={},subs={},charges={}
 let serial=0,asaasDown=false,created=[]
@@ -36,7 +37,15 @@ globalThis.fetch=async(url,o={})=>{
  assert.equal(o.headers.access_token,'chave-teste')
  if(asaasDown)return json({},503)
  const [,,kind,id]=url.pathname.split('/')
+ if(kind==='myAccount')return json({email:'conta@asaas.invalid'})
+ if(kind==='webhooks'){
+  if(o.method==='GET')return json({data:hooks.map(({authToken,...h})=>h)})
+  const body=JSON.parse(o.body)
+  if(o.method==='POST'){assert.ok(body.email&&body.url);hooks.push({id:'hook'+ ++serial,...body});return json(hooks.at(-1))}
+  return json(Object.assign(hooks.find(h=>h.id===id),body))
+ }
  if(kind==='paymentLinks'&&o.method==='POST'){
+  assert.equal(hooks.length,1)
   const body=JSON.parse(o.body),link={id:'link'+ ++serial,url:'https://sandbox.asaas.com/c/'+serial,deleted:false}
   links[link.id]=link;created.push(body);return json(link)
  }
@@ -52,7 +61,7 @@ const call=async(who,acao,origin='https://arcoslab.com')=>{
  const answer=await assinatura(new Request('https://f.invalid',{method:'POST',headers:{Origin:origin,Authorization:'Bearer '+who},body:JSON.stringify({acao})}),env)
  return {status:answer.status,...await answer.json()}
 }
-const warn=async(body,token=env.ASAAS_WEBHOOK_TOKEN)=>(await webhook(new Request('https://f.invalid',{method:'POST',headers:{'asaas-access-token':token},body:JSON.stringify(body)}),env)).status
+const warn=async(body,token=hooks[0].authToken)=>(await webhook(new Request('https://f.invalid',{method:'POST',headers:{'asaas-access-token':token},body:JSON.stringify(body)}),env)).status
 const date=days=>psql(`SELECT (now() AT TIME ZONE 'America/Sao_Paulo')::date+(${days})`)
 const linkOf=who=>psql(`SELECT link_id FROM assinaturas WHERE aluno='${people[who]}' AND encerrada_em IS NULL`)
 const premium=who=>psql(`SELECT eh_premium('${people[who]}')`)==='t'
@@ -73,6 +82,12 @@ assert.equal((await call('ana','xyz')).status,400)
 psql('UPDATE premium_ajustes SET ligado=true')
 
 // Subscribe, pay by Pix, repeated and late notices.
+// The first subscription registers the notice. A paused queue or a changed key is repaired in the same webhook.
+const {url:hookUrl,authToken}=(await call('davi','assinar'),hooks[0])
+assert.equal(hookUrl,'https://banco.invalid/functions/v1/asaas-webhook');assert.match(authToken,/^[0-9a-f]{64}$/)
+Object.assign(hooks[0],{interrupted:true});await call('davi','recomecar');assert.equal(hooks[0].interrupted,false)
+Object.assign(hooks[0],{name:'Arcos Lab antigo',authToken:'x'});await call('davi','recomecar');assert.equal(hooks[0].authToken,authToken)
+await call('davi','cancelar');psql('DELETE FROM assinaturas');created=[]
 const [one,two]=await Promise.all([call('ana','assinar'),call('ana','assinar')])
 assert.equal(one.url,two.url);assert.equal(Object.values(links).filter(l=>!l.deleted).length,1)
 assert.deepEqual([created[0].value,created[0].billingType,created[0].chargeType,created[0].limit],[39.9,'UNDEFINED','RECURRENT',1])
@@ -90,7 +105,7 @@ assert.equal(psql('SELECT count(*) FROM pagamentos'),'1')
 
 // Token and unknown charges.
 assert.equal(await warn({payment:{id:first.id}},'errado'),401)
-assert.equal((await webhook(new Request('https://f.invalid',{method:'POST',headers:{'asaas-access-token':''},body:'{}'}),{...env,ASAAS_WEBHOOK_TOKEN:''})).status,401)
+assert.equal((await webhook(new Request('https://f.invalid',{method:'POST',headers:{'asaas-access-token':''},body:'{}'}),{...env,ASAAS_API_KEY:''})).status,401)
 charges.pay_other={id:'pay_other',status:'RECEIVED',value:10,dueDate:date(0)}
 assert.equal(await warn({payment:{id:'pay_other'}}),200);assert.equal(await warn({payment:{id:'pay_none'}}),200);assert.equal(await warn({payment:{id:'../x'}}),200)
 
