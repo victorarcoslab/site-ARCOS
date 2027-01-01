@@ -726,7 +726,7 @@ body:has(#vest:not([hidden]) .vNative) #dgFaixa{display:none}
 <p>Informar cotas é opcional e não muda seu acesso às questões. Essas respostas podem revelar raça, deficiência ou renda. Por isso, só são guardadas com a sua autorização, separadas do histórico de estudo, para adaptar o conteúdo às vagas reservadas. Outros alunos não têm acesso. Você pode mudar ou apagar as respostas em “Sua conta”, e elas também são apagadas quando a conta é excluída.</p>
 <p>Usamos armazenamento local e dados de sessão para manter a conta e salvar o progresso. A hospedagem e o serviço de autenticação podem processar endereço IP, horários e dados técnicos de requisições para operar o site, limitar tentativas e investigar falhas. A Cloudflare serve as páginas e verifica se o acesso é humano. O Supabase guarda as contas e o progresso. O Resend entrega os e-mails. O leitor de PDF pode consultar o CDN do Cloudflare e os sites das bancas. Esses fornecedores podem processar dados fora do Brasil.</p>
 <p>Os registros da conta são mantidos enquanto a conta estiver ativa. Para encerrar a conta, solicite a exclusão pelo e-mail acima. Podemos precisar manter registros específicos para cumprir obrigações legais ou proteger direitos. Para remover o histórico de visitante, limpe os dados deste site no navegador. Isso também pode apagar arquivos e progresso sem cópia.</p>
-<p>No diagnóstico, você informa objetivo, rotina, dificuldades e notas anteriores para receber um plano de estudo. A cota é opcional e serve só para lembrar você das vagas reservadas. Com uma conta, essas respostas e a prova que você escolhe são enviadas ao Supabase e ficam na sua conta, para aparecer nos seus aparelhos. Como visitante, ficam só neste navegador. Você pode mudar ou apagar tudo na tela do diagnóstico.</p>
+<p>No diagnóstico, você informa objetivo, rotina, dificuldades e notas anteriores para receber um plano de estudo. A cota é opcional e serve só para lembrar você das vagas reservadas. Com uma conta, essas respostas, a prova que você escolhe, a prova diagnóstica e os simulados são enviados ao Supabase e ficam na sua conta, para aparecer em todos os seus aparelhos. Como visitante, ficam só neste navegador. Você pode mudar ou apagar tudo na tela do diagnóstico.</p>
 <p>Em Minha área, medimos por quanto tempo você fica com uma questão ou lição aberta para mostrar suas horas de estudo. Com uma conta, essas horas ficam na sua conta. Como visitante, ficam só neste navegador.</p>
 <p>Na prova diagnóstica gratuita e no simulado de sábado, guardamos a prova escolhida, as respostas e o resultado neste navegador. As respostas também entram no seu histórico de estudos.</p>
 <h3>Termos de uso</h3><p>O acesso de teste é gratuito. Use uma conta pessoal e mantenha os dados de acesso em sigilo. Se você é menor de idade, use o serviço com orientação do responsável. Não tente acessar dados de terceiros, automatizar cadastros ou redistribuir o acervo.</p>
@@ -949,7 +949,7 @@ body:has(#vest:not([hidden]) .vNative) #dgFaixa{display:none}
 <script src="/questao.js"></script><script src="/diagnostico.js"></script><script src="/gratis.js"></script><script src="/prova.js"></script><script src="/pessoal.js"></script><script src="/simulado.js"></script><script>
 const appService=['https://arcoslab.com','https://www.arcoslab.com'].includes(location.origin)?'https://arcoslab.netlify.app':''
 let account=null,authMode='login',authWorking=false,activeSync=null,syncTimer=null,booting=true
-const changes=new Set(),cloudKey=k=>/^(?:arcosProvas1-(?:livre|[0-5])|arcosDailyPlan|arcosLastTrack|arcosRetomar|arcosDiagnostico|arcosTempo|arcosProva)$/.test(k)
+const changes=new Set(),cloudKey=k=>/^(?:arcosProvas1-(?:livre|[0-5])|arcosDailyPlan|arcosLastTrack|arcosRetomar|arcosDiagnostico|arcosTempo|arcosProva|arcosSimulado|arcosProvaGratis|arcosCincoDoDia)$/.test(k)
 const profileStore={
  getItem(k){if(!account)return localStorage.getItem(k);if(cloudKey(k))return account.values[k]??null;return localStorage.getItem('perfil@'+account.id+':'+k)},
  setItem(k,v){
@@ -995,12 +995,21 @@ function mergeHistory(base,local){
  }
  return JSON.stringify({...a,...b,q,log,days:{...a.days,...b.days},study,...(a.vest||b.vest?{vest:combineVest(a.vest,b.vest)}:{})})
 }
+// Junta o que dois aparelhos gravaram no mesmo campo. Sem regra própria, vale o mais recente, que é b.
+function mergeValue(k,a,b){
+ if(!a)return b
+ if(k.startsWith('arcosProvas1-'))return mergeHistory(a,b)
+ if(k==='arcosTempo')return apUnir(a,b)
+ if(k==='arcosSimulado')return smUnir(a,b)
+ if(k==='arcosProvaGratis')return pgUnir(a,b)
+ return b
+}
 function mergeCloud(remote){
  if(!remote||remote.id!==account.id)throw Error('A sessão mudou. Recarregue a página.')
  const both={...remote.values}
  for(const k of changes){
   const mine=account.values[k]
-  both[k]=k.startsWith('arcosProvas1-')&&both[k]?mergeHistory(both[k],mine):k==='arcosTempo'?apUnir(both[k],mine):mine
+  both[k]=mergeValue(k,both[k],mine)
  }
  account.values=both;account.version=remote.version
  if(key&&cloudKey(key)&&both[key]&&db){
@@ -1054,6 +1063,7 @@ function guestRecords(){
   if(goals)out.arcosDailyPlan=goals
   const tempo=localStorage.getItem('arcosTempo')
   if(tempo)out.arcosTempo=tempo
+  for(const k of ['arcosSimulado','arcosProvaGratis']){const v=localStorage.getItem(k);if(v)out[k]=v}
  }catch{}
  return out
 }
@@ -1215,6 +1225,8 @@ function accountDialog(mode='login'){
 function finishAccess(){
  updateTicket('')
  try{localStorage.setItem('arcosSessionChange',String(Date.now()))}catch{}
+ // O visitante cai em #escolher-prova. Quem entra com prova salva na conta deve abrir a própria prova.
+ if(location.hash==='#escolher-prova')history.replaceState(null,'',location.pathname+location.search)
  location.reload()
 }
 function closeAccount(){
@@ -1376,10 +1388,9 @@ async function importGuest(){
  const input=guestRecords()
  if(!confirm('Confirmo que o histórico de visitante deste navegador é meu e quero copiá-lo para '+account.user+'.'))return
  for(const [k,s] of Object.entries(input)){
-  if(k==='arcosTempo'){profileStore.setItem(k,apUnir(profileStore.getItem(k),s));continue}
   const saved=account.values[k]
   if(k==='arcosDailyPlan'&&saved)continue
-  profileStore.setItem(k,saved?mergeHistory(saved,s):s)
+  profileStore.setItem(k,mergeValue(k,saved,s))
  }
  await refreshAccount()
 }
@@ -1441,7 +1452,7 @@ async function loadAccount(){
    const pending=JSON.parse(sessionStorage.getItem('arcos-fila-'+result.id)||'{}')
    for(const [k,v] of Object.entries(pending))if(cloudKey(k)){
     const old=account.values[k]
-    profileStore.setItem(k,old&&k.startsWith('arcosProvas1-')?mergeHistory(old,v):v)
+    profileStore.setItem(k,mergeValue(k,old,v))
    }
   }
  }catch{warning=true}

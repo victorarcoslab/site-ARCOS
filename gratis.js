@@ -73,6 +73,16 @@ function pgSortear(itens,total,grau){
 /* Dados salvos */
 function pgLerJson(k){try{return JSON.parse(profileStore.getItem(k))}catch{return null}}
 function pgLer(){const v=pgLerJson(pgChave);return v?.versao===1&&Array.isArray(v.itens)&&v.itens.length?v:null}
+/* Junta a prova diagnóstica de dois aparelhos: a iniciada por último vale; na mesma prova, a entregue vale e as respostas da aberta se somam. */
+function pgUnir(a,b){
+ const ler=t=>{try{const v=JSON.parse(t);if(v?.versao===1&&Array.isArray(v.itens))return v}catch{}return null}
+ const x=ler(a),y=ler(b)
+ if(!x||!y)return x?a:b
+ if(x.id!==y.id)return x.inicio>y.inicio?a:b
+ if(x.fim||y.fim)return y.fim?b:a
+ const ja=new Map(x.itens.map(i=>[i.id,i]))
+ return JSON.stringify({...x,...y,itens:y.itens.map(i=>({...ja.get(i.id),...i}))})
+}
 function pgGravar(){try{profileStore.setItem(pgChave,JSON.stringify(pg));return true}catch{return false}}
 function pgAcertos(d){return d.itens.filter(i=>i.ok).length}
 function pgGrupos(d){

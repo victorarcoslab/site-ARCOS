@@ -6,7 +6,7 @@ A montagem recusa chave secreta e para se faltar o Turnstile. Com `ARCOS_NUVEM_U
 
 ## No projeto do Supabase
 
-1. As migrações de `20261229000100` a `20261229000600` já foram aplicadas no projeto Arcos Lab em 28/12/2026. A migração `20261228000100_arcos_private.sql` era do servidor antigo e não é usada aqui.
+1. As migrações de `20261229000100` a `20261229000600` foram aplicadas no projeto Arcos Lab em 28/12/2026 e a `20270101000100`, em 01/01/2027. A migração `20261228000100_arcos_private.sql` era do servidor antigo e não é usada aqui.
 2. Authentication: e-mail com confirmação, senha de no mínimo 12 caracteres, entrada anônima desligada.
 3. Site URL `https://arcoslab.com/`. Em Redirect URLs, incluir a prévia com a barra final.
 4. SMTP próprio. Sem ele, o Supabase só envia para a equipe do projeto. Desligar o rastreamento de cliques no provedor.

@@ -20,6 +20,20 @@ function smLer(){
  return {versao:1,feitos:{},cursos:{}}
 }
 function smGravar(v){try{profileStore.setItem(smChave,JSON.stringify(v));return true}catch{return false}}
+/* Junta os simulados de dois aparelhos: prova entregue vale sobre a aberta, e as respostas da aberta se somam. */
+function smUnir(a,b){
+ const ler=t=>{try{const v=JSON.parse(t);if(v?.versao===1&&v.feitos)return v}catch{}return null}
+ const x=ler(a),y=ler(b)
+ if(!x||!y)return x?a:b
+ const feitos={...x.feitos}
+ for(const [k,f] of Object.entries(y.feitos)){
+  const e=feitos[k]
+  if(!e)feitos[k]=f
+  else if(e.fim||f.fim)feitos[k]=!f.fim||e.fim&&e.fim<=f.fim?e:f
+  else feitos[k]={...e,...f,inicio:Math.min(e.inicio,f.inicio),resp:{...e.resp,...f.resp}}
+ }
+ return JSON.stringify({...x,...y,feitos,cursos:{...x.cursos,...y.cursos}})
+}
 async function smCarregar(){
  const ler=async nome=>{const r=await fetch('/simulado/'+nome+'.json',{signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error();return r.json()}
  if(!smDados||!smCortes)[smDados,smCortes]=await Promise.all([ler('semanas'),ler('cortes')])
