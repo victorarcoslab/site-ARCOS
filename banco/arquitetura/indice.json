@@ -17,7 +17,8 @@
     "000015.json",
     "000016.json",
     "000017.json",
-    "000018.json"
+    "000018.json",
+    "000019.json"
   ],
   "ids": [
     "fgv-cmsp-2024-arquitetura-t1-56",
@@ -170,7 +171,16 @@
     "cebraspe-fub-2025-088-002-01-97",
     "cebraspe-fub-2025-088-002-01-99",
     "cebraspe-fub-2025-088-002-01-100",
-    "cebraspe-fub-2025-088-002-01-101"
+    "cebraspe-fub-2025-088-002-01-101",
+    "cebraspe-fub-2025-088-002-01-102",
+    "cebraspe-fub-2025-088-002-01-103",
+    "cebraspe-fub-2025-088-002-01-104",
+    "cebraspe-fub-2025-088-002-01-105",
+    "cebraspe-fub-2025-088-002-01-106",
+    "cebraspe-fub-2025-088-002-01-108",
+    "cebraspe-fub-2025-088-002-01-109",
+    "cebraspe-fub-2025-088-002-01-110",
+    "cebraspe-fub-2025-088-002-01-111"
   ],
   "pendencias": [
     {
@@ -1425,6 +1435,65 @@
       ],
       "treino": false,
       "motivo": "Definitivo C. A redação permite tanto a leitura do rol geral quanto a de conteúdo obrigatório em todos os casos. O art. 18, § 2º, admite omissão justificada dos requisitos do inciso III, mas não das justificativas do inciso VIII."
+    },
+    {
+      "banca": "Cebraspe",
+      "instituicao": "Fundação Universidade de Brasília",
+      "ano": 2025,
+      "edital": "Edital nº 1 – FUB, de 03/04/2025",
+      "cargo": "Cargo 2 · Arquiteto e Urbanista",
+      "dataAplicacao": "2025-06-29",
+      "caderno": "088_FUB_002_01",
+      "prova": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_002_01.pdf",
+      "gabarito": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Gab_Definitivo_088_FUB_002_01.pdf",
+      "edicao": "2025",
+      "etapa": "Objetiva · P2 · 29/06/2025",
+      "turno": "manhã",
+      "idioma": "pt-BR",
+      "bloco": "Conhecimentos específicos",
+      "orgao": "Fundação Universidade de Brasília",
+      "municipio": null,
+      "uf": "DF",
+      "urlEdital": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Ed_1_FUB_25_abertura.pdf",
+      "urlHorarios": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/Ed_2_FUB_25_locais_horarios.html",
+      "urlConcurso": "https://www.cebraspe.org.br/concursos/fub_25",
+      "paginaGabarito": 1,
+      "tipoGabarito": "definitivo",
+      "procedencia": "Cebraspe · FUB · cargo 2 · 088_FUB_002_01, sem cor indicada. Edital nº 1, itens 1.3 e 1.3.1, indica o Distrito Federal, sem município específico. Edital nº 2, nível superior, início às 8h30. No PDF do gabarito, vale o quadro identificado como definitivo, conferido com as justificativas de recursos.",
+      "urlRecursos": "https://cdn.cebraspe.org.br/concursos/fub_25/arquivos/FUB_25_Justificativas_de_altera%C3%A7%C3%B5es_de_gabarito.pdf",
+      "id": "cebraspe-fub-2025-088-002-01-107",
+      "idCanonico": "cebraspe-fub-2025-arquitetura-fiscalizacao-interlocucao-mediacao",
+      "area": "arquitetura",
+      "areasCompativeis": [
+        "arquitetura"
+      ],
+      "compartilhada": false,
+      "equivalencias": [],
+      "numero": 107,
+      "pagina": 3,
+      "referenciaOriginal": "https://cdn.cebraspe.org.br/concursos/FUB_25/arquivos/088_FUB_002_01.pdf#page=3",
+      "disciplina": "Fiscalização de obras e serviços de engenharia",
+      "assunto": "Gestão contratual",
+      "subassunto": "Interlocução técnica e mediação formal",
+      "formato": "certo/errado",
+      "correta": "C",
+      "status": "pendente",
+      "origemComentarios": "Arcos Lab · comentário editorial",
+      "conferidoEm": "2027-01-01",
+      "comentarios": {
+        "C": "O definitivo admite a leitura de interlocução cotidiana. O fiscal confere medições, qualidade e avanço físico, notifica a contratada e comunica ao gestor desvios que afetem pagamento ou prazo.",
+        "E": "A leitura de mediação formal torna a frase problemática. O fiscal representa a Administração e pode determinar correções. A mediação de controvérsias pressupõe terceiro imparcial. Essa distinção explica a ressalva editorial ao gabarito C."
+      },
+      "norma": "Lei nº 14.133/2021, arts. 117 e 151. Lei nº 13.140/2015, art. 1º, parágrafo único. Decreto nº 11.246/2022, arts. 19, II, e 22, II a VI.",
+      "edicaoNorma": "Redação vigente em 29/06/2025 dos dispositivos indicados.",
+      "mudancasPosteriores": "O Decreto nº 13.031/2026 alterou o Decreto nº 11.246/2022, incluindo a gestão setorial. As atribuições do fiscal técnico aqui citadas permanecem.",
+      "fontesTecnicas": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+        "https://planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d11246.htm",
+        "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13140.htm"
+      ],
+      "treino": false,
+      "motivo": "Definitivo C. A expressão “mediadora” permite duas leituras com resultados distintos. A interlocução técnica integra a fiscalização. Já a mediação formal exige imparcialidade de terceiro. Manter fora do treino até revisão."
     }
   ],
   "retomada": {
@@ -1453,11 +1522,11 @@
     "tipoGabarito": "definitivo",
     "procedencia": "Cebraspe · FUB · cargo 2 · 088_FUB_002_01, sem cor indicada. Edital nº 1, itens 1.3 e 1.3.1, indica o Distrito Federal, sem município específico. Edital nº 2, nível superior, início às 8h30. No PDF do gabarito, vale o quadro identificado como definitivo, conferido com as justificativas de recursos.",
     "urlRecursos": "https://cdn.cebraspe.org.br/concursos/fub_25/arquivos/FUB_25_Justificativas_de_altera%C3%A7%C3%B5es_de_gabarito.pdf",
-    "ultimaQuestao": 101,
-    "proximaQuestao": 102,
+    "ultimaQuestao": 111,
+    "proximaQuestao": 112,
     "proximaPagina": 3,
     "fimBloco": 120,
-    "observacao": "Retomar a FUB no item 102, página 3. Em 01/01/2027 foram comparadas as respostas dos lotes com os definitivos da CMSP 51–100, CAU/MG 51–120 e FUB 51–101. CAU/MG 81 e 82 alterados para C e 93 anulado. FUB 90 anulado e 55, 71 e 98 pendentes de revisão. Fora do treino por caderno: CMSP 9, CAU/MG 7 e FUB 4.",
+    "observacao": "Retomar a FUB em 112, página 3. Conferência de 01/01/2027 com os definitivos da CMSP 51–100, CAU/MG 51–120 e FUB 51–111. CAU/MG 81 e 82 alterados para C e 93 anulado. FUB 90 anulado. Pendências da FUB em 55, 71, 90, 98 e 107. Fora do treino por caderno: CMSP 9, CAU/MG 7 e FUB 5.",
     "cadernosAnteriores": [
       {
         "ano": 2024,
@@ -1712,6 +1781,24 @@
         "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/camararecife/recife_c_gabarito_definitivo.pdf#page=7",
         "paginaGabarito": 7,
         "observacao": "Definitivo do tipo 1 e caderno localizados. Verificar edital, horário, retificações, início das específicas e equivalências antes de incluir. Sem itens importados."
+      },
+      {
+        "banca": "Instituto Verbena/UFG",
+        "instituicao": "Prefeitura de Flores de Goiás",
+        "municipio": "Flores de Goiás",
+        "uf": "GO",
+        "cargo": "Arquiteto(a)",
+        "ano": 2025,
+        "edital": "Edital de abertura nº 01/2024",
+        "urlEdital": "https://sistemas.institutoverbena.ufg.br/2025/prefeitura-flores-goias/sistema/arquivos/editais/EDITAL_CONSOLIDADO_EC1_FLORES_assinado.pdf",
+        "dataAplicacao": "2025-06-15",
+        "prova": "https://sistemas.institutoverbena.ufg.br/2025/prefeitura-flores-goias/sistema/provas_gabaritos/prova/arquiteto.pdf",
+        "gabarito": "https://sistemas.institutoverbena.ufg.br/2025/prefeitura-flores-goias/sistema/provas_gabaritos/gabarito_final/arquiteto%20superior%20final.pdf",
+        "urlPaginaGabarito": "https://sistemas.institutoverbena.ufg.br/2025/prefeitura-flores-goias/sistema/provas_gabaritos/Provas_gabaritos_finais_FLORES_DE_GOIAS.html",
+        "paginaGabarito": 1,
+        "inicioBloco": 41,
+        "fimBloco": 50,
+        "observacao": "Específicas a partir da página 11. Gabarito final de 26/06/2025. Conferir turno, versão, retificações e equivalências antes da inclusão. Nenhum item importado."
       }
     ]
   },
@@ -1886,7 +1973,17 @@
     "cebraspe-fub-2025-088-002-01-98": "cebraspe-fub-2025-arquitetura-etp-requisitos-parcelamento",
     "cebraspe-fub-2025-088-002-01-99": "cebraspe-fub-2025-arquitetura-etp-anteprojeto-solidez",
     "cebraspe-fub-2025-088-002-01-100": "cebraspe-fub-2025-arquitetura-etp-problema-solucao-viabilidade",
-    "cebraspe-fub-2025-088-002-01-101": "cebraspe-fub-2025-arquitetura-tecnica-preco-superacao-minimos"
+    "cebraspe-fub-2025-088-002-01-101": "cebraspe-fub-2025-arquitetura-tecnica-preco-superacao-minimos",
+    "cebraspe-fub-2025-088-002-01-102": "cebraspe-fub-2025-arquitetura-etp-compra-locacao",
+    "cebraspe-fub-2025-088-002-01-103": "cebraspe-fub-2025-arquitetura-instrumentos-definicao-objeto",
+    "cebraspe-fub-2025-088-002-01-104": "cebraspe-fub-2025-arquitetura-empreitada-unitaria-global",
+    "cebraspe-fub-2025-088-002-01-105": "cebraspe-fub-2025-arquitetura-preco-global-referencia-bdi",
+    "cebraspe-fub-2025-088-002-01-106": "cebraspe-fub-2025-arquitetura-fiscalizacao-condicionantes-ambientais",
+    "cebraspe-fub-2025-088-002-01-107": "cebraspe-fub-2025-arquitetura-fiscalizacao-interlocucao-mediacao",
+    "cebraspe-fub-2025-088-002-01-108": "cebraspe-fub-2025-arquitetura-fiscalizacao-paralisacao-servico",
+    "cebraspe-fub-2025-088-002-01-109": "cebraspe-fub-2025-arquitetura-canteiro-areas-vivencia",
+    "cebraspe-fub-2025-088-002-01-110": "cebraspe-fub-2025-arquitetura-estocagem-circulacao",
+    "cebraspe-fub-2025-088-002-01-111": "cebraspe-fub-2025-arquitetura-tapume-controle-acesso"
   },
   "equivalencias": {
     "fgv-cmsp-2024-cns205-t1-91": "fgv-cmsp-2024-arquitetura-t1-91",
