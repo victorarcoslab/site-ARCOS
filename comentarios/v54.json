@@ -21,6 +21,17 @@
   },
   "em": "2026-12-28"
  },
+ "v54-3": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. A Antártida é fria e quase não tem precipitação. O Saara é quente e seco. A floresta tropical é quente e chuvosa. O gráfico põe os três nesses lugares.",
+   "B": "Coloca a Antártida com 27 °C e muita chuva, e a floresta tropical com pouca chuva. É o oposto da realidade.",
+   "C": "O Saara está certo, mas a floresta tropical aparece fria e seca, e a Antártida, chuvosa.",
+   "D": "A floresta está certa, mas a Antártida é muito seca, quase um deserto gelado, e o Saara não tem clima moderado.",
+   "E": "Troca a floresta e o deserto: põe a floresta no frio seco e o Saara no calor chuvoso."
+  }
+ },
  "v54-4": {
   "resposta": "B",
   "motivos": {
@@ -76,6 +87,17 @@
   },
   "em": "2026-12-28"
  },
+ "v54-9": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "O quadrado branco, quente o ano todo, é São Luís, perto do Equador, e não Alexandria.",
+   "B": "Certa. No Hemisfério Norte, o pico é em julho e agosto: Alexandria, mais quente (losango), e Barcelona, mais fria (triângulo). No Sul, o mínimo é em julho: Buenos Aires varia mais (círculo branco) e Santos, menos (círculo preto). São Luís quase não varia (quadrado).",
+   "C": "Dá a Alexandria o círculo preto, que tem o mínimo em julho. Essa é uma cidade do Hemisfério Sul.",
+   "D": "Dá a Barcelona o círculo preto, com inverno em julho, e a Buenos Aires o triângulo, com verão em agosto. Os hemisférios estão trocados.",
+   "E": "Troca Alexandria com São Luís, e Buenos Aires com Santos. Quem tem inverno mais frio é Buenos Aires, mais ao sul."
+  }
+ },
  "v54-10": {
   "resposta": "D",
   "motivos": {
@@ -86,6 +108,28 @@
    "E": "A indústria se dispersou, mas o terciário avançado ficou concentrado, como mostra o mapa."
   },
   "em": "2026-12-28"
+ },
+ "v54-11": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. O trecho 1 é alto e ondulado: planalto. O 2 cai mais de 800 m em poucos quilômetros: é a escarpa da Serra do Mar. O 3 é baixo e plano, junto ao mar: planície litorânea.",
+   "B": "Troca planalto e escarpa. E a depressão periférica fica no interior do estado, não na costa.",
+   "C": "A planície está certa, mas a queda brusca está no trecho 2, e não no 1.",
+   "D": "Os dois primeiros estão certos, mas o trecho 3 chega ao mar. A depressão periférica paulista fica depois do planalto, no interior.",
+   "E": "O trecho 1 passa de 1.000 m de altitude e não é rebaixado em relação aos vizinhos. É planalto, não depressão."
+  }
+ },
+ "v54-12": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "8 °C sai de usar a razão seca em toda a subida: 20 − 12. A partir de 400 m o ar está saturado e esfria mais devagar.",
+   "B": "12,8 °C sai de usar a razão úmida desde os 200 m. Entre 200 e 400 m o ar ainda não está saturado.",
+   "C": "Certa. De 200 a 400 m, ar seco: 20 − 2 = 18 °C. De 400 a 1.400 m, ar saturado: 18 − 10 · 0,6 = 12 °C. Na descida o ar já perdeu a umidade e aquece 1 °C a cada 100 m: 12 + 14 = 26 °C.",
+   "D": "T1 está certa, mas 20,4 °C supõe a razão úmida na descida. O ar desce seco e aquece mais: 14 °C.",
+   "E": "Desconta 0,6 °C por 100 m em 1.400 m, sem partir dos 200 m nem separar o trecho seco. E usa a razão úmida também na descida."
+  }
  },
  "v54-13": {
   "resposta": "D",
@@ -120,6 +164,28 @@
   },
   "em": "2026-12-28"
  },
+ "v54-16": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "I é falsa: os dois descem de h1 até h2, então terminam com a mesma energia cinética. III também é falsa, porque os trechos rápidos têm tamanhos diferentes.",
+   "B": "Certa. Sem atrito, a energia mecânica de cada corpo é sempre mgh1, igual nos dois. E o trabalho do peso só depende das alturas inicial e final: mg(h1 − h2) para ambos.",
+   "C": "V está certa, mas IV não. Em (A), o trecho longo é o de baixo, onde o corpo é mais rápido, então (A) chega primeiro.",
+   "D": "II está certa, mas o tempo depende do caminho: em (A) o corpo passa mais distância na parte rápida.",
+   "E": "V está certa, mas as energias cinéticas finais são iguais, já que a queda de altura é a mesma."
+  }
+ },
+ "v54-17": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Divide pela massa do skate, mas quem se move antes da batida é o rapaz, de massa m₁. E falta o 2 dentro da raiz.",
+   "B": "O 2 da energia cinética ficou no lugar errado: ele entra na raiz multiplicando gh, e não dividindo fora dela.",
+   "C": "Se o skate tivesse massa quase zero, a velocidade seria infinita. O certo seria chegar a √(2gh).",
+   "D": "Certa. Na subida: v'²/2 = gh, então v' = √(2gh). Na batida: m₁v = (m₁ + m₂)v'. Logo v = [(m₁ + m₂)/m₁] √(2gh).",
+   "E": "Teste com skate sem massa: daria 2√(gh), mas o rapaz sozinho precisaria de √(2gh)."
+  }
+ },
  "v54-18": {
   "resposta": "E",
   "motivos": {
@@ -142,6 +208,28 @@
   },
   "em": "2026-12-28"
  },
+ "v54-20": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Vale só para bateria ideal. Aqui parte da tensão V fica na resistência interna.",
+   "B": "É a potência total, somando o que se perde dentro da bateria.",
+   "C": "Certa. A corrente é V/(R + Rᵢ). A potência no resistor é R · i² = V²R/(R + Rᵢ)².",
+   "D": "Falta elevar a soma ao quadrado. Do jeito que está, a unidade nem é de potência: é tensão ao quadrado.",
+   "E": "As resistências em série se somam, não se subtraem. Se R fosse igual a Rᵢ, a potência seria infinita."
+  }
+ },
+ "v54-21": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. A água pode ceder 200 · 30 = 6.000 cal até 0 °C. O gelo gasta 50 · 0,5 · 10 = 250 cal para chegar a 0 °C e 50 · 80 = 4.000 cal para derreter. Sobram 1.750 cal para 250 g de água: 1.750/250 = 7 °C.",
+   "B": "Para ficar em 0,4 °C, sobrariam só 100 cal. A conta deixa 1.750 cal.",
+   "C": "Esquece quase todo o calor gasto para derreter o gelo. Sem a fusão, a mistura ficaria por volta de 23 °C.",
+   "D": "Para derreter tudo bastam 4.250 cal, e a água tem 6.000 cal para ceder. Não sobra gelo.",
+   "E": "A água teria de congelar inteira, o que exige que ela perca 16.000 cal só na mudança de estado. O gelo não tem como receber isso."
+  }
+ },
  "v54-22": {
   "resposta": "A",
   "motivos": {
@@ -152,6 +240,17 @@
    "E": "Os trabalhos são diferentes, porque as áreas são diferentes. E a variação da energia interna é igual nos três."
   },
   "em": "2026-12-28"
+ },
+ "v54-23": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. Pela calota, R² = 7² + (R − 1)², então R = 25 cm. O foco: f = R/(n − 1) = 25/0,33 ≈ 75 cm. É ali que os raios do sol se juntam.",
+   "B": "50 é o dobro do raio da calota. O fator certo é 1/0,33, cerca de 3.",
+   "C": "25 cm é o raio de curvatura da poça. Falta dividir por n − 1.",
+   "D": "14 cm é o diâmetro da poça, não a distância focal.",
+   "E": "7 cm é o raio da borda da poça, usado para achar a curvatura."
+  }
  },
  "v54-24": {
   "resposta": "C",
@@ -175,6 +274,28 @@
   },
   "em": "2026-12-28"
  },
+ "v54-26": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "A Amazônia é a de clima equatorial (III). O Cerrado não é só de ervas nem de zona temperada. E a Caatinga tem pouca chuva.",
+   "B": "II e IV estão certos, mas I e III estão trocados. A zona equatorial é a da Amazônia.",
+   "C": "I e III estão certos, mas quem é herbáceo e de zona temperada são os Pampas. E a Caatinga é semiárida, com pouca chuva.",
+   "D": "Certa. Mata Atlântica: árvores, do litoral tropical ao subtropical. Pampas: campos de ervas no Sul temperado. Amazônia: árvores e muita chuva, no Equador. Cerrado: árvores, arbustos e ervas, com chuva moderada.",
+   "E": "Nenhum bate: os Pampas não são arbóreos, a Mata Atlântica não é herbácea e a Amazônia é a mais chuvosa, a III."
+  }
+ },
+ "v54-27": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. A luz do Sol chega com ondas curtas e atravessa os gases. A Terra devolve infravermelho, de ondas mais longas, que os gases absorvem. Derrubar e queimar florestas lança CO₂ e reduz a absorção dele.",
+   "B": "O item I está invertido: as ondas curtas entram e as longas saem.",
+   "C": "Se o comprimento de onda fosse o mesmo, o que entra também sairia sem ser barrado. E o plantio de árvores retira CO₂ do ar.",
+   "D": "O item II está certo, mas o I inverte os comprimentos de onda.",
+   "E": "O item I está certo, mas usar água dos rios em casa não é causa direta do aumento desses gases."
+  }
+ },
  "v54-28": {
   "resposta": "C",
   "motivos": {
@@ -197,6 +318,28 @@
   },
   "em": "2026-12-28"
  },
+ "v54-30": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "A progesterona e o motivo estão certos, mas o FSH fica baixo na gravidez: os hormônios da placenta impedem sua liberação.",
+   "B": "FSH e LH ficam baixos durante a gestação, para que não haja nova ovulação. E a menstruação só volta semanas ou meses depois.",
+   "C": "O estrógeno está certo, mas o FSH não sobe na gravidez. E a queda acontece no parto, bem antes de a menstruação voltar.",
+   "D": "Certa. Progesterona e estrógeno sobem ao longo da gestação porque a placenta os produz. No parto ela é eliminada, e os dois caem de repente.",
+   "E": "O FSH não sobe na gravidez. E a lactação começa depois da queda da progesterona: é consequência dela, e não causa."
+  }
+ },
+ "v54-32": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. A notocorda separa os cordados da estrela-do-mar. O pulmão une sapo, tamanduá, crocodilo e tico-tico. O âmnio deixa o sapo de fora. O pelo é do tamanduá, e o ovo com casca une crocodilo e ave.",
+   "B": "A tainha também tem encéfalo, então ele não poderia surgir depois dela. E o âmnio também está no tamanduá, não só no crocodilo e na ave.",
+   "C": "O pulmão está na III, o que deixaria o sapo adulto sem pulmão. E aves e crocodilos também têm o ventrículo dividido em dois.",
+   "D": "O pulmão também está no sapo, então não pode ser a III. E o crocodilo não tem penas.",
+   "E": "O âmnio não existe na tainha nem no sapo. E a mandíbula já está presente na tainha, muito antes da III."
+  }
+ },
  "v54-33": {
   "resposta": "B",
   "motivos": {
@@ -207,6 +350,39 @@
    "E": "1/40.000 seria (1/200)², como se a mesma chance valesse duas vezes. A mãe é Aa com certeza."
   },
   "em": "2026-12-28"
+ },
+ "v54-34": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "As doenças ainda são risco: o sarampo voltou quando a vacinação caiu. E aplicar anticorpos é soro, não vacina.",
+   "B": "O item I está certo, mas a vacina previne, não cura. Ela age estimulando a defesa da própria pessoa, e não por disputa entre vírus.",
+   "C": "Certa. Os movimentos contra vacinas ajudam a explicar a queda. A vacina leva antígenos do agente a uma pessoa saudável, que passa a produzir os próprios anticorpos e memória: é a imunidade ativa.",
+   "D": "Essas vacinas são gratuitas no SUS. E a vacina é aplicada para prevenir, não para curar quem já está doente.",
+   "E": "Descreve o soro, com anticorpos feitos em outro organismo. E anticorpos são proteínas: não se multiplicam."
+  }
+ },
+ "v54-35": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. A água recebe um H⁺ e vira H₃O⁺. O oxigênio usa um de seus dois pares livres na nova ligação e fica com três ligações, um par livre e carga positiva.",
+   "B": "H⁺ é o próton que o ácido cede. O hidrônio é o que se forma quando a água recebe esse próton.",
+   "C": "Os três hidrogênios estão certos, mas faltam a carga positiva e o par de elétrons livre.",
+   "D": "Tem só um hidrogênio. O hidrônio tem três.",
+   "E": "Três ligações e dois pares livres somam dez elétrons em volta do oxigênio. O máximo é oito."
+  }
+ },
+ "v54-36": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Se fosse alumínio, 44 g ocupariam cerca de 16 cm³, e teriam saído 16 g de água, não 5 g.",
+   "B": "Certa. Se nenhuma água saísse, o conjunto teria 350 + 44 = 394 g. Tem 389 g, então saíram 5 g de água, ou 5 cm³, que é o volume da amostra. Densidade: 44/5 = 8,8 g/cm³.",
+   "C": "Com chumbo, o volume seria cerca de 3,9 cm³, e o conjunto pesaria 390,1 g.",
+   "D": "Com ferro, o volume seria cerca de 5,6 cm³, e o conjunto pesaria 388,4 g. É perto, mas não é o medido.",
+   "E": "Com titânio, o volume seria cerca de 9,8 cm³, quase o dobro do encontrado."
+  }
  },
  "v54-37": {
   "resposta": "D",
@@ -230,6 +406,50 @@
   },
   "em": "2026-12-28"
  },
+ "v54-39": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "O peptídeo está certo, mas três aminoácidos diferentes podem ser ordenados de 3 · 2 · 1 = 6 maneiras.",
+   "B": "A ordem está invertida: a fenilalanina tem de estar na ponta do COOH, e a glicina, na do NH₂. E são 6 combinações.",
+   "C": "Certa. São 3! = 6 ordens. A carboxipeptidase solta quem tem o COOH livre: fenilalanina. A aminopeptidase solta quem tem o NH₂ livre: glicina. A ordem é glicina, lisina, fenilalanina.",
+   "D": "O número está certo, mas a ponta com COOH é da lisina, e a enzima soltou fenilalanina.",
+   "E": "A fenilalanina está no lugar certo, mas a ponta com NH₂ é da lisina, e a aminopeptidase soltou glicina."
+  }
+ },
+ "v54-40": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "A acetona é o solvente, líquida nas duas temperaturas. Quem está dissolvido é o ácido maleico, e a −78 °C sobra mais sólido, então a solubilidade diminui.",
+   "B": "M e X têm sólido no fundo, então não são homogêneas. E o ácido maleico funde a 138 °C: não fica líquido a 0 °C nem a −78 °C.",
+   "C": "Certa. Há sólido no fundo, então a solução está saturada de ácido maleico. No frio dissolve menos. Filtrar tira só o sólido, e a concentração fica igual. O ácido está dissolvido ou no estado sólido, porque funde a 138 °C.",
+   "D": "O solvente não é o soluto: a acetona funde a −95 °C e está líquida. E a filtração não muda a concentração da solução.",
+   "E": "Quase tudo certo, mas o ácido maleico não aparece líquido nessas temperaturas. As duas formas são dissolvido e sólido."
+  }
+ },
+ "v54-41": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Os fluoretos não podem baixar: a cadeia maior aumenta a atração entre as moléculas. E os iodetos não param de subir.",
+   "B": "A ordem entre as séries está certa, mas os iodetos aparecem abaixo dos bromoalcanos do gráfico (−25 contra 5 °C em n = 1). O iodo é maior e deveria ficar acima.",
+   "C": "Está trocado: o iodo é maior e tem mais elétrons que o flúor, então atrai mais e ferve a uma temperatura mais alta.",
+   "D": "Os iodetos estão certos, mas os fluoretos aparecem caindo com o aumento da cadeia.",
+   "E": "Certa. Nas duas séries, a cadeia maior aumenta o ponto de ebulição. O iodo, maior que o bromo, fica acima dos valores do gráfico; o flúor, menor, fica abaixo."
+  }
+ },
+ "v54-42": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Com 10%, reagiria 0,015 mol, e a massa subiria só 0,24 g.",
+   "B": "É o que dá se cada mol de cinamaldeído usasse 1 mol de O₂. Pela equação, usa meio mol, ou 16 g.",
+   "C": "Certa. A massa que aumentou é oxigênio: 1,20/32 = 0,0375 mol de O₂. Como a equação usa 1/2 O₂, reagiu 0,075 mol de cinamaldeído. Havia 19,80/132 = 0,15 mol, então foi a metade.",
+   "D": "Com 75%, a massa teria aumentado 1,80 g.",
+   "E": "Com 90%, a massa teria aumentado 2,16 g."
+  }
+ },
  "v54-43": {
   "resposta": "B",
   "motivos": {
@@ -240,6 +460,17 @@
    "E": "As fotos mostram recipientes abertos, e a piada não trata de evaporação."
   },
   "em": "2026-12-28"
+ },
+ "v54-44": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "O anel está certo, mas o but-1-eno deixaria ramificações de dois carbonos (etila) na cadeia. A fórmula só mostra metilas.",
+   "B": "O eteno e o propeno estão certos, mas o anel é outro: não tem a ponte nem o grupo com ligação dupla para fora.",
+   "C": "O anel com duas duplas internas deixaria uma dupla dentro do anel no polímero, e a fórmula mostra a dupla para fora. O but-1-eno também não serve.",
+   "D": "Certa. O propeno dá as metilas da cadeia e o eteno, os trechos sem ramificação. O anel com ponte entra pela dupla interna e conserva o grupo com a dupla para fora, como na fórmula.",
+   "E": "Eteno e propeno estão certos, mas a ramificação do anel tem a dupla na ponta (vinila). Na fórmula, a dupla está junto do anel, com uma metila na ponta."
+  }
  },
  "v54-45": {
   "resposta": "A",
@@ -263,6 +494,17 @@
   },
   "em": "2026-12-28"
  },
+ "v54-47": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Teste com x = 3: f(3) = 7 e f(7) = 15/5 = 3. O resultado é 3, e não 1,5.",
+   "B": "Para x = 3 daria 9, mas f(f(3)) = 3.",
+   "C": "Para x = 3 daria 6. Aplicar f duas vezes traz de volta o próprio 3.",
+   "D": "Para x = 3 daria 9. O valor certo é 3.",
+   "E": "Certa. O numerador fica 2(2x + 1) + (x − 2) = 5x, e o denominador, (2x + 1) − 2(x − 2) = 5, ambos divididos por x − 2. Então g(x) = 5x/5 = x."
+  }
+ },
  "v54-48": {
   "resposta": "B",
   "motivos": {
@@ -274,6 +516,17 @@
   },
   "em": "2026-12-28"
  },
+ "v54-49": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "A queda vai a zero, e não à metade. E o faturamento termina abaixo do valor do terceiro mês.",
+   "B": "A queda à metade está certa, mas o gráfico termina em baixa. O comerciante diz que fechou 50% acima.",
+   "C": "A queda é pequena, de 5 para pouco mais de 4 unidades. A descrição pede metade.",
+   "D": "O fim está certo, mas o começo não: o faturamento salta de uma vez e fica parado, em vez de crescer em ritmo constante.",
+   "E": "Certa. Cresce em ritmo quase constante até 4 unidades, cai para 2 (metade), volta a 4 um mês e meio depois e se estabiliza em 6, que é 50% acima de 4."
+  }
+ },
  "v54-50": {
   "resposta": "D",
   "motivos": {
@@ -284,6 +537,72 @@
    "E": "O diâmetro da Terra é de cerca de 12.700 km, quase 30 vezes a altura da pilha."
   },
   "em": "2026-12-28"
+ },
+ "v54-51": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. Cada camada de 10 cm em um degrau tem 0,2 · 0,5 · 0,1 = 0,01 m³. Os degraus têm 1, 2, 3 até 20 camadas: 1 + 2 + ... + 20 = 210. Volume: 210 · 0,01 = 2,1 m³.",
+   "B": "Seriam 230 camadas. A soma de 1 a 20 é 20 · 21/2 = 210.",
+   "C": "Seriam 300 camadas, o que passaria de 24 degraus.",
+   "D": "É o dobro: falta dividir por 2 na soma 20 · 21/2.",
+   "E": "Passa até do bloco cheio: 20 degraus de 2 m de altura dariam 4 · 0,5 · 2 = 4 m³."
+  }
+ },
+ "v54-52": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "É 20 · 15, um retângulo na horizontal. A lona é inclinada e tem um lado maior, de 28 m.",
+   "B": "Usa 15 m como altura do trapézio: 24 · 15 = 360. Essa é a distância na horizontal, não ao longo da lona.",
+   "C": "Certa. O desnível é 80 − 60 = 20 m e o vão é 15 m. A altura da lona é √(20² + 15²) = 25 m. A lona é um trapézio de bases 28 e 20: (28 + 20)/2 · 25 = 600 m².",
+   "D": "É (28 + 20) · 15: usa a distância horizontal e ainda esquece de dividir por 2.",
+   "E": "É o dobro: (28 + 20) · 25 sem dividir por 2."
+  }
+ },
+ "v54-53": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. −1/2 é log₂ de 2 elevado a −1/2, ou 1/√2. E (2/3) log₂ x é log₂ da raiz cúbica de x². Soma de logaritmos é logaritmo do produto: y = ∛(x²)/√2.",
+   "B": "Troca o expoente 2/3 por 3/2. O 3 é o índice da raiz, e o 2, a potência.",
+   "C": "Soma de logaritmos vira multiplicação, e não soma. O 1/√2 deveria multiplicar a raiz cúbica.",
+   "D": "O sinal de −1/2 foi perdido. Expoente negativo põe √2 no denominador.",
+   "E": "Erra duas vezes: usa x elevado a 3/2 e põe o 2 multiplicando, em vez de dividindo."
+  }
+ },
+ "v54-54": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Fica abaixo do primeiro arco sozinho, que já mede 5π/3. A rotação em torno de C é de 150°, não de um ângulo menor.",
+   "B": "Aqui aparece √3, que é o lado AC. O vértice B gira em torno de C, com raio 2, e em torno de A, com raio 1; o lado AC não é raio de nenhum dos arcos.",
+   "C": "Certa. O ângulo em C é 30°, então o giro em torno de C é de 150°, com raio 2: (5π/6) · 2 = 5π/3. Depois, 90° em torno de A, com raio 1: π/2. Na última rotação B é o centro e não anda. Total: 13π/6.",
+   "D": "Também usa √3 como raio. As distâncias de B aos centros de giro são 2 e 1.",
+   "E": "Dá cerca de 3,8π, quase o dobro do certo. Conta giros maiores do que 150° e 90° e usa o lado AC."
+  }
+ },
+ "v54-55": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Corresponde a só 27 sequências em 243. São 51.",
+   "B": "Certa. Há 3⁵ = 243 sequências. A seta volta ao zero com o mesmo número de passos à direita e à esquerda: nenhum de cada (1 sequência), um de cada (20) ou dois de cada (30). São 51/243 = 17/81.",
+   "C": "1/3 é a chance de estar no zero depois de uma única rodada.",
+   "D": "O 51 está certo, mas o total de sequências é 3⁵ = 243, e não 5³ = 125.",
+   "E": "O total está certo, mas 125 passa muito das 51 sequências que voltam ao zero."
+  }
+ },
+ "v54-56": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Pontos espalhados indicam falta de relação. O primeiro gráfico mostra uma relação clara: um sobe quando o outro desce.",
+   "B": "Certa. Quando o índice 1 é alto (perto de 1,2), o índice 2 é baixo (perto de 0,75), e quando o 1 é baixo, o 2 é alto. No gráfico dos pares, isso forma uma faixa que desce.",
+   "C": "Uma faixa que sobe quer dizer que os dois crescem juntos. Aqui eles andam em sentidos opostos.",
+   "D": "O U diria que o índice 2 é alto também quando o 1 está no máximo. No gráfico, é nesse momento que o 2 chega ao mínimo.",
+   "E": "Diria que o índice 2 é baixo quando o 1 está baixo. No começo e no fim do período ocorre o contrário."
+  }
  },
  "v54-57": {
   "resposta": "D",
@@ -405,6 +724,28 @@
    "E": "Remexer o cesto não é resultado de subir na árvore. São momentos diferentes."
   },
   "em": "2026-12-28"
+ },
+ "v54-68": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. No “Sonetilho”, o eu diz “Onde morri, existo”: a identidade não depende da vida real. Em “Ulisses”, o mito, “sem existir”, cria e permanece, enquanto a vida “morre”. Os dois põem a criação acima da existência concreta.",
+   "B": "Mefisto aparece negado (“Nem Fausto nem Mefisto”), e em “Ulisses” o Deus morto é imagem de mito. Nenhum dos dois defende uma visão cristã.",
+   "C": "O “Sonetilho” usa a forma do soneto, mas fala de um eu que se nega e se isola: “posso durar”, “Desisto”. Não há espírito comunitário nele.",
+   "D": "Em “Ulisses”, quem fala não é Ulisses: o poema se refere a ele em terceira pessoa, como “Este, que aqui aportou”.",
+   "E": "Os versos de “Memória” dizem que o que acabou permanece. Isso se aproxima dos dois poemas, em que o que não existe continua, e não contrasta com eles."
+  }
+ },
+ "v54-69": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. “Morri” e “existo” se excluem, mas estão juntos na mesma afirmação sobre o eu. É a combinação de opostos que a definição pede.",
+   "B": "Ter peles que ainda não viu é estranho, mas “visto” e “vi” não têm sentidos opostos.",
+   "C": "“Odiei ou senti” são duas opções ligadas por “ou”. Os sentidos não se excluem.",
+   "D": "O verso só diz que a deusa ri da conversa íntima. Não há palavras opostas.",
+   "E": "É uma negação dupla: não sou eu nem isto. Não junta termos contrários."
+  }
  },
  "v54-70": {
   "resposta": "A",

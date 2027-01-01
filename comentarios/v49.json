@@ -1,4 +1,15 @@
 {
+ "v49-1": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Kopenawa não diz que os objetos viram decoração nem que perdem toda ligação com a origem. O que ele questiona é por que os brancos recolhem os objetos enquanto a terra é invadida.",
+   "B": "Glicéria não valoriza o lado utilitário do manto. Ela diz que ele vai “muito além” da arte e o chama de ancestral.",
+   "C": "O texto não fala do efeito do manto sobre as sociedades europeias. Glicéria busca entender o que ele significava para o próprio povo, e o fato de ele estar na Dinamarca lembra a retirada durante a colonização.",
+   "D": "É o oposto do que Kopenawa sugere. Para ele, guardar os objetos não protege o povo: pedem os cestos e adornos enquanto garimpeiros e fazendeiros invadem a terra.",
+   "E": "Certa. Glicéria retoma a feitura do manto no presente e lhe devolve o sentido de ancestral. Isso contesta a visão colonial e reafirma a identidade do povo diante da perda de objetos e de terras, tema também de Kopenawa."
+  }
+ },
  "v49-2": {
   "resposta": "B",
   "motivos": {
@@ -318,6 +329,17 @@
   },
   "em": "2026-12-28"
  },
+ "v49-31": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Na predação um mata e come o outro, e aqui os dois ganham. A maré vermelha vem da multiplicação de certas algas, não da morte de corais.",
+   "B": "Certa. A alga dá carboidratos e o coral dá abrigo e nutrientes: os dois se beneficiam, o que é mutualismo. Sem o recife, muitas espécies perdem abrigo e alimento.",
+   "C": "Colônia é a união de indivíduos da mesma espécie, e coral e alga são espécies diferentes. Além disso, a morte do recife reduz os habitats, não aumenta.",
+   "D": "Na competição os dois saem prejudicados. O texto descreve troca de benefícios.",
+   "E": "No comensalismo só um ganha e o outro fica indiferente. Aqui o coral recebe carboidratos e a alga recebe proteção."
+  }
+ },
  "v49-32": {
   "resposta": "E",
   "motivos": {
@@ -328,6 +350,17 @@
    "E": "Certa. A luz reflete nas duas faces da camada fina, e os raios refletidos se superpõem: isso é interferência. A cor reforçada muda com o ângulo de observação."
   },
   "em": "2026-12-28"
+ },
+ "v49-33": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "É metade do valor certo. Corresponderia a uma desaceleração de 100 g.",
+   "B": "Certa. a = 200 · 10 = 2.000 m/s² e t = 0,002 s. Como o crânio para no fim, d = a · t²/2 = 2.000 · 0,000004/2 = 0,004 m, ou 4,0 mm.",
+   "C": "Esquece de dividir por 2: a · t² = 8,0 mm. Isso só valeria se a velocidade inicial, 4 m/s, não diminuísse.",
+   "D": "É o quádruplo do valor certo. A velocidade inicial é 4 m/s e a média é 2 m/s; em 2 ms, isso dá só 4 mm.",
+   "E": "Para andar 32 mm em 2 ms, a velocidade média teria de ser 16 m/s, e ela é de 2 m/s."
+  }
  },
  "v49-34": {
   "resposta": "E",
@@ -449,6 +482,17 @@
    "E": "Agostinho liga os tempos: a espera do futuro já está na mente no presente. Em Calvin, a mudança também vem aos poucos."
   },
   "em": "2026-12-28"
+ },
+ "v49-45": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "54,7 é o valor dos homens aos 19 anos. Se o das mulheres fosse igual, a média seria 54,7, e não 58.",
+   "B": "Repete para as mulheres o valor dos homens e, para os 20 anos, a média dos 19 anos.",
+   "C": "Com 60 para as mulheres, a média aos 19 anos seria (54,7 + 60)/2 = 57,35, e não 58.",
+   "D": "O 61,3 está certo, mas a média aos 20 anos não é 56: é (53,8 + 60,4)/2 = 57,1.",
+   "E": "Certa. Mulheres aos 19: 2 · 58 − 54,7 = 61,3. A diferença é 61,3 − 54,7 = 6,6. Aos 20, mulheres: 53,8 + 6,6 = 60,4. Média: (53,8 + 60,4)/2 = 57,1."
+  }
  },
  "v49-46": {
   "resposta": "D",
@@ -582,6 +626,17 @@
   },
   "em": "2026-12-28"
  },
+ "v49-58": {
+  "resposta": "A",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Certa. [Pb²⁺] = √(1,0 × 10⁻⁸) = 1 × 10⁻⁴ mol/L. Vezes 207 g/mol, dá 2,07 × 10⁻² g/L, ou seja, 20,7 mg/L. É cerca de 2 mil vezes o limite de 0,01 mg/L.",
+   "B": "1 × 10⁻⁴ é a concentração em mol/L, não em mg/L. Falta multiplicar pela massa molar e passar para miligramas.",
+   "C": "1 × 10⁻⁸ é o próprio Kps, não a concentração. E, se o valor fosse menor que o permitido, a água seria segura.",
+   "D": "1 × 10⁻² mg/L é só o limite da lei. A concentração calculada é 20,7 mg/L.",
+   "E": "O valor não sai da conta e a frase se contradiz: se fosse maior que o permitido, não seria segura."
+  }
+ },
  "v49-59": {
   "resposta": "D",
   "motivos": {
@@ -592,6 +647,17 @@
    "E": "O aumento é proporcional ao comprimento inicial. A barra de 10 m cresce o dobro da de 5 m."
   },
   "em": "2026-12-28"
+ },
+ "v49-60": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Mostra o ferro sem mudança, mas em ambiente úmido e com oxigênio ele enferruja.",
+   "B": "O ferro está certo, mas o aço inoxidável resiste à corrosão e a massa dele quase não muda.",
+   "C": "Mostra o ferro perdendo massa. Na ferrugem, o ferro se junta ao oxigênio e à água do ar, e a barra ganha massa.",
+   "D": "Certa. O ferro forma óxido hidratado e ganha a massa do oxigênio e da água. O aço inoxidável tem uma camada protetora de óxido de cromo, e a massa fica praticamente constante.",
+   "E": "O aço inoxidável não perde massa nessas condições, porque a camada de óxido de cromo o protege."
+  }
  },
  "v49-61": {
   "resposta": "C",
@@ -625,6 +691,17 @@
    "E": "Certa. O CO₂ emitido na queima é o que foi retirado do ar para fazer o CH₄. Com o etanol é parecido: a cana absorve CO₂ ao crescer."
   },
   "em": "2026-12-28"
+ },
+ "v49-64": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "É quase metade do valor certo. A conta sai de 16 g de metano para 64 g de oxigênio, com volume de oxigênio 1,5 vez maior.",
+   "B": "Certa. Cada 16 g de CH₄ reagem com 64 g de O₂. A razão entre as densidades é (16/V) ÷ (64/1,5V) = 1,5 · 16/64 = 0,375.",
+   "C": "Usa só 32 g de O₂, mas a equação pede 2 mols de O₂ para cada mol de CH₄, ou 64 g.",
+   "D": "1,5 é a razão entre os volumes, não entre as densidades.",
+   "E": "Diria que o metano líquido é três vezes mais denso que o oxigênio líquido. A massa de oxigênio é quatro vezes maior em um volume só 1,5 vez maior, então ele é o mais denso."
+  }
  },
  "v49-65": {
   "resposta": "C",
@@ -669,6 +746,17 @@
    "E": "É o inverso: Argentina, Tailândia e México têm PIB por pessoa acima da média e publicações abaixo dela."
   },
   "em": "2026-12-28"
+ },
+ "v49-69": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "É o gráfico de uma parábola comum que fica negativa em um trecho. Mas f(2) = 4 e f(3) = 9: a função nunca é negativa.",
+   "B": "Certa. Para x ≤ −6 ou x ≥ 1, o que está no módulo é positivo e f(x) = x². Entre −6 e 1, f(x) = −x² − 10x + 12, com máximo de 37 em x = −5. Em x = 1, f vale 1, onde está o bico.",
+   "C": "Está de cabeça para baixo. Em x = 0, por exemplo, f(0) = |−6| + 6 = 12, que é positivo.",
+   "D": "É o gráfico de x² em toda a reta. Isso só vale fora do intervalo entre −6 e 1; em x = 0, f vale 12, e não 0.",
+   "E": "É a parábola −x² − 10x + 12 em toda a reta. Ela só vale entre −6 e 1; em x = 2, f vale 4, e o gráfico mostra valor negativo."
+  }
  },
  "v49-70": {
   "resposta": "A",
@@ -735,6 +823,17 @@
    "E": "É o dobro do correto. Seria o volume de quatro troncos iguais, e o vaso tem dois."
   },
   "em": "2026-12-28"
+ },
+ "v49-76": {
+  "resposta": "D",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "As áreas estão certas, mas V₁ + V₂ = V/2 + V/4 = 3V/4, e não V.",
+   "B": "V₁ + V₂ dá só 3V/4. E A₁ + 2A₂ dá A/2 + A = 3A/2.",
+   "C": "O volume está certo, mas A₁ + 2A₂ = A/2 + A = 3A/2, maior que A.",
+   "D": "Certa. V₁ = V/2 e V₂ = V/4, porque o raio entra ao quadrado; logo V₁ + 2V₂ = V. Nas áreas laterais, 2πrh, tanto A₁ como A₂ valem A/2, e A₁ + A₂ = A.",
+   "E": "2V₁ + 2V₂ = V + V/2 = 3V/2, e 2A₁ + 2A₂ = 2A. As duas somas passam do valor."
+  }
  },
  "v49-77": {
   "resposta": "E",

@@ -23,6 +23,7 @@ for(const [i,p] of vestPapers.entries()){
 }
 // Provas acrescentadas em provas-*.js usam o número do lote no caminho do caderno.
 const addedPapers={}
+require('node:vm').runInNewContext(read('public/'+html.match(/src="\/(acervo-[a-f0-9]+\.js)"/)[1]),{window:addedPapers})
 for(const [,src] of html.matchAll(/<script src="\/(provas-[a-z]+\.js)"/g))require('node:vm').runInNewContext(read('public/'+src),{window:addedPapers})
 for(const p of addedPapers.ArcosProvas||[]){
  const url=new URL(p.prova),path='/cadernos/vest-'+p.lote+'.pdf'
@@ -30,8 +31,8 @@ for(const p of addedPapers.ArcosProvas||[]){
  assert(url.protocol==='https:' && !url.username && !url.password && !url.port)
  if(url.pathname.toLowerCase().endsWith('.pdf'))catalog[path]=url.href
 }
-const bank = read('public/'+html.match(/src="\/(acervo-[a-f0-9]+\.js)"/)[1])
-const {books,topics} = JSON.parse(bank.slice(bank.indexOf('{'),bank.lastIndexOf('}')+1))
+// Acervo original e cadernos de provas-concursos.js.
+const {books,topics} = addedPapers.ArcosData
 for (const book of books) assert(catalog['/cadernos/'+book.id+'.pdf'], 'Caderno ausente: '+book.id)
 const seen = new Set()
 for (const b of books) {
@@ -45,7 +46,7 @@ for (const b of books) {
 }
 console.log(seen.size+' questões com referência de tema, página e gabarito')
 const pathUtil = require('node:path')
-const routes = ["marcenaria","cc-arq-office","dicadavizinha","naokius","paraguay-house","presidente-prudente-house","ugc","white-house-apartment","marcenaria/studio"]
+const routes = ["marcenaria","cc-arq-office","dicadavizinha","gunner-numbers-uploader","naokius","paraguay-house","presidente-prudente-house","ugc","white-house-apartment","marcenaria/studio"]
 for (const dir of routes) {
   const page = read('public/'+dir+'/index.html')
   for(const [,ref] of page.matchAll(/(?:src|href|poster)=["']([^"']+)["']/gi)){

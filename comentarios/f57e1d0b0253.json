@@ -69,6 +69,16 @@
   },
   "em": "2026-12-29"
  },
+ "f57e1d0b0253-8": {
+  "resposta": "B",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. Esquece o termo −2i², que vale +2 e entra na parte real.",
+   "B": "Certa. (2 + 2i)(4 − i) = 8 − 2i + 8i − 2i². Como i² = −1, −2i² vira +2. O resultado é 10 + 6i.",
+   "C": "Errada. Usa −2i² como −2. Como i² = −1, o termo é positivo.",
+   "D": "Errada. Soma 2i com 8i, mas o primeiro é negativo: −2i + 8i = 6i. E falta o +2 na parte real."
+  }
+ },
  "f57e1d0b0253-10": {
   "resposta": "B",
   "motivos": {

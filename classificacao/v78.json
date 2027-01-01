@@ -1,0 +1,237 @@
+{
+"v78-1": {
+"tema": "ing",
+"assunto": "Interpretação de cartum em inglês",
+"dificuldade": "Fácil"
+},
+"v78-2": {
+"tema": "ling",
+"assunto": "Provérbios e sentido",
+"dificuldade": "Fácil"
+},
+"v78-3": {
+"tema": "ling",
+"assunto": "Interpretação de conto",
+"dificuldade": "Fácil"
+},
+"v78-4": {
+"tema": "ling",
+"assunto": "Interpretação de conto",
+"dificuldade": "Média"
+},
+"v78-5": {
+"tema": "ling",
+"assunto": "Discurso direto e indireto",
+"dificuldade": "Média"
+},
+"v78-6": {
+"tema": "ling",
+"assunto": "Locuções verbais",
+"dificuldade": "Fácil"
+},
+"v78-7": {
+"tema": "ling",
+"assunto": "Figuras de linguagem: personificação",
+"dificuldade": "Fácil"
+},
+"v78-8": {
+"tema": "ling",
+"assunto": "Marcas de autoria no texto",
+"dificuldade": "Média"
+},
+"v78-9": {
+"tema": "ling",
+"assunto": "Sentido das palavras",
+"dificuldade": "Fácil"
+},
+"v78-10": {
+"tema": "lit",
+"assunto": "Naturalismo",
+"dificuldade": "Fácil"
+},
+"v78-11": {
+"tema": "ing",
+"assunto": "Main idea",
+"dificuldade": "Média"
+},
+"v78-12": {
+"tema": "ing",
+"assunto": "Reading comprehension",
+"dificuldade": "Média"
+},
+"v78-13": {
+"tema": "ing",
+"assunto": "Reading comprehension",
+"dificuldade": "Média"
+},
+"v78-14": {
+"tema": "ing",
+"assunto": "Reading comprehension",
+"dificuldade": "Média"
+},
+"v78-15": {
+"tema": "ing",
+"assunto": "Reading comprehension",
+"dificuldade": "Média"
+},
+"v78-16": {
+"tema": "his",
+"assunto": "Idade Média: medicina e sociedade",
+"dificuldade": "Fácil"
+},
+"v78-17": {
+"tema": "his",
+"assunto": "Revolução Industrial e condições de vida",
+"dificuldade": "Fácil"
+},
+"v78-18": {
+"tema": "his",
+"assunto": "Revolta da Vacina",
+"dificuldade": "Fácil"
+},
+"v78-19": {
+"tema": "his",
+"assunto": "Varíola, religiosidade e sociedade",
+"dificuldade": "Média"
+},
+"v78-20": {
+"tema": "his",
+"assunto": "Aids na África",
+"dificuldade": "Fácil"
+},
+"v78-21": {
+"tema": "geo",
+"assunto": "Globalização e pandemias",
+"dificuldade": "Fácil"
+},
+"v78-22": {
+"tema": "geo",
+"assunto": "Industrialização brasileira",
+"dificuldade": "Fácil"
+},
+"v78-23": {
+"tema": "geo",
+"assunto": "Urbanização de São Paulo",
+"dificuldade": "Média"
+},
+"v78-24": {
+"tema": "geo",
+"assunto": "Solos: descrição morfológica",
+"dificuldade": "Média"
+},
+"v78-25": {
+"tema": "geo",
+"assunto": "Desenvolvimento sustentável",
+"dificuldade": "Fácil"
+},
+"v78-26": {
+"tema": "bio",
+"assunto": "Reprodução dos platelmintos",
+"dificuldade": "Média"
+},
+"v78-27": {
+"tema": "bio",
+"assunto": "Classificação biológica",
+"dificuldade": "Fácil"
+},
+"v78-28": {
+"tema": "bio",
+"assunto": "Relações ecológicas: protocooperação",
+"dificuldade": "Fácil"
+},
+"v78-29": {
+"tema": "bio",
+"assunto": "Fermentação alcoólica",
+"dificuldade": "Média"
+},
+"v78-30": {
+"tema": "gen",
+"assunto": "Terapia gênica",
+"dificuldade": "Média"
+},
+"v78-31": {
+"tema": "qui",
+"assunto": "Ligas metálicas",
+"dificuldade": "Fácil"
+},
+"v78-32": {
+"tema": "qui",
+"assunto": "Concentração em mol/L",
+"dificuldade": "Fácil"
+},
+"v78-33": {
+"tema": "qui",
+"assunto": "Termoquímica: entalpia de formação",
+"dificuldade": "Média"
+},
+"v78-34": {
+"tema": "qui",
+"assunto": "Radioatividade: emissão beta",
+"dificuldade": "Fácil"
+},
+"v78-35": {
+"tema": "qui",
+"assunto": "Substâncias e misturas: óleos",
+"dificuldade": "Média"
+},
+"v78-36": {
+"tema": "fis",
+"assunto": "Gravitação: aceleração da gravidade",
+"dificuldade": "Média"
+},
+"v78-37": {
+"tema": "fis",
+"assunto": "Escalas termométricas",
+"dificuldade": "Fácil"
+},
+"v78-38": {
+"tema": "fis",
+"assunto": "Propagação da luz: sombra",
+"dificuldade": "Média"
+},
+"v78-39": {
+"tema": "fis",
+"assunto": "Efeito Doppler",
+"dificuldade": "Média"
+},
+"v78-40": {
+"tema": "ele",
+"assunto": "Energia elétrica",
+"dificuldade": "Fácil"
+},
+"v78-41": {
+"tema": "mat",
+"assunto": "Frações e porcentagem",
+"dificuldade": "Fácil"
+},
+"v78-42": {
+"tema": "mat",
+"assunto": "Sequências e proporção",
+"dificuldade": "Média"
+},
+"v78-45": {
+"tema": "geom",
+"assunto": "Áreas e perímetros",
+"dificuldade": "Média"
+},
+"v78-46": {
+"tema": "mat",
+"assunto": "Função e decaimento",
+"dificuldade": "Média"
+},
+"v78-48": {
+"tema": "geom",
+"assunto": "Área lateral do cilindro",
+"dificuldade": "Média"
+},
+"v78-49": {
+"tema": "prob",
+"assunto": "Probabilidade e porcentagem",
+"dificuldade": "Fácil"
+},
+"v78-50": {
+"tema": "geom",
+"assunto": "Distância de ponto a reta",
+"dificuldade": "Média"
+}
+}

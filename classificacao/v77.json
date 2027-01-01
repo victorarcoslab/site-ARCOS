@@ -1,0 +1,252 @@
+{
+"v77-1": {
+"tema": "ling",
+"assunto": "Interpretação de tirinha",
+"dificuldade": "Fácil"
+},
+"v77-2": {
+"tema": "ling",
+"assunto": "Interpretação de crônica",
+"dificuldade": "Fácil"
+},
+"v77-3": {
+"tema": "ling",
+"assunto": "Discurso indireto livre",
+"dificuldade": "Média"
+},
+"v77-4": {
+"tema": "ling",
+"assunto": "Paradoxo",
+"dificuldade": "Fácil"
+},
+"v77-5": {
+"tema": "ling",
+"assunto": "Linguagem coloquial",
+"dificuldade": "Fácil"
+},
+"v77-6": {
+"tema": "ling",
+"assunto": "Voz passiva",
+"dificuldade": "Média"
+},
+"v77-7": {
+"tema": "ling",
+"assunto": "Derivação regressiva",
+"dificuldade": "Média"
+},
+"v77-8": {
+"tema": "ling",
+"assunto": "Interpretação de texto",
+"dificuldade": "Média"
+},
+"v77-9": {
+"tema": "ling",
+"assunto": "Valor semântico de conectivos",
+"dificuldade": "Fácil"
+},
+"v77-10": {
+"tema": "lit",
+"assunto": "Modernismo",
+"dificuldade": "Fácil"
+},
+"v77-11": {
+"tema": "ing",
+"assunto": "Main idea",
+"dificuldade": "Fácil"
+},
+"v77-12": {
+"tema": "ing",
+"assunto": "Reading comprehension",
+"dificuldade": "Média"
+},
+"v77-13": {
+"tema": "ing",
+"assunto": "Reading comprehension",
+"dificuldade": "Fácil"
+},
+"v77-14": {
+"tema": "ing",
+"assunto": "Reading comprehension",
+"dificuldade": "Média"
+},
+"v77-15": {
+"tema": "ing",
+"assunto": "Leitura de gráfico em inglês",
+"dificuldade": "Média"
+},
+"v77-16": {
+"tema": "his",
+"assunto": "Brasil colonial: economia açucareira",
+"dificuldade": "Fácil"
+},
+"v77-17": {
+"tema": "his",
+"assunto": "Independência do Haiti",
+"dificuldade": "Média"
+},
+"v77-18": {
+"tema": "his",
+"assunto": "Proclamação da República",
+"dificuldade": "Média"
+},
+"v77-19": {
+"tema": "his",
+"assunto": "Governo Juscelino Kubitschek",
+"dificuldade": "Fácil"
+},
+"v77-20": {
+"tema": "geo",
+"assunto": "Afeganistão e Taleban",
+"dificuldade": "Média"
+},
+"v77-21": {
+"tema": "geo",
+"assunto": "Globalização e commodities",
+"dificuldade": "Fácil"
+},
+"v77-22": {
+"tema": "geo",
+"assunto": "Refugiados no Brasil",
+"dificuldade": "Fácil"
+},
+"v77-23": {
+"tema": "geo",
+"assunto": "Bacias sedimentares e petróleo",
+"dificuldade": "Média"
+},
+"v77-24": {
+"tema": "geo",
+"assunto": "Conferências ambientais",
+"dificuldade": "Média"
+},
+"v77-25": {
+"tema": "geo",
+"assunto": "Projeções cartográficas",
+"dificuldade": "Média"
+},
+"v77-26": {
+"tema": "bio",
+"assunto": "Excreção e adaptação à seca",
+"dificuldade": "Fácil"
+},
+"v77-27": {
+"tema": "gen",
+"assunto": "Mutações e expressão gênica",
+"dificuldade": "Média"
+},
+"v77-28": {
+"tema": "bio",
+"assunto": "Vírus: reprodução do coronavírus",
+"dificuldade": "Média"
+},
+"v77-29": {
+"tema": "bio",
+"assunto": "Fotossíntese e ganho de biomassa",
+"dificuldade": "Fácil"
+},
+"v77-30": {
+"tema": "bio",
+"assunto": "Divisão celular e microtúbulos",
+"dificuldade": "Média"
+},
+"v77-31": {
+"tema": "qui",
+"assunto": "Radioatividade: emissão alfa",
+"dificuldade": "Média"
+},
+"v77-32": {
+"tema": "qui",
+"assunto": "Geometria molecular e funções orgânicas",
+"dificuldade": "Fácil"
+},
+"v77-33": {
+"tema": "qui",
+"assunto": "pH e neutralização",
+"dificuldade": "Média"
+},
+"v77-34": {
+"tema": "qui",
+"assunto": "Equilíbrio heterogêneo",
+"dificuldade": "Média"
+},
+"v77-35": {
+"tema": "qui",
+"assunto": "Polaridade e solubilidade",
+"dificuldade": "Média"
+},
+"v77-36": {
+"tema": "fis",
+"assunto": "Conservação da energia mecânica",
+"dificuldade": "Média"
+},
+"v77-37": {
+"tema": "fis",
+"assunto": "Gases ideais: diagrama P × V",
+"dificuldade": "Fácil"
+},
+"v77-38": {
+"tema": "fis",
+"assunto": "Refração da luz",
+"dificuldade": "Média"
+},
+"v77-39": {
+"tema": "fis",
+"assunto": "Ondas estacionárias em cordas",
+"dificuldade": "Fácil"
+},
+"v77-40": {
+"tema": "ele",
+"assunto": "Potência em associação de lâmpadas",
+"dificuldade": "Média"
+},
+"v77-41": {
+"tema": "mat",
+"assunto": "Porcentagem",
+"dificuldade": "Média"
+},
+"v77-42": {
+"tema": "geom",
+"assunto": "Semelhança e área do trapézio",
+"dificuldade": "Média"
+},
+"v77-43": {
+"tema": "mat",
+"assunto": "Leitura de gráfico de função",
+"dificuldade": "Fácil"
+},
+"v77-44": {
+"tema": "geom",
+"assunto": "Trigonometria e perímetro",
+"dificuldade": "Difícil"
+},
+"v77-45": {
+"tema": "mat",
+"assunto": "Raízes de polinômios",
+"dificuldade": "Média"
+},
+"v77-46": {
+"tema": "mat",
+"assunto": "Máximo da função quadrática",
+"dificuldade": "Média"
+},
+"v77-47": {
+"tema": "prob",
+"assunto": "Probabilidade do evento complementar",
+"dificuldade": "Média"
+},
+"v77-48": {
+"tema": "mat",
+"assunto": "Logaritmos: mudança de base",
+"dificuldade": "Média"
+},
+"v77-49": {
+"tema": "geom",
+"assunto": "Área do octógono e volume do prisma",
+"dificuldade": "Média"
+},
+"v77-50": {
+"tema": "mat",
+"assunto": "Notação científica",
+"dificuldade": "Fácil"
+}
+}

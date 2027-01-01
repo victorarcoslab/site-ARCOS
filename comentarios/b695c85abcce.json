@@ -351,6 +351,46 @@
   },
   "em": "2026-12-29"
  },
+ "b695c85abcce-98": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "C": "Errada. A primeira parte está certa: a punição vem quando a situação não foi corrigida antes. O erro está no final.",
+   "E": "Certa. O item é falso. A multa não impede que a pessoa se regularize depois. O que a resolução diz é que a regularização feita depois do auto de infração não livra da penalidade."
+  }
+ },
+ "b695c85abcce-99": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "C": "Errada. A transparência não torna o pagamento aceitável. Há conflito de interesses: o arquiteto indicaria o fornecedor que paga, e não o melhor para o cliente.",
+   "E": "Certa. O item é falso. O Código de Ética do CAU/BR manda o arquiteto recusar comissão, gratificação ou presente de fornecedores de seus contratantes."
+  }
+ },
+ "b695c85abcce-100": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "C": "Errada. A pessoa física que atua sem registro comete outra infração: exercício ilegal da profissão.",
+   "E": "Certa. O item é falso. Ter um responsável técnico é obrigação da empresa. Por isso, a resolução aponta só a pessoa jurídica como infratora nesse caso."
+  }
+ },
+ "b695c85abcce-101": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "C": "Errada. O item mistura duas situações, copiar e modificar, e muda os termos da lei.",
+   "E": "Certa. O item é falso. A autorização cabe a quem tem os direitos, e não a apenas um dos autores. Além disso, o art. 16 da Lei 12.378 trata de alteração do projeto e fala em falecimento ou incapacidade física do autor, não civil."
+  }
+ },
+ "b695c85abcce-102": {
+  "resposta": "E",
+  "em": "2026-12-29",
+  "motivos": {
+   "C": "Errada. A responsabilidade por equipes que ele dirige existe, mas o começo do item não está de acordo com a lei.",
+   "E": "Certa. O item é falso. A Lei 12.378 diz que é facultado ao arquiteto acompanhar a obra de sua autoria, para ver se ela segue o projeto. É um direito, não uma obrigação."
+  }
+ },
  "b695c85abcce-103": {
   "resposta": "E",
   "motivos": {

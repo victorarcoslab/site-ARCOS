@@ -1,0 +1,322 @@
+{
+"14916834f33c-1": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Está no texto: são citadas a SARS e a MERS, síndromes respiratórias.",
+"B": "Está no texto: outros coronavírus causaram síndromes em 2002 e em 2012.",
+"C": "Certa. É a incorreta: o texto diz que essa transmissão \"ainda se encontra em investigação\".",
+"D": "Está no texto: a confirmação usa exames sofisticados de biologia molecular."
+}
+},
+"14916834f33c-2": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "\"Transmissão\" vem de \"transmitir\", mas com acréscimo de sufixo.",
+"B": "Certa. \"Espirro\" vem de \"espirrar\": o verbo perde o final e vira substantivo.",
+"C": "\"Lenço\" não vem de verbo.",
+"D": "\"Descartável\" é adjetivo, formado com o sufixo \"-ável\"."
+}
+},
+"14916834f33c-3": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O sujeito é \"os coronavírus\", no plural. O verbo devia ser \"têm\", com acento.",
+"B": "Está correto: concorda com \"um novo tipo\".",
+"C": "Está correto: o sujeito também é \"um novo tipo\", no singular.",
+"D": "Está correto: \"haver\" com sentido de \"existir\" fica no singular."
+}
+},
+"14916834f33c-4": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "O plural é diferente: \"períodos\".",
+"B": "É palavra feminina, com plural \"incubações\".",
+"C": "Certa. A forma é a mesma: \"o vírus\" e \"os vírus\".",
+"D": "\"Até\" não é substantivo."
+}
+},
+"14916834f33c-5": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "\"Todavia\" indica oposição e liga orações coordenadas. Não introduz concessão.",
+"B": "\"Portanto\" indica conclusão.",
+"C": "\"Conforme\" indica acordo com algo.",
+"D": "Certa. As duas indicam concessão: algo que não impede o outro fato."
+}
+},
+"14916834f33c-6": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Uma negação se soma à outra: não há tratamento nem vacina.",
+"B": "As duas ideias não se opõem.",
+"C": "Uma parte não explica a outra.",
+"D": "Não há escolha entre uma coisa e outra."
+}
+},
+"14916834f33c-7": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "A palavra \"Arábia\" continua com o mesmo acento.",
+"B": "Certa. Antes se escrevia \"Coréia\". O \"ei\" aberto perdeu o acento nas paroxítonas.",
+"C": "\"Tailândia\" manteve o acento circunflexo.",
+"D": "O nome já era escrito assim, com \"w\"."
+}
+},
+"14916834f33c-8": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "\"Provável\" é paroxítona terminada em \"l\".",
+"B": "Certa. Em \"pú-bli-co\", a sílaba forte é a antepenúltima.",
+"C": "\"Pro-vín-cia\" é paroxítona terminada em ditongo.",
+"D": "\"Já\" tem uma sílaba só."
+}
+},
+"14916834f33c-9": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "\"Cujos\" indica posse, e não há posse aqui.",
+"B": "\"Onde\" retoma lugar, e aqui se retomam pessoas.",
+"C": "O pronome é sujeito de \"tenham viajado\", e sujeito não leva \"a\".",
+"D": "Certa. \"Os quais\" retoma \"os pacientes\", no masculino plural."
+}
+},
+"14916834f33c-10": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O pico é no dia 4, e todas as colunas seguintes são menores.",
+"B": "Depois do dia 4 nenhuma coluna chega à mesma altura.",
+"C": "No início os casos aumentam, até o dia 4.",
+"D": "O aumento parou no dia 4, e houve oscilações antes."
+}
+},
+"14916834f33c-11": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O número de baixo é a média dos dois de cima: (8 + 2) ÷ 2 = 5.",
+"B": "É a diferença 8 − 2. No primeiro triângulo, 6 − 2 já daria 4, mas no segundo 10 − 6 não dá 8.",
+"C": "Não é a média de 8 e 2.",
+"D": "É metade da diferença. No primeiro triângulo isso daria 2, e não 4."
+}
+},
+"14916834f33c-13": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "Não corresponde a 20% de 120.",
+"B": "São 30% de 120, e a parte comum é de 20%.",
+"C": "São os 10% que vieram por outro motivo.",
+"D": "Certa. 90% vieram por um dos dois motivos. 60% + 50% − 90% = 20%, e 20% de 120 são 24."
+}
+},
+"14916834f33c-15": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Falta o final: a última coluna dá 54, e não 5.",
+"B": "Certa. Cada coluna segue uma regra: 8, 6, 4, 2; 0, 1, 0, 1; 1, 2, 3, 4; e 2, 6, 18, 54.",
+"C": "A segunda coluna alterna 0 e 1, então vem 1. E a última multiplica por 3: 54, e não 36.",
+"D": "Só a segunda coluna está errada: depois de 0, 1, 0 vem 1."
+}
+},
+"14916834f33c-16": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O primeiro item é falso: a liberdade de crença é inviolável, e o culto é livre.",
+"B": "O primeiro item é falso, e o segundo é verdadeiro.",
+"C": "O terceiro item é verdadeiro: não há censura nem licença.",
+"D": "Certa. Só o primeiro é falso: a Constituição diz \"inviolável\" e \"livre exercício\"."
+}
+},
+"14916834f33c-19": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Ele foi escritor e professor, mas não se formou em Letras.",
+"B": "Medicina não foi o curso dele. Médico e escritor foi Guimarães Rosa.",
+"C": "Certa. Drummond se formou em Farmácia em Belo Horizonte, em 1925, e quase não exerceu a profissão.",
+"D": "Engenharia não foi o curso dele."
+}
+},
+"14916834f33c-20": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. A Páscoa é o domingo depois da primeira lua cheia que segue o equinócio de março, e o Carnaval é contado a partir dela.",
+"B": "Da Páscoa até a quarta-feira de cinzas são 46 dias, e não 40: os domingos não entram na conta da Quaresma.",
+"C": "É lua cheia, e não nova. E não existe \"equinócio de verão\".",
+"D": "São 46 dias, e não 30."
+}
+},
+"14916834f33c-21": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Compartilhar é dividir o uso com outras pessoas.",
+"B": "Certa. Multitarefa é o sistema que executa vários programas ao mesmo tempo.",
+"C": "\"Polivalente\" não é o termo usado para sistemas.",
+"D": "Proprietário diz respeito à licença: o código pertence à empresa."
+}
+},
+"14916834f33c-22": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "O gráfico de área pinta o espaço abaixo da linha.",
+"B": "O gráfico de barra usa retângulos deitados.",
+"C": "O gráfico de coluna usa retângulos em pé.",
+"D": "Certa. Os pontos soltos cruzam dois valores: um em cada eixo."
+}
+},
+"14916834f33c-23": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. Em Caractere se escolhem o tipo e o tamanho da fonte.",
+"B": "O item III está errado, e falta o II.",
+"C": "O item III está errado: a ortografia fica em outro menu.",
+"D": "O item III está errado: Caractere só muda a aparência do texto."
+}
+},
+"14916834f33c-24": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Não existe esse comando no Writer.",
+"B": "\"Configurar página\" é o nome usado no Word.",
+"C": "Certa. No Writer, as margens ficam no menu Formatar, opção Página.",
+"D": "O menu de texto muda negrito, itálico e outros efeitos, e não margens."
+}
+},
+"14916834f33c-25": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "O item II deixa a A2 de fora, e a divisão só vale para a D2.",
+"B": "Certa. As duas dão 200: a soma 600 dividida por 3, e a função MÉDIA.",
+"C": "O item II não calcula a média, e o item I calcula.",
+"D": "O item II está errado: faltam os parênteses e a célula A2."
+}
+},
+"14916834f33c-26": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. É a exceção: a república é a forma de governo, e não está na lista de fundamentos do artigo 1º.",
+"B": "É o primeiro fundamento da lista.",
+"C": "É o segundo fundamento da lista.",
+"D": "É o quinto fundamento da lista."
+}
+},
+"14916834f33c-27": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "Está correta: é o princípio da legalidade.",
+"B": "Certa. É a exceção: a Constituição exige aviso prévio à autoridade, embora dispense a autorização.",
+"C": "Está correta: é o inciso XVII do artigo 5º.",
+"D": "Está correta: é a requisição, com indenização só se houver dano."
+}
+},
+"14916834f33c-28": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "É preceito do artigo 29 da Constituição.",
+"B": "É preceito do artigo 29, inciso XI.",
+"C": "É preceito do artigo 29, inciso XII.",
+"D": "Certa. É a exceção: a Constituição pede pelo menos 5% do eleitorado, e não 10%."
+}
+},
+"14916834f33c-29": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "Presidente e vice precisam ser natos.",
+"B": "O presidente da Câmara está na linha de sucessão e precisa ser nato.",
+"C": "Certa. É a exceção: só os ministros do STF precisam ser natos. Os do STJ, não.",
+"D": "O presidente do Senado também está na linha de sucessão."
+}
+},
+"14916834f33c-34": {
+"resposta": "D",
+"em": "2026-12-30",
+"motivos": {
+"A": "É parecido com a definição de projeto executivo.",
+"B": "Trata do arquivo dos contratos, e não do que é contrato.",
+"C": "Trata do equilíbrio econômico-financeiro, motivo para alterar o contrato.",
+"D": "Certa. É a definição do artigo 2º, parágrafo único: acordo de vontades com obrigações dos dois lados."
+}
+},
+"14916834f33c-35": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "A lei federal pede lei, e não decreto.",
+"B": "Certa. O artigo 16 diz que a lei municipal define os prazos para aprovar o projeto e aceitar as obras.",
+"C": "O Estado não define esses prazos.",
+"D": "A lei federal deixou os prazos para cada município."
+}
+},
+"14916834f33c-36": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "É medida prevista no artigo 32 do Estatuto da Cidade.",
+"B": "É medida prevista: mudar índices e normas de construção na área.",
+"C": "Certa. É a exceção: a transferência a terceiros está nas regras do direito de superfície.",
+"D": "É medida prevista: regularizar construções fora da lei."
+}
+},
+"14916834f33c-37": {
+"resposta": "C",
+"em": "2026-12-30",
+"motivos": {
+"A": "É exigência para paredes entre a casa e áreas de passagem, sem dormitório.",
+"B": "Fica abaixo do mínimo para parede de geminação.",
+"C": "Certa. Na parede entre casas sem dormitório de nenhum lado, o mínimo é 40 dB.",
+"D": "O mínimo de 45 dB vale quando há dormitório."
+}
+},
+"14916834f33c-38": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. A norma limita o percurso da vaga até o acesso a 50 metros.",
+"B": "Passa do limite em 20 metros.",
+"C": "Passa do limite em 30 metros.",
+"D": "É o dobro do limite."
+}
+},
+"14916834f33c-39": {
+"resposta": "A",
+"em": "2026-12-30",
+"motivos": {
+"A": "Certa. O ar quente é menos denso, sobe e sai por cima, e o ar frio entra por baixo.",
+"B": "Ventilação diluidora é a que mistura ar limpo para baixar a poluição.",
+"C": "O vento atua por diferença de pressão, e não de densidade.",
+"D": "O exaustor eólico depende do vento para girar."
+}
+},
+"14916834f33c-40": {
+"resposta": "B",
+"em": "2026-12-30",
+"motivos": {
+"A": "É a empreitada por preço global.",
+"B": "Certa. Na empreitada integral, o construtor entrega o empreendimento pronto para usar.",
+"C": "É o contrato por administração.",
+"D": "É o contrato misto."
+}
+}
+}

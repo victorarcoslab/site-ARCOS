@@ -197,6 +197,17 @@
   },
   "em": "2026-12-28"
  },
+ "14e3dd674e3d-19": {
+  "resposta": "C",
+  "em": "2026-12-29",
+  "motivos": {
+   "A": "Errada. Metade do quadrado já é 50%, e os quatro triângulos acima da diagonal somam 12,5%, não 2,5%.",
+   "B": "Errada. Com degraus iguais, a área é um número exato de meios quadradinhos: 20 em 32. Isso não dá 57,75%.",
+   "C": "Certa. O lado do quadrado mede 4 degraus, então cabem 16 quadradinhos. Abaixo da diagonal ficam 8. Acima dela, dentro do polígono, há 4 triângulos de meio quadradinho: mais 2. São 10/16 = 62,5%.",
+   "D": "Errada. Passa do valor. A parte acima da diagonal é de 2 quadradinhos em 16, ou 12,5%.",
+   "E": "Errada. Exigiria 10,4 quadradinhos, e o polígono tem exatamente 10."
+  }
+ },
  "14e3dd674e3d-20": {
   "resposta": "A",
   "motivos": {
