@@ -11,9 +11,11 @@ Uma questão real por dia para quem aceitou receber e-mails e ainda não é Prem
 ## Para ligar
 
 1. Aplicar `20261229001000_emails_diarios.sql`. O cadastro, `eh_premium`, as páginas das questões e a de saída já estão no ar.
-2. Victor cola em Edge Functions > Secrets a chave `RESEND_API_KEY`, criada no Resend só com permissão de envio. `EMAIL_REMETENTE` é `Arcos Lab <victor@arcoslab.com>`, confirmado por ele.
+2. Victor cola em Edge Functions > Secrets a chave `RESEND_API_KEY`, criada no Resend só com permissão de envio. O remetente, `Arcos Lab <victor@arcoslab.com>`, confirmado por ele, já está em `index.ts`.
 3. Publicar `emails-diarios` e `sair-dos-emails` com a verificação de JWT desligada. A primeira confere um segredo aleatório guardado no banco; a segunda precisa ser pública.
 4. Teste só com a conta do Victor: parte 1 de `supabase/agendar-emails.sql`. Conferir o e-mail, os links e a saída da lista.
 5. Com o sim dele para os alunos, parte 2 do mesmo arquivo.
 
 Testes: `node testes/emails.mjs`. Prévia em HTML: `node testes/emails.mjs --previa <pasta>`.
+
+Em 01/01/2027, 22h39 de São Paulo, a migração, a parte 1 de `agendar-emails.sql` e as duas funções foram instaladas, e 1 e-mail de teste saiu. A função no ar leva só 1 questão por lista: publique de novo com o `questoes.json` completo antes de ligar para os alunos.
