@@ -20,7 +20,8 @@
     "000018.json",
     "000019.json",
     "000020.json",
-    "000021.json"
+    "000021.json",
+    "000022.json"
   ],
   "ids": [
     "inep-enem-2024-regular-d2-azul7-137",
@@ -221,7 +222,17 @@
     "fuvest-usp-2025-f1-v1-10",
     "fuvest-usp-2025-f1-v1-11",
     "fuvest-usp-2025-f1-v1-12",
-    "fuvest-usp-2025-f1-v1-13"
+    "fuvest-usp-2025-f1-v1-13",
+    "fuvest-usp-2025-f1-v1-14",
+    "fuvest-usp-2025-f1-v1-15",
+    "fuvest-usp-2025-f1-v1-16",
+    "fuvest-usp-2025-f1-v1-17",
+    "fuvest-usp-2025-f1-v1-25",
+    "fuvest-usp-2025-f1-v1-26",
+    "fuvest-usp-2025-f1-v1-27",
+    "fuvest-usp-2025-f1-v1-28",
+    "fuvest-usp-2025-f1-v1-34",
+    "fuvest-usp-2025-f1-v1-36"
   ],
   "pendencias": [
     {
@@ -694,7 +705,17 @@
     "fuvest-usp-2025-f1-v1-10": "fuvest-usp-2025-f1-cancelamento-valores-morais-sancao-economica",
     "fuvest-usp-2025-f1-v1-11": "fuvest-usp-2025-f1-cancelamento-conectivos-correcao-adversativa",
     "fuvest-usp-2025-f1-v1-12": "fuvest-usp-2025-f1-morozov-couldry-extrativismo-colonialismo-dados",
-    "fuvest-usp-2025-f1-v1-13": "fuvest-usp-2025-f1-colonizacao-americas-trabalho-indigena-compulsorio"
+    "fuvest-usp-2025-f1-v1-13": "fuvest-usp-2025-f1-colonizacao-americas-trabalho-indigena-compulsorio",
+    "fuvest-usp-2025-f1-v1-14": "fuvest-usp-2025-f1-confederacao-equador-outorga-1824",
+    "fuvest-usp-2025-f1-v1-15": "fuvest-usp-2025-f1-justica-substantiva-verbete-direitos",
+    "fuvest-usp-2025-f1-v1-16": "fuvest-usp-2025-f1-rampa-dois-segmentos-inclinacao-quadro",
+    "fuvest-usp-2025-f1-v1-17": "fuvest-usp-2025-f1-consolacao-travessia-distancia-atalho",
+    "fuvest-usp-2025-f1-v1-25": "fuvest-usp-2025-f1-escala-mapa-antigo-quarenta-quilometros",
+    "fuvest-usp-2025-f1-v1-26": "fuvest-usp-2025-f1-artico-bering-rotas-noroeste-nordeste",
+    "fuvest-usp-2025-f1-v1-27": "fuvest-usp-2025-f1-degelo-rotacao-segundo-negativo",
+    "fuvest-usp-2025-f1-v1-28": "fuvest-usp-2025-f1-rotacao-terra-oceanic-tides",
+    "fuvest-usp-2025-f1-v1-34": "fuvest-usp-2025-f1-dyonelio-ratos-naziazeno-repouso",
+    "fuvest-usp-2025-f1-v1-36": "fuvest-usp-2025-f1-honwana-dina-madala-maria-capataz"
   },
   "equivalencias": {
     "inep-enem-2024-regular-d2-amarelo5-164": "inep-enem-2024-regular-d2-azul7-137",
@@ -1293,7 +1314,37 @@
     "fuvest-usp-2025-f1-v4-62": "fuvest-usp-2025-f1-v1-12",
     "fuvest-usp-2025-f1-v2-04": "fuvest-usp-2025-f1-v1-13",
     "fuvest-usp-2025-f1-v3-78": "fuvest-usp-2025-f1-v1-13",
-    "fuvest-usp-2025-f1-v4-63": "fuvest-usp-2025-f1-v1-13"
+    "fuvest-usp-2025-f1-v4-63": "fuvest-usp-2025-f1-v1-13",
+    "fuvest-usp-2025-f1-v2-05": "fuvest-usp-2025-f1-v1-14",
+    "fuvest-usp-2025-f1-v3-79": "fuvest-usp-2025-f1-v1-14",
+    "fuvest-usp-2025-f1-v4-64": "fuvest-usp-2025-f1-v1-14",
+    "fuvest-usp-2025-f1-v2-06": "fuvest-usp-2025-f1-v1-15",
+    "fuvest-usp-2025-f1-v3-80": "fuvest-usp-2025-f1-v1-15",
+    "fuvest-usp-2025-f1-v4-65": "fuvest-usp-2025-f1-v1-15",
+    "fuvest-usp-2025-f1-v2-07": "fuvest-usp-2025-f1-v1-16",
+    "fuvest-usp-2025-f1-v3-81": "fuvest-usp-2025-f1-v1-16",
+    "fuvest-usp-2025-f1-v4-66": "fuvest-usp-2025-f1-v1-16",
+    "fuvest-usp-2025-f1-v2-08": "fuvest-usp-2025-f1-v1-17",
+    "fuvest-usp-2025-f1-v3-82": "fuvest-usp-2025-f1-v1-17",
+    "fuvest-usp-2025-f1-v4-67": "fuvest-usp-2025-f1-v1-17",
+    "fuvest-usp-2025-f1-v2-16": "fuvest-usp-2025-f1-v1-25",
+    "fuvest-usp-2025-f1-v3-90": "fuvest-usp-2025-f1-v1-25",
+    "fuvest-usp-2025-f1-v4-75": "fuvest-usp-2025-f1-v1-25",
+    "fuvest-usp-2025-f1-v2-17": "fuvest-usp-2025-f1-v1-26",
+    "fuvest-usp-2025-f1-v3-01": "fuvest-usp-2025-f1-v1-26",
+    "fuvest-usp-2025-f1-v4-76": "fuvest-usp-2025-f1-v1-26",
+    "fuvest-usp-2025-f1-v2-18": "fuvest-usp-2025-f1-v1-27",
+    "fuvest-usp-2025-f1-v3-02": "fuvest-usp-2025-f1-v1-27",
+    "fuvest-usp-2025-f1-v4-77": "fuvest-usp-2025-f1-v1-27",
+    "fuvest-usp-2025-f1-v2-19": "fuvest-usp-2025-f1-v1-28",
+    "fuvest-usp-2025-f1-v3-03": "fuvest-usp-2025-f1-v1-28",
+    "fuvest-usp-2025-f1-v4-78": "fuvest-usp-2025-f1-v1-28",
+    "fuvest-usp-2025-f1-v2-25": "fuvest-usp-2025-f1-v1-34",
+    "fuvest-usp-2025-f1-v3-09": "fuvest-usp-2025-f1-v1-34",
+    "fuvest-usp-2025-f1-v4-84": "fuvest-usp-2025-f1-v1-34",
+    "fuvest-usp-2025-f1-v2-27": "fuvest-usp-2025-f1-v1-36",
+    "fuvest-usp-2025-f1-v3-11": "fuvest-usp-2025-f1-v1-36",
+    "fuvest-usp-2025-f1-v4-86": "fuvest-usp-2025-f1-v1-36"
   },
   "retomada": {
     "ano": 2024,
@@ -1306,12 +1357,12 @@
     "gabarito": "https://fuvest.br/fuvest2025_gabarito_primeira_fase.pdf",
     "acervoOficial": "https://www.fuvest.br/acervo-vestibular-2025/",
     "idioma": "pt-BR",
-    "ultimaQuestao": 13,
-    "proximaQuestao": 14,
-    "proximaPagina": 7,
+    "ultimaQuestao": 36,
+    "proximaQuestao": 37,
+    "proximaPagina": 16,
     "fimBloco": 90,
     "intervalosAnterioresSemRegistro": [],
-    "observacao": "Retomar na questão 14 da V1 da FUVEST 2025, aplicada em 17/11/2024. Usar a tabela de correspondência na página 2 do gabarito. Reservar Ciências da Natureza para Medicina. Enem 2024 regular concluído em Linguagens e Humanas. Manter as quatro pendências fora do treino.",
+    "observacao": "Retomar na questão 37 da V1 da FUVEST 2025, aplicada em 17/11/2024. Conferir equivalências na página 2 do gabarito. Questões 18 a 24, 29 a 33 e 35 reservadas a Medicina por conteúdo de Ciências da Natureza. Enem 2024 regular concluído em Linguagens e Humanas. Manter as quatro pendências fora do treino.",
     "proximoCaderno": {
       "instituicao": "USP",
       "banca": "FUVEST",
@@ -1358,6 +1409,19 @@
         "gabarito": "https://www.comvest.unicamp.br/wp-content/uploads/2024/10/QZ_gabarito_2025_FINAL_site.pdf",
         "paginaGabarito": 1,
         "observacao": "Aplicação de 20/10/2024. Fontes oficiais localizadas em 01/01/2027. A Comvest anulou a questão 53 de Matemática neste modelo. Ao percorrer o caderno, identificar as equivalências em R/W, S/X e T/Y e excluir a anulada do treino em todas as versões."
+      },
+      {
+        "instituicao": "Enem",
+        "banca": "Inep",
+        "edicao": "2025",
+        "ano": 2025,
+        "etapa": "Aplicação regular · 2º dia",
+        "caderno": "7 azul",
+        "acervoOficial": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2025",
+        "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_PV_impresso_D2_CD7.pdf",
+        "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_GB_impresso_D2_CD7.pdf",
+        "paginaGabarito": 1,
+        "observacao": "Fontes localizadas em 02/01/2027. Iniciar Matemática na 136. O gabarito do Inep anula a 174. Conferir as correspondências nas demais cores e excluir a anulada do treino. Reservar 91 a 135 para Medicina."
       }
     ]
   },
@@ -1575,6 +1639,14 @@
       "edicao": "2025",
       "fonte": "https://fuvest.br/fuvest2025_gabarito_primeira_fase.pdf",
       "resultado": "FUVEST 2025, questões 4 a 13, páginas 3 a 7. Conferidas as quatro versões com o gabarito oficial e a tabela da página 2. Imagens e destaques verificados também na reprodução do caderno pelo Objetivo. As 189 respostas anteriores coincidem com as chaves do Inep, da FUVEST 2025 e da FUVEST 2027 retificada em 04/11/2026. Permanecem fora do treino as questões 143 e 169 do Enem 2024 azul 7 e as questões 23 (anulada) e 44 da V1 de 2027."
+    },
+    {
+      "data": "2027-01-02",
+      "caderno": "V1",
+      "etapa": "1ª fase",
+      "edicao": "2025",
+      "fonte": "https://fuvest.br/fuvest2025_gabarito_primeira_fase.pdf",
+      "resultado": "FUVEST 2025, V1, páginas 7 a 15. Conferidas 14 a 17, 25 a 28, 34 e 36 nas quatro versões com as páginas 1 e 2 do gabarito. Figuras de 16, 17 e 26 verificadas também na reprodução do Objetivo. Na 16, os intervalos são os do quadro adaptado da prova. Reservadas a Medicina 18 a 24, 29 a 33 e 35. As 199 respostas anteriores coincidem com as chaves oficiais do Inep e da FUVEST, inclusive a retificação de 04/11/2026. Permanecem pendentes Enem 2024 azul 7, 143 e 169, e FUVEST 2027 V1, 23 anulada e 44."
     }
   ]
 }
