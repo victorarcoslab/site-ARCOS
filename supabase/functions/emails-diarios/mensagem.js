@@ -1,9 +1,15 @@
 /* Texto do e-mail diário. Tudo o que vem do aluno ou das questões é escapado. */
 export const SITE='https://arcoslab.com'
 const AREAS={
- geral:['do ENEM',''],
- medicina:['de vestibulares com Medicina','#medicina'],
- administracao:['da FGV e do Insper','#adm'],
+ enem:['do ENEM',''],
+ medicina:['de vestibulares','#medicina'],
+ administracao:['de vestibulares','#adm'],
+ arquitetura:['de concursos para arquiteto','#concursos'],
+ civil:['de concursos de engenharia civil','#concursos'],
+ eletrica:['de concursos de engenharia elétrica','#concursos'],
+ seguranca:['de concursos de segurança do trabalho','#concursos'],
+ saude:['de concursos de enfermagem','#concursos'],
+ administrativo:['de concursos da área administrativa','#concursos'],
  concurso:['de concursos públicos','#concursos']
 }
 const ESTILOS={b:'strong',i:'em',u:'u',sub:'sub',sup:'sup'}
@@ -15,11 +21,10 @@ export const primeiroNome=nome=>{
  const p=String(nome??'').trim().split(/\s+/)[0]
  return /^[\p{L}][\p{L}'’-]{1,19}$/u.test(p)?p:''
 }
-export const area=a=>Object.hasOwn(AREAS,a)?a:'geral'
 
 /* anterior: questão do último e-mail recebido, ou null no primeiro. sair: endereço da página de saída da lista. */
-export function montar({nome,numero,lista,questao,anterior,total,sair,oferta}){
- const [qual,ancora]=AREAS[lista],ola=primeiroNome(nome),primeiro=numero===1
+export function montar({nome,numero,perfil,questao,anterior,total,sair,oferta}){
+ const [qual,ancora]=AREAS[perfil.enem?'enem':perfil.familia],ola=primeiroNome(nome),primeiro=numero===1
  const pagina=SITE+'/questao/'+questao.id+'/',treino=SITE+'/'+ancora,quantas=Number(total).toLocaleString('pt-BR')
  const assunto=primeiro?'Sua primeira questão do dia':`Questão do dia: ${questao.prova}`
  const saudacao=(ola?`Olá, ${ola}.`:'Olá.')+(primeiro
