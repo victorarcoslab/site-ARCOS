@@ -36,8 +36,8 @@ Uma conta com assinatura aberta não pode ser excluída, para não deixar um car
 
 1. Victor abre a conta no Asaas, aceita o contrato e cadastra o domínio arcoslab.com nela.
 2. Testar primeiro no Sandbox do Asaas: link recorrente com os três meios, renovação, recusa do cartão, cancelamento, estorno e o retorno ao site. A documentação lista `UNDEFINED` e `RECURRENT`, mas não mostra os dois juntos.
-3. Aplicar `migrations/20261230000100_premium.sql`.
-4. Publicar as duas funções com a verificação de JWT desligada (`--no-verify-jwt`). Uma confere a sessão no próprio código e a outra confere a senha do aviso.
+3. Aplicar `migrations/20261230000100_premium.sql`. Feito em 01/01/2027, com a assinatura desligada.
+4. Publicar as duas funções (feito em 01/01/2027; repetir a cada mudança em `_shared/premium.ts`) com a verificação de JWT desligada (`--no-verify-jwt`). Uma confere a sessão no próprio código e a outra confere a senha do aviso.
 5. Guardar nos segredos do Supabase, direto no painel: `ASAAS_API_KEY` e, só na conta definitiva, `ASAAS_API_URL` (`https://api.asaas.com/v3`). Sem `ASAAS_API_URL`, o código usa o Sandbox.
 6. O webhook não precisa ser criado à mão: a primeira assinatura o cadastra no Asaas, com senha derivada da chave. Ao trocar a chave, abrir uma assinatura de teste logo em seguida, porque só então o webhook recebe a senha nova. A chave precisa das permissões de links de pagamento, cobranças, assinaturas e webhooks, e da leitura dos dados da conta.
 7. Decidir os lembretes de vencimento de Pix e boleto. Os do Asaas custam R$ 0,99 por cobrança paga e estão desligados.
