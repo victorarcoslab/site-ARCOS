@@ -182,11 +182,19 @@ function escolherProva(destino=''){
  mostra()
  el('provaCorpo').querySelector('h1').focus({preventScroll:true})
 }
+/* Depois da prova e da rotina vem o teste de nível, para quem ainda não o fez nem treinou esta prova. Dá para deixar para depois. */
+function provaDepois(){
+ const p=provaAchar(provaGuardada()?.id)
+ if(p&&provaFeitas(p).size<10&&pgOferecer())pgAbrir()
+ else inicio()
+}
 /* Nos vestibulares, o curso separa a nota de corte e o grupo do simulado. */
 function provaCurso(id,destino){
  const p=provaAchar(id),fim=(objetivo,curso)=>{
   if(!provaDefinir(id,{objetivo,curso}))return void(el(el('pvErro')?'pvErro':'pvAchou').textContent='Este navegador não deixou salvar a escolha.')
-  if(destino)location.hash=destino;else minhaProva()
+  if(destino)location.hash=destino
+  else if(!dgLer()?.minutos)dgRotina(provaDepois)
+  else provaDepois()
  }
  if(p.tipo==='concurso')return fim('concurso')
  if(provaSoMedicina.includes(id))return fim('medicina')

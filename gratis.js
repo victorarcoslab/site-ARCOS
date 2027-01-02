@@ -173,6 +173,11 @@ function pgTela(html){
  el('pgCorpo').innerHTML=html
  window.scrollTo(0,0);el('pgCorpo').querySelector('h1')?.focus({preventScroll:true})
 }
+/* A prova escolhida tem questões suficientes e ainda não tem teste de nível feito. */
+function pgOferecer(){
+ const p=pgProva(),d=pgLer()
+ return !!p&&!(d?.fim&&d.codigo===p.codigo)&&pgBanco(p,dgLer()?.lingua||'respostas').length>=pgConfig.questoes
+}
 function pgEscolher(){arcosProva.mudar('prova-gratis')}
 function pgInicio(p,andamento){
  const banco=p?pgBanco(p,andamento?.lingua||dgLer()?.lingua||'respostas'):[],feitas=andamento?andamento.itens.filter(i=>'r' in i).length:0
@@ -180,12 +185,13 @@ function pgInicio(p,andamento){
  pgTela('<article class="pgCartao"><b class="tag">PROVA DIAGNÓSTICA GRATUITA</b><h1 tabindex="-1">'+(p?esc(p.nome):'Veja como você está hoje')+'</h1>'+
  (!p?'<p>Escolha a prova ou o concurso em que você quer passar e responda 10 questões reais. No fim, você vê quantas acertou e em quais assuntos precisa focar.</p><div class="pgAcoes"><button class="primary" id="pgMudar">Escolher minha prova</button></div>':
  poucas?'<p>Ainda não temos '+pgConfig.questoes+' questões completas desta prova. Escolha outra para fazer o diagnóstico.</p><div class="pgAcoes"><button class="primary" id="pgMudar">Escolher outra prova</button></div>':
- '<p>São 10 questões reais, já aplicadas, dos assuntos que mais aparecem nesta prova. Você vê a correção só no fim, com os assuntos que já domina e os que precisa estudar mais.</p><p class="pgNota">Não há limite de tempo. Dá para parar e continuar depois neste navegador.</p>'+
+ '<p><b>Este é o seu teste de nível.</b> São 10 questões reais, já aplicadas, dos assuntos que mais aparecem nesta prova. Você vê a correção só no fim, com os assuntos que já domina e os que precisa estudar mais.</p><p class="pgNota">Não há limite de tempo. Dá para parar e continuar depois'+(account?', em qualquer aparelho.':' neste navegador.')+'</p>'+
  (idiomas?'<fieldset class="pgIdioma"><legend>Língua estrangeira</legend>'+[['respostas','Inglês'],['espanhol','Espanhol']].map(([v,t])=>'<label><input type="radio" name="pgLingua" value="'+v+'" '+(v===(dgLer()?.lingua||'respostas')?'checked':'')+'><span>'+t+'</span></label>').join('')+'</fieldset>':'')+
- '<div class="pgAcoes"><button id="pgMudar">Mudar de prova</button><button class="primary" id="pgIr">'+(andamento?'Continuar da questão '+(feitas+1):'Começar')+'</button></div>')+'</article>'+
+ '<div class="pgAcoes"><button id="pgMudar">Mudar de prova</button><button class="primary" id="pgIr">'+(andamento?'Continuar da questão '+(feitas+1):'Começar')+'</button></div><button class="textlink" id="pgDepois">'+(andamento?'Continuar depois':'Fazer depois')+'</button>')+'</article>'+
  (p&&!poucas?pgCartaoDia(p):'')+
  (!andamento&&pg?.fim?'<button class="textlink" id="pgAntigo">Ver meu resultado de '+esc(pg.prova)+'</button>':''))
  el('pgMudar').onclick=pgEscolher
+ if(el('pgDepois'))el('pgDepois').onclick=()=>inicio()
  if(el('pgAntigo'))el('pgAntigo').onclick=()=>pgResultado()
  if(el('pgIr'))el('pgIr').onclick=()=>andamento?pgQuestao():pgComecar(p,document.querySelector('[name=pgLingua]:checked')?.value||'respostas')
  pgLigarDia()
@@ -252,6 +258,7 @@ function pgResultado(){
  const linha=(g,treina)=>'<div class="pgLinha"><div><b>'+esc(g.nome)+'</b><small>'+g.certas+' de '+g.total+(g.total===1?' certa':' certas')+'. '+quantas(g)+'</small></div>'+(treina&&atual&&daProva[g.id]?'<button type="button" data-treinar="'+esc(g.id)+'" aria-label="Treinar '+esc(g.nome)+'">Treinar</button>':'')+'</div>'
  pgTela('<section class="pgTopo"><b class="tag">PROVA DIAGNÓSTICA</b><h1 tabindex="-1">Você acertou '+acertos+' de '+total+'</h1><p>'+esc(pg.prova)+' · '+new Date(pg.fim).toLocaleDateString('pt-BR')+(pg.anterior?' · Na anterior, '+pg.anterior.acertos+' de '+pg.anterior.total:'')+'</p><p id="pgEmail" role="status"></p></section>'+
  (pg.semSalvar?'<p class="pgAlerta" role="alert">Este navegador não deixou salvar suas respostas. O resultado some ao fechar a página.</p>':'')+
+ (atual&&dgLer()?.fim?'<article class="pgCartao pgDia"><div><h2>Seu plano de estudo está pronto</h2><p>Ele usa seus horários, seu tempo por dia e este resultado.</p></div><button type="button" class="primary" id="pgPlano" onclick="diagnostico()">Ver meu plano</button></article>':'')+
  (foco.length?'<article class="pgCartao"><h2>Assuntos para focar</h2>'+foco.map(g=>linha(g,true)).join('')+'</article>':'')+
  (bons.length?'<article class="pgCartao"><h2>'+(foco.length?'Assuntos em que você foi bem':'Você acertou todos os assuntos')+'</h2>'+bons.map(g=>linha(g)).join('')+'</article>':'')+
  '<p class="pgNota">Dez questões dão uma primeira pista, não uma previsão de nota ou de aprovação.</p>'+

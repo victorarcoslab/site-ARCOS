@@ -19,6 +19,7 @@ const dgConcurso={
 /* Médias nacionais do Enem 2024 divulgadas pelo Inep. As áreas têm escalas diferentes, por isso cada nota é comparada com a média da própria área. */
 const dgEnem={linguagens:['Linguagens',528],humanas:['Humanas',517],natureza:['Natureza',495],matematica:['Matemática',529]}
 const dgHoras=[[30,'30 min'],[60,'1 hora'],[120,'2 horas'],[180,'3 horas'],[240,'4 horas'],[300,'5 horas'],[360,'6 horas ou mais']]
+const dgHorarios=[['cedo','Antes das 8h'],['manha','De manhã, das 8h às 12h'],['tarde','À tarde, das 12h às 18h'],['noite','À noite, das 18h às 22h'],['madrugada','Depois das 22h'],['varia','Varia a cada dia']]
 const dgHabitos={
  ritmo:['Como é sua rotina de estudo hoje?',[['todo','Estudo quase todo dia'],['alguns','Estudo alguns dias, sem ordem fixa'],['vespera','Deixo para perto da prova'],['parado','Estou começando ou voltando agora']]],
  partida:['Como você prefere começar um assunto?',[['teoria','Lendo ou vendo a teoria'],['questoes','Indo direto para as questões']]],
@@ -96,8 +97,19 @@ function dgMateriasAtuais(){
 
 /* Prioridades: dificuldade dita pelo aluno, notas do Enem, erros no próprio site e base do curso. */
 function dgUltimoEnem(){return dg.notas.filter(n=>n.tipo==='enem').sort((a,b)=>b.ano-a.ano)[0]}
+/* Questões do teste de nível desta prova: id e se acertou. */
+function dgNivel(){
+ const t=pgLer(),p=pgProva()
+ return new Map(t?.fim&&t.codigo===p?.codigo?t.itens.filter(i=>'r' in i).map(i=>[i.id,i.ok]):[])
+}
+function dgPontosNivel(nivel,ids,motivos){
+ const r=ids.filter(i=>nivel.has(i)),erros=r.filter(i=>!nivel.get(i)).length
+ if(!erros||erros/r.length<.5)return 0
+ motivos.push('você errou '+erros+' de '+r.length+' no teste de nível')
+ return 1+erros
+}
 function dgPrioridades(){
- const linhas=[]
+ const linhas=[],nivel=dgNivel()
  if(dg.objetivo==='concurso'){
   const ids=dgIdsConcurso(),hist=readSaved('livre').q||{},cargo=dgCargoAlvo(),proprio=cargo?.trilha?readSaved(cargo.trilha).q||{}:{}
   for(const [id,[nome,re]] of Object.entries(dgConcurso)){
@@ -105,6 +117,7 @@ function dgPrioridades(){
    if(!itens.length)continue
    const motivos=[];let pontos=itens.length/ids.length
    if(dg.dificeis.includes(id)){pontos+=3;motivos.push('você marcou como difícil')}
+   pontos+=dgPontosNivel(nivel,itens,motivos)
    const feitos=itens.map(i=>proprio[i]||hist[i]).filter(Boolean),erros=feitos.filter(r=>r.streak===0).length
    if(feitos.length>=5&&erros/feitos.length>.4){pontos+=2;motivos.push('você errou '+erros+' das '+feitos.length+' que respondeu aqui')}
    if(!motivos.length)motivos.push(cargo?'cai no treino do cargo escolhido':'tem bastante questão no banco')
@@ -124,6 +137,7 @@ function dgPrioridades(){
    if(dg.dificeis.includes(id)){pontos+=3;motivos.push('você marcou como difícil')}
    if(grupo===pior){pontos+=2;motivos.push(dgEnem[grupo][0]+' foi sua área mais fraca no Enem '+enem.ano)}
    else if(dif[grupo]<0){pontos+=1;motivos.push('sua nota de '+dgEnem[grupo][0]+' no Enem ficou abaixo da média nacional')}
+   pontos+=dgPontosNivel(nivel,itens.map(q=>q.id),motivos)
    const ids=new Set(itens.map(q=>q.id)),ultimos=new Map()
    for(const e of eventos)if(ids.has(e.id))ultimos.set(e.id,e.ok)
    const erros=[...ultimos.values()].filter(x=>!x).length
@@ -185,14 +199,16 @@ const dgPassos=[
    dgCampo('Marque todas as que quiser',dgOpcoes('alvos',[...dgEscolas().map(([e,n])=>[e,e,num(n)+' questões em texto']),['nao_sei','Outra ou ainda não sei']],dg.alvos,true),dg.objetivo==='outro'?'Ainda não temos um treino só para '+esc(dg.curso)+'. Estas provas têm questões úteis para vários cursos.':'')+
    dgCampo('Língua estrangeira',dgOpcoes('lingua',[['respostas','Inglês'],['espanhol','Espanhol']],[dg.lingua])),
   ler(){dg.alvos=dgMarcados('alvos');if(dg.objetivo!=='concurso')dg.lingua=dgMarcados('lingua')[0]||'respostas'}},
- {titulo:'Quanto tempo você tem?',html:()=>dgCampo('Quantas horas você quer estudar por dia?',dgOpcoes('minutos',dgHoras,[String(dg.minutos)]))+
+ {titulo:'Quanto tempo você tem?',rotina:true,html:()=>dgCampo('Em quais horários você pode estudar?',dgOpcoes('horarios',dgHorarios,dg.horarios||[],true),'Marque todos os que servem.')+
+  dgCampo('Quantas horas por dia você pode estudar?',dgOpcoes('minutos',dgHoras,[String(dg.minutos)]))+
   dgCampo('Em quantos dias da semana?',dgOpcoes('dias',[1,2,3,4,5,6,7].map(n=>[n,String(n)]),[String(dg.dias)]))+
   dgCampo('Quando é a sua prova?',dgOpcoes('prazo',[['3','Em até 3 meses'],['6','De 3 a 6 meses'],['12','Daqui a mais de 6 meses'],['nao_sei','Ainda não sei']],[dg.prazo])),
   ler(){
-   const m=Number(dgMarcados('minutos')[0]),d=Number(dgMarcados('dias')[0])
-   if(!m)return 'Escolha quanto tempo você quer estudar por dia.'
+   const h=dgMarcados('horarios'),m=Number(dgMarcados('minutos')[0]),d=Number(dgMarcados('dias')[0])
+   if(!h.length)return 'Marque ao menos um horário em que você pode estudar.'
+   if(!m)return 'Escolha quantas horas você pode estudar por dia.'
    if(!d)return 'Escolha quantos dias por semana.'
-   dg.minutos=m;dg.dias=d;dg.prazo=dgMarcados('prazo')[0]||'nao_sei'
+   dg.horarios=h;dg.minutos=m;dg.dias=d;dg.prazo=dgMarcados('prazo')[0]||'nao_sei'
   }},
  {titulo:'Onde você tem mais dificuldade?',html:()=>dgCampo('Marque até 3 matérias',dgOpcoes('dificeis',dgMateriasAtuais(),dg.dificeis,true),'Se não souber, deixe em branco.'),
   ler(){const v=dgMarcados('dificeis');if(v.length>3)return 'Marque no máximo 3 matérias.';dg.dificeis=v}},
@@ -262,9 +278,29 @@ function dgLinhaNota(n){
   (n.tipo==='vestibular'||n.tipo==='concurso'?c('nome','Nome da prova',n.tipo==='concurso'?'placeholder="Ex. TJ-SP Escrevente"':'placeholder="Ex. Unicamp"'):'')+c('ano','Ano','placeholder="2026"')+
   (n.tipo==='enem'?Object.entries(dgEnem).map(([k,[t]])=>c(k,t)).join('')+c('redacao','Redação'):c('acertos','Acertos')+c('total','Total de questões')+c('nota','Nota final (opcional)'))+'</div></div>'
 }
-function dgNovo(){return {versao:1,objetivo:'',curso:'',alvos:[],lingua:'respostas',minutos:0,dias:0,prazo:'',dificeis:[],habitos:{},travas:[],notas:[],passo:0,fim:0}}
+function dgNovo(){return {versao:1,objetivo:'',curso:'',alvos:[],lingua:'respostas',horarios:[],minutos:0,dias:0,prazo:'',dificeis:[],habitos:{},travas:[],notas:[],passo:0,fim:0}}
 function dgLista(){return dgPassos.filter(p=>!p.cota||!(window.arcosCotas&&dgCotas))}
 
+/* Entrada do aluno: só a rotina, para o teste de nível vir logo. O plano já sai com isso e as outras perguntas ficam para depois. */
+function dgRotina(seguir){
+ for(const d of document.querySelectorAll('dialog[open]'))d.close()
+ route('diagnostico');dgVez++
+ document.title='Arcos Lab · Sua rotina'
+ dg=dgLer()||provaNoDiagnostico(dgNovo())
+ const p=dgPassos.find(x=>x.rotina)
+ el('dgCorpo').innerHTML='<article class="dgCartao"><b class="tag">SUA ROTINA</b><h1 tabindex="-1">Quando você pode estudar?</h1><p class="dgDica">Com estas respostas e um teste de nível de 10 questões, montamos o seu plano de estudo.</p><form id="dgForm" novalidate>'+p.html()+'<p role="alert" class="dgErro" id="dgErro"></p><div class="dgAcoes"><button type="button" id="dgDepois">Responder depois</button><button class="primary">Continuar</button></div></form></article>'
+ el('dgForm').addEventListener('input',()=>{el('dgErro').textContent=''})
+ el('dgForm').onsubmit=e=>{
+  e.preventDefault()
+  const erro=p.ler()
+  if(erro){el('dgErro').textContent=erro;return}
+  dg.fim=Date.now();dg.basico=true
+  if(!dgGravar()){el('dgErro').textContent='Este navegador não deixou salvar suas respostas.';return}
+  seguir()
+ }
+ el('dgDepois').onclick=()=>seguir()
+ window.scrollTo(0,0);el('dgCorpo').querySelector('h1').focus({preventScroll:true})
+}
 async function diagnostico(refazer=false){
  for(const d of document.querySelectorAll('dialog[open]'))d.close()
  route('diagnostico')
@@ -306,7 +342,7 @@ function dgSeguir(){
  const fim=dgPasso===dgListas.length-1
  dg.passo=fim?0:dgPasso+1
  provaDoDiagnostico(dg,dgPasso)
- if(fim)dg.fim=Date.now()
+ if(fim){dg.fim=Date.now();delete dg.basico}
  const salvo=dgGravar()
  if(fim)dgResultado(salvo);else dgAbrir(dgPasso+1)
 }
@@ -320,7 +356,8 @@ function dgResultado(salvo=true){
  el('dgCorpo').innerHTML='<section class="dgTopo"><b class="tag">MEU DIAGNÓSTICO</b><h1 tabindex="-1">'+esc(meta)+'</h1><p>'+(alvos?esc(alvos)+' · ':'')+dgTempo(dg.minutos)+' por dia, '+dg.dias+(dg.dias===1?' dia':' dias')+' por semana</p>'+(tops.length?'<button class="bright" id="dgTreinar">Começar meu treino →</button>':'')+'</section>'+
  (salvo?'':'<p class="dgAviso" role="alert">Este navegador não deixou salvar suas respostas. O plano some ao fechar a página.</p>')+
  '<article class="dgCartao"><h2>Comece por aqui</h2>'+(tops.map((t,i)=>'<div class="dgPrior"><span class="dgNum">'+(i+1)+'</span><div><b>'+esc(t.nome)+'</b><small>'+esc(dgFrase(t.motivos))+(t.geral?' Como há poucas questões das provas que você marcou, o treino inclui outras.':'')+'</small></div><button data-top="'+i+'" aria-label="Treinar '+esc(t.nome)+'">Treinar</button></div>').join('')||'<p>Ainda não há questões em texto para este objetivo.</p>')+'</article>'+
- '<div class="dgDuas"><article class="dgCartao"><h2>Seu dia de estudo</h2><ul><li><b>'+dgTempo(plano.questoes)+'</b> de questões e correção</li>'+(plano.teoria?'<li><b>'+dgTempo(plano.teoria)+'</b> de teoria e revisão</li>':'')+'<li>'+(plano.bloco<dg.minutos?'Blocos de <b>'+dgTempo(plano.bloco)+'</b>, com pausa entre eles':'Um bloco só, sem interrupção')+'</li><li>Meta de cerca de <b>'+plano.meta+' questões</b> por dia</li></ul><p class="dgDica">Estimativa com 4 minutos por questão, contando a correção. Ajuste conforme seu ritmo.</p><button id="dgMeta">Usar esta meta no site</button><p role="status" id="dgMetaAviso" class="dgDica"></p></article>'+
+ (dg.basico?'<article class="dgCartao"><h2>Deixe o plano mais preciso</h2><p>Conte suas dificuldades, seu jeito de estudar e as notas que já tem.</p><div class="dgAcoes"><button id="dgMais">Responder mais perguntas</button></div></article>':'')+
+ '<div class="dgDuas"><article class="dgCartao"><h2>Seu dia de estudo</h2><ul><li><b>'+dgTempo(plano.questoes)+'</b> de questões e correção</li>'+(plano.teoria?'<li><b>'+dgTempo(plano.teoria)+'</b> de teoria e revisão</li>':'')+'<li>'+(dg.horarios?.length?'Seus horários: <b>'+esc(dgHorarios.filter(([h])=>dg.horarios.includes(h)).map(([,t])=>t[0].toLowerCase()+t.slice(1)).join('; '))+'</b></li><li>':'')+(plano.bloco<dg.minutos?'Blocos de <b>'+dgTempo(plano.bloco)+'</b>, com pausa entre eles':'Um bloco só, sem interrupção')+'</li><li>Meta de cerca de <b>'+plano.meta+' questões</b> por dia</li></ul><p class="dgDica">Estimativa com 4 minutos por questão, contando a correção. Ajuste conforme seu ritmo.</p><button id="dgMeta">Usar esta meta no site</button><p role="status" id="dgMetaAviso" class="dgDica"></p></article>'+
  '<article class="dgCartao"><h2>Sua semana</h2><ol class="dgSemana">'+semana.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ol></article></div>'+
  (dicas.length?'<article class="dgCartao"><h2>Pelo seu jeito de estudar</h2><div class="dgDicas">'+dicas.map(([t,x])=>'<div><b>'+esc(t)+'</b><p>'+esc(x)+'</p></div>').join('')+'</div></article>':'')+
  (notas.length?'<article class="dgCartao"><h2>Suas notas</h2>'+notas.map(n=>'<div class="dgLinha"><b>'+esc(({enem:'Enem',fuvest:'FUVEST'}[n.tipo]||n.nome)+' '+n.ano)+'</b><span>'+(n.tipo==='enem'?[...Object.entries(dgEnem).map(([k,[t]])=>[k,t]),['redacao','Redação']].filter(([k])=>n[k]!=null).map(([k,t])=>t+' '+n1(n[k])).join(' · '):[n.acertos!=null?n.acertos+' de '+n.total+' acertos ('+Math.round(100*n.acertos/n.total)+'%)':'',n.nota!=null?'nota '+n1(n.nota):''].filter(Boolean).join(' · '))+'</span></div>').join('')+(enem?'<p class="dgDica">Para achar sua área mais fraca, comparamos cada nota com a média nacional do Enem 2024: '+Object.values(dgEnem).map(([t,m])=>t+' '+m).join(', ')+'.</p>':'')+'</article>':'')+
@@ -338,6 +375,7 @@ function dgResultado(salvo=true){
   }catch{el('dgMetaAviso').textContent='Não foi possível salvar a meta neste navegador.'}
  }
  el('dgMudar').onclick=()=>diagnostico(true)
+ if(el('dgMais'))el('dgMais').onclick=()=>dgAbrir(dgPassos.findIndex(x=>x.rotina)+1)
  el('dgCota').onclick=()=>window.arcosCotas?arcosCotas.mudar():dgAbrir(dgLista().length-1)
  el('dgApagar').onclick=async()=>{
   if(!confirm('Apagar suas respostas, as notas cadastradas e a cota informada? Seu histórico de questões continua salvo.'))return

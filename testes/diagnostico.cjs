@@ -43,7 +43,7 @@ const ok=(v,nome)=>{assert.ok(v,nome);passou++}
   await pg.segue();ok((await pg.textContent('#dgErro')).includes('Escolha um objetivo'),'exige objetivo')
   await pg.marca('objetivo','medicina');await pg.foto('objetivo');await pg.segue()
   await pg.titulo('Quais provas você vai fazer?');await pg.marca('alvos','FUVEST (USP)');await pg.marca('alvos','ENEM');await pg.foto('provas');await pg.segue()
-  await pg.titulo('Quanto tempo você tem?');await pg.marca('minutos','120');await pg.marca('dias','5');await pg.marca('prazo','6');await pg.foto('tempo');await pg.segue()
+  await pg.titulo('Quanto tempo você tem?');await pg.marca('horarios','noite');await pg.marca('minutos','120');await pg.marca('dias','5');await pg.marca('prazo','6');await pg.foto('tempo');await pg.segue()
   await pg.titulo('Onde você tem mais dificuldade?');for(const m of ['fis','qui','mat','bio'])await pg.marca('dificeis',m)
   await pg.segue();ok((await pg.textContent('#dgErro')).includes('no máximo 3'),'limita matérias');await pg.uncheck('[value=bio]');await pg.uncheck('[value=mat]');await pg.foto('materias');await pg.segue()
   await pg.titulo('Como você estuda?')
@@ -83,7 +83,7 @@ const ok=(v,nome)=>{assert.ok(v,nome);passou++}
   if(curso)await pg.fill('#dgCurso',curso);await pg.segue();await pg.waitForSelector('[name=alvos]')
  }
  const resto=async()=>{
-  await pg.segue();await pg.marca('minutos','30');await pg.marca('dias','1');await pg.segue()
+  await pg.segue();await pg.marca('horarios','manha');await pg.marca('minutos','30');await pg.marca('dias','1');await pg.segue()
   for(const t of ['Onde você tem mais dificuldade?','Como você estuda?','O que atrapalha você?','Você já tem alguma nota?']){await pg.titulo(t);await pg.segue()}
  }
  await rapido('concurso');await pg.marca('alvos','2');await resto();await pg.titulo('Você participa de alguma cota?');await pg.segue();await pg.titulo('Concurso');await pg.foto('concurso')
