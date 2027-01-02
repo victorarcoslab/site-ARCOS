@@ -105,13 +105,15 @@ async function subscribe(env: Env, aluno: string, origin: string) {
  const attempt = await db(env, 'assinatura_abrir', { p_aluno: aluno })
  if (attempt.link) return { url: attempt.link }
  await ensureWebhook(env)
- const link = await asaas(env, 'POST', '/paymentLinks', {
+ const create = (callback?: Data) => asaas(env, 'POST', '/paymentLinks', {
   name: 'Arcos Lab Premium', description: 'Assinatura mensal. Cancele quando quiser em Minha conta.',
   value: Number(attempt.valor), billingType: 'UNDEFINED', chargeType: 'RECURRENT', subscriptionCycle: 'MONTHLY',
-  dueDateLimitDays: 3, limit: 1, notificationEnabled: false, isAddressRequired: false,
-  externalReference: attempt.id,
-  // Asaas refuses a return address outside the domain registered in the account, which is the case of the preview site.
-  callback: origin.endsWith('arcoslab.com') ? { successUrl: origin + '/?premium=retorno', autoRedirect: true } : undefined
+  dueDateLimitDays: 3, limit: 1, notificationEnabled: false, isAddressRequired: false, externalReference: attempt.id, callback
+ })
+ // Asaas refuses a return address outside the domain registered in the account. The student can still pay and come back by hand.
+ const link = await create({ successUrl: origin + '/?premium=retorno', autoRedirect: true }).catch(error => {
+  if (!String(error).endsWith(' 400')) throw error
+  return create()
  })
  const url = payUrl(link?.url)
  if (!link?.id || !url) throw Error('Asaas: link inválido')

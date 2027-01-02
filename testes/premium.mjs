@@ -46,7 +46,9 @@ globalThis.fetch=async(url,o={})=>{
  }
  if(kind==='paymentLinks'&&o.method==='POST'){
   assert.equal(hooks.length,1)
-  const body=JSON.parse(o.body),link={id:'link'+ ++serial,url:'https://sandbox.asaas.com/c/'+serial,deleted:false}
+  const body=JSON.parse(o.body)
+  if(body.callback&&!body.callback.successUrl.startsWith('https://arcoslab.com/'))return json({errors:[{code:'invalid_object'}]},400)
+  const link={id:'link'+ ++serial,url:'https://sandbox.asaas.com/c/'+serial,deleted:false}
   links[link.id]=link;created.push(body);return json(link)
  }
  const item={paymentLinks:links,subscriptions:subs,payments:charges}[kind]?.[id]
