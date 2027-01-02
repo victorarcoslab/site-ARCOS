@@ -20,7 +20,8 @@
     "000018.json",
     "000019.json",
     "000020.json",
-    "000021.json"
+    "000021.json",
+    "000022.json"
   ],
   "ids": [
     "fgv-cmsp-2024-arquitetura-t1-56",
@@ -196,7 +197,15 @@
     "fgv-pmn-2023-arquiteto-t1-45",
     "fgv-pmn-2023-arquiteto-t1-47",
     "fgv-pmn-2023-arquiteto-t1-48",
-    "fgv-pmn-2023-arquiteto-t1-49"
+    "fgv-pmn-2023-arquiteto-t1-49",
+    "fgv-pmn-2023-arquiteto-t1-52",
+    "fgv-pmn-2023-arquiteto-t1-53",
+    "fgv-pmn-2023-arquiteto-t1-56",
+    "fgv-pmn-2023-arquiteto-t1-57",
+    "fgv-pmn-2023-arquiteto-t1-58",
+    "fgv-pmn-2023-arquiteto-t1-59",
+    "fgv-pmn-2023-arquiteto-t1-60",
+    "fgv-pmn-2023-arquiteto-t1-61"
   ],
   "pendencias": [
     {
@@ -2042,6 +2051,185 @@
       ],
       "motivo": "Anulada nas quatro versões. O definitivo substituiu A por asterisco. A análise técnica não atribui motivo oficial à anulação.",
       "gabaritoPreliminar": "https://conhecimento.fgv.br/sites/default/files/concursos/smum-niteroi-2023-gabaritos-para-publicacao.pdf#page=3"
+    },
+    {
+      "banca": "FGV",
+      "instituicao": "Prefeitura Municipal de Niterói",
+      "municipio": "Niterói",
+      "uf": "RJ",
+      "ano": 2023,
+      "cargo": "Arquiteto",
+      "edital": "Edital nº 01, de 31/12/2019",
+      "urlEdital": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_pmn_31_12_2019_retificado_5_28_04_2023.pdf",
+      "urlConcurso": "https://conhecimento.fgv.br/concursos/pmn20",
+      "dataAplicacao": "2023-07-16",
+      "caderno": "Tipo 1 · branca · tarde",
+      "prova": "https://conhecimento.fgv.br/sites/default/files/concursos/arquitetons001-tipo-1.pdf",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-niteroi-gabaritos-definitivos.pdf#page=3",
+      "paginaGabarito": 3,
+      "edicao": "2023",
+      "orgao": "Prefeitura Municipal de Niterói · Secretaria Municipal de Urbanismo e Mobilidade",
+      "etapa": "Prova escrita objetiva · 16/07/2023",
+      "turno": "tarde",
+      "cor": "branca",
+      "idioma": "pt-BR",
+      "bloco": "Módulo III · Conhecimentos específicos",
+      "tipoGabarito": "definitivo",
+      "procedencia": "FGV · PMN, edital retificado em 28/04/2023. Definitivo de 10/08/2023, p. 3, quadros Arquiteto. Cabeçalho divergente (TJBA, conciliador), sem errata localizada. Correspondência confirmada pelo link oficial da PMN, capa do definitivo, data, cargo, comparação com o preliminar identificado como Niterói e cotejo integral deste item nos quatro cadernos. Respostas lidas na imagem do definitivo.",
+      "id": "fgv-pmn-2023-arquiteto-t1-54",
+      "idCanonico": "fgv-pmn-2023-arquiteto-sanitario-acessivel-espelho-barras",
+      "area": "arquitetura",
+      "areasCompativeis": [
+        "arquitetura"
+      ],
+      "compartilhada": false,
+      "equivalencias": [
+        {
+          "id": "fgv-pmn-2023-arquiteto-t2-50",
+          "caderno": "Tipo 2 · verde · tarde",
+          "numero": 50,
+          "pagina": 11,
+          "prova": "https://conhecimento.fgv.br/sites/default/files/concursos/arquitetons001-tipo-2.pdf",
+          "paginaGabarito": 3,
+          "correta": null
+        },
+        {
+          "id": "fgv-pmn-2023-arquiteto-t3-53",
+          "caderno": "Tipo 3 · amarela · tarde",
+          "numero": 53,
+          "pagina": 11,
+          "prova": "https://conhecimento.fgv.br/sites/default/files/concursos/arquitetons001-tipo-3.pdf",
+          "paginaGabarito": 3,
+          "correta": null
+        },
+        {
+          "id": "fgv-pmn-2023-arquiteto-t4-61",
+          "caderno": "Tipo 4 · azul · tarde",
+          "numero": 61,
+          "pagina": 13,
+          "prova": "https://conhecimento.fgv.br/sites/default/files/concursos/arquitetons001-tipo-4.pdf",
+          "paginaGabarito": 3,
+          "correta": null
+        }
+      ],
+      "numero": 54,
+      "pagina": 12,
+      "referenciaOriginal": "https://conhecimento.fgv.br/sites/default/files/concursos/arquitetons001-tipo-1.pdf#page=12",
+      "disciplina": "Acessibilidade",
+      "assunto": "Sanitários",
+      "subassunto": "Espelho, porta, barras, giro e drenagem",
+      "formato": "múltipla escolha",
+      "correta": null,
+      "status": "pendente",
+      "origemComentarios": "Arcos Lab · comentário editorial",
+      "conferidoEm": "2027-01-02",
+      "comentarios": {
+        "A": "A borda inferior do espelho sobre o lavatório ficaria alta demais. A Figura 123 limita essa altura a 0,90 m para permitir o uso sentado.",
+        "B": "A folha com eixo vertical deve abrir para fora. Assim o movimento da porta preserva o espaço interno e facilita o socorro.",
+        "C": "Os eixos da empunhadura elíptica são de 45 e 30 mm. Exceder a primeira dimensão e reduzir a segunda viola a geometria prevista.",
+        "D": "O giro completo de cadeira de rodas exige círculo de 1,50 m de diâmetro. Faltariam 60 cm na dimensão indicada.",
+        "E": "Ralos e grelhas devem ficar fora das áreas de manobra e transferência. A drenagem não justifica criar um obstáculo nesse espaço."
+      },
+      "norma": "ABNT NBR 9050, 4.3.4, 4.6.5, 7.5, 7.6 e Figura 123",
+      "edicaoNorma": "ABNT NBR 9050:2020, 4ª edição, versão corrigida de 25/01/2021",
+      "mudancasPosteriores": "Não foi identificada nas fontes consultadas alteração posterior que mude a análise deste item.",
+      "fontesTecnicas": [
+        "https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/licenciamentos/NormaTecnica-ABNT905015-20210312.pdf#page=25",
+        "https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/licenciamentos/NormaTecnica-ABNT905015-20210312.pdf#page=38",
+        "https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/licenciamentos/NormaTecnica-ABNT905015-20210312.pdf#page=98",
+        "https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/licenciamentos/NormaTecnica-ABNT905015-20210312.pdf#page=101",
+        "https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/licenciamentos/NormaTecnica-ABNT905015-20210312.pdf#page=119"
+      ],
+      "gabaritoPreliminar": "https://conhecimento.fgv.br/sites/default/files/concursos/smum-niteroi-2023-gabaritos-para-publicacao.pdf#page=3",
+      "motivo": "Anulada pela FGV nas quatro versões. O C preliminar foi substituído por asterisco. Os comentários são análise editorial, sem atribuição de motivo oficial."
+    },
+    {
+      "banca": "FGV",
+      "instituicao": "Prefeitura Municipal de Niterói",
+      "municipio": "Niterói",
+      "uf": "RJ",
+      "ano": 2023,
+      "cargo": "Arquiteto",
+      "edital": "Edital nº 01, de 31/12/2019",
+      "urlEdital": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_pmn_31_12_2019_retificado_5_28_04_2023.pdf",
+      "urlConcurso": "https://conhecimento.fgv.br/concursos/pmn20",
+      "dataAplicacao": "2023-07-16",
+      "caderno": "Tipo 1 · branca · tarde",
+      "prova": "https://conhecimento.fgv.br/sites/default/files/concursos/arquitetons001-tipo-1.pdf",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-niteroi-gabaritos-definitivos.pdf#page=3",
+      "paginaGabarito": 3,
+      "edicao": "2023",
+      "orgao": "Prefeitura Municipal de Niterói · Secretaria Municipal de Urbanismo e Mobilidade",
+      "etapa": "Prova escrita objetiva · 16/07/2023",
+      "turno": "tarde",
+      "cor": "branca",
+      "idioma": "pt-BR",
+      "bloco": "Módulo III · Conhecimentos específicos",
+      "tipoGabarito": "definitivo",
+      "procedencia": "FGV · PMN, edital retificado em 28/04/2023. Definitivo de 10/08/2023, p. 3, quadros Arquiteto. Cabeçalho divergente (TJBA, conciliador), sem errata localizada. Correspondência confirmada pelo link oficial da PMN, capa do definitivo, data, cargo, comparação com o preliminar identificado como Niterói e cotejo integral deste item nos quatro cadernos. Respostas lidas na imagem do definitivo.",
+      "id": "fgv-pmn-2023-arquiteto-t1-55",
+      "idCanonico": "fgv-pmn-2023-arquiteto-brasilia-superquadras-espaco-publico",
+      "area": "arquitetura",
+      "areasCompativeis": [
+        "arquitetura"
+      ],
+      "compartilhada": false,
+      "equivalencias": [
+        {
+          "id": "fgv-pmn-2023-arquiteto-t2-47",
+          "caderno": "Tipo 2 · verde · tarde",
+          "numero": 47,
+          "pagina": 11,
+          "prova": "https://conhecimento.fgv.br/sites/default/files/concursos/arquitetons001-tipo-2.pdf",
+          "paginaGabarito": 3,
+          "correta": "C"
+        },
+        {
+          "id": "fgv-pmn-2023-arquiteto-t3-51",
+          "caderno": "Tipo 3 · amarela · tarde",
+          "numero": 51,
+          "pagina": 11,
+          "prova": "https://conhecimento.fgv.br/sites/default/files/concursos/arquitetons001-tipo-3.pdf",
+          "paginaGabarito": 3,
+          "correta": "C"
+        },
+        {
+          "id": "fgv-pmn-2023-arquiteto-t4-63",
+          "caderno": "Tipo 4 · azul · tarde",
+          "numero": 63,
+          "pagina": 13,
+          "prova": "https://conhecimento.fgv.br/sites/default/files/concursos/arquitetons001-tipo-4.pdf",
+          "paginaGabarito": 3,
+          "correta": "C"
+        }
+      ],
+      "numero": 55,
+      "pagina": 12,
+      "referenciaOriginal": "https://conhecimento.fgv.br/sites/default/files/concursos/arquitetons001-tipo-1.pdf#page=12",
+      "disciplina": "Urbanismo",
+      "assunto": "Plano Piloto de Brasília",
+      "subassunto": "Organização espacial da superquadra",
+      "formato": "múltipla escolha",
+      "correta": "C",
+      "status": "pendente",
+      "origemComentarios": "Arcos Lab · comentário editorial",
+      "conferidoEm": "2027-01-02",
+      "comentarios": {
+        "A": "A sequência privilegia uma rua ladeada por edificações com fundos privados. Falta o espaço coletivo contínuo entre os blocos.",
+        "B": "A presença de jardins junto à via pode ocorrer em vários bairros. O esquema não identifica o interior de uso público nem a circulação livre sob os blocos.",
+        "C": "A FGV escolheu C. A leitura possível é a de um espaço coletivo ajardinado entre blocos, com vias nas extremidades. O termo quintal exigiria esclarecimento, pois o chão da superquadra é público.",
+        "D": "O espaço central aparece entre duas vias. Isso sugere um canteiro ou praça entre pistas e não evidencia a continuidade do solo sob os blocos residenciais.",
+        "E": "O centro do conjunto é descrito como quintal. Interpretá-lo como fundo privativo seria incompatível com o uso coletivo do chão da quadra."
+      },
+      "norma": "Referência urbanística do Iphan sobre a concepção de Lucio Costa",
+      "edicaoNorma": "Não se aplica. Questão conceitual sem edição normativa exigida.",
+      "mudancasPosteriores": "Não foi identificada nas fontes consultadas alteração posterior que mude a análise deste item.",
+      "fontesTecnicas": [
+        "https://www.gov.br/iphan/pt-br/superintendencias/distrito-federal/2025-web-ainvencaodasuperquadra_compressed.pdf/%40%40display-file/file#page=53",
+        "https://portal.iphan.gov.br/uploads/ckfinder/arquivos/cartilha_unidade_vizinhanc%CC%A7a_iphan_df.pdf#page=19"
+      ],
+      "gabaritoPreliminar": "https://conhecimento.fgv.br/sites/default/files/concursos/smum-niteroi-2023-gabaritos-para-publicacao.pdf#page=3",
+      "motivo": "Gabarito C confirmado. O Iphan descreve o chão público e a implantação variável dos blocos. Falta identificar fonte que sustente a sequência específica e o uso de quintal nas duas bordas."
     }
   ],
   "retomada": {
@@ -2069,11 +2257,11 @@
     "bloco": "Módulo III · Conhecimentos específicos",
     "tipoGabarito": "definitivo",
     "procedencia": "FGV · PMN, edital retificado em 28/04/2023. Definitivo de 10/08/2023, p. 3, quadros Arquiteto. Cabeçalho divergente (TJBA, conciliador), sem errata localizada. Correspondência confirmada pelo link oficial da PMN, capa do definitivo, data, cargo, comparação com o preliminar identificado como Niterói e cotejo integral deste item nos quatro cadernos. Respostas lidas na imagem do definitivo.",
-    "ultimaQuestao": 51,
-    "proximaQuestao": 52,
-    "proximaPagina": 11,
+    "ultimaQuestao": 61,
+    "proximaQuestao": 62,
+    "proximaPagina": 13,
     "fimBloco": 80,
-    "observacao": "Prosseguir na questão 52 do tipo 1. Conferir a imagem da p. 3 do definitivo, pois a extração textual diverge do tipo 3. Cruzar com o preliminar e os quatro cadernos. Rever eventuais retificações. Salvador permanece na fila.",
+    "observacao": "Retomar na questão 62 do tipo 1. Conferir a imagem da página 3 do definitivo e os quatro cadernos. Cabeçalho divergente na folha de Arquiteto. Anulações 51 e 54 reconferidas contra o preliminar. Questão 55 aguarda fonte do esquema. Salvador permanece na fila.",
     "cadernosAnteriores": [
       {
         "ano": 2024,
@@ -2379,6 +2567,25 @@
         "inicioBloco": 21,
         "fimBloco": 60,
         "observacao": "Específicos a partir da página 8. Conferir retificações antes da importação. Nenhum item incluído."
+      },
+      {
+        "banca": "Instituto Verbena/UFG",
+        "instituicao": "Prefeitura Municipal de Inhumas",
+        "municipio": "Inhumas",
+        "uf": "GO",
+        "ano": 2024,
+        "cargo": "Arquiteto",
+        "edital": "Edital de abertura nº 01/2023, consolidado até o Complementar nº 2/2024",
+        "urlEdital": "https://sistemas.institutoverbena.ufg.br/2023/concurso-inhumas/sistema/arquivos/anexos/Edital_consolidado_pelo_EC_2_DE_2024.pdf",
+        "urlConcurso": "https://sistemas.institutoverbena.ufg.br/2023/concurso-inhumas/",
+        "dataAplicacao": "2024-02-18",
+        "prova": "https://sistemas.institutoverbena.ufg.br/2023/concurso-inhumas/sistema/provas_gabaritos/prova/Arquiteto.pdf",
+        "gabarito": "https://sistemas.institutoverbena.ufg.br/2023/concurso-inhumas/sistema/provas_gabaritos/gabarito_final/Arquiteto%20-%20Superior.pdf",
+        "urlPaginaGabarito": "https://sistemas.institutoverbena.ufg.br/2023/concurso-inhumas/sistema/provas_gabaritos/Provas_gabaritos_finais%20INHUMAS.html",
+        "paginaGabarito": 1,
+        "inicioBloco": 41,
+        "fimBloco": 50,
+        "observacao": "Capa e gabarito final de 04/03/2024 localizados. Conferir turno, versões, retificações e equivalências antes da inclusão. Nenhum item importado."
       }
     ]
   },
@@ -2583,7 +2790,17 @@
     "fgv-pmn-2023-arquiteto-t1-48": "fgv-pmn-2023-arquiteto-cobertura-caibros-ripas",
     "fgv-pmn-2023-arquiteto-t1-49": "fgv-pmn-2023-arquiteto-emboco-mestras-taliscas",
     "fgv-pmn-2023-arquiteto-t1-50": "fgv-pmn-2023-arquiteto-reservacao-escola-recalque",
-    "fgv-pmn-2023-arquiteto-t1-51": "fgv-pmn-2023-arquiteto-eletrodutos-curvas-caixas"
+    "fgv-pmn-2023-arquiteto-t1-51": "fgv-pmn-2023-arquiteto-eletrodutos-curvas-caixas",
+    "fgv-pmn-2023-arquiteto-t1-52": "fgv-pmn-2023-arquiteto-rampa-projecao-patamares",
+    "fgv-pmn-2023-arquiteto-t1-53": "fgv-pmn-2023-arquiteto-escada-piso-espelho",
+    "fgv-pmn-2023-arquiteto-t1-54": "fgv-pmn-2023-arquiteto-sanitario-acessivel-espelho-barras",
+    "fgv-pmn-2023-arquiteto-t1-55": "fgv-pmn-2023-arquiteto-brasilia-superquadras-espaco-publico",
+    "fgv-pmn-2023-arquiteto-t1-56": "fgv-pmn-2023-arquiteto-restauro-sais-hidrofugantes",
+    "fgv-pmn-2023-arquiteto-t1-57": "fgv-pmn-2023-arquiteto-carta-veneza-restauro",
+    "fgv-pmn-2023-arquiteto-t1-58": "fgv-pmn-2023-arquiteto-caderno-encargos-contratante",
+    "fgv-pmn-2023-arquiteto-t1-59": "fgv-pmn-2023-arquiteto-orcamento-tijolos-modulo-juntas",
+    "fgv-pmn-2023-arquiteto-t1-60": "fgv-pmn-2023-arquiteto-avaliacao-depreciacao-decrepitude",
+    "fgv-pmn-2023-arquiteto-t1-61": "fgv-pmn-2023-arquiteto-paisagismo-moderno-flora-nativa"
   },
   "equivalencias": {
     "fgv-cmsp-2024-cns205-t1-91": "fgv-cmsp-2024-arquitetura-t1-91",
@@ -2758,7 +2975,37 @@
     "fgv-pmn-2023-arquiteto-t4-47": "fgv-pmn-2023-arquiteto-t1-50",
     "fgv-pmn-2023-arquiteto-t2-59": "fgv-pmn-2023-arquiteto-t1-51",
     "fgv-pmn-2023-arquiteto-t3-55": "fgv-pmn-2023-arquiteto-t1-51",
-    "fgv-pmn-2023-arquiteto-t4-44": "fgv-pmn-2023-arquiteto-t1-51"
+    "fgv-pmn-2023-arquiteto-t4-44": "fgv-pmn-2023-arquiteto-t1-51",
+    "fgv-pmn-2023-arquiteto-t2-61": "fgv-pmn-2023-arquiteto-t1-52",
+    "fgv-pmn-2023-arquiteto-t3-42": "fgv-pmn-2023-arquiteto-t1-52",
+    "fgv-pmn-2023-arquiteto-t4-49": "fgv-pmn-2023-arquiteto-t1-52",
+    "fgv-pmn-2023-arquiteto-t2-45": "fgv-pmn-2023-arquiteto-t1-53",
+    "fgv-pmn-2023-arquiteto-t3-59": "fgv-pmn-2023-arquiteto-t1-53",
+    "fgv-pmn-2023-arquiteto-t4-51": "fgv-pmn-2023-arquiteto-t1-53",
+    "fgv-pmn-2023-arquiteto-t2-50": "fgv-pmn-2023-arquiteto-t1-54",
+    "fgv-pmn-2023-arquiteto-t3-53": "fgv-pmn-2023-arquiteto-t1-54",
+    "fgv-pmn-2023-arquiteto-t4-61": "fgv-pmn-2023-arquiteto-t1-54",
+    "fgv-pmn-2023-arquiteto-t2-47": "fgv-pmn-2023-arquiteto-t1-55",
+    "fgv-pmn-2023-arquiteto-t3-51": "fgv-pmn-2023-arquiteto-t1-55",
+    "fgv-pmn-2023-arquiteto-t4-63": "fgv-pmn-2023-arquiteto-t1-55",
+    "fgv-pmn-2023-arquiteto-t2-58": "fgv-pmn-2023-arquiteto-t1-56",
+    "fgv-pmn-2023-arquiteto-t3-58": "fgv-pmn-2023-arquiteto-t1-56",
+    "fgv-pmn-2023-arquiteto-t4-43": "fgv-pmn-2023-arquiteto-t1-56",
+    "fgv-pmn-2023-arquiteto-t2-43": "fgv-pmn-2023-arquiteto-t1-57",
+    "fgv-pmn-2023-arquiteto-t3-48": "fgv-pmn-2023-arquiteto-t1-57",
+    "fgv-pmn-2023-arquiteto-t4-46": "fgv-pmn-2023-arquiteto-t1-57",
+    "fgv-pmn-2023-arquiteto-t2-55": "fgv-pmn-2023-arquiteto-t1-58",
+    "fgv-pmn-2023-arquiteto-t3-45": "fgv-pmn-2023-arquiteto-t1-58",
+    "fgv-pmn-2023-arquiteto-t4-41": "fgv-pmn-2023-arquiteto-t1-58",
+    "fgv-pmn-2023-arquiteto-t2-52": "fgv-pmn-2023-arquiteto-t1-59",
+    "fgv-pmn-2023-arquiteto-t3-64": "fgv-pmn-2023-arquiteto-t1-59",
+    "fgv-pmn-2023-arquiteto-t4-53": "fgv-pmn-2023-arquiteto-t1-59",
+    "fgv-pmn-2023-arquiteto-t2-51": "fgv-pmn-2023-arquiteto-t1-60",
+    "fgv-pmn-2023-arquiteto-t3-41": "fgv-pmn-2023-arquiteto-t1-60",
+    "fgv-pmn-2023-arquiteto-t4-50": "fgv-pmn-2023-arquiteto-t1-60",
+    "fgv-pmn-2023-arquiteto-t2-57": "fgv-pmn-2023-arquiteto-t1-61",
+    "fgv-pmn-2023-arquiteto-t3-49": "fgv-pmn-2023-arquiteto-t1-61",
+    "fgv-pmn-2023-arquiteto-t4-60": "fgv-pmn-2023-arquiteto-t1-61"
   },
   "revisoes": {
     "fgv-cmsp-2024-arquitetura-t1-56": {
@@ -3210,6 +3457,18 @@
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-niteroi-gabaritos-definitivos.pdf#page=3",
       "correta": null,
       "observacao": "Anulada nas quatro versões. O definitivo substituiu A por asterisco. A análise técnica não atribui motivo oficial à anulação."
+    },
+    "fgv-pmn-2023-arquiteto-t1-54": {
+      "conferidoEm": "2027-01-02",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-niteroi-gabaritos-definitivos.pdf#page=3",
+      "correta": null,
+      "observacao": "Anulada pela FGV nas quatro versões. O C preliminar foi substituído por asterisco. Os comentários são análise editorial, sem atribuição de motivo oficial."
+    },
+    "fgv-pmn-2023-arquiteto-t1-55": {
+      "conferidoEm": "2027-01-02",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-niteroi-gabaritos-definitivos.pdf#page=3",
+      "correta": "C",
+      "observacao": "Gabarito C confirmado. O Iphan descreve o chão público e a implantação variável dos blocos. Falta identificar fonte que sustente a sequência específica e o uso de quintal nas duas bordas."
     }
   }
 }
