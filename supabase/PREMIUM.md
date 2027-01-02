@@ -35,7 +35,7 @@ Uma conta com assinatura aberta não pode ser excluída, para não deixar um car
 ## Antes de ligar
 
 1. Victor abre a conta no Asaas, aceita o contrato e cadastra o domínio arcoslab.com nela.
-2. Testar primeiro no Sandbox do Asaas: link recorrente com os três meios, renovação, recusa do cartão, cancelamento, estorno e o retorno ao site. A documentação lista `UNDEFINED` e `RECURRENT`, mas não mostra os dois juntos.
+2. Testar primeiro no Sandbox do Asaas: link recorrente com os três meios, renovação, recusa do cartão, cancelamento, estorno e o retorno ao site. Em 01/01/2027 o Sandbox aceitou o link mensal com os três meios, de R$ 39,90 e de R$ 35,91. Sem o domínio cadastrado em Minha Conta > Informações, o Asaas recusa o link que volta ao site.
 3. Aplicar `migrations/20261230000100_premium.sql`. Feito em 01/01/2027, com a assinatura desligada.
 4. Publicar as duas funções (feito em 01/01/2027; repetir a cada mudança em `_shared/premium.ts`) com a verificação de JWT desligada (`--no-verify-jwt`). Uma confere a sessão no próprio código e a outra confere a senha do aviso.
 5. Guardar nos segredos do Supabase, direto no painel: `ASAAS_API_KEY` e, só na conta definitiva, `ASAAS_API_URL` (`https://api.asaas.com/v3`). Sem `ASAAS_API_URL`, o código usa o Sandbox.

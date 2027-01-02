@@ -87,6 +87,8 @@ const {url:hookUrl,authToken}=(await call('davi','assinar'),hooks[0])
 assert.equal(hookUrl,'https://banco.invalid/functions/v1/asaas-webhook');assert.match(authToken,/^[0-9a-f]{64}$/)
 Object.assign(hooks[0],{interrupted:true});await call('davi','recomecar');assert.equal(hooks[0].interrupted,false)
 Object.assign(hooks[0],{name:'Arcos Lab antigo',authToken:'x'});await call('davi','recomecar');assert.equal(hooks[0].authToken,authToken)
+await call('davi','cancelar');assert.equal(created.at(-1).callback.successUrl,'https://arcoslab.com/?premium=retorno')
+await call('davi','assinar','https://preparacao.arcoslab.pages.dev');assert.equal(created.at(-1).callback,undefined)
 await call('davi','cancelar');psql('DELETE FROM assinaturas');created=[]
 const [one,two]=await Promise.all([call('ana','assinar'),call('ana','assinar')])
 assert.equal(one.url,two.url);assert.equal(Object.values(links).filter(l=>!l.deleted).length,1)
