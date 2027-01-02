@@ -21,7 +21,8 @@
     "000019.json",
     "000020.json",
     "000021.json",
-    "000022.json"
+    "000022.json",
+    "000023.json"
   ],
   "ids": [
     "inep-enem-2024-regular-d2-azul7-137",
@@ -232,7 +233,17 @@
     "fuvest-usp-2025-f1-v1-27",
     "fuvest-usp-2025-f1-v1-28",
     "fuvest-usp-2025-f1-v1-34",
-    "fuvest-usp-2025-f1-v1-36"
+    "fuvest-usp-2025-f1-v1-36",
+    "fuvest-usp-2025-f1-v1-37",
+    "fuvest-usp-2025-f1-v1-38",
+    "fuvest-usp-2025-f1-v1-39",
+    "fuvest-usp-2025-f1-v1-40",
+    "fuvest-usp-2025-f1-v1-41",
+    "fuvest-usp-2025-f1-v1-42",
+    "fuvest-usp-2025-f1-v1-43",
+    "fuvest-usp-2025-f1-v1-44",
+    "fuvest-usp-2025-f1-v1-45",
+    "fuvest-usp-2025-f1-v1-48"
   ],
   "pendencias": [
     {
@@ -715,7 +726,17 @@
     "fuvest-usp-2025-f1-v1-27": "fuvest-usp-2025-f1-degelo-rotacao-segundo-negativo",
     "fuvest-usp-2025-f1-v1-28": "fuvest-usp-2025-f1-rotacao-terra-oceanic-tides",
     "fuvest-usp-2025-f1-v1-34": "fuvest-usp-2025-f1-dyonelio-ratos-naziazeno-repouso",
-    "fuvest-usp-2025-f1-v1-36": "fuvest-usp-2025-f1-honwana-dina-madala-maria-capataz"
+    "fuvest-usp-2025-f1-v1-36": "fuvest-usp-2025-f1-honwana-dina-madala-maria-capataz",
+    "fuvest-usp-2025-f1-v1-37": "fuvest-usp-2025-f1-duarte-bem-vinda-renascimento",
+    "fuvest-usp-2025-f1-v1-38": "fuvest-usp-2025-f1-duarte-bem-vinda-conotacao",
+    "fuvest-usp-2025-f1-v1-39": "fuvest-usp-2025-f1-peron-cartilha-alfabetizacao-genero",
+    "fuvest-usp-2025-f1-v1-40": "fuvest-usp-2025-f1-ods5-esporte-paridade-lideranca",
+    "fuvest-usp-2025-f1-v1-41": "fuvest-usp-2025-f1-swift-poeta-financas-inadequacao",
+    "fuvest-usp-2025-f1-v1-42": "fuvest-usp-2025-f1-swift-conforto-construto",
+    "fuvest-usp-2025-f1-v1-43": "fuvest-usp-2025-f1-drummond-alguma-poesia-desajuste",
+    "fuvest-usp-2025-f1-v1-44": "fuvest-usp-2025-f1-agostinho-calvin-tempo-paradoxo",
+    "fuvest-usp-2025-f1-v1-45": "fuvest-usp-2025-f1-ibge-expectativa-vida-medias-19-20",
+    "fuvest-usp-2025-f1-v1-48": "fuvest-usp-2025-f1-ibge-abate-bovinos-trimestres-participacao"
   },
   "equivalencias": {
     "inep-enem-2024-regular-d2-amarelo5-164": "inep-enem-2024-regular-d2-azul7-137",
@@ -1344,7 +1365,37 @@
     "fuvest-usp-2025-f1-v4-84": "fuvest-usp-2025-f1-v1-34",
     "fuvest-usp-2025-f1-v2-27": "fuvest-usp-2025-f1-v1-36",
     "fuvest-usp-2025-f1-v3-11": "fuvest-usp-2025-f1-v1-36",
-    "fuvest-usp-2025-f1-v4-86": "fuvest-usp-2025-f1-v1-36"
+    "fuvest-usp-2025-f1-v4-86": "fuvest-usp-2025-f1-v1-36",
+    "fuvest-usp-2025-f1-v2-28": "fuvest-usp-2025-f1-v1-37",
+    "fuvest-usp-2025-f1-v3-12": "fuvest-usp-2025-f1-v1-37",
+    "fuvest-usp-2025-f1-v4-87": "fuvest-usp-2025-f1-v1-37",
+    "fuvest-usp-2025-f1-v2-29": "fuvest-usp-2025-f1-v1-38",
+    "fuvest-usp-2025-f1-v3-13": "fuvest-usp-2025-f1-v1-38",
+    "fuvest-usp-2025-f1-v4-88": "fuvest-usp-2025-f1-v1-38",
+    "fuvest-usp-2025-f1-v2-30": "fuvest-usp-2025-f1-v1-39",
+    "fuvest-usp-2025-f1-v3-14": "fuvest-usp-2025-f1-v1-39",
+    "fuvest-usp-2025-f1-v4-89": "fuvest-usp-2025-f1-v1-39",
+    "fuvest-usp-2025-f1-v2-31": "fuvest-usp-2025-f1-v1-40",
+    "fuvest-usp-2025-f1-v3-15": "fuvest-usp-2025-f1-v1-40",
+    "fuvest-usp-2025-f1-v4-90": "fuvest-usp-2025-f1-v1-40",
+    "fuvest-usp-2025-f1-v2-32": "fuvest-usp-2025-f1-v1-41",
+    "fuvest-usp-2025-f1-v3-16": "fuvest-usp-2025-f1-v1-41",
+    "fuvest-usp-2025-f1-v4-01": "fuvest-usp-2025-f1-v1-41",
+    "fuvest-usp-2025-f1-v2-33": "fuvest-usp-2025-f1-v1-42",
+    "fuvest-usp-2025-f1-v3-17": "fuvest-usp-2025-f1-v1-42",
+    "fuvest-usp-2025-f1-v4-02": "fuvest-usp-2025-f1-v1-42",
+    "fuvest-usp-2025-f1-v2-34": "fuvest-usp-2025-f1-v1-43",
+    "fuvest-usp-2025-f1-v3-18": "fuvest-usp-2025-f1-v1-43",
+    "fuvest-usp-2025-f1-v4-03": "fuvest-usp-2025-f1-v1-43",
+    "fuvest-usp-2025-f1-v2-35": "fuvest-usp-2025-f1-v1-44",
+    "fuvest-usp-2025-f1-v3-19": "fuvest-usp-2025-f1-v1-44",
+    "fuvest-usp-2025-f1-v4-04": "fuvest-usp-2025-f1-v1-44",
+    "fuvest-usp-2025-f1-v2-36": "fuvest-usp-2025-f1-v1-45",
+    "fuvest-usp-2025-f1-v3-20": "fuvest-usp-2025-f1-v1-45",
+    "fuvest-usp-2025-f1-v4-05": "fuvest-usp-2025-f1-v1-45",
+    "fuvest-usp-2025-f1-v2-39": "fuvest-usp-2025-f1-v1-48",
+    "fuvest-usp-2025-f1-v3-23": "fuvest-usp-2025-f1-v1-48",
+    "fuvest-usp-2025-f1-v4-08": "fuvest-usp-2025-f1-v1-48"
   },
   "retomada": {
     "ano": 2024,
@@ -1357,12 +1408,12 @@
     "gabarito": "https://fuvest.br/fuvest2025_gabarito_primeira_fase.pdf",
     "acervoOficial": "https://www.fuvest.br/acervo-vestibular-2025/",
     "idioma": "pt-BR",
-    "ultimaQuestao": 36,
-    "proximaQuestao": 37,
-    "proximaPagina": 16,
+    "ultimaQuestao": 48,
+    "proximaQuestao": 49,
+    "proximaPagina": 20,
     "fimBloco": 90,
     "intervalosAnterioresSemRegistro": [],
-    "observacao": "Retomar na questão 37 da V1 da FUVEST 2025, aplicada em 17/11/2024. Conferir equivalências na página 2 do gabarito. Questões 18 a 24, 29 a 33 e 35 reservadas a Medicina por conteúdo de Ciências da Natureza. Enem 2024 regular concluído em Linguagens e Humanas. Manter as quatro pendências fora do treino.",
+    "observacao": "Retomar na questão 49 da V1 da FUVEST 2025, página 20. Conferir a tabela de correspondência na página 2 do gabarito. Reservadas a Medicina as questões 18 a 24, 29 a 33, 35, 46 e 47 de Ciências da Natureza. Enem 2024 regular concluído em Linguagens e Humanas. Manter as quatro pendências fora do treino.",
     "proximoCaderno": {
       "instituicao": "USP",
       "banca": "FUVEST",
@@ -1422,6 +1473,18 @@
         "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_GB_impresso_D2_CD7.pdf",
         "paginaGabarito": 1,
         "observacao": "Fontes localizadas em 02/01/2027. Iniciar Matemática na 136. O gabarito do Inep anula a 174. Conferir as correspondências nas demais cores e excluir a anulada do treino. Reservar 91 a 135 para Medicina."
+      },
+      {
+        "instituicao": "USP",
+        "banca": "FUVEST",
+        "edicao": "2024",
+        "ano": 2023,
+        "etapa": "1ª fase",
+        "caderno": "V",
+        "acervoOficial": "https://www.fuvest.br/acervo-vestibular-2024/",
+        "prova": "https://www.fuvest.br/wp-content/uploads/fuvest2024_primeira_fase_prova_V.pdf",
+        "gabarito": "https://www.fuvest.br/wp-content/uploads/fuvest2024_gabarito_primeira_fase_retificado_2023-11-24.pdf",
+        "observacao": "Aplicação de 19/11/2023. Fontes localizadas em 02/01/2027. Usar a retificação de 24/11/2023 e conferir as equivalências entre V, K, Q, X e Z antes da inclusão."
       }
     ]
   },
@@ -1647,6 +1710,14 @@
       "edicao": "2025",
       "fonte": "https://fuvest.br/fuvest2025_gabarito_primeira_fase.pdf",
       "resultado": "FUVEST 2025, V1, páginas 7 a 15. Conferidas 14 a 17, 25 a 28, 34 e 36 nas quatro versões com as páginas 1 e 2 do gabarito. Figuras de 16, 17 e 26 verificadas também na reprodução do Objetivo. Na 16, os intervalos são os do quadro adaptado da prova. Reservadas a Medicina 18 a 24, 29 a 33 e 35. As 199 respostas anteriores coincidem com as chaves oficiais do Inep e da FUVEST, inclusive a retificação de 04/11/2026. Permanecem pendentes Enem 2024 azul 7, 143 e 169, e FUVEST 2027 V1, 23 anulada e 44."
+    },
+    {
+      "data": "2027-01-02",
+      "caderno": "V1",
+      "etapa": "1ª fase",
+      "edicao": "2025",
+      "fonte": "https://fuvest.br/fuvest2025_gabarito_primeira_fase.pdf",
+      "resultado": "V1, páginas 16 a 20. Questões 37 a 45 e 48 conferidas nas quatro versões pelas duas tabelas oficiais. Conferência visual complementar na reprodução da V1 pelo Objetivo, páginas 17 a 20. Questões 46 e 47 reservadas a Medicina. Conferidas as 23 respostas anteriores de 2025 e as 48 de 2027 com a respectiva chave oficial, incluindo a retificação de 04/11/2026 para 2027. V1 23 anulada e 44 com chave A permanecem fora do treino, assim como Enem 2024 azul 7, questões 143 e 169."
     }
   ]
 }
