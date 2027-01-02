@@ -2,13 +2,8 @@ import {montar,area,SITE} from './mensagem.js'
 const LISTAS=['geral','medicina','administracao','concurso']
 const pausa=ms=>new Promise(r=>setTimeout(r,ms))
 const responde=(status,dados)=>Response.json(dados,{status})
-async function iguais(a,b){
- const [x,y]=await Promise.all([a,b].map(async t=>new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)))))
- let d=0;for(let i=0;i<x.length;i++)d|=x[i]^y[i]
- return d===0
-}
 
-/* env: SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, RESEND_API_KEY, EMAIL_REMETENTE, ENVIO_SEGREDO. */
+/* env: SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, RESEND_API_KEY e EMAIL_REMETENTE. */
 export function criar({env,questoes,buscar=fetch,intervalo=600}){
  const {listas,total}=questoes,porId=new Map(LISTAS.flatMap(l=>listas[l]).map(q=>[q.id,q]))
  const banco=async(funcao,dados)=>{
@@ -19,7 +14,8 @@ export function criar({env,questoes,buscar=fetch,intervalo=600}){
  }
  return async pedido=>{
   if(pedido.method!=='POST')return responde(405,{erro:'Use POST.'})
-  if(!env.ENVIO_SEGREDO||!await iguais(pedido.headers.get('x-envio-segredo')||'',env.ENVIO_SEGREDO))return responde(401,{erro:'Não autorizado.'})
+  const segredo=pedido.headers.get('x-envio-segredo')||''
+  if(segredo.length<32||segredo.length>200||await banco('conferir_segredo_dos_emails',{p_segredo:segredo})!==true)return responde(401,{erro:'Não autorizado.'})
   /* Sem as chaves, para antes de reservar: a reserva gasta a vez do aluno no dia. */
   if(!env.RESEND_API_KEY||!env.EMAIL_REMETENTE)return responde(503,{erro:'Falta configurar o envio.'})
   const tamanho=Math.min(...LISTAS.map(l=>listas[l].length))

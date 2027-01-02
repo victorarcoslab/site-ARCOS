@@ -2,7 +2,7 @@
 export const SITE='https://arcoslab.com'
 const AREAS={
  geral:['do ENEM',''],
- medicina:['de vestibulares com Medicina','#medicina'],
+ medicina:['de vestibulares como FUVEST e Unicamp','#medicina'],
  administracao:['da FGV e do Insper','#adm'],
  concurso:['de concursos públicos','#concursos']
 }

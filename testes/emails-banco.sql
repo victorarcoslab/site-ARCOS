@@ -7,6 +7,9 @@ CREATE TABLE public.progresso (aluno uuid PRIMARY KEY, dados jsonb);
 CREATE TABLE public.novidades_email (aluno uuid PRIMARY KEY, ativo boolean, texto text, aceito_em timestamptz DEFAULT now(), cancelado_em timestamptz);
 CREATE TABLE public.premium_teste (aluno uuid);
 CREATE FUNCTION public.eh_premium(p_aluno uuid) RETURNS boolean LANGUAGE sql STABLE AS 'SELECT EXISTS (SELECT 1 FROM public.premium_teste WHERE aluno = p_aluno)';
+CREATE SCHEMA vault;
+CREATE TABLE vault.decrypted_secrets (name text, decrypted_secret text);
+INSERT INTO vault.decrypted_secrets VALUES ('emails_diarios_segredo', repeat('s', 40));
 \i supabase/migrations/20261229001000_emails_diarios.sql
 CREATE FUNCTION pg_temp.u(n int) RETURNS uuid LANGUAGE sql AS $$SELECT ('00000000-0000-4000-8000-' || lpad(n::text, 12, '0'))::uuid$$;
 -- 1 aceitou; 2 não respondeu; 3 recusou; 4 Premium; 5 sem confirmar o e-mail; 6 aceitou, quer Medicina; 7 bloqueado; 8 aceitou, diagnóstico estragado
@@ -21,6 +24,13 @@ DECLARE r jsonb; i int; hoje date := (now() AT TIME ZONE 'America/Sao_Paulo')::d
 BEGIN
  ASSERT pg_temp.fila() = '{}' AND NOT EXISTS (SELECT 1 FROM emails_diarios), 'desligado não reserva';
  UPDATE emails_config SET ligado = true;
+ ASSERT pg_temp.fila() = '{}', 'em teste, sem ninguém indicado';
+ UPDATE emails_config SET so_para = pg_temp.u(2);
+ ASSERT pg_temp.fila() = '{}', 'o teste também exige o aceite';
+ UPDATE emails_config SET so_para = pg_temp.u(6);
+ ASSERT pg_temp.fila() = '{6}', 'em teste, só a pessoa indicada';
+ DELETE FROM emails_diarios;
+ UPDATE emails_config SET em_teste = false;
  ASSERT pg_temp.fila() = '{1,6,8}', 'só quem aceitou, confirmou e não é Premium';
  ASSERT (SELECT lista FROM emails_diarios WHERE aluno = pg_temp.u(6)) = 'medicina' AND (SELECT lista FROM emails_diarios WHERE aluno = pg_temp.u(8)) = 'geral', 'lista';
  PERFORM marcar_email_diario(pg_temp.u(1), hoje, 'enviado', 'v1-1');
@@ -45,9 +55,18 @@ BEGIN
  ASSERT pg_temp.fila() = '{}', 'limite vale para o dia todo';
 END $$;
 DO $$
+DECLARE c text[];
+BEGIN
+ FOREACH c SLICE 1 IN ARRAY ARRAY[['enem','medicina','geral'],['fuvest','outro','medicina'],['fgv','administracao','administracao'],['insper','administracao','administracao'],['caderno-x','concurso','concurso']] LOOP
+  UPDATE progresso SET dados = jsonb_build_object('arcosProva', jsonb_build_object('id', c[1], 'objetivo', c[2])::text) WHERE aluno = pg_temp.u(6);
+  ASSERT lista_dos_emails(pg_temp.u(6)) = c[3], c[1];
+ END LOOP;
+ ASSERT conferir_segredo_dos_emails(repeat('s', 40)) AND NOT conferir_segredo_dos_emails('x') AND conferir_segredo_dos_emails(NULL) IS NOT TRUE, 'segredo';
+END $$;
+DO $$
 DECLARE f text;
 BEGIN
- FOREACH f IN ARRAY ARRAY['lista_dos_emails(uuid)','reservar_emails_diarios(integer)','marcar_email_diario(uuid,date,text,text)','sair_dos_emails(uuid)'] LOOP
+ FOREACH f IN ARRAY ARRAY['lista_dos_emails(uuid)','reservar_emails_diarios(integer)','marcar_email_diario(uuid,date,text,text)','sair_dos_emails(uuid)','conferir_segredo_dos_emails(text)'] LOOP
   ASSERT NOT has_function_privilege('anon', 'public.' || f, 'EXECUTE') AND NOT has_function_privilege('authenticated', 'public.' || f, 'EXECUTE'), f;
  END LOOP;
  ASSERT NOT has_table_privilege('authenticated', 'emails_codigos', 'SELECT') AND NOT has_table_privilege('anon', 'emails_diarios', 'SELECT'), 'tabelas';

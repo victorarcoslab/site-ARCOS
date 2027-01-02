@@ -25,13 +25,14 @@ for(const nome of ['<b>x</b>','http://golpe.example','',null,'Ganhe R$ 100'])ass
 m=montar({...base,oferta:{texto:'Conheça <o> Premium.',url:'https://arcoslab.com/#premium'}});assert(m.html.includes('Conheça &lt;o&gt; Premium.'))
 
 /* Envio */
-const env={SUPABASE_URL:'https://x.supabase.co',SUPABASE_SERVICE_ROLE_KEY:'srv',RESEND_API_KEY:'re',EMAIL_REMETENTE:'Arcos Lab <teste@example.com>',ENVIO_SEGREDO:'s3'}
+const env={SUPABASE_URL:'https://x.supabase.co',SUPABASE_SERVICE_ROLE_KEY:'srv',RESEND_API_KEY:'re',EMAIL_REMETENTE:'Arcos Lab <teste@example.com>'},certo='s'.repeat(40)
 const aluno=(n,extra={})=>({aluno:'a'+n,dia:'2026-12-29',email:`a${n}@example.com`,nome:'Bia',lista:'geral',posicao:0,numero:1,anterior:null,codigo,...extra})
-async function rodada({fila=[],ligado=true,resend=()=>200,envio=env,segredo='s3',method='POST'}){
+async function rodada({fila=[],ligado=true,resend=()=>200,envio=env,segredo=certo,method='POST'}){
  const cartas=[],marcas=[],chamadas=[]
  const buscar=async(url,o)=>{
   chamadas.push(url);const corpo=JSON.parse(o.body)
   if(url.endsWith('/reservar_emails_diarios'))return Response.json({ligado,fila,oferta:null})
+  if(url.endsWith('/conferir_segredo_dos_emails'))return Response.json(corpo.p_segredo===certo)
   if(url.endsWith('/marcar_email_diario')){marcas.push([corpo.p_aluno,corpo.p_estado]);return new Response(null,{status:204})}
   assert.equal(url,'https://api.resend.com/emails');cartas.push({...corpo,chave:o.headers['Idempotency-Key']})
   const s=resend(cartas.length);if(s===0)throw Error('rede');return Response.json({},{status:s})
@@ -41,10 +42,10 @@ async function rodada({fila=[],ligado=true,resend=()=>200,envio=env,segredo='s3'
  console.error=erro
  return {status:r.status,dados:await r.json(),cartas,marcas,chamadas}
 }
-let r=await rodada({segredo:'errado'});assert.equal(r.status,401);assert.equal(r.chamadas.length,0)
+let r=await rodada({segredo:'x'.repeat(40),fila:[aluno(1)]});assert.equal(r.status,401);assert.equal(r.chamadas.length,1)
+r=await rodada({segredo:''});assert.equal(r.status,401);assert.equal(r.chamadas.length,0)
 assert.equal((await rodada({method:'GET'})).status,405)
-r=await rodada({envio:{...env,ENVIO_SEGREDO:''},segredo:''});assert.equal(r.status,401)
-r=await rodada({envio:{...env,EMAIL_REMETENTE:''}});assert.equal(r.status,503);assert.equal(r.chamadas.length,0)
+r=await rodada({envio:{...env,EMAIL_REMETENTE:''}});assert.equal(r.status,503);assert.equal(r.chamadas.length,1)
 r=await rodada({ligado:false,fila:[aluno(1)]});assert.equal(r.cartas.length,0)
 r=await rodada({fila:[aluno(1),aluno(2,{lista:'medicina',posicao:3,numero:4,anterior:q1.id})]})
 assert.equal(r.dados.enviados,2);assert.deepEqual(r.marcas,[['a1','enviado'],['a2','enviado']])
