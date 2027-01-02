@@ -21,7 +21,8 @@
     "000019.json",
     "000020.json",
     "000021.json",
-    "000022.json"
+    "000022.json",
+    "000023.json"
   ],
   "ids": [
     "fgv-cmsp-2024-arquitetura-t1-56",
@@ -205,7 +206,16 @@
     "fgv-pmn-2023-arquiteto-t1-58",
     "fgv-pmn-2023-arquiteto-t1-59",
     "fgv-pmn-2023-arquiteto-t1-60",
-    "fgv-pmn-2023-arquiteto-t1-61"
+    "fgv-pmn-2023-arquiteto-t1-61",
+    "fgv-pmn-2023-arquiteto-t1-63",
+    "fgv-pmn-2023-arquiteto-t1-64",
+    "fgv-pmn-2023-arquiteto-t1-65",
+    "fgv-pmn-2023-arquiteto-t1-66",
+    "fgv-pmn-2023-arquiteto-t1-67",
+    "fgv-pmn-2023-arquiteto-t1-68",
+    "fgv-pmn-2023-arquiteto-t1-69",
+    "fgv-pmn-2023-arquiteto-t1-70",
+    "fgv-pmn-2023-arquiteto-t1-71"
   ],
   "pendencias": [
     {
@@ -2230,6 +2240,95 @@
       ],
       "gabaritoPreliminar": "https://conhecimento.fgv.br/sites/default/files/concursos/smum-niteroi-2023-gabaritos-para-publicacao.pdf#page=3",
       "motivo": "Gabarito C confirmado. O Iphan descreve o chão público e a implantação variável dos blocos. Falta identificar fonte que sustente a sequência específica e o uso de quintal nas duas bordas."
+    },
+    {
+      "banca": "FGV",
+      "instituicao": "Prefeitura Municipal de Niterói",
+      "municipio": "Niterói",
+      "uf": "RJ",
+      "ano": 2023,
+      "cargo": "Arquiteto",
+      "edital": "Edital nº 01, de 31/12/2019",
+      "urlEdital": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_pmn_31_12_2019_retificado_5_28_04_2023.pdf",
+      "urlConcurso": "https://conhecimento.fgv.br/concursos/pmn20",
+      "dataAplicacao": "2023-07-16",
+      "caderno": "Tipo 1 · branca · tarde",
+      "prova": "https://conhecimento.fgv.br/sites/default/files/concursos/arquitetons001-tipo-1.pdf",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-niteroi-gabaritos-definitivos.pdf#page=3",
+      "paginaGabarito": 3,
+      "edicao": "2023",
+      "orgao": "Prefeitura Municipal de Niterói · Secretaria Municipal de Urbanismo e Mobilidade",
+      "etapa": "Prova escrita objetiva · 16/07/2023",
+      "turno": "tarde",
+      "cor": "branca",
+      "idioma": "pt-BR",
+      "bloco": "Módulo III · Conhecimentos específicos",
+      "tipoGabarito": "definitivo",
+      "procedencia": "FGV · PMN, edital retificado em 28/04/2023. Definitivo de 10/08/2023, p. 3, quadros Arquiteto. Cabeçalho divergente (TJBA, conciliador), sem errata localizada. Correspondência confirmada pelo link oficial da PMN, capa do definitivo, data, cargo, comparação com o preliminar identificado como Niterói e cotejo integral deste item nos quatro cadernos. Respostas lidas na imagem do definitivo.",
+      "id": "fgv-pmn-2023-arquiteto-t1-62",
+      "idCanonico": "fgv-pmn-2023-arquiteto-pracas-niteroi-ecletismo",
+      "area": "arquitetura",
+      "areasCompativeis": [
+        "arquitetura"
+      ],
+      "compartilhada": false,
+      "equivalencias": [
+        {
+          "id": "fgv-pmn-2023-arquiteto-t2-44",
+          "caderno": "Tipo 2 · verde · tarde",
+          "numero": 44,
+          "pagina": 10,
+          "prova": "https://conhecimento.fgv.br/sites/default/files/concursos/arquitetons001-tipo-2.pdf",
+          "paginaGabarito": 3,
+          "correta": "B"
+        },
+        {
+          "id": "fgv-pmn-2023-arquiteto-t3-43",
+          "caderno": "Tipo 3 · amarela · tarde",
+          "numero": 43,
+          "pagina": 10,
+          "prova": "https://conhecimento.fgv.br/sites/default/files/concursos/arquitetons001-tipo-3.pdf",
+          "paginaGabarito": 3,
+          "correta": "B"
+        },
+        {
+          "id": "fgv-pmn-2023-arquiteto-t4-62",
+          "caderno": "Tipo 4 · azul · tarde",
+          "numero": 62,
+          "pagina": 13,
+          "prova": "https://conhecimento.fgv.br/sites/default/files/concursos/arquitetons001-tipo-4.pdf",
+          "paginaGabarito": 3,
+          "correta": "B"
+        }
+      ],
+      "numero": 62,
+      "pagina": 13,
+      "referenciaOriginal": "https://conhecimento.fgv.br/sites/default/files/concursos/arquitetons001-tipo-1.pdf#page=13",
+      "disciplina": "Paisagismo",
+      "assunto": "História das praças de Niterói",
+      "subassunto": "Ecletismo no desenho de jardins",
+      "formato": "múltipla escolha",
+      "correta": "B",
+      "status": "pendente",
+      "origemComentarios": "Arcos Lab · comentário editorial",
+      "conferidoEm": "2027-01-02",
+      "comentarios": {
+        "A": "A comparação exige uma planta anterior ao Mergulhão. Uma imagem atual não permite descartar a configuração antiga da praça.",
+        "B": "A banca indica esta praça. O estudo de reforma permite localizar os elementos do projeto recente, mas não comprova a autoria nem o estilo do traçado anterior.",
+        "C": "A arquitetura dos imóveis em torno da Cantareira não basta para classificar o desenho do espaço livre. Falta análise específica dos caminhos e canteiros.",
+        "D": "A localização em Icaraí também se aplica à opção B. É preciso distinguir os dois projetos por documentação de época.",
+        "E": "O nome Jardim e a antiguidade do logradouro não identificam uma corrente de paisagismo. Falta comparar a composição histórica com a da praça indicada pela FGV."
+      },
+      "norma": "Classificação histórica do projeto paisagístico. Referências municipais insuficientes para a atribuição de estilo.",
+      "edicaoNorma": "Não se aplica. Identificação histórica de obras, sem norma prescritiva.",
+      "mudancasPosteriores": "A ION publicou projeto de requalificação posterior à prova. A nova implantação não serve como registro da praça de 2023.",
+      "fontesTecnicas": [
+        "https://www.seconser.niteroi.rj.gov.br/parques/pracas",
+        "https://ion.niteroi.rj.gov.br/wp-content/uploads/2025/12/Estudo-Preliminar-Apresentacao-1.pdf",
+        "https://ion.niteroi.rj.gov.br/noticias/obras-de-reforma-da-praca-getulio-vargas-seguem-a-todo-vapor/"
+      ],
+      "gabaritoPreliminar": "https://conhecimento.fgv.br/sites/default/files/concursos/smum-niteroi-2023-gabaritos-para-publicacao.pdf#page=3",
+      "motivo": "A FGV indica B nas quatro versões. Falta documentação histórica para confirmar o ecletismo da Praça Getúlio Vargas e distinguir os demais traçados, inclusive o da Renascença antes do Mergulhão."
     }
   ],
   "retomada": {
@@ -2257,11 +2356,11 @@
     "bloco": "Módulo III · Conhecimentos específicos",
     "tipoGabarito": "definitivo",
     "procedencia": "FGV · PMN, edital retificado em 28/04/2023. Definitivo de 10/08/2023, p. 3, quadros Arquiteto. Cabeçalho divergente (TJBA, conciliador), sem errata localizada. Correspondência confirmada pelo link oficial da PMN, capa do definitivo, data, cargo, comparação com o preliminar identificado como Niterói e cotejo integral deste item nos quatro cadernos. Respostas lidas na imagem do definitivo.",
-    "ultimaQuestao": 61,
-    "proximaQuestao": 62,
-    "proximaPagina": 13,
+    "ultimaQuestao": 71,
+    "proximaQuestao": 72,
+    "proximaPagina": 14,
     "fimBloco": 80,
-    "observacao": "Retomar na questão 62 do tipo 1. Conferir a imagem da página 3 do definitivo e os quatro cadernos. Cabeçalho divergente na folha de Arquiteto. Anulações 51 e 54 reconferidas contra o preliminar. Questão 55 aguarda fonte do esquema. Salvador permanece na fila.",
+    "observacao": "Retomar na 72 do tipo 1, p. 14. PMCMV, observar o corte do edital, itens 9.5.20 e 15.9. Conferir os quatro cadernos e a página 3 do definitivo com cabeçalho divergente. Anulações 51 e 54 mantidas. Questão 62 aguarda documentação histórica. Salvador permanece na fila.",
     "cadernosAnteriores": [
       {
         "ano": 2024,
@@ -2586,6 +2685,20 @@
         "inicioBloco": 41,
         "fimBloco": 50,
         "observacao": "Capa e gabarito final de 04/03/2024 localizados. Conferir turno, versões, retificações e equivalências antes da inclusão. Nenhum item importado."
+      },
+      {
+        "banca": "FGV",
+        "instituicao": "Tribunal de Justiça do Estado de Santa Catarina",
+        "ano": 2026,
+        "cargo": "Arquiteto",
+        "edital": "Edital nº 10/2026",
+        "dataAplicacao": "2026-06-28",
+        "caderno": "Tipo 1 · manhã",
+        "prova": "https://conhecimento.fgv.br/sites/default/files/concursos/prova-13.pdf",
+        "urlConcurso": "https://conhecimento.fgv.br/concursos/tjscservidor26",
+        "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/tribunal-de-justica-do-estado-de-santa-catarina.pdf#page=11",
+        "paginaGabarito": 11,
+        "observacao": "Definitivo publicado em 27/07/2026. Tipo 2 na página 12. Verificar retificações, edital, locais, cor e início das específicas antes de importar. Nenhum item incluído."
       }
     ]
   },
@@ -2800,7 +2913,17 @@
     "fgv-pmn-2023-arquiteto-t1-58": "fgv-pmn-2023-arquiteto-caderno-encargos-contratante",
     "fgv-pmn-2023-arquiteto-t1-59": "fgv-pmn-2023-arquiteto-orcamento-tijolos-modulo-juntas",
     "fgv-pmn-2023-arquiteto-t1-60": "fgv-pmn-2023-arquiteto-avaliacao-depreciacao-decrepitude",
-    "fgv-pmn-2023-arquiteto-t1-61": "fgv-pmn-2023-arquiteto-paisagismo-moderno-flora-nativa"
+    "fgv-pmn-2023-arquiteto-t1-61": "fgv-pmn-2023-arquiteto-paisagismo-moderno-flora-nativa",
+    "fgv-pmn-2023-arquiteto-t1-62": "fgv-pmn-2023-arquiteto-pracas-niteroi-ecletismo",
+    "fgv-pmn-2023-arquiteto-t1-63": "fgv-pmn-2023-arquiteto-museus-rj-estruturas-paisagem",
+    "fgv-pmn-2023-arquiteto-t1-64": "fgv-pmn-2023-arquiteto-niemeyer-teatro-rampa-abobadas",
+    "fgv-pmn-2023-arquiteto-t1-65": "fgv-pmn-2023-arquiteto-dots-escala-bairro",
+    "fgv-pmn-2023-arquiteto-t1-66": "fgv-pmn-2023-arquiteto-dots-acesso-parada-distancia-maxima",
+    "fgv-pmn-2023-arquiteto-t1-67": "fgv-pmn-2023-arquiteto-dots-vias-arteriais-ciclovias",
+    "fgv-pmn-2023-arquiteto-t1-68": "fgv-pmn-2023-arquiteto-dots-conectividade-segmentos-intersecoes",
+    "fgv-pmn-2023-arquiteto-t1-69": "fgv-pmn-2023-arquiteto-novo-urbanismo-bairro-atividades",
+    "fgv-pmn-2023-arquiteto-t1-70": "fgv-pmn-2023-arquiteto-his-eficiencia-regional-fluxo-duplo",
+    "fgv-pmn-2023-arquiteto-t1-71": "fgv-pmn-2023-arquiteto-pmcmv-condominio-multifamiliar-limite-edital"
   },
   "equivalencias": {
     "fgv-cmsp-2024-cns205-t1-91": "fgv-cmsp-2024-arquitetura-t1-91",
@@ -3005,7 +3128,37 @@
     "fgv-pmn-2023-arquiteto-t4-50": "fgv-pmn-2023-arquiteto-t1-60",
     "fgv-pmn-2023-arquiteto-t2-57": "fgv-pmn-2023-arquiteto-t1-61",
     "fgv-pmn-2023-arquiteto-t3-49": "fgv-pmn-2023-arquiteto-t1-61",
-    "fgv-pmn-2023-arquiteto-t4-60": "fgv-pmn-2023-arquiteto-t1-61"
+    "fgv-pmn-2023-arquiteto-t4-60": "fgv-pmn-2023-arquiteto-t1-61",
+    "fgv-pmn-2023-arquiteto-t2-44": "fgv-pmn-2023-arquiteto-t1-62",
+    "fgv-pmn-2023-arquiteto-t3-43": "fgv-pmn-2023-arquiteto-t1-62",
+    "fgv-pmn-2023-arquiteto-t4-62": "fgv-pmn-2023-arquiteto-t1-62",
+    "fgv-pmn-2023-arquiteto-t2-48": "fgv-pmn-2023-arquiteto-t1-63",
+    "fgv-pmn-2023-arquiteto-t3-54": "fgv-pmn-2023-arquiteto-t1-63",
+    "fgv-pmn-2023-arquiteto-t4-57": "fgv-pmn-2023-arquiteto-t1-63",
+    "fgv-pmn-2023-arquiteto-t2-54": "fgv-pmn-2023-arquiteto-t1-64",
+    "fgv-pmn-2023-arquiteto-t3-57": "fgv-pmn-2023-arquiteto-t1-64",
+    "fgv-pmn-2023-arquiteto-t4-56": "fgv-pmn-2023-arquiteto-t1-64",
+    "fgv-pmn-2023-arquiteto-t2-73": "fgv-pmn-2023-arquiteto-t1-65",
+    "fgv-pmn-2023-arquiteto-t3-71": "fgv-pmn-2023-arquiteto-t1-65",
+    "fgv-pmn-2023-arquiteto-t4-67": "fgv-pmn-2023-arquiteto-t1-65",
+    "fgv-pmn-2023-arquiteto-t2-70": "fgv-pmn-2023-arquiteto-t1-66",
+    "fgv-pmn-2023-arquiteto-t3-69": "fgv-pmn-2023-arquiteto-t1-66",
+    "fgv-pmn-2023-arquiteto-t4-66": "fgv-pmn-2023-arquiteto-t1-66",
+    "fgv-pmn-2023-arquiteto-t2-68": "fgv-pmn-2023-arquiteto-t1-67",
+    "fgv-pmn-2023-arquiteto-t3-74": "fgv-pmn-2023-arquiteto-t1-67",
+    "fgv-pmn-2023-arquiteto-t4-68": "fgv-pmn-2023-arquiteto-t1-67",
+    "fgv-pmn-2023-arquiteto-t2-66": "fgv-pmn-2023-arquiteto-t1-68",
+    "fgv-pmn-2023-arquiteto-t3-72": "fgv-pmn-2023-arquiteto-t1-68",
+    "fgv-pmn-2023-arquiteto-t4-73": "fgv-pmn-2023-arquiteto-t1-68",
+    "fgv-pmn-2023-arquiteto-t2-65": "fgv-pmn-2023-arquiteto-t1-69",
+    "fgv-pmn-2023-arquiteto-t3-68": "fgv-pmn-2023-arquiteto-t1-69",
+    "fgv-pmn-2023-arquiteto-t4-74": "fgv-pmn-2023-arquiteto-t1-69",
+    "fgv-pmn-2023-arquiteto-t2-72": "fgv-pmn-2023-arquiteto-t1-70",
+    "fgv-pmn-2023-arquiteto-t3-65": "fgv-pmn-2023-arquiteto-t1-70",
+    "fgv-pmn-2023-arquiteto-t4-65": "fgv-pmn-2023-arquiteto-t1-70",
+    "fgv-pmn-2023-arquiteto-t2-67": "fgv-pmn-2023-arquiteto-t1-71",
+    "fgv-pmn-2023-arquiteto-t3-67": "fgv-pmn-2023-arquiteto-t1-71",
+    "fgv-pmn-2023-arquiteto-t4-69": "fgv-pmn-2023-arquiteto-t1-71"
   },
   "revisoes": {
     "fgv-cmsp-2024-arquitetura-t1-56": {
@@ -3453,7 +3606,7 @@
       "observacao": "O C preliminar foi anulado no julgamento de recursos. O gabarito definitivo registra X."
     },
     "fgv-pmn-2023-arquiteto-t1-51": {
-      "conferidoEm": "2027-01-01",
+      "conferidoEm": "2027-01-02",
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-niteroi-gabaritos-definitivos.pdf#page=3",
       "correta": null,
       "observacao": "Anulada nas quatro versões. O definitivo substituiu A por asterisco. A análise técnica não atribui motivo oficial à anulação."
@@ -3469,6 +3622,12 @@
       "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-niteroi-gabaritos-definitivos.pdf#page=3",
       "correta": "C",
       "observacao": "Gabarito C confirmado. O Iphan descreve o chão público e a implantação variável dos blocos. Falta identificar fonte que sustente a sequência específica e o uso de quintal nas duas bordas."
+    },
+    "fgv-pmn-2023-arquiteto-t1-62": {
+      "conferidoEm": "2027-01-02",
+      "gabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/prefeitura-niteroi-gabaritos-definitivos.pdf#page=3",
+      "correta": "B",
+      "observacao": "A FGV indica B nas quatro versões. Falta documentação histórica para confirmar o ecletismo da Praça Getúlio Vargas e distinguir os demais traçados, inclusive o da Renascença antes do Mergulhão."
     }
   }
 }
